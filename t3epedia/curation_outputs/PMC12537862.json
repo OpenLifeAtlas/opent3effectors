@@ -1,0 +1,1033 @@
+[
+  {
+    "paper_id": "PMC12537862",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s42003-025-08884-1",
+    "pmid": "41116045",
+    "pmcid": "PMC12537862",
+    "title": "The Bordetella type III secretion system effector BteA targets host eosinophil-epithelial signaling to promote IL-1Ra expression and persistence.",
+    "authors": [
+      "Katelyn M Parrish",
+      "Nicholas First",
+      "Jana Kamanova",
+      "Tyler L Williams",
+      "Sarah Johnson",
+      "Jaylyn King",
+      "Karen M Scanlon",
+      "Nurit P Azouz",
+      "Seema Mattoo",
+      "Ciaran Skerry",
+      "Monica C Gestal"
+    ],
+    "journal": "Communications biology",
+    "pub_date": "2025-10-20",
+    "pub_year": 2025,
+    "bacterial_species": "Bordetella bronchiseptica strain RB50",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Canis lupus familiaris",
+      "Sus scrofa"
+    ],
+    "claim_id": "PMC12537862-C1",
+    "effector_names": [
+      "BteA"
+    ],
+    "assay_systems": [
+      "native host murine intranasal infection (BALB/c)",
+      "qRT-PCR",
+      "ELISA"
+    ],
+    "host_targets_or_substrates": [
+      "IL-1Ra (Il1rn)"
+    ],
+    "biochemical_activity_or_function": "Promotes induction of host anti-inflammatory cytokine IL-1Ra in the lungs during infection",
+    "experimental_methods": [
+      "intranasal bacterial challenge",
+      "gene knockout (ΔbteA, ΔbscN)",
+      "plasmid complementation (RB50ΔbteA::bteA)",
+      "qRT-PCR",
+      "ELISA"
+    ],
+    "key_claim": "In BALB/c mice intranasally inoculated with B. bronchiseptica RB50, deletion of either bscN (T3SS ATPase) or bteA abolishes lung IL-1Ra induction at both mRNA and protein levels at 7 dpi, and bteA complementation restores IL-1Ra induction.",
+    "quantitative_or_control_evidence": "n = 4-8 mice per group run in duplicate; Tukey's one-way ANOVA (RB50 vs ΔbscN/ΔbteA ****p < 0.0001; ΔbteA::bteA vs Naive **p < 0.01 mRNA / *p < 0.05 protein). Note: Fig 5A-B shows lower mean IL-1Ra for complemented strain than WT despite p.6 prose stating higher levels.",
+    "section_locator": "Results, Figure 5A-B, pages 6-7",
+    "data_accessions_or_code": [
+      "doi:10.6084/m9.figshare.29832140"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC12537862",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12537862/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Complementation of BteA restored IL-1Ra induction.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Complementation of BteA restored IL-1Ra induction.",
+          "page_number": 6,
+          "box": {
+            "x": 0.1188,
+            "y": 0.7773,
+            "width": 0.3139,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.1188,
+              "y": 0.7773,
+              "width": 0.3139,
+              "height": 0.016
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "BteA",
+          "normalized": [
+            "BteA"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.8466,
+            "y": 0.7637,
+            "width": 0.0362,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.8466,
+              "y": 0.7637,
+              "width": 0.0362,
+              "height": 0.016
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "B. bronchiseptica RB50",
+          "normalized": "Bordetella bronchiseptica strain RB50",
+          "page_number": 2,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8586,
+            "width": 0.4353,
+            "height": 0.0294
+          },
+          "rects": [
+            {
+              "x": 0.4801,
+              "y": 0.8586,
+              "width": 0.0185,
+              "height": 0.016
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8721,
+              "width": 0.1233,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "At 7 dpi, lung RNA was extracted for IL1Ra qRT-PCR (A) or IL-1Ra ELISA (B).",
+          "page_number": 7,
+          "box": {
+            "x": 0.0633,
+            "y": 0.5912,
+            "width": 0.4307,
+            "height": 0.0271
+          },
+          "rects": [
+            {
+              "x": 0.288,
+              "y": 0.5912,
+              "width": 0.206,
+              "height": 0.0146
+            },
+            {
+              "x": 0.0633,
+              "y": 0.6037,
+              "width": 0.2103,
+              "height": 0.0145
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "IL-1Ra",
+          "normalized": [
+            "IL-1Ra (Il1rn)"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.3238,
+            "y": 0.7773,
+            "width": 0.0469,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.3238,
+              "y": 0.7773,
+              "width": 0.0469,
+              "height": 0.016
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "BteA is required for IL-1Ra induction",
+          "page_number": 6,
+          "box": {
+            "x": 0.5109,
+            "y": 0.7637,
+            "width": 0.4355,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.8466,
+              "y": 0.7637,
+              "width": 0.0998,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7773,
+              "width": 0.1269,
+              "height": 0.016
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC12537862",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s42003-025-08884-1",
+    "pmid": "41116045",
+    "pmcid": "PMC12537862",
+    "title": "The Bordetella type III secretion system effector BteA targets host eosinophil-epithelial signaling to promote IL-1Ra expression and persistence.",
+    "authors": [
+      "Katelyn M Parrish",
+      "Nicholas First",
+      "Jana Kamanova",
+      "Tyler L Williams",
+      "Sarah Johnson",
+      "Jaylyn King",
+      "Karen M Scanlon",
+      "Nurit P Azouz",
+      "Seema Mattoo",
+      "Ciaran Skerry",
+      "Monica C Gestal"
+    ],
+    "journal": "Communications biology",
+    "pub_date": "2025-10-20",
+    "pub_year": 2025,
+    "bacterial_species": "Bordetella bronchiseptica strain RB50",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Canis lupus familiaris",
+      "Sus scrofa"
+    ],
+    "claim_id": "PMC12537862-C2",
+    "effector_names": [
+      "BteA"
+    ],
+    "assay_systems": [
+      "native host murine intranasal infection (BALB/c)",
+      "ELISA"
+    ],
+    "host_targets_or_substrates": [
+      "IL-1α",
+      "IL-1β"
+    ],
+    "biochemical_activity_or_function": "Selectively promotes IL-1Ra induction without affecting lung IL-1α or IL-1β protein levels",
+    "experimental_methods": [
+      "intranasal bacterial challenge",
+      "gene knockout (ΔbteA)",
+      "ELISA"
+    ],
+    "key_claim": "In BALB/c mouse lungs at 7 dpi, B. bronchiseptica RB50ΔbteA shows no significant difference in IL-1α or IL-1β protein levels compared with wild-type RB50 or PBS-inoculated controls.",
+    "quantitative_or_control_evidence": "n = 4-8 mice per group run in duplicate; Tukey's one-way ANOVA (ns, non-significant for both IL-1α and IL-1β across Naive, RB50, and RB50ΔbteA in Fig 5C-D).",
+    "section_locator": "Results, Figure 5C-D, pages 6-7",
+    "data_accessions_or_code": [
+      "doi:10.6084/m9.figshare.29832140"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC12537862",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12537862/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "We show that BteA has no significant effect on IL-1α (Fig. 5C) or IL-1β (Fig. 5D) protein levels.",
+      "fields": {
+        "key_claim": {
+          "target_text": "We show that BteA has no significant effect on IL-1α (Fig. 5C) or IL-1β (Fig. 5D) protein levels.",
+          "page_number": 6,
+          "box": {
+            "x": 0.0633,
+            "y": 0.817,
+            "width": 0.4353,
+            "height": 0.0306
+          },
+          "rects": [
+            {
+              "x": 0.1676,
+              "y": 0.817,
+              "width": 0.331,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8306,
+              "width": 0.1946,
+              "height": 0.0171
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "BteA",
+          "normalized": [
+            "BteA"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.225,
+            "y": 0.8179,
+            "width": 0.0359,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.225,
+              "y": 0.8179,
+              "width": 0.0359,
+              "height": 0.016
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "B. bronchiseptica RB50",
+          "normalized": "Bordetella bronchiseptica strain RB50",
+          "page_number": 2,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8586,
+            "width": 0.4353,
+            "height": 0.0294
+          },
+          "rects": [
+            {
+              "x": 0.4801,
+              "y": 0.8586,
+              "width": 0.0185,
+              "height": 0.016
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8721,
+              "width": 0.1233,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Each symbol represents the average of a single mouse performed in duplicate (n =4–8).",
+          "page_number": 7,
+          "box": {
+            "x": 0.5109,
+            "y": 0.5536,
+            "width": 0.4119,
+            "height": 0.0271
+          },
+          "rects": [
+            {
+              "x": 0.566,
+              "y": 0.5536,
+              "width": 0.3569,
+              "height": 0.0145
+            },
+            {
+              "x": 0.5109,
+              "y": 0.5662,
+              "width": 0.1083,
+              "height": 0.0145
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "IL-1α (Fig. 5C) or IL-1β (Fig. 5D) protein levels.",
+          "normalized": [
+            "IL-1α",
+            "IL-1β"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.0633,
+            "y": 0.817,
+            "width": 0.4353,
+            "height": 0.0306
+          },
+          "rects": [
+            {
+              "x": 0.4074,
+              "y": 0.817,
+              "width": 0.0912,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8306,
+              "width": 0.1946,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC12537862",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s42003-025-08884-1",
+    "pmid": "41116045",
+    "pmcid": "PMC12537862",
+    "title": "The Bordetella type III secretion system effector BteA targets host eosinophil-epithelial signaling to promote IL-1Ra expression and persistence.",
+    "authors": [
+      "Katelyn M Parrish",
+      "Nicholas First",
+      "Jana Kamanova",
+      "Tyler L Williams",
+      "Sarah Johnson",
+      "Jaylyn King",
+      "Karen M Scanlon",
+      "Nurit P Azouz",
+      "Seema Mattoo",
+      "Ciaran Skerry",
+      "Monica C Gestal"
+    ],
+    "journal": "Communications biology",
+    "pub_date": "2025-10-20",
+    "pub_year": 2025,
+    "bacterial_species": "Bordetella bronchiseptica strain RB50",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Canis lupus familiaris",
+      "Sus scrofa"
+    ],
+    "claim_id": "PMC12537862-C3",
+    "effector_names": [
+      "BteA"
+    ],
+    "assay_systems": [
+      "human A549 lung epithelial cell infection",
+      "murine bone marrow-derived eosinophil (bmEos) infection",
+      "qRT-PCR"
+    ],
+    "host_targets_or_substrates": [
+      "IL-1Ra (IL1RN)"
+    ],
+    "biochemical_activity_or_function": "Induces IL-1Ra transcription in both host lung epithelial cells and eosinophils in a T3SS- and BteA-dependent manner",
+    "experimental_methods": [
+      "in vitro bacterial infection (MOI 10, 2 hpi)",
+      "gene knockout (ΔbscN, ΔbteA)",
+      "qRT-PCR"
+    ],
+    "key_claim": "At 2 hpi (MOI = 10), wild-type B. bronchiseptica RB50 induces IL-1Ra mRNA expression in both human A549 lung epithelial cells and murine bone marrow-derived eosinophils (bmEos), whereas RB50ΔbscN and RB50ΔbteA fail to induce IL-1Ra.",
+    "quantitative_or_control_evidence": "At least 3 independent experiments (n = 5-8 per group, duplicate technical replicates); Tukey's one-way ANOVA (A549: Naive vs RB50 **p < 0.01, RB50 vs ΔbscN/ΔbteA ***p < 0.001; bmEos: ****p < 0.0001 for all RB50 comparisons).",
+    "section_locator": "Results, Figure 5E-F, pages 6-7",
+    "data_accessions_or_code": [
+      "doi:10.6084/m9.figshare.29832140"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC12537862",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12537862/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "our results further confirm that BteA promotes IL-1Ra expression in epithelial cells (Fig. 5E) as well as eosinophils (Fig. 5F).",
+      "fields": {
+        "key_claim": {
+          "target_text": "BteA promotes IL-1Ra expression in epithelial cells (Fig. 5E) as well as eosinophils (Fig. 5F).",
+          "page_number": 6,
+          "box": {
+            "x": 0.5109,
+            "y": 0.7502,
+            "width": 0.4353,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.537,
+              "y": 0.7502,
+              "width": 0.4092,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7637,
+              "width": 0.1263,
+              "height": 0.016
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "BteA",
+          "normalized": [
+            "BteA"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.537,
+            "y": 0.7502,
+            "width": 0.0359,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.537,
+              "y": 0.7502,
+              "width": 0.0359,
+              "height": 0.016
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "B. bronchiseptica RB50",
+          "normalized": "Bordetella bronchiseptica strain RB50",
+          "page_number": 2,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8586,
+            "width": 0.4353,
+            "height": 0.0294
+          },
+          "rects": [
+            {
+              "x": 0.4801,
+              "y": 0.8586,
+              "width": 0.0185,
+              "height": 0.016
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8721,
+              "width": 0.1233,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "at an MOI = 10. At 2 hpi, RNA was extracted for IL-1Ra expression via qRT-PCR.",
+          "page_number": 7,
+          "box": {
+            "x": 0.5109,
+            "y": 0.5914,
+            "width": 0.4352,
+            "height": 0.0271
+          },
+          "rects": [
+            {
+              "x": 0.7122,
+              "y": 0.5914,
+              "width": 0.234,
+              "height": 0.0145
+            },
+            {
+              "x": 0.5109,
+              "y": 0.604,
+              "width": 0.1952,
+              "height": 0.0145
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "epithelial cells (Fig. 5E) as well as eosinophils (Fig. 5F).",
+          "normalized": [
+            "IL-1Ra (IL1RN)"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.5109,
+            "y": 0.7502,
+            "width": 0.4353,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.7503,
+              "y": 0.7502,
+              "width": 0.1959,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7637,
+              "width": 0.1263,
+              "height": 0.016
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "BteA is required for IL-1Ra induction in epithelial cells and eosinophils.",
+          "page_number": 6,
+          "box": {
+            "x": 0.5109,
+            "y": 0.7637,
+            "width": 0.4355,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.8466,
+              "y": 0.7637,
+              "width": 0.0998,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7773,
+              "width": 0.3239,
+              "height": 0.016
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC12537862",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s42003-025-08884-1",
+    "pmid": "41116045",
+    "pmcid": "PMC12537862",
+    "title": "The Bordetella type III secretion system effector BteA targets host eosinophil-epithelial signaling to promote IL-1Ra expression and persistence.",
+    "authors": [
+      "Katelyn M Parrish",
+      "Nicholas First",
+      "Jana Kamanova",
+      "Tyler L Williams",
+      "Sarah Johnson",
+      "Jaylyn King",
+      "Karen M Scanlon",
+      "Nurit P Azouz",
+      "Seema Mattoo",
+      "Ciaran Skerry",
+      "Monica C Gestal"
+    ],
+    "journal": "Communications biology",
+    "pub_date": "2025-10-20",
+    "pub_year": 2025,
+    "bacterial_species": "Bordetella bronchiseptica strain RB50",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Canis lupus familiaris",
+      "Sus scrofa"
+    ],
+    "claim_id": "PMC12537862-C4",
+    "effector_names": [
+      "BteA"
+    ],
+    "assay_systems": [
+      "human A549 lung epithelial cell infection",
+      "ELISA",
+      "qRT-PCR"
+    ],
+    "host_targets_or_substrates": [
+      "Akt (Ser473 phosphorylation)",
+      "IL-1Ra (IL1RN)"
+    ],
+    "biochemical_activity_or_function": "Activates host Akt phosphorylation at Ser473 to drive IL-1Ra transcriptional induction",
+    "experimental_methods": [
+      "in vitro bacterial infection (MOI 10, 2 hpi)",
+      "phospho-Akt Ser473 ELISA",
+      "pharmacological inhibition (MK-2206, 10 µM)",
+      "qRT-PCR"
+    ],
+    "key_claim": "In A549 cells at 2 hpi (MOI = 10), B. bronchiseptica RB50 increases Akt Ser473 phosphorylation compared with RB50ΔbteA and uninfected controls, and the pan-Akt inhibitor MK-2206 (10 µM) significantly suppresses RB50-induced IL-1Ra mRNA expression without affecting RB50ΔbteA-infected cells.",
+    "quantitative_or_control_evidence": "n = 5-8 samples (average of 3 technical replicates); Fig 6A phospho-Akt ELISA (RB50 vs Naive ***p < 0.001, RB50 vs ΔbteA **p < 0.01); Fig 6B IL-1Ra qRT-PCR with/without 10 µM MK-2206 (RB50 ****p < 0.0001; Naive and ΔbteA ns).",
+    "section_locator": "Results, Figure 6A-B, pages 7-8",
+    "data_accessions_or_code": [
+      "doi:10.6084/m9.figshare.29832140"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC12537862",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12537862/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "at 2 hpi, Akt S473 phosphorylation was increased in a BteA-dependent manner compared to cells infected with the bteA-null mutant (Fig. 6A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "at 2 hpi, Akt S473 phosphorylation was increased in a BteA-dependent manner compared to cells infected with the bteA-null mutant (Fig. 6A).",
+          "page_number": 7,
+          "box": {
+            "x": 0.0633,
+            "y": 0.7502,
+            "width": 0.4351,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.7502,
+              "width": 0.4351,
+              "height": 0.016
+            },
+            {
+              "x": 0.0633,
+              "y": 0.7637,
+              "width": 0.4207,
+              "height": 0.016
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "BteA",
+          "normalized": [
+            "BteA"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8315,
+            "width": 0.0757,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.8315,
+              "width": 0.0757,
+              "height": 0.016
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "B. bronchiseptica RB50",
+          "normalized": "Bordetella bronchiseptica strain RB50",
+          "page_number": 2,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8586,
+            "width": 0.4353,
+            "height": 0.0294
+          },
+          "rects": [
+            {
+              "x": 0.4801,
+              "y": 0.8586,
+              "width": 0.0185,
+              "height": 0.016
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8721,
+              "width": 0.1233,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "addition of an Akt inhibitor (MK-2206, 10 µM), which significantly reduced this induction (Fig. 6B).",
+          "page_number": 7,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8991,
+            "width": 0.4355,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.0876,
+              "y": 0.8991,
+              "width": 0.4113,
+              "height": 0.016
+            },
+            {
+              "x": 0.0633,
+              "y": 0.9127,
+              "width": 0.1945,
+              "height": 0.016
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "phosphorylated Akt (Ser473).",
+          "normalized": [
+            "Akt (Ser473 phosphorylation)"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.296,
+            "y": 0.3033,
+            "width": 0.1596,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.296,
+              "y": 0.3033,
+              "width": 0.1596,
+              "height": 0.0145
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "BteA promotes IL-1Ra induction via Akt phosphorylation.",
+          "page_number": 7,
+          "box": {
+            "x": 0.1649,
+            "y": 0.9262,
+            "width": 0.3337,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.1649,
+              "y": 0.9262,
+              "width": 0.3337,
+              "height": 0.016
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC12537862",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s42003-025-08884-1",
+    "pmid": "41116045",
+    "pmcid": "PMC12537862",
+    "title": "The Bordetella type III secretion system effector BteA targets host eosinophil-epithelial signaling to promote IL-1Ra expression and persistence.",
+    "authors": [
+      "Katelyn M Parrish",
+      "Nicholas First",
+      "Jana Kamanova",
+      "Tyler L Williams",
+      "Sarah Johnson",
+      "Jaylyn King",
+      "Karen M Scanlon",
+      "Nurit P Azouz",
+      "Seema Mattoo",
+      "Ciaran Skerry",
+      "Monica C Gestal"
+    ],
+    "journal": "Communications biology",
+    "pub_date": "2025-10-20",
+    "pub_year": 2025,
+    "bacterial_species": "Bordetella bronchiseptica strain RB50",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Canis lupus familiaris",
+      "Sus scrofa"
+    ],
+    "claim_id": "PMC12537862-C5",
+    "effector_names": [
+      "BteA"
+    ],
+    "assay_systems": [
+      "human A549 lung epithelial cell infection",
+      "immunofluorescence microscopy",
+      "ELISA",
+      "qRT-PCR"
+    ],
+    "host_targets_or_substrates": [
+      "mTOR (Ser2448 phosphorylation)",
+      "IL-1Ra (IL1RN)"
+    ],
+    "biochemical_activity_or_function": "Activates host mTOR phosphorylation downstream of Akt to drive IL-1Ra transcriptional induction",
+    "experimental_methods": [
+      "in vitro bacterial infection (MOI 10, 2 hpi)",
+      "immunofluorescence microscopy",
+      "phospho-mTOR Ser2448 ELISA",
+      "pharmacological inhibition (MK-2206 and rapamycin, 10 µM)",
+      "qRT-PCR"
+    ],
+    "key_claim": "In A549 cells at 2 hpi (MOI = 10), B. bronchiseptica RB50 increases mTOR phosphorylation relative to RB50ΔbteA in an Akt-dependent manner (reduced by 10 µM MK-2206), and mTOR inhibition with rapamycin (10 µM) significantly reduces RB50-induced IL-1Ra mRNA expression without affecting RB50ΔbteA-infected cells.",
+    "quantitative_or_control_evidence": "n = 2-7 (average of 3 technical replicates), Tukey's two-way ANOVA (Fig 7B phospho-mTOR Ser2448 ELISA ± MK-2206: RB50 ***p < 0.001, Naive/ΔbteA ns; Fig 7C IL-1Ra qRT-PCR ± 10 µM rapamycin: RB50 ***p < 0.001, Naive/ΔbteA ns). Note prose typos S4281 (p.7) and S2481 (p.8) vs Ser2448 in Fig 7B caption/Methods.",
+    "section_locator": "Results, Figure 7A-C, pages 7-8",
+    "data_accessions_or_code": [
+      "doi:10.6084/m9.figshare.29832140"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC12537862",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12537862/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "this increase in IL-1Ra expression was significantly reduced following rapamycin treatment.",
+      "fields": {
+        "key_claim": {
+          "target_text": "this increase in IL-1Ra expression was significantly reduced following rapamycin treatment.",
+          "page_number": 8,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8586,
+            "width": 0.4352,
+            "height": 0.043
+          },
+          "rects": [
+            {
+              "x": 0.4706,
+              "y": 0.8586,
+              "width": 0.0279,
+              "height": 0.016
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8721,
+              "width": 0.399,
+              "height": 0.016
+            },
+            {
+              "x": 0.1029,
+              "y": 0.8856,
+              "width": 0.0664,
+              "height": 0.016
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "BteA",
+          "normalized": [
+            "BteA"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.0633,
+            "y": 0.7855,
+            "width": 0.097,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.7855,
+              "width": 0.097,
+              "height": 0.0145
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "B. bronchiseptica RB50",
+          "normalized": "Bordetella bronchiseptica strain RB50",
+          "page_number": 2,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8586,
+            "width": 0.4353,
+            "height": 0.0294
+          },
+          "rects": [
+            {
+              "x": 0.4801,
+              "y": 0.8586,
+              "width": 0.0185,
+              "height": 0.016
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8721,
+              "width": 0.1233,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Each symbol represents the average of three technical replicates (n = 2-7). ns non-significant, ***p < 0.001.",
+          "page_number": 8,
+          "box": {
+            "x": 0.5109,
+            "y": 0.7731,
+            "width": 0.4353,
+            "height": 0.0271
+          },
+          "rects": [
+            {
+              "x": 0.8105,
+              "y": 0.7731,
+              "width": 0.1357,
+              "height": 0.0145
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7839,
+              "width": 0.3813,
+              "height": 0.0163
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "phosphorylated mTOR (Ser2448)",
+          "normalized": [
+            "mTOR (Ser2448 phosphorylation)"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.5617,
+            "y": 0.7102,
+            "width": 0.1812,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.5617,
+              "y": 0.7102,
+              "width": 0.1812,
+              "height": 0.0145
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "activation of the Akt/mTOR host signaling pathway drives BteA-mediated IL-1Ra expression",
+          "page_number": 8,
+          "box": {
+            "x": 0.5109,
+            "y": 0.8179,
+            "width": 0.4353,
+            "height": 0.0296
+          },
+          "rects": [
+            {
+              "x": 0.8476,
+              "y": 0.8179,
+              "width": 0.0986,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.8315,
+              "width": 0.3886,
+              "height": 0.016
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "preprint_id": "biorxiv_10.64898_2025.12.03.691928",
+  "doi": "10.64898/2025.12.03.691928",
+  "title": "A Type III secretion system effector evolved to be mechanically labile and initiate unfolding from the N-terminus",
+  "server": "biorxiv",
+  "v1_date": "2025-12-04",
+  "bacterial_species": "Escherichia coli (EHEC, NleC) and Salmonella enterica (SopE2, SptP); comparator: Serratia proteamaculans (protealysin)",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens"
+  ],
+  "assay_systems": [
+    "in vitro AFM-based single-molecule force spectroscopy (ddFLN4/GB1-dockerin-cohesin polyproteins)",
+    "circular dichroism (CD) stopped-flow and manual-mixing denaturant unfolding kinetics",
+    "all-atom steered molecular dynamics (SMD) simulations (NAMD3, CHARMM36m, TIP3P)",
+    "AlphaFold2 protealysin modeling and comparative MA-clan zincin structural analysis"
+  ],
+  "effector_names": [
+    "NleC",
+    "SopE2",
+    "SptP"
+  ],
+  "experimental_outputs_summary": "This preprint tests whether Type III secretion system (T3SS) effectors evolved mechanical lability under selective pressure for unfolding through the narrow (~2 nm) T3SS channel by comparing the enterohemorrhagic E. coli zincin metalloprotease effector NleC against its structurally conserved non-effector homolog protealysin from Serratia proteamaculans. Using focused-ion-beam-modified AFM single-molecule force spectroscopy across five pulling velocities, the authors find that NleC unfolds at more than 3-fold lower force (13.5 ± 0.5 pN vs 50.7 ± 2.7 pN at 100 nm/s) and exhibits high mechanical compliance (Δx‡ = 2.7 ± 0.3 nm) compared with brittle protealysin (Δx‡ = 0.7 ± 0.1 nm). Denaturant-induced circular dichroism unfolding kinetics of SopE2, SptP, and NleC produce zero-denaturant rate constants (k0) matching 108 globular reference proteins of the same SCOP classes. Triplicate all-atom steered molecular dynamics simulations reproduce experimental intermediate contour-length spacings and show that NleC consistently initiates unfolding from its α-helical N-terminus whereas protealysin initiates unfolding from its C-terminus, aligning with structural comparisons showing N-terminal β-strand extensions across five non-effector zincins.",
+  "strengths": [
+    "Directly compares a T3SS effector (NleC) to a closely matched, T3SS-free structural homolog (protealysin, conserved MA-clan zincin fold, <15% sequence identity) using site-specific PEG-CoA/sfp anchoring, cohesin-dockerin reversible tethering, FIB-modified cantilevers, and validated ddFLN4/GB1 single-molecule marker domains (N = 283 and N = 156 WLC fits).",
+    "Orthogonally measures intrinsic denaturant-induced unfolding kinetics (k0) by stopped-flow and manual CD across three effectors (SopE2, SptP, NleC; three replicates each) and benchmarks them against 108 reference proteins grouped by SCOP structural class (α, β, αβ).",
+    "Combines single-molecule AFM experiments with triplicate all-atom SMD simulations (NAMD3/CHARMM36m) in matching pulling geometry whose major peak spacings (24 nm for NleC, 22 nm for protealysin) correspond closely to the most common experimental ΔL0 intermediates (~27 nm and ~21 nm), paired with structural comparison of six MA-clan zincin crystal structures."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline of 45 curated peer-reviewed studies (2018-2026), Salmonella SopE2 is represented for its host-invasion and metabolic roles, while enterohemorrhagic E. coli NleC, SptP, and single-molecule biophysical unfolding mechanics are entirely unrepresented. This preprint adds a mechanistic biophysical framework connecting effector sequence divergence and N-terminal secondary-structure remodeling to mechanical lability and N-terminal unfolding initiation compatible with T3SS translocation.",
+  "quality_tier": "Rigorous Multi-Modal",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": true,
+    "open_data_or_code": false,
+    "data_and_resources_note": "The study builds an AlphaFold2 model of full-length protealysin derived from prior PDB:2VQX and compares six previously published zincin crystal structures (PDB:4Q3J, 2VQX, 1TLP, 1KBC, 1AST, and 1DTH); new public deposition identifiers for the AFM traces, SMD trajectories, or AlphaFold2 model are absent from the preprint text."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "broad_cross_system",
+    "rationale": "Multi-modal integration of single-molecule AFM dynamic force spectroscopy, ensemble CD unfolding kinetics benchmarked against 108 SCOP reference proteins, triplicate all-atom SMD simulations, and comparative structural modeling establishes mechanical lability and N-terminal unfolding initiation as a cross-system T3SS effector design principle absent from the T3Epedia baseline."
+  }
+}

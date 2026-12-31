@@ -1,0 +1,55 @@
+{
+  "generated_at_utc": "2026-12-31T00:23:42.463175+00:00",
+  "active_preprints_total": 28,
+  "published_archive_total": 12,
+  "total_verified_claims_active": 135,
+  "total_verified_claims_archive": 57,
+  "active_by_rank_tier": {
+    "Breakthrough": 10,
+    "Major advance": 18
+  },
+  "active_by_interaction_mode": {
+    "multi_kingdom_or_general": 1,
+    "pathogen_animal": 20,
+    "pathogen_plant": 7
+  },
+  "active_by_quality_tier": {
+    "Focused / Mechanistic": 3,
+    "Resource / Methodological": 3,
+    "Rigorous Multi-Modal": 9,
+    "Strong Experimental": 13
+  },
+  "exclusion_counts_total": {
+    "E1_T3EPEDIA_OVERLAP": 5,
+    "E2_OUT_OF_DATE_WINDOW": 108,
+    "E3_NON_T3SS_OR_FALSE_ACRONYM": 380,
+    "E4_NON_EFFECTOR_BACTERIAL_BIOLOGY": 23,
+    "E5_PURE_IN_SILICO_OR_DESCRIPTIVE": 8,
+    "E6_REVIEW_OR_ABSTRACT_ONLY": 3,
+    "E7_UNAVAILABLE_FULLTEXT": 37
+  },
+  "provenance_gate": {
+    "rejected_records": 0,
+    "ungrounded_field_counts": {},
+    "missing_box_fields": 0
+  },
+  "linters": {
+    "punitive_hits": [],
+    "punitive_hit_count": 0,
+    "prestige_hits": [],
+    "prestige_hit_count": 0,
+    "numeric_score_key_hits": [],
+    "numeric_score_key_hit_count": 0,
+    "quality_tier_issues": [],
+    "p5_token_leaks": 0,
+    "legacy_framework_leaks": 0,
+    "hardcoded_users_path_leaks_t3epreprints": 0,
+    "hardcoded_users_path_leaks_t3epedia": 0,
+    "hardcoded_users_path_leaks_scripts": 0,
+    "e1_overlap_with_t3epedia": [],
+    "e1_overlap_count": 0,
+    "active_archive_overlap": [],
+    "active_archive_overlap_count": 0,
+    "t3epedia_empty_years": []
+  }
+}

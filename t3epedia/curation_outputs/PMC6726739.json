@@ -1,0 +1,1063 @@
+[
+  {
+    "claim_id": "PMC6726739-C1",
+    "paper_id": "PMC6726739",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2019.01027",
+    "pmid": "31555308",
+    "pmcid": "PMC6726739",
+    "title": "The Pseudomonas Syringae Effector AvrPtoB Associates With and Ubiquitinates Arabidopsis Exocyst Subunit EXO70B1.",
+    "authors": [
+      "Wang W",
+      "Liu N",
+      "Gao C",
+      "Rui L",
+      "Tang D"
+    ],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2019-08-29",
+    "pub_year": 2019,
+    "effector_names": [
+      "AvrPtoB"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato (Pto) strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae AH109 yeast two-hybrid assay",
+      "in_vitro GST pull-down with Nicotiana benthamiana-expressed EXO70B1-GFP",
+      "Nicotiana benthamiana transient Agrobacterium infiltration Co-IP"
+    ],
+    "host_targets_or_substrates": [
+      "EXO70B1"
+    ],
+    "biochemical_activity_or_function": "Physical association with Arabidopsis exocyst subunit EXO70B1 via the N-terminal region (aa 1-307), without interacting with TN2 or CPK5",
+    "experimental_methods": [
+      "yeast two-hybrid (Y2H)",
+      "truncation mapping",
+      "GST pull-down",
+      "co-immunoprecipitation (Co-IP)",
+      "immunoblotting"
+    ],
+    "key_claim": "Pto DC3000 effector AvrPtoB associates with Arabidopsis EXO70B1 (but not TN2 or CPK5) through its N-terminal region (aa 1-307 sufficient in Y2H), as shown by Y2H, GST pull-down, and Co-IP in Nicotiana benthamiana leaves.",
+    "quantitative_or_control_evidence": "In Y2H, AvrPtoBF479A, AvrPtoB1-410, AvrPtoB1-307, and AvrPtoB1-387 (but not full-length WT AvrPtoB, AvrPtoB1-205, or AvrPtoB308-553) interacted with EXO70B1 on SD-Ade-His-Leu-Trp (tomato Pto served as positive control); GST-AvrPtoB, GST-AvrPtoBF479A, and GST-AvrPtoB1-410 (not GST) pulled down EXO70B1-GFP; Co-IP association in N. benthamiana increased markedly with 50 \u03bcM MG132 for 3 h (repeated three times).",
+    "section_locator": "Results, Table 1 and Figure 2A-D, pages 4-7",
+    "data_accessions_or_code": [
+      "GenBank:AY074795",
+      "AGI:At5g58430",
+      "AGI:At1g17615"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6726739",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6726739/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "amino acid residues 1\u2013307 of AvrPtoB are sufficient for the interaction between AvrPtoB and EXO70B1.",
+      "fields": {
+        "key_claim": {
+          "target_text": "amino acid residues 1\u2013307 of AvrPtoB are sufficient for the interaction between AvrPtoB and EXO70B1.",
+          "page_number": 6,
+          "box": {
+            "x": 0.5105,
+            "y": 0.7753,
+            "width": 0.4162,
+            "height": 0.0511
+          },
+          "rects": [
+            {
+              "x": 0.7422,
+              "y": 0.7753,
+              "width": 0.1845,
+              "height": 0.0216
+            },
+            {
+              "x": 0.5105,
+              "y": 0.79,
+              "width": 0.4162,
+              "height": 0.0216
+            },
+            {
+              "x": 0.5105,
+              "y": 0.8048,
+              "width": 0.1047,
+              "height": 0.0216
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrPtoB",
+          "normalized": [
+            "AvrPtoB"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.6934,
+            "y": 0.0326,
+            "width": 0.0484,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.6934,
+              "y": 0.0326,
+              "width": 0.0484,
+              "height": 0.0157
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato (Pto) strain DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato (Pto) strain DC3000",
+          "page_number": 2,
+          "box": {
+            "x": 0.0724,
+            "y": 0.3097,
+            "width": 0.4162,
+            "height": 0.0365
+          },
+          "rects": [
+            {
+              "x": 0.3964,
+              "y": 0.3097,
+              "width": 0.0923,
+              "height": 0.0217
+            },
+            {
+              "x": 0.0724,
+              "y": 0.3245,
+              "width": 0.2692,
+              "height": 0.0217
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the protein level of EXO70B1 and the association of EXO70B1 and AvrPtoB were markedly increased upon treatment with MG132",
+          "page_number": 7,
+          "box": {
+            "x": 0.0724,
+            "y": 0.3246,
+            "width": 0.4163,
+            "height": 0.0511
+          },
+          "rects": [
+            {
+              "x": 0.1863,
+              "y": 0.3246,
+              "width": 0.3024,
+              "height": 0.0216
+            },
+            {
+              "x": 0.0724,
+              "y": 0.3394,
+              "width": 0.4162,
+              "height": 0.0216
+            },
+            {
+              "x": 0.0724,
+              "y": 0.3542,
+              "width": 0.0884,
+              "height": 0.0216
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "EXO70B1",
+          "normalized": [
+            "EXO70B1"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.1096,
+            "y": 0.7756,
+            "width": 0.0759,
+            "height": 0.0216
+          },
+          "rects": [
+            {
+              "x": 0.1096,
+              "y": 0.7756,
+              "width": 0.0759,
+              "height": 0.0216
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "EXO70B1 and AvrPtoB form a protein complex in N. benthamiana",
+          "page_number": 7,
+          "box": {
+            "x": 0.0724,
+            "y": 0.3689,
+            "width": 0.4162,
+            "height": 0.0363
+          },
+          "rects": [
+            {
+              "x": 0.3896,
+              "y": 0.3689,
+              "width": 0.099,
+              "height": 0.0216
+            },
+            {
+              "x": 0.0724,
+              "y": 0.3835,
+              "width": 0.3323,
+              "height": 0.0217
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6726739-C2",
+    "paper_id": "PMC6726739",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2019.01027",
+    "pmid": "31555308",
+    "pmcid": "PMC6726739",
+    "title": "The Pseudomonas Syringae Effector AvrPtoB Associates With and Ubiquitinates Arabidopsis Exocyst Subunit EXO70B1.",
+    "authors": [
+      "Wang W",
+      "Liu N",
+      "Gao C",
+      "Rui L",
+      "Tang D"
+    ],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2019-08-29",
+    "pub_year": 2019,
+    "effector_names": [
+      "AvrPtoB"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato (Pto) strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "cell-free Nicotiana benthamiana crude extract degradation assay",
+      "Arabidopsis thaliana Col-0 leaf protoplast transient expression",
+      "stable transgenic Arabidopsis thaliana (35S:AvrPtoB-Myc)"
+    ],
+    "host_targets_or_substrates": [
+      "EXO70B1"
+    ],
+    "biochemical_activity_or_function": "E3 ligase- and 26S proteasome-dependent post-translational degradation of EXO70B1",
+    "experimental_methods": [
+      "cell-free protein degradation assay",
+      "MG132 proteasome inhibition",
+      "protoplast PEG transfection",
+      "stable plant transformation",
+      "immunoblotting",
+      "RT-qPCR"
+    ],
+    "key_claim": "AvrPtoB promotes post-translational, 26S proteasome-dependent degradation of EXO70B1 in an E3 ligase activity-dependent manner in cell-free extracts, Arabidopsis protoplasts, and stable transgenic Arabidopsis plants.",
+    "quantitative_or_control_evidence": "In cell-free extracts (Fig. 3A), ImageJ-normalized MBP-EXO70B1/MBP fell from 0.89 (0 h) to 0.77 (1.5 h) and 0.57 (3 h) with AvrPtoB-Myc versus 0.87 with 50 \u03bcM MG132 (Myc ctrl: 0.84 to 0.73). In Col-0 protoplasts (Fig. 3B), EXO70B1-HA/GFP fell to 0.41 with AvrPtoB-Myc versus 1.04 with EV or AvrPtoBF479A-Myc and recovered to 0.68 with 50 \u03bcM MG132. In transgenic lines #2 and #7, EXO70B1-GFP protein declined while EXO70B1 transcripts slightly increased (n=3 biological replicates, one-way ANOVA P<0.05).",
+    "section_locator": "Results, Figure 3A-D, pages 7-8",
+    "data_accessions_or_code": [
+      "GenBank:AY074795",
+      "AGI:At5g58430"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6726739",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6726739/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "The level of EXO70B1-HA was decreased in the presence of AvrPtoB-Myc, but not AvrPtoBF479A-Myc (Figure 3B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the degradation of EXO70B1-HA by AvrPtoB-Myc in vivo in an E3-ligase-dependent manner is controlled by the 26S proteasome.",
+          "page_number": 7,
+          "box": {
+            "x": 0.5105,
+            "y": 0.1032,
+            "width": 0.4163,
+            "height": 0.0512
+          },
+          "rects": [
+            {
+              "x": 0.5406,
+              "y": 0.1032,
+              "width": 0.3861,
+              "height": 0.0217
+            },
+            {
+              "x": 0.5105,
+              "y": 0.1181,
+              "width": 0.4163,
+              "height": 0.0216
+            },
+            {
+              "x": 0.5105,
+              "y": 0.1329,
+              "width": 0.0844,
+              "height": 0.0216
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrPtoB-Myc",
+          "normalized": [
+            "AvrPtoB"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.5105,
+            "y": 0.4573,
+            "width": 0.1177,
+            "height": 0.0217
+          },
+          "rects": [
+            {
+              "x": 0.5105,
+              "y": 0.4573,
+              "width": 0.1177,
+              "height": 0.0217
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato (Pto) strain DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato (Pto) strain DC3000",
+          "page_number": 2,
+          "box": {
+            "x": 0.0724,
+            "y": 0.3097,
+            "width": 0.4162,
+            "height": 0.0365
+          },
+          "rects": [
+            {
+              "x": 0.3964,
+              "y": 0.3097,
+              "width": 0.0923,
+              "height": 0.0217
+            },
+            {
+              "x": 0.0724,
+              "y": 0.3245,
+              "width": 0.2692,
+              "height": 0.0217
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "After 3 h of incubation, the level of MBP-EXO70B1 was substantially reduced in the AvrPtoB-Myc cell-free extracts.",
+          "page_number": 7,
+          "box": {
+            "x": 0.0724,
+            "y": 0.664,
+            "width": 0.4163,
+            "height": 0.0363
+          },
+          "rects": [
+            {
+              "x": 0.1566,
+              "y": 0.664,
+              "width": 0.332,
+              "height": 0.0216
+            },
+            {
+              "x": 0.0724,
+              "y": 0.6787,
+              "width": 0.4162,
+              "height": 0.0216
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "EXO70B1-HA",
+          "normalized": [
+            "EXO70B1"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.6658,
+            "y": 0.1034,
+            "width": 0.0984,
+            "height": 0.0216
+          },
+          "rects": [
+            {
+              "x": 0.6658,
+              "y": 0.1034,
+              "width": 0.0984,
+              "height": 0.0216
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "AvrPtoB destabilizes EXO70B1 by post-translational regulation.",
+          "page_number": 7,
+          "box": {
+            "x": 0.5105,
+            "y": 0.4722,
+            "width": 0.4124,
+            "height": 0.0216
+          },
+          "rects": [
+            {
+              "x": 0.5105,
+              "y": 0.4722,
+              "width": 0.4124,
+              "height": 0.0216
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6726739-C3",
+    "paper_id": "PMC6726739",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2019.01027",
+    "pmid": "31555308",
+    "pmcid": "PMC6726739",
+    "title": "The Pseudomonas Syringae Effector AvrPtoB Associates With and Ubiquitinates Arabidopsis Exocyst Subunit EXO70B1.",
+    "authors": [
+      "Wang W",
+      "Liu N",
+      "Gao C",
+      "Rui L",
+      "Tang D"
+    ],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2019-08-29",
+    "pub_year": 2019,
+    "effector_names": [
+      "AvrPtoB"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato (Pto) strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "in_vitro ubiquitination assay with recombinant Escherichia coli proteins"
+    ],
+    "host_targets_or_substrates": [
+      "EXO70B1"
+    ],
+    "biochemical_activity_or_function": "U-box E3 ubiquitin ligase activity mediating direct polyubiquitination of EXO70B1 (but not EXO70B2)",
+    "experimental_methods": [
+      "in vitro ubiquitination assay",
+      "site-directed mutagenesis (F479A)",
+      "SDS-PAGE",
+      "immunoblotting"
+    ],
+    "key_claim": "Recombinant GST-AvrPtoB directly ubiquitinates MBP-EXO70B1\u2014but not the paralog MBP-EXO70B2\u2014in vitro in a manner requiring ubiquitin, E1 (UBE1), E2 (UBC8), and an intact E3 ligase domain (abolished by F479A).",
+    "quantitative_or_control_evidence": "In 60 \u03bcl reactions at 30\u00b0C (1 \u03bcg substrate, 15 \u03bcg Ub, 50 ng human UBE1, 200 ng Arabidopsis His-UBC8, 500 ng GST-AvrPtoB or GST-AvrPtoBF479A; 2 h self-ubiquitination, 3 h substrate assay), high-molecular-mass smeared ladders (>130 kDa) were detected only with WT GST-AvrPtoB and all reaction components, not with GST-AvrPtoBF479A or omission controls (repeated three times).",
+    "section_locator": "Results, Figure 3E-F and Supplementary Figure S2B, pages 4 and 7-9",
+    "data_accessions_or_code": [
+      "GenBank:AY074795",
+      "AGI:At5g58430",
+      "AGI:At1g07000"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6726739",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6726739/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "multiple ubiquitinated forms of MBP-EXO70B1 appeared in the presence of Ub, UBE1, UBC8, and GST-AvrPtoB.",
+      "fields": {
+        "key_claim": {
+          "target_text": "EXO70B1 is a substrate of AvrPtoB and is ubiquitinated by AvrPtoB.",
+          "page_number": 7,
+          "box": {
+            "x": 0.5105,
+            "y": 0.8557,
+            "width": 0.4177,
+            "height": 0.0363
+          },
+          "rects": [
+            {
+              "x": 0.7435,
+              "y": 0.8557,
+              "width": 0.1847,
+              "height": 0.0216
+            },
+            {
+              "x": 0.5105,
+              "y": 0.8705,
+              "width": 0.2725,
+              "height": 0.0216
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "GST-AvrPtoB",
+          "normalized": [
+            "AvrPtoB"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.778,
+            "y": 0.841,
+            "width": 0.0981,
+            "height": 0.0216
+          },
+          "rects": [
+            {
+              "x": 0.778,
+              "y": 0.841,
+              "width": 0.0981,
+              "height": 0.0216
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato (Pto) strain DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato (Pto) strain DC3000",
+          "page_number": 2,
+          "box": {
+            "x": 0.0724,
+            "y": 0.3097,
+            "width": 0.4162,
+            "height": 0.0365
+          },
+          "rects": [
+            {
+              "x": 0.3964,
+              "y": 0.3097,
+              "width": 0.0923,
+              "height": 0.0217
+            },
+            {
+              "x": 0.0724,
+              "y": 0.3245,
+              "width": 0.2692,
+              "height": 0.0217
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "coincubation of MBP-EXO70B1 with GST-AvrPtoBF479A failed to produce any detectable high-molecular-mass smear ladders (Figure 3F)",
+          "page_number": 7,
+          "box": {
+            "x": 0.5105,
+            "y": 0.782,
+            "width": 0.4162,
+            "height": 0.0511
+          },
+          "rects": [
+            {
+              "x": 0.7081,
+              "y": 0.782,
+              "width": 0.2186,
+              "height": 0.0216
+            },
+            {
+              "x": 0.5105,
+              "y": 0.7967,
+              "width": 0.4106,
+              "height": 0.0216
+            },
+            {
+              "x": 0.5105,
+              "y": 0.8111,
+              "width": 0.3053,
+              "height": 0.022
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "MBP-EXO70B1",
+          "normalized": [
+            "EXO70B1"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.6385,
+            "y": 0.841,
+            "width": 0.1074,
+            "height": 0.0216
+          },
+          "rects": [
+            {
+              "x": 0.6385,
+              "y": 0.841,
+              "width": 0.1074,
+              "height": 0.0216
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "EXO70B1, not EXO70B2, is a substrate of AvrPtoB.",
+          "page_number": 9,
+          "box": {
+            "x": 0.1621,
+            "y": 0.1771,
+            "width": 0.3266,
+            "height": 0.0216
+          },
+          "rects": [
+            {
+              "x": 0.1621,
+              "y": 0.1771,
+              "width": 0.3266,
+              "height": 0.0216
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6726739-C4",
+    "paper_id": "PMC6726739",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2019.01027",
+    "pmid": "31555308",
+    "pmcid": "PMC6726739",
+    "title": "The Pseudomonas Syringae Effector AvrPtoB Associates With and Ubiquitinates Arabidopsis Exocyst Subunit EXO70B1.",
+    "authors": [
+      "Wang W",
+      "Liu N",
+      "Gao C",
+      "Rui L",
+      "Tang D"
+    ],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2019-08-29",
+    "pub_year": 2019,
+    "effector_names": [
+      "AvrPtoB"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato (Pto) strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana native host seedling infection assay",
+      "Arabidopsis thaliana leaf infiltration RT-qPCR"
+    ],
+    "host_targets_or_substrates": [
+      "EXO70B1"
+    ],
+    "biochemical_activity_or_function": "Virulence promotion by overcoming EXO70B1-mediated antibacterial resistance and suppressing PR1 induction",
+    "experimental_methods": [
+      "bacterial growth assay (cfu/cm2)",
+      "deletion mutant infection (\u0394AvrPtoB)",
+      "RT-qPCR",
+      "nested ANOVA",
+      "one-way ANOVA"
+    ],
+    "key_claim": "In 10-day-old Arabidopsis seedlings (where TN2 mRNA is unchanged in exo70B1-3), loss of AvrPtoB strongly attenuates Pto DC3000 growth in Col-0, whereas both Pto DC3000 and Pto \u0394AvrPtoB grow to higher levels in exo70B1-3 mutants, and AvrPtoB suppresses Pto-induced PR1 expression while enhancing EXO70B1 expression.",
+    "quantitative_or_control_evidence": "At 3 dpi in 10-day-old seedlings (3 independent experiments \u00d7 4 biological samples, nested ANOVA P<0.05), Col-0 supported ~7.7 log10(cfu/cm2) Pto DC3000 vs ~7.0 for \u0394AvrPtoB, whereas exo70B1-3 supported ~8.3 (DC3000) vs ~8.2 (\u0394AvrPtoB) (statistically distinct letters c vs d). At 24 hpi in leaves (10^8 cfu/ml, n=3 biological replicates), PR1/ACTIN2 was lower with DC3000 (~0.036) than \u0394AvrPtoB (~0.146), while EXO70B1/ACTIN2 was higher with DC3000 (~0.053) than \u0394AvrPtoB (~0.034).",
+    "section_locator": "Results, Figure 6A-D, pages 9 and 12",
+    "data_accessions_or_code": [
+      "AGI:At5g58430",
+      "AGI:At2g14610",
+      "AGI:At1g17615"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6726739",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6726739/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "The virulence of the Pto \u0394AvrPtoB strain was strongly reduced in Col-0 (Figure 6B)",
+      "fields": {
+        "key_claim": {
+          "target_text": "AvrPtoB enhances the virulence of Pto DC3000 by overcoming EXO70B1-mediated resistance.",
+          "page_number": 9,
+          "box": {
+            "x": 0.5105,
+            "y": 0.7435,
+            "width": 0.4177,
+            "height": 0.0363
+          },
+          "rects": [
+            {
+              "x": 0.7004,
+              "y": 0.7435,
+              "width": 0.2278,
+              "height": 0.0216
+            },
+            {
+              "x": 0.5105,
+              "y": 0.7581,
+              "width": 0.3804,
+              "height": 0.0217
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrPtoB",
+          "normalized": [
+            "AvrPtoB"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.7004,
+            "y": 0.7435,
+            "width": 0.0609,
+            "height": 0.0216
+          },
+          "rects": [
+            {
+              "x": 0.7004,
+              "y": 0.7435,
+              "width": 0.0609,
+              "height": 0.0216
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato (Pto) strain DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato (Pto) strain DC3000",
+          "page_number": 2,
+          "box": {
+            "x": 0.0724,
+            "y": 0.3097,
+            "width": 0.4162,
+            "height": 0.0365
+          },
+          "rects": [
+            {
+              "x": 0.3964,
+              "y": 0.3097,
+              "width": 0.0923,
+              "height": 0.0217
+            },
+            {
+              "x": 0.0724,
+              "y": 0.3245,
+              "width": 0.2692,
+              "height": 0.0217
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Results represent the mean and standard deviation of three independent experiments each consisting four independent biological samples.",
+          "page_number": 12,
+          "box": {
+            "x": 0.0825,
+            "y": 0.587,
+            "width": 0.8153,
+            "height": 0.0279
+          },
+          "rects": [
+            {
+              "x": 0.682,
+              "y": 0.587,
+              "width": 0.2158,
+              "height": 0.0157
+            },
+            {
+              "x": 0.0825,
+              "y": 0.5992,
+              "width": 0.4957,
+              "height": 0.0157
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "EXO70B1-mediated resistance",
+          "normalized": [
+            "EXO70B1"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.5105,
+            "y": 0.459,
+            "width": 0.3947,
+            "height": 0.0395
+          },
+          "rects": [
+            {
+              "x": 0.7103,
+              "y": 0.459,
+              "width": 0.1949,
+              "height": 0.0235
+            },
+            {
+              "x": 0.5105,
+              "y": 0.475,
+              "width": 0.1135,
+              "height": 0.0235
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the PR1 transcript level was lower in plants inoculated with Pto DC3000 than with Pto \u0394AvrPtoB",
+          "page_number": 9,
+          "box": {
+            "x": 0.5105,
+            "y": 0.8171,
+            "width": 0.4163,
+            "height": 0.0512
+          },
+          "rects": [
+            {
+              "x": 0.8005,
+              "y": 0.8171,
+              "width": 0.1262,
+              "height": 0.0217
+            },
+            {
+              "x": 0.5105,
+              "y": 0.8318,
+              "width": 0.4163,
+              "height": 0.0217
+            },
+            {
+              "x": 0.5105,
+              "y": 0.8463,
+              "width": 0.0986,
+              "height": 0.022
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6726739-C5",
+    "paper_id": "PMC6726739",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2019.01027",
+    "pmid": "31555308",
+    "pmcid": "PMC6726739",
+    "title": "The Pseudomonas Syringae Effector AvrPtoB Associates With and Ubiquitinates Arabidopsis Exocyst Subunit EXO70B1.",
+    "authors": [
+      "Wang W",
+      "Liu N",
+      "Gao C",
+      "Rui L",
+      "Tang D"
+    ],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2019-08-29",
+    "pub_year": 2019,
+    "effector_names": [
+      "AvrPtoB"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato (Pto) strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "stable transgenic Arabidopsis thaliana genetic cross (35S:AvrPtoB-Myc \u00d7 tn2-10)",
+      "RT-qPCR"
+    ],
+    "host_targets_or_substrates": [
+      "EXO70B1",
+      "TN2"
+    ],
+    "biochemical_activity_or_function": "Triggering of autoimmunity and defense gene activation upon stable overexpression, partially dependent on the truncated NLR protein TN2",
+    "experimental_methods": [
+      "stable transgenic expression",
+      "genetic crossing (tn2-10 T-DNA mutant)",
+      "immunoblotting",
+      "RT-qPCR",
+      "one-way ANOVA"
+    ],
+    "key_claim": "Stable overexpression of AvrPtoB-Myc in Arabidopsis causes stunted autoimmune growth defects and elevated expression of TN2, PR1, PR2, PAD4, NPR1, and EDS5, which are partially suppressed by the tn2-10 loss-of-function mutation without altering AvrPtoB-Myc protein accumulation.",
+    "quantitative_or_control_evidence": "In two independent transgenic lines (#2 and #7, 5-week-old plants, n=3 biological replicates \u00d7 3 technical replicates, one-way ANOVA P<0.05, repeated three times), AvrPtoB-Myc protein levels were comparable in Col-0 and tn2-10 backgrounds while tn2-10 partially rescued stunting and lowered PR1, PR2, PAD4, NPR1, and EDS5 transcripts (e.g., line #7 PR1/ACTIN2 fell from ~0.51 in Col-0 to ~0.11 in tn2-10; PAD4/ACTIN2 from ~0.0067 to ~0.0020).",
+    "section_locator": "Results, Figures 4A-E and 5A-H, pages 9-11",
+    "data_accessions_or_code": [
+      "AGI:At1g17615",
+      "AGI:At2g14610",
+      "AGI:At3g57260",
+      "AGI:At3g52430",
+      "AGI:At1g64280",
+      "AGI:At4g39030"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC6726739",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6726739/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "the stunted phenotypes were partially rescued by the tn2-10 mutation (Figure 5A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the up-regulation of PR1, PR2, PAD4, NPR1, and EDS5 expression levels was partially suppressed by the tn2-10 mutation (Figures 5D\u2013H).",
+          "page_number": 9,
+          "box": {
+            "x": 0.5105,
+            "y": 0.3687,
+            "width": 0.4162,
+            "height": 0.0512
+          },
+          "rects": [
+            {
+              "x": 0.7258,
+              "y": 0.3687,
+              "width": 0.2009,
+              "height": 0.0217
+            },
+            {
+              "x": 0.5105,
+              "y": 0.3835,
+              "width": 0.4162,
+              "height": 0.0217
+            },
+            {
+              "x": 0.5105,
+              "y": 0.398,
+              "width": 0.2548,
+              "height": 0.022
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrPtoB-Myc",
+          "normalized": [
+            "AvrPtoB"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.5105,
+            "y": 0.1622,
+            "width": 0.1209,
+            "height": 0.0217
+          },
+          "rects": [
+            {
+              "x": 0.5105,
+              "y": 0.1622,
+              "width": 0.1209,
+              "height": 0.0217
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato (Pto) strain DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato (Pto) strain DC3000",
+          "page_number": 2,
+          "box": {
+            "x": 0.0724,
+            "y": 0.3097,
+            "width": 0.4162,
+            "height": 0.0365
+          },
+          "rects": [
+            {
+              "x": 0.3964,
+              "y": 0.3097,
+              "width": 0.0923,
+              "height": 0.0217
+            },
+            {
+              "x": 0.0724,
+              "y": 0.3245,
+              "width": 0.2692,
+              "height": 0.0217
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The levels of AvrPtoB-Myc were similar in the 35S:AvrPtoB-Myc #2 and #7 plants in the Col-0 and tn2-10 background (Figure 5B)",
+          "page_number": 9,
+          "box": {
+            "x": 0.5105,
+            "y": 0.2802,
+            "width": 0.4163,
+            "height": 0.0365
+          },
+          "rects": [
+            {
+              "x": 0.5105,
+              "y": 0.2802,
+              "width": 0.4163,
+              "height": 0.0217
+            },
+            {
+              "x": 0.5105,
+              "y": 0.2947,
+              "width": 0.4162,
+              "height": 0.022
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "a decrease of EXO70B1",
+          "normalized": [
+            "EXO70B1",
+            "TN2"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.5105,
+            "y": 0.4132,
+            "width": 0.4163,
+            "height": 0.0363
+          },
+          "rects": [
+            {
+              "x": 0.913,
+              "y": 0.4132,
+              "width": 0.0137,
+              "height": 0.0216
+            },
+            {
+              "x": 0.5105,
+              "y": 0.4279,
+              "width": 0.14,
+              "height": 0.0216
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "overexpression of AvrPtoB in Arabidopsis causes a decrease of EXO70B1 and activates TN2-triggered immunity.",
+          "page_number": 9,
+          "box": {
+            "x": 0.5105,
+            "y": 0.413,
+            "width": 0.4163,
+            "height": 0.0365
+          },
+          "rects": [
+            {
+              "x": 0.6022,
+              "y": 0.413,
+              "width": 0.3246,
+              "height": 0.0217
+            },
+            {
+              "x": 0.5105,
+              "y": 0.4279,
+              "width": 0.3829,
+              "height": 0.0216
+            }
+          ]
+        }
+      }
+    }
+  }
+]

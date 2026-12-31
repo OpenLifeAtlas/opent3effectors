@@ -1,0 +1,64 @@
+{
+  "generated_at_utc": "2026-12-30T23:58:05.510533+00:00",
+  "source_dataset": "t3e_refseq_pangenome/results/t3e_pangenome.sqlite (read-only)",
+  "genomes": {
+    "total_assemblies_harvested": 49933,
+    "assemblies_with_t3e_hits": 47318,
+    "by_clade": {
+      "Gammaproteobacteria": 38621,
+      "Alphaproteobacteria": 5589,
+      "Betaproteobacteria": 5347,
+      "Chlamydiota": 376
+    },
+    "by_tier": {
+      "1": 29387,
+      "2": 20546
+    }
+  },
+  "effectors": {
+    "total_unique_protein_ids": 82959,
+    "t3ss_backed_protein_ids": 55435,
+    "t3ss_negative_paralogs_or_orphans": 27524,
+    "distinct_aa_sequences": 82842,
+    "novel_vs_ref_wp": 73254,
+    "novel_vs_ref_seq": 73158,
+    "novel_t3ss_backed_wp": 47641,
+    "draft_only_effectors": 21890,
+    "mmseqs_90_clusters": 21198,
+    "t3ss_backed_by_host_category": {
+      "plant": 20234,
+      "animal": 16244,
+      "other": 9763,
+      "symbiont": 6198,
+      "unclassified": 2996
+    },
+    "t3ss_backed_by_evidence_level": {
+      "homology": 43377,
+      "predicted": 12058
+    },
+    "families_count": 193,
+    "t3ss_backed_genera_count": 208
+  },
+  "external_links": {
+    "total_rows": 51915,
+    "uniprot_mapped_rows": 6723,
+    "unique_uniprot_ids_t3ss_backed": 5851,
+    "swissprot_reviewed_rows": 276,
+    "afdb_available_rows": 3605
+  },
+  "structural_annotations": {
+    "afdb_models_sliced": 3034,
+    "domains_plddt_ge70_len_ge40": 5204,
+    "foldseek_tm05_clusters": 789,
+    "novel_folds_vs_pdb_tm_lt_05": 347
+  },
+  "exported_files": {
+    "summary": "allt3effectors/data/allt3effectors_summary.json",
+    "families": "allt3effectors/data/allt3effectors_families.json",
+    "genera": "allt3effectors/data/allt3effectors_genera.json",
+    "structural_clusters": "allt3effectors/data/allt3effectors_structural_clusters.json",
+    "t3ss_backed_catalog_gz": "allt3effectors/data/allt3effectors_t3ss_backed.tsv.gz",
+    "uniprot_crosslink_map": "allt3effectors/data/allt3effectors_uniprot_map.json"
+  },
+  "exported_t3ss_backed_rows": 55435
+}

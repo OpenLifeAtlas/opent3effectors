@@ -1,0 +1,976 @@
+[
+  {
+    "claim_id": "PMC9239218-C1",
+    "paper_id": "PMC9239218",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.01270-22",
+    "pmid": "35638611",
+    "pmcid": "PMC9239218",
+    "title": "The Shigella Spp. Type III Effector Protein OspB Is a Cysteine Protease.",
+    "authors": [
+      "Wood TE",
+      "Westervelt KA",
+      "Yoon JM",
+      "Eshleman HD",
+      "Levy R",
+      "Burnes H",
+      "Slade DJ",
+      "Lesser CF",
+      "Goldberg MB"
+    ],
+    "journal": "mBio",
+    "pub_date": "2022-05-31",
+    "pub_year": 2022,
+    "effector_names": [
+      "OspB"
+    ],
+    "bacterial_species": "Shigella flexneri",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_silico structural modeling",
+      "Saccharomyces cerevisiae heterologous expression"
+    ],
+    "host_targets_or_substrates": [
+      "TORC1"
+    ],
+    "biochemical_activity_or_function": "Cysteine protease requiring conserved catalytic dyad residues C184 and H144 to sensitize yeast to TORC1 inhibition",
+    "experimental_methods": [
+      "Phyre2 homology modeling",
+      "multiple sequence alignment",
+      "site-directed mutagenesis",
+      "yeast serial dilution growth assay"
+    ],
+    "key_claim": "Expression of wild-type Shigella flexneri OspB inhibits yeast growth in the presence of TORC1 inhibitors caffeine or rapamycin, and mutation of either predicted catalytic dyad residue C184 or H144 completely abrogates this growth defect.",
+    "quantitative_or_control_evidence": "OspB models onto RtxA (96% confidence) and TcdA (62% confidence) cysteine protease domains; C184S and H144A completely abrogate toxicity on 6 mM caffeine or 5 nM rapamycin (n = 3), whereas D108A/D109A/D110A and D108A/D110A mutants retain activity.",
+    "section_locator": "Results, Figure 1A-C, pages 2-4",
+    "data_accessions_or_code": [
+      "PDB:3EEB"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC9239218",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9239218/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "OspB inhibition of yeast growth depends on the predicted catalytic dyad of C184 and H144",
+      "fields": {
+        "key_claim": {
+          "target_text": "the presence of rapamycin sensitized yeast to growth inhibition by OspB in a manner that depended on residues C184 and H144",
+          "page_number": 4,
+          "box": {
+            "x": 0.0684,
+            "y": 0.1813,
+            "width": 0.5692,
+            "height": 0.0311
+          },
+          "rects": [
+            {
+              "x": 0.1269,
+              "y": 0.1813,
+              "width": 0.5107,
+              "height": 0.0159
+            },
+            {
+              "x": 0.0684,
+              "y": 0.1968,
+              "width": 0.3447,
+              "height": 0.0157
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "OspB",
+          "normalized": [
+            "OspB"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.3651,
+            "y": 0.6197,
+            "width": 0.0406,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.3651,
+              "y": 0.6197,
+              "width": 0.0406,
+              "height": 0.0157
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. flexneri",
+          "normalized": "Shigella flexneri",
+          "page_number": 3,
+          "box": {
+            "x": 0.5694,
+            "y": 0.6351,
+            "width": 0.0684,
+            "height": 0.0158
+          },
+          "rects": [
+            {
+              "x": 0.5694,
+              "y": 0.6351,
+              "width": 0.0684,
+              "height": 0.0158
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Serial dilutions spotted on media without additive or supplemented with a TORC1 inhibitor, caffeine or rapamycin (n = 3).",
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.5335,
+            "width": 0.7433,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.2516,
+              "y": 0.5335,
+              "width": 0.5602,
+              "height": 0.0139
+            },
+            {
+              "x": 0.0684,
+              "y": 0.5449,
+              "width": 0.1224,
+              "height": 0.0139
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TORC1 inhibitor, caffeine or rapamycin",
+          "normalized": [
+            "TORC1"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.5335,
+            "width": 0.7433,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.6692,
+              "y": 0.5335,
+              "width": 0.1425,
+              "height": 0.0139
+            },
+            {
+              "x": 0.0684,
+              "y": 0.5449,
+              "width": 0.0787,
+              "height": 0.0139
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "predicted catalytic dyad of C184 and H144",
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.7286,
+            "width": 0.5693,
+            "height": 0.0314
+          },
+          "rects": [
+            {
+              "x": 0.3899,
+              "y": 0.7286,
+              "width": 0.2478,
+              "height": 0.0158
+            },
+            {
+              "x": 0.0684,
+              "y": 0.7444,
+              "width": 0.0437,
+              "height": 0.0157
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9239218-C2",
+    "paper_id": "PMC9239218",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.01270-22",
+    "pmid": "35638611",
+    "pmcid": "PMC9239218",
+    "title": "The Shigella Spp. Type III Effector Protein OspB Is a Cysteine Protease.",
+    "authors": [
+      "Wood TE",
+      "Westervelt KA",
+      "Yoon JM",
+      "Eshleman HD",
+      "Levy R",
+      "Burnes H",
+      "Slade DJ",
+      "Lesser CF",
+      "Goldberg MB"
+    ],
+    "journal": "mBio",
+    "pub_date": "2022-05-31",
+    "pub_year": 2022,
+    "effector_names": [
+      "OspB"
+    ],
+    "bacterial_species": "Shigella flexneri",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae deletion library screen",
+      "Saccharomyces cerevisiae heterologous expression"
+    ],
+    "host_targets_or_substrates": [
+      "Ipk1p",
+      "inositol hexakisphosphate (IP6)"
+    ],
+    "biochemical_activity_or_function": "Requires host inositol hexakisphosphate (IP6) as a cofactor for protease activity and TORC1-inhibitor sensitization",
+    "experimental_methods": [
+      "yeast deletion library screen",
+      "gene deletion and complementation",
+      "yeast serial dilution growth assay"
+    ],
+    "key_claim": "Host IPK1-dependent inositol hexakisphosphate (IP6) is required for OspB-mediated growth sensitivity to TORC1 inhibitors in yeast, whereas inositol pyrophosphate kinases Kcs1p and Vip1p are dispensable.",
+    "quantitative_or_control_evidence": "Deletion screen identified 81 genes whose loss diminished the OspB growth defect on caffeine, including IPK1; ipk1 deletion abolished sensitivity and complementation with IPK1 restored it, while the kcs1 vip1 double mutant retained OspB-dependent sensitivity.",
+    "section_locator": "Results, Figure 2A-C, page 4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC9239218",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9239218/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "IPK1 is required for OspB-mediated growth sensitivity to TORC1 inhibitors",
+      "fields": {
+        "key_claim": {
+          "target_text": "IP6 is sufficient to stimulate the activity of OspB (Fig. 2C).",
+          "page_number": 4,
+          "box": {
+            "x": 0.0684,
+            "y": 0.6254,
+            "width": 0.5692,
+            "height": 0.0311
+          },
+          "rects": [
+            {
+              "x": 0.4513,
+              "y": 0.6254,
+              "width": 0.1863,
+              "height": 0.0169
+            },
+            {
+              "x": 0.0684,
+              "y": 0.6406,
+              "width": 0.2111,
+              "height": 0.0159
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "OspB",
+          "normalized": [
+            "OspB"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.172,
+            "y": 0.6407,
+            "width": 0.0406,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.172,
+              "y": 0.6407,
+              "width": 0.0406,
+              "height": 0.0157
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. flexneri",
+          "normalized": "Shigella flexneri",
+          "page_number": 2,
+          "box": {
+            "x": 0.0684,
+            "y": 0.2923,
+            "width": 0.0675,
+            "height": 0.0158
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.2923,
+              "width": 0.0675,
+              "height": 0.0158
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The OspB-mediated growth defect was diminished in the absence of 81 genes",
+          "page_number": 4,
+          "box": {
+            "x": 0.0684,
+            "y": 0.3338,
+            "width": 0.5692,
+            "height": 0.0311
+          },
+          "rects": [
+            {
+              "x": 0.1658,
+              "y": 0.3338,
+              "width": 0.4718,
+              "height": 0.0158
+            },
+            {
+              "x": 0.0684,
+              "y": 0.3493,
+              "width": 0.0471,
+              "height": 0.0157
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "inositol hexakisphosphate (IP6)",
+          "normalized": [
+            "Ipk1p",
+            "inositol hexakisphosphate (IP6)"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.139,
+            "y": 0.4413,
+            "width": 0.2121,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.139,
+              "y": 0.4413,
+              "width": 0.2121,
+              "height": 0.0157
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "IP6 is sufficient to stimulate the activity of OspB",
+          "page_number": 4,
+          "box": {
+            "x": 0.0684,
+            "y": 0.6254,
+            "width": 0.5692,
+            "height": 0.0311
+          },
+          "rects": [
+            {
+              "x": 0.4513,
+              "y": 0.6254,
+              "width": 0.1863,
+              "height": 0.0169
+            },
+            {
+              "x": 0.0684,
+              "y": 0.6406,
+              "width": 0.1442,
+              "height": 0.0159
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9239218-C3",
+    "paper_id": "PMC9239218",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.01270-22",
+    "pmid": "35638611",
+    "pmcid": "PMC9239218",
+    "title": "The Shigella Spp. Type III Effector Protein OspB Is a Cysteine Protease.",
+    "authors": [
+      "Wood TE",
+      "Westervelt KA",
+      "Yoon JM",
+      "Eshleman HD",
+      "Levy R",
+      "Burnes H",
+      "Slade DJ",
+      "Lesser CF",
+      "Goldberg MB"
+    ],
+    "journal": "mBio",
+    "pub_date": "2022-05-31",
+    "pub_year": 2022,
+    "effector_names": [
+      "OspB"
+    ],
+    "bacterial_species": "Shigella flexneri",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae deletion library screen",
+      "Saccharomyces cerevisiae overexpression library screen",
+      "Saccharomyces cerevisiae heterologous expression"
+    ],
+    "host_targets_or_substrates": [
+      "Nta1p",
+      "Ate1p",
+      "Ubr1p",
+      "Rad6p"
+    ],
+    "biochemical_activity_or_function": "Depends on host arginine N-degron pathway enzymatic activity to inhibit yeast growth during TORC1 inhibition",
+    "experimental_methods": [
+      "yeast deletion library screen",
+      "yeast overexpression suppressor screen",
+      "complementation with catalytically inactive mutants",
+      "yeast serial dilution growth assay"
+    ],
+    "key_claim": "The yeast arginine N-degron pathway components Nta1p (requiring its C187 amidase residue), Ate1p, Ubr1p, and Rad6p (requiring its C88 E2 residue) are required for OspB-mediated sensitization to TORC1 inhibition.",
+    "quantitative_or_control_evidence": "Deletion of nta1, ate1, ubr1, or rad6 each rescued growth inhibition (n = 3); complementation with wild-type NTA1 restored sensitivity whereas catalytically inactive nta1 (C187S) did not (n = 3), and Rad6p (C88S) failed to complement rad6.",
+    "section_locator": "Results, Figure 3B-C, pages 4-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC9239218",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9239218/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Deletion of nta1, ate1, ubr1, or rad6 each rescued the growth inhibition phenotype",
+      "fields": {
+        "key_claim": {
+          "target_text": "the activity of the arginine N-degron pathway is critical for OspB to sensitize yeast to TORC1 inhibition.",
+          "page_number": 7,
+          "box": {
+            "x": 0.0684,
+            "y": 0.1988,
+            "width": 0.5692,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.187,
+              "y": 0.1988,
+              "width": 0.4506,
+              "height": 0.0159
+            },
+            {
+              "x": 0.0684,
+              "y": 0.2145,
+              "width": 0.2331,
+              "height": 0.0158
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "OspB",
+          "normalized": [
+            "OspB"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.1946,
+            "y": 0.3339,
+            "width": 0.1034,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.1946,
+              "y": 0.3339,
+              "width": 0.1034,
+              "height": 0.0157
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. flexneri",
+          "normalized": "Shigella flexneri",
+          "page_number": 2,
+          "box": {
+            "x": 0.0684,
+            "y": 0.2923,
+            "width": 0.0675,
+            "height": 0.0158
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.2923,
+              "width": 0.0675,
+              "height": 0.0158
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Deletion of nta1, ate1, ubr1, or rad6 each rescued the growth inhibition phenotype",
+          "page_number": 4,
+          "box": {
+            "x": 0.0889,
+            "y": 0.9005,
+            "width": 0.5217,
+            "height": 0.0158
+          },
+          "rects": [
+            {
+              "x": 0.0889,
+              "y": 0.9005,
+              "width": 0.5217,
+              "height": 0.0158
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "nta1, ate1, ubr1, or rad6",
+          "normalized": [
+            "Nta1p",
+            "Ate1p",
+            "Ubr1p",
+            "Rad6p"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.1619,
+            "y": 0.9006,
+            "width": 0.1534,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.1619,
+              "y": 0.9006,
+              "width": 0.1534,
+              "height": 0.0157
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "arginine N-degron pathway is required for growth inhibition by OspB",
+          "page_number": 4,
+          "box": {
+            "x": 0.1184,
+            "y": 0.7163,
+            "width": 0.4911,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.1184,
+              "y": 0.7163,
+              "width": 0.4911,
+              "height": 0.0159
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9239218-C4",
+    "paper_id": "PMC9239218",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.01270-22",
+    "pmid": "35638611",
+    "pmcid": "PMC9239218",
+    "title": "The Shigella Spp. Type III Effector Protein OspB Is a Cysteine Protease.",
+    "authors": [
+      "Wood TE",
+      "Westervelt KA",
+      "Yoon JM",
+      "Eshleman HD",
+      "Levy R",
+      "Burnes H",
+      "Slade DJ",
+      "Lesser CF",
+      "Goldberg MB"
+    ],
+    "journal": "mBio",
+    "pub_date": "2022-05-31",
+    "pub_year": 2022,
+    "effector_names": [
+      "OspB"
+    ],
+    "bacterial_species": "Shigella flexneri",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae heterologous expression",
+      "HEK293T cell transfection"
+    ],
+    "host_targets_or_substrates": [
+      "Tco89p"
+    ],
+    "biochemical_activity_or_function": "Proteolytic cleavage of the TORC1 subunit Tco89p dependent on OspB residue C184 and IPK1/IP6",
+    "experimental_methods": [
+      "SDS-PAGE and Western blot immunoblotting",
+      "site-directed mutagenesis",
+      "co-expression in HEK293T cells",
+      "yeast multicopy overexpression rescue"
+    ],
+    "key_claim": "OspB cleaves the TORC1 subunit Tco89p in yeast in a manner dependent on catalytic residue C184 and IPK1 (IP6), and also cleaves co-expressed Tco89p in HEK293T mammalian cells.",
+    "quantitative_or_control_evidence": "Full-length Tco89p-HA6 decreased with a faster-migrating C-terminal band detected in wild-type OspB but absent in OspB(C184S) (n = 4) and ipk1 deletion yeast (n = 3); co-expression of OspB with FLAG3-Tco89p in HEK293T cells produced an N-terminal cleavage fragment absent with OspB(C184S) (n = 3).",
+    "section_locator": "Results, Figure 4D-G, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC9239218",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9239218/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Upon transfection of mammalian cells with both OspB and Tco89p, OspB cleavage of Tco89p occurred (Fig. 4G)",
+      "fields": {
+        "key_claim": {
+          "target_text": "OspB cleavage of Tco89p occurred (Fig. 4G), which indicates that OspB functions as a protease in mammalian cells",
+          "page_number": 7,
+          "box": {
+            "x": 0.1045,
+            "y": 0.8999,
+            "width": 0.4948,
+            "height": 0.0314
+          },
+          "rects": [
+            {
+              "x": 0.1242,
+              "y": 0.8999,
+              "width": 0.4751,
+              "height": 0.0158
+            },
+            {
+              "x": 0.1045,
+              "y": 0.9156,
+              "width": 0.2223,
+              "height": 0.0157
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "OspB",
+          "normalized": [
+            "OspB"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.1242,
+            "y": 0.9,
+            "width": 0.0406,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.1242,
+              "y": 0.9,
+              "width": 0.0406,
+              "height": 0.0157
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. flexneri",
+          "normalized": "Shigella flexneri",
+          "page_number": 2,
+          "box": {
+            "x": 0.0684,
+            "y": 0.2923,
+            "width": 0.0675,
+            "height": 0.0158
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.2923,
+              "width": 0.0675,
+              "height": 0.0158
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "not observed in the presence of the catalytically inactive OspB C184S mutant",
+          "page_number": 7,
+          "box": {
+            "x": 0.1596,
+            "y": 0.7126,
+            "width": 0.4477,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.1596,
+              "y": 0.7126,
+              "width": 0.4477,
+              "height": 0.0159
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TORC1 component Tco89p",
+          "normalized": [
+            "Tco89p"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.2096,
+            "y": 0.3536,
+            "width": 0.1941,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.2096,
+              "y": 0.3536,
+              "width": 0.1941,
+              "height": 0.0157
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "functions as a protease in mammalian cells",
+          "page_number": 7,
+          "box": {
+            "x": 0.1045,
+            "y": 0.9156,
+            "width": 0.2223,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.1045,
+              "y": 0.9156,
+              "width": 0.2223,
+              "height": 0.0157
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9239218-C5",
+    "paper_id": "PMC9239218",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.01270-22",
+    "pmid": "35638611",
+    "pmcid": "PMC9239218",
+    "title": "The Shigella Spp. Type III Effector Protein OspB Is a Cysteine Protease.",
+    "authors": [
+      "Wood TE",
+      "Westervelt KA",
+      "Yoon JM",
+      "Eshleman HD",
+      "Levy R",
+      "Burnes H",
+      "Slade DJ",
+      "Lesser CF",
+      "Goldberg MB"
+    ],
+    "journal": "mBio",
+    "pub_date": "2022-05-31",
+    "pub_year": 2022,
+    "effector_names": [
+      "OspB"
+    ],
+    "bacterial_species": "Shigella flexneri",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae heterologous expression"
+    ],
+    "host_targets_or_substrates": [
+      "Tco89p",
+      "proteasome",
+      "Nta1p"
+    ],
+    "biochemical_activity_or_function": "Generates a C-terminal Tco89p cleavage fragment acting as an N-degron targeted for proteasomal degradation via Nta1p",
+    "experimental_methods": [
+      "proteasome inhibition (MG-132)",
+      "gene deletion and complementation",
+      "SDS-PAGE and Western blot immunoblotting"
+    ],
+    "key_claim": "The C-terminal Tco89p cleavage product generated by OspB is stabilized by proteasome inhibition with MG-132 and by loss of functional NTA1, demonstrating degradation via the arginine N-degron pathway.",
+    "quantitative_or_control_evidence": "MG-132 (75 uM) increased abundance of the Tco89p C-terminal fragment (n = 3); deletion of NTA1 increased fragment abundance and wild-type NTA1 restored lower levels whereas inactive nta1 (C187S) did not (n = 3).",
+    "section_locator": "Results, Figure 5A-B, page 9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC9239218",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9239218/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "Deletion of NTA1 resulted in an increase in the abundance of the Tco89p C-terminal fragment",
+      "fields": {
+        "key_claim": {
+          "target_text": "the C-terminal fragment of Tco89p is the N-degron that mediates growth inhibition caused by the protease activity of OspB.",
+          "page_number": 9,
+          "box": {
+            "x": 0.0684,
+            "y": 0.651,
+            "width": 0.5692,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.2729,
+              "y": 0.651,
+              "width": 0.3647,
+              "height": 0.0158
+            },
+            {
+              "x": 0.0684,
+              "y": 0.6667,
+              "width": 0.4274,
+              "height": 0.0159
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "OspB",
+          "normalized": [
+            "OspB"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.0684,
+            "y": 0.532,
+            "width": 0.035,
+            "height": 0.0139
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.532,
+              "width": 0.035,
+              "height": 0.0139
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Shigella T3SS effector OspB",
+          "normalized": "Shigella flexneri",
+          "page_number": 9,
+          "box": {
+            "x": 0.3025,
+            "y": 0.6821,
+            "width": 0.1869,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.3025,
+              "y": 0.6821,
+              "width": 0.1869,
+              "height": 0.0157
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Increase in abundance of Tco89p C-terminal cleavage product upon OspB cleavage in the absence of a functional NTA1 allele.",
+          "page_number": 9,
+          "box": {
+            "x": 0.0684,
+            "y": 0.5205,
+            "width": 0.5686,
+            "height": 0.0255
+          },
+          "rects": [
+            {
+              "x": 0.2408,
+              "y": 0.5205,
+              "width": 0.3962,
+              "height": 0.014
+            },
+            {
+              "x": 0.0684,
+              "y": 0.5319,
+              "width": 0.3319,
+              "height": 0.014
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Tco89p C-terminal fragment",
+          "normalized": [
+            "Tco89p",
+            "proteasome",
+            "Nta1p"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.3425,
+            "y": 0.4859,
+            "width": 0.1641,
+            "height": 0.1185
+          },
+          "rects": [
+            {
+              "x": 0.3425,
+              "y": 0.4859,
+              "width": 0.0566,
+              "height": 0.014
+            },
+            {
+              "x": 0.3845,
+              "y": 0.5887,
+              "width": 0.122,
+              "height": 0.0157
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "targeted for degradation by the arginine N-degron pathway",
+          "page_number": 9,
+          "box": {
+            "x": 0.1756,
+            "y": 0.7132,
+            "width": 0.4009,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.1756,
+              "y": 0.7132,
+              "width": 0.4009,
+              "height": 0.0159
+            }
+          ]
+        }
+      }
+    }
+  }
+]

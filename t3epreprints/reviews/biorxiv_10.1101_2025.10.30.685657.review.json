@@ -1,0 +1,41 @@
+{
+  "preprint_id": "biorxiv_10.1101_2025.10.30.685657",
+  "doi": "10.1101/2025.10.30.685657",
+  "title": "Cooperative Binding of Cytosolic Type III Secretion System Proteins to the Injectisome Revealed by Live-Cell Single-Molecule Localization Microscopy",
+  "server": "biorxiv",
+  "v1_date": "2025-10-30",
+  "bacterial_species": "Yersinia enterocolitica strain IML421asd (ΔHOPEMTasd, MRS40 derivative)",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens"
+  ],
+  "assay_systems": [
+    "live Yersinia enterocolitica long-exposure single-molecule localization microscopy (JFX-554 HaloTag on M9 agarose pads)",
+    "live Yersinia enterocolitica 3D double-helix PSF single-molecule tracking (Halo-SctQ)",
+    "TCA-precipitated bacterial culture supernatant secretion assay"
+  ],
+  "effector_names": [
+    "YopE"
+  ],
+  "experimental_outputs_summary": "This preprint uses live-cell long-exposure single-molecule localization microscopy in Yersinia enterocolitica IML421asd (ΔHOPEMTasd) to measure injectisome bound times of Halo-tagged cytosolic T3SS components SctQ, SctL, and SctN across chemically toggled secretion-OFF (+CaCl2) and secretion-ON (EGTA) states, both in an effector-free background and during constitutive expression of the effector YopE. In the effector-free secretion-OFF state, SctQ, SctL, and SctN exhibit distinct mono-exponential bound times (2.5 s, 3.4 s, and 3.0 s), whereas secretion activation generates bi-exponential long-lived subpopulations (8-12% of events) that co-occur with short-lived events within mixed clusters at the same injectisomes. Expression of YopE prolongs and synchronizes secretion-OFF bound times of all three components to approximately 4 s (4.1 s, 3.9 s, and 3.9 s) and yields distinct secretion-ON bi-exponential shifts led by SctQ (τ_short = 4.5 s, τ_long = 23 s, 6%). Complementary 3D DHPSF single-molecule tracking of Halo-SctQ indicates that secretion state alters cytosolic diffusion profiles independently of YopE while leaving the injectisome-bound fraction broadly consistent across conditions.",
+  "strengths": [
+    "Quantifies large single-molecule dwell-time datasets (n = 1,003 to 5,857 events per condition) with 2-state HMM Viterbi segmentation, AIC-based mono- versus bi-exponential model selection, 99% confidence intervals, and Benjamini-Hochberg-corrected hypergeometric cluster tests (Fig. 2-4).",
+    "Directly tests a full 2×2 experimental matrix comparing effector-free IML421asd against YopE-expressing strains (secretion confirmed in Fig. S1b) under reversible calcium-controlled secretion-OFF and -ON states using allelic-exchange Halo-SctQ and Halo-SctL alongside plasmid-expressed Halo-SctN.",
+    "Pairs long-exposure dwell-time quantification with orthogonal 3D DHPSF single-molecule tracking of Halo-SctQ (both cumulative displacement mobility and spatial cluster association; Fig. 5) to separate cytosolic diffusion remodeling from injectisome-localized binding kinetics."
+  ],
+  "scope_and_context": "Relative to the T3Epedia baseline, which currently contains zero Yersinia effectors and focuses primarily on post-translocation host targets and enzymatic activities (with one HrcN translocation-control study, PMC12774368), this preprint contributes live-cell biophysical measurements of how the secreted effector YopE modulates cytosolic sorting-platform and ATPase kinetics (SctQ, SctL, SctN) at the Yersinia enterocolitica injectisome under defined calcium-switch states.",
+  "quality_tier": "Focused / Mechanistic",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "No public data repository accession IDs or code repository URLs are stated in this preprint version; plasmids and strains are tabulated in Methods (page 23) and analysis software citations include ThunderSTORM, easy-DHPSF, and Omnipose."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "broad_cross_system",
+    "rationale": "Delivers high-count single-molecule dwell-time distributions (with AIC selection, 99% CIs, and FDR-corrected clustering) and orthogonal 3D tracking across a secretion-state × YopE matrix in live Y. enterocolitica, introducing YopE and effector-coupled injectisome kinetics not yet represented in T3Epedia."
+  }
+}

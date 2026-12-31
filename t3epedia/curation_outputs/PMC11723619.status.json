@@ -1,0 +1,12 @@
+{
+  "paper_id": "PMC11723619",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_fields": 0,
+  "interaction_mode": "pathogen_plant",
+  "bacterial_species": "Ralstonia solanacearum strain K60",
+  "effectors": ["RipU", "RipUK60"],
+  "notes": "Curated 5 atomic primary_experimental claims from Results and Figures 1-7 (CC0, gold OA, pmc_s3). RipUK60 is T3SS-secreted (assayed in R. pseudosolanacearum GMI1000 vs delta-hrcC) and colocalizes with microtubules (TUB5-mCherry Pcc=0.57 full stack, 0.55 top-2 slices) with weaker/ambiguous actin colocalization vs RipAYGMI; associates with actin and tubulin in N. benthamiana co-IP, reciprocal Y2H (SlActin Solyc10g086460), and Co-IP/LC-MS/MS; required for full root colonization and wilt severity (AUDPC)/incidence across tomato varieties H7996, L390, and Moneymaker; LatB (10 uM) and oryzalin (100 uM) rescue delta-ripUK60 colonization to near-WT levels; transient expression increases actin density and reduces microtubule number at 48 hpi. Noted minor paper typos: p12 mentions oryzalin for Fig 5A (LatB); p10 writes GMI100 for GMI1000."
+}

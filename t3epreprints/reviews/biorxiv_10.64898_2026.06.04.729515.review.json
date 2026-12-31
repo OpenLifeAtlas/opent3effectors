@@ -1,0 +1,52 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.06.04.729515",
+  "doi": "10.64898/2026.06.04.729515",
+  "title": "Flagellar system translocates T3SS effectors critical for Salmonella infection",
+  "server": "biorxiv",
+  "v1_date": "2026-06-05",
+  "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens",
+    "Mus musculus"
+  ],
+  "assay_systems": [
+    "HeLa-LgBiT and RAW264.7-LgBiT split-NanoLuc live-cell translocation assays",
+    "GFP/CSA-1 differential flow-cytometry invasion assay in HeLa cells",
+    "anti-HiBiT Western blotting and intracellular RT-qPCR time course",
+    "extracellular split-NanoLuc secretion assays in DMEM and MgMES pH 5.0",
+    "confocal laser-scanning microscopy of LAMP-1+ SCVs in HeLa cells"
+  ],
+  "effector_names": [
+    "SopA",
+    "PipB2",
+    "SteA",
+    "SteE",
+    "SseJ",
+    "SteC",
+    "SteD"
+  ],
+  "experimental_outputs_summary": "This preprint demonstrates that the flagellar T3SS of Salmonella enterica serovar Typhimurium ATCC 14028 translocates canonical injectisome effectors (including PipB2, SteC, and SopA) into epithelial cells and supports invasion prior to SPI-2 induction. Flow cytometry, CFU replication assays, and immunoblotting show that deleting the flagellar export gate flhA impairs HeLa cell invasion (rescued by pflhA) without altering adhesion, intracellular replication rate, or effector abundance. Real-time split-NanoLuc tracking of seven HiBiT-tagged effectors across HeLa-LgBiT and RAW264.7-LgBiT cells, combinatorial SctV export-gate deletions (ΔflhA, ΔinvA, ΔssaV), and seven independent-operon flagellar deletions reveal that an intact motor-powered FliC-composed filament (not FljB) is required for epithelial PipB2 and SteC translocation. Extracellular secretion assays in DMEM and SCV-mimicking MgMES pH 5.0 plus confocal microscopy detecting FliC-labeled flagella inside LAMP-1+ SCVs at 0.5 and 2 h p.i. support sustained early vacuolar effector delivery.",
+  "strengths": [
+    "Differential GFP/anti-Salmonella CSA-1 flow cytometry cleanly distinguishes extracellular adhesion from epithelial invasion alongside intracellular replication CFUs, pflhA complementation, and effector protein abundance immunoblots (Figure 1).",
+    "Real-time split-NanoLuc kinetic profiling of seven HiBiT-tagged effectors in both HeLa-LgBiT and RAW264.7-LgBiT cells, corroborated by host cytosolic anti-HiBiT immunoblotting with DnaK lysis controls and intracellular RT-qPCR (Figure 2, Extended Data Figure 2).",
+    "Combinatorial SctV export-gate genetics across all three Salmonella T3SSs (ΔflhA, ΔinvA, ΔssaV, ΔssaVΔflhA, ΔinvAΔflhA) with pflhA complementation and swimming motility verification (Figure 3, Extended Data Figures 3-4).",
+    "Multi-operon flagellar dissection (ΔmotA, ΔfliG, ΔflgB, ΔflgG, ΔflgE, ΔfliC, ΔfljB) plus promoter-matched pPfliC-fljB cross-complementation establishing FliC-specific effector translocation (Figure 5, Extended Data Figure 7).",
+    "Extracellular secretion assays under DMEM and SCV-mimicking MgMES pH 5.0 conditions with triple-null ΔinvAΔssaVΔflhA controls, paired with LAMP-1+/FliC confocal microscopy and open data deposition on Zenodo (DOI: 10.5281/zenodo.20524674; Figure 6)."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline of 45 curated VoRs, Salmonella Typhimurium is represented extensively by SPI-1 and SPI-2 effector biology including SopA (PMC5862521), SteE (PMC6953433), and SteC (PMC11021425). This preprint adds a distinct translocation paradigm by demonstrating direct flagellar-T3SS delivery of canonical injectisome effectors during epithelial invasion and early vacuolar residence.",
+  "quality_tier": "Rigorous Multi-Modal",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": false,
+    "open_data_or_code": true,
+    "data_and_resources_note": "Source data are deposited on Zenodo (DOI: 10.5281/zenodo.20524674), and the Gompertz onset-detection Python script is provided in Appendix A. Structural comparisons use existing PDB entries (2X49, 6CH1, 7AWA, 6RAE, 2DPY, 4NPH, 6K3I, 9GNZ, 6JY0, 6DWB) alongside a SWISS-MODEL SsaG homology model; plasmids include Addgene #98828 and #199715."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "bridges_existing_themes",
+    "utility_scope": "broad_cross_system",
+    "rationale": "Establishes a first-in-class effector delivery paradigm in which the FliC flagellar T3SS translocates canonical injectisome effectors into epithelial cells, supported by orthogonal flow cytometry, split-NanoLuc kinetics, combinatorial SctV genetics, multi-operon flagellar knockouts, secretion assays, and confocal microscopy, directly bridging SopA, SteC, and SteE themes in T3Epedia."
+  }
+}

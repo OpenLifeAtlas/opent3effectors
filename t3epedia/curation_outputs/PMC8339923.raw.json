@@ -1,0 +1,386 @@
+[
+  {
+    "paper_id": "PMC8339923",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2021.705717",
+    "pmid": "34367225",
+    "pmcid": "PMC8339923",
+    "title": "Implication of the Type III Effector RipS1 in the Cool-Virulence of Ralstonia solanacearum Strain UW551.",
+    "authors": [
+      "Schachterle JK",
+      "Huang Q"
+    ],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2021-07-22",
+    "pub_year": 2021,
+    "effector_names": [
+      "RipS1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain UW551 (race 3 biovar 2, phylotype IIB sequevar 1)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum tuberosum",
+      "Solanum lycopersicum"
+    ],
+    "claim_id": "PMC8339923-C1",
+    "assay_systems": [
+      "Nicotiana glutinosa seedling virulence screen (96-well soft water agar)",
+      "arbitrary PCR and Sanger sequencing"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "RipS/SKWP family T3SS effector of unknown biochemical function; intergenic transposon insertion 339 bp upstream of ripS1 linked to cool-specific virulence attenuation",
+    "experimental_methods": [
+      "mini-Tn5 random transposon mutagenesis",
+      "high-throughput seedling virulence screening",
+      "arbitrary PCR",
+      "Sanger sequencing"
+    ],
+    "key_claim": "Screening 10,000 mini-Tn5 transposon mutants of Ralstonia solanacearum UW551 in Nicotiana glutinosa seedlings identified 10 cool-specific attenuated isolates (reduced at 20°C but not 28°C), including three isolates (UW551-TnR1) sharing an identical single insertion 339 bp upstream of the T3SS effector gene ripS1 (RRSL_04182/B7R79_15995) at chromosome coordinate 3,408,846 (GCA_002251655.1).",
+    "quantitative_or_control_evidence": "10,000 isolates screened at 20°C; 302 re-tested at 20°C and 28°C; 16 attenuated at both temperatures; 10 attenuated only at 20°C; 20/26 sequenced with single insertions; 3 identical isolates at nucleotide 3,408,846 (339 bp upstream of ripS1 start codon).",
+    "section_locator": "Results, Figure 1A, pages 5-6",
+    "data_accessions_or_code": [
+      "GenBank:GCA_002251655.1",
+      "GenBank:GCA_000167955.1"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC8339923",
+      "file_path": "t3epedia/downloads/PMC8339923/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "339 bases upstream of the ripS1 start codon",
+      "fields": {
+        "key_claim": {
+          "target_text": "10 isolates had reduced virulence only at 20°C, but not 28°C.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "type III secretion system effector gene, ripS1",
+          "normalized": [
+            "RipS1"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "cool virulent R. solanacearum strain UW551",
+          "normalized": "Ralstonia solanacearum strain UW551 (race 3 biovar 2, phylotype IIB sequevar 1)",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "screen 10,000 isolates from our mutant libraries.",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "339 bases upstream of the ripS1 start codon",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC8339923",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2021.705717",
+    "pmid": "34367225",
+    "pmcid": "PMC8339923",
+    "title": "Implication of the Type III Effector RipS1 in the Cool-Virulence of Ralstonia solanacearum Strain UW551.",
+    "authors": [
+      "Schachterle JK",
+      "Huang Q"
+    ],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2021-07-22",
+    "pub_year": 2021,
+    "effector_names": [
+      "RipS1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain UW551 (race 3 biovar 2, phylotype IIB sequevar 1)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum tuberosum",
+      "Solanum lycopersicum"
+    ],
+    "claim_id": "PMC8339923-C2",
+    "assay_systems": [
+      "Solanum lycopersicum unwounded water-agar seedling assay",
+      "Solanum lycopersicum soil-grown petiole xylem inoculation assay",
+      "in_vitro soft-agar swimming motility assay",
+      "in_vitro twitching motility microscopy assay",
+      "in_vitro H2O2 disk diffusion assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Loss of cool-virulence in UW551-TnR1 is specific to early-stage (pre-xylem) infection rather than motility or oxidative stress resistance",
+    "experimental_methods": [
+      "seedling virulence assay",
+      "wounded-petiole xylem inoculation",
+      "swimming motility assay",
+      "twitching motility assay",
+      "hydrogen peroxide disk diffusion assay"
+    ],
+    "key_claim": "In unwounded tomato seedlings, UW551-TnR1 retained full virulence at 28°C but showed significantly delayed disease symptoms at 20°C (p < 0.05 at 4, 6, 8, and 10 dpi); direct inoculation into tomato xylem via a wounded petiole abolished this cool-virulence defect, and swimming motility, twitching motility, and exogenous H2O2 susceptibility were unaltered.",
+    "quantitative_or_control_evidence": "Four independent experiments (>=5 seedlings per treatment per experiment); p < 0.05 vs wild-type UW551 by Student's t-test at 4, 6, 8, and 10 dpi at 20°C in unwounded seedlings (Fig. 1C); no significant difference at any timepoint at 28°C (Fig. 1B) or after petiole xylem inoculation at 28°C or 20°C (Fig. 1D-E).",
+    "section_locator": "Results, Figures 1B-E, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC8339923",
+      "file_path": "t3epedia/downloads/PMC8339923/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "no significant differences in virulence between the wild-type strain UW551 and the mutant strain UW551-TnR1",
+      "fields": {
+        "key_claim": {
+          "target_text": "in tomato seedlings grown at 28°C, the mutant displayed full virulence compared to wild-type UW551, but at 20°C, seedlings inoculated with the mutant showed delayed appearance of disease symptoms",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "UW551-TnR1",
+          "normalized": [
+            "RipS1"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum strain UW551",
+          "normalized": "Ralstonia solanacearum strain UW551 (race 3 biovar 2, phylotype IIB sequevar 1)",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Experiments were repeated four times, each time with at least five seedlings",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "unaltered compared to the wild-type strain for flagellar motility, twitching motility, or susceptibility to exogenous hydrogen peroxide",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC8339923",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2021.705717",
+    "pmid": "34367225",
+    "pmcid": "PMC8339923",
+    "title": "Implication of the Type III Effector RipS1 in the Cool-Virulence of Ralstonia solanacearum Strain UW551.",
+    "authors": [
+      "Schachterle JK",
+      "Huang Q"
+    ],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2021-07-22",
+    "pub_year": 2021,
+    "effector_names": [
+      "RipS1",
+      "RipW",
+      "RipU"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain UW551 (race 3 biovar 2, phylotype IIB sequevar 1)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum tuberosum",
+      "Solanum lycopersicum"
+    ],
+    "claim_id": "PMC8339923-C3",
+    "assay_systems": [
+      "in_vitro bacterial culture in CPG rich medium",
+      "qRT-PCR gene expression analysis"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Intergenic mini-Tn5 insertion upstream of ripS1 specifically elevates ripS1 transcript abundance in rich medium without affecting neighboring MFS gene RRSL_04180 or unlinked T3SS effectors ripW and ripU",
+    "experimental_methods": [
+      "RNA isolation",
+      "qRT-PCR (ddCt vs 16S rRNA)"
+    ],
+    "key_claim": "In CPG rich medium, UW551-TnR1 increased ripS1 mRNA abundance by about 10-fold relative to wild-type UW551 at both 28°C and 20°C (while shifting from 28°C to 20°C lowered ripS1 mRNA 2-3-fold in both strains), without altering expression of the adjacent MFS gene RRSL_04180 or control effector genes ripW and ripU.",
+    "quantitative_or_control_evidence": "3 biological replicates x 3 technical replicates per condition; ripS1 ~10-fold higher in UW551-TnR1 vs UW551 at 28°C and 20°C (p < 0.05, Student's t-test); 2-3-fold reduction at 20°C vs 28°C in both strains; RRSL_04180, ripW, and ripU unchanged (Fig. 2A-B, Suppl. Fig. S2). Note: Fig. 2A log-scale bar at 28°C visually exceeds 10-fold while text reports about 10-fold.",
+    "section_locator": "Results, Figures 2A-B, pages 5-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC8339923",
+      "file_path": "t3epedia/downloads/PMC8339923/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "expression of the ripS1 effector gene was increased by about 10-fold in the UW551-TnR1 mutant",
+      "fields": {
+        "key_claim": {
+          "target_text": "expression of the ripS1 effector gene was increased by about 10-fold in the UW551-TnR1 mutant compared to the wild-type strain UW551",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "ripS1",
+          "normalized": [
+            "RipS1",
+            "RipW",
+            "RipU"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum Strain UW551",
+          "normalized": "Ralstonia solanacearum strain UW551 (race 3 biovar 2, phylotype IIB sequevar 1)",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "decreased abundance or ripS1 mRNA by a factor of 2–3-fold in both the UW551-TnR1 mutant and wild-type UW551 cells",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Expression of the MFS gene (RRSL_04180) on the other side of the transposon insertion was unaffected",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC8339923",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2021.705717",
+    "pmid": "34367225",
+    "pmcid": "PMC8339923",
+    "title": "Implication of the Type III Effector RipS1 in the Cool-Virulence of Ralstonia solanacearum Strain UW551.",
+    "authors": [
+      "Schachterle JK",
+      "Huang Q"
+    ],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2021-07-22",
+    "pub_year": 2021,
+    "effector_names": [
+      "RipS1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain UW551 (race 3 biovar 2, phylotype IIB sequevar 1)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum tuberosum",
+      "Solanum lycopersicum"
+    ],
+    "claim_id": "PMC8339923-C4",
+    "assay_systems": [
+      "in_vitro CPG growth curve assay",
+      "Solanum lycopersicum water-agar seedling virulence assay (AUDPC)",
+      "qRT-PCR gene expression analysis in CPG medium"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Genetic confirmation via independent homologous-recombination mutant UW551-TnR1-ck establishes causality of the ripS1-upstream insertion for cool-virulence loss and ripS1 dysregulation",
+    "experimental_methods": [
+      "site-directed double homologous recombination",
+      "PCR and Sanger sequencing confirmation",
+      "growth curve measurement (OD600)",
+      "AUDPC virulence assay",
+      "qRT-PCR"
+    ],
+    "key_claim": "An independently constructed homologous-recombination mutant (UW551-TnR1-ck) carrying the same transposon insertion at nucleotide 3,408,846 showed unchanged growth in CPG medium but reproduced both the 20°C-specific tomato seedling virulence reduction (AUDPC) and the ripS1-specific upregulation (with unaltered RRSL_04180) seen in UW551-TnR1.",
+    "quantitative_or_control_evidence": "3 independent samples x 3 technical replicates for qRT-PCR (p < 0.05, Student's t-test); no significant OD600 growth difference over 16 h (Fig. 3A); AUDPC at 28°C comparable across all three strains (group a) and reduced for both UW551-TnR1 and UW551-TnR1-ck (group c) relative to WT (group b) at 20°C (Fig. 3B); ripS1 expression ~10-fold higher at 28°C in both mutants vs WT (Fig. 3C).",
+    "section_locator": "Results, Figure 3A-D, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC8339923",
+      "file_path": "t3epedia/downloads/PMC8339923/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "The virulence patterns observed in the independent mutant UW551-TnR1-ck did not differ significantly from those of UW551-TnR1",
+      "fields": {
+        "key_claim": {
+          "target_text": "The virulence patterns observed in the independent mutant UW551-TnR1-ck did not differ significantly from those of UW551-TnR1 (Figure 3B), and similar gene expression patterns for ripS1 and RRSL_04180 were also observed",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "ripS1",
+          "normalized": [
+            "RipS1"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum",
+          "normalized": "Ralstonia solanacearum strain UW551 (race 3 biovar 2, phylotype IIB sequevar 1)",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Samples with different letters are significantly different (p < 0.05, Student’s t-test, all combinations).",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC8339923",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2021.705717",
+    "pmid": "34367225",
+    "pmcid": "PMC8339923",
+    "title": "Implication of the Type III Effector RipS1 in the Cool-Virulence of Ralstonia solanacearum Strain UW551.",
+    "authors": [
+      "Schachterle JK",
+      "Huang Q"
+    ],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2021-07-22",
+    "pub_year": 2021,
+    "effector_names": [
+      "RipS1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain UW551 (race 3 biovar 2, phylotype IIB sequevar 1)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum tuberosum",
+      "Solanum lycopersicum"
+    ],
+    "claim_id": "PMC8339923-C5",
+    "assay_systems": [
+      "in_vitro bacterial culture in T3SS-inducing minimal medium",
+      "Solanum lycopersicum infected seedling RNA (7 dpi)",
+      "qRT-PCR gene expression analysis",
+      "MAFFT multiple sequence alignment"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Loss of UW551-TnR1 ripS1 overexpression under T3SS-inducing conditions alongside preserved intrinsic temperature-dependent ripS1 downregulation at 20°C vs 28°C",
+    "experimental_methods": [
+      "qRT-PCR (ddCt vs 16S rRNA)",
+      "in planta RNA extraction (7 dpi)",
+      "MAFFT multiple sequence alignment"
+    ],
+    "key_claim": "Under T3SS-inducing conditions (minimal medium and infected tomato seedlings), ripS1 mRNA abundance did not differ significantly between UW551-TnR1 and wild-type UW551 at either temperature, while intrinsic lower expression of ripS1 at 20°C compared to 28°C persisted in both strains.",
+    "quantitative_or_control_evidence": "3 independent biological replicates x 3 technical replicates; p < 0.05 Student's t-test letter groupings in Fig. 2C (minimal medium: WT and mutant both group a at 28°C, group b at 20°C) and Fig. 2D (tomato seedlings: both group a at 28°C, group b at 20°C).",
+    "section_locator": "Results, Figures 2C-D and 4A-B, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC8339923",
+      "file_path": "t3epedia/downloads/PMC8339923/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "expression of ripS1 was higher at 28°C, compared to at 20°C",
+      "fields": {
+        "key_claim": {
+          "target_text": "expression of ripS1 was higher at 28°C, compared to at 20°C (Figure 2C).",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "ripS1",
+          "normalized": [
+            "RipS1"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum",
+          "normalized": "Ralstonia solanacearum strain UW551 (race 3 biovar 2, phylotype IIB sequevar 1)",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "no difference between wild-type and mutant infected samples under the same temperature",
+          "page_number": 8
+        }
+      }
+    }
+  }
+]

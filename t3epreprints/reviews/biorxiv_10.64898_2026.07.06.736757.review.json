@@ -1,0 +1,48 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.07.06.736757",
+  "doi": "10.64898/2026.07.06.736757",
+  "title": "It takes two: A Widespread Temperate Bacteriophage Contributes to Regulation of the Type III Secretion System in Pseudomonas syringae",
+  "server": "biorxiv",
+  "v1_date": "2026-07-06",
+  "bacterial_species": "Pseudomonas amygdali pv. morsprunorum strain IR 634",
+  "interaction_mode": "pathogen_plant",
+  "native_hosts": [
+    "Prunus avium"
+  ],
+  "assay_systems": [
+    "comparative genomics across 1,669 Pseudomonas syringae species complex genomes",
+    "detached sweet cherry leaf and 1-year-old dormant woody tissue pathogenicity assays",
+    "in vitro twitching motility, crystal violet biofilm, and media growth assays",
+    "paired-end RNA-seq time course in KB and hrp-inducing minimal medium (HIM)",
+    "native-promoter HA-tagged immunoblotting in HIM and in planta RT-qPCR in sweet cherry"
+  ],
+  "effector_names": [
+    "HopAR1",
+    "HopA1",
+    "HopAZ1",
+    "HopF1"
+  ],
+  "experimental_outputs_summary": "This preprint maps 4,107 predicted prophages across 1,669 Pseudomonas syringae species complex genomes and characterizes PamPP1, a 51.2 kb Caudoviricetes prophage carrying the T3E gene hopAR1 and 13 predicted transcriptional regulators in the cherry canker pathogen Pseudomonas amygdali pv. morsprunorum IR 634. Scarless deletion of PamPP1 (IR 634:ΔP) reduces leaf colonization (>1 log at 7 dpi), woody-tissue lesion area, twitching motility, and biofilm formation without altering growth in KB, LB, or HIM, whereas scarless deletion of hopAR1 alone causes no significant virulence reduction in detached cherry leaves. Time-course RNA-seq in HIM (24 samples) and serial-dilution anti-HA immunoblotting demonstrate elevated hrp/hrc, hrpL, HopF1, and HopAZ1 expression in IR 634:ΔP relative to wild type, while in planta RT-qPCR in sweet cherry leaves reveals higher T3SS/effector transcription (including hopA1 and hopAZ1) in wild type at 6 hpi followed by higher expression in IR 634:ΔP at 24 hpi alongside elevated cherry SAR-D1 transcripts. Double-deletion epistasis removing hrpL equalizes IR 634 and IR 634:ΔP populations in cherry leaves.",
+  "strengths": [
+    "Broad comparative genomics across 1,669 quality-filtered PSSC genomes integrating PhiSpy, PHASTEST, VipTreeGen, vConTACT3, and custom T3E HMMER annotation (Figures 1 and 2).",
+    "Natural-host pathogenicity testing in sweet cherry (Prunus avium cv. Coral Champagne on Gisela 6) spanning both detached leaves and 1-year-old woody tissue alongside scarless ΔhopAR1, ΔP, ΔhrpL, and ΔP:ΔhrpL mutants (Figures 3, 7, and S3).",
+    "Replicated 24-sample RNA-seq time course (KB plus 0, 5, and 25 h HIM) corroborated at the protein level via serial-dilution anti-HA immunoblotting of HrpL, HopF1, and HopAZ1 with Ponceau S controls (Figures 4, 5, S5-S10).",
+    "Dual bacterial-and-host in planta RT-qPCR tracking six T3SS/effector genes (including hopA1 and hopAZ1) and three cherry immunity markers (PR1-like, PR5-like, SAR-D1) at 6 and 24 hpi (Figure 6).",
+    "Public deposition of raw RNA-seq reads (NCBI BioProject PRJNA1419900) and analysis code/data on GitHub (https://github.com/michhulin/Hulinlab/)."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline of 45 curated VoRs, plant pathogens are represented by leaf- and wilt-associated Pseudomonas, Xanthomonas, Ralstonia, and Acidovorax systems, including c-di-GMP/HrcN-mediated control of T3E export in P. syringae pv. tomato DC3000 (PMC12774368). This preprint extends T3SS/effector regulatory biology to a widespread temperate prophage (PamPP1) and introduces the woody-host cherry pathogen P. amygdali pv. morsprunorum along with effectors HopAR1, HopA1, HopAZ1, and HopF1 into the dataset context.",
+  "quality_tier": "Strong Experimental",
+  "badges": {
+    "native_host_tested": true,
+    "structural_data": false,
+    "open_data_or_code": true,
+    "data_and_resources_note": "Raw RNA-seq reads are deposited in NCBI SRA under BioProject PRJNA1419900, and code and data are hosted at https://github.com/michhulin/Hulinlab/. Reference genomes cited include JBTVRL000000000.1, GCF_054719885.1, and GCF_002207925.1; plasmid backbone Addgene #177839."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Integrates pangenomic prophage mapping, natural-host cherry genetics (ΔhopAR1, ΔP, ΔhrpL), time-course transcriptomics, effector immunoblotting, and in planta RT-qPCR to document prophage-associated remodeling of T3SS and effector expression timing relative to the T3Epedia baseline."
+  }
+}

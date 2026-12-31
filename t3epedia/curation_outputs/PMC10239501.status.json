@@ -1,0 +1,12 @@
+{
+  "paper_id": "PMC10239501",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_fields": 0,
+  "interaction_mode": "pathogen_animal",
+  "bacterial_species": "Salmonella enterica serovar Typhimurium ATCC 14028",
+  "effectors": ["SseK1"],
+  "notes": "Curated 5 atomic primary_experimental claims from Results, Figures 1-6, Tables 1-2, and Data Availability (gold OA, pmc_s3, CC BY; PRIDE PXD039412). Verified paralog-specific intra-bacterial and in vitro Arg-GlcNAcylation of endogenous bacterial response regulator OmpR by SseK1 (not SseK2/SseK3 or HEN mutant H244A/E255A/N256A), R15/R122 MS sites with R122 primary, SseK1-dependent suppression of ompF::mrfp transcription, reduced OmpR-GlcNAc DNA binding in EMSA (20-650 nM), and OmpR-epistatic increases in bile salt tolerance (0.6% sodium deoxycholate) and biofilm formation in ΔsseK1. Minor source typos noted: p.2 'serover', 'paraologs'; p.3 'suger' and 'OmpR R12A' (Fig. 2C gel correctly labels R15A); Table 1 'pHG156a' vs Methods p.8 'pHG165'; Table 2 row 1 'ATCC 1402' vs '14028'; Methods p.8 cites 'SL1344 OmpR-his' sequence for MS search despite ATCC 14028 strains, and writes '1 mM OmpR' for in vitro assay and '2 nmoles' PCR DNA for 10 µL EMSA."
+}

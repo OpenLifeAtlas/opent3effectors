@@ -1,0 +1,12 @@
+{
+  "paper_id": "PMC10671193",
+  "status": "curated",
+  "verified_records": 4,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_fields": 0,
+  "interaction_mode": "symbiont_mutualist",
+  "bacterial_species": "Sinorhizobium fredii HH103",
+  "effectors": ["NopC", "NopT", "NopL"],
+  "notes": "Curated 4 atomic primary_experimental claims from Results Sections 2.2, 2.4-2.7, Table 1, and Figures 2, 4-5, 9-10 (gold OA, pmc_s3, CC BY). Multiple editorial/internal discrepancies documented and avoided in claims: (1) p.3 text says TCL/single mutants did not significantly reduce nodule count, whereas Fig. 2b shows all mutants reduced vs WT HH103 (a) with TCL (bc) not significantly lower than single mutants NopL/NopT (b) or NopC (c); (2) p.3 nodule dry weight prose diverges from Fig. 2c (WT a, TCL a > NopC/NopL/NopT b > TtsI c); (3) p.4 TCL DEG sums disagree (97+775=872 vs 905; 45+298=343 vs 338) and 6 hpi NopC/NopL DEG counts differ from Fig. 3 Venn diagram (1652 unique+949 overlap vs 2364; 1890 unique+711 overlap vs 1190); (4) Table 1 contains 16 rows despite prose mentioning 17 genes; (5) p.11 cites Fig. 9c/9a instead of Fig. 9d/9b and uses mistranslations 'tumorigenesis'/'rhizome' for nodulation/nodule; (6) p.15 Methods cites pJQ200SK-NopT-Spec vs p.3 NopT-Cm; (7) camelCase spelling 'SinoRhizobium fredii HH103' normalized in claims; (8) no data availability accession provided."
+}

@@ -1,0 +1,12 @@
+{
+  "paper_id": "PMC6726739",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_fields": 0,
+  "interaction_mode": "pathogen_plant",
+  "bacterial_species": "Pseudomonas syringae pv. tomato (Pto) strain DC3000",
+  "effectors": ["AvrPtoB"],
+  "notes": "Curated 5 atomic primary_experimental claims from Results, Table 1, and Figures 2-6 (CC BY, pmc_s3). Demonstrates N-terminal (aa 1-307) association of AvrPtoB with Arabidopsis EXO70B1, direct E3 ligase-dependent in vitro ubiquitination of EXO70B1 (not EXO70B2), 26S proteasome-dependent degradation of EXO70B1 in cell-free/protoplast/stable transgenic assays, virulence promotion via overcoming EXO70B1-mediated resistance in 10-day-old seedlings, and partial TN2 dependence of 35S:AvrPtoB-Myc autoimmunity. Also reported in Results (not separate claim): Fig. 1 shows EXO70B1 required for flg22/elf18/chitin ROS and callose deposition; Table 1 lists additional Y2H interactors AvrPto, HopH1, HopK1, HopO1-1, HopY1; Fig. 7 shows EXO70B1 (not EXO70B2) suppresses TN2/TN2-TIR cell death in N. tabacum and N. benthamiana and AvrPtoB restores it. Noted minor source discrepancies: Discussion p.13 cites '(Figure 2D)' for aa 206-307 (NID) instead of Y2H mapping in Figure 2B; Results p.9 says Pto DC3000 and ΔAvrPtoB grew 'to similar extents' in exo70B1-3 although Fig. 6B assigns distinct letters c vs d (P<0.05, nested ANOVA)."
+}

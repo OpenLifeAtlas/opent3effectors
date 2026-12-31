@@ -1,0 +1,830 @@
+[
+  {
+    "paper_id": "PMC9184740",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fgene.2022.889795",
+    "pmid": "35692823",
+    "pmcid": "PMC9184740",
+    "title": "GmARP is Related to the Type III Effector NopAA to Promote Nodulation in Soybean ( Glycine max ).",
+    "authors": [
+      "Wang J",
+      "Ma C",
+      "Ma S",
+      "Zheng H",
+      "Feng H",
+      "Wang Y",
+      "Wang J",
+      "Liu C",
+      "Xin D",
+      "Chen Q",
+      "Yang M"
+    ],
+    "journal": "Frontiers in genetics",
+    "pub_date": "2022-05-27",
+    "pub_year": 2022,
+    "effector_names": [
+      "NopAA"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain HH103",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "claim_id": "PMC9184740-C1",
+    "assay_systems": [
+      "in_vitro YM bacterial culture with genistein induction",
+      "in_vitro Ni-NTA purified enzyme assay",
+      "Nicotiana benthamiana Agrobacterium EHA105 transient expression assay"
+    ],
+    "host_targets_or_substrates": [
+      "xyloglucan",
+      "beta-glucan"
+    ],
+    "biochemical_activity_or_function": "Genistein- and TtsI-dependent secreted GH12 glycosyl hydrolase that hydrolyzes plant cell-wall xyloglucan and beta-glucan into reducing sugars without inducing cell death in N. benthamiana",
+    "experimental_methods": [
+      "qRT-PCR (normalized to 16S rRNA)",
+      "extracellular nodulation outer protein immunoblotting (anti-NopAA)",
+      "Ni-NTA recombinant protein purification (His-NopAA)",
+      "glycosyl hydrolase colorimetric activity assay",
+      "agroinfiltration cell death assay"
+    ],
+    "key_claim": "Genistein induced NopAA transcription and TtsI-dependent extracellular secretion in Sinorhizobium fredii HH103 (absent in NopAA and TtsI mutants); purified His-NopAA (~28-29 kDa) hydrolyzed both xyloglucan and beta-glucan in vitro, and transient expression of NopAA in N. benthamiana did not induce cell death from 48 to 96 hpi.",
+    "quantitative_or_control_evidence": "3 biological x 3 technical replicates for qRT-PCR and 3 biological replicates for enzyme activity (Fig. 1B-D): xyloglucan ~6.8 U/mg vs ~0.03 U/mg CK (***); beta-glucan ~3.3 U/mg vs ~0.04 U/mg CK (***); no cell death in N. benthamiana vs positive control (Fig. 1E labels NopM at 48 hpi; prose p.4 cites PsXEG1).",
+    "section_locator": "Results, Figure 1B-E, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC9184740",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9184740/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "NopAA was detected in the supernatants after genistein treatment but not in the supernatants of the NopAA mutant or TtsI mutant",
+      "fields": {
+        "key_claim": {
+          "target_text": "NopAA hydrolyzed both xyloglucan and β-glucan directly to sugars (Figure 1D).",
+          "page_number": 4,
+          "box": {
+            "x": 0.0728,
+            "y": 0.8224,
+            "width": 0.4162,
+            "height": 0.0358
+          },
+          "rects": [
+            {
+              "x": 0.0728,
+              "y": 0.8224,
+              "width": 0.4162,
+              "height": 0.0232
+            },
+            {
+              "x": 0.0728,
+              "y": 0.8413,
+              "width": 0.1353,
+              "height": 0.0168
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopAA",
+          "normalized": [
+            "NopAA"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.3042,
+            "y": 0.4878,
+            "width": 0.046,
+            "height": 0.0134
+          },
+          "rects": [
+            {
+              "x": 0.3042,
+              "y": 0.4878,
+              "width": 0.046,
+              "height": 0.0134
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "HH103",
+          "normalized": "Sinorhizobium fredii strain HH103",
+          "page_number": 3,
+          "box": {
+            "x": 0.2837,
+            "y": 0.3269,
+            "width": 0.0521,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.2837,
+              "y": 0.3269,
+              "width": 0.0521,
+              "height": 0.0168
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data are presented as the average of three different biological replicates.",
+          "page_number": 4,
+          "box": {
+            "x": 0.3531,
+            "y": 0.4999,
+            "width": 0.3659,
+            "height": 0.0134
+          },
+          "rects": [
+            {
+              "x": 0.3531,
+              "y": 0.4999,
+              "width": 0.3659,
+              "height": 0.0134
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Xyloglucan and β-glucan",
+          "normalized": [
+            "xyloglucan",
+            "beta-glucan"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.3718,
+            "y": 0.4847,
+            "width": 0.1264,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.3718,
+              "y": 0.4847,
+              "width": 0.1264,
+              "height": 0.0185
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC9184740",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fgene.2022.889795",
+    "pmid": "35692823",
+    "pmcid": "PMC9184740",
+    "title": "GmARP is Related to the Type III Effector NopAA to Promote Nodulation in Soybean ( Glycine max ).",
+    "authors": [
+      "Wang J",
+      "Ma C",
+      "Ma S",
+      "Zheng H",
+      "Feng H",
+      "Wang Y",
+      "Wang J",
+      "Liu C",
+      "Xin D",
+      "Chen Q",
+      "Yang M"
+    ],
+    "journal": "Frontiers in genetics",
+    "pub_date": "2022-05-27",
+    "pub_year": 2022,
+    "effector_names": [
+      "NopAA"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain HH103",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "claim_id": "PMC9184740-C2",
+    "assay_systems": [
+      "Glycine max greenhouse nodulation assay (13 germplasms, 150 RILs, DN594, and Charleston)",
+      "confocal fluorescence microscopy of GFP-labeled rhizobial infection events"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Positively regulates symbiotic nodulation (nodule number, nodule dry weight, and early root-hair infection events) in a host-genotype-dependent manner",
+    "experimental_methods": [
+      "insertional mutagenesis (HH103ΩNopAA)",
+      "nodulation assay (NN and NDW at 28 dpi)",
+      "GFP-labeled rhizobial confocal microscopy (foci, IT, rIT)",
+      "toluidine blue nodule histology"
+    ],
+    "key_claim": "Compared with wild-type S. fredii HH103, the NopAA mutant (HH103ΩNopAA) significantly reduced nodule number in 11 of 13 soybean germplasms (and NDW in 12 of 13), reduced mean NN and NDW across 150 DN594 x Charleston RILs (NN 11.4 to 8.1; NDW 14.0 to 6.2; p <= 0.05), and reduced NN, NDW, infection foci, and cortical infection threads (rIT) in Charleston without significantly affecting DN594.",
+    "quantitative_or_control_evidence": "3 biological replicates (15 plants/replicate for germplasms; 10 lateral root segments/plant for microscopy). Table 1 (150 RILs): HH103 NN=11.4±5.6, NDW=14.0±17.6 vs mutant NN=8.1±5.9*, NDW=6.2±3.9* (p <= 0.05); Charleston NN 21.0±4.0 vs 14.3±4.2**, NDW 12.3±2.8 vs 5.5±1.7** (p <= 0.01); DN594 NN 31.6±5.3 vs 29.9±6.2, NDW 19.5±2.1 vs 18.8±3.4 (ns). Fig. 2C (1 dpi): Charleston foci ** and rIT *** reduced by mutant; DN594 ns.",
+    "section_locator": "Results, Figure 2A-C and Table 1, pages 4-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC9184740",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9184740/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "the NopAA mutant significantly reduced the nodule numbers in 11 of the germplasms",
+      "fields": {
+        "key_claim": {
+          "target_text": "the NopAA mutants caused a significant reduction in both the nodule number (NN) and nodule dry weight (NDW) in Charleston but did not affect DN594",
+          "page_number": 5,
+          "box": {
+            "x": 0.0728,
+            "y": 0.6649,
+            "width": 0.4166,
+            "height": 0.0462
+          },
+          "rects": [
+            {
+              "x": 0.2239,
+              "y": 0.6649,
+              "width": 0.2652,
+              "height": 0.0168
+            },
+            {
+              "x": 0.0728,
+              "y": 0.6796,
+              "width": 0.4166,
+              "height": 0.0169
+            },
+            {
+              "x": 0.0728,
+              "y": 0.6943,
+              "width": 0.4162,
+              "height": 0.0168
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopAA",
+          "normalized": [
+            "NopAA"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.2243,
+            "y": 0.7531,
+            "width": 0.0565,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.2243,
+              "y": 0.7531,
+              "width": 0.0565,
+              "height": 0.0168
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "wild strain HH103",
+          "normalized": "Sinorhizobium fredii strain HH103",
+          "page_number": 4,
+          "box": {
+            "x": 0.71,
+            "y": 0.7678,
+            "width": 0.1362,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.71,
+              "y": 0.7678,
+              "width": 0.1362,
+              "height": 0.0168
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "HH103 NN 11.4 5.6 48.95 21.0 ± 4.0 31.6 ± 5.3",
+          "page_number": 6,
+          "box": {
+            "x": 0.0728,
+            "y": 0.1493,
+            "width": 0.8544,
+            "height": 0.0134
+          },
+          "rects": [
+            {
+              "x": 0.0728,
+              "y": 0.1493,
+              "width": 0.0425,
+              "height": 0.0134
+            },
+            {
+              "x": 0.2152,
+              "y": 0.1493,
+              "width": 0.0231,
+              "height": 0.0134
+            },
+            {
+              "x": 0.321,
+              "y": 0.1493,
+              "width": 0.0293,
+              "height": 0.0134
+            },
+            {
+              "x": 0.467,
+              "y": 0.1493,
+              "width": 0.0228,
+              "height": 0.0134
+            },
+            {
+              "x": 0.6182,
+              "y": 0.1493,
+              "width": 0.0358,
+              "height": 0.0134
+            },
+            {
+              "x": 0.7419,
+              "y": 0.1493,
+              "width": 0.1853,
+              "height": 0.0134
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC9184740",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fgene.2022.889795",
+    "pmid": "35692823",
+    "pmcid": "PMC9184740",
+    "title": "GmARP is Related to the Type III Effector NopAA to Promote Nodulation in Soybean ( Glycine max ).",
+    "authors": [
+      "Wang J",
+      "Ma C",
+      "Ma S",
+      "Zheng H",
+      "Feng H",
+      "Wang Y",
+      "Wang J",
+      "Liu C",
+      "Xin D",
+      "Chen Q",
+      "Yang M"
+    ],
+    "journal": "Frontiers in genetics",
+    "pub_date": "2022-05-27",
+    "pub_year": 2022,
+    "effector_names": [
+      "NopAA"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain HH103",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "claim_id": "PMC9184740-C3",
+    "assay_systems": [
+      "Glycine max DN594 x Charleston RIL population (n = 150) QTL mapping",
+      "Glycine max root qRT-PCR time-course"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Genetically associated with overlapping chromosome 19 QTLs (QNDW19-2/QNN19-1) and triggers host transcription of Glyma.19g074200 (GmARP) in a NopAA-dependent manner",
+    "experimental_methods": [
+      "composite interval mapping (WinQTL Cartographer, LOD threshold from 1,000 permutations)",
+      "qRT-PCR (normalized to GmUNK1 / Glyma.12g020500)"
+    ],
+    "key_claim": "QTL mapping in 150 DN594 x Charleston RILs yielded 7 QTLs under WT S. fredii HH103 inoculation and 3 non-overlapping chromosome 19 QTLs under HH103ΩNopAA inoculation, including overlapping loci QNDW19-2 (LOD 3.9, R2 2.59%) and QNN19-1 (LOD 3.6, R2 4.19%); among candidate genes in this interval, only Glyma.19g074200 (GmARP) was specifically upregulated by WT HH103 relative to HH103ΩNopAA (~2.3-fold at 12 hpi in Charleston; ~1.45-fold at 6 hpi in DN594, Fig. 3).",
+    "quantitative_or_control_evidence": "Table 2 (1,000 permutations, p < 0.05): QNDW19-2 (Chr. 19: 25,922,562-27,078,098, LOD=3.9, R2=2.59%), QNN19-1 (Chr. 19: 25,922,286-27,078,098, LOD=3.6, R2=4.19%), QNDW19-1 (LOD=3.3, R2=0.15%). Fig. 3 (n = 3 replicates): Glyma.19g074200 induced only by HH103 (peak ~2.3 at 12 hpi in Charleston and ~1.45 at 6 hpi in DN594); prose p.6 reports 'almost two-fold change ... 6 h'.",
+    "section_locator": "Results, Table 2 and Figure 3, pages 5-7",
+    "data_accessions_or_code": [
+      "SoyBase:Glyma.19g074200"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC9184740",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9184740/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Glyma.19G074200 was confirmed to be upregulated with an almost two-fold change after inoculation with S. fredii HH103",
+      "fields": {
+        "key_claim": {
+          "target_text": "Glyma.19G074200 (named GmARP) and NopAA. The remaining genes were not significantly affected",
+          "page_number": 6,
+          "box": {
+            "x": 0.5109,
+            "y": 0.4822,
+            "width": 0.4162,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.4822,
+              "width": 0.4162,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5109,
+              "y": 0.4969,
+              "width": 0.324,
+              "height": 0.0169
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopAA",
+          "normalized": [
+            "NopAA"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.5109,
+            "y": 0.8497,
+            "width": 0.0565,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.8497,
+              "width": 0.0565,
+              "height": 0.0168
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. fredii HH103",
+          "normalized": "Sinorhizobium fredii strain HH103",
+          "page_number": 6,
+          "box": {
+            "x": 0.2522,
+            "y": 0.879,
+            "width": 0.3125,
+            "height": 0.0169
+          },
+          "rects": [
+            {
+              "x": 0.2522,
+              "y": 0.879,
+              "width": 0.0589,
+              "height": 0.0169
+            },
+            {
+              "x": 0.5109,
+              "y": 0.879,
+              "width": 0.0537,
+              "height": 0.0168
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "QNN19-1 19 25, 922, 286 27, 078, 098 3.6 4.19",
+          "page_number": 6,
+          "box": {
+            "x": 0.2109,
+            "y": 0.4207,
+            "width": 0.3676,
+            "height": 0.0135
+          },
+          "rects": [
+            {
+              "x": 0.2109,
+              "y": 0.4207,
+              "width": 0.3676,
+              "height": 0.0135
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC9184740",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fgene.2022.889795",
+    "pmid": "35692823",
+    "pmcid": "PMC9184740",
+    "title": "GmARP is Related to the Type III Effector NopAA to Promote Nodulation in Soybean ( Glycine max ).",
+    "authors": [
+      "Wang J",
+      "Ma C",
+      "Ma S",
+      "Zheng H",
+      "Feng H",
+      "Wang Y",
+      "Wang J",
+      "Liu C",
+      "Xin D",
+      "Chen Q",
+      "Yang M"
+    ],
+    "journal": "Frontiers in genetics",
+    "pub_date": "2022-05-27",
+    "pub_year": 2022,
+    "effector_names": [
+      "NopAA"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain HH103",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "claim_id": "PMC9184740-C4",
+    "assay_systems": [
+      "Glycine max transgenic hairy-root transformation (Agrobacterium rhizogenes K599)",
+      "nodulation assay (NN and NDW at 28 dpi)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Host gene GmARP positively regulates soybean nodulation and is required for the NopAA-dependent nodulation advantage of HH103 over HH103ΩNopAA",
+    "experimental_methods": [
+      "hairy-root overexpression (pSoy10-GmARP-GFP)",
+      "hairy-root RNAi silencing (pB7GWIWG2(II)-Dsred-GmARP)",
+      "nodulation assay (NN and NDW, 28 dpi)",
+      "Student's t-test"
+    ],
+    "key_claim": "Overexpressing GmARP in transgenic soybean hairy roots increased nodule number and dry weight upon inoculation with either WT HH103 or HH103ΩNopAA relative to EV1 controls (though HH103ΩNopAA remained lower than HH103), whereas RNAi silencing of GmARP (KD) reduced NN with HH103 vs EV2 and abolished the significant difference between WT HH103 and HH103ΩNopAA for both NN and NDW.",
+    "quantitative_or_control_evidence": "3 biological replicates, 15 plants/replicate, 28 dpi, t-tests (Fig. 4B): OE vs EV1 increased HH103 NN (**), HH103 NDW (**), mutant NN (*), mutant NDW (*); within OE, HH103 > mutant for NN (**) and NDW (**); KD vs EV2 reduced HH103 NN (**), while HH103 NDW vs EV2 was ns; within KD, HH103 vs mutant was ns for both NN and NDW.",
+    "section_locator": "Results, Figure 4A-B, pages 6-7",
+    "data_accessions_or_code": [
+      "SoyBase:Glyma.19g074200"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC9184740",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9184740/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "In the silenced hairy roots, the NopAA mutant did not induce significantly different NN or NDW compared with HH103",
+      "fields": {
+        "key_claim": {
+          "target_text": "GmARP overexpression resulted in increased NN and NDW values compared with the controls inoculated with HH103 and the NopAA mutant",
+          "page_number": 6,
+          "box": {
+            "x": 0.5109,
+            "y": 0.7615,
+            "width": 0.4165,
+            "height": 0.0609
+          },
+          "rects": [
+            {
+              "x": 0.8686,
+              "y": 0.7615,
+              "width": 0.0588,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7762,
+              "width": 0.4162,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7909,
+              "width": 0.4162,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5109,
+              "y": 0.8056,
+              "width": 0.1172,
+              "height": 0.0168
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopAA",
+          "normalized": [
+            "NopAA"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.5109,
+            "y": 0.8056,
+            "width": 0.0565,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.8056,
+              "width": 0.0565,
+              "height": 0.0168
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "HH103",
+          "normalized": "Sinorhizobium fredii strain HH103",
+          "page_number": 6,
+          "box": {
+            "x": 0.5109,
+            "y": 0.7615,
+            "width": 0.0537,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.7615,
+              "width": 0.0537,
+              "height": 0.0168
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "average of three different biological replicates and 15 plants for each replicate and significance was determined by t-tests.",
+          "page_number": 7,
+          "box": {
+            "x": 0.0828,
+            "y": 0.874,
+            "width": 0.8242,
+            "height": 0.0255
+          },
+          "rects": [
+            {
+              "x": 0.8209,
+              "y": 0.874,
+              "width": 0.0861,
+              "height": 0.0134
+            },
+            {
+              "x": 0.0828,
+              "y": 0.8861,
+              "width": 0.537,
+              "height": 0.0134
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC9184740",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fgene.2022.889795",
+    "pmid": "35692823",
+    "pmcid": "PMC9184740",
+    "title": "GmARP is Related to the Type III Effector NopAA to Promote Nodulation in Soybean ( Glycine max ).",
+    "authors": [
+      "Wang J",
+      "Ma C",
+      "Ma S",
+      "Zheng H",
+      "Feng H",
+      "Wang Y",
+      "Wang J",
+      "Liu C",
+      "Xin D",
+      "Chen Q",
+      "Yang M"
+    ],
+    "journal": "Frontiers in genetics",
+    "pub_date": "2022-05-27",
+    "pub_year": 2022,
+    "effector_names": [
+      "NopAA"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain HH103",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "claim_id": "PMC9184740-C5",
+    "assay_systems": [
+      "100 natural Glycine max accessions resequencing & Haploview haplotype panel",
+      "nodulation assay (NN)",
+      "qRT-PCR of GmARP (12 hpi)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Natural promoter variation (-1488 C/del) between GmARP Hap1 and Hap2 associates with NopAA-dependent GmARP induction and symbiotic nodulation response",
+    "experimental_methods": [
+      "genome resequencing haplotype analysis (Haploview 4.2 / DnaSP 5.0)",
+      "nodulation assay (NN)",
+      "qRT-PCR (12 hpi)"
+    ],
+    "key_claim": "Across 100 natural soybean accessions, eight GmARP haplotypes were identified, dominated by Hap 1 (n = 54, DN594-type with C at -1488) and Hap 2 (n = 32, Charleston-type with deletion at -1488); Hap 1 accessions showed no significant difference in NN or GmARP induction between HH103 and HH103ΩNopAA, whereas Hap 2 accessions showed strong NopAA-dependent GmARP induction at 12 hpi (***) and significant NN divergence (***; prose reports lower NN in mutant whereas Fig. 5C plot displays higher NN for NopAA mutant).",
+    "quantitative_or_control_evidence": "100 natural soybean varieties (Fig. 5B): Hap 1 (n=54: -, C, C, T), Hap 2 (n=32: -, -, C, T), minor Hap 3-8 (n=5, 3, 2, 2, 1, 1). Fig. 5C: Hap 1 ns (n=54); Hap 2 *** (n=32; plot median ~40 for HH103 vs ~58 for NopAA mutant, contradicting p.8 prose 'lower NN and NDW'). Fig. 5D (12 hpi): 5 Hap 1 accessions ns vs 5 Hap 2 accessions (Heihe 13, Suinong 15, Chasedou, Fengdihuang, Danzhidou) all *** higher with HH103 (contradicting p.8 prose calling Heihe13/Suinong15 Hap1).",
+    "section_locator": "Results, Figure 5A-D, page 8",
+    "data_accessions_or_code": [
+      "SoyBase:Glyma.19g074200"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC9184740",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9184740/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "no difference in the NN and NDW values in the Hap1 accessions inoculated with HH103 compared with the NopAA mutant",
+      "fields": {
+        "key_claim": {
+          "target_text": "in the Hap2 accessions, HH103 induced significant expression ofGmARP compared with the NopAA mutant.",
+          "page_number": 8,
+          "box": {
+            "x": 0.5109,
+            "y": 0.6796,
+            "width": 0.4163,
+            "height": 0.0315
+          },
+          "rects": [
+            {
+              "x": 0.663,
+              "y": 0.6796,
+              "width": 0.2641,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5109,
+              "y": 0.6943,
+              "width": 0.4163,
+              "height": 0.0168
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopAA",
+          "normalized": [
+            "NopAA"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.8225,
+            "y": 0.6943,
+            "width": 0.0549,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.8225,
+              "y": 0.6943,
+              "width": 0.0549,
+              "height": 0.0168
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "HH103",
+          "normalized": "Sinorhizobium fredii strain HH103",
+          "page_number": 8,
+          "box": {
+            "x": 0.8199,
+            "y": 0.6796,
+            "width": 0.052,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.8199,
+              "y": 0.6796,
+              "width": 0.052,
+              "height": 0.0168
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "eight Haps were identified. Two Haps containing more than 10 accessions were considered the dominant Haps",
+          "page_number": 8,
+          "box": {
+            "x": 0.0728,
+            "y": 0.7678,
+            "width": 0.4163,
+            "height": 0.0463
+          },
+          "rects": [
+            {
+              "x": 0.323,
+              "y": 0.7678,
+              "width": 0.1661,
+              "height": 0.0168
+            },
+            {
+              "x": 0.0728,
+              "y": 0.7825,
+              "width": 0.4161,
+              "height": 0.0169
+            },
+            {
+              "x": 0.0728,
+              "y": 0.7972,
+              "width": 0.1051,
+              "height": 0.0168
+            }
+          ]
+        }
+      }
+    }
+  }
+]

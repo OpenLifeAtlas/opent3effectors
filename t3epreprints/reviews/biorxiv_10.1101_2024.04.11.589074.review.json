@@ -1,0 +1,52 @@
+{
+  "preprint_id": "biorxiv_10.1101_2024.04.11.589074",
+  "doi": "10.1101/2024.04.11.589074",
+  "title": "An effector XopL enhances ethylene biosynthesis to promote Xanthomonas fragariae infection in strawberry",
+  "server": "biorxiv",
+  "v1_date": "2024-04-14",
+  "bacterial_species": "Xanthomonas fragariae strain YL19",
+  "interaction_mode": "pathogen_plant",
+  "native_hosts": [
+    "Fragaria vesca"
+  ],
+  "assay_systems": [
+    "MYTH-Seq and nY2H-Seq against Fragaria vesca cv. 'Hawaii 4' cDNA library",
+    "targeted Y2H",
+    "split-GFP translocation assay in F. vesca leaves",
+    "Nicotiana benthamiana BiFC, GFP-Trap Co-IP, GC ethylene, and LUC protein-stabilization assays",
+    "stable transgenic XopL-OX, FveACO9-OX, and FveACO9-RNAi F. vesca plants",
+    "X. fragariae YL19-GFP whole-plant spray inoculation (angular leaf spot and crown dry cavity rot)",
+    "total ACO enzyme activity assay and qRT-PCR",
+    "exogenous ACC and AIB strawberry pretreatments"
+  ],
+  "effector_names": [
+    "XopL",
+    "XopH",
+    "XopC1",
+    "XopE5",
+    "AvrBs1",
+    "XopX1",
+    "XopR"
+  ],
+  "experimental_outputs_summary": "This preprint constructs a Y2H-Seq interaction network between 20 putative Xanthomonas fragariae YL19 T3Es and a pathogen-challenged Fragaria vesca cv. 'Hawaii 4' cDNA library, reporting 1,089 interactions with 741 strawberry proteins and identifying strawberry ACC oxidases (including FveACO9) as a convergent target hub of seven T3Es. Focusing on XopL and FveACO9, the authors show split-GFP translocation of XopL into strawberry leaf nuclei and in planta interaction with FveACO9 by BiFC and Co-IP in Nicotiana benthamiana. Co-expression of XopL with FveACO9 stabilizes FveACO9-LUC protein abundance and boosts ethylene output in N. benthamiana, while stable XopL-OX strawberry lines display elevated ethylene levels, higher total ACO enzyme activity, increased ethylene signaling gene expression, and greater susceptibility to X. fragariae YL19. Complementary FveACO9-OX strawberry lines show reduced FvePR1 and FvePR5.3 transcript induction and elevated disease severity, and exogenous pretreatment with the ACO inhibitor AIB lowers ethylene evolution and bacterial colonization in strawberry.",
+  "strengths": [
+    "Evaluates effector and target biology directly in the natural host Fragaria vesca across split-GFP translocation, three independent transgenic XopL-OX lines, two FveACO9-OX lines, FveACO9-RNAi lines, and exogenous ACC/AIB pretreatments measuring both foliar angular leaf spot (7 dpi) and crown dry cavity rot (45 dpi).",
+    "Combines an effectome-scale Y2H-Seq screen (20 baits across MYTH and nY2H yielding 1,089 interactions with 741 preys) with orthogonal BiFC and GFP-Trap Co-IP validation of the XopL-FveACO9 pair.",
+    "Pairs quantitative gas chromatography ethylene profiling (n = 4 to 10 across assays) with total leaf-extract ACO enzyme activity measurements (n = 5), firefly luciferase protein-stabilization imaging (n = 6), anti-luciferase immunoblotting, and qRT-PCR of ethylene biosynthesis, signaling, and defense markers."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline of 45 curated peer-reviewed studies (2018-2026), Xanthomonas is represented by X. euvesicatoria (XopAU), X. oryzae (iTALEs, XopN), and X. campestris (XopR, XopJ6), and plant hormone manipulation is represented by jasmonate activation via Ralstonia solanacearum RipE1 and JA/SA modulation via RipAF1. This preprint expands that baseline to the strawberry pathogen Xanthomonas fragariae, effector XopL, and host ACC oxidase stabilization promoting ethylene biosynthesis and disease susceptibility.",
+  "quality_tier": "Strong Experimental",
+  "badges": {
+    "native_host_tested": true,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "The manuscript lists host reference gene identifiers FvePR1 (FvH4_2g02920.1), FvePR5.3 (FvH4_6g16950.1), and FveGAPDH (XM_004287072.2); public repository deposition IDs or URLs for newly generated Y2H-Seq datasets or code are not reported in the preprint text."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Solid multi-assay experimental support in both Nicotiana benthamiana and natural host Fragaria vesca connects a convergent X. fragariae effector-host interaction hub to FveACO9 stabilization, ethylene elevation, and bacterial susceptibility; expands T3Epedia with a new Xanthomonas species, effector (XopL), and phytohormone-biosynthesis target."
+  }
+}

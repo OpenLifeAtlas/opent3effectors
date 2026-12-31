@@ -1,0 +1,16 @@
+{
+  "paper_id": "PMC7526919",
+  "pmcid": "PMC7526919",
+  "doi": "10.1371/journal.ppat.1008878",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_field_counts": {},
+  "interaction_mode": "pathogen_animal",
+  "effector_names": [
+    "TmeA",
+    "TarP"
+  ],
+  "notes": "Curated 5 primary_experimental claims from Results and Figures 1-7. Note discovery stratum in selected_vors_expansion.json mislabeled this paper as symbiont_rhizobia; corrected to pathogen_animal (Chlamydia trachomatis, obligate intracellular human pathogen). Source paper notes: mutant nomenclature alternates between tmeA-lx and tmeA::lx across text/figures; Fig 5 prose says tmeA-lx GBD comp 'did not restore' invasion though plot shows partial rise (~10% to ~20% vs ~44% WT, ***P<0.001 vs WT); Results p.9 defines filopodia as 3-35 um while Fig 6B top y-axis spans 0-15 um and Fig 6 caption omits exact test/p-value for '**'; Methods p.14 has stray paren in 'serovar D/UW-3/CX)'. Relative file paths only; zero absolute workspace-root paths."
+}

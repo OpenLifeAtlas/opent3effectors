@@ -1,0 +1,426 @@
+[
+  {
+    "claim_id": "PMC13355344-C1",
+    "paper_id": "PMC13355344",
+    "claim_type": "primary_experimental",
+    "doi": "10.1186/s13567-026-01814-x",
+    "pmid": "42432736",
+    "pmcid": "PMC13355344",
+    "title": "Hemolysin EthA is an Edwardsiella T3SS effector that induces PANoptosis in macrophages.",
+    "authors": [
+      "Tang PY",
+      "Jiang XL",
+      "Zhou XY",
+      "He TT",
+      "Nie P",
+      "Xie HX"
+    ],
+    "journal": "Veterinary research",
+    "pub_date": "2026-07-11",
+    "pub_year": 2026,
+    "effector_names": [
+      "EthA"
+    ],
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Teleost fish",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Epithelioma papillosum cyprini (EPC) cell infection",
+      "CyaA translocation cAMP ELISA",
+      "Triton X-100 cell fractionation immunoblot",
+      "in vitro secretion immunoblot (ECP/TBP)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Cell-associated TPS hemolysin identified as a T3SS substrate secreted and translocated into host cells primarily in an EsaN-dependent manner.",
+    "experimental_methods": [
+      "chromosomal 2HA/3FLAG epitope tagging",
+      "λ Red Fur-box deletion (ΔFur box-PethB)",
+      "CyaA translocation assay",
+      "cell fractionation immunoblotting"
+    ],
+    "key_claim": "In Edwardsiella piscicida PPD130/91, hemolysin EthA is secreted into culture supernatants and translocated into EPC host cells primarily in a T3SS (EsaN)-dependent manner, with EthA1-338 aa::CyaA generating 272.8 ± 38.87 fmol/μg cAMP in WT versus 120.8 ± 12.37 fmol/μg in ΔesaN.",
+    "quantitative_or_control_evidence": "CyaA assay at 2 hpi in EPC cells: WT/pACYC-ethA1-338 aa::cyaA 272.8 ± 38.87 fmol/μg vs ΔesaN 120.8 ± 12.37 fmol/μg (**P<0.01); positive control WT/pACYC-eseG::cyaA 497.6 ± 52.17 vs negative control ΔesaN 8.369 ± 1.75 fmol/μg (***P<0.001, Fig. 1D); ECP secretion normalized to EvpC across n=3 experiments with DnaK negative lysis control (Fig. 1B-C); Triton X-100 soluble fraction confirmed translocation (Fig. 1E).",
+    "section_locator": "Results, Figure 1A-E, pages 6-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC13355344",
+      "file_path": "t3epedia/downloads/PMC13355344/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "The cAMP levels were 272.8 ± 38.87 fmol/μg in WT/ pACYC-ethA1-338 aa::cyaA-infected cells; in contrast, significantly lower levels of cAMP (120.8 ± 12.37 fmol/ μg) were observed in the ΔesaN /pACYC-ethA1-338 aa::cyaA-infected cells.",
+      "fields": {
+        "key_claim": {
+          "target_text": "The cAMP levels were 272.8 ± 38.87 fmol/μg in WT/ pACYC-ethA1-338 aa::cyaA-infected cells; in contrast, significantly lower levels of cAMP (120.8 ± 12.37 fmol/ μg) were observed in the ΔesaN /pACYC-ethA1-338 aa::cyaA-infected cells.",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "hemolysin EthA is a T3SS substrate",
+          "normalized": [
+            "EthA"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "positive control (497.6 ± 52.17 fmol/μg protein)",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "whose secretion and translocation depend primarily on an active T3SS.",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13355344-C2",
+    "paper_id": "PMC13355344",
+    "claim_type": "primary_experimental",
+    "doi": "10.1186/s13567-026-01814-x",
+    "pmid": "42432736",
+    "pmcid": "PMC13355344",
+    "title": "Hemolysin EthA is an Edwardsiella T3SS effector that induces PANoptosis in macrophages.",
+    "authors": [
+      "Tang PY",
+      "Jiang XL",
+      "Zhou XY",
+      "He TT",
+      "Nie P",
+      "Xie HX"
+    ],
+    "journal": "Veterinary research",
+    "pub_date": "2026-07-11",
+    "pub_year": 2026,
+    "effector_names": [
+      "EthA"
+    ],
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Teleost fish",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "murine J774A.1 macrophage infection (MOI 10, 3 h)",
+      "immunoblotting (caspase-1 p20, cleaved GSDMD)",
+      "LDH release assay",
+      "MCC950 NLRP3 inhibition assay"
+    ],
+    "host_targets_or_substrates": [
+      "NLRP3 inflammasome (downstream pathway)"
+    ],
+    "biochemical_activity_or_function": "T3SS-translocated EthA triggers pyroptosis (caspase-1 p20 cleavage, GSDMD cleavage, LDH release) in murine macrophages, partially mediated by the NLRP3 inflammasome.",
+    "experimental_methods": [
+      "Western blotting with densitometry",
+      "LDH cytotoxicity assay",
+      "pharmacological NLRP3 inhibition (700 μM MCC950)",
+      "two-tailed Student's t-test"
+    ],
+    "key_claim": "Infection of murine J774A.1 macrophages with EthA-overexpressing ΔFur box-PethB induced T3SS-dependent pyroptosis (elevated caspase-1 p20, cleaved GSDMD, and LDH release vs WT, ΔesaN, and ΔesaNΔFur box-PethB), partially reduced by the NLRP3 inhibitor MCC950 (700 μM).",
+    "quantitative_or_control_evidence": "MOI 10, 3 hpi, representative of 3 independent experiments; Fig. 2B densitometry vs WT=1.00: p20 1.74 (ΔFur box-PethB), 0.46 (ΔesaN), 0.47 (ΔesaNΔFur box-PethB); cleaved GSDMD 1.37 (ΔFur box-PethB), 0.37 (ΔesaN), 0.53 (ΔesaNΔFur box-PethB); LDH release *P<0.05 vs WT and ***P<0.001 vs ΔesaNΔFur box-PethB (Fig. 2C); 700 μM MCC950 reduced p20 from 1.47 to 1.10 (Fig. 2D).",
+    "section_locator": "Results, Figure 2A-D, pages 8-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC13355344",
+      "file_path": "t3epedia/downloads/PMC13355344/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "resulted in significantly higher steady-state protein levels of p20 (cleaved caspase-1) than did infection with the WT strain; p20 was barely detectable in J774A.1 cells infected with either the ΔesaN strain or the ΔesaNΔFur box-PethB strain",
+      "fields": {
+        "key_claim": {
+          "target_text": "resulted in significantly higher steady-state protein levels of p20 (cleaved caspase-1) than did infection with the WT strain; p20 was barely detectable in J774A.1 cells infected with either the ΔesaN strain or the ΔesaNΔFur box-PethB strain",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "T3SS-translocated EthA induces pyroptosis",
+          "normalized": [
+            "EthA"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "partially mediated by the NLRP3 inflammasome pathway.",
+          "normalized": [
+            "NLRP3 inflammasome (downstream pathway)"
+          ],
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "pre-treated with 700 μM of the MCC950 drug",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "cell rupture was induced by T3SS-translocated EthA.",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13355344-C3",
+    "paper_id": "PMC13355344",
+    "claim_type": "primary_experimental",
+    "doi": "10.1186/s13567-026-01814-x",
+    "pmid": "42432736",
+    "pmcid": "PMC13355344",
+    "title": "Hemolysin EthA is an Edwardsiella T3SS effector that induces PANoptosis in macrophages.",
+    "authors": [
+      "Tang PY",
+      "Jiang XL",
+      "Zhou XY",
+      "He TT",
+      "Nie P",
+      "Xie HX"
+    ],
+    "journal": "Veterinary research",
+    "pub_date": "2026-07-11",
+    "pub_year": 2026,
+    "effector_names": [
+      "EthA"
+    ],
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Teleost fish",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "murine J774A.1 macrophage infection (MOI 10, 3 h)",
+      "TUNEL fluorescence assay",
+      "immunoblotting (cleaved caspase-3, p-MLKL)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3SS-translocated EthA induces apoptosis (cleaved caspase-3, TUNEL-positive DNA fragmentation) and necroptosis (p-MLKL Ser345) alongside pyroptosis, representing PANoptosis in murine macrophages.",
+    "experimental_methods": [
+      "TUNEL assay",
+      "Western blotting with densitometry",
+      "one-way ANOVA (Duncan's multiple range test)"
+    ],
+    "key_claim": "In J774A.1 macrophages, ΔFur box-PethB induced T3SS-dependent apoptosis and necroptosis—raising TUNEL-positive cells to 8.59±0.54% (vs 4.67±0.3% WT, 1.9±0.2% ΔesaN, and 1.73±0.17% ΔesaNΔFur box-PethB) alongside cleaved caspase-3 and phosphorylated MLKL—establishing PANoptosis induction.",
+    "quantitative_or_control_evidence": "TUNEL-positive infected cells (Fig. 2G, ***P<0.001): ΔFur box-PethB/RFP 8.59±0.54%, WT/RFP 4.67±0.3%, ΔesaN/RFP 1.9±0.2%, ΔesaNΔFur box-PethB/RFP 1.73±0.17%; densitometry vs WT=1.00: cleaved caspase-3 1.40 vs 0.69 (ΔesaN) and 0.94 (ΔesaNΔFur box-PethB) (Fig. 2E); p-MLKL 2.21 vs 0.00 (ΔesaN) and 0.00 (ΔesaNΔFur box-PethB) (Fig. 2H).",
+    "section_locator": "Results, Figure 2E-H, pages 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC13355344",
+      "file_path": "t3epedia/downloads/PMC13355344/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "8.59±0.54% of the J774A.1 cells were TUNEL-positive following infection with the ΔFur box-PethB/RFP strain.",
+      "fields": {
+        "key_claim": {
+          "target_text": "8.59±0.54% of the J774A.1 cells were TUNEL-positive following infection with the ΔFur box-PethB/RFP strain.",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "translocation of EthA via the T3SS induces pyroptosis, apoptosis and necroptosis",
+          "normalized": [
+            "EthA"
+          ],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "WT/ RFP strain (4.67±0.3%), ΔesaN/RFP strain (1.9±0.2%) and ΔesaNΔFur box-PethB/RFP strain (1.73±0.17%)",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "reflecting the stimulation of PANoptosis.",
+          "page_number": 10
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13355344-C4",
+    "paper_id": "PMC13355344",
+    "claim_type": "primary_experimental",
+    "doi": "10.1186/s13567-026-01814-x",
+    "pmid": "42432736",
+    "pmcid": "PMC13355344",
+    "title": "Hemolysin EthA is an Edwardsiella T3SS effector that induces PANoptosis in macrophages.",
+    "authors": [
+      "Tang PY",
+      "Jiang XL",
+      "Zhou XY",
+      "He TT",
+      "Nie P",
+      "Xie HX"
+    ],
+    "journal": "Veterinary research",
+    "pub_date": "2026-07-11",
+    "pub_year": 2026,
+    "effector_names": [
+      "EthA"
+    ],
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Teleost fish",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "murine J774A.1 macrophage infection (MOI 10, 3 h)",
+      "immunoblotting (p-TAK1 Ser412, p-p65 Ser536)",
+      "immunofluorescence p65 nuclear translocation assay"
+    ],
+    "host_targets_or_substrates": [
+      "TAK1 (p-Ser412 signaling pathway)",
+      "NF-κB p65 (p-Ser536 signaling pathway)"
+    ],
+    "biochemical_activity_or_function": "Inhibits phosphorylation of TAK1 (Ser412) and NF-κB p65 (Ser536) and blocks nuclear translocation of p65 in murine macrophages (direct physical binding not tested).",
+    "experimental_methods": [
+      "Western blotting with densitometry",
+      "anti-p65 immunofluorescence microscopy",
+      "one-way ANOVA (Duncan's multiple range test)"
+    ],
+    "key_claim": "In J774A.1 macrophages, EthA-overexpressing ΔFur box-PethB suppressed TAK1 (Ser412) and p65 (Ser536) phosphorylation in a T3SS-dependent manner and reduced nuclear p65 translocation to 9.31±0.08% versus 24.27%±1.19% (WT), 59.08%±2.60% (ΔesaN), and 68.18%±0.81% (ΔesaNΔFur box-PethB).",
+    "quantitative_or_control_evidence": "Densitometry vs WT=1.00 (Fig. 3A-B): p-TAK1 0.86 (ΔFur box-PethB) vs 1.01 (ΔesaN), 1.04 (ΔesaNΔFur box-PethB), 1.07 (ΔethA); p-p65 0.52 (ΔFur box-PethB) vs 0.69 (ΔesaN), 0.91 (ΔesaNΔFur box-PethB); nuclear p65-positive cells (Fig. 3D, *P<0.05, ***P<0.001): 9.31±0.08% vs 24.27%±1.19% (WT), 59.08%±2.60% (ΔesaN), 68.18%±0.81% (ΔesaNΔFur box-PethB).",
+    "section_locator": "Results, Figure 3A-D, pages 10-11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC13355344",
+      "file_path": "t3epedia/downloads/PMC13355344/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "9.31±0.08% of cells infected with the ΔFur box-PethB strain underwent p65 nuclear translocation; this is significantly lower than the 24.27%±1.19% observed in cells infected with the WT strain",
+      "fields": {
+        "key_claim": {
+          "target_text": "9.31±0.08% of cells infected with the ΔFur box-PethB strain underwent p65 nuclear translocation; this is significantly lower than the 24.27%±1.19% observed in cells infected with the WT strain",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "T3SS-translocated EthA inhibits TAK1 phosphorylation.",
+          "normalized": [
+            "EthA"
+          ],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TAK1 and phosphorylated TAK1 (Ser412)",
+          "normalized": [
+            "TAK1 (p-Ser412 signaling pathway)",
+            "NF-κB p65 (p-Ser536 signaling pathway)"
+          ],
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "ΔesaN strain (59.08%±2.60%) or the ΔesaNΔFur box-PethB strain (68.18%±0.81%)",
+          "page_number": 10
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "suppresses the phosphorylation of TAK1 and inhibits the NF-κB signaling pathway.",
+          "page_number": 10
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13355344-C5",
+    "paper_id": "PMC13355344",
+    "claim_type": "primary_experimental",
+    "doi": "10.1186/s13567-026-01814-x",
+    "pmid": "42432736",
+    "pmcid": "PMC13355344",
+    "title": "Hemolysin EthA is an Edwardsiella T3SS effector that induces PANoptosis in macrophages.",
+    "authors": [
+      "Tang PY",
+      "Jiang XL",
+      "Zhou XY",
+      "He TT",
+      "Nie P",
+      "Xie HX"
+    ],
+    "journal": "Veterinary research",
+    "pub_date": "2026-07-11",
+    "pub_year": 2026,
+    "effector_names": [
+      "EthA"
+    ],
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Teleost fish",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "zebrafish larvae (Danio rerio, 4 dpf) immersion infection model",
+      "CFU bacterial load quantification"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Enhances virulence and bacterial fitness of E. piscicida in vivo in zebrafish larvae.",
+    "experimental_methods": [
+      "zebrafish immersion challenge (2.5x10^8 CFU/mL, 6 h)",
+      "72 h survival monitoring",
+      "pooled CFU plating (10 larvae/sample)",
+      "one-way ANOVA and Student's t-test"
+    ],
+    "key_claim": "In 4-dpf zebrafish larvae infected by immersion (2.5×10^8 CFU/mL), ΔethA significantly improved 3-day survival (76.27% vs 56.29% WT), whereas EthA-overexpressing ΔFur box-PethB lowered survival (34.51%) and increased larval bacterial loads at 24 and 48 hpi.",
+    "quantitative_or_control_evidence": "30 larvae/infection, 3 repeats (Fig. 4A): ΔethA 76.27%, WT 56.29%, ΔFur box-PethB 34.51% (ΔesaNΔFur box-PethB control markedly attenuated in Fig. 4A); pooled CFU load (10 larvae/sample) significantly higher for ΔFur box-PethB vs WT at 24 hpi (**P<0.01) and 48 hpi (***P<0.001, Fig. 4B).",
+    "section_locator": "Results, Figure 4A-B, pages 10, 12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC13355344",
+      "file_path": "t3epedia/downloads/PMC13355344/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "The survival rate of those infected with the ΔethA strain was significantly higher (76.27%) than that infected with the WT strain (56.29%).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The survival rate of those infected with the ΔethA strain was significantly higher (76.27%) than that infected with the WT strain (56.29%).",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "EthA improves the fitness of E. piscicida in vivo.",
+          "normalized": [
+            "EthA"
+          ],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "significantly lower for larvae infected with the ΔFur box-PethB strain (34.51%)",
+          "page_number": 10
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "contributes to the fitness of E. piscicida in in vivo",
+          "page_number": 10
+        }
+      }
+    }
+  }
+]

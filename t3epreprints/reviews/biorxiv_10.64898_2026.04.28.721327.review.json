@@ -1,0 +1,52 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.04.28.721327",
+  "doi": "10.64898/2026.04.28.721327",
+  "title": "The Shigella E3 ubiquitin ligase IpaH7.8 reprograms host kinase signaling to suppress NOX2-dependent oxidative burst responses in human monocytes",
+  "server": "biorxiv",
+  "v1_date": "2026-05-01",
+  "bacterial_species": "Shigella flexneri strain M90T",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens"
+  ],
+  "assay_systems": [
+    "HeLa cells",
+    "HEK293T cells",
+    "THP-1-derived macrophages",
+    "ASC::GFP THP-1 reporter cells",
+    "primary human monocytes",
+    "primary human monocyte-derived macrophages (hMDMs)",
+    "in vitro ubiquitination assay",
+    "bulk poly(A) RNA-seq",
+    "PamGene PamChip PTK and STK kinome arrays",
+    "DCFDA cellular ROS assay",
+    "AlphaFold structural modeling and electrostatic surface visualization"
+  ],
+  "effector_names": [
+    "IpaH7.8",
+    "IpaH9.8",
+    "YopM"
+  ],
+  "experimental_outputs_summary": "This preprint characterizes recombinant Shigella flexneri M90T LPX effector IpaH7.8 (rIpaH7.8) as an autonomously cell-penetrating E3 ubiquitin ligase that enters HeLa, HEK293T, THP-1, and primary human monocytes independently of T3SS via its N-terminal two-α-helix protein transduction domain (aa 1–57) and lipid-raft/actin-dependent macropinocytosis. Following endosomal escape into the cytosol, the C-terminal NEL domain remains catalytically active, selectively polyubiquitinating endogenous GSDMD (while leaving GLMN unmodified) and reducing LPS+nigericin-stimulated IL-1β release in THP-1 cells and primary human monocytes without affecting ASC::GFP speck formation. Integrated bulk RNA-seq (GSE324547) and PamGene PTK/STK kinome profiling in LPS-stimulated primary human monocytes identify NEL-dependent transcriptional and kinase remodeling (28 differential kinases including PRKCD, PRKCA, PRKACA, AKT2/3, and CAMK2 family members) converging on NOX2 subunits (NCF1/p47phox, p40phox, gp91phox) and NCF1 (Ser328) phosphorylation. Functional DCFDA assays confirm that catalytically active rIpaH7.8—and not the NEL-deleted ΔC variant—significantly suppresses LPS+PMA-induced intracellular ROS production in primary human monocytes.",
+  "strengths": [
+    "Pairs domain-deletion constructs (ΔN, ΔC), heterologous cargo fusion (2αH-IpaH7.8-GFP), endocytic inhibitors, naphthofluorescein endosomal escape assays, and subcellular fractionation to delineate T3SS-independent uptake and cytosolic entry (Figure 2, Supplemental Figures S1–S2).",
+    "Combines biochemical ubiquitination, 3xFLAG pulldown, TUBE/USP2 deubiquitinase profiling, ASC::GFP speck analysis, and IL-1β ELISA across both THP-1 macrophages and primary human monocytes from 6–7 donors (Figure 3).",
+    "Integrates donor-pooled bulk poly(A) RNA-seq (deposited as GSE324547) with PamGene PTK and STK peptide-array kinome profiling using matched unstimulated, LPS-only, rIpaH7.8, and rIpaH7.8ΔC contrasts (Figures 4–7, Supplemental Tables 1 and 3).",
+    "Follows multi-omic pathway convergence directly with a DCFDA cellular ROS assay demonstrating NEL-dependent suppression of oxidative burst responses in primary human monocytes (Figure 8)."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline, Shigella flexneri is represented by OspB (PMC9239218), OspC1, and OspD3 (PMC7459423), while bacterial E3 ubiquitin ligase activity is represented by the plant effector RipAW (PMC10779406). IpaH7.8 expands this baseline with an animal-pathogen LPX/NEL E3 ligase, autonomous cell-penetrating effector delivery, and combined transcriptomic–kinome suppression of the human monocyte NOX2 oxidative burst axis.",
+  "quality_tier": "Strong Experimental",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": true,
+    "open_data_or_code": true,
+    "data_and_resources_note": "Primary human monocyte RNA-seq dataset is deposited in NCBI GEO under accession GSE324547; AlphaFold modeling references UniProt P18014. Differential gene lists and upstream kinase statistics are provided in Supplemental Tables 1 and 3."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Integrates controlled uptake, biochemical ubiquitination, cytokine ELISA, public RNA-seq (GSE324547), PamGene kinome profiling, and ROS assays in primary human monocytes to characterize an LPX/NEL cell-penetrating effector and NOX2 suppression pathway not previously represented in T3Epedia."
+  }
+}

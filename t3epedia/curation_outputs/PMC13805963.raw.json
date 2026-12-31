@@ -1,0 +1,445 @@
+[
+  {
+    "claim_id": "PMC13805963-C1",
+    "paper_id": "PMC13805963",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1014820",
+    "pmid": "43050485",
+    "pmcid": "PMC13805963",
+    "title": "IncD is an essential type III effector that supports Chlamydia propagation.",
+    "authors": [
+      "D'Spain SK",
+      "Adcox HE",
+      "Phan LP",
+      "Steiner ES",
+      "Wolf K",
+      "Hanada K",
+      "Derré I"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2026-11-18",
+    "pub_year": 2026,
+    "effector_names": [
+      "IncD"
+    ],
+    "bacterial_species": "Chlamydia trachomatis LGV type II strain L2/434/Bu (VR-902B)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell infection",
+      "FRAEM/FLAEM allelic exchange mutagenesis",
+      "confocal immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "CERT (COL4A3BP)"
+    ],
+    "biochemical_activity_or_function": "Inclusion membrane T3SS effector that recruits host ceramide transfer protein CERT to the inclusion membrane via interaction with the CERT PH domain, requiring C-terminal cytosolic residues L107, W109, and N110.",
+    "experimental_methods": [
+      "FRAEM/FLAEM mutagenesis",
+      "site-directed alanine mutagenesis (L107A/W109A/N110A)",
+      "aTc-inducible complementation",
+      "confocal microscopy"
+    ],
+    "key_claim": "In conditional Chlamydia trachomatis ΔincD mutants at 24 hpi, endogenous CERT was not detected on inclusions without complementation, and wild-type IncD-3xF—but not the L107A/W109A/N110A mutant (IncD LWN-3xF)—rescued CERT recruitment.",
+    "quantitative_or_control_evidence": "n=3 independent experiments (100 inclusions/condition/replicate); WT C. trachomatis recruited CERT to 100% of inclusions regardless of aTc; ER-inclusion MCS markers VAPA and STIM1 remained recruited in the conditional mutant (S3 Fig).",
+    "section_locator": "Results, Figure 1A-B, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC13805963",
+      "file_path": "t3epedia/downloads/PMC13805963/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "However, CERT was not detected on the inclusion in the absence of complementation, and only IncD WT-3xF, but not IncD LWN-3xF, rescued this phenotype (Fig 1A and 1B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "However, CERT was not detected on the inclusion in the absence of complementation, and only IncD WT-3xF, but not IncD LWN-3xF, rescued this phenotype (Fig 1A and 1B).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "IncD WT-3xF, but not IncD LWN-3xF",
+          "normalized": [
+            "IncD"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis lymphogranuloma venerum (LGV) type II was obtained from ATCC (L2/434/Bu VR-902B).",
+          "normalized": "Chlamydia trachomatis LGV type II strain L2/434/Bu (VR-902B)",
+          "page_number": 14
+        },
+        "host_targets_or_substrates": {
+          "target_text": "CERT localized to 100% of the inclusions",
+          "normalized": [
+            "CERT (COL4A3BP)"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "n=3 independent experiments",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "IncD is necessary to recruit CERT to the inclusion membrane",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13805963-C2",
+    "paper_id": "PMC13805963",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1014820",
+    "pmid": "43050485",
+    "pmcid": "PMC13805963",
+    "title": "IncD is an essential type III effector that supports Chlamydia propagation.",
+    "authors": [
+      "D'Spain SK",
+      "Adcox HE",
+      "Phan LP",
+      "Steiner ES",
+      "Wolf K",
+      "Hanada K",
+      "Derré I"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2026-11-18",
+    "pub_year": 2026,
+    "effector_names": [
+      "IncD"
+    ],
+    "bacterial_species": "Chlamydia trachomatis LGV type II strain L2/434/Bu (VR-902B)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell infection",
+      "epifluorescence microscopy",
+      "IFU progeny assay",
+      "LDH cytotoxicity release assay"
+    ],
+    "host_targets_or_substrates": [
+      "CERT (COL4A3BP)"
+    ],
+    "biochemical_activity_or_function": "Maintains inclusion growth, infectious progeny production, inclusion membrane stability, and host cell integrity during intracellular development.",
+    "experimental_methods": [
+      "live inclusion lysis scoring",
+      "IFU titration",
+      "LDH release assay",
+      "one-way ANOVA with Dunnett's test"
+    ],
+    "key_claim": "At 48 hpi, uncomplemented conditional Chlamydia trachomatis ΔincD mutants showed ~10% premature inclusion lysis (rescued by IncD WT-3xF), whereas IncD LWN-3xF mutants displayed 80% lysed inclusions alongside elevated host-cell LDH release.",
+    "quantitative_or_control_evidence": "n=3 independent experiments (100 inclusions/condition for lysis); ~10% lysed inclusions without IncD WT-3xF vs 80% lysed inclusions with or without IncD LWN-3xF at 48 hpi (p<0.0001 in Fig. 2C); LDH release mirrored lysis (Fig. 2D, p<0.01 uncomplemented ΔincD, p<0.0001 LWN-3xF).",
+    "section_locator": "Results, Figure 2C-D, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC13805963",
+      "file_path": "t3epedia/downloads/PMC13805963/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "In contrast, 80% of Ct ∆incD mutant inclusions had lysed in the presence or absence of IncD LWN-3xF expression (Fig 2C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In contrast, 80% of Ct ∆incD mutant inclusions had lysed in the presence or absence of IncD LWN-3xF expression (Fig 2C).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "IncD LWN-3xF",
+          "normalized": [
+            "IncD"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis lymphogranuloma venerum (LGV) type II was obtained from ATCC (L2/434/Bu VR-902B).",
+          "normalized": "Chlamydia trachomatis LGV type II strain L2/434/Bu (VR-902B)",
+          "page_number": 14
+        },
+        "host_targets_or_substrates": {
+          "target_text": "IncD-CERT interaction",
+          "normalized": [
+            "CERT (COL4A3BP)"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "~10% of the inclusions had already lysed in the conditional Ct ∆incD mutant",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "stability of the inclusion, and integrity of infected cells.",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13805963-C3",
+    "paper_id": "PMC13805963",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1014820",
+    "pmid": "43050485",
+    "pmcid": "PMC13805963",
+    "title": "IncD is an essential type III effector that supports Chlamydia propagation.",
+    "authors": [
+      "D'Spain SK",
+      "Adcox HE",
+      "Phan LP",
+      "Steiner ES",
+      "Wolf K",
+      "Hanada K",
+      "Derré I"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2026-11-18",
+    "pub_year": 2026,
+    "effector_names": [
+      "IncD"
+    ],
+    "bacterial_species": "Chlamydia trachomatis LGV type II strain L2/434/Bu (VR-902B)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell infection",
+      "rapamycin-inducible FKBP-FRB dimerization system",
+      "serial passage IFU assay",
+      "RT-qPCR"
+    ],
+    "host_targets_or_substrates": [
+      "CERT (COL4A3BP)"
+    ],
+    "biochemical_activity_or_function": "Essential T3SS effector whose sole requirement for sustained intracellular propagation is bypassed by artificial recruitment of CERT (FKBP-CERTΔPH) to the inclusion membrane.",
+    "experimental_methods": [
+      "FKBP-FRB rapamycin-inducible recruitment",
+      "RT-qPCR",
+      "serial passage IFU quantification",
+      "two-way ANOVA with Tukey's test"
+    ],
+    "key_claim": "Complete loss of incD in Ct ΔincD IncATM-FRB eliminated infectious progeny by passage 3 in FKBP-expressing HeLa cells, whereas rapamycin-inducible recruitment of FKBP-CERTΔPH sustained infectious progeny production across three passages.",
+    "quantitative_or_control_evidence": "incD transcripts below limit of detection and ~4,000-fold reduced vs WT (****p<0.0001, Fig. 3B), while incG was unaffected; n=3 independent experiments; WT Ct IncATM-FRB remained stable in both cell lines while Ct ΔincD IncATM-FRB produced no detectable IFUs at P3 in FKBP cells (Fig. 3C, p<0.05).",
+    "section_locator": "Results, Figure 3B-C, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC13805963",
+      "file_path": "t3epedia/downloads/PMC13805963/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "whereas Ct ∆incD IncATM-FRB exhibited a progressive decrease in infectivity, with no infectious progeny detected by passage three.",
+      "fields": {
+        "key_claim": {
+          "target_text": "whereas Ct ∆incD IncATM-FRB exhibited a progressive decrease in infectivity, with no infectious progeny detected by passage three.",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "incD transcript levels were below the limit of detection and ~ 4,000-fold reduced compared to a WT strain",
+          "normalized": [
+            "IncD"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis lymphogranuloma venerum (LGV) type II was obtained from ATCC (L2/434/Bu VR-902B).",
+          "normalized": "Chlamydia trachomatis LGV type II strain L2/434/Bu (VR-902B)",
+          "page_number": 14
+        },
+        "host_targets_or_substrates": {
+          "target_text": "FKBP-CERT∆PH-expressing cells",
+          "normalized": [
+            "CERT (COL4A3BP)"
+          ],
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "4,000-fold reduced compared to a WT strain",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "IncD is essential for sustaining productive Ct infection in host cells over time.",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13805963-C4",
+    "paper_id": "PMC13805963",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1014820",
+    "pmid": "43050485",
+    "pmcid": "PMC13805963",
+    "title": "IncD is an essential type III effector that supports Chlamydia propagation.",
+    "authors": [
+      "D'Spain SK",
+      "Adcox HE",
+      "Phan LP",
+      "Steiner ES",
+      "Wolf K",
+      "Hanada K",
+      "Derré I"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2026-11-18",
+    "pub_year": 2026,
+    "effector_names": [
+      "IncD"
+    ],
+    "bacterial_species": "Chlamydia trachomatis LGV type II strain L2/434/Bu (VR-902B)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "CERT KO HeLa cell infection",
+      "rapamycin-inducible FKBP-FRB dimerization system",
+      "serial passage IFU assay"
+    ],
+    "host_targets_or_substrates": [
+      "CERT (COL4A3BP)"
+    ],
+    "biochemical_activity_or_function": "Functions epistatically with inclusion-localized CERT; restoring inclusion-localized CERT lacking its Golgi-binding PH domain suffices for propagation without IncD.",
+    "experimental_methods": [
+      "isogenic CERT KO host genetics",
+      "FKBP-FRB dimerization",
+      "serial passage IFU quantification",
+      "two-way ANOVA with Tukey's test"
+    ],
+    "key_claim": "In CERT KO HeLa cells, WT and ΔincD C. trachomatis showed similar non-additive growth defects that were both rescued by inclusion-targeted FKBP-CERTΔPH (but not FKBP alone), demonstrating that the IncD-CERT inclusion pathway is essential and non-redundant with Golgi CERT trafficking.",
+    "quantitative_or_control_evidence": "n=3 independent experiments; no infectious Ct ΔincD IncATM-FRB recovered after 2 passages in isogenic WT cells; in CERT KO cells, both WT and ΔincD failed by P2 with or without FKBP and were rescued by FKBP-CERTΔPH (Fig. 3D, two-way ANOVA with Tukey's test, p<0.05).",
+    "section_locator": "Results, Figure 3D, page 9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC13805963",
+      "file_path": "t3epedia/downloads/PMC13805963/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "However, expression of FKBP-CERT∆PH rescued the growth defect of both WT and ∆incD mutant bacteria in CERT KO cells.",
+      "fields": {
+        "key_claim": {
+          "target_text": "However, expression of FKBP-CERT∆PH rescued the growth defect of both WT and ∆incD mutant bacteria in CERT KO cells.",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "validating that IncD and CERT function together",
+          "normalized": [
+            "IncD"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis lymphogranuloma venerum (LGV) type II was obtained from ATCC (L2/434/Bu VR-902B).",
+          "normalized": "Chlamydia trachomatis LGV type II strain L2/434/Bu (VR-902B)",
+          "page_number": 14
+        },
+        "host_targets_or_substrates": {
+          "target_text": "CERT KO cells",
+          "normalized": [
+            "CERT (COL4A3BP)"
+          ],
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "while no infectious Ct ∆incD IncATM-FRB bacteria were recovered after 2 passages",
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "restoring CERT recruitment to the inclusion alone is sufficient for sustaining infection",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13805963-C5",
+    "paper_id": "PMC13805963",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1014820",
+    "pmid": "43050485",
+    "pmcid": "PMC13805963",
+    "title": "IncD is an essential type III effector that supports Chlamydia propagation.",
+    "authors": [
+      "D'Spain SK",
+      "Adcox HE",
+      "Phan LP",
+      "Steiner ES",
+      "Wolf K",
+      "Hanada K",
+      "Derré I"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2026-11-18",
+    "pub_year": 2026,
+    "effector_names": [
+      "IncD"
+    ],
+    "bacterial_species": "Chlamydia muridarum strain Nigg",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "murine intravaginal infection model (female C3H/HeJ mice)",
+      "vaginal swab IFU titration",
+      "gross pathology scoring"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Required for productive genital tract shedding and upper reproductive tract pathology in vivo in mice (note: CERT dependence itself was demonstrated in cell culture, not directly tested in vivo).",
+    "experimental_methods": [
+      "intravaginal inoculation (5x10^5 IFUs)",
+      "vaginal swab IFU enumeration",
+      "day 63 gross pathology scoring",
+      "mixed-effects model and Fisher's exact test"
+    ],
+    "key_claim": "In intravaginally infected female C3H/HeJ mice, the complete Chlamydia muridarum ΔincD IncATM-FRB mutant failed to produce infectious vaginal shedding, and neither uncomplemented conditional ΔincD (0/15) nor complete ΔincD IncATM-FRB (0/10) caused upper genital tract gross pathology at day 63 pi.",
+    "quantitative_or_control_evidence": "2-3 independent experiments, 5 mice/group; day 63 gross pathology (oviduct/ovary fluid accumulation): WT 7/15 (~47%), complemented conditional ΔincD +aTc 6/15 (40%), uncomplemented conditional ΔincD -aTc 0/15 (**p<0.01 vs WT, *p<0.05 vs +aTc), complete ΔincD IncATM-FRB 0/10 (*p<0.05 vs WT) (Fig. 5B).",
+    "section_locator": "Results, Figure 5A-B, page 11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC13805963",
+      "file_path": "t3epedia/downloads/PMC13805963/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "Notably, the complete Cm ∆incD IncATM-FRB mutant failed to produce infectious progeny.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Notably, the complete Cm ∆incD IncATM-FRB mutant failed to produce infectious progeny.",
+          "page_number": 11
+        },
+        "effector_names": {
+          "target_text": "IncD is required for efficient in vivo infection and pathogenicity of Cm.",
+          "normalized": [
+            "IncD"
+          ],
+          "page_number": 11
+        },
+        "bacterial_species": {
+          "target_text": "C. muridarum Nigg was obtained from Michael Starnbach",
+          "normalized": "Chlamydia muridarum strain Nigg",
+          "page_number": 14
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "showed no detectable pathology",
+          "page_number": 11
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "IncD is essential for productive infection and disease development in vivo.",
+          "page_number": 11
+        }
+      }
+    }
+  }
+]

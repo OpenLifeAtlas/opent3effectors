@@ -1,0 +1,341 @@
+[
+  {
+    "claim_id": "preprints_org_10.20944_preprints202405.0436.v1-C1",
+    "paper_id": "preprints_org_10.20944_preprints202405.0436.v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.20944/preprints202405.0436.v1",
+    "server": "preprints_org",
+    "v1_date": "2024-05-08",
+    "pub_date": "2024-05-08",
+    "pub_year": 2024,
+    "title": "CopG1, a Novel Transcriptional Regulator Affecting Symbiosis in Bradyrhizobium sp. SUTN9-2",
+    "authors": [
+      "Wangthaisong P",
+      "Piromyou P",
+      "Songwattana P",
+      "Phimphong T",
+      "Songsaeng A",
+      "Pruksametanan N",
+      "Boonchuen P",
+      "Wongdee J",
+      "Teamtaisong K",
+      "Tittabutr P",
+      "Boonkerd N",
+      "Sato S",
+      "Teaumroong N"
+    ],
+    "effector_names": [],
+    "bacterial_species": "Bradyrhizobium sp. strain SUTN9-2",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Vigna radiata"
+    ],
+    "assay_systems": [
+      "Vigna radiata cv. SUT4 Leonard jar nodulation assay (7, 14, and 21 dpi)",
+      "acetylene reduction assay (ARA) by gas chromatography",
+      "confocal microscopy live/dead (SYTO9/PI/calcofluor) nodule imaging"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T4SS1-locus transcriptional regulator CopG1 (upstream regulator of nodD1/2, ttsI, and Nop expression in subsequent assays) is required for nodule organogenesis on V. radiata, distinct from paralog CopG2, TraG1, and VirD21",
+    "experimental_methods": [
+      "pNTPS129 double-crossover Ω-cassette deletion mutagenesis",
+      "nodule counting and stereomicroscopy (n = 5)",
+      "acetylene reduction assay (n = 5)",
+      "confocal SYTO9/PI/calcofluor live-dead microscopy"
+    ],
+    "key_claim": "In Vigna radiata cv. SUT4, deletion of Bradyrhizobium sp. SUTN9-2 copG1 (located in the chromosomal T4SS1 cluster) abolished nodule formation and nitrogenase activity (7–21 dpi) while live and dead bacteria were still detected in root cortex and vascular tissue. By contrast, ΔtraG1 and ΔvirD21 produced more (white) nodules at 7 dpi with symbiosome cell death before matching WT nodule counts at 21 dpi (with lower ARA in ΔvirD21), and ΔcopG2 produced smaller pink nodules in higher numbers at 14–21 dpi but significantly reduced nitrogenase activity.",
+    "quantitative_or_control_evidence": "Five biological replicates per treatment (mean ± SD, one-way ANOVA with Tukey's test, * P < 0.05, ** P < 0.01, *** P < 0.001) at 7, 14, and 21 dpi; WT SUTN9-2 served as positive control; three nodules per treatment imaged by confocal microscopy.",
+    "section_locator": "Results 3.1-3.2, Figure 1A-T, Figure 2A-J, pages 8-10",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "focused",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "taxon_specific",
+      "rationale": "Characterizes T4SS1-associated regulators (copG1, copG2) and components (traG1, virD21) in natural host legume V. radiata, setting up the regulatory link to symbiotic T3SS/Nop expression analyzed in Figures 3-6."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "preprints_org_10.20944_preprints202405.0436.v1",
+      "file_path": "t3epreprints/downloads/10.20944_preprints202405.0436.v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "copG1 is necessary for nodulation, while copG2 is crucial for nitrogenase",
+      "fields": {
+        "key_claim": {
+          "target_text": "copG1 is necessary for nodulation, while copG2 is crucial for nitrogenase",
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "Bradyrhizobium sp. SUTN9-2",
+          "normalized": "Bradyrhizobium sp. strain SUTN9-2",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values represent mean ± SD",
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "ΔcopG2 was able to produce pink nodules",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "preprints_org_10.20944_preprints202405.0436.v1-C2",
+    "paper_id": "preprints_org_10.20944_preprints202405.0436.v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.20944/preprints202405.0436.v1",
+    "server": "preprints_org",
+    "v1_date": "2024-05-08",
+    "pub_date": "2024-05-08",
+    "pub_year": 2024,
+    "title": "CopG1, a Novel Transcriptional Regulator Affecting Symbiosis in Bradyrhizobium sp. SUTN9-2",
+    "authors": [
+      "Wangthaisong P",
+      "Piromyou P",
+      "Songwattana P",
+      "Phimphong T",
+      "Songsaeng A",
+      "Pruksametanan N",
+      "Boonchuen P",
+      "Wongdee J",
+      "Teamtaisong K",
+      "Tittabutr P",
+      "Boonkerd N",
+      "Sato S",
+      "Teaumroong N"
+    ],
+    "effector_names": [],
+    "bacterial_species": "Bradyrhizobium sp. strain SUTN9-2",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Vigna radiata"
+    ],
+    "assay_systems": [
+      "in vitro liquid bacterial culture ± 20 μM genistein induction (24 h, 28°C)",
+      "qRT-PCR (16S rRNA internal control)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Positive regulation of flavonoid-inducible nodulation genes (nodA, nodC, nodD1, nodD2) and the T3SS master transcriptional regulator ttsI (distinct from unaffected nodB)",
+    "experimental_methods": [
+      "genistein induction (20 μM, 24 h)",
+      "qRT-PCR (2^-ΔΔCT, 16S rRNA normalization, n = 3 biological replicates in technical triplicate)"
+    ],
+    "key_claim": "In Bradyrhizobium sp. SUTN9-2, deletion of copG1 abolished detectable expression of nodA, nodC, nodD1, nodD2, and the T3SS transcriptional regulator ttsI under both uninduced and 20 μM genistein-induced conditions (WT+G induced ttsI ~5.7-fold in Fig. 3F), whereas nodB expression remained comparable between WT and ΔcopG1.",
+    "quantitative_or_control_evidence": "Three biological replicates in technical triplicate normalized to 16S rRNA (JN578804); Tukey's test (*** P < 0.001 for nodA/nodC/nodD1/nodD2, ** printed on Fig. 3F for ttsI).",
+    "section_locator": "Results 3.3, Figure 3A-F, pages 10-11",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "focused",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "taxon_specific",
+      "rationale": "Documents transcriptional dependence of the rhizobial T3SS master regulator ttsI and nodD1/2 on the T4SS1-cluster gene copG1 in Bradyrhizobium sp. SUTN9-2; T3Epedia covers rhizobial T3Es (NopP, NopL, NopD, NopAA, Bel2-5) downstream of TtsI."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "preprints_org_10.20944_preprints202405.0436.v1",
+      "file_path": "t3epreprints/downloads/10.20944_preprints202405.0436.v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "nodA, nodC, nodD1, and nodD2 genes were almost not expressed",
+      "fields": {
+        "key_claim": {
+          "target_text": "nodA, nodC, nodD1, and nodD2 genes were almost not expressed",
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "Bradyrhizobium sp. SUTN9-2",
+          "normalized": "Bradyrhizobium sp. strain SUTN9-2",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values represent mean ± SD (n = 3).",
+          "page_number": 11
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "expression level of ttsI",
+          "page_number": 10
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "preprints_org_10.20944_preprints202405.0436.v1-C3",
+    "paper_id": "preprints_org_10.20944_preprints202405.0436.v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.20944/preprints202405.0436.v1",
+    "server": "preprints_org",
+    "v1_date": "2024-05-08",
+    "pub_date": "2024-05-08",
+    "pub_year": 2024,
+    "title": "CopG1, a Novel Transcriptional Regulator Affecting Symbiosis in Bradyrhizobium sp. SUTN9-2",
+    "authors": [
+      "Wangthaisong P",
+      "Piromyou P",
+      "Songwattana P",
+      "Phimphong T",
+      "Songsaeng A",
+      "Pruksametanan N",
+      "Boonchuen P",
+      "Wongdee J",
+      "Teamtaisong K",
+      "Tittabutr P",
+      "Boonkerd N",
+      "Sato S",
+      "Teaumroong N"
+    ],
+    "effector_names": [],
+    "bacterial_species": "Bradyrhizobium sp. strain SUTN9-2",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Vigna radiata"
+    ],
+    "assay_systems": [
+      "in vitro liquid bacterial culture ± 20 μM genistein induction",
+      "qRT-PCR of T4SS structural genes trbE1 and traG1 (16S rRNA control)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Condition-dependent transcriptional repression of T4SS structural genes trbE1 and traG1 under non-symbiotic conditions and modulation upon flavonoid (genistein) induction",
+    "experimental_methods": [
+      "qRT-PCR (16S rRNA normalization, n = 3)",
+      "Student's t-test"
+    ],
+    "key_claim": "In Bradyrhizobium sp. SUTN9-2 grown without genistein, ΔcopG1 exhibited strongly elevated transcript levels of T4SS structural genes trbE1 and traG1 relative to WT; upon induction with 20 μM genistein, trbE1 expression decreased significantly in ΔcopG1 relative to WT (** P < 0.01) while traG1 showed no significant difference between WT and ΔcopG1 (ns).",
+    "quantitative_or_control_evidence": "Three biological replicates normalized to 16S rRNA (mean ± SD, Student's t-test: non-induced trbE1 *** P < 0.001, traG1 * P < 0.05; induced trbE1 ** P < 0.01, traG1 ns).",
+    "section_locator": "Results 3.4, Figure 4A-D, pages 11-12",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "focused",
+      "novelty_vs_t3epedia": "incremental_or_confirmatory",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "taxon_specific",
+      "rationale": "Quantifies condition-dependent regulation of T4SS1 structural genes by copG1 under non-induced versus genistein-induced conditions, providing context for the secretome shift in Figure 5."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "preprints_org_10.20944_preprints202405.0436.v1",
+      "file_path": "t3epreprints/downloads/10.20944_preprints202405.0436.v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "trbE1 and traG1 genes showed high expression levels under non",
+      "fields": {
+        "key_claim": {
+          "target_text": "trbE1 and traG1 genes showed high expression levels under non",
+          "page_number": 11
+        },
+        "bacterial_species": {
+          "target_text": "Bradyrhizobium sp. SUTN9-2",
+          "normalized": "Bradyrhizobium sp. strain SUTN9-2",
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values represent mean ± SD (n = 3).",
+          "page_number": 12
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "expression of the trbE1",
+          "page_number": 11
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "preprints_org_10.20944_preprints202405.0436.v1-C4",
+    "paper_id": "preprints_org_10.20944_preprints202405.0436.v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.20944/preprints202405.0436.v1",
+    "server": "preprints_org",
+    "v1_date": "2024-05-08",
+    "pub_date": "2024-05-08",
+    "pub_year": 2024,
+    "title": "CopG1, a Novel Transcriptional Regulator Affecting Symbiosis in Bradyrhizobium sp. SUTN9-2",
+    "authors": [
+      "Wangthaisong P",
+      "Piromyou P",
+      "Songwattana P",
+      "Phimphong T",
+      "Songsaeng A",
+      "Pruksametanan N",
+      "Boonchuen P",
+      "Wongdee J",
+      "Teamtaisong K",
+      "Tittabutr P",
+      "Boonkerd N",
+      "Sato S",
+      "Teaumroong N"
+    ],
+    "effector_names": [
+      "NopP",
+      "NopX"
+    ],
+    "bacterial_species": "Bradyrhizobium sp. strain SUTN9-2",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Vigna radiata"
+    ],
+    "assay_systems": [
+      "SDS-PAGE (12%) and LC-MS/MS (Mascot) analysis of 48 h genistein-induced culture supernatants (WT, ΔT4SS1, ΔcopG1)",
+      "qRT-PCR of nopX, dct, and nopP under 20 μM genistein induction (16S rRNA control)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Genistein-inducible secretion of T3SS translocon NopX and effector NopP (absent in ΔT4SS1 bands) and copG1-dependent transcription of nopX, nopP, and C4-dicarboxylate transporter dct",
+    "experimental_methods": [
+      "phenol/methanol-ammonium acetate supernatant protein precipitation (10 μg/lane, 12% SDS-PAGE)",
+      "in-gel trypsin digestion and Q-ToF LC-MS/MS with Mascot v2.6.0 (p ≤ 0.05)",
+      "qRT-PCR (n = 3, Student's t-test)"
+    ],
+    "key_claim": "In 48 h genistein-induced culture supernatants of Bradyrhizobium sp. SUTN9-2, LC-MS/MS matched WT band 1 to the T3SS translocon protein NopX (27% coverage) and WT band 6 to the T3SS effector NopP (18%), neither observed at corresponding positions in ΔT4SS1 (bands 2 and 7); WT (band 3) and ΔT4SS1 (band 4) matched the C4-dicarboxylate ABC transporter Dct (31%), whereas ΔcopG1 band 5 matched a glutamate/aspartate ABC transporter subunit (38%). qRT-PCR confirmed significant downregulation of nopX, dct, and nopP under 20 μM genistein in ΔcopG1 versus WT.",
+    "quantitative_or_control_evidence": "Mascot MS/MS hit selection threshold p ≤ 0.05 (sequence coverages: NopX 27%, NopP 18%, Dct 31%, glutamate/aspartate transporter 38%); qRT-PCR n = 3 normalized to 16S rRNA (Student's t-test: nopX ** P < 0.01, dct ** P < 0.01, nopP *** P < 0.001).",
+    "section_locator": "Results 3.5, Figure 5, Figure 6A-C, pages 12-14",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "focused",
+      "novelty_vs_t3epedia": "incremental_or_confirmatory",
+      "t3epedia_connection": "extends_existing_effector",
+      "utility_scope": "taxon_specific",
+      "rationale": "Extends genistein-inducible NopP and NopX expression/secretion monitoring to Bradyrhizobium sp. SUTN9-2 in relation to the T4SS1 locus and copG1; NopP is already characterized functionally in T3Epedia (PMC6081438, PMC10517198)."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "preprints_org_10.20944_preprints202405.0436.v1",
+      "file_path": "t3epreprints/downloads/10.20944_preprints202405.0436.v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "matched with the T3SS translocon protein, NopX (27%)",
+      "fields": {
+        "key_claim": {
+          "target_text": "matched with the T3SS translocon protein, NopX (27%)",
+          "page_number": 12
+        },
+        "effector_names": {
+          "target_text": "NopP (18%)",
+          "normalized": [
+            "NopP",
+            "NopX"
+          ],
+          "page_number": 12
+        },
+        "bacterial_species": {
+          "target_text": "Bradyrhizobium sp. SUTN9-2",
+          "normalized": "Bradyrhizobium sp. strain SUTN9-2",
+          "page_number": 12
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "down-regulated in ∆copG1 (Figure 6).",
+          "page_number": 13
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "expression of T3Es (nopP and nopX) and C4-dicarboxylate transporter (dct)",
+          "page_number": 13
+        }
+      }
+    }
+  }
+]

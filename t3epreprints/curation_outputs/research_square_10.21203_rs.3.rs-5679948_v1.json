@@ -1,0 +1,957 @@
+[
+  {
+    "paper_id": "research_square_10.21203_rs.3.rs-5679948_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-5679948_v1",
+    "claim_id": "research_square_10.21203_rs.3.rs-5679948_v1-C1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-5679948/v1",
+    "server": "research_square",
+    "v1_date": "2025-01-16",
+    "pub_date": "2025-01-16",
+    "pub_year": 2025,
+    "title": "Genetic design of soybean hosts and bradyrhizobial endosymbionts reduces N2O emissions from soybean farming",
+    "authors": [
+      "Imaizumi-Anraku H",
+      "Nishida H",
+      "Itakura M",
+      "Win K",
+      "Li F",
+      "Kakizaki K",
+      "Suzuki A",
+      "Ohkubo S",
+      "Sugawara M",
+      "Takahashi K",
+      "Masuda S",
+      "Shibata A",
+      "Shirasu K",
+      "Fujisawa Y",
+      "Tsubokura M",
+      "Akiyama H",
+      "Shimoda Y",
+      "Minamisawa K"
+    ],
+    "bacterial_species": "Bradyrhizobium ottawaense strains FY2, FY2-m1, GMA461, GMA461-m4, OSA024, and SG09",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "free-living anaerobic gas chromatography N2O-reduction assay",
+      "native host Glycine max cv. Hardee (Rj2) Leonard jar selection assay"
+    ],
+    "effector_names": [
+      "NopP",
+      "NopPUSDA122",
+      "NopPUSDA6"
+    ],
+    "host_targets_or_substrates": [
+      "Rj2"
+    ],
+    "biochemical_activity_or_function": "Endogenous insertion sequence (ISRj2, ISBj11) disruption of the rhizobial T3SS effector gene nopP enables high-N2O-reducing Bradyrhizobium ottawaense strains to bypass Rj2-mediated symbiotic incompatibility",
+    "experimental_methods": [
+      "field nodule isolation and nosZ/ITS/nopP PCR",
+      "ClustalW neighbor-joining phylogeny",
+      "anaerobic gas chromatography (GC2014 TCD)",
+      "Rj2 soybean cv. Hardee nodulation selection",
+      "Sanger sequencing of IS insertions"
+    ],
+    "key_claim": "Three newly isolated Japanese Bradyrhizobium ottawaense strains (FY2, GMA461, and natural nopP mutant OSA024) share >99% 16S-23S ITS identity with SG09 and exhibit high free-living N2O-reducing activity substantially exceeding B. diazoefficiens USDA110; selection on Rj2 soybean cv. Hardee yields representative nopPUSDA122-disrupted mutants FY2-m1 (3/4 giant-nodule isolates) and GMA461-m4 (2/4 isolates), each carrying ISRj2 (1364 bp) at distinct insertion sites (nt 554-555 and 154-155), while OSA024 harbors ISBj11 (2649 bp) in nopPUSDA6 (nt 764-765).",
+    "quantitative_or_control_evidence": "ITS homology >99% to SG09; free-living N2O reduction n = 3 (Tukey's HSD, Fig. 1); 3/4 FY2 Hardee giant-nodule isolates and 2/4 GMA461 isolates carried IS insertions in nopPUSDA122; PCR band-shift verification vs USDA6/USDA110/USDA122 (Fig. 2b-c).",
+    "section_locator": "Results, Figures 1, 2a-c, pages 5-6, 22-23",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "extends_existing_effector",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Extends the T3Epedia spontaneous IS-insertion nopP escape paradigm documented in B. diazoefficiens USDA122 (PMC6081438) to high-N2O-reducing (Nos++) Bradyrhizobium ottawaense inoculant candidates with mapped ISRj2 and ISBj11 insertion positions."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "research_square_10.21203_rs.3.rs-5679948_v1",
+      "license": "preprint_open_access",
+      "download_source": "https://www.researchsquare.com/article/rs-5679948/v1.pdf",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-5679948_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Sequence analysis of nopP in FY2-m1 and GMA461-m4 showed that ISRj2 (Iida T et al., 2015) was inserted in both strains",
+      "fields": {
+        "key_claim": {
+          "target_text": "In the natural nopP mutant OSA024, ISBj11 (Iida T et al., 2015) was inserted in nopPUSDA6",
+          "page_number": 6,
+          "box": {
+            "x": 0.0421,
+            "y": 0.3452,
+            "width": 0.8989,
+            "height": 0.0486
+          },
+          "rects": [
+            {
+              "x": 0.4817,
+              "y": 0.3452,
+              "width": 0.4593,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.3679,
+              "width": 0.3195,
+              "height": 0.0258
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Sequence analysis of nopP in FY2-m1 and GMA461-m4 showed that ISRj2",
+          "page_number": 6,
+          "box": {
+            "x": 0.0421,
+            "y": 0.2997,
+            "width": 0.8946,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.6746,
+              "y": 0.2997,
+              "width": 0.2621,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.3224,
+              "width": 0.3927,
+              "height": 0.0228
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Additionally, these strains demonstrated high N2O-reducing activity in free-living cells, comparable to B. ottawaense SG09",
+          "page_number": 6,
+          "box": {
+            "x": 0.0421,
+            "y": 0.0923,
+            "width": 0.8754,
+            "height": 0.0474
+          },
+          "rects": [
+            {
+              "x": 0.3981,
+              "y": 0.0923,
+              "width": 0.5194,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.117,
+              "width": 0.5395,
+              "height": 0.0228
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "3 of the 4 isolates from huge nodules contained an insertion sequence (IS) within nopPUSDA122",
+          "page_number": 6,
+          "box": {
+            "x": 0.0421,
+            "y": 0.2277,
+            "width": 0.8275,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.2277,
+              "width": 0.8275,
+              "height": 0.0228
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "by inoculating the Rj2 soybean cultivar Hardee with the FY2 or GMA461 strain carrying nopPUSDA122.",
+          "page_number": 6,
+          "box": {
+            "x": 0.0421,
+            "y": 0.1776,
+            "width": 0.908,
+            "height": 0.0484
+          },
+          "rects": [
+            {
+              "x": 0.7525,
+              "y": 0.1776,
+              "width": 0.1976,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.2031,
+              "width": 0.6795,
+              "height": 0.0228
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "research_square_10.21203_rs.3.rs-5679948_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-5679948_v1",
+    "claim_id": "research_square_10.21203_rs.3.rs-5679948_v1-C2",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-5679948/v1",
+    "server": "research_square",
+    "v1_date": "2025-01-16",
+    "pub_date": "2025-01-16",
+    "pub_year": 2025,
+    "title": "Genetic design of soybean hosts and bradyrhizobial endosymbionts reduces N2O emissions from soybean farming",
+    "authors": [
+      "Imaizumi-Anraku H",
+      "Nishida H",
+      "Itakura M",
+      "Win K",
+      "Li F",
+      "Kakizaki K",
+      "Suzuki A",
+      "Ohkubo S",
+      "Sugawara M",
+      "Takahashi K",
+      "Masuda S",
+      "Shibata A",
+      "Shirasu K",
+      "Fujisawa Y",
+      "Tsubokura M",
+      "Akiyama H",
+      "Shimoda Y",
+      "Minamisawa K"
+    ],
+    "bacterial_species": "Bradyrhizobium ottawaense strains FY2, FY2-m1, GMA461, and GMA461-m4",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "whole-genome resequencing survey of 193 soybean accessions",
+      "native host Glycine max Rj2/GmNNL1 Leonard jar nodulation assay"
+    ],
+    "effector_names": [
+      "NopP",
+      "NopPUSDA122"
+    ],
+    "host_targets_or_substrates": [
+      "Rj2",
+      "GmNNL1"
+    ],
+    "biochemical_activity_or_function": "Transposon-mediated disruption of nopPUSDA122 overcomes stacked Rj2/GmNNL1 symbiotic incompatibility to restore mature nodulation in bred soybean lines",
+    "experimental_methods": [
+      "Illumina NovaSeq WGS resequencing (20x)",
+      "BWA-MEM/GATK4/Manta/SURVIVOR variant calling",
+      "SV-linked PCR indel marker genotyping",
+      "Bonminori x GmWC108 genetic cross",
+      "single-strain nodulation assay (n = 4)"
+    ],
+    "key_claim": "Across 193 surveyed soybean accessions (Bonminori plus 192 mini-core lines), functional Rj2 (5.18%, 10 accessions) and GmNNL1 (2.07%, 4 accessions) occur individually with zero natural double carriers; crossing Bonminori (Rj2) and GmWC108 (GmNNL1) yields homozygous Rj2/GmNNL1 and rj2/Gmnnl1 F2/F3 lines on which parental FY2 and GMA461 (nopPUSDA122+) form only premature nodule-like structures, whereas IS-disrupted FY2-m1 and GMA461-m4 form abundant mature nodules.",
+    "quantitative_or_control_evidence": "193 accessions analyzed (Bonminori 20x WGS deposited as DDBJ:DRR610375); Rj2 10/193 (5.18%), GmNNL1 4/193 (2.07%), stacked 0/193; nodulation assay n = 4, Wilcoxon rank-sum test (*p < 0.05; Fig. 3b-c shows ~55 mature nodules for FY2-m1 and ~95-100 for GMA461-m4 vs ~0 for parental strains).",
+    "section_locator": "Results, Figure 3a-c, Supplementary Table 1, pages 6-7, 13-14, 16, 23-24",
+    "data_accessions_or_code": [
+      "DDBJ:DRR610375"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "extends_existing_effector",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Combines a 193-accession WGS SNP/SV screen and genetic stacking of Rj2 and GmNNL1 with controlled single-strain comparisons of parental nopPUSDA122+ and IS-disrupted nopP- B. ottawaense strains on native soybean roots."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "research_square_10.21203_rs.3.rs-5679948_v1",
+      "license": "preprint_open_access",
+      "download_source": "https://www.researchsquare.com/article/rs-5679948/v1.pdf",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-5679948_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "indicate that the loss of nopPUSDA122 function due to endogenous transposon insertion enabled FY2-m1 and GMA461-m4 to overcome incompatibility mediated by Rj2 and GmNNL1.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Premature nodule-like structures were observed upon inoculation with FY2 or GMA461. In contrast, inoculation with FY2-m1 and GMA461-m4 resulted in the development of multiple mature nodules.",
+          "page_number": 7,
+          "box": {
+            "x": 0.0421,
+            "y": 0.0696,
+            "width": 0.913,
+            "height": 0.0701
+          },
+          "rects": [
+            {
+              "x": 0.8573,
+              "y": 0.0696,
+              "width": 0.0977,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.0942,
+              "width": 0.9101,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.117,
+              "width": 0.716,
+              "height": 0.0228
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "indicate that the loss of nopPUSDA122 function due to endogenous transposon insertion",
+          "page_number": 7,
+          "box": {
+            "x": 0.0421,
+            "y": 0.1397,
+            "width": 0.7573,
+            "height": 0.0258
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.1397,
+              "width": 0.7573,
+              "height": 0.0258
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "and GMA461-m4 to overcome incompatibility mediated by Rj2 and GmNNL1.",
+          "page_number": 7,
+          "box": {
+            "x": 0.0421,
+            "y": 0.1652,
+            "width": 0.6725,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.1652,
+              "width": 0.6725,
+              "height": 0.0228
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "functional genotypes within the mini-core collection were 5.18% and 2.07%, respectively.",
+          "page_number": 6,
+          "box": {
+            "x": 0.0421,
+            "y": 0.7211,
+            "width": 0.7706,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.7211,
+              "width": 0.7706,
+              "height": 0.0228
+            }
+          ]
+        },
+        "data_accessions_or_code": {
+          "target_text": "Archive under accession number DRR610375.",
+          "page_number": 16,
+          "box": {
+            "x": 0.0421,
+            "y": 0.5308,
+            "width": 0.4042,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.5308,
+              "width": 0.4042,
+              "height": 0.0228
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "research_square_10.21203_rs.3.rs-5679948_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-5679948_v1",
+    "claim_id": "research_square_10.21203_rs.3.rs-5679948_v1-C3",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-5679948/v1",
+    "server": "research_square",
+    "v1_date": "2025-01-16",
+    "pub_date": "2025-01-16",
+    "pub_year": 2025,
+    "title": "Genetic design of soybean hosts and bradyrhizobial endosymbionts reduces N2O emissions from soybean farming",
+    "authors": [
+      "Imaizumi-Anraku H",
+      "Nishida H",
+      "Itakura M",
+      "Win K",
+      "Li F",
+      "Kakizaki K",
+      "Suzuki A",
+      "Ohkubo S",
+      "Sugawara M",
+      "Takahashi K",
+      "Masuda S",
+      "Shibata A",
+      "Shirasu K",
+      "Fujisawa Y",
+      "Tsubokura M",
+      "Akiyama H",
+      "Shimoda Y",
+      "Minamisawa K"
+    ],
+    "bacterial_species": "Bradyrhizobium ottawaense strains FY2-m1, GMA461-m4, and OSA024 (co-inoculated with B. japonicum USDA6 and B. diazoefficiens USDA110, USDA122)",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "native host Glycine max Rj2/GmNNL1 vs rj2/Gmnnl1 4-strain competitive Leonard jar assay",
+      "nodulated root senescence N2O gas chromatography assay"
+    ],
+    "effector_names": [
+      "NopP",
+      "NopPUSDA6",
+      "NopPUSDA110",
+      "NopPUSDA122"
+    ],
+    "host_targets_or_substrates": [
+      "Rj2",
+      "GmNNL1"
+    ],
+    "biochemical_activity_or_function": "Differential NopP allele exclusion by Rj2/GmNNL1 drives dominant nodule occupancy of nopP-disrupted Nos++ bradyrhizobia in 4-strain competition and lowers post-decapitation N2O flux without growth trade-offs",
+    "experimental_methods": [
+      "4-strain equal-ratio competitive inoculation",
+      "nopP PCR-RFLP (AluI/PstI) nodule occupancy typing",
+      "GC2014 ECD N2O flux quantification (1-3 WAD)",
+      "linear regression analysis",
+      "symbiotic biomass and N2-fixation phenotyping"
+    ],
+    "key_claim": "In 4-strain competitive co-inoculation against USDA6 (Nos-), USDA110 (Nos+), and USDA122 (Nos+), nopP-disrupted Nos++ B. ottawaense strains achieve predominant nodule occupancy in Rj2/GmNNL1 versus rj2/Gmnnl1 soybeans—95.3% vs 56.1% for FY2-m1, 92.1% vs 54.7% for GMA461-m4, and 97.4% vs 27.9% for OSA024—substantially lowering N2O flux from decaying nodulated roots (3 WAD for FY2-m1 and GMA461-m4; 2 and 3 WAD for OSA024), while showing comparable nodule numbers and higher nodule dry weight, shoot dry weight, and root dry weight in Rj2/GmNNL1 than rj2/Gmnnl1.",
+    "quantitative_or_control_evidence": "Total inoculum 6.7 x 10^2 cells/mL (equal 4-strain ratio); n = 4, Student's t-test (*p < 0.05) across Fig. 4a-f; linear regression confirms negative correlation between Nos++ occupancy and N2O flux at 2 and 3 WAD (Suppl. Fig. 2); 5-week growth/N2-fixation phenotyping (Tukey's HSD, Suppl. Fig. 3a-f).",
+    "section_locator": "Results, Figure 4a-f, Supplementary Figures 1-3, pages 7-8, 14-15, 24",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Translates effector-triggered symbiotic incompatibility (NopP-Rj2/GmNNL1) represented in T3Epedia (PMC6081438) into a controlled competitive-exclusion design achieving >92% Nos++ occupancy and lowered greenhouse-gas N2O flux without host growth penalties."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "research_square_10.21203_rs.3.rs-5679948_v1",
+      "license": "preprint_open_access",
+      "download_source": "https://www.researchsquare.com/article/rs-5679948/v1.pdf",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-5679948_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "In the Rj2/GmNNL1 soybean, the FY2-m1 strain occupied 95.3% of the mature nodules, while in the rj2/Gmnnl1 soybean, its occupancy was 56.1%.",
+      "fields": {
+        "key_claim": {
+          "target_text": "resulted in a nodule occupancy rate of 92.1% in the Rj2/GmNNL1 line and 54.7% in the rj2/Gmnnl1 line",
+          "page_number": 7,
+          "box": {
+            "x": 0.0421,
+            "y": 0.4929,
+            "width": 0.8662,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.5705,
+              "y": 0.4929,
+              "width": 0.3378,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.5156,
+              "width": 0.5553,
+              "height": 0.0228
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "These results indicate that the USDA6/USDA110/USDA122 strains were unable to evade Rj2/GmNNL1 incompatibility",
+          "page_number": 7,
+          "box": {
+            "x": 0.0421,
+            "y": 0.5611,
+            "width": 0.9117,
+            "height": 0.0477
+          },
+          "rects": [
+            {
+              "x": 0.3725,
+              "y": 0.5611,
+              "width": 0.5812,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.586,
+              "width": 0.4474,
+              "height": 0.0228
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "For OSA024, the simultaneous inoculation with USDA6/USDA110/USDA122 led to 97.4% nodule occupancy in the Rj2/GmNNL1 line and 27.9% in the rj2/Gmnnl1 line",
+          "page_number": 7,
+          "box": {
+            "x": 0.0421,
+            "y": 0.5156,
+            "width": 0.9132,
+            "height": 0.0682
+          },
+          "rects": [
+            {
+              "x": 0.6779,
+              "y": 0.5156,
+              "width": 0.27,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.5384,
+              "width": 0.9132,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.5611,
+              "width": 0.251,
+              "height": 0.0228
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Across all 3 Nos++ incompatibility-avoiding strains, a substantial decrease in N2O flux was recorded from the Rj2/GmNNL1 soybean compared with the rj2/Gmnnl1 soybean",
+          "page_number": 7,
+          "box": {
+            "x": 0.0421,
+            "y": 0.7682,
+            "width": 0.904,
+            "height": 0.0505
+          },
+          "rects": [
+            {
+              "x": 0.5245,
+              "y": 0.7682,
+              "width": 0.3771,
+              "height": 0.0253
+            },
+            {
+              "x": 0.0421,
+              "y": 0.7959,
+              "width": 0.904,
+              "height": 0.0228
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "shoot dry weight (SDW) and root dry weight (RDW) were substantially greater in Rj2/GmNNL1 than in rj2/Gmnnl1",
+          "page_number": 8,
+          "box": {
+            "x": 0.0421,
+            "y": 0.3812,
+            "width": 0.8912,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.7216,
+              "y": 0.3812,
+              "width": 0.2117,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.4039,
+              "width": 0.7774,
+              "height": 0.0228
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "research_square_10.21203_rs.3.rs-5679948_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-5679948_v1",
+    "claim_id": "research_square_10.21203_rs.3.rs-5679948_v1-C4",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-5679948/v1",
+    "server": "research_square",
+    "v1_date": "2025-01-16",
+    "pub_date": "2025-01-16",
+    "pub_year": 2025,
+    "title": "Genetic design of soybean hosts and bradyrhizobial endosymbionts reduces N2O emissions from soybean farming",
+    "authors": [
+      "Imaizumi-Anraku H",
+      "Nishida H",
+      "Itakura M",
+      "Win K",
+      "Li F",
+      "Kakizaki K",
+      "Suzuki A",
+      "Ohkubo S",
+      "Sugawara M",
+      "Takahashi K",
+      "Masuda S",
+      "Shibata A",
+      "Shirasu K",
+      "Fujisawa Y",
+      "Tsubokura M",
+      "Akiyama H",
+      "Shimoda Y",
+      "Minamisawa K"
+    ],
+    "bacterial_species": "Bradyrhizobium ottawaense strains FY2-m1, GMA461-m4, and OSA024",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "native host Glycine max Wagener pot culture in natural NARO Andosol field soil"
+    ],
+    "effector_names": [
+      "NopP"
+    ],
+    "host_targets_or_substrates": [
+      "Rj2",
+      "GmNNL1"
+    ],
+    "biochemical_activity_or_function": "Sustains high nodule occupancy against indigenous soil rhizobia in Rj2/GmNNL1 soybeans to reduce cumulative rhizosphere N2O emissions",
+    "experimental_methods": [
+      "field-soil (Andosol) Wagener pot cultivation",
+      "B. ottawaense nosZ-specific PCR nodule occupancy",
+      "GC-2014 rhizosphere N2O flux monitoring over 24 days"
+    ],
+    "key_claim": "In Wagener pots filled with natural NARO Andosol field soil containing indigenous rhizobia, inoculation of Rj2/GmNNL1 soybeans yields nodule occupancy of 84.4% for FY2-m1, 86.5% for GMA461-m4, and 57.0% for OSA024, each significantly reducing cumulative N2O emissions versus mock inoculation; relative to the rj2/Gmnnl1 control cultivar Akuden Shirazu, Rj2/GmNNL1 elevates FY2-m1 occupancy from 25.0% to 69.8% (reducing cumulative N2O to 40%) and GMA461-m4 occupancy from 12.9% to 77.6% (reducing cumulative N2O to 16%).",
+    "quantitative_or_control_evidence": "1 x 10^9 cells/mL per seed; Fig. 5a-c: n = 5 (FY2-m1, GMA461-m4, **p < 0.01) and n = 3 (OSA024, *p < 0.05), Dunnett test vs mock; Suppl. Fig. 4a-c compares Rj2/GmNNL1 vs rj2/Gmnnl1 cv. Akuden Shirazu (Student's t-test).",
+    "section_locator": "Results, Figure 5a-c, Supplementary Figure 4a-c, Supplementary Table 2, pages 8-9, 15, 25",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "extends_existing_effector",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Demonstrates robust soil-competition performance against natural indigenous bradyrhizobial communities in Andosol field soil with genotype-matched rj2/Gmnnl1 (Akuden Shirazu) and mock controls."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "research_square_10.21203_rs.3.rs-5679948_v1",
+      "license": "preprint_open_access",
+      "download_source": "https://www.researchsquare.com/article/rs-5679948/v1.pdf",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-5679948_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "FY2-m1 and GMA461-m4 exhibited nodule occupancy rate of over 80% occupancy, whereas OSA024 showed less than 60% occupancy (Fig. 5a).",
+      "fields": {
+        "key_claim": {
+          "target_text": "N2O release in FY2-m1/Rj2/GmNNL1 was 40% of that in FY2-m1/rj2/Gmnnl1, while N2O release in GMA461-m4/Rj2/GmNNL1 was only 16% of that in GMA461-m4/rj2/Gmnnl1",
+          "page_number": 9,
+          "box": {
+            "x": 0.0421,
+            "y": 0.0923,
+            "width": 0.913,
+            "height": 0.0474
+          },
+          "rects": [
+            {
+              "x": 0.5234,
+              "y": 0.0923,
+              "width": 0.4317,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.117,
+              "width": 0.8673,
+              "height": 0.0228
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "in the Rj2/GmNNL1 soybean, analyzing their effectiveness in nodule occupancy and N2O release using pot culture with field soil",
+          "page_number": 8,
+          "box": {
+            "x": 0.0421,
+            "y": 0.5706,
+            "width": 0.8928,
+            "height": 0.0484
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.5706,
+              "width": 0.8928,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.5961,
+              "width": 0.2191,
+              "height": 0.0228
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "FY2-m1 inoculation resulted in 69.8% and 25.0% nodule occupancy in the Rj2/GmNNL1 and rj2/Gmnnl1 soybeans, respectively",
+          "page_number": 8,
+          "box": {
+            "x": 0.0421,
+            "y": 0.8234,
+            "width": 0.8732,
+            "height": 0.0682
+          },
+          "rects": [
+            {
+              "x": 0.8415,
+              "y": 0.8234,
+              "width": 0.0738,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.8461,
+              "width": 0.8334,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.8688,
+              "width": 0.2024,
+              "height": 0.0228
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "GMA461-m4 inoculation yielded 77.6% and 12.9% nodule occupancy in the Rj2/GmNNL1",
+          "page_number": 8,
+          "box": {
+            "x": 0.0809,
+            "y": 0.9171,
+            "width": 0.7785,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.0809,
+              "y": 0.9171,
+              "width": 0.7785,
+              "height": 0.0228
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "research_square_10.21203_rs.3.rs-5679948_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-5679948_v1",
+    "claim_id": "research_square_10.21203_rs.3.rs-5679948_v1-C5",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-5679948/v1",
+    "server": "research_square",
+    "v1_date": "2025-01-16",
+    "pub_date": "2025-01-16",
+    "pub_year": 2025,
+    "title": "Genetic design of soybean hosts and bradyrhizobial endosymbionts reduces N2O emissions from soybean farming",
+    "authors": [
+      "Imaizumi-Anraku H",
+      "Nishida H",
+      "Itakura M",
+      "Win K",
+      "Li F",
+      "Kakizaki K",
+      "Suzuki A",
+      "Ohkubo S",
+      "Sugawara M",
+      "Takahashi K",
+      "Masuda S",
+      "Shibata A",
+      "Shirasu K",
+      "Fujisawa Y",
+      "Tsubokura M",
+      "Akiyama H",
+      "Shimoda Y",
+      "Minamisawa K"
+    ],
+    "bacterial_species": "Bradyrhizobium ottawaense strains GMA461-m4, GMA461, and SG09",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "Kashimadai agricultural soybean field trial (Tohoku University) with Rj2/GmNNL1 soybean"
+    ],
+    "effector_names": [
+      "NopP",
+      "NopPUSDA122",
+      "NopPUSDA6"
+    ],
+    "host_targets_or_substrates": [
+      "Rj2",
+      "GmNNL1"
+    ],
+    "biochemical_activity_or_function": "Under open-field cultivation, loss of nopP enables Nos++ B. ottawaense GMA461-m4 to outcompete indigenous rhizobia on Rj2/GmNNL1 soybeans and reduce field rhizosphere N2O flux",
+    "experimental_methods": [
+      "agricultural field trial with peat-moss seed inoculation (1 x 10^10 CFU/seed)",
+      "B. ottawaense nosZ-specific PCR nodule occupancy",
+      "mobile mid-infrared N2O sensor (MIRA Ultra) field flux measurement"
+    ],
+    "key_claim": "In the Kashimadai open-field soybean trial planted with Rj2/GmNNL1 soybeans (where uninoculated controls show no indigenous B. ottawaense nosZ), the nopP-disrupted mutant GMA461-m4 achieves >60% nodule occupancy (~64% in Fig. 6a), whereas parental GMA461 (nopPUSDA122) fails to occupy nodules and SG09 (nopPUSDA6) achieves ~10% occupancy; at 15 weeks after seeding, GMA461-m4 substantially reduces field rhizosphere N2O flux relative to mock, SG09, and GMA461.",
+    "quantitative_or_control_evidence": "Peat moss inoculum 1 x 10^10 CFU/seed; nodule occupancy ~1 month post-inoculation (n = 6, *p < 0.05, Steel test vs mock); N2O flux at 15 weeks post-seeding upon shoot excision (n = 4, *p < 0.05, Dunnett test vs mock; Fig. 6b shows ~3.5 vs ~12-14 ug N m-2 h-1 median).",
+    "section_locator": "Results, Figure 6a-b, pages 9, 16, 26",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Validates effector-allele-based symbiotic partner selection under real open-field agricultural conditions, connecting T3E NopP compatibility directly to measurable greenhouse-gas (N2O) flux reduction."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "research_square_10.21203_rs.3.rs-5679948_v1",
+      "license": "preprint_open_access",
+      "download_source": "https://www.researchsquare.com/article/rs-5679948/v1.pdf",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-5679948_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "GMA461-m4, a nopP mutant of B. ottawaense, showed a nodule occupancy of over 60%.",
+      "fields": {
+        "key_claim": {
+          "target_text": "GMA461-m4 inoculation substantially reduced N2O flux compared to SG09 and GMA461.",
+          "page_number": 9,
+          "box": {
+            "x": 0.0421,
+            "y": 0.5402,
+            "width": 0.7772,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.5402,
+              "width": 0.7772,
+              "height": 0.0228
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "inoculation with SG09, which carried nopPUSDA6, showed a lower nodule occupancy of approximately 10%.",
+          "page_number": 9,
+          "box": {
+            "x": 0.0409,
+            "y": 0.4039,
+            "width": 0.8474,
+            "height": 0.0474
+          },
+          "rects": [
+            {
+              "x": 0.5667,
+              "y": 0.4039,
+              "width": 0.3216,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0409,
+              "y": 0.4285,
+              "width": 0.6046,
+              "height": 0.0228
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "GMA461-m4, a nopP mutant of B. ottawaense, showed a nodule occupancy of over 60%.",
+          "page_number": 9,
+          "box": {
+            "x": 0.0409,
+            "y": 0.3578,
+            "width": 0.869,
+            "height": 0.0462
+          },
+          "rects": [
+            {
+              "x": 0.6067,
+              "y": 0.3578,
+              "width": 0.3032,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0409,
+              "y": 0.3812,
+              "width": 0.477,
+              "height": 0.0228
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "At the maturation stage, 15 weeks after seeding, N2O flux from the rhizosphere of each treatment was measured immediately following above-ground excision",
+          "page_number": 9,
+          "box": {
+            "x": 0.0421,
+            "y": 0.4683,
+            "width": 0.8893,
+            "height": 0.0474
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.4683,
+              "width": 0.8893,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.4929,
+              "width": 0.4911,
+              "height": 0.0228
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Rj2/GmNNL1 soybeans were inoculated with the Kashimadai field at Tohoku University with peat moss materials",
+          "page_number": 16,
+          "box": {
+            "x": 0.0409,
+            "y": 0.1255,
+            "width": 0.8983,
+            "height": 0.0477
+          },
+          "rects": [
+            {
+              "x": 0.0409,
+              "y": 0.1255,
+              "width": 0.8983,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.1504,
+              "width": 0.0881,
+              "height": 0.0228
+            }
+          ]
+        }
+      }
+    }
+  }
+]

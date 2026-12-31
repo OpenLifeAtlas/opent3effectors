@@ -1,0 +1,440 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.02.25.707193-C1",
+    "paper_id": "biorxiv_10.64898_2026.02.25.707193",
+    "preprint_id": "biorxiv_10.64898_2026.02.25.707193",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.02.25.707193",
+    "title": "The Yersinia pestis effector YopM binds the human pyrin death domain to inhibit inflammasome activation and effector-triggered immunity",
+    "authors": [
+      "Mwaura BW",
+      "Simard AR",
+      "Brown KM",
+      "Pettis ML",
+      "Liu A",
+      "Madden DR",
+      "Bliska JB"
+    ],
+    "server": "biorxiv",
+    "v1_date": "2026-02-25",
+    "pub_date": "2026-02-25",
+    "pub_year": 2026,
+    "effector_names": [
+      "YopM",
+      "YopMKIM",
+      "YopMPestA"
+    ],
+    "bacterial_species": "Yersinia pestis (isoforms Pestoides A and KIM)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Escherichia coli BTH101 bacterial two-hybrid (BACTH) assay",
+      "Escherichia coli BL21 GST pulldown assay"
+    ],
+    "host_targets_or_substrates": [
+      "human pyrin PYD (hPYD, aa 1-90)",
+      "mouse pyrin PYD (mPYD, aa 1-90)",
+      "human pyrin linker (hPyrin186-326)"
+    ],
+    "biochemical_activity_or_function": "Selectively binds the N-terminal pyrin domain (PYD) of human pyrin with stronger interaction than murine pyrin PYD.",
+    "experimental_methods": [
+      "BACTH beta-galactosidase assay (Miller units)",
+      "X-Gal qualitative plate assay",
+      "GST pulldown with SDS-PAGE and anti-His immunoblotting",
+      "one-way ANOVA with Tukey's post hoc test"
+    ],
+    "key_claim": "Yersinia pestis YopM isoforms YopMPestA (13-LRR) and YopMKIM (15-LRR) bind strongly to human pyrin PYD (hPYD) in BACTH and GST pulldown assays, whereas YopMPestA shows no detectable binding to murine PYD (mPYD) in BACTH and GST-YopMKIM pulls down low levels of mPYD; the linker fragment hPyrin186-326 binds non-specifically to GST and shows no interaction with YopMKIM in BACTH.",
+    "quantitative_or_control_evidence": "BACTH data pooled from >=3 independent experiments (one-way ANOVA + Tukey's post hoc test vs PestA+hPYD): KIM+hPYD and ZIP+ZIP showed no significant difference from PestA+hPYD, whereas EV controls and PestA+mPYD were significantly reduced (Fig. 1A ****p<0.0001; Fig. 1B **p=0.01, *p=0.05; Fig. S4B ****p<0.0001 for KIM+hPyrin186-326 vs KIM+hPYD).",
+    "section_locator": "Results, Figures 1, S2-S4, pages 6-7, 31, 37-39",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Establishes direct, species-preferential targeting of human pyrin PYD over mouse PYD and resolves non-specific GST binding of the hPyrin186-326 linker fragment; Yersinia YopM and pyrin PYD are unrepresented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.02.25.707193",
+      "license": "CC BY-NC-ND 4.0",
+      "oa_status": "green",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.02.25.707193v3.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.02.25.707193/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "showed similar strong binding to hPYD",
+      "fields": {
+        "key_claim": {
+          "target_text": "showed similar strong binding to hPYD",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "the 13-LRR version from Pestoides A (YopMPestA) and the 15-LRR version from KIM (YopMKIM)",
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "between Y. pestis YopM isoforms and N-terminal domains of human or murine pyrin",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "this linker fragment (hPyrin186-326) had non-specific binding to GST",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.02.25.707193-C2",
+    "paper_id": "biorxiv_10.64898_2026.02.25.707193",
+    "preprint_id": "biorxiv_10.64898_2026.02.25.707193",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.02.25.707193",
+    "title": "The Yersinia pestis effector YopM binds the human pyrin death domain to inhibit inflammasome activation and effector-triggered immunity",
+    "authors": [
+      "Mwaura BW",
+      "Simard AR",
+      "Brown KM",
+      "Pettis ML",
+      "Liu A",
+      "Madden DR",
+      "Bliska JB"
+    ],
+    "server": "biorxiv",
+    "v1_date": "2026-02-25",
+    "pub_date": "2026-02-25",
+    "pub_year": 2026,
+    "effector_names": [
+      "YopM",
+      "YopMPestA"
+    ],
+    "bacterial_species": "Yersinia pestis strain Pestoides A",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "recombinant purified protein in vitro (SEC-MALS and vAUC)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Forms monomers in solution at neutral pH 7.4 and transitions to higher-order oligomers under mildly acidic pH 5.0 conditions.",
+    "experimental_methods": [
+      "analytical SEC",
+      "SEC-MALS (690 nm)",
+      "sedimentation velocity analytical ultracentrifugation (vAUC, Sedfit)"
+    ],
+    "key_claim": "Shape-independent SEC-MALS and vAUC measurements demonstrate that purified full-length YopMPestA is monomeric at neutral pH 7.4 (42.9 kDa by SEC-MALS; 43.5 kDa by vAUC), whereas it shifts to a higher-order oligomeric assembly (~148.2 kDa by vAUC) at mildly acidic pH 5.0.",
+    "quantitative_or_control_evidence": "Superdex 200 SEC suggested ~90 kDa apparent mass relative to globular standards (29-2,000 kDa); shape-independent SEC-MALS at pH 7.4 measured 42.9 kDa (Fig. 2A), and vAUC measured 43.5 kDa at pH 7.4 vs 148.2 kDa at pH 5.0 (major peak >=80% of total analyzed OD280 mass; calculated trimer ~126 kDa, tetramer ~168 kDa; Fig. 2B).",
+    "section_locator": "Results, Figures 2 and S5, pages 7-8, 19, 32, 40",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "taxon_specific",
+      "rationale": "Uses two orthogonal shape-independent hydrodynamic methods (SEC-MALS and vAUC) to resolve elongated LRR effector stoichiometry in solution across pH 7.4 and pH 5.0."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.02.25.707193",
+      "license": "CC BY-NC-ND 4.0",
+      "oa_status": "green",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.02.25.707193v3.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.02.25.707193/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "is monomeric at neutral pH, and transitions to an oligomeric form under mildly acidic conditions in solution.",
+      "fields": {
+        "key_claim": {
+          "target_text": "is monomeric at neutral pH, and transitions to an oligomeric form under mildly acidic conditions in solution.",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "purified YopMPestA",
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia pestis",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "estimated relative molar mass is 42.9 kDa.",
+          "page_number": 32
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.02.25.707193-C3",
+    "paper_id": "biorxiv_10.64898_2026.02.25.707193",
+    "preprint_id": "biorxiv_10.64898_2026.02.25.707193",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.02.25.707193",
+    "title": "The Yersinia pestis effector YopM binds the human pyrin death domain to inhibit inflammasome activation and effector-triggered immunity",
+    "authors": [
+      "Mwaura BW",
+      "Simard AR",
+      "Brown KM",
+      "Pettis ML",
+      "Liu A",
+      "Madden DR",
+      "Bliska JB"
+    ],
+    "server": "biorxiv",
+    "v1_date": "2026-02-25",
+    "pub_date": "2026-02-25",
+    "pub_year": 2026,
+    "effector_names": [
+      "YopM",
+      "YopMPestA"
+    ],
+    "bacterial_species": "Yersinia pestis strain Pestoides A",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "X-ray crystallography (NSLS-II beamline 17-ID-1 AMX)",
+      "analytical SEC co-elution"
+    ],
+    "host_targets_or_substrates": [
+      "human pyrin PYD (hPYD, aa 1-90)"
+    ],
+    "biochemical_activity_or_function": "Engages hPYD alpha-helices 2-4 (centered on R39, R42, and S43 in alpha-3) via the negatively charged concave surface of YopM LRRs 1-9 in a 1:1 complex.",
+    "experimental_methods": [
+      "vapor-diffusion crystallization",
+      "synchrotron X-ray diffraction",
+      "molecular replacement (PHASER-MR) and refinement (phenix.refine/Coot)",
+      "APBS electrostatic surface calculation and CCP4 CONTACTS analysis"
+    ],
+    "key_claim": "Two X-ray co-crystal structures—YopMPestA*-hPYD* at 2.10 Å (PDB: pdb_00009oyu) and YopMΔNΔC-hPYD at 3.70 Å (PDB: pdb_000010dr)—define a conserved 1:1 electrostatically complementary interface in which the negatively charged concave surface of YopM LRRs 1-9 engages the positively charged band on hPYD alpha-helices 2-4, with YopM D159, D161, and F177 contacting hPYD alpha-3 residues R39, R42, and S43.",
+    "quantitative_or_control_evidence": "Table 1 statistics: YopMPestA*-hPYD* (space group C2, 39.4-2.10 Å, Rwork/Rfree = 18.2%/21.2%, 95.5%/4.5%/0.0% Ramachandran favored/allowed/outliers, CC1/2 99.9% [94.8%], PDB: pdb_00009oyu); YopMΔNΔC-hPYD (space group P3221, 30.7-3.70 Å, Rwork/Rfree = 23.9%/25.0%, 94.8%/5.2%/0.0% Ramachandran, PDB: pdb_000010dr). Alignment Cα RMSD = 0.5 Å (Molecule 1 vs YopMΔNΔC-hPYD) and 0.6 Å (between asymmetric unit molecules).",
+    "section_locator": "Results, Table 1, Figures 3, S6-S9, pages 8-10, 21, 24, 33, 41-44",
+    "data_accessions_or_code": [
+      "PDB:pdb_00009oyu",
+      "PDB:pdb_000010dr",
+      "SBGrid Data Bank"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Solves two independent co-crystal structures (2.10 Å and 3.70 Å) of an LRR effector engaging a host death-domain fold (PYD), revealing atomic-level electrostatic and hydrogen-bonding contacts at a conserved regulatory site unrepresented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.02.25.707193",
+      "license": "CC BY-NC-ND 4.0",
+      "oa_status": "green",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.02.25.707193v3.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.02.25.707193/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "The complex forms in a 1:1 stoichiometry with hPYD* nestled into the concave surface",
+      "fields": {
+        "key_claim": {
+          "target_text": "The complex forms in a 1:1 stoichiometry with hPYD* nestled into the concave surface",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "YopMPestA*-hPYD*",
+          "page_number": 24
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia pestis",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "pdb_00009oyu",
+          "page_number": 21
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.02.25.707193-C4",
+    "paper_id": "biorxiv_10.64898_2026.02.25.707193",
+    "preprint_id": "biorxiv_10.64898_2026.02.25.707193",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.02.25.707193",
+    "title": "The Yersinia pestis effector YopM binds the human pyrin death domain to inhibit inflammasome activation and effector-triggered immunity",
+    "authors": [
+      "Mwaura BW",
+      "Simard AR",
+      "Brown KM",
+      "Pettis ML",
+      "Liu A",
+      "Madden DR",
+      "Bliska JB"
+    ],
+    "server": "biorxiv",
+    "v1_date": "2026-02-25",
+    "pub_date": "2026-02-25",
+    "pub_year": 2026,
+    "effector_names": [
+      "YopM",
+      "YopMKIM",
+      "YopMPestA"
+    ],
+    "bacterial_species": "Yersinia pestis (isoforms Pestoides A and KIM; delivered via Yersinia pseudotuberculosis yopJC172A ΔyopM)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "human THP-1 monocytes (ATCC TIB-202, MOI 30, 4 h)",
+      "E. coli BTH101 BACTH",
+      "analytical SEC co-elution",
+      "Yersinia T3SS secretion assay"
+    ],
+    "host_targets_or_substrates": [
+      "human pyrin (total and phospho-S242)",
+      "human pyrin PYD (hPYD)"
+    ],
+    "biochemical_activity_or_function": "Requires LRR5 acidic residues D159 (essential) and D161 (intermediate) to bind hPYD, maintain pyrin S242 phosphorylation, and inhibit human pyrin inflammasome IL-1β release.",
+    "experimental_methods": [
+      "structure-guided site-directed alanine mutagenesis",
+      "BACTH and SEC co-elution",
+      "T3SS Yop secretion and THP-1 translocation immunoblots",
+      "pyrin phospho-S242 immunoblotting",
+      "human IL-1β ELISA and CFU recovery controls"
+    ],
+    "key_claim": "Mutating the conserved interfacial residues D159A/D161A/F177A (Ala2) in YopMPestA or YopMKIM abolishes hPYD binding in BACTH and SEC co-elution without impairing T3SS secretion or translocation, reduces pyrin S242 phosphorylation, and eliminates inhibition of IL-1β release in infected human THP-1 monocytes; single-point mutagenesis identifies D159A as essential, D161A as intermediate, and F177A as largely dispensable.",
+    "quantitative_or_control_evidence": "BACTH (pooled >=3 experiments): Ala2 abolished hPYD binding in both YopMPestA and YopMKIM (****p<0.0001 vs WT), whereas Ala1 and Ala3 retained WT binding (ns, Fig. S10B). THP-1 infection (MOI 30, 4 h; ELISA pooled >=3 independent experiments, one-way ANOVA + Tukey's vs EV): KIM WT and PestA WT and F177A strongly suppressed IL-1β (****p<0.0001), D161A was intermediate (***p<0.001), while KIM Ala2, PestA Ala2, and D159A were ns vs EV. Phospho-S242/total pyrin ratios (Fig. 4C): UI 0.12, EV 0.04, KIM WT 0.26, KIM Ala2 0.06, PestA WT 0.43, PestA Ala2 0.06, D159A 0.06, D161A 0.11, F177A 0.15. CFU assays showed no bactericidal effect (ns, Fig. S14).",
+    "section_locator": "Results, Table 2, Figures 4, S10-S14, pages 10-11, 25-26, 34, 45-49",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Structure-guided triple and single point mutants validated across BACTH, purified-protein SEC, T3SS secretion/translocation, bacterial CFU controls, pyrin S242 phosphorylation, and IL-1β release link atomic contacts directly to inflammasome suppression in human monocytes."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.02.25.707193",
+      "license": "CC BY-NC-ND 4.0",
+      "oa_status": "green",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.02.25.707193v3.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.02.25.707193/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "D159 is essential and D161 is important for YopMPestA to inhibit the human pyrin inflammasome.",
+      "fields": {
+        "key_claim": {
+          "target_text": "D159 is essential and D161 is important for YopMPestA to inhibit the human pyrin inflammasome.",
+          "page_number": 11
+        },
+        "effector_names": {
+          "target_text": "WT or Ala2 variants of YopMKIM and YopMPestA",
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis strain (yopJC172A ΔyopM)",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "deficient for pyrin inflammasome inhibition as measured by release of IL-1β from the THP-1 cells",
+          "page_number": 11
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.02.25.707193-C5",
+    "paper_id": "biorxiv_10.64898_2026.02.25.707193",
+    "preprint_id": "biorxiv_10.64898_2026.02.25.707193",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.02.25.707193",
+    "title": "The Yersinia pestis effector YopM binds the human pyrin death domain to inhibit inflammasome activation and effector-triggered immunity",
+    "authors": [
+      "Mwaura BW",
+      "Simard AR",
+      "Brown KM",
+      "Pettis ML",
+      "Liu A",
+      "Madden DR",
+      "Bliska JB"
+    ],
+    "server": "biorxiv",
+    "v1_date": "2026-02-25",
+    "pub_date": "2026-02-25",
+    "pub_year": 2026,
+    "effector_names": [
+      "YopM",
+      "YopMKIM",
+      "YopMPestA"
+    ],
+    "bacterial_species": "Yersinia pestis (isoforms Pestoides A and KIM; delivered via Yersinia pseudotuberculosis yopJC172A ΔyopM)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "primary murine C57BL/6 bone marrow-derived macrophages (BMDMs, LPS-primed, MOI 30, 90 min)",
+      "E. coli BTH101 BACTH and soluble/insoluble immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "human pyrin PYD R42W variant",
+      "mouse pyrin inflammasome"
+    ],
+    "biochemical_activity_or_function": "Demonstrates host-species divergence wherein PYD binding is dispensable for YopM inhibition of the murine pyrin inflammasome, while the FMF-implicated human PYD R42W substitution disrupts YopM interaction.",
+    "experimental_methods": [
+      "primary BMDM infection and mouse IL-1β ELISA",
+      "translocation immunoblotting (anti-YopM)",
+      "BACTH beta-galactosidase assay and anti-T18 soluble/insoluble immunoblotting",
+      "one-way ANOVA with Tukey's or Dunnett's post hoc tests"
+    ],
+    "key_claim": "In LPS-primed primary murine C57BL/6 BMDMs infected with Y. pseudotuberculosis yopJC172A ΔyopM, YopMKIM and YopMPestA Ala2 variants are translocated at WT levels and inhibit IL-1β release indistinguishably from WT isoforms (ns), while the FMF-implicated hPYD R42W variant exhibits significantly reduced binding to both YopMPestA and YopMKIM in BACTH despite comparable insoluble fusion protein levels.",
+    "quantitative_or_control_evidence": "Mouse BMDM IL-1β ELISA (pooled >=3 independent experiments, one-way ANOVA + Tukey's): WT vs Ala2 differences were not significant (ns) for both YopMKIM and YopMPestA (Fig. S15); anti-YopM blot confirmed WT-level translocation (Fig. S13C). BACTH (one-way ANOVA + Dunnett's vs PestA+hPYD, Fig. 5A): hPYD R42W significantly lowered binding (***p<0.001) to both YopMPestA and YopMKIM; anti-T18 blot confirmed comparable insoluble fusion levels across 3 independent experiments (Fig. 5B).",
+    "section_locator": "Results, Figures 5, S13C, S15-S16, pages 11-12, 35, 48, 50-51",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Combines natural-host primary murine BMDM infections with human disease-linked PYD R42W mutagenesis to establish host-species divergence in effector targeting and connect structural recognition directly to an FMF-implicated regulatory residue."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.02.25.707193",
+      "license": "CC BY-NC-ND 4.0",
+      "oa_status": "green",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.02.25.707193v3.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.02.25.707193/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "hPYD R42W showed significantly reduced interaction with YopMPestA and YopMKIM.",
+      "fields": {
+        "key_claim": {
+          "target_text": "hPYD R42W showed significantly reduced interaction with YopMPestA and YopMKIM.",
+          "page_number": 12
+        },
+        "effector_names": {
+          "target_text": "YopMKIM and YopMPestA Ala2 variants",
+          "page_number": 11
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis infection of murine bone marrow derived macrophages (BMDMs)",
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "not statistically significant when compared to WT controls",
+          "page_number": 11
+        }
+      }
+    }
+  }
+]

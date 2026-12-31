@@ -1,0 +1,899 @@
+[
+  {
+    "claim_id": "PMC6918077-C1",
+    "paper_id": "PMC6918077",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.02608-19",
+    "pmid": "31848276",
+    "pmcid": "PMC6918077",
+    "title": "A Novel Mouse Model of Enteric Vibrio parahaemolyticus Infection Reveals that the Type III Secretion System 2 Effector VopC Plays a Key Role in Tissue Invasion and Gastroenteritis.",
+    "authors": [
+      "Hyungjun Yang",
+      "Marcela de Souza Santos",
+      "Julia Lee",
+      "Hong T Law",
+      "Suneeta Chimalapati",
+      "Elena F Verdu",
+      "Kim Orth",
+      "Bruce A Vallance"
+    ],
+    "journal": "mBio",
+    "pub_date": "2019-12-17",
+    "pub_year": 2019,
+    "effector_names": [
+      "T3SS2 effectors"
+    ],
+    "bacterial_species": "Vibrio parahaemolyticus strain RIMD2210633 (serotype O3:K6) and derivatives POR1, POR2, POR3",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "germfree C57BL/6 mouse oral gavage infection model"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3SS2 is required for cecal gastroenteritis, neutrophil infiltration, inflammatory cytokine/chemokine induction, and IL-22/IEC proliferation in germfree mice",
+    "experimental_methods": [
+      "oral gavage infection of germfree mice",
+      "CFU plating",
+      "H&E histopathology blind scoring",
+      "immunofluorescence microscopy (Ly6G, Ki-67)",
+      "ELISA and qPCR"
+    ],
+    "key_claim": "In germfree C57BL/6 mice orally infected with Vibrio parahaemolyticus, POR1 (ΔtdhAS) and POR2 (ΔtdhAS ΔvscN1, T3SS2+) cause severe cecal gastroenteritis, neutrophil influx, and chemokine/cytokine/IL-22 induction, whereas T3SS2-deficient POR3 (ΔtdhAS ΔvscN2) causes no significant pathology above PBS control despite comparable cecal/colonic luminal colonization (~10^8 CFU/ml).",
+    "quantitative_or_control_evidence": "All mutant strains colonized cecum and colon at ~10^8 CFU/ml (21 h p.i., Fig 4A); POR3 pathology readouts did not differ significantly from PBS control (Fig 4B-E, Fig 5A-B, Fig S3); 2-3 independent experiments.",
+    "section_locator": "Results, Figures 4A-E and 5A-B, pages 7-10",
+    "data_accessions_or_code": [
+      "BioSample:SAMN13181012"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6918077",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6918077/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "it is the T3SS2 that is critical for the in vivo virulence of this pathogen.",
+      "fields": {
+        "key_claim": {
+          "target_text": "it is the T3SS2 that is critical for the in vivo virulence of this pathogen.",
+          "page_number": 9,
+          "box": {
+            "x": 0.1274,
+            "y": 0.308,
+            "width": 0.4729,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.1274,
+              "y": 0.308,
+              "width": 0.4729,
+              "height": 0.0157
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "a functional T3SS2",
+          "normalized": [
+            "T3SS2 effectors"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.4296,
+            "y": 0.2006,
+            "width": 0.1276,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.4296,
+              "y": 0.2006,
+              "width": 0.1276,
+              "height": 0.0157
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "V. parahaemolyticus clinical isolate RIMD2210633 (serotype O3:K6)",
+          "normalized": "Vibrio parahaemolyticus strain RIMD2210633 (serotype O3:K6) and derivatives POR1, POR2, POR3",
+          "page_number": 15,
+          "box": {
+            "x": 0.0829,
+            "y": 0.3035,
+            "width": 0.5694,
+            "height": 0.026
+          },
+          "rects": [
+            {
+              "x": 0.4523,
+              "y": 0.3035,
+              "width": 0.2,
+              "height": 0.0138
+            },
+            {
+              "x": 0.0829,
+              "y": 0.3158,
+              "width": 0.174,
+              "height": 0.0137
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "all 3 mutant strains were recovered from the cecum and colon at levels (108 CFU/ml) roughly similar to the recovery of RIMD (Fig. 4A).",
+          "page_number": 7,
+          "box": {
+            "x": 0.0829,
+            "y": 0.9055,
+            "width": 0.5693,
+            "height": 0.0311
+          },
+          "rects": [
+            {
+              "x": 0.3029,
+              "y": 0.9055,
+              "width": 0.3493,
+              "height": 0.0157
+            },
+            {
+              "x": 0.0829,
+              "y": 0.921,
+              "width": 0.5464,
+              "height": 0.0157
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "infection with POR3, which lacks TDHs and a functional T3SS2 but possesses a functional T3SS1, resulted in a severely attenuated inflammatory phenotype.",
+          "page_number": 9,
+          "box": {
+            "x": 0.0829,
+            "y": 0.2006,
+            "width": 0.5694,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.1435,
+              "y": 0.2006,
+              "width": 0.5088,
+              "height": 0.0157
+            },
+            {
+              "x": 0.0829,
+              "y": 0.216,
+              "width": 0.5274,
+              "height": 0.0159
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6918077-C2",
+    "paper_id": "PMC6918077",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.02608-19",
+    "pmid": "31848276",
+    "pmcid": "PMC6918077",
+    "title": "A Novel Mouse Model of Enteric Vibrio parahaemolyticus Infection Reveals that the Type III Secretion System 2 Effector VopC Plays a Key Role in Tissue Invasion and Gastroenteritis.",
+    "authors": [
+      "Hyungjun Yang",
+      "Marcela de Souza Santos",
+      "Julia Lee",
+      "Hong T Law",
+      "Suneeta Chimalapati",
+      "Elena F Verdu",
+      "Kim Orth",
+      "Bruce A Vallance"
+    ],
+    "journal": "mBio",
+    "pub_date": "2019-12-17",
+    "pub_year": 2019,
+    "effector_names": [
+      "VopC"
+    ],
+    "bacterial_species": "Vibrio parahaemolyticus strain RIMD2210633 derivative POR2 (ΔtdhAS ΔvscN1) and POR2ΔvopC",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "germfree C57BL/6 mouse oral gavage infection model"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Contributes to severe cecal inflammation, submucosal edema, and intestinal epithelial cell damage/sloughing without affecting bacterial burden or crypt hyperplasia/IL-22",
+    "experimental_methods": [
+      "oral gavage infection of germfree mice",
+      "H&E histopathology blind scoring",
+      "CFU plating",
+      "Ki-67 immunofluorescence",
+      "qPCR"
+    ],
+    "key_claim": "Deleting vopC in the T3SS2-proficient POR2 background (POR2ΔvopC) significantly reduces blind-scored cecal tissue pathology (less inflammation and edema and essentially no IEC damage or sloughing) at 21 h p.i., while leaving cecal/colonic CFU burdens, Ki-67+ crypt hyperplasia, and Il-22 mRNA levels comparable to POR2.",
+    "quantitative_or_control_evidence": "Blinded histology score significantly reduced for POR2ΔvopC vs POR2 (Student t test, *P < 0.05, Fig 6A); comparable cecal/colonic CFU (Fig 6B), Ki-67+ cells/crypt (Fig 6C), and Il-22 mRNA (Fig 6D); pathology remained less attenuated than POR3.",
+    "section_locator": "Results, Figure 6A-D, pages 9, 11",
+    "data_accessions_or_code": [
+      "BioSample:SAMN13181012",
+      "BioSample:SAMN13181013"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6918077",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6918077/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "the POR2vopC mutant caused significantly less inflammation and edema and essentially no IEC damage or sloughing",
+      "fields": {
+        "key_claim": {
+          "target_text": "the POR2vopC mutant caused significantly less inflammation and edema and essentially no IEC damage or sloughing",
+          "page_number": 9,
+          "box": {
+            "x": 0.1218,
+            "y": 0.9044,
+            "width": 0.5218,
+            "height": 0.0322
+          },
+          "rects": [
+            {
+              "x": 0.1218,
+              "y": 0.9044,
+              "width": 0.5218,
+              "height": 0.0321
+            },
+            {
+              "x": 0.1352,
+              "y": 0.921,
+              "width": 0.2021,
+              "height": 0.0157
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "T3SS2 effector VopC",
+          "normalized": [
+            "VopC"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.5219,
+            "y": 0.7073,
+            "width": 0.1265,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.5219,
+              "y": 0.7073,
+              "width": 0.1265,
+              "height": 0.0153
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "V. parahaemolyticus clinical isolate RIMD2210633 (serotype O3:K6)",
+          "normalized": "Vibrio parahaemolyticus strain RIMD2210633 derivative POR2 (ΔtdhAS ΔvscN1) and POR2ΔvopC",
+          "page_number": 15,
+          "box": {
+            "x": 0.0829,
+            "y": 0.3035,
+            "width": 0.5694,
+            "height": 0.026
+          },
+          "rects": [
+            {
+              "x": 0.4523,
+              "y": 0.3035,
+              "width": 0.2,
+              "height": 0.0138
+            },
+            {
+              "x": 0.0829,
+              "y": 0.3158,
+              "width": 0.174,
+              "height": 0.0137
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Cecal levels of Il-22 mRNA were similar between POR2- and POR2vopC-infected mice.",
+          "page_number": 11,
+          "box": {
+            "x": 0.1902,
+            "y": 0.4657,
+            "width": 0.4601,
+            "height": 0.0139
+          },
+          "rects": [
+            {
+              "x": 0.1902,
+              "y": 0.4657,
+              "width": 0.4601,
+              "height": 0.0139
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Mucosal invasion and tissue pathology depend on the T3SS2 effector VopC.",
+          "page_number": 11,
+          "box": {
+            "x": 0.0897,
+            "y": 0.4197,
+            "width": 0.3974,
+            "height": 0.0139
+          },
+          "rects": [
+            {
+              "x": 0.0897,
+              "y": 0.4197,
+              "width": 0.3974,
+              "height": 0.0139
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6918077-C3",
+    "paper_id": "PMC6918077",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.02608-19",
+    "pmid": "31848276",
+    "pmcid": "PMC6918077",
+    "title": "A Novel Mouse Model of Enteric Vibrio parahaemolyticus Infection Reveals that the Type III Secretion System 2 Effector VopC Plays a Key Role in Tissue Invasion and Gastroenteritis.",
+    "authors": [
+      "Hyungjun Yang",
+      "Marcela de Souza Santos",
+      "Julia Lee",
+      "Hong T Law",
+      "Suneeta Chimalapati",
+      "Elena F Verdu",
+      "Kim Orth",
+      "Bruce A Vallance"
+    ],
+    "journal": "mBio",
+    "pub_date": "2019-12-17",
+    "pub_year": 2019,
+    "effector_names": [
+      "VopC"
+    ],
+    "bacterial_species": "Vibrio parahaemolyticus strain RIMD2210633 derivative POR2 (ΔtdhAS ΔvscN1) and POR2ΔvopC",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "germfree C57BL/6 mouse oral gavage infection model",
+      "confocal immunofluorescence z-stack imaging of cecal tissue"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Mediates in vivo invasion of cecal epithelial cells and underlying mucosa",
+    "experimental_methods": [
+      "oral gavage infection of germfree mice",
+      "immunofluorescence microscopy (anti-V. parahaemolyticus O3, anti-EpCAM, anti-ZO-1, Hoechst)",
+      "orthogonal confocal z-stack projection"
+    ],
+    "key_claim": "At 18, 21, and 24 h p.i. in germfree mice, POR2 invades the cecal mucosa and localizes intracellularly adjacent to epithelial nuclei, whereas POR2ΔvopC remains luminal or adherent to the epithelial surface with few signs of tissue invasion.",
+    "quantitative_or_control_evidence": "Time-course immunostaining at 18, 21, and 24 h p.i. with orthogonal confocal z-stack projections (anti-EpCAM/anti-ZO-1 membrane and Hoechst nuclear markers, Fig 8A-B).",
+    "section_locator": "Results, Figure 8A-B, pages 11-13",
+    "data_accessions_or_code": [
+      "BioSample:SAMN13181012",
+      "BioSample:SAMN13181013"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6918077",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6918077/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "At 18 h p.i., we observed clear invasion of the cecal mucosa of mice infected with POR2 but not POR2vopC (Fig. 8A and B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "At 18 h p.i., we observed clear invasion of the cecal mucosa of mice infected with POR2 but not POR2vopC (Fig. 8A and B).",
+          "page_number": 11,
+          "box": {
+            "x": 0.0903,
+            "y": 0.8906,
+            "width": 0.562,
+            "height": 0.046
+          },
+          "rects": [
+            {
+              "x": 0.1024,
+              "y": 0.8906,
+              "width": 0.5448,
+              "height": 0.0306
+            },
+            {
+              "x": 0.116,
+              "y": 0.9055,
+              "width": 0.5363,
+              "height": 0.0157
+            },
+            {
+              "x": 0.0903,
+              "y": 0.9212,
+              "width": 0.0154,
+              "height": 0.0153
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the T3SS effector VopC",
+          "normalized": [
+            "VopC"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.118,
+            "y": 0.6047,
+            "width": 0.1411,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.118,
+              "y": 0.6047,
+              "width": 0.1411,
+              "height": 0.0156
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "V. parahaemolyticus clinical isolate RIMD2210633 (serotype O3:K6)",
+          "normalized": "Vibrio parahaemolyticus strain RIMD2210633 derivative POR2 (ΔtdhAS ΔvscN1) and POR2ΔvopC",
+          "page_number": 15,
+          "box": {
+            "x": 0.0829,
+            "y": 0.3035,
+            "width": 0.5694,
+            "height": 0.026
+          },
+          "rects": [
+            {
+              "x": 0.4523,
+              "y": 0.3035,
+              "width": 0.2,
+              "height": 0.0138
+            },
+            {
+              "x": 0.0829,
+              "y": 0.3158,
+              "width": 0.174,
+              "height": 0.0137
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Similar findings, albeit with more tissue pathology, were observed at 21 and 24 h p.i.",
+          "page_number": 12,
+          "box": {
+            "x": 0.0978,
+            "y": 0.5744,
+            "width": 0.5494,
+            "height": 0.0308
+          },
+          "rects": [
+            {
+              "x": 0.5327,
+              "y": 0.5744,
+              "width": 0.1145,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0978,
+              "y": 0.5897,
+              "width": 0.3971,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the POR2vopC bacteria remained luminal, or adherent to the epithelial surface, with few signs of tissue invasion (Fig. 8B).",
+          "page_number": 12,
+          "box": {
+            "x": 0.088,
+            "y": 0.5588,
+            "width": 0.5559,
+            "height": 0.031
+          },
+          "rects": [
+            {
+              "x": 0.2641,
+              "y": 0.5588,
+              "width": 0.3797,
+              "height": 0.0156
+            },
+            {
+              "x": 0.088,
+              "y": 0.5741,
+              "width": 0.4127,
+              "height": 0.0157
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6918077-C4",
+    "paper_id": "PMC6918077",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.02608-19",
+    "pmid": "31848276",
+    "pmcid": "PMC6918077",
+    "title": "A Novel Mouse Model of Enteric Vibrio parahaemolyticus Infection Reveals that the Type III Secretion System 2 Effector VopC Plays a Key Role in Tissue Invasion and Gastroenteritis.",
+    "authors": [
+      "Hyungjun Yang",
+      "Marcela de Souza Santos",
+      "Julia Lee",
+      "Hong T Law",
+      "Suneeta Chimalapati",
+      "Elena F Verdu",
+      "Kim Orth",
+      "Bruce A Vallance"
+    ],
+    "journal": "mBio",
+    "pub_date": "2019-12-17",
+    "pub_year": 2019,
+    "effector_names": [
+      "VopC"
+    ],
+    "bacterial_species": "Vibrio parahaemolyticus strain RIMD2210633 derivative POR2 (ΔtdhAS ΔvscN1) and POR2ΔvopC",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "germfree C57BL/6 mouse oral gavage infection model"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Drives cecal proinflammatory cytokine production (IL-1β, Il-6), neutrophil chemokine expression (Cxcl1/CXCL1, Cxcl2), and Ly6G+ neutrophil recruitment during infection",
+    "experimental_methods": [
+      "ELISA",
+      "RT-qPCR",
+      "immunofluorescence microscopy (Ly6G neutrophil counting)"
+    ],
+    "key_claim": "Compared with POR2, infection of germfree mice with POR2ΔvopC significantly attenuates cecal levels of mature IL-1β, Il-6 mRNA, CXCL1 protein and Cxcl1/Cxcl2 mRNA, and Ly6G+ neutrophil infiltration into the cecal mucosa.",
+    "quantitative_or_control_evidence": "2-3 independent experiments analyzed by two-tailed Student t test (IL-1β, Il-6, CXCL1 protein, Cxcl1 mRNA *P < 0.05; Ly6G+ neutrophils/field and Cxcl2 mRNA **P < 0.01, Fig 7A-C).",
+    "section_locator": "Results, Figure 7A-C, pages 11-12",
+    "data_accessions_or_code": [
+      "BioSample:SAMN13181012",
+      "BioSample:SAMN13181013"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6918077",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6918077/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "levels of the neutrophil chemokines Cxcl1 and Cxcl2 (Fig. 7C) were significantly attenuated in tissues infected with the POR2vopC strain.",
+      "fields": {
+        "key_claim": {
+          "target_text": "levels of the neutrophil chemokines Cxcl1 and Cxcl2 (Fig. 7C) were significantly attenuated in tissues infected with the POR2vopC strain.",
+          "page_number": 11,
+          "box": {
+            "x": 0.1016,
+            "y": 0.7522,
+            "width": 0.4962,
+            "height": 0.031
+          },
+          "rects": [
+            {
+              "x": 0.1016,
+              "y": 0.7522,
+              "width": 0.4962,
+              "height": 0.0157
+            },
+            {
+              "x": 0.1116,
+              "y": 0.7677,
+              "width": 0.3097,
+              "height": 0.0156
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "driven by T3SS2 effector VopC",
+          "normalized": [
+            "VopC"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.5153,
+            "y": 0.4429,
+            "width": 0.1486,
+            "height": 0.0138
+          },
+          "rects": [
+            {
+              "x": 0.5153,
+              "y": 0.4429,
+              "width": 0.1486,
+              "height": 0.0138
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "V. parahaemolyticus clinical isolate RIMD2210633 (serotype O3:K6)",
+          "normalized": "Vibrio parahaemolyticus strain RIMD2210633 derivative POR2 (ΔtdhAS ΔvscN1) and POR2ΔvopC",
+          "page_number": 15,
+          "box": {
+            "x": 0.0829,
+            "y": 0.3035,
+            "width": 0.5694,
+            "height": 0.026
+          },
+          "rects": [
+            {
+              "x": 0.4523,
+              "y": 0.3035,
+              "width": 0.2,
+              "height": 0.0138
+            },
+            {
+              "x": 0.0829,
+              "y": 0.3158,
+              "width": 0.174,
+              "height": 0.0137
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "each symbol represents an individual mouse from 2 to 3 independent experiments.",
+          "page_number": 10,
+          "box": {
+            "x": 0.0829,
+            "y": 0.5644,
+            "width": 0.6825,
+            "height": 0.0253
+          },
+          "rects": [
+            {
+              "x": 0.0829,
+              "y": 0.5644,
+              "width": 0.6825,
+              "height": 0.0253
+            },
+            {
+              "x": 0.1006,
+              "y": 0.5761,
+              "width": 0.2182,
+              "height": 0.0136
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Proinflammatory cytokine production and neutrophil recruitment are driven by T3SS2 effector VopC.",
+          "page_number": 12,
+          "box": {
+            "x": 0.2003,
+            "y": 0.4429,
+            "width": 0.4636,
+            "height": 0.0138
+          },
+          "rects": [
+            {
+              "x": 0.2003,
+              "y": 0.4429,
+              "width": 0.4636,
+              "height": 0.0138
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6918077-C5",
+    "paper_id": "PMC6918077",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.02608-19",
+    "pmid": "31848276",
+    "pmcid": "PMC6918077",
+    "title": "A Novel Mouse Model of Enteric Vibrio parahaemolyticus Infection Reveals that the Type III Secretion System 2 Effector VopC Plays a Key Role in Tissue Invasion and Gastroenteritis.",
+    "authors": [
+      "Hyungjun Yang",
+      "Marcela de Souza Santos",
+      "Julia Lee",
+      "Hong T Law",
+      "Suneeta Chimalapati",
+      "Elena F Verdu",
+      "Kim Orth",
+      "Bruce A Vallance"
+    ],
+    "journal": "mBio",
+    "pub_date": "2019-12-17",
+    "pub_year": 2019,
+    "effector_names": [
+      "VopC"
+    ],
+    "bacterial_species": "Vibrio parahaemolyticus strains POR2, POR2ΔvopC, and POR2ΔvopC::vopC-Flag",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro bile-salt T3SS2 secretion assay (0.05% bile salts)",
+      "HeLa cell gentamicin-protection invasion assay (MOI 10)",
+      "whole-genome sequencing (Illumina NextSeq)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Mediates epithelial cell invasion in vitro (partially rescued by chromosomal vopC-Flag reconstitution; in vivo complementation unsuccessful)",
+    "experimental_methods": [
+      "chromosomal allelic reconstitution (pDM4)",
+      "bile-salt-induced T3SS2 secretion assay",
+      "gentamicin protection invasion assay",
+      "whole-genome sequencing"
+    ],
+    "key_claim": "Chromosomal reconstitution of vopC (POR2ΔvopC::vopC-Flag) rescues VopC secretion in vitro and HeLa cell invasion at lower efficiency than POR2 (while in vivo complementation was unsuccessful); whole-genome sequencing reveals a shared G40C (A14P) mutation in a LacI-family transcriptional regulator in both POR2ΔvopC and POR2ΔvopC::vopC-Flag.",
+    "quantitative_or_control_evidence": "In vitro HeLa invasion (MOI 10, Fig S4) and T3SS2 secretion (0.05% bile salts, Fig S5) rescued at lower efficiency than POR2; Illumina NextSeq WGS (~1,100x coverage, 39-56 million reads, 95 contigs, 5,083,670 bp) identified G40C/A14P in both mutant and complemented strains.",
+    "section_locator": "Results, pages 10-11; Methods & Data availability, pages 15, 17",
+    "data_accessions_or_code": [
+      "BioSample:SAMN13181012",
+      "BioSample:SAMN13181013",
+      "BioSample:SAMN13181014"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC6918077",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6918077/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "we demonstrated that secretion of VopC is rescued in the VopC complemented strain but also at a lower efficiency than in the POR2 strain (Fig. S5).",
+      "fields": {
+        "key_claim": {
+          "target_text": "we demonstrated that secretion of VopC is rescued in the VopC complemented strain but also at a lower efficiency than in the POR2 strain (Fig. S5).",
+          "page_number": 10,
+          "box": {
+            "x": 0.0829,
+            "y": 0.8135,
+            "width": 0.5694,
+            "height": 0.0464
+          },
+          "rects": [
+            {
+              "x": 0.2634,
+              "y": 0.8135,
+              "width": 0.3889,
+              "height": 0.0157
+            },
+            {
+              "x": 0.0829,
+              "y": 0.829,
+              "width": 0.5694,
+              "height": 0.0158
+            },
+            {
+              "x": 0.0829,
+              "y": 0.8445,
+              "width": 0.064,
+              "height": 0.0154
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "VopC complemented strain",
+          "normalized": [
+            "VopC"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.3807,
+            "y": 0.783,
+            "width": 0.1852,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.3807,
+              "y": 0.783,
+              "width": 0.1852,
+              "height": 0.0156
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "V. parahaemolyticus clinical isolate RIMD2210633 (serotype O3:K6)",
+          "normalized": "Vibrio parahaemolyticus strains POR2, POR2ΔvopC, and POR2ΔvopC::vopC-Flag",
+          "page_number": 15,
+          "box": {
+            "x": 0.0829,
+            "y": 0.3035,
+            "width": 0.5694,
+            "height": 0.026
+          },
+          "rects": [
+            {
+              "x": 0.4523,
+              "y": 0.3035,
+              "width": 0.2,
+              "height": 0.0138
+            },
+            {
+              "x": 0.0829,
+              "y": 0.3158,
+              "width": 0.174,
+              "height": 0.0137
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "carried a G40C transition, which causes an A14P amino acid change in a lacI family transcriptional regulator.",
+          "page_number": 10,
+          "box": {
+            "x": 0.0829,
+            "y": 0.8596,
+            "width": 0.5662,
+            "height": 0.031
+          },
+          "rects": [
+            {
+              "x": 0.0829,
+              "y": 0.8596,
+              "width": 0.5662,
+              "height": 0.0309
+            },
+            {
+              "x": 0.1028,
+              "y": 0.875,
+              "width": 0.4983,
+              "height": 0.0157
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "we used a VopC complemented strain in an in vitro invasion assay and observed invasion, albeit at a lower efficiency than with the POR2 strain (Fig. S4).",
+          "page_number": 10,
+          "box": {
+            "x": 0.0829,
+            "y": 0.783,
+            "width": 0.5694,
+            "height": 0.0462
+          },
+          "rects": [
+            {
+              "x": 0.3097,
+              "y": 0.783,
+              "width": 0.3426,
+              "height": 0.0156
+            },
+            {
+              "x": 0.0829,
+              "y": 0.7983,
+              "width": 0.5694,
+              "height": 0.0158
+            },
+            {
+              "x": 0.0829,
+              "y": 0.8139,
+              "width": 0.1029,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  }
+]

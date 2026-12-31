@@ -1,0 +1,47 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.03.09.710543",
+  "doi": "10.64898/2026.03.09.710543",
+  "title": "Effector-triggered stomatal immunity prevents leaf invasion by bacterial pathogens",
+  "server": "biorxiv",
+  "v1_date": "2026-03-11",
+  "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000 (plus natural isolates Pma4981 and PtoICMP2844)",
+  "interaction_mode": "pathogen_plant",
+  "native_hosts": [
+    "Arabidopsis thaliana"
+  ],
+  "assay_systems": [
+    "Arabidopsis thaliana Col-0 surface spray inoculation",
+    "Arabidopsis thaliana pressure syringe infiltration",
+    "in planta CFU bacterial growth assays (WT, car1-1, bak1-4, fls2)",
+    "Bio-Analytic Resource (BAR) expression dataset analysis",
+    "guard-cell-enriched epidermal RNA qRT-PCR",
+    "confocal stomatal aperture microscopy (Rhodamine 6G)",
+    "PIDIQ image-based chlorosis quantification"
+  ],
+  "effector_names": [
+    "AvrE1",
+    "AvrE1a"
+  ],
+  "experimental_outputs_summary": "This preprint demonstrates that recognition of the conserved Pseudomonas syringae type III effector AvrE1 (AvrE1a) by the Arabidopsis thaliana NLR CAR1 mediates pre-invasive, tissue-specific stomatal immunity. Matched-inoculum surface-spray versus pressure-infiltration growth assays show that CAR1 accounts for ~2 log10 CFU/cm2 restriction of PtoDC3000::avrE1 during surface inoculation while producing identical growth on WT and car1-1 plants when injected directly into the apoplast, alongside a CAR1-independent post-invasive immunity component. Bio-Analytic Resource profiling of 167 Col-0 NLRs places CAR1 (At1g50180) third among 15 guard-cell-enriched loci (10.3-fold ratio), corroborated by qRT-PCR in guard-cell-enriched epidermal extracts. Confocal stomatal aperture measurements (n > 100 per treatment) establish that AvrE1 sustains stomatal closure through 4 hpi in a CAR1-dependent manner and requires upstream BAK1- and FLS2-dependent PTI closure; finally, car1-1 plants exhibit increased chlorosis and ~0.5–1.0 log10 higher surface-inoculated bacterial loads across three natural phylogroup-1 P. syringae isolates (PtoDC3000, Pma4981, PtoICMP2844) carrying endogenous ETI-eliciting AvrE1 alleles.",
+  "strengths": [
+    "Directly pairs same-day matched-inoculum surface spray and apoplastic pressure infiltration across three biological replicates (n = 6–8 per treatment) to cleanly distinguish pre-invasive from post-invasive immunity (Figures 1A, 3A, 4D).",
+    "Validates guard-cell enrichment of CAR1 orthogonally via Bio-Analytic Resource profiling across 167 NLRs and qRT-PCR with both positive (KAT1) and negative (RPM1) marker controls (Figure 1B–C, Supplemental Table 1).",
+    "Quantifies >100 individual stomata per treatment across two biological replicates with non-parametric Kruskal–Wallis/Dunn testing across WT, car1-1, and bak1-4 genotypes (Figures 2 and 3B–C).",
+    "Demonstrates physiological significance with three natural phylogroup-1 P. syringae isolates expressing native AvrE1 levels, combining PIDIQ chlorosis quantification and route-matched CFU assays (Figure 4)."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline, AvrE1/CAR1 effector-triggered immunity is represented by PMC9135338 (AvrE1x/AvrE1o/AvrE1aa recognition by CAR1), and AvrE translocation dynamics during symptom development are represented by PMC12774368. This preprint connects those findings to cell-type-specific pre-invasive stomatal defense and PTI–ETI cooperativity at the leaf entry barrier across natural P. syringae isolates.",
+  "quality_tier": "Strong Experimental",
+  "badges": {
+    "native_host_tested": true,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "AGI locus identifiers for 15 guard-cell-enriched Arabidopsis NLRs and qRT-PCR primer sequences are provided in Supplemental Tables 1 and 2; the resource availability statement notes that supporting data appear in the manuscript/supplementary materials and analysis code and raw microscopy images are available upon request."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "bridges_existing_themes",
+    "utility_scope": "broad_cross_system",
+    "rationale": "Convergent native-host genetics (car1-1, bak1-4, fls2), guard-cell expression enrichment, high-n confocal stomatal aperture measurements, and natural-isolate infections elevate the T3Epedia AvrE1–CAR1 paradigm (PMC9135338) into a broadly relevant model of tissue-specific pre-invasive ETI at a plant entry barrier."
+  }
+}

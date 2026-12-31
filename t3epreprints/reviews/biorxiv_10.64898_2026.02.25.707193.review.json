@@ -1,0 +1,46 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.02.25.707193",
+  "doi": "10.64898/2026.02.25.707193",
+  "title": "The Yersinia pestis effector YopM binds the human pyrin death domain to inhibit inflammasome activation and effector-triggered immunity",
+  "server": "biorxiv",
+  "v1_date": "2026-02-25",
+  "bacterial_species": "Yersinia pestis (isoforms YopMPestA and YopMKIM; functional infections via Yersinia pseudotuberculosis yopJC172A ΔyopM)",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens",
+    "Mus musculus"
+  ],
+  "assay_systems": [
+    "X-ray crystallography (NSLS-II 17-ID-1 AMX)",
+    "SEC-MALS and sedimentation velocity AUC",
+    "E. coli BTH101 BACTH and BL21 GST pulldowns",
+    "human THP-1 monocyte infection (MOI 30, 4 h)",
+    "primary murine C57BL/6 BMDM infection (MOI 30, 90 min)"
+  ],
+  "effector_names": [
+    "YopM",
+    "YopMKIM",
+    "YopMPestA"
+  ],
+  "experimental_outputs_summary": "Mwaura et al. determined that Yersinia pestis YopM isoforms YopMPestA (13-LRR) and YopMKIM (15-LRR) directly bind the human pyrin death domain (hPYD), characterized YopMPestA as monomeric at pH 7.4 and oligomeric at pH 5.0 by SEC-MALS and vAUC, and solved two X-ray co-crystal structures of YopMPestA-hPYD complexes at 2.10 Å (PDB: pdb_00009oyu) and 3.70 Å (PDB: pdb_000010dr). Structure-guided mutagenesis established that conserved LRR5 residues D159 (essential) and D161 (intermediate) mediate electrostatic contacts with hPYD alpha-3 (including R42) and are required for pyrin S242 phosphorylation and IL-1β suppression in human THP-1 monocytes. By contrast, Ala2 variants retained inhibitory activity in primary murine C57BL/6 BMDMs, while the Familial Mediterranean Fever-implicated hPYD R42W variant substantially reduced YopM binding in BACTH.",
+  "strengths": [
+    "Two independent synchrotron X-ray co-crystal structures (YopMPestA*-hPYD* at 2.10 Å, Rwork/Rfree 18.2%/21.2%, PDB: pdb_00009oyu; YopMΔNΔC-hPYD at 3.70 Å, Rwork/Rfree 23.9%/25.0%, PDB: pdb_000010dr) cross-validate the same 1:1 LRR-PYD binding interface (Table 1; Figs. 3, S8).",
+    "Shape-independent hydrodynamic assays (SEC-MALS at 42.9 kDa and vAUC at 43.5 kDa at pH 7.4 vs 148.2 kDa at pH 5.0) resolve the solution oligomeric behavior of elongated YopMPestA (Fig. 2).",
+    "Structure-guided Ala1-3 and single-point (D159A, D161A, F177A) mutants are validated across BACTH, SEC co-elution, T3SS secretion, THP-1 and BMDM translocation immunoblots, CFU recovery controls, phospho-S242 pyrin blots, and IL-1β ELISAs pooled from >=3 independent experiments (Figs. 4-5, S10-S15)."
+  ],
+  "scope_and_context": "T3Epedia represents innate immune and cell-death modulation by animal-pathogen effectors such as Salmonella SopF, Edwardsiella EseJ and EthA, and Chromobacterium CopC, with Yersinia effectors and pyrin PYD complexes not yet represented in the baseline. This preprint adds structural and mechanistic resolution for YopM recognition of the human pyrin death domain alongside comparative testing in primary mouse macrophages.",
+  "quality_tier": "Rigorous Multi-Modal",
+  "badges": {
+    "native_host_tested": true,
+    "structural_data": true,
+    "open_data_or_code": true,
+    "data_and_resources_note": "Atomic coordinates and structure factors are deposited in the Protein Data Bank under accession codes pdb_00009oyu (YopMPestA*-hPYD*) and pdb_000010dr (YopMΔNΔC-hPYD), with rotation X-ray diffraction images uploaded to the SBGrid Data Bank."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "broad_cross_system",
+    "rationale": "Convergent X-ray crystallography (2.10 Å and 3.70 Å), shape-independent biophysics (SEC-MALS, vAUC), protein-interaction assays, and structure-guided mutagenesis with secretion/translocation/CFU controls in human THP-1 monocytes and primary murine BMDMs establish a first-in-class LRR effector-death domain complex and host-species divergence paradigm unrepresented in T3Epedia."
+  }
+}

@@ -1,0 +1,534 @@
+[
+  {
+    "claim_id": "PMC6385969-C1",
+    "paper_id": "PMC6385969",
+    "claim_type": "primary_experimental",
+    "doi": "10.1534/g3.118.200877",
+    "pmid": "30573466",
+    "pmcid": "PMC6385969",
+    "title": "Identifying Pseudomonas syringae Type III Secreted Effector Function via a Yeast Genomic Screen.",
+    "authors": [
+      "Lee AH",
+      "Bastedo DP",
+      "Youn JY",
+      "Lo T",
+      "Middleton MA",
+      "Kireeva I",
+      "Lee JY",
+      "Sharifpoor S",
+      "Baryshnikova A",
+      "Zhang J",
+      "Wang PW",
+      "Peisajovich SG",
+      "Constanzo M",
+      "Andrews BJ",
+      "Boone CM",
+      "Desveaux D",
+      "Guttman DS"
+    ],
+    "journal": "G3 (Bethesda, Md.)",
+    "pub_date": "2019-02-07",
+    "pub_year": 2019,
+    "effector_names": [
+      "AvrE",
+      "HopAA1",
+      "HopAA1-1",
+      "HopAA1-2",
+      "HopAD1",
+      "HopAE1",
+      "HopAG1",
+      "HopAO1",
+      "HopAV1",
+      "HopBB1",
+      "HopF2",
+      "HopG1",
+      "HopM1",
+      "HopN1",
+      "HopT1-1",
+      "HopW1-1",
+      "HopW1-2",
+      "HopX1",
+      "HopZ1a"
+    ],
+    "bacterial_species": "Pseudomonas syringae (multiple pathovars: PtoDC3000, PsyB728a, Pph1448a, PmaES4326, and HopZ/HopF family alleles)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "heterologous Saccharomyces cerevisiae Y7092 genomic integration library (ho locus, GAL1 promoter)",
+      "spot dilution fitness assay on rich and hyperosmotic media",
+      "immunoblot expression verification"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Growth inhibition or fitness alteration of yeast upon heterologous expression of conserved-target T3SEs",
+    "experimental_methods": [
+      "Gateway cloning and genomic integration",
+      "immunoblotting (anti-FLAG)",
+      "serial spot dilution assay"
+    ],
+    "key_claim": "Among 75 single-copy, galactose-inducible Pseudomonas syringae T3SE constructs integrated in Saccharomyces cerevisiae Y7092, 16 inhibited growth on rich media and nine additional T3SEs altered yeast fitness under hyperosmotic stress (1 M sorbitol and/or 1 M NaCl), including eight inhibitory effectors and HopW1-2Pph1448a with slightly increased fitness on 1 M sorbitol.",
+    "quantitative_or_control_evidence": "All 75 FLAG-tagged T3SEs showed galactose-dependent expression (Fig. S1) and no fitness defect on glucose-repressing media relative to the hoΔ::NATR control; 16/75 inhibited growth on rich YPG media (fitness 0.1-0.9 in Fig. 1), 4 inhibited on both 1 M sorbitol and 1 M NaCl (HopAA1-2, HopAO1, HopT1-1, HopX1 from PtoDC3000), 1 on 1 M sorbitol only (HopG1PtoDC3000), 3 on 1 M NaCl only (HopAV1Pph1448a, HopN1PtoDC3000, HopZ1aPsyA2), and HopW1-2Pph1448a scored 1.1 on 1 M sorbitol.",
+    "section_locator": "Results, Figure 1, pages 5-6",
+    "data_accessions_or_code": [
+      "Figshare:10.25387/g3.7318505"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6385969",
+      "file_path": "t3epedia/downloads/PMC6385969/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "the expression of 16 out of 75 T3SEs inhibited yeast growth on T3SE-expressing rich media",
+      "fields": {
+        "key_claim": {
+          "target_text": "the expression of 16 out of 75 T3SEs inhibited yeast growth on T3SE-expressing rich media",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "HopZ1aPsyA2",
+          "normalized": [
+            "AvrE",
+            "HopAA1",
+            "HopAA1-1",
+            "HopAA1-2",
+            "HopAD1",
+            "HopAE1",
+            "HopAG1",
+            "HopAO1",
+            "HopAV1",
+            "HopBB1",
+            "HopF2",
+            "HopG1",
+            "HopM1",
+            "HopN1",
+            "HopT1-1",
+            "HopW1-1",
+            "HopW1-2",
+            "HopX1",
+            "HopZ1a"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "22 T3SEs from P. syringae pv. tomato DC3000 (PtoDC3000); 12 T3SEs from P. syringae pv. syringae B728a (PsyB728a); and 17 T3SEs from P. syringae pv. phaseolicola 1448A (Pph1448a).",
+          "normalized": "Pseudomonas syringae (multiple pathovars: PtoDC3000, PsyB728a, Pph1448a, PmaES4326, and HopZ/HopF family alleles)",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Nine additional T3SEs altered yeast fitness when expressed in the presence of high osmolytes, with yeast expressing HopW1-2Pph1448a showed a slightly increased fitness on 1 M sorbitol",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "We performed a fitness-based screen to identify T3SEs that inhibit yeast growth.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6385969-C2",
+    "paper_id": "PMC6385969",
+    "claim_type": "primary_experimental",
+    "doi": "10.1534/g3.118.200877",
+    "pmid": "30573466",
+    "pmcid": "PMC6385969",
+    "title": "Identifying Pseudomonas syringae Type III Secreted Effector Function via a Yeast Genomic Screen.",
+    "authors": [
+      "Lee AH",
+      "Bastedo DP",
+      "Youn JY",
+      "Lo T",
+      "Middleton MA",
+      "Kireeva I",
+      "Lee JY",
+      "Sharifpoor S",
+      "Baryshnikova A",
+      "Zhang J",
+      "Wang PW",
+      "Peisajovich SG",
+      "Constanzo M",
+      "Andrews BJ",
+      "Boone CM",
+      "Desveaux D",
+      "Guttman DS"
+    ],
+    "journal": "G3 (Bethesda, Md.)",
+    "pub_date": "2019-02-07",
+    "pub_year": 2019,
+    "effector_names": [
+      "HopZ1a",
+      "HopF2",
+      "HopX1"
+    ],
+    "bacterial_species": "Pseudomonas syringae (HopZ1aPsyA2, HopF2PtoT1, HopX1PmaES4326)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "heterologous Saccharomyces cerevisiae Y7092 Pathogenic Genetic Array (PGA) screen (~4,400 non-essential deletion mutants)",
+      "single-copy plasmid (pBA350V) spot dilution confirmation"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Genetic interaction profiling implicating GTPase/cytoskeletal (HopZ1a), endosomal/vacuolar trafficking (HopF2), and protein-lipid/complex assembly (HopX1) pathways",
+    "experimental_methods": [
+      "Pathogenic Genetic Array (PGA)",
+      "plasmid transformation confirmation",
+      "spot dilution assay",
+      "Gene Ontology enrichment analysis"
+    ],
+    "key_claim": "Genome-wide PGA screens against ~4,400 non-essential yeast deletion mutants followed by independent plasmid spot-dilution confirmation established reproducible genetic interaction profiles for HopZ1aPsyA2 (95 suppressors, 10 negative interactors on 0.5 M NaCl), HopF2PtoT1 (105 suppressors, 20 negative interactors), and HopX1PmaES4326 (32 negative interactors, 0 suppressors).",
+    "quantitative_or_control_evidence": "Primary PGA hits were 137 suppressors/53 negative (HopZ1a at 0.25-0.5 M NaCl), 132 suppressors/73 synthetic lethal (HopF2), and 88 synthetic lethal (HopX1), while HopAA1 and HopW1-1 yielded no reproducible interactors; after removing dubious ORFs and galactose metabolism genes and confirming via pBA350V spot assays, confirmed counts were 95/10 (HopZ1a), 105/20 (HopF2), and 0/32 (HopX1). HopZ1a suppressors were enriched for GTPase-mediated signal transduction (P=0.006).",
+    "section_locator": "Results, Figures 2-3 and Supplementary Tables S1-S3, pages 5-8",
+    "data_accessions_or_code": [
+      "Figshare:10.25387/g3.7318505"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6385969",
+      "file_path": "t3epedia/downloads/PMC6385969/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "For HopZ1a, 95 suppressors and 10 negative genetic interactors were confirmed by independent transformation and spot dilution assays on 0.5 M NaCl and galactose",
+      "fields": {
+        "key_claim": {
+          "target_text": "For HopZ1a, 95 suppressors and 10 negative genetic interactors were confirmed by independent transformation and spot dilution assays on 0.5 M NaCl and galactose",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "HopZ1a, HopF2 or HopX1",
+          "normalized": [
+            "HopZ1a",
+            "HopF2",
+            "HopX1"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "HopF2PtoT1, HopX1PmaES4326 and HopZ1aPsyA2",
+          "normalized": "Pseudomonas syringae (HopZ1aPsyA2, HopF2PtoT1, HopX1PmaES4326)",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "For HopF2, 105 suppressors and 20 negative interactions were confirmed (Table S2), whereas 32 negative interactions (no suppressors) were confirmed for HopX1 (Table S3).",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "we found a significant enrichment of genes involved in GTPase-mediated signal transduction and its regulation",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6385969-C3",
+    "paper_id": "PMC6385969",
+    "claim_type": "primary_experimental",
+    "doi": "10.1534/g3.118.200877",
+    "pmid": "30573466",
+    "pmcid": "PMC6385969",
+    "title": "Identifying Pseudomonas syringae Type III Secreted Effector Function via a Yeast Genomic Screen.",
+    "authors": [
+      "Lee AH",
+      "Bastedo DP",
+      "Youn JY",
+      "Lo T",
+      "Middleton MA",
+      "Kireeva I",
+      "Lee JY",
+      "Sharifpoor S",
+      "Baryshnikova A",
+      "Zhang J",
+      "Wang PW",
+      "Peisajovich SG",
+      "Constanzo M",
+      "Andrews BJ",
+      "Boone CM",
+      "Desveaux D",
+      "Guttman DS"
+    ],
+    "journal": "G3 (Bethesda, Md.)",
+    "pub_date": "2019-02-07",
+    "pub_year": 2019,
+    "effector_names": [
+      "HopZ1a"
+    ],
+    "bacterial_species": "Pseudomonas syringae strain PsyA2 (HopZ1aPsyA2)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "computational genetic-interaction congruence analysis against Saccharomyces cerevisiae SGA compendium"
+    ],
+    "host_targets_or_substrates": [
+      "microtubule-based kinesin motor proteins"
+    ],
+    "biochemical_activity_or_function": "Genetic interaction profile mimicry of microtubule-based process and replication fork processing mutants",
+    "experimental_methods": [
+      "PGA-SGA congruence scoring",
+      "Gene Ontology enrichment analysis"
+    ],
+    "key_claim": "Comparing HopZ1a negative genetic interactions against 1,712 yeast SGA single-mutant profiles (~170,000 interactions) identified 81 congruent yeast genes (congruence score ≥ 2) significantly enriched for replication fork processing and microtubule-based processes, including kinesins (CIN8, KIP2, KAR3, and text-cited VIK1).",
+    "quantitative_or_control_evidence": "81 yeast genes had congruence score ≥ 2 (Table S4), enriched for replication fork processing (P < 0.0001) and microtubule-based processes (P < 0.0004); by contrast, HopF2 congruent genes were enriched for vesicle-mediated transport (P < 0.08) and HopX1 for cell cycle (P < 0.0005), mitotic cell cycle (P < 0.02), and double-strand break repair (P < 0.07).",
+    "section_locator": "Results, Figure 4C and Supplementary Tables S4-S6, pages 7-9",
+    "data_accessions_or_code": [
+      "Figshare:10.25387/g3.7318505"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6385969",
+      "file_path": "t3epedia/downloads/PMC6385969/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "we found significant GO enrichment for genes involved in replication fork processing (P , 0.0001) (Figure 4C; circled black) and for genes involved in microtubule-based processes (P , 0.0004)",
+      "fields": {
+        "key_claim": {
+          "target_text": "we found significant GO enrichment for genes involved in replication fork processing (P , 0.0001) (Figure 4C; circled black) and for genes involved in microtubule-based processes (P , 0.0004)",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "HopZ1a",
+          "normalized": [
+            "HopZ1a"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "HopZ1aPsyA2",
+          "normalized": "Pseudomonas syringae strain PsyA2 (HopZ1aPsyA2)",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "compared our HopZ1a genetic interaction profile with those of 1712 single yeast mutants",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "microtubule-directed motor proteins such as kinesins",
+          "normalized": [
+            "microtubule-based kinesin motor proteins"
+          ],
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "This overlap between the genetic and physical interactions observed for HopZ1a",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6385969-C4",
+    "paper_id": "PMC6385969",
+    "claim_type": "primary_experimental",
+    "doi": "10.1534/g3.118.200877",
+    "pmid": "30573466",
+    "pmcid": "PMC6385969",
+    "title": "Identifying Pseudomonas syringae Type III Secreted Effector Function via a Yeast Genomic Screen.",
+    "authors": [
+      "Lee AH",
+      "Bastedo DP",
+      "Youn JY",
+      "Lo T",
+      "Middleton MA",
+      "Kireeva I",
+      "Lee JY",
+      "Sharifpoor S",
+      "Baryshnikova A",
+      "Zhang J",
+      "Wang PW",
+      "Peisajovich SG",
+      "Constanzo M",
+      "Andrews BJ",
+      "Boone CM",
+      "Desveaux D",
+      "Guttman DS"
+    ],
+    "journal": "G3 (Bethesda, Md.)",
+    "pub_date": "2019-02-07",
+    "pub_year": 2019,
+    "effector_names": [
+      "HopZ1a"
+    ],
+    "bacterial_species": "Pseudomonas syringae strain PsyA2 (HopZ1aPsyA2)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "heterologous Saccharomyces cerevisiae Y7092 co-expression",
+      "anti-FLAG immunoprecipitation",
+      "LC-MS/MS proteomics"
+    ],
+    "host_targets_or_substrates": [
+      "Arabidopsis thaliana kinesin HINKEL (At1g18370 / AtNACK1)"
+    ],
+    "biochemical_activity_or_function": "Catalysis-dependent serine/threonine acetyltransferase activity on the HINKEL kinesin motor domain (S88, T90)",
+    "experimental_methods": [
+      "yeast co-expression",
+      "anti-FLAG co-immunoprecipitation",
+      "LC-MS/MS (Orbitrap)",
+      "catalytic mutant control (C216A)"
+    ],
+    "key_claim": "Wild-type HopZ1a, but not the catalytically inactive HopZ1aC216A mutant, acetylates the Arabidopsis kinesin HINKEL at residues S88 and T90 within the kinesin motor domain when co-expressed in Saccharomyces cerevisiae.",
+    "quantitative_or_control_evidence": "LC-MS/MS (0.1% peptide FDR, Scaffold PTM) detected two singly acetylated forms (+42.01057 Da) of HINKEL peptide VFGPESLTENVYEDGVK (residues 83-99) at S88 and T90 exclusively with WT HopZ1a (51.1% HINKEL coverage, 55.0% HopZ1a coverage) and not with HopZ1aC216A (46.8% HINKEL coverage, 43.4% HopZ1a coverage).",
+    "section_locator": "Results, Figure 5A and Supplementary Figure S3, pages 4, 8, and 10-11",
+    "data_accessions_or_code": [
+      "MassIVE:MSV000083076",
+      "NCBI:WP_011152901.1",
+      "NCBI:NP_173273.2",
+      "AGI:At1g18370"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6385969",
+      "file_path": "t3epedia/downloads/PMC6385969/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "LC-MS/MS analysis of anti-FLAG immunoprecipitates identified acetylated peptides from both kinesins (mass increases in multiples of 42 Daltons) present when co-expressed with wild type HopZ1a but not with the catalytically inactive mutant, HopZ1aC216A (Figure 5).",
+      "fields": {
+        "key_claim": {
+          "target_text": "two distinct acetylated species of the same HINKEL peptide",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "HopZ1a",
+          "normalized": [
+            "HopZ1a"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "HopZ1aPsyA2",
+          "normalized": "Pseudomonas syringae strain PsyA2 (HopZ1aPsyA2)",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "present when co-expressed with wild type HopZ1a but not with the catalytically inactive mutant, HopZ1aC216A (Figure 5).",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "HINKEL (At1g18370)",
+          "normalized": [
+            "Arabidopsis thaliana kinesin HINKEL (At1g18370 / AtNACK1)"
+          ],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "HopZ1a is an acetyltransferase",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6385969-C5",
+    "paper_id": "PMC6385969",
+    "claim_type": "primary_experimental",
+    "doi": "10.1534/g3.118.200877",
+    "pmid": "30573466",
+    "pmcid": "PMC6385969",
+    "title": "Identifying Pseudomonas syringae Type III Secreted Effector Function via a Yeast Genomic Screen.",
+    "authors": [
+      "Lee AH",
+      "Bastedo DP",
+      "Youn JY",
+      "Lo T",
+      "Middleton MA",
+      "Kireeva I",
+      "Lee JY",
+      "Sharifpoor S",
+      "Baryshnikova A",
+      "Zhang J",
+      "Wang PW",
+      "Peisajovich SG",
+      "Constanzo M",
+      "Andrews BJ",
+      "Boone CM",
+      "Desveaux D",
+      "Guttman DS"
+    ],
+    "journal": "G3 (Bethesda, Md.)",
+    "pub_date": "2019-02-07",
+    "pub_year": 2019,
+    "effector_names": [
+      "HopZ1a"
+    ],
+    "bacterial_species": "Pseudomonas syringae strain PsyA2 (HopZ1aPsyA2)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "heterologous Saccharomyces cerevisiae Y7092 co-expression",
+      "anti-FLAG immunoprecipitation",
+      "LC-MS/MS proteomics"
+    ],
+    "host_targets_or_substrates": [
+      "Arabidopsis thaliana kinesin MKRP1 (At1g21730)"
+    ],
+    "biochemical_activity_or_function": "Catalysis-dependent threonine/serine acetyltransferase activity on MKRP1 (T425, T820) and HopZ1a auto-acetylation (T342, S344, T346)",
+    "experimental_methods": [
+      "yeast co-expression",
+      "anti-FLAG co-immunoprecipitation",
+      "LC-MS/MS (Orbitrap)",
+      "catalytic mutant control (C216A)"
+    ],
+    "key_claim": "Wild-type HopZ1a, but not catalytically inactive HopZ1aC216A, acetylates the Arabidopsis kinesin MKRP1 at T425 (downstream of the motor domain) and T820 (near the C-terminus), and undergoes auto-acetylation at T342, S344, and T346 during yeast co-expression.",
+    "quantitative_or_control_evidence": "LC-MS/MS (0.1% peptide FDR, Scaffold PTM) identified acetylated MKRP1 peptide C (EISCLQEEL[T-Ac]QLR, aa 416-428, T425) and peptide D (EIYNE[T-Ac]ALNSQALEIENLK, aa 815-833, T820; printed '815-33' in PDF p.10) with WT HopZ1a (62.5% MKRP1 coverage; 52.6% HopZ1a coverage) but not HopZ1aC216A (56.3% MKRP1; 52.6% HopZ1a), plus HopZ1a auto-acetylation at T342, S344, and T346.",
+    "section_locator": "Results, Figure 5B and Supplementary Figures S4-S7, pages 4, 8, and 10-11",
+    "data_accessions_or_code": [
+      "MassIVE:MSV000083076",
+      "NCBI:WP_011152901.1",
+      "NCBI:NP_173592.3",
+      "AGI:At1g21730"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC6385969",
+      "file_path": "t3epedia/downloads/PMC6385969/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "We also identified acetylated peptides from two distinct sites in MKRP1",
+      "fields": {
+        "key_claim": {
+          "target_text": "We also identified acetylated peptides from two distinct sites in MKRP1",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "HopZ1a",
+          "normalized": [
+            "HopZ1a"
+          ],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "HopZ1aPsyA2",
+          "normalized": "Pseudomonas syringae strain PsyA2 (HopZ1aPsyA2)",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "T342, S344, T346",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "MKRP1 (At1g21730)",
+          "normalized": [
+            "Arabidopsis thaliana kinesin MKRP1 (At1g21730)"
+          ],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "HopZ1a acetylates MKRP1 at two distinct sites: T425",
+          "page_number": 11
+        }
+      }
+    }
+  }
+]

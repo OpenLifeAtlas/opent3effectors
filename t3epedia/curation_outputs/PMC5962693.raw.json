@@ -1,0 +1,423 @@
+[
+  {
+    "paper_id": "PMC5962693",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fcimb.2018.00145",
+    "pmid": "29868501",
+    "pmcid": "PMC5962693",
+    "title": "The Loss of Expression of a Single Type 3 Effector (CT622) Strongly Reduces Chlamydia trachomatis Infectivity and Growth",
+    "authors": [
+      "Cossé MM",
+      "Barta ML",
+      "Fisher DJ",
+      "Oesterlin LK",
+      "Niragire B",
+      "Perrinet S",
+      "Millot GA",
+      "Hefty PS",
+      "Subtil A"
+    ],
+    "journal": "Frontiers in cellular and infection microbiology",
+    "pub_date": "2018-05-15",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC5962693-C1",
+    "effector_names": [
+      "CT622",
+      "CPn0728",
+      "CCA00015"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar D/UW-3/CX",
+    "assay_systems": [
+      "Shigella flexneri heterologous T3S secretion assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3S-dependent secretion via a functional N-terminal T3S signal (CT622, CPn0728, CCA00015) and full-length CT622 export",
+    "experimental_methods": [
+      "Cya reporter fusion",
+      "Shigella flexneri heterologous secretion assay",
+      "SDS-PAGE",
+      "immunoblotting"
+    ],
+    "key_claim": "The N-terminal 25 residues of CT622 and orthologs CPn0728 (C. pneumoniae) and CCA00015 (C. caviae), as well as full-length CT622, are secreted into the culture supernatant by T3S-competent Shigella flexneri ipaB but not T3S-defective mxiD.",
+    "quantitative_or_control_evidence": "IpaD served as positive secreted control; CRP (for Cya fusions) and DnaJ (for full-length CT622) remained in bacterial pellets ruling out lysis; no supernatant signal occurred in mxiD.",
+    "section_locator": "Results, Figure 1A-B,E, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC5962693",
+      "file_path": "t3epedia/downloads/PMC5962693/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "Finally, the Cya reporter was not recovered in the supernatants of the mxiD strain, demonstrating that its secretion was dependent on T3S.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Finally, the Cya reporter was not recovered in the supernatants of the mxiD strain, demonstrating that its secretion was dependent on T3S.",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "CT622 in C. pneumoniae (CPn0728) and C. caviae (CCA00015)",
+          "normalized": [
+            "CT622",
+            "CPn0728",
+            "CCA00015"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis D/UW-3/CX",
+          "normalized": "Chlamydia trachomatis serovar D/UW-3/CX",
+          "page_number": 12
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Conversely, we found the cAMP receptor protein (CRP), a non-secreted protein, exclusively in the bacterial pellet.",
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Altogether, these results demonstrate that the chimeric proteins were translocated via a T3S-dependent mechanism.",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC5962693",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fcimb.2018.00145",
+    "pmid": "29868501",
+    "pmcid": "PMC5962693",
+    "title": "The Loss of Expression of a Single Type 3 Effector (CT622) Strongly Reduces Chlamydia trachomatis Infectivity and Growth",
+    "authors": [
+      "Cossé MM",
+      "Barta ML",
+      "Fisher DJ",
+      "Oesterlin LK",
+      "Niragire B",
+      "Perrinet S",
+      "Millot GA",
+      "Hefty PS",
+      "Subtil A"
+    ],
+    "journal": "Frontiers in cellular and infection microbiology",
+    "pub_date": "2018-05-15",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC5962693-C2",
+    "effector_names": [
+      "CT622"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2",
+    "assay_systems": [
+      "GST pull-down from bacterial EB lysates",
+      "E. coli His-tag co-purification",
+      "Shigella flexneri heterologous T3S secretion assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Binds the putative T3S chaperone CT635 via its disordered N-terminal 94 amino acids (and binds Slc1 to a lesser extent, not Mcsc)",
+    "experimental_methods": [
+      "GST pull-down",
+      "nano LC-MS/MS",
+      "Ni-NTA co-purification",
+      "deletion mutagenesis"
+    ],
+    "key_claim": "CT622 associates with the 17 kDa hypothetical protein CT635 (pI 6.5) via its first 94 amino acids; deleting residues 1-94 abolishes co-purification with HIS-CT635, and CT622 co-purifies weakly with His-Slc1 and not with His-Mcsc.",
+    "quantitative_or_control_evidence": "GST pull-down performed twice in C. trachomatis L2 EB lysates identified MOMP and CT635 in both replicates with GST-CT622 and not GST alone; co-expression of HIS-CT635 did not significantly increase CT622 secretion in S. flexneri ipaB.",
+    "section_locator": "Results, Figure 1C-E, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC5962693",
+      "file_path": "t3epedia/downloads/PMC5962693/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "CT622 co-purified on a nickel column only in the presence of HIS-CT635 (Figure 1C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "CT622 co-purified on a nickel column only in the presence of HIS-CT635 (Figure 1C).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "CT622",
+          "normalized": [
+            "CT622"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis L2",
+          "normalized": "Chlamydia trachomatis serovar L2",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The experiment was performed twice, and two proteins were substantially represented in both lists, MOMP and CT635 (Table S1).",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "When we expressed a deletion mutant of CT622 truncated of its first 94 amino acids, it did not co-purify with HIS-CT635 (Figure 1C).",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC5962693",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fcimb.2018.00145",
+    "pmid": "29868501",
+    "pmcid": "PMC5962693",
+    "title": "The Loss of Expression of a Single Type 3 Effector (CT622) Strongly Reduces Chlamydia trachomatis Infectivity and Growth",
+    "authors": [
+      "Cossé MM",
+      "Barta ML",
+      "Fisher DJ",
+      "Oesterlin LK",
+      "Niragire B",
+      "Perrinet S",
+      "Millot GA",
+      "Hefty PS",
+      "Subtil A"
+    ],
+    "journal": "Frontiers in cellular and infection microbiology",
+    "pub_date": "2018-05-15",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC5962693-C3",
+    "effector_names": [
+      "CTL0886",
+      "CT622"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain 434/Bu",
+    "assay_systems": [
+      "X-ray crystallography",
+      "in_vitro biochemical assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "C-terminal domain (CTL0886C, 353-651) adopts a two-domain 13-helix fold with polyprenyl transferase/GGTase structural similarity in domain 1 (353-517) but lacks detectable Rab6 GGTase or NBD-farnesyl binding activity in vitro",
+    "experimental_methods": [
+      "X-ray crystallography",
+      "Se-SAD phasing",
+      "reductive lysine methylation",
+      "DALI structural alignment",
+      "in vitro prenylation assay",
+      "fluorescence spectrometry"
+    ],
+    "key_claim": "CTL0886C (residues 353-651) was solved at 1.90 A resolution showing 13 alpha-helices in two domains; domain 1 (residues 353-517) structurally aligns with Enterococcus faecalis GGTase (PDB ID: 3P8L; RMSD 2.52 A over 110/164 C-alpha atoms), yet GST-CT622 neither prenylates Rab6 nor inhibits human RabGGTase in vitro.",
+    "quantitative_or_control_evidence": "1.90 A resolution native structure (1 sulfate anion, 98 water molecules); RMSD 2.52 A across 110/164 C-alpha atoms (5% sequence identity) with 3P8L; GST-CT622 showed no Rab6 GGTase activity, no inhibition of human GGTase, and no NBD-farnesyl interaction.",
+    "section_locator": "Results, Figure 2A-B, pages 4-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC5962693",
+      "file_path": "t3epedia/downloads/PMC5962693/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Structural superposition of CTL0886C domain 1 and geranylgeranyl transferase (GGTase) from Enterococcus faecalis (PDB ID: 3P8L, Wallrapp et al., 2013) indicates these proteins align with an RMSD of 2.52 Å across 110/164 Cα atoms (Figure 2B) despite sharing only 5% sequence identity.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Purified GST-CT622 did not exhibit GGTase activity and did not interfere with the ability of purified human GGTase to prenylate Rab6 (Figure S4A).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "CTL0886, the CT622 ortholog",
+          "normalized": [
+            "CTL0886",
+            "CT622"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis L2 434/Bu",
+          "normalized": "Chlamydia trachomatis serovar L2 strain 434/Bu",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Structural superposition of CTL0886C domain 1 and geranylgeranyl transferase (GGTase) from Enterococcus faecalis (PDB ID: 3P8L, Wallrapp et al., 2013) indicates these proteins align with an RMSD of 2.52 Å across 110/164 Cα atoms (Figure 2B) despite sharing only 5% sequence identity.",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The CTL0886C structure is comprised of 13 α-helices spanning two separate domains (Figure 2A).",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC5962693",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fcimb.2018.00145",
+    "pmid": "29868501",
+    "pmcid": "PMC5962693",
+    "title": "The Loss of Expression of a Single Type 3 Effector (CT622) Strongly Reduces Chlamydia trachomatis Infectivity and Growth",
+    "authors": [
+      "Cossé MM",
+      "Barta ML",
+      "Fisher DJ",
+      "Oesterlin LK",
+      "Niragire B",
+      "Perrinet S",
+      "Millot GA",
+      "Hefty PS",
+      "Subtil A"
+    ],
+    "journal": "Frontiers in cellular and infection microbiology",
+    "pub_date": "2018-05-15",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC5962693-C4",
+    "effector_names": [
+      "CT622",
+      "CTL0886"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain 434/Bu ACE051",
+    "assay_systems": [
+      "native host cell culture infection (HeLa cells)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Required for efficient infectious progeny production, epithelial cell entry, and infection-induced tyrosine phosphorylation including TarP",
+    "experimental_methods": [
+      "TargeTron group II intron mutagenesis",
+      "plasmid complementation",
+      "reinfection IFU assay",
+      "differential LPS internalization staining",
+      "anti-phosphotyrosine immunoblotting"
+    ],
+    "key_claim": "Disrupting ctl0886 (ct622) in C. trachomatis L2 (strain AS9) reduces infectious progeny 25-fold at 48 hpi, lowers internalization at 2 h from ~60% to ~35%, and eliminates detectable early host and TarP tyrosine phosphorylation; complementation (AS9complCT622) partially restores all three phenotypes.",
+    "quantitative_or_control_evidence": "25-fold progeny reduction in AS9 vs WT (48 hpi, n=4, p = 0.03, Mann-Whitney-Wilcoxon); 3.5-fold difference in AS9complCT622 vs WT (n=3, p = 0.10); ~35% vs 60% internalized at 2 h (MOI = 10, n=3-4); TarP (~150 kDa) and ~75 kDa pTyr undetectable at 20 and 120 min with equal MOMP/TarP loading; downstream ct621 expression normal.",
+    "section_locator": "Results, Figures 3A-D and 4A-D, pages 6-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC5962693",
+      "file_path": "t3epedia/downloads/PMC5962693/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "We observed a 25-fold reduction in the progeny in the AS9 strain compared to the wild type strain (Figure 4A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "We observed a 25-fold reduction in the progeny in the AS9 strain compared to the wild type strain (Figure 4A).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "ctl0886",
+          "normalized": [
+            "CT622",
+            "CTL0886"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "L2 434/Bu ACE051",
+          "normalized": "Chlamydia trachomatis serovar L2 strain 434/Bu ACE051",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "after 2 h only about 35% of bacteria were internalized against 60% for the parental strain (Figure 4C).",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "TarP phosphorylation was still not detectable in cells infected with AS9 bacteria for 120 min, showing that absence of phosphorylation was not simply due to the delay in AS9 bacteria internalization.",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC5962693",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fcimb.2018.00145",
+    "pmid": "29868501",
+    "pmcid": "PMC5962693",
+    "title": "The Loss of Expression of a Single Type 3 Effector (CT622) Strongly Reduces Chlamydia trachomatis Infectivity and Growth",
+    "authors": [
+      "Cossé MM",
+      "Barta ML",
+      "Fisher DJ",
+      "Oesterlin LK",
+      "Niragire B",
+      "Perrinet S",
+      "Millot GA",
+      "Hefty PS",
+      "Subtil A"
+    ],
+    "journal": "Frontiers in cellular and infection microbiology",
+    "pub_date": "2018-05-15",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC5962693-C5",
+    "effector_names": [
+      "CT622",
+      "CTL0886"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain 434/Bu ACE051",
+    "assay_systems": [
+      "native host cell culture infection (HeLa cells)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Supports inclusion growth, initiation of the EB-to-RB developmental cycle (euo transcription), and extracellular EB viability",
+    "experimental_methods": [
+      "immunofluorescence microscopy",
+      "transmission electron microscopy",
+      "RT-qPCR",
+      "flow cytometry infectivity assay"
+    ],
+    "key_claim": "At 24 hpi, AS9 inclusions average half the diameter of WT inclusions (17% decrease in AS9complCT622), scattered Cap1-negative EB-like bacteria persist in individual vacuoles, early euo transcription remains low at 1 hpi, and AS9 loses half its infectivity after ~40 min preincubation at 37°C versus ~120 min for WT.",
+    "quantitative_or_control_evidence": "AS9 inclusions averaged half WT diameter (17% decrease in AS9complCT622) at 24 hpi; two-fold IFU decrease after ~40 min at 37°C (AS9) vs ~120 min (WT), n=3; euo transcripts stayed low at 1 hpi while late genes omcB and hctA mirrored WT.",
+    "section_locator": "Results, Figures 5A-B and 6A-C, pages 9-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC5962693",
+      "file_path": "t3epedia/downloads/PMC5962693/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "Cells infected for 24 h with the AS9 strains contained inclusions that had on average half the diameter of wild type inclusions, while the decrease was only of 17% in the complemented strain (Figure 5A, see also Figure 3C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Cells infected for 24 h with the AS9 strains contained inclusions that had on average half the diameter of wild type inclusions, while the decrease was only of 17% in the complemented strain (Figure 5A, see also Figure 3C).",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "CT622",
+          "normalized": [
+            "CT622",
+            "CTL0886"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "wild type L2 (ACE051 strain)",
+          "normalized": "Chlamydia trachomatis serovar L2 strain 434/Bu ACE051",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Indeed, we observed a two-fold decrease in the infection forming units of AS9 stocks when the bacteria were preincubated for about 40 min at 37◦C in complete medium before being added to the cells. In comparison, it took about 120 min of preincubation for the wild type bacteria to observe a similar loss of infectivity (Figure 6C).",
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "In contrast, euo transcription remained low in cells infected with AS9 bacteria.",
+          "page_number": 9
+        }
+      }
+    }
+  }
+]

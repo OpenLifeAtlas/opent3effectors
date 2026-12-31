@@ -1,0 +1,1082 @@
+[
+  {
+    "claim_id": "PMC9298051-C1",
+    "paper_id": "PMC9298051",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/nph.17805",
+    "pmid": "34657283",
+    "pmcid": "PMC9298051",
+    "title": "A phytobacterial TIR domain effector manipulates NAD + to promote virulence.",
+    "authors": [
+      "Eastman S",
+      "Smith T",
+      "Zaydman MA",
+      "Kim P",
+      "Martinez S",
+      "Damaraju N",
+      "DiAntonio A",
+      "Milbrandt J",
+      "Clemente TE",
+      "Alfano JR",
+      "Guo M"
+    ],
+    "journal": "The New phytologist",
+    "pub_date": "2021-11-05",
+    "pub_year": 2021,
+    "effector_names": [
+      "HopAM1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae EGY48 galactose-inducible expression",
+      "Agrobacterium-mediated transient expression in Nicotiana tabacum cv. Xanthi and Nicotiana benthamiana"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Induction of cell death in yeast and Nicotiana species requiring conserved residues (F177, E191, F207, F210) in the predicted TIR domain (aa 165-214)",
+    "experimental_methods": [
+      "structural homology modeling (PHYRE2)",
+      "site-directed mutagenesis",
+      "yeast lethality assay",
+      "Agrobacterium-mediated transient expression",
+      "immunoblotting"
+    ],
+    "key_claim": "Conserved residues F177, E191, F207, and F210 within HopAM1's predicted TIR domain (aa 165-214) are required for HopAM1-induced cell death in yeast and in Nicotiana tabacum cv. Xanthi and Nicotiana benthamiana.",
+    "quantitative_or_control_evidence": "Point mutants HopAM1F177A, HopAM1E191A, HopAM1F207A, and HopAM1F210A remained stable by immunoblot (Fig. S1d-e) but abolished cell death in yeast and both Nicotiana species (Fig. 1c-e).",
+    "section_locator": "Results, Fig. 1a-e, page 4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC9298051",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9298051/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Mutations of these essential TIR domain residues including the putative catalytic E191 abolished HopAM1-induced cell death in both N. tabacum cv Xanthi and N. benthamiana.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Mutations of these essential TIR domain residues including the putative catalytic E191 abolished HopAM1-induced cell death in both N. tabacum cv Xanthi and N. benthamiana.",
+          "page_number": 4,
+          "box": {
+            "x": 0.5162,
+            "y": 0.7503,
+            "width": 0.4168,
+            "height": 0.0482
+          },
+          "rects": [
+            {
+              "x": 0.5162,
+              "y": 0.7503,
+              "width": 0.3969,
+              "height": 0.0328
+            },
+            {
+              "x": 0.5312,
+              "y": 0.7656,
+              "width": 0.4018,
+              "height": 0.0175
+            },
+            {
+              "x": 0.5248,
+              "y": 0.7809,
+              "width": 0.3464,
+              "height": 0.0176
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "HopAM1",
+          "normalized": [
+            "HopAM1"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.7582,
+            "y": 0.1696,
+            "width": 0.052,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.7582,
+              "y": 0.1696,
+              "width": 0.052,
+              "height": 0.0175
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. tomato (Pto) DC3000 is pathogenic in the model plants tomato and Arabidopsis",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 2,
+          "box": {
+            "x": 0.545,
+            "y": 0.6586,
+            "width": 0.3861,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.7316,
+              "y": 0.6586,
+              "width": 0.1995,
+              "height": 0.0176
+            },
+            {
+              "x": 0.545,
+              "y": 0.6739,
+              "width": 0.343,
+              "height": 0.0175
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "A short stretch of HopAM1 peptide sequence (amino acids 165\u2013214) was predicted to share secondary structure with known TIR domains",
+          "page_number": 4,
+          "box": {
+            "x": 0.5119,
+            "y": 0.1696,
+            "width": 0.4241,
+            "height": 0.0481
+          },
+          "rects": [
+            {
+              "x": 0.5119,
+              "y": 0.1696,
+              "width": 0.4049,
+              "height": 0.0328
+            },
+            {
+              "x": 0.7408,
+              "y": 0.1696,
+              "width": 0.0911,
+              "height": 0.0175
+            },
+            {
+              "x": 0.5239,
+              "y": 0.1849,
+              "width": 0.4121,
+              "height": 0.0175
+            },
+            {
+              "x": 0.5119,
+              "y": 0.2002,
+              "width": 0.2646,
+              "height": 0.0175
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Strains expressing the mutants HopAM1F177A, HopAM1E191A, HopAM1F207A and HopAM1F210A no longer caused cell death",
+          "page_number": 4,
+          "box": {
+            "x": 0.5249,
+            "y": 0.5364,
+            "width": 0.3896,
+            "height": 0.0491
+          },
+          "rects": [
+            {
+              "x": 0.8016,
+              "y": 0.5364,
+              "width": 0.113,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5249,
+              "y": 0.5517,
+              "width": 0.3599,
+              "height": 0.0185
+            },
+            {
+              "x": 0.5409,
+              "y": 0.5568,
+              "width": 0.3639,
+              "height": 0.0277
+            },
+            {
+              "x": 0.5667,
+              "y": 0.567,
+              "width": 0.1771,
+              "height": 0.0185
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9298051-C2",
+    "paper_id": "PMC9298051",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/nph.17805",
+    "pmid": "34657283",
+    "pmcid": "PMC9298051",
+    "title": "A phytobacterial TIR domain effector manipulates NAD + to promote virulence.",
+    "authors": [
+      "Eastman S",
+      "Smith T",
+      "Zaydman MA",
+      "Kim P",
+      "Martinez S",
+      "Damaraju N",
+      "DiAntonio A",
+      "Milbrandt J",
+      "Clemente TE",
+      "Alfano JR",
+      "Guo M"
+    ],
+    "journal": "The New phytologist",
+    "pub_date": "2021-11-05",
+    "pub_year": 2021,
+    "effector_names": [
+      "HopAM1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "in_vitro purified recombinant protein NAD+ hydrolase assay"
+    ],
+    "host_targets_or_substrates": [
+      "NAD+"
+    ],
+    "biochemical_activity_or_function": "E191-dependent NAD+ hydrolase generating nicotinamide and a novel cADPR isomer designated v2-cADPR (m/z 542.0681)",
+    "experimental_methods": [
+      "recombinant protein purification",
+      "in_vitro enzyme kinetics",
+      "reversed-phase HPLC",
+      "LC-MS TOF"
+    ],
+    "key_claim": "Purified recombinant HopAM1-His\u2014but not the catalytic mutant HopAM1E191A-His\u2014hydrolyzes NAD+ in vitro into nicotinamide and a novel cADPR variant (v2-cADPR) with exact mass 542.0681, chromatographically distinct from canonical cADPR and AbTIR-produced v-cADPR.",
+    "quantitative_or_control_evidence": "Km = 174.8 \u03bcM, Vmax = 0.0512 \u03bcM min\u207b\u00b9 (plot y-axis labels \u03bcmol min\u207b\u00b9), Kcat = 0.56 min\u207b\u00b9 (R\u00b2 = 0.985), substrate mass m/z 542.0681; HopAM1E191A-His and vector control produced no detectable products (Fig. 2a-f).",
+    "section_locator": "Results, Fig. 2a-f, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC9298051",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9298051/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "The product was determined to have a mass of 542.0681 \u2013 identical to that of the cADPR standard. However, HopAM1\u2019s product and the cADPR standard eluted at different times, indicating this product is a variant compound with different chemical properties from the canonical cADPR (Fig. 2b,c).",
+      "fields": {
+        "key_claim": {
+          "target_text": "HPLC and LC-MS analysis of the products of in vitro reactions confirmed HopAM1 is an active NAD+ hydrolyzing enzyme and the putative E191 residue within its TIR domain is required for catalytic activity.",
+          "page_number": 5,
+          "box": {
+            "x": 0.5119,
+            "y": 0.7198,
+            "width": 0.4301,
+            "height": 0.0634
+          },
+          "rects": [
+            {
+              "x": 0.5746,
+              "y": 0.7198,
+              "width": 0.3673,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5119,
+              "y": 0.7312,
+              "width": 0.4297,
+              "height": 0.0216
+            },
+            {
+              "x": 0.5119,
+              "y": 0.7504,
+              "width": 0.4295,
+              "height": 0.0175
+            },
+            {
+              "x": 0.5119,
+              "y": 0.7657,
+              "width": 0.1956,
+              "height": 0.0175
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "HopAM1-His and HopAM1E191A-His",
+          "normalized": [
+            "HopAM1"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.3543,
+            "y": 0.6893,
+            "width": 0.1338,
+            "height": 0.1398
+          },
+          "rects": [
+            {
+              "x": 0.3565,
+              "y": 0.6893,
+              "width": 0.1315,
+              "height": 0.0175
+            },
+            {
+              "x": 0.3543,
+              "y": 0.8115,
+              "width": 0.1337,
+              "height": 0.0175
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. tomato (Pto) DC3000 is pathogenic in the model plants tomato and Arabidopsis",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 2,
+          "box": {
+            "x": 0.545,
+            "y": 0.6586,
+            "width": 0.3861,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.7316,
+              "y": 0.6586,
+              "width": 0.1995,
+              "height": 0.0176
+            },
+            {
+              "x": 0.545,
+              "y": 0.6739,
+              "width": 0.343,
+              "height": 0.0175
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "incubated with 60 \u00b5M NAD+",
+          "normalized": [
+            "NAD+"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.2819,
+            "y": 0.7006,
+            "width": 0.2021,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.2819,
+              "y": 0.7006,
+              "width": 0.2021,
+              "height": 0.0215
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "hydrolyzes NAD+ into a product clearly distinct from v-cADPR and designated and hereafter referred to as v2-cADPR (Fig. 2e).",
+          "page_number": 6,
+          "box": {
+            "x": 0.0585,
+            "y": 0.7152,
+            "width": 0.4301,
+            "height": 0.0368
+          },
+          "rects": [
+            {
+              "x": 0.0585,
+              "y": 0.7152,
+              "width": 0.4301,
+              "height": 0.0215
+            },
+            {
+              "x": 0.0585,
+              "y": 0.7345,
+              "width": 0.4295,
+              "height": 0.0175
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Michaelis constant (Km) of 174.8 lM, a maximum velocity (Vmax) of 0.0512 lM min1 and a catalyst rate constant (Kcat) of 0.56 min1 (Fig. 2f).",
+          "page_number": 6,
+          "box": {
+            "x": 0.0585,
+            "y": 0.7793,
+            "width": 0.43,
+            "height": 0.0492
+          },
+          "rects": [
+            {
+              "x": 0.0585,
+              "y": 0.7793,
+              "width": 0.43,
+              "height": 0.0192
+            },
+            {
+              "x": 0.0585,
+              "y": 0.7926,
+              "width": 0.4246,
+              "height": 0.0211
+            },
+            {
+              "x": 0.4543,
+              "y": 0.8008,
+              "width": 0.0105,
+              "height": 0.0134
+            },
+            {
+              "x": 0.0711,
+              "y": 0.8083,
+              "width": 0.1241,
+              "height": 0.0201
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9298051-C3",
+    "paper_id": "PMC9298051",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/nph.17805",
+    "pmid": "34657283",
+    "pmcid": "PMC9298051",
+    "title": "A phytobacterial TIR domain effector manipulates NAD + to promote virulence.",
+    "authors": [
+      "Eastman S",
+      "Smith T",
+      "Zaydman MA",
+      "Kim P",
+      "Martinez S",
+      "Damaraju N",
+      "DiAntonio A",
+      "Milbrandt J",
+      "Clemente TE",
+      "Alfano JR",
+      "Guo M"
+    ],
+    "journal": "The New phytologist",
+    "pub_date": "2021-11-05",
+    "pub_year": 2021,
+    "effector_names": [
+      "HopAM1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "native host Arabidopsis thaliana Col-0 and Xan-2 leaf infection"
+    ],
+    "host_targets_or_substrates": [
+      "NAD+"
+    ],
+    "biochemical_activity_or_function": "In planta production of v2-cADPR via native T3SS delivery without measurable depletion of bulk leaf NAD+",
+    "experimental_methods": [
+      "unmarked chromosomal allelic deletion",
+      "in trans complementation",
+      "leaf syringe infiltration",
+      "HPLC metabolite profiling"
+    ],
+    "key_claim": "Native T3SS-delivered HopAM1 from Pto DC3000 (encoded redundantly by hopAM1-1 and hopAM1-2) produces v2-cADPR in Arabidopsis Col-0 leaves without significantly altering total NAD+ levels, whereas the \u0394hopAM1-1 \u0394hopAM1-2 double mutant, HopAM1E191A, and T3SS-defective hrcU controls yield no detectable v2-cADPR.",
+    "quantitative_or_control_evidence": "Single mutants \u0394hopAM1-1 and \u0394hopAM1-2 reduced v2-cADPR, double mutant \u0394hopAM1-1 \u0394hopAM1-2 abolished it, and complementation with pML123-hopAM1 restored wild-type levels; bulk NAD+ remained unchanged (Fig. 5a-c, Fig. S5a-c).",
+    "section_locator": "Results, Fig. 5a-c, Fig. S5a-c, page 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC9298051",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9298051/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "Together, these data show HopAM1 is the sole effector in Pto DC3000 and each allele encodes an active enzyme that displays NAD+ hydrolase activity in plants after delivery via the native Pto DC3000 T3SS.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Together, these data show HopAM1 is the sole effector in Pto DC3000 and each allele encodes an active enzyme that displays NAD+ hydrolase activity in plants after delivery via the native Pto DC3000 T3SS.",
+          "page_number": 8,
+          "box": {
+            "x": 0.5119,
+            "y": 0.6728,
+            "width": 0.4295,
+            "height": 0.0635
+          },
+          "rects": [
+            {
+              "x": 0.6745,
+              "y": 0.6728,
+              "width": 0.2668,
+              "height": 0.0175
+            },
+            {
+              "x": 0.5119,
+              "y": 0.688,
+              "width": 0.4295,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5119,
+              "y": 0.6994,
+              "width": 0.4294,
+              "height": 0.0215
+            },
+            {
+              "x": 0.5119,
+              "y": 0.7186,
+              "width": 0.2777,
+              "height": 0.0176
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "hopAM1-1 and hopAM1-2 alleles",
+          "normalized": [
+            "HopAM1"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.5119,
+            "y": 0.5953,
+            "width": 0.1745,
+            "height": 0.034
+          },
+          "rects": [
+            {
+              "x": 0.5119,
+              "y": 0.5953,
+              "width": 0.1726,
+              "height": 0.0192
+            },
+            {
+              "x": 0.5756,
+              "y": 0.6117,
+              "width": 0.1108,
+              "height": 0.0176
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. tomato (Pto) DC3000 is pathogenic in the model plants tomato and Arabidopsis",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 2,
+          "box": {
+            "x": 0.545,
+            "y": 0.6586,
+            "width": 0.3861,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.7316,
+              "y": 0.6586,
+              "width": 0.1995,
+              "height": 0.0176
+            },
+            {
+              "x": 0.545,
+              "y": 0.6739,
+              "width": 0.343,
+              "height": 0.0175
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "no significant changes were detected in the amount of NAD+ among plants infected with different strains",
+          "normalized": [
+            "NAD+"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.0585,
+            "y": 0.7339,
+            "width": 0.4294,
+            "height": 0.048
+          },
+          "rects": [
+            {
+              "x": 0.2951,
+              "y": 0.7339,
+              "width": 0.1929,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0585,
+              "y": 0.7452,
+              "width": 0.4021,
+              "height": 0.0217
+            },
+            {
+              "x": 0.1015,
+              "y": 0.7644,
+              "width": 0.0523,
+              "height": 0.0175
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "sufficient to accumulate v2-cADPR but insufficient to overcome NAD+ homeostasis",
+          "page_number": 8,
+          "box": {
+            "x": 0.0753,
+            "y": 0.7797,
+            "width": 0.3727,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.0753,
+              "y": 0.7797,
+              "width": 0.3727,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0973,
+              "y": 0.791,
+              "width": 0.1318,
+              "height": 0.0215
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "No v2-cADPR was detected in leaves infected with the DhopAM1-1 DhopAM1-2 (DhopAM1-1/1-2) double mutant",
+          "page_number": 8,
+          "box": {
+            "x": 0.5119,
+            "y": 0.5811,
+            "width": 0.4295,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.5638,
+              "y": 0.5811,
+              "width": 0.3776,
+              "height": 0.0175
+            },
+            {
+              "x": 0.5119,
+              "y": 0.5953,
+              "width": 0.3942,
+              "height": 0.0192
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9298051-C4",
+    "paper_id": "PMC9298051",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/nph.17805",
+    "pmid": "34657283",
+    "pmcid": "PMC9298051",
+    "title": "A phytobacterial TIR domain effector manipulates NAD + to promote virulence.",
+    "authors": [
+      "Eastman S",
+      "Smith T",
+      "Zaydman MA",
+      "Kim P",
+      "Martinez S",
+      "Damaraju N",
+      "DiAntonio A",
+      "Milbrandt J",
+      "Clemente TE",
+      "Alfano JR",
+      "Guo M"
+    ],
+    "journal": "The New phytologist",
+    "pub_date": "2021-11-05",
+    "pub_year": 2021,
+    "effector_names": [
+      "HopAM1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "heterologous Pseudomonas fluorescens (pLN1965) delivery in Arabidopsis thaliana Col-0",
+      "heterologous Pseudomonas fluorescens (pHIR11) delivery in Nicotiana tabacum cv. Xanthi and Arabidopsis thaliana Ws-0"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "E191-dependent suppression of both PTI (ROS burst and callose deposition) and ETI (HopA1/RPS6-dependent hypersensitive response)",
+    "experimental_methods": [
+      "heterologous T3SS delivery assay",
+      "ROS luminescence burst assay",
+      "callose deposition staining",
+      "hypersensitive response suppression assay"
+    ],
+    "key_claim": "HopAM1 requires the conserved TIR-domain residue E191 to suppress both PTI (ROS production and callose deposition elicited by Pf(pLN1965) in Arabidopsis Col-0) and ETI (HR elicited by Pf(pHIR11) in N. tabacum cv. Xanthi and Arabidopsis Ws-0).",
+    "quantitative_or_control_evidence": "In Arabidopsis Ws-0 HR suppression assays, Pf(pHIR11) triggered HR in 22/22 leaves with vector control, 0/22 with phopAM1, and 19/19 with phopAM1E191A (Fig. 7a-c).",
+    "section_locator": "Results, Fig. 7a-c, pages 9-11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC9298051",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9298051/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "Pf(pLN1965) expressing HopAM1 suppressed ROS production and callose deposition, while HopAM1E191A and the vector failed to suppress either response (Fig. 7a,b).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Pf(pLN1965) expressing HopAM1 suppressed ROS production and callose deposition, while HopAM1E191A and the vector failed to suppress either response (Fig. 7a,b).",
+          "page_number": 9,
+          "box": {
+            "x": 0.5118,
+            "y": 0.815,
+            "width": 0.4298,
+            "height": 0.0633
+          },
+          "rects": [
+            {
+              "x": 0.7684,
+              "y": 0.815,
+              "width": 0.1731,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5119,
+              "y": 0.8302,
+              "width": 0.4296,
+              "height": 0.0175
+            },
+            {
+              "x": 0.5118,
+              "y": 0.8455,
+              "width": 0.4295,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5119,
+              "y": 0.8608,
+              "width": 0.138,
+              "height": 0.0175
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Pf(pLN1965) expressing HopAM1",
+          "normalized": [
+            "HopAM1"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.5119,
+            "y": 0.815,
+            "width": 0.4297,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.7684,
+              "y": 0.815,
+              "width": 0.1731,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5119,
+              "y": 0.8302,
+              "width": 0.0712,
+              "height": 0.0175
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. tomato (Pto) DC3000 is pathogenic in the model plants tomato and Arabidopsis",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 2,
+          "box": {
+            "x": 0.545,
+            "y": 0.6586,
+            "width": 0.3861,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.7316,
+              "y": 0.6586,
+              "width": 0.1995,
+              "height": 0.0176
+            },
+            {
+              "x": 0.545,
+              "y": 0.6739,
+              "width": 0.343,
+              "height": 0.0175
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "suppresses both plant PTI and ETI",
+          "page_number": 9,
+          "box": {
+            "x": 0.5806,
+            "y": 0.6775,
+            "width": 0.2342,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.5806,
+              "y": 0.6775,
+              "width": 0.2342,
+              "height": 0.0175
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "HopAM1 could suppress Pf(pHIR11)-dependent ETI while HopAM1E191A and the vector control could not (Fig. 7c).",
+          "page_number": 10,
+          "box": {
+            "x": 0.0585,
+            "y": 0.567,
+            "width": 0.4298,
+            "height": 0.0481
+          },
+          "rects": [
+            {
+              "x": 0.4169,
+              "y": 0.567,
+              "width": 0.0711,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0585,
+              "y": 0.5823,
+              "width": 0.4298,
+              "height": 0.0186
+            },
+            {
+              "x": 0.0585,
+              "y": 0.5976,
+              "width": 0.2905,
+              "height": 0.0175
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9298051-C5",
+    "paper_id": "PMC9298051",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/nph.17805",
+    "pmid": "34657283",
+    "pmcid": "PMC9298051",
+    "title": "A phytobacterial TIR domain effector manipulates NAD + to promote virulence.",
+    "authors": [
+      "Eastman S",
+      "Smith T",
+      "Zaydman MA",
+      "Kim P",
+      "Martinez S",
+      "Damaraju N",
+      "DiAntonio A",
+      "Milbrandt J",
+      "Clemente TE",
+      "Alfano JR",
+      "Guo M"
+    ],
+    "journal": "The New phytologist",
+    "pub_date": "2021-11-05",
+    "pub_year": 2021,
+    "effector_names": [
+      "HopAM1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "native host Arabidopsis thaliana Col-0 spray inoculation",
+      "native host Solanum lycopersicum cv. Money Maker bacterial growth assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "E191-dependent promotion of in planta bacterial growth (virulence) revealed in the \u0394avrPto \u0394avrPtoB background",
+    "experimental_methods": [
+      "chromosomal effector polymutant construction",
+      "in trans complementation",
+      "in planta bacterial growth assay"
+    ],
+    "key_claim": "Deleting both hopAM1-1 and hopAM1-2 in the \u0394avrPto \u0394avrPtoB background (quadruple mutant DE4) significantly reduces Pto DC3000 growth in Arabidopsis Col-0 and tomato cv. Money Maker relative to \u0394avrPto \u0394avrPtoB, and complementation with HopAM1\u2014but not HopAM1E191A\u2014restores growth.",
+    "quantitative_or_control_evidence": "Bacterial growth at 0 and 3 dpi in Arabidopsis Col-0 (repeated three times with similar results; P < 0.05) and tomato cv. Money Maker (Fig. 7d, Fig. S7).",
+    "section_locator": "Results, Fig. 7d, Fig. S7, pages 10-11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC9298051",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9298051/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "DE4 was further reduced relative to DavrPto DavrPtoB, and complementation with HopAM1 but not HopAM1E191A was able to restore the growth of DE4 to the level of DavrPto DavrPtoB (Figs 7d, S7).",
+      "fields": {
+        "key_claim": {
+          "target_text": "DE4 was further reduced relative to DavrPto DavrPtoB, and complementation with HopAM1 but not HopAM1E191A was able to restore the growth of DE4 to the level of DavrPto DavrPtoB (Figs 7d, S7).",
+          "page_number": 10,
+          "box": {
+            "x": 0.5119,
+            "y": 0.0922,
+            "width": 0.4296,
+            "height": 0.065
+          },
+          "rects": [
+            {
+              "x": 0.6826,
+              "y": 0.0922,
+              "width": 0.2587,
+              "height": 0.0192
+            },
+            {
+              "x": 0.5119,
+              "y": 0.1074,
+              "width": 0.4296,
+              "height": 0.0192
+            },
+            {
+              "x": 0.5119,
+              "y": 0.1227,
+              "width": 0.4295,
+              "height": 0.0196
+            },
+            {
+              "x": 0.5119,
+              "y": 0.138,
+              "width": 0.2734,
+              "height": 0.0192
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "DhopAM1-1 DhopAM1-2 DavrPto DavrPtoB (DE4)",
+          "normalized": [
+            "HopAM1"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.0585,
+            "y": 0.9022,
+            "width": 0.3512,
+            "height": 0.0192
+          },
+          "rects": [
+            {
+              "x": 0.0585,
+              "y": 0.9022,
+              "width": 0.3512,
+              "height": 0.0192
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. tomato (Pto) DC3000 is pathogenic in the model plants tomato and Arabidopsis",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 2,
+          "box": {
+            "x": 0.545,
+            "y": 0.6586,
+            "width": 0.3861,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.7316,
+              "y": 0.6586,
+              "width": 0.1995,
+              "height": 0.0176
+            },
+            {
+              "x": 0.545,
+              "y": 0.6739,
+              "width": 0.343,
+              "height": 0.0175
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "HopAM1 contributes to DC3000 virulence in plants in a manner dependent on the putative catalytic residue within its TIR domain",
+          "page_number": 10,
+          "box": {
+            "x": 0.5119,
+            "y": 0.1544,
+            "width": 0.4295,
+            "height": 0.0481
+          },
+          "rects": [
+            {
+              "x": 0.568,
+              "y": 0.1544,
+              "width": 0.3734,
+              "height": 0.0175
+            },
+            {
+              "x": 0.5119,
+              "y": 0.1696,
+              "width": 0.4295,
+              "height": 0.0175
+            },
+            {
+              "x": 0.5119,
+              "y": 0.1849,
+              "width": 0.0881,
+              "height": 0.0175
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The bacterial growth assays with Col-0 were repeated three times with similar results.",
+          "page_number": 11,
+          "box": {
+            "x": 0.0971,
+            "y": 0.5667,
+            "width": 0.7976,
+            "height": 0.0279
+          },
+          "rects": [
+            {
+              "x": 0.8806,
+              "y": 0.5667,
+              "width": 0.0141,
+              "height": 0.0151
+            },
+            {
+              "x": 0.0971,
+              "y": 0.5794,
+              "width": 0.4214,
+              "height": 0.0151
+            }
+          ]
+        }
+      }
+    }
+  }
+]

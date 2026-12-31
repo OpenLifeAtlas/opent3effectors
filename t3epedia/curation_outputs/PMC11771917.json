@@ -1,0 +1,988 @@
+[
+  {
+    "claim_id": "PMC11771917-C1",
+    "paper_id": "PMC11771917",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1012882",
+    "pmid": "39841799",
+    "pmcid": "PMC11771917",
+    "title": "A bacterial type III effector hijacks plant ubiquitin proteases to evade degradation.",
+    "authors": [
+      "Yu W",
+      "Li M",
+      "Wang W",
+      "Zhuang H",
+      "Luo J",
+      "Sang Y",
+      "Segonzac C",
+      "Macho AP"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2025-01-22",
+    "pub_year": 2025,
+    "effector_names": [
+      "RipE1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana Agrobacterium-mediated transient expression"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Undergoes in planta phosphorylation at five Ser/Thr residues (T53, S58, S59, S149, S254), counteracting ubiquitination and stabilizing the effector protein.",
+    "experimental_methods": [
+      "affinity purification and LC-MS/MS phosphoproteomics",
+      "site-directed mutagenesis",
+      "western blot quantification",
+      "qRT-PCR",
+      "anti-ubiquitin immunoprecipitation"
+    ],
+    "key_claim": "Ralstonia solanacearum T3E RipE1 undergoes phosphorylation at five Ser/Thr residues (T53, S58, S59, S149, S254) in Nicotiana benthamiana, and alanine substitution (RipE1-3A and RipE1-5A) reduces protein accumulation without altering mRNA levels while enhancing RipE1-5A ubiquitination.",
+    "quantitative_or_control_evidence": "Protein accumulation (n = 4 biological replicates, one-way ANOVA Tukey's test, p < 0.05) was reduced for RipE1-3A and significantly reduced for RipE1-5A relative to WT RipE1, whereas phospho-mimic RipE1-5D showed slightly stronger accumulation; qRT-PCR (n = 9 biological replicates, normalized to NbEF1a) showed no significant RNA differences; anti-ubiquitin (P4D1) IP (n = 3 biological replicates) showed strong ubiquitination of RipE1-5A.",
+    "section_locator": "Results, Figure 1A-I, pages 3-5",
+    "data_accessions_or_code": [
+      "Rsc3369"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC11771917",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11771917/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "both mutants showed lower protein accumulation compared to wild-type RipE1",
+      "fields": {
+        "key_claim": {
+          "target_text": "both mutants showed lower protein accumulation compared to wild-type RipE1",
+          "page_number": 3,
+          "box": {
+            "x": 0.3203,
+            "y": 0.3664,
+            "width": 0.605,
+            "height": 0.0385
+          },
+          "rects": [
+            {
+              "x": 0.7366,
+              "y": 0.3664,
+              "width": 0.1886,
+              "height": 0.0221
+            },
+            {
+              "x": 0.3203,
+              "y": 0.3828,
+              "width": 0.3483,
+              "height": 0.0221
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipE1-GFP",
+          "normalized": [
+            "RipE1"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.6706,
+            "y": 0.3007,
+            "width": 0.0467,
+            "height": 0.0221
+          },
+          "rects": [
+            {
+              "x": 0.6706,
+              "y": 0.3007,
+              "width": 0.0467,
+              "height": 0.0221
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "ripE1 from R. solanacearum GMI1000 (Rsc3369)",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 15,
+          "box": {
+            "x": 0.5991,
+            "y": 0.6334,
+            "width": 0.3259,
+            "height": 0.0223
+          },
+          "rects": [
+            {
+              "x": 0.5991,
+              "y": 0.6334,
+              "width": 0.3259,
+              "height": 0.0223
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "All RipE1 versions showed similar RNA accumulation (Fig 1D)",
+          "page_number": 3,
+          "box": {
+            "x": 0.3203,
+            "y": 0.3991,
+            "width": 0.6059,
+            "height": 0.0387
+          },
+          "rects": [
+            {
+              "x": 0.6593,
+              "y": 0.3991,
+              "width": 0.2669,
+              "height": 0.0223
+            },
+            {
+              "x": 0.3203,
+              "y": 0.4156,
+              "width": 0.1592,
+              "height": 0.0221
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "identify five phosphorylated Serine (S)/Threonine (T) residues",
+          "page_number": 3,
+          "box": {
+            "x": 0.3203,
+            "y": 0.3007,
+            "width": 0.6181,
+            "height": 0.0385
+          },
+          "rects": [
+            {
+              "x": 0.8809,
+              "y": 0.3007,
+              "width": 0.0574,
+              "height": 0.0221
+            },
+            {
+              "x": 0.3203,
+              "y": 0.3172,
+              "width": 0.3613,
+              "height": 0.0221
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11771917-C2",
+    "paper_id": "PMC11771917",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1012882",
+    "pmid": "39841799",
+    "pmcid": "PMC11771917",
+    "title": "A bacterial type III effector hijacks plant ubiquitin proteases to evade degradation.",
+    "authors": [
+      "Yu W",
+      "Li M",
+      "Wang W",
+      "Zhuang H",
+      "Luo J",
+      "Sang Y",
+      "Segonzac C",
+      "Macho AP"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2025-01-22",
+    "pub_year": 2025,
+    "effector_names": [
+      "RipE1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana Agrobacterium-mediated transient expression"
+    ],
+    "host_targets_or_substrates": [
+      "NbUCH12",
+      "NbUCH15"
+    ],
+    "biochemical_activity_or_function": "Physically associates with host ubiquitin carboxyl-terminal hydrolases (AtUBP12 orthologs NbUCH12 and NbUCH15) independently of its catalytic cysteine C172.",
+    "experimental_methods": [
+      "immunoprecipitation LC-MS/MS",
+      "co-immunoprecipitation",
+      "FRET-FLIM"
+    ],
+    "key_claim": "RipE1 physically interacts with Nicotiana benthamiana ubiquitin carboxyl-terminal hydrolases NbUCH12 and NbUCH15 (AtUBP12 orthologs) independently of its predicted catalytic cysteine (C172A), as shown by IP-LC-MS/MS, CoIP, and FRET-FLIM.",
+    "quantitative_or_control_evidence": "IP-LC-MS/MS detected 32 (NbUCH05), 36 (NbUCH12), and 48 (NbUCH15) peptides in RipE1-GFP vs 0 in GFP control (Fig. 2A); CoIP confirmed association of WT and C172A RipE1 with NbUCH12/15 across 3 repeats; FRET-FLIM between NbUCH15-GFP and RipE1-RFP significantly reduced donor lifetime vs free RFP (n = 33, Student's t-test, **p < 0.01).",
+    "section_locator": "Results, Figure 2A-C, pages 3, 5-6",
+    "data_accessions_or_code": [
+      "Niben101Scf09854g02005.1",
+      "Niben101Scf07463g01012.1",
+      "Niben101Scf09610g00015.1",
+      "Niben101Scf04738g04004.1"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC11771917",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11771917/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "confirmed a direct interaction between RipE1 and NbUCH15 (Figs 2C and S3E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "confirmed a direct interaction between RipE1 and NbUCH15 (Figs 2C and S3E).",
+          "page_number": 6,
+          "box": {
+            "x": 0.3203,
+            "y": 0.1739,
+            "width": 0.5866,
+            "height": 0.0385
+          },
+          "rects": [
+            {
+              "x": 0.5696,
+              "y": 0.1739,
+              "width": 0.3374,
+              "height": 0.0221
+            },
+            {
+              "x": 0.3203,
+              "y": 0.1903,
+              "width": 0.205,
+              "height": 0.0221
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipE1-GFP",
+          "normalized": [
+            "RipE1"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.4692,
+            "y": 0.2843,
+            "width": 0.0821,
+            "height": 0.0221
+          },
+          "rects": [
+            {
+              "x": 0.4692,
+              "y": 0.2843,
+              "width": 0.0821,
+              "height": 0.0221
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "ripE1 from R. solanacearum GMI1000 (Rsc3369)",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 15,
+          "box": {
+            "x": 0.5991,
+            "y": 0.6334,
+            "width": 0.3259,
+            "height": 0.0223
+          },
+          "rects": [
+            {
+              "x": 0.5991,
+              "y": 0.6334,
+              "width": 0.3259,
+              "height": 0.0223
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Lines represent average values (n = 33), and error bars represent standard error. Asterisks indicate significant differences with the RFP control according to a Student\u2019s t-test (**p < 0.01).",
+          "page_number": 5,
+          "box": {
+            "x": 0.1614,
+            "y": 0.8392,
+            "width": 0.7818,
+            "height": 0.0439
+          },
+          "rects": [
+            {
+              "x": 0.7935,
+              "y": 0.8392,
+              "width": 0.1293,
+              "height": 0.0187
+            },
+            {
+              "x": 0.1614,
+              "y": 0.8518,
+              "width": 0.7818,
+              "height": 0.0187
+            },
+            {
+              "x": 0.1614,
+              "y": 0.8644,
+              "width": 0.0749,
+              "height": 0.0187
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NbUCH12 and NbUCH15",
+          "normalized": [
+            "NbUCH12",
+            "NbUCH15"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.7287,
+            "y": 0.1082,
+            "width": 0.1832,
+            "height": 0.0221
+          },
+          "rects": [
+            {
+              "x": 0.7287,
+              "y": 0.1082,
+              "width": 0.1832,
+              "height": 0.0221
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "A RipE1 mutant in the predicted catalytic cysteine (C172A), which does not trigger cell death [18] also associated with NbUCH12/15 (Fig 2B).",
+          "page_number": 6,
+          "box": {
+            "x": 0.3203,
+            "y": 0.1247,
+            "width": 0.6138,
+            "height": 0.0385
+          },
+          "rects": [
+            {
+              "x": 0.3512,
+              "y": 0.1247,
+              "width": 0.5828,
+              "height": 0.0221
+            },
+            {
+              "x": 0.3203,
+              "y": 0.1411,
+              "width": 0.3673,
+              "height": 0.0221
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11771917-C3",
+    "paper_id": "PMC11771917",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1012882",
+    "pmid": "39841799",
+    "pmcid": "PMC11771917",
+    "title": "A bacterial type III effector hijacks plant ubiquitin proteases to evade degradation.",
+    "authors": [
+      "Yu W",
+      "Li M",
+      "Wang W",
+      "Zhuang H",
+      "Luo J",
+      "Sang Y",
+      "Segonzac C",
+      "Macho AP"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2025-01-22",
+    "pub_year": 2025,
+    "effector_names": [
+      "RipE1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana RNAi and VIGS gene silencing",
+      "Nicotiana benthamiana leaf inoculation with Ralstonia solanacearum Y45"
+    ],
+    "host_targets_or_substrates": [
+      "NbUCH12",
+      "NbUCH15",
+      "NbPtr1"
+    ],
+    "biochemical_activity_or_function": "Demonstrates that NbUCH silencing triggers SGT1-dependent, NbPtr1-independent immunity, ruling out NbUCHs as the guardee underlying NbPtr1-mediated RipE1 recognition.",
+    "experimental_methods": [
+      "RNAi transient gene silencing",
+      "virus-induced gene silencing (VIGS)",
+      "ion leakage conductivity assay",
+      "qRT-PCR (NbPR1)",
+      "bacterial growth assay"
+    ],
+    "key_claim": "RNAi silencing of NbUCH genes in Nicotiana benthamiana triggers cell death, NbPR1 induction, and enhanced resistance to Ralstonia solanacearum Y45 in an SGT1-dependent but NbPtr1-independent manner, distinguishing it from NbPtr1-dependent RipE1-triggered immunity.",
+    "quantitative_or_control_evidence": "Silencing NbUCH15 significantly restricted R. solanacearum Y45 growth at 2 dpi (n = 18 biological replicates from 3 independent repeats, Student's t-test, ****p < 0.0001); VIGS of SGT1 abolished NbUCH-RNAi cell death (>=3 repeats), whereas VIGS of NbPtr1 abolished RipE1-triggered cell death without preventing NbUCH-RNAi cell death or NbPR1 induction (n = 3).",
+    "section_locator": "Results, Figures 3A-E and 4A-C, pages 6-8",
+    "data_accessions_or_code": [
+      "Niben101Scf07463g01012.1",
+      "Niben101Scf09610g00015.1"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC11771917",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11771917/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "VIGS of NbPtr1 did not affect the activation of immunity triggered by silencing NbUCH genes",
+      "fields": {
+        "key_claim": {
+          "target_text": "VIGS of NbPtr1 did not affect the activation of immunity triggered by silencing NbUCH genes",
+          "page_number": 6,
+          "box": {
+            "x": 0.3203,
+            "y": 0.7836,
+            "width": 0.6107,
+            "height": 0.0387
+          },
+          "rects": [
+            {
+              "x": 0.6997,
+              "y": 0.7836,
+              "width": 0.2312,
+              "height": 0.0223
+            },
+            {
+              "x": 0.3203,
+              "y": 0.8,
+              "width": 0.4125,
+              "height": 0.0223
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipE1-triggered immunity",
+          "normalized": [
+            "RipE1"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.3203,
+            "y": 0.7673,
+            "width": 0.5967,
+            "height": 0.0385
+          },
+          "rects": [
+            {
+              "x": 0.8028,
+              "y": 0.7673,
+              "width": 0.1142,
+              "height": 0.0221
+            },
+            {
+              "x": 0.3203,
+              "y": 0.7837,
+              "width": 0.0772,
+              "height": 0.0221
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum is one of the most destructive bacterial plant pathogens worldwide.",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 2,
+          "box": {
+            "x": 0.3399,
+            "y": 0.7144,
+            "width": 0.6024,
+            "height": 0.0223
+          },
+          "rects": [
+            {
+              "x": 0.3399,
+              "y": 0.7144,
+              "width": 0.6024,
+              "height": 0.0223
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Asterisks indicate significant differences compared to control according to a Student\u2019s t test (**** p < 0.0001).",
+          "page_number": 8,
+          "box": {
+            "x": 0.279,
+            "y": 0.1051,
+            "width": 0.5847,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.279,
+              "y": 0.1051,
+              "width": 0.5847,
+              "height": 0.0187
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NbPtr1",
+          "normalized": [
+            "NbUCH12",
+            "NbUCH15",
+            "NbPtr1"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.7581,
+            "y": 0.7836,
+            "width": 0.0547,
+            "height": 0.0223
+          },
+          "rects": [
+            {
+              "x": 0.7581,
+              "y": 0.7836,
+              "width": 0.0547,
+              "height": 0.0223
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the cell death caused by the silencing of NbUCH genes was abolished by VIGS of SGT1 (Fig 3E).",
+          "page_number": 6,
+          "box": {
+            "x": 0.3203,
+            "y": 0.5249,
+            "width": 0.6085,
+            "height": 0.0385
+          },
+          "rects": [
+            {
+              "x": 0.8757,
+              "y": 0.5249,
+              "width": 0.053,
+              "height": 0.0221
+            },
+            {
+              "x": 0.3203,
+              "y": 0.5412,
+              "width": 0.5825,
+              "height": 0.0223
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11771917-C4",
+    "paper_id": "PMC11771917",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1012882",
+    "pmid": "39841799",
+    "pmcid": "PMC11771917",
+    "title": "A bacterial type III effector hijacks plant ubiquitin proteases to evade degradation.",
+    "authors": [
+      "Yu W",
+      "Li M",
+      "Wang W",
+      "Zhuang H",
+      "Luo J",
+      "Sang Y",
+      "Segonzac C",
+      "Macho AP"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2025-01-22",
+    "pub_year": 2025,
+    "effector_names": [
+      "RipE1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana RNAi silencing and Agrobacterium-mediated transient co-expression"
+    ],
+    "host_targets_or_substrates": [
+      "NbUCH15"
+    ],
+    "biochemical_activity_or_function": "Recruits host NbUCH15 deubiquitinase to reduce RipE1 ubiquitination and enhance RipE1 protein accumulation in planta.",
+    "experimental_methods": [
+      "RNAi silencing",
+      "western blot quantification",
+      "anti-ubiquitin immunoprecipitation with loading normalization"
+    ],
+    "key_claim": "NbUCH proteases positively regulate RipE1 protein stability by lowering RipE1 ubiquitination: NbUCH silencing reduces RipE1 accumulation (without reducing control effector RipAA or RipE1 mRNA) and increases RipE1 ubiquitination, whereas NbUCH15 overexpression increases RipE1 accumulation and suppresses RipE1 ubiquitination.",
+    "quantitative_or_control_evidence": "In Fig. 5B (n = 3), RNAi-UCH05 significantly reduced RipE1 accumulation (****p < 0.0001) while RNAi-UCH12/15 showed variable reductions and RipAA was not significantly reduced; NbUCH15-Flag overexpression increased RipE1 accumulation vs Flag-RFP control (n = 12 biological replicates, **p < 0.01) and inhibited RipE1 ubiquitination (n = 5 biological replicates, *p < 0.05); RNAi-NbUCH15 increased RipE1 ubiquitination (p = 0.0699 in Fig. 6B, n = 3; composite n = 6, *p < 0.05 in S6C).",
+    "section_locator": "Results, Figures 5A-D and 6A-D, pages 8-11",
+    "data_accessions_or_code": [
+      "Niben101Scf09610g00015.1"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC11771917",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11771917/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "a significant inhibition of RipE1 ubiquitination upon NbUCH15 overexpression (Fig 6C and 6D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "a significant inhibition of RipE1 ubiquitination upon NbUCH15 overexpression (Fig 6C and 6D).",
+          "page_number": 10,
+          "box": {
+            "x": 0.3203,
+            "y": 0.1575,
+            "width": 0.5939,
+            "height": 0.0385
+          },
+          "rects": [
+            {
+              "x": 0.5697,
+              "y": 0.1575,
+              "width": 0.3445,
+              "height": 0.0221
+            },
+            {
+              "x": 0.3203,
+              "y": 0.1738,
+              "width": 0.2857,
+              "height": 0.0223
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipE1-GFP",
+          "normalized": [
+            "RipE1"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.1327,
+            "y": 0.6167,
+            "width": 0.0387,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1327,
+              "y": 0.6167,
+              "width": 0.0387,
+              "height": 0.0187
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "ripE1 from R. solanacearum GMI1000 (Rsc3369)",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 15,
+          "box": {
+            "x": 0.5991,
+            "y": 0.6334,
+            "width": 0.3259,
+            "height": 0.0223
+          },
+          "rects": [
+            {
+              "x": 0.5991,
+              "y": 0.6334,
+              "width": 0.3259,
+              "height": 0.0223
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values indicate mean \u00b1 SE (n = 12 biological replicates). Asterisks indicate significant differences compared to each control according to a Student\u2019s t test (** p < 0.01).",
+          "page_number": 9,
+          "box": {
+            "x": 0.1225,
+            "y": 0.7051,
+            "width": 0.8059,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.2779,
+              "y": 0.7051,
+              "width": 0.6505,
+              "height": 0.0187
+            },
+            {
+              "x": 0.1225,
+              "y": 0.7177,
+              "width": 0.2336,
+              "height": 0.0187
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NbUCH15 overexpression",
+          "normalized": [
+            "NbUCH15"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.3366,
+            "y": 0.1573,
+            "width": 0.0747,
+            "height": 0.0223
+          },
+          "rects": [
+            {
+              "x": 0.3366,
+              "y": 0.1573,
+              "width": 0.0747,
+              "height": 0.0223
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "NbUCH silencing did not significantly reduce the accumulation of a different R. solanacearum T3E, RipAA",
+          "page_number": 9,
+          "box": {
+            "x": 0.3203,
+            "y": 0.7837,
+            "width": 0.5865,
+            "height": 0.0387
+          },
+          "rects": [
+            {
+              "x": 0.4561,
+              "y": 0.7837,
+              "width": 0.4506,
+              "height": 0.0223
+            },
+            {
+              "x": 0.3203,
+              "y": 0.8001,
+              "width": 0.2622,
+              "height": 0.0223
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11771917-C5",
+    "paper_id": "PMC11771917",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1012882",
+    "pmid": "39841799",
+    "pmcid": "PMC11771917",
+    "title": "A bacterial type III effector hijacks plant ubiquitin proteases to evade degradation.",
+    "authors": [
+      "Yu W",
+      "Li M",
+      "Wang W",
+      "Zhuang H",
+      "Luo J",
+      "Sang Y",
+      "Segonzac C",
+      "Macho AP"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2025-01-22",
+    "pub_year": 2025,
+    "effector_names": [
+      "RipE1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana Agrobacterium-mediated transient and estradiol-inducible expression"
+    ],
+    "host_targets_or_substrates": [
+      "NbUCH15"
+    ],
+    "biochemical_activity_or_function": "Phosphorylation and NbUCH15-mediated deubiquitination independently stabilize RipE1 in plant cells.",
+    "experimental_methods": [
+      "estradiol-inducible co-immunoprecipitation",
+      "western blot quantification",
+      "anti-ubiquitin immunoprecipitation with loading normalization"
+    ],
+    "key_claim": "RipE1 phosphorylation at the five identified sites is dispensable for interaction with NbUCH15, and NbUCH15 overexpression rescues the low protein accumulation and suppresses the ubiquitination of the non-phosphorylatable RipE1-5A mutant.",
+    "quantitative_or_control_evidence": "CoIP after 2.5 h 100 uM estradiol induction showed comparable NbUCH15 association for WT RipE1 and RipE1-5A (3 repeats); NbUCH15-Flag overexpression rescued RipE1-5A accumulation vs Flag-RFP (n = 9 biological replicates, Student's t-test, ****p < 0.0001) and strongly suppressed RipE1-5A ubiquitination (n = 4 biological replicates, Student's t-test, ****p < 0.0001).",
+    "section_locator": "Results, Figure 7A-E, pages 10, 12-13",
+    "data_accessions_or_code": [
+      "Niben101Scf09610g00015.1",
+      "Rsc3369"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC11771917",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11771917/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "Overexpression of NbUCH15 was also able to rescue the low protein accumulation observed for RipE15A (Fig 7B and 7C)",
+      "fields": {
+        "key_claim": {
+          "target_text": "Overexpression of NbUCH15 was also able to rescue the low protein accumulation observed for RipE15A (Fig 7B and 7C)",
+          "page_number": 10,
+          "box": {
+            "x": 0.3203,
+            "y": 0.4301,
+            "width": 0.5679,
+            "height": 0.0385
+          },
+          "rects": [
+            {
+              "x": 0.3399,
+              "y": 0.4301,
+              "width": 0.5483,
+              "height": 0.0221
+            },
+            {
+              "x": 0.3203,
+              "y": 0.4466,
+              "width": 0.2548,
+              "height": 0.0221
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipE1-5A-GFP",
+          "normalized": [
+            "RipE1"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.4239,
+            "y": 0.5789,
+            "width": 0.0798,
+            "height": 0.2271
+          },
+          "rects": [
+            {
+              "x": 0.4367,
+              "y": 0.5789,
+              "width": 0.067,
+              "height": 0.0187
+            },
+            {
+              "x": 0.4239,
+              "y": 0.7838,
+              "width": 0.035,
+              "height": 0.0221
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "ripE1 from R. solanacearum GMI1000 (Rsc3369)",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 15,
+          "box": {
+            "x": 0.5991,
+            "y": 0.6334,
+            "width": 0.3259,
+            "height": 0.0223
+          },
+          "rects": [
+            {
+              "x": 0.5991,
+              "y": 0.6334,
+              "width": 0.3259,
+              "height": 0.0223
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values indicate mean \u00b1 SE (n = 9 biological replicates). Asterisks indicate significant differences compared to the control according to a Student\u2019s t test (**** p < 0.0001).",
+          "page_number": 12,
+          "box": {
+            "x": 0.1423,
+            "y": 0.8026,
+            "width": 0.7726,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.278,
+              "y": 0.8026,
+              "width": 0.6369,
+              "height": 0.0187
+            },
+            {
+              "x": 0.1423,
+              "y": 0.8152,
+              "width": 0.2606,
+              "height": 0.0187
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NbUCH15",
+          "normalized": [
+            "NbUCH15"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.4631,
+            "y": 0.4301,
+            "width": 0.0781,
+            "height": 0.0221
+          },
+          "rects": [
+            {
+              "x": 0.4631,
+              "y": 0.4301,
+              "width": 0.0781,
+              "height": 0.0221
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "RipE1 phosphorylation and NbUCH-mediated deubiquitination are independent mechanisms that, together, lead to RipE1 stability in plant cells.",
+          "page_number": 10,
+          "box": {
+            "x": 0.3203,
+            "y": 0.4794,
+            "width": 0.6108,
+            "height": 0.0549
+          },
+          "rects": [
+            {
+              "x": 0.7545,
+              "y": 0.4794,
+              "width": 0.1592,
+              "height": 0.0221
+            },
+            {
+              "x": 0.3203,
+              "y": 0.4958,
+              "width": 0.6108,
+              "height": 0.0221
+            },
+            {
+              "x": 0.3203,
+              "y": 0.5122,
+              "width": 0.1924,
+              "height": 0.0221
+            }
+          ]
+        }
+      }
+    }
+  }
+]

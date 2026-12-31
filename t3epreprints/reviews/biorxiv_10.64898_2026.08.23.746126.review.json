@@ -1,0 +1,48 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.08.23.746126",
+  "doi": "10.64898/2026.08.23.746126",
+  "title": "Pto evolved from malectin-like RLKs phosphorylates AvrPtoB to promote Prf-mediated immunity in Solanum pimpinellifolium",
+  "server": "biorxiv",
+  "v1_date": "2026-08-24",
+  "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+  "interaction_mode": "pathogen_plant",
+  "native_hosts": [
+    "Solanum pimpinellifolium",
+    "Solanum lycopersicum"
+  ],
+  "assay_systems": [
+    "in vitro kinase assays (anti-pS335, anti-pSer/Thr, and 32P-ATP autoradiography)",
+    "tomato (RG-PtoR, RG-pto11, RG-prf3) leaf PCD, bacterial growth, and spray inoculation assays",
+    "tomato VIGS knockdown (Pth2, SpHERK1-1/2/3)",
+    "stable transgenic tomato lines (OE-SpHERK1-2-2, OE-SpHERK1-2-14)",
+    "Nicotiana benthamiana transient Co-IP, split-luciferase complementation, localization, and MG132 degradation assays",
+    "MBP/GST pull-down assays",
+    "E. coli BL21 reconstituted ubiquitination assays",
+    "141-species maximum-likelihood phylogenomics"
+  ],
+  "effector_names": [
+    "AvrPtoB",
+    "AvrPto"
+  ],
+  "experimental_outputs_summary": "This preprint demonstrates that Solanum pimpinellifolium Pto, cultivated SlPto, Fen, and Pto homologs across 10 wild tomato species phosphorylate the Pseudomonas syringae pv. tomato DC3000 effector AvrPtoB at Ser335 in vitro, with Pto also phosphorylating Ser335 in Nicotiana benthamiana. In tomato, phosphomimetic AvrPtoBS335D triggers Prf-dependent cell death and reduces Pst DC3000 ΔavrPtoΔavrPtoB growth in RG-pto11 (p<0.0001, n=7) while enhancing dissociation of both the Prf/Pto and Prf/Pth2 complexes; VIGS knockdown of Pth2 attenuates AvrPtoBS335D-induced cell death in RG-pto11 (***p<0.001, n=4). Phylogenomic analysis of 141 plant species places Pto-associated proteins nested within malectin-like receptor kinases (UFBoot = 99%) adjacent to HERKs following extracellular domain loss. Functional assays further show that tomato SpHERK1-1/2/3 positively regulate resistance against Pst DC3000, phosphorylate AvrPtoB at Ser335 via their full cytoplasmic domains, and undergo AvrPtoB-mediated ubiquitination and 26S proteasomal degradation, whereas Pto Arg158 and Glu258 (replacing ancestral HERK lysines) stabilize Pto against AvrPtoB-induced degradation while retaining Ser335 kinase activity.",
+  "strengths": [
+    "Combines native tomato genetics (RG-PtoR, RG-pto11, RG-prf3, VIGS of Pth2 and SpHERK1-1/2/3, and two stable OE-SpHERK1-2 lines) with Pst DC3000 ΔavrPtoΔavrPtoB complementation and replicated bacterial growth curves (Figs. 2B, 4F, 7A).",
+    "Dissects signaling specificity across Pto family members (Pto, Fen, Pth2, Pth3) using phosphospecific anti-pS335 immunoblots, kinase-dead PtoD164N and AvrPtoBS335A/T450D/F479A mutants, 32P-ATP autoradiography, split-luciferase assays, and quantified Co-IP assays (Figs. 1, 3, 4).",
+    "Links macroevolutionary phylogenomics across 141 plant species (UFBoot = 99%, Figs. 5-6) directly to experimental biochemistry, showing SpHERK1 ubiquitination drop-out controls, MG132 proteasome rescue, and reciprocal Pto R158K/E258K mutagenesis (Fig. 7, Supplementary Fig. S10)."
+  ],
+  "scope_and_context": "Relative to the 45-VoR T3Epedia baseline, which covers Pseudomonas syringae AvrPto1/AvrPto1m alongside diverse enzymatic effectors but excludes AvrPtoB and host-kinase phosphorylation of bacterial effectors, this preprint introduces Ser335 phosphorylation-triggered Prf/Pto and Prf/Pth2 complex dissociation together with an evolutionary MLR-to-Pto origin and lysine-evasion stabilization model.",
+  "quality_tier": "Rigorous Multi-Modal",
+  "badges": {
+    "native_host_tested": true,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "Sequence accessions for Pto, Fen, SlPto, Prf, AvrPtoB, Pth2, Pth3, and SpHERK1-1/2/3 are listed under NCBI (AAF76304-AAF76308, NP_001307158, WP_011104378, XP_004251295.1, XP_004239762.1, XP_004240344.1), tomato lines were sourced from TGRC (https://tgrc.ucdavis.edu/), and Pto homolog loci reference http://caastomato.biocloud.net; the preprint states that all supporting data are provided in the main text and Supplementary Information."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "broad_cross_system",
+    "rationale": "Multiple orthogonal lines spanning native tomato infection/VIGS/transgenic genetics, phosphospecific enzymology, immune-complex dissociation assays, ubiquitination/MG132 assays, reciprocal evolutionary mutagenesis, and 141-species phylogenomics establish a broadly transferable host-kinase-effector phosphorylation and decoy-stabilization framework absent from the T3Epedia baseline."
+  }
+}

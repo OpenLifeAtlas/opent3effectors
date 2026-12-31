@@ -1,0 +1,48 @@
+{
+  "preprint_id": "research_square_10.21203_rs.3.rs-10728838_v1",
+  "doi": "10.21203/rs.3.rs-10728838/v1",
+  "title": "A bacterial effector targets a chromatin-associated regulator to suppress plant immunity",
+  "server": "research_square",
+  "v1_date": "2026-09-22",
+  "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000 (WT, ΔhopT1-1, ΔavrPtoΔavrPtoB, ΔavrPtoΔavrPtoBΔhopT1-1, Pto D28E, Pto D36E, avrRpt2, avrRps4)",
+  "interaction_mode": "pathogen_plant",
+  "native_hosts": [
+    "Solanum lycopersicum",
+    "Arabidopsis thaliana"
+  ],
+  "assay_systems": [
+    "Pto D28E pEDV6 growth screen and estradiol-inducible transient assays in Nicotiana benthamiana",
+    "stable estradiol-inducible HopT1-1 transgenic Arabidopsis (#16, #30) and tomato (#6, #14) lines",
+    "Arabidopsis Atlhp1-3, AtLHP1-YFP/Atlhp1-3, and NahG/Atlhp1-3 lines; tomato CRISPR/Cas9 Sllhp1b#2 and #5",
+    "ROS burst (luminol and L-012), MAPK phosphorylation, seedling growth inhibition, and ion leakage assays",
+    "yeast two-hybrid screen, targeted Y2H, Y3H, Co-IP, Split-LUC, and nuclear BiFC",
+    "competitive in vitro GST pull-down, competitive Split-LUC, and competitive BiFC",
+    "bulk RNA-seq of Col-0 and Atlhp1-3 seedlings before and after PAMP treatment (NGDC:CRA047887)",
+    "in silico subcellular localization prediction pipeline (TargetP 2.0, LOCALIZER, PLM-Effector, DeepLoc 2.0, cNLS Mapper, GPS-Palm 2.0)"
+  ],
+  "effector_names": [
+    "HopT1-1"
+  ],
+  "experimental_outputs_summary": "This preprint characterizes the nucleo-cytoplasmic Pseudomonas syringae pv. tomato DC3000 type III effector HopT1-1 and identifies the chromatin-associated regulator LIKE HETEROCHROMATIN PROTEIN 1 (LHP1) as its conserved nuclear target in tomato (SlLHP1b) and Arabidopsis (AtLHP1). HopT1-1 suppresses ROS bursts triggered by five distinct PAMPs (flg22, csp22, elf18, chitin, nlp20) without elevating ion leakage, promotes bacterial growth across N. benthamiana, Arabidopsis, and tomato, and contributes to Pto DC3000 virulence in tomato and in the sensitized ΔavrPtoΔavrPtoB background in Arabidopsis. Y2H screening, targeted Y2H, Co-IP, quantitative Split-LUC, and nuclear BiFC map binding specifically to the C-terminal chromo-shadow domain (CSD) of LHP1. Genetic analyses in Atlhp1-3 (with complementation) and two independent CRISPR/Cas9 tomato Sllhp1b lines establish a conserved positive role for LHP1 in PTI and antibacterial resistance, supported by RNA-seq profiling (CRA047887) showing reduced basal and PAMP-inducible defense-associated transcripts in Atlhp1-3. Across four independent competition assays (in vitro pull-down, Y3H, Split-LUC, and BiFC), HopT1-1 disrupts CSD-mediated LHP1 self-association without detectably altering LHP1 abundance or nuclear localization, and double host-pathogen epistasis in both Arabidopsis and tomato links lhp1-dependent susceptibility to the presence of hopT1-1.",
+  "strengths": [
+    "Establishes HopT1-1 PTI suppression and virulence across three plant species (N. benthamiana, Arabidopsis, and tomato) using independent inducible transgenic lines, ion-leakage controls, tomato ΔhopT1-1 complementation, and sensitized ΔavrPtoΔavrPtoBΔhopT1-1 genetic rescue in Arabidopsis (Figs. 1–2, S1–S2).",
+    "Validates HopT1-1 interaction with both SlLHP1b and AtLHP1 via unbiased tomato cDNA Y2H screening plus targeted Y2H, Co-IP, quantitative Split-LUC, nuclear BiFC, and CSD-specific domain mapping (Fig. 3, S3).",
+    "Demonstrates conserved immune-promoting LHP1 function using Arabidopsis Atlhp1-3 with AtLHP1-YFP complementation and NahG control, two independent morphologically normal CRISPR/Cas9 tomato Sllhp1b alleles (#2, #5), and RNA-seq deposited under NGDC accession CRA047887 (Fig. 4, S4–S5).",
+    "Proves non-degradative interference with CSD-mediated LHP1 self-association via four orthogonal competition assays—each with explicit specificity controls (His-GFP, SlEDS1-SlPAD4, RipAC-AtSGT1a, GUS-mRFP)—and confirms dual-species host-pathogen genetic epistasis in both Arabidopsis and tomato (Fig. 5, S6–S7)."
+  ],
+  "scope_and_context": "Within the T3Epedia Phase 1 baseline (45 peer-reviewed VoRs across 2018–2026), HopT1 family members (HopT1, HopT1b) are represented in the PsyTEC ETI screen in Arabidopsis (PMC9135338), while chromatin-associated Polycomb regulators such as LHP1 and non-degradative disruption of nuclear regulator self-association are entirely unrepresented. These findings introduce a nuclear chromatin-regulator targeting paradigm that expands T3Epedia's plant effector mechanisms beyond PRR complexes, MAPK cascades, ubiquitin/proteasome turnover, and transcription-factor scaffolding.",
+  "quality_tier": "Rigorous Multi-Modal",
+  "badges": {
+    "native_host_tested": true,
+    "structural_data": false,
+    "open_data_or_code": true,
+    "data_and_resources_note": "Bulk RNA-sequencing data generated in this study are deposited at the National Genomics Data Center (NGDC, https://ngdc.cncb.ac.cn/) under accession CRA047887. The Data Availability statement notes that no original code was generated. Supplemental Tables S1–S4 are listed as accompanying files (localization predictions, Y2H screen hits, primers, and key resources)."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Integrates dual-species native-host genetics (Arabidopsis Atlhp1-3 with complementation and two independent CRISPR tomato Sllhp1b alleles), bacterial mutant/complementation virulence assays, four orthogonal binding assays with CSD mapping, four competition assays with unrelated-pair controls, RNA-seq (CRA047887), and dual-species host-pathogen epistasis. Introduces chromatin-regulator LHP1 targeting and non-degradative disruption of self-association as a first-in-class mechanism relative to the T3Epedia baseline."
+  }
+}

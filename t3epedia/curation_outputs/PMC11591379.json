@@ -1,0 +1,828 @@
+[
+  {
+    "claim_id": "PMC11591379-C1",
+    "paper_id": "PMC11591379",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ani14223250",
+    "pmid": "39595303",
+    "pmcid": "PMC11591379",
+    "title": "Vibrio alginolyticus Reprograms CIK Cell Metabolism via T3SS Effector VopS to Promote Host Cell Ferroptosis",
+    "authors": [
+      "Weijie Zhang",
+      "Chao Huang",
+      "Zhihang Chen",
+      "Dawei Song",
+      "Yujia Zhang",
+      "Shuai Yang",
+      "Na Wang",
+      "Jichang Jian",
+      "Huanying Pang"
+    ],
+    "journal": "Animals",
+    "pub_date": "2024-11-13",
+    "pub_year": 2024,
+    "effector_names": [
+      "VopS"
+    ],
+    "bacterial_species": "Vibrio alginolyticus strain HY9901",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Lutjanus sanguineus",
+      "Epinephelus coioides"
+    ],
+    "assay_systems": [
+      "in_vitro bacterial growth, biofilm, swarming, and ECPase assays",
+      "Epinephelus coioides (orange-spotted grouper) intramuscular LD50 challenge"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Contributes to extracellular protease (ECPase) activity and in vivo virulence (LD50) of V. alginolyticus HY9901 in orange-spotted grouper without affecting morphology, growth, biofilm, or swarming motility",
+    "experimental_methods": [
+      "double-crossover homologous recombination in-frame deletion",
+      "genetic complementation (pBAD33-CM)",
+      "ECPase activity assay",
+      "biofilm and swarming assays",
+      "intramuscular LD50 fish infection challenge"
+    ],
+    "key_claim": "In-frame deletion of vopS in Vibrio alginolyticus HY9901 reduces extracellular protease activity and attenuates virulence in orange-spotted grouper (Epinephelus coioides), increasing LD50 by ~54.5-fold compared with WT HY9901 without altering morphology, growth, biofilm formation, or swarming motility; complementation (C-vopS) restores both phenotypes.",
+    "quantitative_or_control_evidence": "Three trials (mean +/- SD): ECPase activity was 0.47 +/- 0.01 (HY9901), 0.32 +/- 0.01 (delta-vopS), and 0.47 +/- 0.02 (C-vopS); swarming was 44.7 +/- 0.13, 44.1 +/- 0.17, and 44.6 +/- 0.16 mm; LD50 in E. coioides was 6.29 x 10^5 (HY9901), 3.43 x 10^7 (delta-vopS, p < 0.01), and 6.35 x 10^5 cfu/fish (C-vopS). Note: paper text swaps wording as 'higher' LD50 for HY9901, and Table 3 lists fish weight 20.0 +/- 2 g vs Methods 80.5 +/- 6.8 g.",
+    "section_locator": "Results 3.2, Figure 3A-C, Table 3, pages 7-9",
+    "data_accessions_or_code": [
+      "GenBank:KX245316"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC11591379",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11591379/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "However, the extracellular protease activity of \u2206vopS was significantly lower compared to HY9901(Table 3).",
+      "fields": {
+        "key_claim": {
+          "target_text": "However, the extracellular protease activity of \u2206vopS was significantly lower compared to HY9901(Table 3).",
+          "page_number": 7,
+          "box": {
+            "x": 0.3972,
+            "y": 0.5383,
+            "width": 0.5349,
+            "height": 0.0388
+          },
+          "rects": [
+            {
+              "x": 0.8449,
+              "y": 0.5383,
+              "width": 0.0872,
+              "height": 0.0144
+            },
+            {
+              "x": 0.3972,
+              "y": 0.5504,
+              "width": 0.5349,
+              "height": 0.0144
+            },
+            {
+              "x": 0.3972,
+              "y": 0.5626,
+              "width": 0.0213,
+              "height": 0.0144
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "vopS",
+          "normalized": [
+            "VopS"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.5572,
+            "y": 0.5408,
+            "width": 0.0524,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.5572,
+              "y": 0.5408,
+              "width": 0.0524,
+              "height": 0.0193
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Vibrio alginolyticus HY9901",
+          "normalized": "Vibrio alginolyticus strain HY9901",
+          "page_number": 2,
+          "box": {
+            "x": 0.3119,
+            "y": 0.5827,
+            "width": 0.2081,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.3119,
+              "y": 0.5827,
+              "width": 0.2081,
+              "height": 0.0166
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "0.47 \u00b1 0.01 0.32 \u00b1 0.01 0.47 \u00b1 0.02",
+          "page_number": 9,
+          "box": {
+            "x": 0.4872,
+            "y": 0.1476,
+            "width": 0.4095,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.4872,
+              "y": 0.1476,
+              "width": 0.0795,
+              "height": 0.0154
+            },
+            {
+              "x": 0.6522,
+              "y": 0.1476,
+              "width": 0.0796,
+              "height": 0.0154
+            },
+            {
+              "x": 0.8172,
+              "y": 0.1476,
+              "width": 0.0796,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11591379-C2",
+    "paper_id": "PMC11591379",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ani14223250",
+    "pmid": "39595303",
+    "pmcid": "PMC11591379",
+    "title": "Vibrio alginolyticus Reprograms CIK Cell Metabolism via T3SS Effector VopS to Promote Host Cell Ferroptosis",
+    "authors": [
+      "Weijie Zhang",
+      "Chao Huang",
+      "Zhihang Chen",
+      "Dawei Song",
+      "Yujia Zhang",
+      "Shuai Yang",
+      "Na Wang",
+      "Jichang Jian",
+      "Huanying Pang"
+    ],
+    "journal": "Animals",
+    "pub_date": "2024-11-13",
+    "pub_year": 2024,
+    "effector_names": [
+      "VopS"
+    ],
+    "bacterial_species": "Vibrio alginolyticus strain HY9901",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Lutjanus sanguineus",
+      "Epinephelus coioides"
+    ],
+    "assay_systems": [
+      "in_vitro DMEM-induced bacterial culture qRT-PCR"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Deletion of vopS alters transcriptional levels of T3SS-related genes (vscN decreased; vscL, vscK, vopN, and vscO increased) under DMEM induction",
+    "experimental_methods": [
+      "qRT-PCR normalized to 16S rRNA"
+    ],
+    "key_claim": "Under DMEM induction for 12 h, deletion of vopS in V. alginolyticus HY9901 significantly decreases transcription of vscN (p < 0.05) and increases transcription of vscO (p < 0.05), vopN (p < 0.01), vscK (p < 0.01), and vscL (p < 0.01) relative to WT HY9901 (note: text also states hop decreased, though Fig. 3D shows no significance marker on hop).",
+    "quantitative_or_control_evidence": "Relative transcription in delta-vopS vs HY9901 (=1.0) in Figure 3D: vopN ~1.6 (**p < 0.01), vscO ~1.6 (*p < 0.05), vscN ~0.85 (*p < 0.05), vscK ~2.5 (**p < 0.01), vscL ~2.25 (**p < 0.01), hop ~0.9 (unmarked). No C-vopS complement included in Figure 3D.",
+    "section_locator": "Results 3.3, Figure 3D, pages 8-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC11591379",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11591379/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "\u2206vopS decreased the expression of hop and vscN and significantly increased the expression of vscL, vscK, vopN, and vscO (Figure 3D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "\u2206vopS decreased the expression of hop and vscN and significantly increased the expression of vscL, vscK, vopN, and vscO (Figure 3D).",
+          "page_number": 9,
+          "box": {
+            "x": 0.2762,
+            "y": 0.3162,
+            "width": 0.6667,
+            "height": 0.0342
+          },
+          "rects": [
+            {
+              "x": 0.6162,
+              "y": 0.3162,
+              "width": 0.3267,
+              "height": 0.0193
+            },
+            {
+              "x": 0.2762,
+              "y": 0.3337,
+              "width": 0.6639,
+              "height": 0.0167
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "VopS",
+          "normalized": [
+            "VopS"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.6162,
+            "y": 0.3162,
+            "width": 0.0524,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.6162,
+              "y": 0.3162,
+              "width": 0.0524,
+              "height": 0.0193
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "HY9901",
+          "normalized": "Vibrio alginolyticus strain HY9901",
+          "page_number": 9,
+          "box": {
+            "x": 0.5475,
+            "y": 0.3189,
+            "width": 0.0707,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.5475,
+              "y": 0.3189,
+              "width": 0.0707,
+              "height": 0.0166
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "significant difference compared with the control group (p < 0.05).",
+          "page_number": 8,
+          "box": {
+            "x": 0.2762,
+            "y": 0.837,
+            "width": 0.6667,
+            "height": 0.0307
+          },
+          "rects": [
+            {
+              "x": 0.6635,
+              "y": 0.837,
+              "width": 0.2794,
+              "height": 0.0155
+            },
+            {
+              "x": 0.2762,
+              "y": 0.8522,
+              "width": 0.162,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11591379-C3",
+    "paper_id": "PMC11591379",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ani14223250",
+    "pmid": "39595303",
+    "pmcid": "PMC11591379",
+    "title": "Vibrio alginolyticus Reprograms CIK Cell Metabolism via T3SS Effector VopS to Promote Host Cell Ferroptosis",
+    "authors": [
+      "Weijie Zhang",
+      "Chao Huang",
+      "Zhihang Chen",
+      "Dawei Song",
+      "Yujia Zhang",
+      "Shuai Yang",
+      "Na Wang",
+      "Jichang Jian",
+      "Huanying Pang"
+    ],
+    "journal": "Animals",
+    "pub_date": "2024-11-13",
+    "pub_year": 2024,
+    "effector_names": [
+      "VopS"
+    ],
+    "bacterial_species": "Vibrio alginolyticus strain HY9901",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Lutjanus sanguineus",
+      "Epinephelus coioides"
+    ],
+    "assay_systems": [
+      "grass carp kidney (CIK) cell line infection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Promotes cytotoxicity (LDH release), nuclear condensation/fragmentation, and caspase-3 activation in infected fish CIK cells",
+    "experimental_methods": [
+      "Hoechst 33258 fluorescence microscopy",
+      "LDH release cytotoxicity assay",
+      "caspase-3 colorimetric activity assay (Ac-DEVD-pNA)"
+    ],
+    "key_claim": "VopS promotes host cell cytotoxicity, nuclear condensation/fragmentation, LDH release, and caspase-3 activation during V. alginolyticus HY9901 infection of grass carp kidney (CIK) cells; delta-vopS markedly lowers LDH release and caspase-3 activity relative to WT HY9901 and complemented C-vopS.",
+    "quantitative_or_control_evidence": "LDH release reached over 80% of total by 3 hpi for HY9901 and C-vopS (vs ~30% plotted for delta-vopS and ~7% for uninfected control in Figure 5A, although text reports no discernible difference vs uninfected); caspase-3 activity was significantly lower in delta-vopS than HY9901 at 1, 2, and 3 hpi (p < 0.01 in Figure 5B), with no significant difference between HY9901 and C-vopS.",
+    "section_locator": "Results 3.4, Figures 4 and 5A-B, pages 9-11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC11591379",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11591379/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "In contrast, the level of caspase-3 in \u2206vopS mutant was significantly lower compared to HY9901.",
+      "fields": {
+        "key_claim": {
+          "target_text": "In contrast, the level of caspase-3 in \u2206vopS mutant was significantly lower compared to HY9901.",
+          "page_number": 11,
+          "box": {
+            "x": 0.2762,
+            "y": 0.1638,
+            "width": 0.6688,
+            "height": 0.0315
+          },
+          "rects": [
+            {
+              "x": 0.8532,
+              "y": 0.1638,
+              "width": 0.0918,
+              "height": 0.0166
+            },
+            {
+              "x": 0.2762,
+              "y": 0.176,
+              "width": 0.6447,
+              "height": 0.0193
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "vopS",
+          "normalized": [
+            "VopS"
+          ],
+          "page_number": 11,
+          "box": {
+            "x": 0.7924,
+            "y": 0.1638,
+            "width": 0.0629,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.7924,
+              "y": 0.1638,
+              "width": 0.0629,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "V. alginolyticus",
+          "normalized": "Vibrio alginolyticus strain HY9901",
+          "page_number": 9,
+          "box": {
+            "x": 0.8331,
+            "y": 0.3788,
+            "width": 0.1098,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.8331,
+              "y": 0.3788,
+              "width": 0.1098,
+              "height": 0.0164
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "reaching over 80% total LDH release 3 h after infection (Figure 5A).",
+          "page_number": 9,
+          "box": {
+            "x": 0.2762,
+            "y": 0.5726,
+            "width": 0.667,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.6,
+              "y": 0.5726,
+              "width": 0.3432,
+              "height": 0.0167
+            },
+            {
+              "x": 0.2762,
+              "y": 0.5875,
+              "width": 0.1609,
+              "height": 0.0167
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11591379-C4",
+    "paper_id": "PMC11591379",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ani14223250",
+    "pmid": "39595303",
+    "pmcid": "PMC11591379",
+    "title": "Vibrio alginolyticus Reprograms CIK Cell Metabolism via T3SS Effector VopS to Promote Host Cell Ferroptosis",
+    "authors": [
+      "Weijie Zhang",
+      "Chao Huang",
+      "Zhihang Chen",
+      "Dawei Song",
+      "Yujia Zhang",
+      "Shuai Yang",
+      "Na Wang",
+      "Jichang Jian",
+      "Huanying Pang"
+    ],
+    "journal": "Animals",
+    "pub_date": "2024-11-13",
+    "pub_year": 2024,
+    "effector_names": [
+      "VopS"
+    ],
+    "bacterial_species": "Vibrio alginolyticus strain HY9901",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Lutjanus sanguineus",
+      "Epinephelus coioides"
+    ],
+    "assay_systems": [
+      "grass carp kidney (CIK) cell line infection (MOI = 50, 2 h)"
+    ],
+    "host_targets_or_substrates": [
+      "dihomo-gamma-linolenic acid",
+      "adrenic acid",
+      "3-phosphoglyceric acid"
+    ],
+    "biochemical_activity_or_function": "Reprograms host unsaturated fatty acid metabolism during infection, elevating dihomo-gamma-linolenic acid and adrenic acid while lowering 3-phosphoglyceric acid",
+    "experimental_methods": [
+      "untargeted UHPLC-MS/MS metabolomics (3 biological replicates)",
+      "PLS-DA and OPLS-DA multivariate analysis",
+      "KEGG pathway enrichment"
+    ],
+    "key_claim": "Untargeted UHPLC-MS/MS metabolomics of infected CIK cells (MOI = 50, 2 h) identifies 33 differential metabolites between delta-vopS and WT HY9901 (15 upregulated, 18 downregulated), with significantly lower unsaturated fatty acid intermediates dihomo-gamma-linolenic acid and adrenic acid and higher 3-phosphoglyceric acid in delta-vopS-infected cells.",
+    "quantitative_or_control_evidence": "2,250 total metabolites detected; 157 differential (90 up, 67 down) in HY9901 vs non-infected and 33 differential (15 up, 18 down) in delta-vopS vs HY9901 (p < 0.05, VIP >= 1). In Figure 7B (delta-vopS vs HY9901): dihomo-gamma-linolenic acid decreased (p = 0.0397), adrenic acid decreased (p = 0.0111), and 3-phosphoglyceric acid increased (p = 0.0023). Note: text states L-threonine increased, but Figure 7B bar for L-threonine is lower in delta-vopS (p = 0.0358). No C-vopS complement in metabolomics.",
+    "section_locator": "Results 3.5-3.6, Figures 6E and 7A-B, pages 11 and 16-17",
+    "data_accessions_or_code": [
+      "MetaboLights:MTBLS10677"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC11591379",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11591379/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "target_text": "When \u2206vopS- infected cells and HY9901-infected cells were compared, 33 differential metabolites were identified, including 15 upregulated and 18 downregulated (Figure 6E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "When \u2206vopS- infected cells and HY9901-infected cells were compared, 33 differential metabolites were identified, including 15 upregulated and 18 downregulated (Figure 6E).",
+          "page_number": 16,
+          "box": {
+            "x": 0.2762,
+            "y": 0.4299,
+            "width": 0.6667,
+            "height": 0.0491
+          },
+          "rects": [
+            {
+              "x": 0.8417,
+              "y": 0.4299,
+              "width": 0.0985,
+              "height": 0.0193
+            },
+            {
+              "x": 0.2762,
+              "y": 0.4474,
+              "width": 0.6667,
+              "height": 0.0167
+            },
+            {
+              "x": 0.2762,
+              "y": 0.4623,
+              "width": 0.528,
+              "height": 0.0167
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "VopS",
+          "normalized": [
+            "VopS"
+          ],
+          "page_number": 16,
+          "box": {
+            "x": 0.6445,
+            "y": 0.5342,
+            "width": 0.1163,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.6445,
+              "y": 0.5342,
+              "width": 0.1163,
+              "height": 0.0193
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "V. alginolyticus",
+          "normalized": "Vibrio alginolyticus strain HY9901",
+          "page_number": 16,
+          "box": {
+            "x": 0.275,
+            "y": 0.522,
+            "width": 0.1112,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.275,
+              "y": 0.522,
+              "width": 0.1112,
+              "height": 0.0164
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "including dihomo-\u03b3-linolenic acid and adrenic acid, were significantly decreased",
+          "page_number": 16,
+          "box": {
+            "x": 0.2762,
+            "y": 0.5517,
+            "width": 0.6667,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.6574,
+              "y": 0.5517,
+              "width": 0.2855,
+              "height": 0.0167
+            },
+            {
+              "x": 0.2762,
+              "y": 0.5667,
+              "width": 0.3097,
+              "height": 0.0167
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "dihomo-\u03b3-linolenic acid and adrenic acid",
+          "normalized": [
+            "dihomo-gamma-linolenic acid",
+            "adrenic acid",
+            "3-phosphoglyceric acid"
+          ],
+          "page_number": 16,
+          "box": {
+            "x": 0.2762,
+            "y": 0.5517,
+            "width": 0.6667,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.7307,
+              "y": 0.5517,
+              "width": 0.2121,
+              "height": 0.0167
+            },
+            {
+              "x": 0.2762,
+              "y": 0.5668,
+              "width": 0.0994,
+              "height": 0.0166
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11591379-C5",
+    "paper_id": "PMC11591379",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ani14223250",
+    "pmid": "39595303",
+    "pmcid": "PMC11591379",
+    "title": "Vibrio alginolyticus Reprograms CIK Cell Metabolism via T3SS Effector VopS to Promote Host Cell Ferroptosis",
+    "authors": [
+      "Weijie Zhang",
+      "Chao Huang",
+      "Zhihang Chen",
+      "Dawei Song",
+      "Yujia Zhang",
+      "Shuai Yang",
+      "Na Wang",
+      "Jichang Jian",
+      "Huanying Pang"
+    ],
+    "journal": "Animals",
+    "pub_date": "2024-11-13",
+    "pub_year": 2024,
+    "effector_names": [
+      "VopS"
+    ],
+    "bacterial_species": "Vibrio alginolyticus strain HY9901",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Lutjanus sanguineus",
+      "Epinephelus coioides"
+    ],
+    "assay_systems": [
+      "grass carp kidney (CIK) cell line infection (MOI = 50, 2 h)"
+    ],
+    "host_targets_or_substrates": [
+      "glutathione (GSH)",
+      "ferrous iron (Fe2+)"
+    ],
+    "biochemical_activity_or_function": "Contributes to host glutathione (GSH) depletion and intracellular ferrous iron (Fe2+) accumulation consistent with ferroptosis induction",
+    "experimental_methods": [
+      "intracellular GSH/GSSG colorimetric assay",
+      "intracellular ferrous iron (Fe2+) assay"
+    ],
+    "key_claim": "At 2 hpi in CIK cells, deletion of vopS partially mitigates V. alginolyticus HY9901-induced depletion of cellular glutathione (GSH) and strongly reduces intracellular ferrous iron (Fe2+) accumulation relative to WT HY9901.",
+    "quantitative_or_control_evidence": "In Figure 8A-B (2 hpi, CIK cells): WT HY9901 depleted GSH vs PBS control (****p < 0.0001) and elevated Fe2+ vs PBS (**p < 0.01); delta-vopS showed significantly higher GSH (*p < 0.05) and lower Fe2+ (*p < 0.05) than WT HY9901. Note: no C-vopS complement, lipid peroxidation assay, or ferroptosis inhibitor rescue was included in this study.",
+    "section_locator": "Results 3.7, Figure 8A-B, page 18",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC11591379",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11591379/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "target_text": "Deletion of the vopS gene could ameliorate the V. alginolyticus-induced decrease in total GSH.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Deletion of the vopS gene could ameliorate the V. alginolyticus-induced decrease in total GSH.",
+          "page_number": 18,
+          "box": {
+            "x": 0.2762,
+            "y": 0.1971,
+            "width": 0.6667,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.6902,
+              "y": 0.1971,
+              "width": 0.2527,
+              "height": 0.0167
+            },
+            {
+              "x": 0.2762,
+              "y": 0.212,
+              "width": 0.4602,
+              "height": 0.0167
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "vopS",
+          "normalized": [
+            "VopS"
+          ],
+          "page_number": 18,
+          "box": {
+            "x": 0.7946,
+            "y": 0.2221,
+            "width": 0.117,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.7946,
+              "y": 0.2221,
+              "width": 0.117,
+              "height": 0.0168
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "V. alginolyticus HY9901",
+          "normalized": "Vibrio alginolyticus strain HY9901",
+          "page_number": 18,
+          "box": {
+            "x": 0.2762,
+            "y": 0.7186,
+            "width": 0.1764,
+            "height": 0.1061
+          },
+          "rects": [
+            {
+              "x": 0.3369,
+              "y": 0.7186,
+              "width": 0.1156,
+              "height": 0.0164
+            },
+            {
+              "x": 0.2762,
+              "y": 0.8082,
+              "width": 0.0691,
+              "height": 0.0166
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Fe2+ accumulation of \u2206vopS-infected cells was strongly reduced compared to HY9901-infected cells (Figure 8B).",
+          "page_number": 18,
+          "box": {
+            "x": 0.2448,
+            "y": 0.2221,
+            "width": 0.6668,
+            "height": 0.032
+          },
+          "rects": [
+            {
+              "x": 0.6411,
+              "y": 0.2221,
+              "width": 0.2705,
+              "height": 0.0168
+            },
+            {
+              "x": 0.2448,
+              "y": 0.2372,
+              "width": 0.5834,
+              "height": 0.0168
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GSH and ferrous (Fe2+)",
+          "normalized": [
+            "glutathione (GSH)",
+            "ferrous iron (Fe2+)"
+          ],
+          "page_number": 18,
+          "box": {
+            "x": 0.7159,
+            "y": 0.1672,
+            "width": 0.1805,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.7159,
+              "y": 0.1672,
+              "width": 0.1805,
+              "height": 0.0167
+            }
+          ]
+        }
+      }
+    }
+  }
+]

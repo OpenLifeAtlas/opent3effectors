@@ -1,0 +1,347 @@
+[
+  {
+    "claim_id": "PMC10239501-C1",
+    "paper_id": "PMC10239501",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-023-36057-9",
+    "pmid": "37270573",
+    "pmcid": "PMC10239501",
+    "title": "Salmonella T3SS effector SseK1 arginine-glycosylates the two-component response regulator OmpR to alter bile salt resistance",
+    "authors": [
+      "Md Kamrul Hasan",
+      "Nichollas E. Scott",
+      "Michael P. Hays",
+      "Philip R. Hardwidge",
+      "Samir El Qaidi"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2023-06-03",
+    "pub_year": 2023,
+    "effector_names": ["SseK1"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": ["intra-bacterial expression in S. Typhimurium sseK mutant panel", "in vitro glycosyltransferase assay", "anti-R-GlcNAc Western blot"],
+    "host_targets_or_substrates": ["OmpR"],
+    "biochemical_activity_or_function": "Arginine N-GlcNAc glycosyltransferase modifying endogenous bacterial two-component response regulator OmpR (intra-bacterial substrate, paralog-specific to SseK1)",
+    "experimental_methods": ["single/double/triple gene deletion panel", "in vitro enzymatic assay", "catalytic-dead mutagenesis (HEN)", "Western blot"],
+    "key_claim": "Among the three Salmonella enterica serovar Typhimurium SseK paralogs (SseK1, SseK2, SseK3), only SseK1 arginine-glycosylates the endogenous bacterial response regulator OmpR in bacterial lysates and in vitro, whereas the catalytically inactive SseK1 HEN mutant (H244A E255A N256A) fails to modify OmpR and control response regulator QseF is not glycosylated.",
+    "quantitative_or_control_evidence": "In vitro assay: 200 nM SseK1 or SseK1 HEN (H244A E255A N256A), 1 mM UDP-GlcNAc, 10 mM MnCl2, 1 mM DTT, 1 mM OmpR for 2 h at RT; negative controls: ΔsseK1/2/3 mutant panel and QseF two-component regulator (Figure 1A-C).",
+    "section_locator": "Results, 'SseK1 glycosylates OmpR', Figure 1A-C, pages 2 and 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC10239501",
+      "file_path": "t3epedia/downloads/PMC10239501/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "Only SseK1 glycosylated OmpR (Fig. 1A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Only SseK1 glycosylated OmpR (Fig. 1A).",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "SseK1",
+          "normalized": ["SseK1"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella typhimurium ATCC 14028",
+          "normalized": "Salmonella enterica serovar Typhimurium ATCC 14028",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OmpR",
+          "normalized": ["OmpR"],
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SseK1 Arg-glycosylates OmpR.",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "OmpR is glycosylated by wild-type SseK1 whereas SseK1 HEN failed to glycosylate OmpR with GlcNAc (Fig. 1C).",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10239501-C2",
+    "paper_id": "PMC10239501",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-023-36057-9",
+    "pmid": "37270573",
+    "pmcid": "PMC10239501",
+    "title": "Salmonella T3SS effector SseK1 arginine-glycosylates the two-component response regulator OmpR to alter bile salt resistance",
+    "authors": [
+      "Md Kamrul Hasan",
+      "Nichollas E. Scott",
+      "Michael P. Hays",
+      "Philip R. Hardwidge",
+      "Samir El Qaidi"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2023-06-03",
+    "pub_year": 2023,
+    "effector_names": ["SseK1"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": ["LC-MS/MS HCD glycopeptide proteomics", "intra-bacterial expression of OmpR point mutants in WT S. Typhimurium", "anti-R-GlcNAc Western blot"],
+    "host_targets_or_substrates": ["OmpR"],
+    "biochemical_activity_or_function": "Arg-GlcNAcylates endogenous bacterial OmpR at R15 and R122, with R122 as the primary modification site",
+    "experimental_methods": ["LC-MS/MS (Orbitrap Eclipse, MaxQuant v1.6.17.0)", "site-directed mutagenesis (R15A, R122A, R15A/R122A)", "Western blot"],
+    "key_claim": "Mass spectrometry identifies R15 and R122 as arginine-GlcNAcylation sites on OmpR, and Western blotting of point mutants expressed in wild-type Salmonella confirms that R122 is the primary SseK1 target residue (R122A and R15A,R122A abolish glycosylation whereas R15A retains reduced glycosylation).",
+    "quantitative_or_control_evidence": "HCD spectra (FDR 1.0%): R15 peptide ILVVDDDMRLR (precursor m/z 516.6081, charge +3, 9/10 fragmented bonds) and R122 peptide RQANELPGAPSQEEAVIAFGK (m/z 805.7432, +3, 19/20 bonds); Figure 2C anti-R-GlcNAc blot confirms R15A retained reduced signal while R122A and R15A,R122A were unglycosylated.",
+    "section_locator": "Results, Figure 2A-C, page 3; Data availability, page 9",
+    "data_accessions_or_code": ["PRIDE:PXD039412"],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC10239501",
+      "file_path": "t3epedia/downloads/PMC10239501/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The R122A and R15,R122A point mutants were not glycosylated, indicating that R122 is the primary SseK1 target residue (Fig. 2C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The R122A and R15,R122A point mutants were not glycosylated, indicating that R122 is the primary SseK1 target residue (Fig. 2C).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "SseK1",
+          "normalized": ["SseK1"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella typhimurium ATCC 14028",
+          "normalized": "Salmonella enterica serovar Typhimurium ATCC 14028",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OmpR",
+          "normalized": ["OmpR"],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "two potential OmpR arginine residues, R15 and R122",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "with the dataset identifier PXD039412.",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10239501-C3",
+    "paper_id": "PMC10239501",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-023-36057-9",
+    "pmid": "37270573",
+    "pmcid": "PMC10239501",
+    "title": "Salmonella T3SS effector SseK1 arginine-glycosylates the two-component response regulator OmpR to alter bile salt resistance",
+    "authors": [
+      "Md Kamrul Hasan",
+      "Nichollas E. Scott",
+      "Michael P. Hays",
+      "Philip R. Hardwidge",
+      "Samir El Qaidi"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2023-06-03",
+    "pub_year": 2023,
+    "effector_names": ["SseK1"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": ["Salmonella ompF::mrfp plasmid transcriptional reporter assay in LB medium"],
+    "host_targets_or_substrates": ["OmpR"],
+    "biochemical_activity_or_function": "Represses OmpR-dependent transcription of outer membrane porin gene ompF via glycosyltransferase catalytic activity",
+    "experimental_methods": ["transcriptional mRFP fusion reporter assay", "gene deletion and complementation", "OD600 growth monitoring"],
+    "key_claim": "SseK1 reduces OmpR-dependent ompF promoter activity in Salmonella enterica serovar Typhimurium in a catalytically dependent manner, as ΔsseK1 elevates ompF::mrfp signal relative to WT and active sseK1 complementation reduces signal relative to inactive sseK1 HEN without altering growth.",
+    "quantitative_or_control_evidence": "RFU/OD600 reporter assays (Figures 3A-B and 4A-B): WT lower than ΔsseK1; sseK1-complemented ΔsseK1 significantly lower than SseK1 HEN-complemented ΔsseK1; ΔompR and ΔsseK1/ompR double mutant showed near-baseline signal; no growth defect observed across strains.",
+    "section_locator": "Results, 'Glycosylation of OmpR results in altered expression of ompF', Figures 3-4, pages 3-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC10239501",
+      "file_path": "t3epedia/downloads/PMC10239501/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Our assay showed a significant reduction of ompF promoter activity in the SseK1-complemented strain, as compared to the SseK1 HEN (inactive)-complemented strain (Fig. 4A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "significant reduction of ompF promoter activity in the SseK1-complemented strain, as compared to the SseK1 HEN (inactive)-complemented strain (Fig. 4A).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "SseK1",
+          "normalized": ["SseK1"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella typhimurium ATCC 14028",
+          "normalized": "Salmonella enterica serovar Typhimurium ATCC 14028",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OmpR",
+          "normalized": ["OmpR"],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Glycosylation of OmpR results in altered expression of ompF.",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "showed a decreased mRFP signal for ompF promoter fusions in WT Salmonella as compared to the ΔsseK1 strain (Fig. 3A).",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10239501-C4",
+    "paper_id": "PMC10239501",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-023-36057-9",
+    "pmid": "37270573",
+    "pmcid": "PMC10239501",
+    "title": "Salmonella T3SS effector SseK1 arginine-glycosylates the two-component response regulator OmpR to alter bile salt resistance",
+    "authors": [
+      "Md Kamrul Hasan",
+      "Nichollas E. Scott",
+      "Michael P. Hays",
+      "Philip R. Hardwidge",
+      "Samir El Qaidi"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2023-06-03",
+    "pub_year": 2023,
+    "effector_names": ["SseK1"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": ["in vitro electrophoretic mobility shift assay (EMSA) with purified native vs OmpR-GlcNAc"],
+    "host_targets_or_substrates": ["OmpR"],
+    "biochemical_activity_or_function": "Arg-GlcNAcylation diminishes DNA-binding affinity of endogenous bacterial OmpR for the ompF promoter",
+    "experimental_methods": ["co-expression affinity purification", "anti-R-GlcNAc Western blot", "Alexa-fluor DNA EMSA"],
+    "key_claim": "Arg-glycosylated OmpR (OmpR-GlcNAc) exhibits reduced DNA-binding affinity to the Salmonella ompF promoter DNA compared to unglycosylated OmpR in electrophoretic mobility shift assays.",
+    "quantitative_or_control_evidence": "Titration of 650 nM down to 20 nM purified native OmpR vs OmpR-GlcNAc with 2 nmol 5' Alexa-fluor-labelled ompF promoter PCR DNA in 0.5% agarose/0.5× TBE gel (Figure 5A-B); glycosylation state verified by anti-R-GlcNAc blot.",
+    "section_locator": "Results, Figure 5A-B, pages 3, 5, and 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC10239501",
+      "file_path": "t3epedia/downloads/PMC10239501/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "We observed reduced affinity of glycosylated OmpR to its target DNA as compared to unglycosylated OmpR (Fig. 5B), consistent with the ompF promoter activity assay data.",
+      "fields": {
+        "key_claim": {
+          "target_text": "We observed reduced affinity of glycosylated OmpR to its target DNA as compared to unglycosylated OmpR (Fig. 5B)",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "SseK1",
+          "normalized": ["SseK1"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella typhimurium ATCC 14028",
+          "normalized": "Salmonella enterica serovar Typhimurium ATCC 14028",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OmpR",
+          "normalized": ["OmpR"],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Glycosylation reduces OmpR DNA binding affinity.",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Two nmoles of purified PCR product were incubated for 10 min at room temperature",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10239501-C5",
+    "paper_id": "PMC10239501",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-023-36057-9",
+    "pmid": "37270573",
+    "pmcid": "PMC10239501",
+    "title": "Salmonella T3SS effector SseK1 arginine-glycosylates the two-component response regulator OmpR to alter bile salt resistance",
+    "authors": [
+      "Md Kamrul Hasan",
+      "Nichollas E. Scott",
+      "Michael P. Hays",
+      "Philip R. Hardwidge",
+      "Samir El Qaidi"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2023-06-03",
+    "pub_year": 2023,
+    "effector_names": ["SseK1"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": ["Salmonella broth growth assay in 0.3%/0.6% sodium deoxycholate", "crystal violet biofilm assay (30 °C, salt-free LB)"],
+    "host_targets_or_substrates": ["OmpR"],
+    "biochemical_activity_or_function": "Negatively regulates bile salt tolerance and biofilm formation via OmpR epistasis",
+    "experimental_methods": ["gene deletion and complementation", "OD600 growth curves and CFU plating", "crystal violet biofilm quantification (OD570)"],
+    "key_claim": "Deletion of sseK1 increases Salmonella bile salt tolerance (0.6% sodium deoxycholate) and biofilm formation compared to wild-type, and both phenotypes are epistatically abolished in the ΔsseK1/ompR double mutant (matching ΔompR), with sseK1 complementation failing to rescue the double-mutant biofilm defect.",
+    "quantitative_or_control_evidence": "Figure 6B (16 h in 0.6% sodium deoxycholate): ΔsseK1 (~6.5×10^7 CFU/mL) vs WT (~1.3×10^7 CFU/mL, ****), ΔompR and ΔsseK1/ΔompR (~3–5×10^6 CFU/mL); no growth difference in 0% bile salt (Fig. 6A). Figure 6C biofilm OD570: ΔsseK1 (~0.68, +++) > WT (~0.43, ++, ***); ΔsseK1+psseK1 (~0.51) < ΔsseK1+pHEN (~0.71, *); ΔompR (~0.15, +, **** vs WT) vs ΔsseK1/ΔompR (~0.20, ns) and +psseK1 (~0.15, ns).",
+    "section_locator": "Results, 'Salmonella ΔsseK1 strain has increased bile tolerance and biofilm formation capacity', Figure 6A-C, pages 3-4 and 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC10239501",
+      "file_path": "t3epedia/downloads/PMC10239501/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Our data shows that in the presence of 0.6% sodium deoxycholate, ΔsseK1 Salmonella strains grew faster than WT Salmonella (Fig. 6A,B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Our data shows that in the presence of 0.6% sodium deoxycholate, ΔsseK1 Salmonella strains grew faster than WT Salmonella (Fig. 6A,B).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "SseK1",
+          "normalized": ["SseK1"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella typhimurium ATCC 14028",
+          "normalized": "Salmonella enterica serovar Typhimurium ATCC 14028",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OmpR",
+          "normalized": ["OmpR"],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "ΔsseK1 produced significantly more biofilm as compared to WT Salmonella (Fig. 6C).",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "we observed no statistically significant difference in biofilm production between ΔompR and the ΔompR/sseK1 double mutant",
+          "page_number": 3
+        }
+      }
+    }
+  }
+]

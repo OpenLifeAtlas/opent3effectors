@@ -1,0 +1,988 @@
+[
+  {
+    "claim_id": "PMC9980482-C1",
+    "paper_id": "PMC9980482",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2023.2180315",
+    "pmid": "36803521",
+    "pmcid": "PMC9980482",
+    "title": "Salmonella effector SopF regulates PANoptosis of intestinal epithelial cells to aggravate systemic infection.",
+    "authors": [
+      "Yuan H",
+      "Zhou L",
+      "Chen Y",
+      "You J",
+      "Hu H",
+      "Li Y",
+      "Huang R",
+      "Wu S"
+    ],
+    "journal": "Gut microbes",
+    "pub_date": "2023-01-01",
+    "pub_year": 2023,
+    "effector_names": [
+      "SopF"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "streptomycin-pretreated C57BL/6 mouse oral infection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Promotes systemic bacterial dissemination, accelerates host mortality, and attenuates cecal inflammatory cytokine expression and colon shortening during oral infection.",
+    "experimental_methods": [
+      "oral gavage mouse infection",
+      "survival analysis",
+      "CFU plating",
+      "H&E histopathology",
+      "RT-qPCR"
+    ],
+    "key_claim": "In streptomycin-pretreated C57BL/6 mice, the T3SS1 effector SopF accelerates mortality and increases bacterial burden in livers and spleens while attenuating cecal inflammation (colon shortening, histopathological injury, and Il-6, Tnf-alpha, and Il-1beta expression).",
+    "quantitative_or_control_evidence": "Oral dose 5 x 10^7 CFU; survival n = 7 mice/group; all STM-WT-infected mice succumbed at 5 dpi while 70% of STM-ΔsopF-infected mice survived, and sopF-carrying strains produced ~2-fold liver and spleen bacterial burden at 48 hpi (complemented by STM-ΔsopF/psopF).",
+    "section_locator": "Results, Figure 1a-k, pages 2-4",
+    "data_accessions_or_code": [
+      "doi:10.6084/m9.figshare.21813894.v1"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC9980482",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9980482/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "During the same time 70% of the STM-ΔsopF-infected mice were still alive.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These data confirm that SopF is required for S. Typhimurium dissemination in extra-intestinal organs.",
+          "page_number": 3,
+          "box": {
+            "x": 0.0951,
+            "y": 0.8567,
+            "width": 0.3934,
+            "height": 0.0725
+          },
+          "rects": [
+            {
+              "x": 0.4365,
+              "y": 0.8567,
+              "width": 0.052,
+              "height": 0.0195
+            },
+            {
+              "x": 0.0951,
+              "y": 0.8744,
+              "width": 0.3934,
+              "height": 0.0195
+            },
+            {
+              "x": 0.0951,
+              "y": 0.892,
+              "width": 0.3932,
+              "height": 0.0195
+            },
+            {
+              "x": 0.0951,
+              "y": 0.9097,
+              "width": 0.063,
+              "height": 0.0195
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SopF",
+          "normalized": [
+            "SopF"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.7528,
+            "y": 0.6651,
+            "width": 0.1527,
+            "height": 0.0195
+          },
+          "rects": [
+            {
+              "x": 0.7528,
+              "y": 0.6651,
+              "width": 0.1527,
+              "height": 0.0195
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344 strains",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 12,
+          "box": {
+            "x": 0.0951,
+            "y": 0.5922,
+            "width": 0.2705,
+            "height": 0.0195
+          },
+          "rects": [
+            {
+              "x": 0.0951,
+              "y": 0.5922,
+              "width": 0.2705,
+              "height": 0.0195
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "During the same time 70% of the STM-ΔsopF-infected mice were still alive.",
+          "page_number": 2,
+          "box": {
+            "x": 0.5115,
+            "y": 0.6298,
+            "width": 0.395,
+            "height": 0.0372
+          },
+          "rects": [
+            {
+              "x": 0.6543,
+              "y": 0.6298,
+              "width": 0.2523,
+              "height": 0.0195
+            },
+            {
+              "x": 0.5115,
+              "y": 0.6474,
+              "width": 0.3692,
+              "height": 0.0195
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SopF inhibits intestinal inflammation to aggravate systemic infection",
+          "page_number": 3,
+          "box": {
+            "x": 0.1564,
+            "y": 0.7022,
+            "width": 0.433,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.1564,
+              "y": 0.7022,
+              "width": 0.433,
+              "height": 0.017
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9980482-C2",
+    "paper_id": "PMC9980482",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2023.2180315",
+    "pmid": "36803521",
+    "pmcid": "PMC9980482",
+    "title": "Salmonella effector SopF regulates PANoptosis of intestinal epithelial cells to aggravate systemic infection.",
+    "authors": [
+      "Yuan H",
+      "Zhou L",
+      "Chen Y",
+      "You J",
+      "Hu H",
+      "Li Y",
+      "Huang R",
+      "Wu S"
+    ],
+    "journal": "Gut microbes",
+    "pub_date": "2023-01-01",
+    "pub_year": 2023,
+    "effector_names": [
+      "SopF"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "streptomycin-pretreated C57BL/6 mouse oral infection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Restricts intestinal epithelial cell (IEC) expulsion and brush-border disruption while promoting bacterial translocation from the cecal mucosa into the submucosa.",
+    "experimental_methods": [
+      "EpCAM immunofluorescence",
+      "anti-LPS immunofluorescence",
+      "transmission electron microscopy (TEM)"
+    ],
+    "key_claim": "SopF restricts cecal IEC loss and epithelial gap formation while enabling S. Typhimurium colonization of the submucosa rather than restriction to the mucosa at 120 hpi.",
+    "quantitative_or_control_evidence": "n = 5 mice/group; at 120 hpi, STM-ΔsopF caused significant loss of total IEC numbers and more epithelial gaps per 10x field of view, whereas sopF-carrying strains (STM-WT and STM-ΔsopF/psopF) predominantly colonized the submucosa.",
+    "section_locator": "Results, Figure 2a-e, pages 4-5",
+    "data_accessions_or_code": [
+      "doi:10.6084/m9.figshare.21813894.v1"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC9980482",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9980482/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "we observed significant loss of total IEC numbers and more epithelial gaps per 10x field of view in mucosal tissue of mice infected with STM-ΔsopF at 120 hpi",
+      "fields": {
+        "key_claim": {
+          "target_text": "SopF restricts IEC expulsion to promote bacterial dissemination.",
+          "page_number": 4,
+          "box": {
+            "x": 0.5115,
+            "y": 0.6097,
+            "width": 0.3933,
+            "height": 0.0371
+          },
+          "rects": [
+            {
+              "x": 0.7925,
+              "y": 0.6097,
+              "width": 0.1123,
+              "height": 0.0195
+            },
+            {
+              "x": 0.5115,
+              "y": 0.6272,
+              "width": 0.3927,
+              "height": 0.0195
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SopF",
+          "normalized": [
+            "SopF"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.7925,
+            "y": 0.6097,
+            "width": 0.045,
+            "height": 0.0195
+          },
+          "rects": [
+            {
+              "x": 0.7925,
+              "y": 0.6097,
+              "width": 0.045,
+              "height": 0.0195
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344 strains",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 12,
+          "box": {
+            "x": 0.0951,
+            "y": 0.5922,
+            "width": 0.2705,
+            "height": 0.0195
+          },
+          "rects": [
+            {
+              "x": 0.0951,
+              "y": 0.5922,
+              "width": 0.2705,
+              "height": 0.0195
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "more epithelial gaps per 10x field of view in mucosal tissue of mice infected with STM-ΔsopF at 120 hpi",
+          "page_number": 4,
+          "box": {
+            "x": 0.5115,
+            "y": 0.1687,
+            "width": 0.3933,
+            "height": 0.0548
+          },
+          "rects": [
+            {
+              "x": 0.5471,
+              "y": 0.1687,
+              "width": 0.3577,
+              "height": 0.0195
+            },
+            {
+              "x": 0.5115,
+              "y": 0.1863,
+              "width": 0.3933,
+              "height": 0.0195
+            },
+            {
+              "x": 0.5115,
+              "y": 0.204,
+              "width": 0.0649,
+              "height": 0.0195
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SopF restricts the dislodging of IECs to promote bacterial dissemination",
+          "page_number": 5,
+          "box": {
+            "x": 0.1541,
+            "y": 0.792,
+            "width": 0.4413,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.1541,
+              "y": 0.792,
+              "width": 0.4413,
+              "height": 0.017
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9980482-C3",
+    "paper_id": "PMC9980482",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2023.2180315",
+    "pmid": "36803521",
+    "pmcid": "PMC9980482",
+    "title": "Salmonella effector SopF regulates PANoptosis of intestinal epithelial cells to aggravate systemic infection.",
+    "authors": [
+      "Yuan H",
+      "Zhou L",
+      "Chen Y",
+      "You J",
+      "Hu H",
+      "Li Y",
+      "Huang R",
+      "Wu S"
+    ],
+    "journal": "Gut microbes",
+    "pub_date": "2023-01-01",
+    "pub_year": 2023,
+    "effector_names": [
+      "SopF"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "streptomycin-pretreated C57BL/6 mouse oral infection",
+      "human Caco-2 cell infection",
+      "human NCM460 cell infection"
+    ],
+    "host_targets_or_substrates": [
+      "GSDMD",
+      "GSDME",
+      "Caspase-3",
+      "MLKL"
+    ],
+    "biochemical_activity_or_function": "Modulates IEC PANoptosis by suppressing pyroptotic (GSDMD/GSDME cleavage) and apoptotic (Caspase-3 cleavage) execution while enhancing necroptotic MLKL phosphorylation.",
+    "experimental_methods": [
+      "LDH release assay",
+      "Western blot",
+      "IEC isolation",
+      "one-way ANOVA"
+    ],
+    "key_claim": "SopF suppresses overall LDH release in human epithelial cells and modulates IEC PANoptosis by inhibiting GSDMD, GSDME, and Caspase-3 cleavage while promoting MLKL phosphorylation in mouse cecal IECs and Caco-2/NCM460 cells.",
+    "quantitative_or_control_evidence": "MOI 100 in Caco-2/NCM460 (2-24 hpi) and 5 x 10^7 CFU in mice (12, 48, 120 hpi), at least three experiments; STM-ΔsopF elevated GSDMD-NT, GSDME-NT, and cleaved Caspase-3 whereas sopF-carrying strains elevated pMLKL at 12 hpi in vivo (Figure 3a-n).",
+    "section_locator": "Results, Figure 3a-n, pages 4, 6-7",
+    "data_accessions_or_code": [
+      "doi:10.6084/m9.figshare.21813894.v1"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC9980482",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9980482/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "SopF modulates PANoptosis by inhibiting apoptosis and pyroptosis but facilitating the necroptosis of IECs",
+      "fields": {
+        "key_claim": {
+          "target_text": "SopF modulates PANoptosis by inhibiting apoptosis and pyroptosis but facilitating the necroptosis of IECs",
+          "page_number": 7,
+          "box": {
+            "x": 0.5115,
+            "y": 0.7035,
+            "width": 0.3937,
+            "height": 0.0547
+          },
+          "rects": [
+            {
+              "x": 0.6527,
+              "y": 0.7035,
+              "width": 0.2525,
+              "height": 0.0195
+            },
+            {
+              "x": 0.5115,
+              "y": 0.7211,
+              "width": 0.3933,
+              "height": 0.0195
+            },
+            {
+              "x": 0.5115,
+              "y": 0.7387,
+              "width": 0.1893,
+              "height": 0.0195
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SopF",
+          "normalized": [
+            "SopF"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.2598,
+            "y": 0.7387,
+            "width": 0.0458,
+            "height": 0.0195
+          },
+          "rects": [
+            {
+              "x": 0.2598,
+              "y": 0.7387,
+              "width": 0.0458,
+              "height": 0.0195
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344 strains",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 12,
+          "box": {
+            "x": 0.0951,
+            "y": 0.5922,
+            "width": 0.2705,
+            "height": 0.0195
+          },
+          "rects": [
+            {
+              "x": 0.0951,
+              "y": 0.5922,
+              "width": 0.2705,
+              "height": 0.0195
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "LDH release were detected at 2 hpi, 8 hpi, 16 hpi and 24 hpi.",
+          "page_number": 6,
+          "box": {
+            "x": 0.0951,
+            "y": 0.8058,
+            "width": 0.8097,
+            "height": 0.0309
+          },
+          "rects": [
+            {
+              "x": 0.737,
+              "y": 0.8058,
+              "width": 0.1678,
+              "height": 0.017
+            },
+            {
+              "x": 0.0951,
+              "y": 0.8196,
+              "width": 0.2053,
+              "height": 0.017
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GSDMD/GSDMD-NT, GSDME, GSDME-NT; (e) pro-Caspase-3/cleaved Caspase-3; (g) pMLKL",
+          "normalized": [
+            "GSDMD",
+            "GSDME",
+            "Caspase-3",
+            "MLKL"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.8084,
+            "y": 0.8474,
+            "width": 0.0688,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.8084,
+              "y": 0.8474,
+              "width": 0.0688,
+              "height": 0.017
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SopF inhibits pyroptosis of IECs.",
+          "page_number": 7,
+          "box": {
+            "x": 0.0951,
+            "y": 0.7387,
+            "width": 0.3951,
+            "height": 0.0372
+          },
+          "rects": [
+            {
+              "x": 0.2598,
+              "y": 0.7387,
+              "width": 0.2305,
+              "height": 0.0195
+            },
+            {
+              "x": 0.0951,
+              "y": 0.7564,
+              "width": 0.0486,
+              "height": 0.0195
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9980482-C4",
+    "paper_id": "PMC9980482",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2023.2180315",
+    "pmid": "36803521",
+    "pmcid": "PMC9980482",
+    "title": "Salmonella effector SopF regulates PANoptosis of intestinal epithelial cells to aggravate systemic infection.",
+    "authors": [
+      "Yuan H",
+      "Zhou L",
+      "Chen Y",
+      "You J",
+      "Hu H",
+      "Li Y",
+      "Huang R",
+      "Wu S"
+    ],
+    "journal": "Gut microbes",
+    "pub_date": "2023-01-01",
+    "pub_year": 2023,
+    "effector_names": [
+      "SopF"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "streptomycin-pretreated C57BL/6 mouse oral infection",
+      "human Caco-2 cell infection",
+      "human NCM460 cell infection"
+    ],
+    "host_targets_or_substrates": [
+      "Caspase-8"
+    ],
+    "biochemical_activity_or_function": "Abrogates cleavage/activation of Caspase-8, the upstream molecular switch regulating apoptosis, pyroptosis, and necroptosis in IECs.",
+    "experimental_methods": [
+      "Western blot",
+      "IEC isolation",
+      "densitometry",
+      "one-way ANOVA"
+    ],
+    "key_claim": "SopF inhibits Caspase-8 cleavage in cecal IECs from infected mice at 12 and 48 hpi and in Caco-2 and NCM460 cells at 24 hpi compared with STM-ΔsopF.",
+    "quantitative_or_control_evidence": "5 x 10^7 CFU in mice (12 and 48 hpi) and MOI 100 in Caco-2 and NCM460 cells (24 hpi), at least three experiments; deletion of sopF increased cleaved Caspase-8/Actin relative to STM-WT and STM-ΔsopF/psopF (p < 0.01-0.001, Figure 4a-f).",
+    "section_locator": "Results, Figure 4a-f, pages 7, 9",
+    "data_accessions_or_code": [
+      "doi:10.6084/m9.figshare.21813894.v1"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC9980482",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9980482/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "Increased cleavage of Caspase-8 was observed in mice infected with Salmonella lacking sopF compared with those infected with WT or complemented mutant strains at 12 and 48 hpi.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Increased cleavage of Caspase-8 was observed in mice infected with Salmonella lacking sopF compared with those infected with WT or complemented mutant strains at 12 and 48 hpi.",
+          "page_number": 9,
+          "box": {
+            "x": 0.0951,
+            "y": 0.1334,
+            "width": 0.3934,
+            "height": 0.0725
+          },
+          "rects": [
+            {
+              "x": 0.2065,
+              "y": 0.1334,
+              "width": 0.282,
+              "height": 0.0195
+            },
+            {
+              "x": 0.0951,
+              "y": 0.151,
+              "width": 0.3934,
+              "height": 0.0195
+            },
+            {
+              "x": 0.0951,
+              "y": 0.1687,
+              "width": 0.3933,
+              "height": 0.0195
+            },
+            {
+              "x": 0.0951,
+              "y": 0.1863,
+              "width": 0.3934,
+              "height": 0.0195
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SopF",
+          "normalized": [
+            "SopF"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.0951,
+            "y": 0.1687,
+            "width": 0.0419,
+            "height": 0.0195
+          },
+          "rects": [
+            {
+              "x": 0.0951,
+              "y": 0.1687,
+              "width": 0.0419,
+              "height": 0.0195
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344 strains",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 12,
+          "box": {
+            "x": 0.0951,
+            "y": 0.5922,
+            "width": 0.2705,
+            "height": 0.0195
+          },
+          "rects": [
+            {
+              "x": 0.0951,
+              "y": 0.5922,
+              "width": 0.2705,
+              "height": 0.0195
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "increased cleavage of Caspase-8 at 24 hpi in Caco-2 cells and NCM460 cells",
+          "page_number": 9,
+          "box": {
+            "x": 0.0951,
+            "y": 0.2216,
+            "width": 0.3934,
+            "height": 0.0372
+          },
+          "rects": [
+            {
+              "x": 0.242,
+              "y": 0.2216,
+              "width": 0.2465,
+              "height": 0.0195
+            },
+            {
+              "x": 0.0951,
+              "y": 0.2392,
+              "width": 0.3934,
+              "height": 0.0195
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Caspase-8",
+          "normalized": [
+            "Caspase-8"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.4053,
+            "y": 0.2216,
+            "width": 0.0832,
+            "height": 0.0195
+          },
+          "rects": [
+            {
+              "x": 0.4053,
+              "y": 0.2216,
+              "width": 0.0832,
+              "height": 0.0195
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SopF inhibits the activation of Caspase-8, a molecular switch for PANoptosis.",
+          "page_number": 7,
+          "box": {
+            "x": 0.5115,
+            "y": 0.8011,
+            "width": 0.3933,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.6941,
+              "y": 0.8011,
+              "width": 0.2107,
+              "height": 0.0183
+            },
+            {
+              "x": 0.5115,
+              "y": 0.8188,
+              "width": 0.371,
+              "height": 0.0183
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9980482-C5",
+    "paper_id": "PMC9980482",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2023.2180315",
+    "pmid": "36803521",
+    "pmcid": "PMC9980482",
+    "title": "Salmonella effector SopF regulates PANoptosis of intestinal epithelial cells to aggravate systemic infection.",
+    "authors": [
+      "Yuan H",
+      "Zhou L",
+      "Chen Y",
+      "You J",
+      "Hu H",
+      "Li Y",
+      "Huang R",
+      "Wu S"
+    ],
+    "journal": "Gut microbes",
+    "pub_date": "2023-01-01",
+    "pub_year": 2023,
+    "effector_names": [
+      "SopF"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "streptomycin-pretreated C57BL/6 mouse oral infection",
+      "HEK293T cell transfection",
+      "human Caco-2 cell infection with pharmacological inhibitors",
+      "human NCM460 cell infection"
+    ],
+    "host_targets_or_substrates": [
+      "PDK1",
+      "RSK",
+      "Caspase-8"
+    ],
+    "biochemical_activity_or_function": "Indirectly activates host PDK1-RSK signaling (without detectable direct SopF-PDK1 binding) to suppress Caspase-8 activation and drive PANoptosis skewing; Bafilomycin A1 (V-ATPase inhibitor) fails to rescue Caspase-8 blockade.",
+    "experimental_methods": [
+      "Western blot",
+      "His-tag immunoprecipitation",
+      "pharmacological inhibition (AR-12, BI-D1870, Bafilomycin A1)",
+      "transient transfection"
+    ],
+    "key_claim": "SopF elevates PDK1 and phosphorylated RSK levels without directly co-immunoprecipitating endogenous PDK1, and inhibition of PDK1 (AR-12) or RSK (BI-D1870) restores Caspase-8 cleavage and reverses SopF-mediated PANoptosis shifts in Caco-2 cells.",
+    "quantitative_or_control_evidence": "1 h pretreatment with AR-12 (1 μM) or BI-D1870 (10 μM) vs DMSO (1 μL/mL) abolished statistical differences in cleaved Caspase-8, GSDMD-NT, GSDME-NT, cleaved Caspase-3, and pMLKL across WT, STM-ΔsopF, and STM-ΔsopF/psopF at 24 hpi; Bafilomycin A1 (100 nM) did not restore Caspase-8 cleavage (at least three experiments).",
+    "section_locator": "Results, Figure 5a-h, Supplementary Figures 3-4, pages 8-10",
+    "data_accessions_or_code": [
+      "doi:10.6084/m9.figshare.21813894.v1"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC9980482",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9980482/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "The data indicate that both AR-12 and BI-D1870 restore the halted pyroptosis and apoptosis and the prompted necroptosis",
+      "fields": {
+        "key_claim": {
+          "target_text": "The data indicate that both AR-12 and BI-D1870 restore the halted pyroptosis and apoptosis and the prompted necroptosis",
+          "page_number": 10,
+          "box": {
+            "x": 0.0951,
+            "y": 0.5038,
+            "width": 0.3934,
+            "height": 0.0548
+          },
+          "rects": [
+            {
+              "x": 0.0951,
+              "y": 0.5038,
+              "width": 0.3934,
+              "height": 0.0195
+            },
+            {
+              "x": 0.0951,
+              "y": 0.5214,
+              "width": 0.3934,
+              "height": 0.0195
+            },
+            {
+              "x": 0.0951,
+              "y": 0.5391,
+              "width": 0.2037,
+              "height": 0.0195
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SopF",
+          "normalized": [
+            "SopF"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.0951,
+            "y": 0.2392,
+            "width": 0.045,
+            "height": 0.0195
+          },
+          "rects": [
+            {
+              "x": 0.0951,
+              "y": 0.2392,
+              "width": 0.045,
+              "height": 0.0195
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344 strains",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 12,
+          "box": {
+            "x": 0.0951,
+            "y": 0.5922,
+            "width": 0.2705,
+            "height": 0.0195
+          },
+          "rects": [
+            {
+              "x": 0.0951,
+              "y": 0.5922,
+              "width": 0.2705,
+              "height": 0.0195
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "PDK1 inhibitor (AR-12, 1 μM) or RSK inhibitor (BI-D1870, 10 μM)",
+          "page_number": 8,
+          "box": {
+            "x": 0.4904,
+            "y": 0.8475,
+            "width": 0.3936,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.4904,
+              "y": 0.8475,
+              "width": 0.3936,
+              "height": 0.017
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "PDK1 and phosphorylated RSK",
+          "normalized": [
+            "PDK1",
+            "RSK",
+            "Caspase-8"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.5895,
+            "y": 0.1687,
+            "width": 0.2687,
+            "height": 0.0195
+          },
+          "rects": [
+            {
+              "x": 0.5895,
+              "y": 0.1687,
+              "width": 0.2687,
+              "height": 0.0195
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "PDK1 was also undetected in SopF:His immunoprecipitated samples both at early and late stages of infection",
+          "page_number": 10,
+          "box": {
+            "x": 0.0951,
+            "y": 0.0804,
+            "width": 0.3951,
+            "height": 0.0548
+          },
+          "rects": [
+            {
+              "x": 0.0951,
+              "y": 0.0804,
+              "width": 0.3138,
+              "height": 0.0195
+            },
+            {
+              "x": 0.1902,
+              "y": 0.0981,
+              "width": 0.3001,
+              "height": 0.0195
+            },
+            {
+              "x": 0.0951,
+              "y": 0.1157,
+              "width": 0.0786,
+              "height": 0.0195
+            }
+          ]
+        }
+      }
+    }
+  }
+]

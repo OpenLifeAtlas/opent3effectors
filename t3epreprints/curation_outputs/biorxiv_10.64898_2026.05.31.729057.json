@@ -1,0 +1,780 @@
+[
+  {
+    "paper_id": "biorxiv_10.64898_2026.05.31.729057",
+    "preprint_id": "biorxiv_10.64898_2026.05.31.729057",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.31.729057",
+    "pmid": "",
+    "pmcid": "",
+    "epmc_id": "PPR1244293",
+    "server": "biorxiv",
+    "title": "Improved HaloTag for analyses of translocation of type III secretion system effector proteins",
+    "authors": [
+      "Fritsch VN",
+      "Holtmannspötter M",
+      "Hensel M"
+    ],
+    "journal": "bioRxiv (preprint)",
+    "pub_date": "2026-06-01",
+    "v1_date": "2026-06-01",
+    "pub_year": 2026,
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain NCTC12023 (and enteropathogenic Escherichia coli E2348/69)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell culture (ATCC CCL-2, LAMP1-GFP, Lifeact-eGFP)",
+      "RAW264.7 murine macrophage-like cell line (ATCC TIB-71)",
+      "gentamicin protection invasion and intracellular replication assays",
+      "live-cell confocal laser-scanning microscopy (cLSM)",
+      "differential scanning fluorimetry (ROX / SYPRO Orange)",
+      "single-molecule localization and tracking microscopy (TALM)",
+      "lattice light-sheet microscopy (LLSM) with fluorogenic MaP555",
+      "flow cytometry and bacterial secretion assays"
+    ],
+    "claim_id": "biorxiv_10.64898_2026.05.31.729057-C1",
+    "effector_names": [
+      "PipB2"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Engineered HaloTag variant HT-SP5 (M175Y V245A L271D) preserves SPI2-T3SS PipB2 complementation of SIF network formation and extension compared with parent HaloTag.",
+    "experimental_methods": [
+      "live-cell confocal microscopy (cLSM)",
+      "3D Imaris SIF/STM volume reconstruction"
+    ],
+    "key_claim": "Complementing Salmonella Typhimurium ΔpipB2 with pipB2::HT-SP5 (HaloTag M175Y V245A L271D) restores elongated SIF formation similarly to WT and HA-tagged PipB2, yielding 2.5-fold higher SIF/STM volume ratios than parent pipB2::HaloTag (which reduces SIF-positive cells to 30% vs 51% ΔpipB2 and 80% WT).",
+    "quantitative_or_control_evidence": "SIF-positive HeLa cells at 8 h p.i.: WT 80%, ΔpipB2 51%, ΔpipB2 + pipB2::HaloTag 30% (n >= 100 cells, 3 biological replicates); Imaris SIF/STM volume ratio 2.5-fold higher for pipB2::HT-SP5 vs pipB2::HaloTag (>= 30 cells/condition).",
+    "section_locator": "Results, Figure 1A-D, Figure S1, pages 6-8, 28-29",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "First T3SS-optimized self-labeling enzyme variant represented in T3Epedia, validated with quantitative 3D SIF volume reconstruction and WT/deletion/HA-tag controls."
+    },
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "biorxiv_10.64898_2026.05.31.729057",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.31.729057/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "resulting in 2.5-fold higher SIF/STM volume ratios than observed for STM ΔpipB2",
+      "fields": {
+        "key_claim": {
+          "target_text": "resulting in 2.5-fold higher SIF/STM volume ratios than observed for STM ΔpipB2",
+          "page_number": 7,
+          "id": "prov-1-key_claim",
+          "box": {
+            "x": 0.1158,
+            "y": 0.6702,
+            "width": 0.7683,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.1158,
+              "y": 0.6702,
+              "width": 0.7683,
+              "height": 0.024
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "pipB2::HT",
+          "normalized": [
+            "PipB2"
+          ],
+          "page_number": 7,
+          "id": "prov-1-effector_names",
+          "box": {
+            "x": 0.1136,
+            "y": 0.1786,
+            "width": 0.1387,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.1136,
+              "y": 0.1786,
+              "width": 0.1387,
+              "height": 0.024
+            }
+          ]
+        },
+        "variant_mutations": {
+          "target_text": "HaloTag M175Y V245A L271D (hereafter referred",
+          "page_number": 7,
+          "id": "prov-1-variant_mutations",
+          "box": {
+            "x": 0.457,
+            "y": 0.3426,
+            "width": 0.4272,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.457,
+              "y": 0.3426,
+              "width": 0.4272,
+              "height": 0.024
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "decrease of SIF-positive cells to 30% compared to 51% and 80%",
+          "page_number": 7,
+          "id": "prov-1-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.3433,
+            "y": 0.1786,
+            "width": 0.5407,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.3433,
+              "y": 0.1786,
+              "width": 0.5407,
+              "height": 0.024
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar Typhimurium NCTC",
+          "normalized": "Salmonella enterica serovar Typhimurium strain NCTC12023 (and enteropathogenic Escherichia coli E2348/69)",
+          "page_number": 19,
+          "id": "prov-1-bacterial_species",
+          "box": {
+            "x": 0.4734,
+            "y": 0.1548,
+            "width": 0.4108,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.4734,
+              "y": 0.1548,
+              "width": 0.4108,
+              "height": 0.024
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "biorxiv_10.64898_2026.05.31.729057",
+    "preprint_id": "biorxiv_10.64898_2026.05.31.729057",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.31.729057",
+    "pmid": "",
+    "pmcid": "",
+    "epmc_id": "PPR1244293",
+    "server": "biorxiv",
+    "title": "Improved HaloTag for analyses of translocation of type III secretion system effector proteins",
+    "authors": [
+      "Fritsch VN",
+      "Holtmannspötter M",
+      "Hensel M"
+    ],
+    "journal": "bioRxiv (preprint)",
+    "pub_date": "2026-06-01",
+    "v1_date": "2026-06-01",
+    "pub_year": 2026,
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain NCTC12023 (and enteropathogenic Escherichia coli E2348/69)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell culture (ATCC CCL-2, LAMP1-GFP, Lifeact-eGFP)",
+      "RAW264.7 murine macrophage-like cell line (ATCC TIB-71)",
+      "gentamicin protection invasion and intracellular replication assays",
+      "live-cell confocal laser-scanning microscopy (cLSM)",
+      "differential scanning fluorimetry (ROX / SYPRO Orange)",
+      "single-molecule localization and tracking microscopy (TALM)",
+      "lattice light-sheet microscopy (LLSM) with fluorogenic MaP555",
+      "flow cytometry and bacterial secretion assays"
+    ],
+    "claim_id": "biorxiv_10.64898_2026.05.31.729057-C2",
+    "effector_names": [
+      "SifA",
+      "SseJ",
+      "PipB2",
+      "SopB",
+      "SopE",
+      "SipA"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "HT-SP5 reduces intra-bacterial retention and improves functional complementation and translocation across both SPI2-T3SS (SifA, SseJ, PipB2) and SPI1-T3SS (SopB, SopE, SipA) effectors.",
+    "experimental_methods": [
+      "gentamicin protection assays (HeLa invasion, RAW264.7 replication)",
+      "live-cell confocal microscopy",
+      "flow cytometry and bacterial fraction TMR quantification"
+    ],
+    "key_claim": "Compared with parent HaloTag, HT-SP5 fusions restore intracellular replication of STM ΔsifA in RAW264.7 macrophages (vs ~30% reduction with sifA::HaloTag), decrease intra-bacterial PipB2-TMR retention 2.3-fold in isolated bacteria, accelerate SopB secretion peaks (4 h vs 6-8 h), and elevate Δ5 invasion with sopE::HT-SP5 4-fold.",
+    "quantitative_or_control_evidence": "ΔsifA + sifA::HaloTag replication reduced almost 30% vs M45-sifA/sifA::HT-SP5 (MOI 10, 16h/2h CFU, 3 biological replicates); isolated bacteria PipB2-HT-SP5 TMR intensity 2.3-fold lower; Δ5 + sopE::HT-SP5 HeLa invasion 4-fold elevated vs sopE::HaloTag (MOI 5); ΔssaV and ΔinvC T3SS-null controls.",
+    "section_locator": "Results, Figures 2-3, Figures S2-S4, pages 8-9, 30-31",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Consistent improvement across six effectors spanning both SPI1 and SPI2 T3SS islands with T3SS-null ΔssaV/ΔinvC controls bridges existing T3Epedia effectors (SopB, SipA) with SPI2 effectors (PipB2, SifA, SseJ) via a generalizable tagging tool."
+    },
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "biorxiv_10.64898_2026.05.31.729057",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.31.729057/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "replication of STM ΔsifA expressing sifA::HaloTag was reduced by almost 30%.",
+      "fields": {
+        "key_claim": {
+          "target_text": "replication of STM ΔsifA expressing sifA::HaloTag was reduced by almost 30%.",
+          "page_number": 8,
+          "id": "prov-2-key_claim",
+          "box": {
+            "x": 0.1158,
+            "y": 0.4409,
+            "width": 0.6509,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.1158,
+              "y": 0.4409,
+              "width": 0.6509,
+              "height": 0.024
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SifA-HT-SP5 and SseJ-HT-SP5 fusions were efficiently",
+          "normalized": [
+            "SifA",
+            "SseJ",
+            "PipB2",
+            "SopB",
+            "SopE",
+            "SipA"
+          ],
+          "page_number": 8,
+          "id": "prov-2-effector_names",
+          "box": {
+            "x": 0.3645,
+            "y": 0.5392,
+            "width": 0.5197,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.3645,
+              "y": 0.5392,
+              "width": 0.5197,
+              "height": 0.024
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "showed a 2.3-fold lower TMR",
+          "page_number": 9,
+          "id": "prov-2-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.6344,
+            "y": 0.0803,
+            "width": 0.2497,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.6344,
+              "y": 0.0803,
+              "width": 0.2497,
+              "height": 0.024
+            }
+          ]
+        },
+        "sope_invasion_improvement": {
+          "target_text": "4-fold elevated compared to the strain expressing the sopE::HaloTag fusion.",
+          "page_number": 9,
+          "id": "prov-2-sope_invasion_improvement",
+          "box": {
+            "x": 0.1158,
+            "y": 0.6702,
+            "width": 0.6215,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.1158,
+              "y": 0.6702,
+              "width": 0.6215,
+              "height": 0.024
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "biorxiv_10.64898_2026.05.31.729057",
+    "preprint_id": "biorxiv_10.64898_2026.05.31.729057",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.31.729057",
+    "pmid": "",
+    "pmcid": "",
+    "epmc_id": "PPR1244293",
+    "server": "biorxiv",
+    "title": "Improved HaloTag for analyses of translocation of type III secretion system effector proteins",
+    "authors": [
+      "Fritsch VN",
+      "Holtmannspötter M",
+      "Hensel M"
+    ],
+    "journal": "bioRxiv (preprint)",
+    "pub_date": "2026-06-01",
+    "v1_date": "2026-06-01",
+    "pub_year": 2026,
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain NCTC12023 (and enteropathogenic Escherichia coli E2348/69)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell culture (ATCC CCL-2, LAMP1-GFP, Lifeact-eGFP)",
+      "RAW264.7 murine macrophage-like cell line (ATCC TIB-71)",
+      "gentamicin protection invasion and intracellular replication assays",
+      "live-cell confocal laser-scanning microscopy (cLSM)",
+      "differential scanning fluorimetry (ROX / SYPRO Orange)",
+      "single-molecule localization and tracking microscopy (TALM)",
+      "lattice light-sheet microscopy (LLSM) with fluorogenic MaP555",
+      "flow cytometry and bacterial secretion assays"
+    ],
+    "claim_id": "biorxiv_10.64898_2026.05.31.729057-C3",
+    "effector_names": [
+      "PipB2",
+      "SifA",
+      "SopE",
+      "SipA",
+      "SopB",
+      "SseJ"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "The M175Y V245A L271D substitutions in HT-SP5 lower thermodynamic stability (Tm 39 °C vs 57 °C) rather than increasing intrinsic fluorophore brightness or labeling efficiency.",
+    "experimental_methods": [
+      "differential scanning fluorimetry (ROX / SYPRO Orange)",
+      "Tom20-HaloTag-P2A-sfGFP ratiometric transfection assay"
+    ],
+    "key_claim": "Purified HT-SP5 exhibits a melting temperature of 39 °C versus 57 °C for parent HaloTag by ROX differential scanning fluorimetry (consistent with SYPRO Orange), while intrinsic HTL-TMR labeling normalized to cytosolic sfGFP (Tom20-P2A-sfGFP) is modestly reduced rather than increased.",
+    "quantitative_or_control_evidence": "DSF Tm: HaloTag 57 °C vs HT-SP5 39 °C (p < 0.001, biological duplicates with technical triplicates, 20-99 °C ramp at 1 °C/min); Tom20-HT-SP5 TMR/sfGFP ratio modestly reduced (reported as 1.6-fold reduction in Discussion p. 16).",
+    "section_locator": "Results, Figure 4C-D, Figure S5, pages 10, 32-33",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Direct DSF stability measurements paired with a T3SS-independent Tom20-P2A-sfGFP control attribute improved translocation to lowered thermal unfolding stability (ΔTm = 18 °C), providing a transferable tag-design principle."
+    },
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "biorxiv_10.64898_2026.05.31.729057",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.31.729057/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "HaloTag and HT-SP5 was determined as 57 °C and 39 °C, respectively (Figure 4CD).",
+      "fields": {
+        "key_claim": {
+          "target_text": "HaloTag and HT-SP5 was determined as 57 °C and 39 °C, respectively (Figure 4CD).",
+          "page_number": 10,
+          "id": "prov-3-key_claim",
+          "box": {
+            "x": 0.1158,
+            "y": 0.7356,
+            "width": 0.6907,
+            "height": 0.0245
+          },
+          "rects": [
+            {
+              "x": 0.1158,
+              "y": 0.7356,
+              "width": 0.6907,
+              "height": 0.0245
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "statistically significant reduced signal intensities for TMR-labelled Tom20-HT-SP5 compared",
+          "page_number": 10,
+          "id": "prov-3-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.1158,
+            "y": 0.5392,
+            "width": 0.7685,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.1158,
+              "y": 0.5392,
+              "width": 0.7685,
+              "height": 0.024
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "The melting temperature of",
+          "normalized": [
+            "PipB2",
+            "SifA",
+            "SopE",
+            "SipA",
+            "SopB",
+            "SseJ"
+          ],
+          "page_number": 10,
+          "id": "prov-3-effector_names",
+          "box": {
+            "x": 0.6483,
+            "y": 0.703,
+            "width": 0.238,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.6483,
+              "y": 0.703,
+              "width": 0.238,
+              "height": 0.024
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "biorxiv_10.64898_2026.05.31.729057",
+    "preprint_id": "biorxiv_10.64898_2026.05.31.729057",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.31.729057",
+    "pmid": "",
+    "pmcid": "",
+    "epmc_id": "PPR1244293",
+    "server": "biorxiv",
+    "title": "Improved HaloTag for analyses of translocation of type III secretion system effector proteins",
+    "authors": [
+      "Fritsch VN",
+      "Holtmannspötter M",
+      "Hensel M"
+    ],
+    "journal": "bioRxiv (preprint)",
+    "pub_date": "2026-06-01",
+    "v1_date": "2026-06-01",
+    "pub_year": 2026,
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain NCTC12023 (and enteropathogenic Escherichia coli E2348/69)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell culture (ATCC CCL-2, LAMP1-GFP, Lifeact-eGFP)",
+      "RAW264.7 murine macrophage-like cell line (ATCC TIB-71)",
+      "gentamicin protection invasion and intracellular replication assays",
+      "live-cell confocal laser-scanning microscopy (cLSM)",
+      "differential scanning fluorimetry (ROX / SYPRO Orange)",
+      "single-molecule localization and tracking microscopy (TALM)",
+      "lattice light-sheet microscopy (LLSM) with fluorogenic MaP555",
+      "flow cytometry and bacterial secretion assays"
+    ],
+    "claim_id": "biorxiv_10.64898_2026.05.31.729057-C4",
+    "effector_names": [
+      "SseJ",
+      "Map"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "HT-SP5 supports native single-copy chromosomal effector tagging (sseJ::HT-SP5) and generalizes across bacterial species to the enteropathogenic E. coli T3SS effector Map.",
+    "experimental_methods": [
+      "λ-Red chromosomal recombineering",
+      "live-cell confocal microscopy"
+    ],
+    "key_claim": "Single-copy chromosomal and low-copy plasmid sseJ::HT-SP5 fusions yield indistinguishable localization and labeling intensity in host cells, and in enteropathogenic E. coli E2348/69, fusing HT-SP5 to the 203-aa effector Map generates strong intracellular host signals compared with poorly translocated parent Map-HaloTag.",
+    "quantitative_or_control_evidence": "λ-Red knock-in strain MvP3353 (sseJ::HT-SP5) compared to plasmid-encoded sseJ::HT-SP5 and MvP2346 (sseJ::HaloTag) (Fig. S6); Lifeact-GFP HeLa cells infected 2 h with EPEC E2348/69 expressing Map-HaloTag vs Map-HT-SP5 (Fig. S7).",
+    "section_locator": "Results, Figures S6-S7, Table 1, pages 10-11, 27",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "focused",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Demonstrates transferability both to endogenous single-copy expression levels and to a second Gram-negative pathogen genus (EPEC Map, not yet in T3Epedia)."
+    },
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "biorxiv_10.64898_2026.05.31.729057",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.31.729057/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "HT-SP5 fusion resulted in strong effector signals within host cells.",
+      "fields": {
+        "key_claim": {
+          "target_text": "HT-SP5 fusion resulted in strong effector signals within host cells.",
+          "page_number": 11,
+          "id": "prov-4-key_claim",
+          "box": {
+            "x": 0.1158,
+            "y": 0.8363,
+            "width": 0.5548,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.1158,
+              "y": 0.8363,
+              "width": 0.5548,
+              "height": 0.024
+            }
+          ]
+        },
+        "chromosomal_ssej": {
+          "target_text": "indistinguishable between plasmid- and chromosomal-encoded sseJ::HT-SP5 fusions",
+          "page_number": 11,
+          "id": "prov-4-chromosomal_ssej",
+          "box": {
+            "x": 0.1641,
+            "y": 0.3775,
+            "width": 0.7201,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.1641,
+              "y": 0.3775,
+              "width": 0.7201,
+              "height": 0.024
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "The 203 amino acid effector protein Map harbours a mitochondrial targeting sequence at the",
+          "normalized": [
+            "SseJ",
+            "Map"
+          ],
+          "page_number": 11,
+          "id": "prov-4-effector_names",
+          "box": {
+            "x": 0.1158,
+            "y": 0.6397,
+            "width": 0.7685,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.1158,
+              "y": 0.6397,
+              "width": 0.7685,
+              "height": 0.024
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Enteropathogenic Escherichia coli (EPEC)",
+          "normalized": "Salmonella enterica serovar Typhimurium strain NCTC12023 (and enteropathogenic Escherichia coli E2348/69)",
+          "page_number": 27,
+          "id": "prov-4-bacterial_species",
+          "box": {
+            "x": 0.1248,
+            "y": 0.4504,
+            "width": 0.3533,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.1248,
+              "y": 0.4504,
+              "width": 0.3533,
+              "height": 0.024
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "biorxiv_10.64898_2026.05.31.729057",
+    "preprint_id": "biorxiv_10.64898_2026.05.31.729057",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.31.729057",
+    "pmid": "",
+    "pmcid": "",
+    "epmc_id": "PPR1244293",
+    "server": "biorxiv",
+    "title": "Improved HaloTag for analyses of translocation of type III secretion system effector proteins",
+    "authors": [
+      "Fritsch VN",
+      "Holtmannspötter M",
+      "Hensel M"
+    ],
+    "journal": "bioRxiv (preprint)",
+    "pub_date": "2026-06-01",
+    "v1_date": "2026-06-01",
+    "pub_year": 2026,
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain NCTC12023 (and enteropathogenic Escherichia coli E2348/69)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell culture (ATCC CCL-2, LAMP1-GFP, Lifeact-eGFP)",
+      "RAW264.7 murine macrophage-like cell line (ATCC TIB-71)",
+      "gentamicin protection invasion and intracellular replication assays",
+      "live-cell confocal laser-scanning microscopy (cLSM)",
+      "differential scanning fluorimetry (ROX / SYPRO Orange)",
+      "single-molecule localization and tracking microscopy (TALM)",
+      "lattice light-sheet microscopy (LLSM) with fluorogenic MaP555",
+      "flow cytometry and bacterial secretion assays"
+    ],
+    "claim_id": "biorxiv_10.64898_2026.05.31.729057-C5",
+    "effector_names": [
+      "PipB2",
+      "SopE"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "HT-SP5 enables earlier single-molecule tracking (TALM) of PipB2 on SIF tubules and no-wash lattice light-sheet microscopy (LLSM) of invading SopE and AHT-synchronized PipB2 translocation.",
+    "experimental_methods": [
+      "single-molecule localization and tracking microscopy (TALM)",
+      "lattice light-sheet microscopy (LLSM)",
+      "fluorogenic MaP555 no-wash labeling"
+    ],
+    "key_claim": "PipB2-HT-SP5 yields single-molecule trajectories on SIF tubules at 6 h p.i. (vs intra-bacterial retention for parent HaloTag) with comparable membrane diffusion coefficients (DC 0.102 ± 0.03 vs 0.109 ± 0.03), and coupled with fluorogenic MaP555 (20 nM) on LLSM captures polar SopE-HT-SP5 injection/ruffling at 20 min p.i. and AHT-induced PipB2-HT-SP5 vesicle-to-SIF fusion.",
+    "quantitative_or_control_evidence": "TALM diffusion coefficient D: 0.109 ± 0.03 (HaloTag) vs 0.102 ± 0.03 (HT-SP5), 250 frames at 32 fps, >= 5 cells in 2 biological replicates; PipB2-HT-SP5 detectable on LAMP1+ vesicles at 2-3 h p.i. (~1 h earlier than HaloTag); LLSM negative controls: uninfected, WT, ΔssaV, and uninduced (no AHT).",
+    "section_locator": "Results, Figures 5-7, Movies 1-3, pages 12-14, 34-39",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Combines single-molecule TALM and no-wash fluorogenic LLSM with T3SS-null ΔssaV and uninduced controls to track effector delivery dynamics in real time without perturbing membrane mobility."
+    },
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "biorxiv_10.64898_2026.05.31.729057",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.31.729057/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "PipB2 fused to HT-SP5 resulted in prominent trajectories on SIF tubules already 6",
+      "fields": {
+        "key_claim": {
+          "target_text": "PipB2 fused to HT-SP5 resulted in prominent trajectories on SIF tubules already 6",
+          "page_number": 12,
+          "id": "prov-5-key_claim",
+          "box": {
+            "x": 0.2115,
+            "y": 0.277,
+            "width": 0.6727,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.2115,
+              "y": 0.277,
+              "width": 0.6727,
+              "height": 0.024
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "movement of PipB2 fused to HaloTag and HT-SP5 on SIF membranes was similar (DC of 0.109",
+          "page_number": 12,
+          "id": "prov-5-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.1158,
+            "y": 0.5065,
+            "width": 0.7685,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.1158,
+              "y": 0.5065,
+              "width": 0.7685,
+              "height": 0.024
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "we detected distinct MaP555-labelled SopE-HT-SP5 signals at",
+          "normalized": [
+            "PipB2",
+            "SopE"
+          ],
+          "page_number": 13,
+          "id": "prov-5-effector_names",
+          "box": {
+            "x": 0.3607,
+            "y": 0.3753,
+            "width": 0.5235,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.3607,
+              "y": 0.3753,
+              "width": 0.5235,
+              "height": 0.024
+            }
+          ]
+        },
+        "negative_controls": {
+          "target_text": "no signals were observed when using",
+          "page_number": 13,
+          "id": "prov-5-negative_controls",
+          "box": {
+            "x": 0.5659,
+            "y": 0.8997,
+            "width": 0.3183,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.5659,
+              "y": 0.8997,
+              "width": 0.3183,
+              "height": 0.024
+            }
+          ]
+        }
+      }
+    }
+  }
+]

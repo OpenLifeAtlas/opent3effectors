@@ -1,0 +1,12 @@
+{
+  "paper_id": "PMC6107295",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_fields": 0,
+  "interaction_mode": "pathogen_animal",
+  "bacterial_species": "Salmonella enterica serovar Typhimurium NCTC12023 (ATCC 14028)",
+  "effectors": ["SseI"],
+  "notes": "Curated 5 atomic primary_experimental claims from Results and Figures 1-6 (gold OA, pmc_s3, CC BY). Established SseI (SrfH) as a C178/H216/D231-dependent glutamine deamidase targeting switch II Gln-205 of Gαi2 (and Gαi3 in vitro), selective for Gαi over Gαq in HEK-293 cells via PMT-SseIC chimera, inhibiting cAMP while activating Gβγ/PI3Kγ/Akt-mTOR-S6, promoting PI3K-dependent survival of infected RAW264.7 macrophages, and inhibiting directed chemotaxis (not speed) of murine DCs toward CCL19 via persistent Gαi2 activation (phenocopied by Gαi2-Q205E). Minor source discrepancies noted: Fig. 3D blot tests LY29 up to 30 uM whereas Fig. 3E bar plot includes 100 uM; Fig. 6B Gnai3 blot omits a Gαi3 control panel; S3 Fig A caption swaps fluorescence color labels (GαQE green / Salmonella red) while S3B caption still refers to Alexa 568; Fig. 2B uses 0.01/0.1/1 uM PMT-SseIC while Fig. 2C uses 100 nM; Fig. 3B tests 1/2/4 h p.i. while Fig. 3C IF tests 5 h p.i."
+}

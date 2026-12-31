@@ -1,0 +1,885 @@
+[
+  {
+    "claim_id": "PMC8745740-C1",
+    "paper_id": "PMC8745740",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms23010508",
+    "pmid": "35008934",
+    "pmcid": "PMC8745740",
+    "title": "Pseudomonas syringae pv. actinidiae Effector HopAU1 Interacts with Calcium-Sensing Receptor to Activate Plant Immunity.",
+    "authors": [
+      "Jinlong Zhang",
+      "Mingxia Zhou",
+      "Wei Liu",
+      "Jiajun Nie",
+      "Lili Huang"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2022-01-03",
+    "pub_year": 2022,
+    "effector_names": [
+      "HopAU1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. actinidiae strain M228",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Actinidia chinensis"
+    ],
+    "assay_systems": [
+      "hrp-derepressing minimal medium (HDM) qRT-PCR",
+      "native host infection (Actinidia chinensis cv. HongYang leaf discs and canes)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Plasmid-borne, conserved HrpL-regulated T3SS effector with no detectable individual contribution to Psa M228 virulence on kiwifruit",
+    "experimental_methods": [
+      "BLASTN and MEGA 7.0 neighbor-joining phylogeny",
+      "qRT-PCR (2^-ddCT, gyrB reference)",
+      "SacB-based homologous replacement deletion and complementation",
+      "vacuum infiltration and wound inoculation virulence assays"
+    ],
+    "key_claim": "Although plasmid-borne HopAU1 (731 aa, >98% sequence similarity across 21 homologous sequences) is induced >50-fold at 9 h in hrp-derepressing medium, neither HopAU1 deletion in Psa M228 nor single HopAU1 complementation in M228delta28E significantly alters lesion areas on kiwifruit leaf discs or canes.",
+    "quantitative_or_control_evidence": "21 homologous HopAU1 sequences showed >98% similarity; expression peaked at 9 h (fold change > 50 vs 0 h); no significant lesion-area differences between M228 and deltaHopAU1 or between M228delta28E-C-HopAU1 and M228delta28E-C-GFP (at least 15 canes or leaf discs, 3 biological replicates, Student t-test p > 0.05).",
+    "section_locator": "Results Sections 2.1-2.2, Figures 1A-C and 2A-C, pages 2-4",
+    "data_accessions_or_code": [
+      "NCBI:CN228_RS32770"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC8745740",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC8745740/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "No significant differences in virulence were detected between M228 and \u0394HopAU1 post-inoculation on leaf discs of Actinidiae chinensis cv.",
+      "fields": {
+        "key_claim": {
+          "target_text": "highest expression was observed at 9 h (fold change > 50) (Figure 2A).",
+          "page_number": 3,
+          "box": {
+            "x": 0.2756,
+            "y": 0.7673,
+            "width": 0.6689,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.4915,
+              "y": 0.7673,
+              "width": 0.4531,
+              "height": 0.0167
+            },
+            {
+              "x": 0.2756,
+              "y": 0.7823,
+              "width": 0.0962,
+              "height": 0.0167
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "HopAU1",
+          "normalized": [
+            "HopAU1"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.2762,
+            "y": 0.618,
+            "width": 0.074,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.2762,
+              "y": 0.618,
+              "width": 0.074,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Psa strain M228",
+          "normalized": "Pseudomonas syringae pv. actinidiae strain M228",
+          "page_number": 2,
+          "box": {
+            "x": 0.8185,
+            "y": 0.786,
+            "width": 0.1244,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.8185,
+              "y": 0.786,
+              "width": 0.1244,
+              "height": 0.0166
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "exhibited more than 98% similarity consisting of the full-length protein",
+          "page_number": 3,
+          "box": {
+            "x": 0.3528,
+            "y": 0.6477,
+            "width": 0.5132,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.3528,
+              "y": 0.6477,
+              "width": 0.5132,
+              "height": 0.0167
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "located in the plasmid with a consensus HrpL-mediated hrp box sequence",
+          "page_number": 2,
+          "box": {
+            "x": 0.3536,
+            "y": 0.8157,
+            "width": 0.5695,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.3536,
+              "y": 0.8157,
+              "width": 0.5695,
+              "height": 0.0168
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8745740-C2",
+    "paper_id": "PMC8745740",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms23010508",
+    "pmid": "35008934",
+    "pmcid": "PMC8745740",
+    "title": "Pseudomonas syringae pv. actinidiae Effector HopAU1 Interacts with Calcium-Sensing Receptor to Activate Plant Immunity.",
+    "authors": [
+      "Jinlong Zhang",
+      "Mingxia Zhou",
+      "Wei Liu",
+      "Jiajun Nie",
+      "Lili Huang"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2022-01-03",
+    "pub_year": 2022,
+    "effector_names": [
+      "HopAU1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. actinidiae strain M228",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Actinidia chinensis"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression (agroinfiltration)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Induces hypersensitive-like cell death (HCD) and ion leakage in Nicotiana benthamiana",
+    "experimental_methods": [
+      "Agrobacterium tumefaciens GV3101 transient expression",
+      "Western blotting",
+      "electrolyte leakage assay",
+      "Student t-test"
+    ],
+    "key_claim": "Transient agroinfiltration of HopAU1-GFP in Nicotiana benthamiana leaves triggers HR-like cell death and significantly elevated electrolyte leakage at 3 days post-infiltration compared with the GFP negative control.",
+    "quantitative_or_control_evidence": "Cell death photographed and electrolyte leakage quantified 3 days post-infiltration with Bax positive control and GFP negative control across 3 independent biological experiments (Student t-test, p < 0.001); HopAU1-GFP expression confirmed by Western blot.",
+    "section_locator": "Results Section 2.3, Figure 3A-C, pages 4-5",
+    "data_accessions_or_code": [
+      "NCBI:CN228_RS32770"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC8745740",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC8745740/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "electrolyte leakage assays also demonstrated significant differences between HopAU1 and GFP (Figure 3A\u2013C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "HopAU1 can induce HR-like cell death (HCD) in N. benthamiana.",
+          "page_number": 4,
+          "box": {
+            "x": 0.2762,
+            "y": 0.7927,
+            "width": 0.6667,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.6869,
+              "y": 0.7927,
+              "width": 0.256,
+              "height": 0.0167
+            },
+            {
+              "x": 0.2762,
+              "y": 0.8075,
+              "width": 0.2379,
+              "height": 0.0168
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "HopAU1",
+          "normalized": [
+            "HopAU1"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.6869,
+            "y": 0.7928,
+            "width": 0.0756,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.6869,
+              "y": 0.7928,
+              "width": 0.0756,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Psa strain M228",
+          "normalized": "Pseudomonas syringae pv. actinidiae strain M228",
+          "page_number": 2,
+          "box": {
+            "x": 0.8185,
+            "y": 0.786,
+            "width": 0.1244,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.8185,
+              "y": 0.786,
+              "width": 0.1244,
+              "height": 0.0166
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "electrolyte leakage assays also demonstrated significant differences between HopAU1 and GFP (Figure 3A\u2013C).",
+          "page_number": 4,
+          "box": {
+            "x": 0.2759,
+            "y": 0.7778,
+            "width": 0.667,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.4359,
+              "y": 0.7778,
+              "width": 0.507,
+              "height": 0.0167
+            },
+            {
+              "x": 0.2759,
+              "y": 0.7927,
+              "width": 0.3313,
+              "height": 0.0167
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "HR-like cell death (HCD) in N. benthamiana",
+          "page_number": 4,
+          "box": {
+            "x": 0.2862,
+            "y": 0.8113,
+            "width": 0.3466,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.2862,
+              "y": 0.8113,
+              "width": 0.3466,
+              "height": 0.0174
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8745740-C3",
+    "paper_id": "PMC8745740",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms23010508",
+    "pmid": "35008934",
+    "pmcid": "PMC8745740",
+    "title": "Pseudomonas syringae pv. actinidiae Effector HopAU1 Interacts with Calcium-Sensing Receptor to Activate Plant Immunity.",
+    "authors": [
+      "Jinlong Zhang",
+      "Mingxia Zhou",
+      "Wei Liu",
+      "Jiajun Nie",
+      "Lili Huang"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2022-01-03",
+    "pub_year": 2022,
+    "effector_names": [
+      "HopAU1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. actinidiae strain M228",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Actinidia chinensis"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression (agroinfiltration)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Elicits ROS burst, callose deposition, HR marker induction (HSR203J, HIN1), and SA/JA/ET defense gene upregulation",
+    "experimental_methods": [
+      "DAB H2O2 staining",
+      "callose staining",
+      "qRT-PCR (NbActin reference)"
+    ],
+    "key_claim": "Transient expression of HopAU1 in N. benthamiana induces strong ROS accumulation and callose deposition at 2 dpi and significantly upregulates HR marker genes HSR203J (~37-fold) and HIN1 (~8-fold) along with SA-, JA-, and ET-dependent defense markers (NbPR1a, NbPR2, NbPR4, NbLOX, NbERF1).",
+    "quantitative_or_control_evidence": "HSR203J and HIN1 transcripts upregulated approximately 37-fold and 8-fold, respectively, at 2 dpi relative to GFP control (normalized to NbActin; Student t-test, p < 0.001).",
+    "section_locator": "Results Section 2.4, Figure 4A-B, pages 4-6",
+    "data_accessions_or_code": [
+      "NCBI:CN228_RS32770"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC8745740",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC8745740/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "ROS and callose were massive accumulated in N. benthamiana leaves after 2 days infiltration.",
+      "fields": {
+        "key_claim": {
+          "target_text": "HopAU1 acts as an elicitor that induces defense response in N. benthamiana.",
+          "page_number": 6,
+          "box": {
+            "x": 0.3094,
+            "y": 0.2327,
+            "width": 0.5649,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.3094,
+              "y": 0.2327,
+              "width": 0.5649,
+              "height": 0.0168
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "HopAU1",
+          "normalized": [
+            "HopAU1"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.4569,
+            "y": 0.8331,
+            "width": 0.0718,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.4569,
+              "y": 0.8331,
+              "width": 0.0718,
+              "height": 0.0173
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Psa strain M228",
+          "normalized": "Pseudomonas syringae pv. actinidiae strain M228",
+          "page_number": 2,
+          "box": {
+            "x": 0.8185,
+            "y": 0.786,
+            "width": 0.1244,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.8185,
+              "y": 0.786,
+              "width": 0.1244,
+              "height": 0.0166
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "HSR203J and HIN1 were significant up-regulated about 37-fold and 8-fold, respectively (Figure 4B).",
+          "page_number": 5,
+          "box": {
+            "x": 0.2762,
+            "y": 0.1434,
+            "width": 0.6667,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.4441,
+              "y": 0.1434,
+              "width": 0.4988,
+              "height": 0.0167
+            },
+            {
+              "x": 0.2762,
+              "y": 0.1583,
+              "width": 0.2327,
+              "height": 0.0167
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "ROS and callose were massive accumulated in N. benthamiana leaves after 2 days infiltration.",
+          "page_number": 5,
+          "box": {
+            "x": 0.2762,
+            "y": 0.1135,
+            "width": 0.6667,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.7149,
+              "y": 0.1135,
+              "width": 0.228,
+              "height": 0.0167
+            },
+            {
+              "x": 0.2762,
+              "y": 0.1284,
+              "width": 0.4859,
+              "height": 0.0168
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8745740-C4",
+    "paper_id": "PMC8745740",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms23010508",
+    "pmid": "35008934",
+    "pmcid": "PMC8745740",
+    "title": "Pseudomonas syringae pv. actinidiae Effector HopAU1 Interacts with Calcium-Sensing Receptor to Activate Plant Immunity.",
+    "authors": [
+      "Jinlong Zhang",
+      "Mingxia Zhou",
+      "Wei Liu",
+      "Jiajun Nie",
+      "Lili Huang"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2022-01-03",
+    "pub_year": 2022,
+    "effector_names": [
+      "HopAU1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. actinidiae strain M228",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Actinidia chinensis"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression (IP-MS, BiFC, Co-IP)"
+    ],
+    "host_targets_or_substrates": [
+      "NbCaS",
+      "AcCaS"
+    ],
+    "biochemical_activity_or_function": "Physically associates with host (kiwifruit AcCaS) and non-host (N. benthamiana NbCaS) calcium-sensing receptors",
+    "experimental_methods": [
+      "GFP-Trap IP-MS",
+      "bimolecular fluorescence complementation (BiFC)",
+      "co-immunoprecipitation (Co-IP)"
+    ],
+    "key_claim": "HopAU1 physically interacts with the calcium-sensing receptor NbCaS in N. benthamiana (detected by IP-MS, BiFC, and Co-IP) and with its kiwifruit homolog AcCaS (detected by Co-IP).",
+    "quantitative_or_control_evidence": "22 IP-MS candidate targets were screened by BiFC and Co-IP; HopAU1-cYFP/nYFP-CaS reconstituted YFP fluorescence at 2 dpi and HopAU1-GFP co-immunoprecipitated CaS-mCherry (absent with GFP control); Co-IP also confirmed interaction with AcCaS (Fig S4).",
+    "section_locator": "Results Section 2.5, Figure 5A-B, pages 5-6",
+    "data_accessions_or_code": [
+      "NCBI:CN228_RS32770",
+      "SolGenomics:Niben101Scf18639g00026.1",
+      "KiwifruitGenome:Achn344161"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC8745740",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC8745740/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "revealed that HopAU1 interacted with a calcium sensing receptor (CaS) in N. benthamiana (Figure 5A,B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "revealed that HopAU1 interacted with a calcium sensing receptor (CaS) in N. benthamiana (Figure 5A,B).",
+          "page_number": 6,
+          "box": {
+            "x": 0.2756,
+            "y": 0.3822,
+            "width": 0.6673,
+            "height": 0.0317
+          },
+          "rects": [
+            {
+              "x": 0.2762,
+              "y": 0.3822,
+              "width": 0.6667,
+              "height": 0.0168
+            },
+            {
+              "x": 0.2756,
+              "y": 0.3972,
+              "width": 0.1079,
+              "height": 0.0167
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "HopAU1",
+          "normalized": [
+            "HopAU1"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.3806,
+            "y": 0.393,
+            "width": 0.0766,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.3806,
+              "y": 0.393,
+              "width": 0.0766,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Psa strain M228",
+          "normalized": "Pseudomonas syringae pv. actinidiae strain M228",
+          "page_number": 2,
+          "box": {
+            "x": 0.8185,
+            "y": 0.786,
+            "width": 0.1244,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.8185,
+              "y": 0.786,
+              "width": 0.1244,
+              "height": 0.0166
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "A total of 22 candidate targets were selected to identify the interaction relationship with HopAU1",
+          "page_number": 6,
+          "box": {
+            "x": 0.2762,
+            "y": 0.3375,
+            "width": 0.6667,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.4802,
+              "y": 0.3375,
+              "width": 0.4627,
+              "height": 0.0167
+            },
+            {
+              "x": 0.2762,
+              "y": 0.3525,
+              "width": 0.2848,
+              "height": 0.0167
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "calcium sensing receptor (CaS) in N. benthamiana",
+          "normalized": [
+            "NbCaS",
+            "AcCaS"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.5871,
+            "y": 0.393,
+            "width": 0.3762,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.5871,
+              "y": 0.393,
+              "width": 0.3762,
+              "height": 0.0172
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "homologous protein AcCaS in kiwifruit could also positively interact with HopAU1 by CoIP",
+          "page_number": 6,
+          "box": {
+            "x": 0.2762,
+            "y": 0.3972,
+            "width": 0.6674,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.4967,
+              "y": 0.3972,
+              "width": 0.4469,
+              "height": 0.0167
+            },
+            {
+              "x": 0.2762,
+              "y": 0.4121,
+              "width": 0.2446,
+              "height": 0.0167
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8745740-C5",
+    "paper_id": "PMC8745740",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms23010508",
+    "pmid": "35008934",
+    "pmcid": "PMC8745740",
+    "title": "Pseudomonas syringae pv. actinidiae Effector HopAU1 Interacts with Calcium-Sensing Receptor to Activate Plant Immunity.",
+    "authors": [
+      "Jinlong Zhang",
+      "Mingxia Zhou",
+      "Wei Liu",
+      "Jiajun Nie",
+      "Lili Huang"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2022-01-03",
+    "pub_year": 2022,
+    "effector_names": [
+      "HopAU1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. actinidiae strain M228",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Actinidia chinensis"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana VIGS gene silencing",
+      "Nicotiana benthamiana transient expression (agroinfiltration)"
+    ],
+    "host_targets_or_substrates": [
+      "NbCaS"
+    ],
+    "biochemical_activity_or_function": "Requires host NbCaS for HopAU1-triggered HR-like cell death in N. benthamiana",
+    "experimental_methods": [
+      "TRV-mediated VIGS silencing",
+      "qRT-PCR (NbActin reference)",
+      "electrolyte leakage assay",
+      "Western blotting"
+    ],
+    "key_claim": "TRV-mediated VIGS silencing of CaS in N. benthamiana strongly attenuates HopAU1-induced cell death and electrolyte leakage despite intact HopAU1-GFP protein accumulation.",
+    "quantitative_or_control_evidence": "qRT-PCR showed CaS silencing efficiency reached almost 95% vs TRV2:GFP control (p < 0.001); 3 biological replicates; Western blot confirmed HopAU1-GFP and GFP expression in silenced leaves.",
+    "section_locator": "Results Section 2.6, Figure 6A-D, pages 6-7",
+    "data_accessions_or_code": [
+      "NCBI:CN228_RS32770",
+      "SolGenomics:Niben101Scf18639g00026.1"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC8745740",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC8745740/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "HopAU1 failed to trigger cell death in CaS-silenced N. benthamiana, yet it could trigger cell death in the control",
+      "fields": {
+        "key_claim": {
+          "target_text": "HopAU1 failed to trigger cell death in CaS-silenced N. benthamiana, yet it could trigger cell death in the control",
+          "page_number": 6,
+          "box": {
+            "x": 0.2762,
+            "y": 0.8531,
+            "width": 0.6638,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.6125,
+              "y": 0.8531,
+              "width": 0.3275,
+              "height": 0.0167
+            },
+            {
+              "x": 0.2762,
+              "y": 0.868,
+              "width": 0.5321,
+              "height": 0.0168
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "HopAU1",
+          "normalized": [
+            "HopAU1"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.6125,
+            "y": 0.8533,
+            "width": 0.0756,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.6125,
+              "y": 0.8533,
+              "width": 0.0756,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Psa strain M228",
+          "normalized": "Pseudomonas syringae pv. actinidiae strain M228",
+          "page_number": 2,
+          "box": {
+            "x": 0.8185,
+            "y": 0.786,
+            "width": 0.1244,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.8185,
+              "y": 0.786,
+              "width": 0.1244,
+              "height": 0.0166
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "qRT-PCR analysis revealed the efficiency of CaS-silenced to fall to almost 95% compared with the control",
+          "page_number": 6,
+          "box": {
+            "x": 0.2762,
+            "y": 0.8382,
+            "width": 0.6667,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.3733,
+              "y": 0.8382,
+              "width": 0.5696,
+              "height": 0.0167
+            },
+            {
+              "x": 0.2762,
+              "y": 0.8531,
+              "width": 0.2434,
+              "height": 0.0167
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "CaS-silenced N. benthamiana",
+          "normalized": [
+            "NbCaS"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.2762,
+            "y": 0.8532,
+            "width": 0.6638,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.9048,
+              "y": 0.8532,
+              "width": 0.0352,
+              "height": 0.0164
+            },
+            {
+              "x": 0.2762,
+              "y": 0.868,
+              "width": 0.1904,
+              "height": 0.0168
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "CaS to be responsible for HopAU1-induced cell death in N. benthamiana.",
+          "page_number": 6,
+          "box": {
+            "x": 0.2759,
+            "y": 0.898,
+            "width": 0.667,
+            "height": 0.0315
+          },
+          "rects": [
+            {
+              "x": 0.888,
+              "y": 0.898,
+              "width": 0.0549,
+              "height": 0.0166
+            },
+            {
+              "x": 0.2759,
+              "y": 0.9127,
+              "width": 0.487,
+              "height": 0.0168
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,878 @@
+[
+  {
+    "claim_id": "PMC11970910-C1",
+    "paper_id": "PMC11970910",
+    "claim_type": "primary_experimental",
+    "doi": "10.7554/elife.97196",
+    "pmid": "40183777",
+    "pmcid": "PMC11970910",
+    "title": "The rhizobial effector NopT targets Nod factor receptors to regulate symbiosis in Lotus japonicus",
+    "authors": [
+      "Hanbin Bao",
+      "Yanan Wang",
+      "Haoxing Li",
+      "Qiang Wang",
+      "Yutao Lei",
+      "Ying Ye",
+      "Syed F Wadood",
+      "Hui Zhu",
+      "Christian Staehelin",
+      "Gary Stacey",
+      "Shutong Xu",
+      "Yangrong Cao"
+    ],
+    "journal": "eLife",
+    "pub_date": "2025-04-04",
+    "pub_year": 2025,
+    "effector_names": [
+      "NopT"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Lotus japonicus"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient Agrobacterium-mediated expression"
+    ],
+    "host_targets_or_substrates": [
+      "NFR1 (Lotus japonicus)",
+      "NFR5 (Lotus japonicus)"
+    ],
+    "biochemical_activity_or_function": "Cysteine protease (YopT family) that specifically suppresses NFR1/NFR5-triggered cell death in a Cys-93-dependent manner",
+    "experimental_methods": [
+      "Agrobacterium-mediated transient leaf infiltration",
+      "effector screening (15 effectors)",
+      "site-directed mutagenesis (NopTC93S)",
+      "cell death suppression assay"
+    ],
+    "key_claim": "Among 15 T3SS effectors from Sinorhizobium fredii NGR234, only the YopT-family cysteine protease NopT specifically suppresses Lotus japonicus NFR1/NFR5-induced cell death in Nicotiana benthamiana, and this suppression requires its catalytic cysteine residue Cys-93.",
+    "quantitative_or_control_evidence": "15 effectors screened; only NopT suppressed NFR1/NFR5-triggered cell death (>= 3 independent biological replicates); catalytic mutant NopTC93S failed to suppress cell death; NopT failed to suppress cell death induced by Avr3a/R3a, NopM, BAX, INF1, or AtCERK1.",
+    "section_locator": "Results, NopT expression in N. benthamiana suppresses the NFR1/NFR5-induced cell death response, Figure 1A-D, pages 3-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC11970910",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11970910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "expression of the protease-dead NopTC93S form in N. benthamiana did not result in suppression of cell death induced by NFR1/NFR5",
+      "fields": {
+        "key_claim": {
+          "target_text": "could suppress NFR1 and NFR5-induced cell death",
+          "page_number": 4,
+          "box": {
+            "x": 0.2721,
+            "y": 0.1977,
+            "width": 0.6707,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.8374,
+              "y": 0.1977,
+              "width": 0.1054,
+              "height": 0.0184
+            },
+            {
+              "x": 0.2721,
+              "y": 0.2129,
+              "width": 0.2433,
+              "height": 0.0184
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Only NopT, a cysteine protease belonging to the YopT family",
+          "normalized": [
+            "NopT"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.2721,
+            "y": 0.1825,
+            "width": 0.6707,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.8504,
+              "y": 0.1825,
+              "width": 0.0924,
+              "height": 0.0184
+            },
+            {
+              "x": 0.2721,
+              "y": 0.1977,
+              "width": 0.319,
+              "height": 0.0184
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "were cloned from S. fredii NGR234",
+          "normalized": "Sinorhizobium fredii strain NGR234",
+          "page_number": 4,
+          "box": {
+            "x": 0.3637,
+            "y": 0.1369,
+            "width": 0.2492,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.3637,
+              "y": 0.1369,
+              "width": 0.2492,
+              "height": 0.0187
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "expression of NopT was unable to suppress cell death when each of these proteins was expressed",
+          "page_number": 5,
+          "box": {
+            "x": 0.2721,
+            "y": 0.1243,
+            "width": 0.6547,
+            "height": 0.0184
+          },
+          "rects": [
+            {
+              "x": 0.2721,
+              "y": 0.1243,
+              "width": 0.6547,
+              "height": 0.0184
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NFR1 and NFR5-induced cell death",
+          "normalized": [
+            "NFR1 (Lotus japonicus)",
+            "NFR5 (Lotus japonicus)"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.272,
+            "y": 0.8792,
+            "width": 0.6707,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.4903,
+              "y": 0.8792,
+              "width": 0.1125,
+              "height": 0.0184
+            },
+            {
+              "x": 0.9139,
+              "y": 0.8792,
+              "width": 0.0289,
+              "height": 0.0184
+            },
+            {
+              "x": 0.272,
+              "y": 0.8946,
+              "width": 0.0447,
+              "height": 0.0184
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11970910-C2",
+    "paper_id": "PMC11970910",
+    "claim_type": "primary_experimental",
+    "doi": "10.7554/elife.97196",
+    "pmid": "40183777",
+    "pmcid": "PMC11970910",
+    "title": "The rhizobial effector NopT targets Nod factor receptors to regulate symbiosis in Lotus japonicus",
+    "authors": [
+      "Hanbin Bao",
+      "Yanan Wang",
+      "Haoxing Li",
+      "Qiang Wang",
+      "Yutao Lei",
+      "Ying Ye",
+      "Syed F Wadood",
+      "Hui Zhu",
+      "Christian Staehelin",
+      "Gary Stacey",
+      "Shutong Xu",
+      "Yangrong Cao"
+    ],
+    "journal": "eLife",
+    "pub_date": "2025-04-04",
+    "pub_year": 2025,
+    "effector_names": [
+      "NopT"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Lotus japonicus"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression (BiFC, Split-LUC, co-IP)"
+    ],
+    "host_targets_or_substrates": [
+      "NFR1 (Lotus japonicus)",
+      "NFR5 (Lotus japonicus)"
+    ],
+    "biochemical_activity_or_function": "Physically associates with host Nod factor receptors NFR1 and NFR5 at the plasma membrane, promoted by N-terminal acylation sites G50/C51/C52",
+    "experimental_methods": [
+      "bimolecular fluorescence complementation (BiFC)",
+      "Split-luciferase (Split-LUC) complementation",
+      "co-immunoprecipitation (co-IP)",
+      "site-directed mutagenesis (G50A/C51A/C52A)"
+    ],
+    "key_claim": "Full-length NopT physically interacts with both Nod factor receptors NFR1 and NFR5 at the plasma membrane of N. benthamiana, and disruption of NopT acylation sites (G50A/C51A/C52A) significantly reduces both interactions.",
+    "quantitative_or_control_evidence": "BiFC detected NopT-NFR1, NopT-NFR5, and NopT-NopT signals at the plasma membrane (3 biological replicates); Split-LUC produced strong luminescence vs AtFLS2-NLuc negative control and was significantly reduced with NopTG50A/C51A/C52A; both NFR1-HA and NFR5-HA co-IPed with NopT-FLAG.",
+    "section_locator": "Results, NopT interacts with NFR1 and NFR5, Figure 2A-D, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC11970910",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11970910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Both NFR1 and NFR5 could be co-precipitated by an anti-FLAG antibody when the sample contained NopT-FLAG",
+      "fields": {
+        "key_claim": {
+          "target_text": "Both NFR1 and NFR5 could be co-precipitated by an anti-FLAG antibody when the",
+          "page_number": 5,
+          "box": {
+            "x": 0.3785,
+            "y": 0.4795,
+            "width": 0.5643,
+            "height": 0.0184
+          },
+          "rects": [
+            {
+              "x": 0.3785,
+              "y": 0.4795,
+              "width": 0.5643,
+              "height": 0.0184
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Interactions between NopT and NFR1 and NFR5",
+          "normalized": [
+            "NopT"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.2721,
+            "y": 0.2825,
+            "width": 0.6707,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.646,
+              "y": 0.2825,
+              "width": 0.2968,
+              "height": 0.0184
+            },
+            {
+              "x": 0.2721,
+              "y": 0.2977,
+              "width": 0.0433,
+              "height": 0.0184
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Autocleaved NopT of S. fredii NGR234",
+          "normalized": "Sinorhizobium fredii strain NGR234",
+          "page_number": 5,
+          "box": {
+            "x": 0.2721,
+            "y": 0.2068,
+            "width": 0.2613,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.2721,
+              "y": 0.2068,
+              "width": 0.2613,
+              "height": 0.0187
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the interactions between NopTG50A/C51A/C52A and NFR1/NFR5 were significantly reduced",
+          "page_number": 5,
+          "box": {
+            "x": 0.3408,
+            "y": 0.4037,
+            "width": 0.5847,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.3408,
+              "y": 0.4037,
+              "width": 0.5847,
+              "height": 0.0185
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "direct NopT–NFR1, NopT–NFR5, and NopT–NopT interactions were detected at the",
+          "normalized": [
+            "NFR1 (Lotus japonicus)",
+            "NFR5 (Lotus japonicus)"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.3618,
+            "y": 0.2674,
+            "width": 0.5811,
+            "height": 0.0184
+          },
+          "rects": [
+            {
+              "x": 0.3618,
+              "y": 0.2674,
+              "width": 0.5811,
+              "height": 0.0184
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11970910-C3",
+    "paper_id": "PMC11970910",
+    "claim_type": "primary_experimental",
+    "doi": "10.7554/elife.97196",
+    "pmid": "40183777",
+    "pmcid": "PMC11970910",
+    "title": "The rhizobial effector NopT targets Nod factor receptors to regulate symbiosis in Lotus japonicus",
+    "authors": [
+      "Hanbin Bao",
+      "Yanan Wang",
+      "Haoxing Li",
+      "Qiang Wang",
+      "Yutao Lei",
+      "Ying Ye",
+      "Syed F Wadood",
+      "Hui Zhu",
+      "Christian Staehelin",
+      "Gary Stacey",
+      "Shutong Xu",
+      "Yangrong Cao"
+    ],
+    "journal": "eLife",
+    "pub_date": "2025-04-04",
+    "pub_year": 2025,
+    "effector_names": [
+      "NopT"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Lotus japonicus"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression",
+      "Lotus japonicus transgenic hairy roots",
+      "Escherichia coli Duet-vector co-expression",
+      "in_vitro purified protein cleavage assay"
+    ],
+    "host_targets_or_substrates": [
+      "NFR5 juxtamembrane (JM) domain (Lotus japonicus)"
+    ],
+    "biochemical_activity_or_function": "Cysteine protease that specifically cleaves the juxtamembrane (JM) domain of Nod factor receptor NFR5 (but not NFR1), requiring both JM residues and the NFR5KC conformation",
+    "experimental_methods": [
+      "in vivo and in vitro proteolytic cleavage assays",
+      "domain swapping (NFPJM-NFR5KC, NFR5JM-NFPKC)",
+      "site-directed mutagenesis (NFR5CD-5m, NopTC93S)",
+      "LC-MS N-terminal peptide mapping",
+      "immunoblotting"
+    ],
+    "key_claim": "NopT proteolytically cleaves Lotus japonicus NFR5 (but not NFR1 or Medicago truncatula MtNFP) within its juxtamembrane (JM) domain in planta, in E. coli, and in vitro in a Cys-93-dependent manner that requires multiple JM residues and the NFR5KC region.",
+    "quantitative_or_control_evidence": "Cleavage ratios marked on Figure 3 immunoblots: 21.7% in N. benthamiana (Fig. 3A), 4.5% in L. japonicus hairy roots (Fig. 3B), and 25.7% / 18.1% in E. coli (Fig. 3C-D); ~5-kDa smaller product released from NFR5CD; zero cleavage by protease-dead NopTC93S, on NFR1CD, on NFR5CD-5m, on MtNFPCD, or on NFR5JM-NFPKC; NFPJM-NFR5KC remained cleavable; LC-MS mapped preferential cleavage at RRKK (aa 271-275).",
+    "section_locator": "Results, NopT proteolytically cleaves NFR5 at the JM domain & The cleavage of NFR5 by NopT is dependent on multiple residues of the JM domain, Figure 3A-G, pages 5-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC11970910",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11970910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Proteolytic cleavage of NFR5-GFP but not NFR1-GFP was observed in the presence of co-expressed NopT, whereas protease-dead NopTC93S showed no effect",
+      "fields": {
+        "key_claim": {
+          "target_text": "Proteolytic cleavage of NFR5-GFP but not NFR1-GFP was observed in the presence of",
+          "page_number": 5,
+          "box": {
+            "x": 0.3509,
+            "y": 0.6378,
+            "width": 0.5923,
+            "height": 0.0184
+          },
+          "rects": [
+            {
+              "x": 0.3509,
+              "y": 0.6378,
+              "width": 0.5923,
+              "height": 0.0184
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "co-expressed NopT, whereas protease-dead NopTC93S showed no effect",
+          "normalized": [
+            "NopT"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.2721,
+            "y": 0.6529,
+            "width": 0.4747,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.2721,
+              "y": 0.6529,
+              "width": 0.4747,
+              "height": 0.0185
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Autocleaved NopT of S. fredii NGR234",
+          "normalized": "Sinorhizobium fredii strain NGR234",
+          "page_number": 5,
+          "box": {
+            "x": 0.2721,
+            "y": 0.2068,
+            "width": 0.2613,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.2721,
+              "y": 0.2068,
+              "width": 0.2613,
+              "height": 0.0187
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "NopT could proteolyze NFPJM-NFR5KC but not NFR5JM-NFPKC in E. coli cells.",
+          "page_number": 8,
+          "box": {
+            "x": 0.2721,
+            "y": 0.6276,
+            "width": 0.6707,
+            "height": 0.034
+          },
+          "rects": [
+            {
+              "x": 0.8987,
+              "y": 0.6276,
+              "width": 0.0441,
+              "height": 0.0184
+            },
+            {
+              "x": 0.2721,
+              "y": 0.6428,
+              "width": 0.4581,
+              "height": 0.0188
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the cleavage site of NFR5 for NopT is located in its JM domain.",
+          "normalized": [
+            "NFR5 juxtamembrane (JM) domain (Lotus japonicus)"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.4157,
+            "y": 0.6643,
+            "width": 0.4248,
+            "height": 0.0184
+          },
+          "rects": [
+            {
+              "x": 0.4157,
+              "y": 0.6643,
+              "width": 0.4248,
+              "height": 0.0184
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11970910-C4",
+    "paper_id": "PMC11970910",
+    "claim_type": "primary_experimental",
+    "doi": "10.7554/elife.97196",
+    "pmid": "40183777",
+    "pmcid": "PMC11970910",
+    "title": "The rhizobial effector NopT targets Nod factor receptors to regulate symbiosis in Lotus japonicus",
+    "authors": [
+      "Hanbin Bao",
+      "Yanan Wang",
+      "Haoxing Li",
+      "Qiang Wang",
+      "Yutao Lei",
+      "Ying Ye",
+      "Syed F Wadood",
+      "Hui Zhu",
+      "Christian Staehelin",
+      "Gary Stacey",
+      "Shutong Xu",
+      "Yangrong Cao"
+    ],
+    "journal": "eLife",
+    "pub_date": "2025-04-04",
+    "pub_year": 2025,
+    "effector_names": [
+      "NopT"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Lotus japonicus"
+    ],
+    "assay_systems": [
+      "Lotus japonicus WT and nfr1-1 mutant hairy roots (inoculated with Mesorhizobium loti MAFF303099)",
+      "Escherichia coli Duet-vector phosphorylation co-expression",
+      "in_vitro CIAP dephosphorylation and LC-MS phosphomapping"
+    ],
+    "host_targets_or_substrates": [
+      "NFR1 kinase domain (Lotus japonicus)"
+    ],
+    "biochemical_activity_or_function": "Full-length NopT is phosphorylated by host NFR1 kinase at multiple residues (including Thr-97, Ser-119, Thr-257), inactivating its autoproteolytic and NFR5-cleaving protease activity",
+    "experimental_methods": [
+      "Zn2+-Phos-tag SDS-PAGE",
+      "CIAP dephosphorylation band-shift assay",
+      "LC-MS phosphopeptide identification",
+      "phosphomimetic/phospho-dead mutagenesis (A/D substitutions at T97, S119, T257)"
+    ],
+    "key_claim": "Host NFR1 kinase phosphorylates full-length NopT (in planta largely dependent on NFR1, and directly via NFR1CD in E. coli), and phosphomimetic substitutions at Thr-97, Ser-119, or Thr-257 abolish both NopT autocleavage and NFR5CD proteolysis.",
+    "quantitative_or_control_evidence": "Rhizobia-induced NopTC93S phosphorylation in L. japonicus roots was largely lost in nfr1-1 mutant (n = 3 biological replicates, p < 0.01, Student's t-test); NFR1CD but not kinase-inactive NFR1CD-K351E retarded full-length NopT migration (reversed by CIAP, unlike autocleaved NopT); T97D, S119D, and T257D abolished autocleavage and NFR5CD cleavage whereas T97A, S119A, and T257A retained both activities.",
+    "section_locator": "Results, NopT phosphorylated by NFR1 is proteolytically inactive, Figure 4A-D, pages 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC11970910",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11970910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "Aspartate substitutions at three phosphorylation sites of NopT (Thr-97, Ser-119, and Thr-257) resulted in the loss of the autoproteolytic activity, as well as the ability to cleave NFR5CD",
+      "fields": {
+        "key_claim": {
+          "target_text": "phosphorylation of full-length NopT by NFR1 inhibits its proteolytic activity",
+          "page_number": 9,
+          "box": {
+            "x": 0.1152,
+            "y": 0.4605,
+            "width": 0.7434,
+            "height": 0.4533
+          },
+          "rects": [
+            {
+              "x": 0.1152,
+              "y": 0.4605,
+              "width": 0.2052,
+              "height": 0.017
+            },
+            {
+              "x": 0.3848,
+              "y": 0.4605,
+              "width": 0.131,
+              "height": 0.017
+            },
+            {
+              "x": 0.7413,
+              "y": 0.8954,
+              "width": 0.1172,
+              "height": 0.0184
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "full-length NopT is a phosphorylation target of the NFR1 kinase.",
+          "normalized": [
+            "NopT"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.2721,
+            "y": 0.1247,
+            "width": 0.6707,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.6437,
+              "y": 0.1247,
+              "width": 0.2991,
+              "height": 0.0184
+            },
+            {
+              "x": 0.2721,
+              "y": 0.1399,
+              "width": 0.1357,
+              "height": 0.0184
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Autocleaved NopT of S. fredii NGR234",
+          "normalized": "Sinorhizobium fredii strain NGR234",
+          "page_number": 5,
+          "box": {
+            "x": 0.2721,
+            "y": 0.2068,
+            "width": 0.2613,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.2721,
+              "y": 0.2068,
+              "width": 0.2613,
+              "height": 0.0187
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "(Thr-97, Ser-119, and Thr-257) resulted in the loss of the autoproteolytic activity",
+          "page_number": 10,
+          "box": {
+            "x": 0.2721,
+            "y": 0.2313,
+            "width": 0.5343,
+            "height": 0.0184
+          },
+          "rects": [
+            {
+              "x": 0.2721,
+              "y": 0.2313,
+              "width": 0.5343,
+              "height": 0.0184
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NopT phosphorylation in planta is largely dependent on NFR1",
+          "normalized": [
+            "NFR1 kinase domain (Lotus japonicus)"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.4917,
+            "y": 0.7893,
+            "width": 0.4216,
+            "height": 0.0184
+          },
+          "rects": [
+            {
+              "x": 0.4917,
+              "y": 0.7893,
+              "width": 0.4216,
+              "height": 0.0184
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11970910-C5",
+    "paper_id": "PMC11970910",
+    "claim_type": "primary_experimental",
+    "doi": "10.7554/elife.97196",
+    "pmid": "40183777",
+    "pmcid": "PMC11970910",
+    "title": "The rhizobial effector NopT targets Nod factor receptors to regulate symbiosis in Lotus japonicus",
+    "authors": [
+      "Hanbin Bao",
+      "Yanan Wang",
+      "Haoxing Li",
+      "Qiang Wang",
+      "Yutao Lei",
+      "Ying Ye",
+      "Syed F Wadood",
+      "Hui Zhu",
+      "Christian Staehelin",
+      "Gary Stacey",
+      "Shutong Xu",
+      "Yangrong Cao"
+    ],
+    "journal": "eLife",
+    "pub_date": "2025-04-04",
+    "pub_year": 2025,
+    "effector_names": [
+      "NopT"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Lotus japonicus"
+    ],
+    "assay_systems": [
+      "native legume host inoculation (Lotus japonicus Gifu B-129 and pNIN:GUS)",
+      "Lotus japonicus nfr5-3 hairy root complementation",
+      "transgenic L. japonicus roots inoculated with Mesorhizobium loti MAFF303099"
+    ],
+    "host_targets_or_substrates": [
+      "NFR5 (Lotus japonicus)"
+    ],
+    "biochemical_activity_or_function": "Negatively regulates early rhizobial infection, NIN promoter activation, and nodule primordia formation via proteolysis of NFR5",
+    "experimental_methods": [
+      "rhizobial inoculation and infection foci/thread counting",
+      "pNIN:GUS histochemical staining",
+      "bacterial genetic deletion and complementation",
+      "hairy root transformation of nfr5-3 mutant"
+    ],
+    "key_claim": "NopT dampens rhizobial infection, NIN promoter activation, and nodule primordia formation in Lotus japonicus, and replacing the NFR5 KC domain with the uncleavable MtNFP KC domain eliminates the infection difference between wild-type NGR234 and NGR234-delta-nopT.",
+    "quantitative_or_control_evidence": "NGR234-delta-nopT increased infection foci/threads at 7 dpi (n = 10, p < 0.01), pNIN:GUS sites at 7 dpi (n = 10, p < 0.01), and nodule primordia at 14 dpi (n = 16, p < 0.01; reduced by pT7:NopT overexpression); transgenic pUB:NopT roots reduced M. loti MAFF303099 infection at 5 dpi (n = 8, p < 0.01); nfr5-3 roots expressing NFR5-NFPKC showed no difference between WT and delta-nopT at 8 dpi (n > 10), unlike WT NFR5 (p < 0.01).",
+    "section_locator": "Results, NopT dampens rhizobial infection, Figure 5A-H, pages 10-12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC11970910",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11970910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "These findings indicate that NopT negatively influences rhizobial infection and nodule initiation.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These findings indicate that NopT negatively influences rhizobial infection and",
+          "page_number": 10,
+          "box": {
+            "x": 0.4279,
+            "y": 0.5448,
+            "width": 0.5149,
+            "height": 0.0184
+          },
+          "rects": [
+            {
+              "x": 0.4279,
+              "y": 0.5448,
+              "width": 0.5149,
+              "height": 0.0184
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "a GFP- or GUS-labeled nopT mutant of NGR234 (NGR234ΔnopT) resulted in a massive infection",
+          "normalized": [
+            "NopT"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.3039,
+            "y": 0.4076,
+            "width": 0.6388,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.3039,
+              "y": 0.4076,
+              "width": 0.6388,
+              "height": 0.0187
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "As NopT of S. fredii NGR234 could directly target and cleave NFR5",
+          "normalized": "Sinorhizobium fredii strain NGR234",
+          "page_number": 10,
+          "box": {
+            "x": 0.2721,
+            "y": 0.3467,
+            "width": 0.4706,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.2721,
+              "y": 0.3467,
+              "width": 0.4706,
+              "height": 0.0187
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "inoculation of these plants showed no difference between",
+          "page_number": 12,
+          "box": {
+            "x": 0.5572,
+            "y": 0.1243,
+            "width": 0.3857,
+            "height": 0.0184
+          },
+          "rects": [
+            {
+              "x": 0.5572,
+              "y": 0.1243,
+              "width": 0.3857,
+              "height": 0.0184
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the cleavage of NFR5 by NopT reduced the degree of rhizobial infection.",
+          "normalized": [
+            "NFR5 (Lotus japonicus)"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.3838,
+            "y": 0.1546,
+            "width": 0.5145,
+            "height": 0.0184
+          },
+          "rects": [
+            {
+              "x": 0.3838,
+              "y": 0.1546,
+              "width": 0.5145,
+              "height": 0.0184
+            }
+          ]
+        }
+      }
+    }
+  }
+]

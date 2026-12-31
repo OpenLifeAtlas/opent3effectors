@@ -1,0 +1,1092 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.07.27.741084-C1",
+    "preprint_id": "biorxiv_10.64898_2026.07.27.741084",
+    "paper_id": "biorxiv_10.64898_2026.07.27.741084",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.07.27.741084",
+    "server": "biorxiv",
+    "v1_date": "2026-07-28",
+    "title": "Solanum americanum Bs2 and ZAR1 homologs recognize Xanthomonas euvesicatoria effectors essential for infection",
+    "authors": [
+      "Koh Y",
+      "Jo H",
+      "Kim J",
+      "Cho H",
+      "Kim I",
+      "Kim W",
+      "Kim CM",
+      "Sohn KH",
+      "Segonzac C"
+    ],
+    "effector_names": [
+      "T3SS effectors (Xe 85-10 repertoire)"
+    ],
+    "bacterial_species": "Xanthomonas euvesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum",
+      "Solanum lycopersicum",
+      "Solanum americanum"
+    ],
+    "assay_systems": [
+      "Solanum americanum SP2273 leaf infiltration bacterial growth and HR assays",
+      "Solanum lycopersicum cv. Lovely 256 dip-inoculation disease assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3SS-dependent effector delivery triggers rapid HR-like cell death and growth restriction in Solanum americanum SP2273 while enabling bacterial spot symptoms on cultivated tomato.",
+    "experimental_methods": [
+      "bacterial population CFU assay (OD600 0.0005, 0/3/6 dpi, n>=8)",
+      "high-titer HR cell death scoring (OD600 0.05, 3 dpi, n=35, Student's t-test)",
+      "tomato dip-inoculation pathogenicity assay (OD600 0.00001)"
+    ],
+    "key_claim": "Three Xanthomonas euvesicatoria strains (Xe 85-10, Xe 18722, and Xe 18723) cause bacterial spot symptoms on commercial tomato cv. Lovely 256 but show no proliferation in Solanum americanum SP2273 at 3 and 6 dpi relative to 0 dpi, and high-titer Xe 85-10 elicits rapid T3SS-dependent HR-like cell death in SP2273 compared with the T3SS-deficient ΔsctC mutant (****P<0.0001, n=35).",
+    "quantitative_or_control_evidence": "Bacterial growth at 0, 3, and 6 dpi (at least two biological repeats, n>=8, Fig. 1A); HR cell death score at 3 dpi (five biological repeats, n=35, Student's t-test ****P<0.0001 vs ΔsctC, Fig. 1B-C); tomato pathogenicity control (Supplementary Fig. S1).",
+    "section_locator": "Results ('Effector-triggered immunity contributes to S. americanum resistance against X. euvesicatoria'), Figure 1A-C, Supplementary Fig. S1, pages 5, 22",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "incremental_or_confirmatory",
+      "t3epedia_connection": "extends_existing_effector",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Establishes T3SS-dependent ETI restriction of X. euvesicatoria in S. americanum SP2273 with ΔsctC and tomato pathogenicity controls across three strains (n>=8 and n=35), extending ETI host-range paradigms represented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.07.27.741084",
+      "license": "cc-by-nc",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.07.27.741084/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "In contrast to Xe 85-10 ∆sctC, Xe 85-10 induced a rapid and robust hypersensitive response (HR)-like cell death by 2 dpi (Figure 1B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In contrast to Xe 85-10 ∆sctC, Xe 85-10 induced a rapid and robust hypersensitive response (HR)-like cell death by 2 dpi (Figure 1B).",
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.5716,
+            "width": 0.7715,
+            "height": 0.073
+          },
+          "rects": [
+            {
+              "x": 0.8649,
+              "y": 0.5716,
+              "width": 0.021,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.597,
+              "width": 0.7715,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6225,
+              "width": 0.2374,
+              "height": 0.0221
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "these results suggest that the T3Es of Xe 85-10 trigger ETI and contribute to S. americanum resistance against X. euvesicatoria infection.",
+          "normalized": [
+            "T3SS effectors (Xe 85-10 repertoire)"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6733,
+            "width": 0.7715,
+            "height": 0.0475
+          },
+          "rects": [
+            {
+              "x": 0.4478,
+              "y": 0.6733,
+              "width": 0.4381,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6987,
+              "width": 0.6084,
+              "height": 0.0221
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "three X. euvesicatoria strains, the reference Xe 85-10",
+          "normalized": "Xanthomonas euvesicatoria strain 85-10",
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2918,
+            "width": 0.7717,
+            "height": 0.0476
+          },
+          "rects": [
+            {
+              "x": 0.7141,
+              "y": 0.2918,
+              "width": 0.1721,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3173,
+              "width": 0.2384,
+              "height": 0.0221
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "bar graphs represent mean +/- SEM from five biological repeats (n=35).",
+          "page_number": 22,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7656,
+            "width": 0.7716,
+            "height": 0.0474
+          },
+          "rects": [
+            {
+              "x": 0.4464,
+              "y": 0.7656,
+              "width": 0.4396,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7909,
+              "width": 0.124,
+              "height": 0.0221
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "bacterial populations of the three strains remained at levels comparable to those at 0 dpi (Figure 1A)",
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3681,
+            "width": 0.7712,
+            "height": 0.0475
+          },
+          "rects": [
+            {
+              "x": 0.3941,
+              "y": 0.3681,
+              "width": 0.4915,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3935,
+              "width": 0.3345,
+              "height": 0.0221
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.07.27.741084-C2",
+    "preprint_id": "biorxiv_10.64898_2026.07.27.741084",
+    "paper_id": "biorxiv_10.64898_2026.07.27.741084",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.07.27.741084",
+    "server": "biorxiv",
+    "v1_date": "2026-07-28",
+    "title": "Solanum americanum Bs2 and ZAR1 homologs recognize Xanthomonas euvesicatoria effectors essential for infection",
+    "authors": [
+      "Koh Y",
+      "Jo H",
+      "Kim J",
+      "Cho H",
+      "Kim I",
+      "Kim W",
+      "Kim CM",
+      "Sohn KH",
+      "Segonzac C"
+    ],
+    "effector_names": [
+      "AvrBs2",
+      "XopAP",
+      "XopAU",
+      "XopE1",
+      "XopF2",
+      "XopJ3",
+      "XopM",
+      "XopN",
+      "XopX",
+      "XopZ1"
+    ],
+    "bacterial_species": "Xanthomonas euvesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum",
+      "Solanum lycopersicum",
+      "Solanum americanum"
+    ],
+    "assay_systems": [
+      "Solanum americanum SP2273 Agrobacterium transient expression screen",
+      "Xanthomonas euvesicatoria sequential multi-effector knockout leaf infiltration",
+      "qRT-PCR of ETI marker SaFMO1"
+    ],
+    "host_targets_or_substrates": [
+      "SaFMO1 (ETI marker readout)"
+    ],
+    "biochemical_activity_or_function": "Nine Xe 85-10 effectors collectively elicit ETI-associated HR cell death and SaFMO1 defense gene induction in Solanum americanum SP2273.",
+    "experimental_methods": [
+      "37-effector transient expression screen with anti-FLAG expression verification (27 non-HR effectors)",
+      "sequential pK18mobsacB allelic-exchange deletions (D2E, D6E, D9E)",
+      "cell death scoring (5 repeats, n=35, one-way ANOVA, Tukey P<0.05)",
+      "qRT-PCR (normalized to Sa18SrRNA)"
+    ],
+    "key_claim": "Transient expression of 37 of 38 known Xe 85-10 T3Es in Solanum americanum SP2273 identifies 10 HR-inducing effectors (AvrBs2, XopAP, XopAU, XopE1, XopF2, XopJ3, XopM, XopN, XopX, and XopZ1), and sequential deletion of nine effectors in Xe 85-10 (D2E, D6E, and D9E) progressively reduces cell death and SaFMO1 expression down to levels statistically overlapping the T3SS-null ΔsctC control (D9E Tukey group 'c d' vs ΔsctC 'd').",
+    "quantitative_or_control_evidence": "37/38 effectors screened with accumulation confirmed for the 27 non-HR effectors (Supplementary Figs. S2-S3); Fig. 2B cell death scores (5 biological repeats, n=35, one-way ANOVA Tukey P<0.05): WT (a) > D2E (b) > D6E (c) > D9E (c d) and ΔsctC (d); SaFMO1 qRT-PCR reduced in D6E and D9E vs WT (Supplementary Fig. S5).",
+    "section_locator": "Results ('AvrBs2 and XopJ3 are major contributors to ETI in S. americanum'), Figure 2A-B, Supplementary Figs. S2-S5, pages 5-6, 23",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Systematic 37-effector screen paired with sequential 2-, 6-, and 9-effector knockouts (n=35) parallels multi-effector knockout strategies in T3Epedia (Ralstonia undecuple PTI suppressor mutant) and extends them to Xanthomonas euvesicatoria ETI load in S. americanum."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.07.27.741084",
+      "license": "cc-by-nc",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.07.27.741084/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Compared to Xe 85-10 WT, D2E induced moderately reduced cell death, D6E showed a further reduction, and D9E failed to induce any detectable cell death, mirroring the phenotype of Xe 85-10 ∆sctC (Figure 2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Compared to Xe 85-10 WT, D2E induced moderately reduced cell death, D6E showed a further reduction, and D9E failed to induce any detectable cell death, mirroring the phenotype of Xe 85-10 ∆sctC (Figure 2).",
+          "page_number": 6,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3681,
+            "width": 0.7714,
+            "height": 0.073
+          },
+          "rects": [
+            {
+              "x": 0.3001,
+              "y": 0.3681,
+              "width": 0.5857,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3935,
+              "width": 0.7709,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.419,
+              "width": 0.3101,
+              "height": 0.0221
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Ten effectors, AvrBs2, XopAP, XopAU, XopE1, XopF2, XopJ3, XopM, XopN, XopX, and XopZ1, triggered typical HR-like cell death by 5 dpi",
+          "normalized": [
+            "AvrBs2",
+            "XopAP",
+            "XopAU",
+            "XopE1",
+            "XopF2",
+            "XopJ3",
+            "XopM",
+            "XopN",
+            "XopX",
+            "XopZ1"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.8006,
+            "width": 0.7715,
+            "height": 0.0728
+          },
+          "rects": [
+            {
+              "x": 0.853,
+              "y": 0.8006,
+              "width": 0.0329,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.826,
+              "width": 0.7714,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.8513,
+              "width": 0.2662,
+              "height": 0.0221
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "three X. euvesicatoria strains, the reference Xe 85-10",
+          "normalized": "Xanthomonas euvesicatoria strain 85-10",
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2918,
+            "width": 0.7717,
+            "height": 0.0476
+          },
+          "rects": [
+            {
+              "x": 0.7141,
+              "y": 0.2918,
+              "width": 0.1721,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3173,
+              "width": 0.2384,
+              "height": 0.0221
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "bar graphs represent mean +/- SEM from five biological repeats (n=35). Different letters indicate statistical difference between strains (one-way ANOVA, Tukey’s post hoc test; P<0.05).",
+          "page_number": 28,
+          "box": {
+            "x": 0.1283,
+            "y": 0.8053,
+            "width": 0.0659,
+            "height": 0.0221
+          },
+          "rects": [
+            {
+              "x": 0.1283,
+              "y": 0.8053,
+              "width": 0.0659,
+              "height": 0.0221
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SaFMO1 expression was significantly lower in leaf inoculated with D6E and D9E compared to leaf infiltrated with Xe 85-10 WT (Supplementary Figure S5).",
+          "page_number": 6,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4699,
+            "width": 0.7715,
+            "height": 0.0475
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.4699,
+              "width": 0.7715,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.4954,
+              "width": 0.44,
+              "height": 0.0221
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.07.27.741084-C3",
+    "preprint_id": "biorxiv_10.64898_2026.07.27.741084",
+    "paper_id": "biorxiv_10.64898_2026.07.27.741084",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.07.27.741084",
+    "server": "biorxiv",
+    "v1_date": "2026-07-28",
+    "title": "Solanum americanum Bs2 and ZAR1 homologs recognize Xanthomonas euvesicatoria effectors essential for infection",
+    "authors": [
+      "Koh Y",
+      "Jo H",
+      "Kim J",
+      "Cho H",
+      "Kim I",
+      "Kim W",
+      "Kim CM",
+      "Sohn KH",
+      "Segonzac C"
+    ],
+    "effector_names": [
+      "AvrBs2",
+      "XopJ3",
+      "XopAP",
+      "XopN",
+      "XopE1",
+      "XopAU",
+      "XopM",
+      "XopX",
+      "XopZ1"
+    ],
+    "bacterial_species": "Xanthomonas euvesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum",
+      "Solanum lycopersicum",
+      "Solanum americanum"
+    ],
+    "assay_systems": [
+      "Xe 85-10 D9E broad-host-range plasmid complementation in Solanum americanum SP2273",
+      "qRT-PCR of SaFMO1"
+    ],
+    "host_targets_or_substrates": [
+      "SaFMO1 (ETI marker readout)"
+    ],
+    "biochemical_activity_or_function": "Under native T3SS delivery from Xe 85-10 D9E, AvrBs2 and XopJ3 act as primary ETI elicitors restoring robust HR-like cell death and SaFMO1 expression, while XopAP and XopN elicit moderate cell death.",
+    "experimental_methods": [
+      "pBBR1:xopOpro:effector-3xFLAG complementation in D9E",
+      "cell death scoring at 3 dpi (5 repeats, n=30, one-way ANOVA, Tukey P<0.05)",
+      "anti-FLAG immunoblot expression check",
+      "qRT-PCR"
+    ],
+    "key_claim": "Individual complementation of the nine-effector knockout Xe 85-10 D9E with each effector on pBBR1 demonstrates that naturally delivered AvrBs2 (Tukey group 'a', exceeding WT EV 'b') and XopJ3 (group 'b') restore robust HR-like cell death and elevate SaFMO1 transcripts in SP2273, while XopAP (group 'c') and XopN (group 'c d') elicit moderate cell death.",
+    "quantitative_or_control_evidence": "Fig. 3B cell death scoring at 3 dpi (5 repeats, n=30, one-way ANOVA Tukey P<0.05): D9E(AvrBs2) group a, WT(EV) and D9E(XopJ3) group b, D9E(XopAP) group c, D9E(XopE1) and D9E(XopN) group c d, D9E(EV)/XopAU/XopM/XopX/XopZ1 group d; effector expression verified in D9E by anti-FLAG blot (Supplementary Fig. S7).",
+    "section_locator": "Results ('AvrBs2 and XopJ3 are major contributors to ETI in S. americanum'), Figure 3A-B, Supplementary Figs. S6-S7, pages 6, 24",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Native T3SS delivery from the nine-effector knockout D9E cleanly separates primary (AvrBs2, XopJ3) from moderate/partial (XopAP, XopN) ETI elicitors with expression verification and n=30 statistics, extending T3Epedia's Xanthomonas effector coverage (XopAU, XopN)."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.07.27.741084",
+      "license": "cc-by-nc",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.07.27.741084/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "When delivered by D9E, AvrBs2 and XopJ3 restored a robust HR-like cell death, while XopAP and XopN induced a moderate cell death response (Figure 3).",
+      "fields": {
+        "key_claim": {
+          "target_text": "When delivered by D9E, AvrBs2 and XopJ3 restored a robust HR-like cell death, while XopAP and XopN induced a moderate cell death response (Figure 3).",
+          "page_number": 6,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6225,
+            "width": 0.7716,
+            "height": 0.0475
+          },
+          "rects": [
+            {
+              "x": 0.2725,
+              "y": 0.6225,
+              "width": 0.6136,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.648,
+              "width": 0.5902,
+              "height": 0.0221
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "D9E(AvrBs2), D9E(XopAP), D9E(XopAU), D9E(XopE1), D9E(XopJ3), D9E(XopM), D9E(XopN), D9E(XopX), and D9E(XopZ1)",
+          "normalized": [
+            "AvrBs2",
+            "XopJ3",
+            "XopAP",
+            "XopN",
+            "XopE1",
+            "XopAU",
+            "XopM",
+            "XopX",
+            "XopZ1"
+          ],
+          "page_number": 24,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6496,
+            "width": 0.7767,
+            "height": 0.073
+          },
+          "rects": [
+            {
+              "x": 0.783,
+              "y": 0.6496,
+              "width": 0.1082,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6751,
+              "width": 0.7717,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7005,
+              "width": 0.1034,
+              "height": 0.0221
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "three X. euvesicatoria strains, the reference Xe 85-10",
+          "normalized": "Xanthomonas euvesicatoria strain 85-10",
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2918,
+            "width": 0.7717,
+            "height": 0.0476
+          },
+          "rects": [
+            {
+              "x": 0.7141,
+              "y": 0.2918,
+              "width": 0.1721,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3173,
+              "width": 0.2384,
+              "height": 0.0221
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "bar graphs represent mean +/- SEM from five biological repeats (n=30).",
+          "page_number": 24,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7515,
+            "width": 0.7716,
+            "height": 0.0474
+          },
+          "rects": [
+            {
+              "x": 0.5274,
+              "y": 0.7515,
+              "width": 0.3586,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7768,
+              "width": 0.2053,
+              "height": 0.0221
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "D9E delivery of AvrBs2 and to a lesser extent of XopJ3 could increase SaFMO1 expression (Supplementary Figure S6).",
+          "page_number": 6,
+          "box": {
+            "x": 0.1144,
+            "y": 0.648,
+            "width": 0.7718,
+            "height": 0.0728
+          },
+          "rects": [
+            {
+              "x": 0.8476,
+              "y": 0.648,
+              "width": 0.0386,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6733,
+              "width": 0.7714,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6987,
+              "width": 0.0923,
+              "height": 0.0221
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.07.27.741084-C4",
+    "preprint_id": "biorxiv_10.64898_2026.07.27.741084",
+    "paper_id": "biorxiv_10.64898_2026.07.27.741084",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.07.27.741084",
+    "server": "biorxiv",
+    "v1_date": "2026-07-28",
+    "title": "Solanum americanum Bs2 and ZAR1 homologs recognize Xanthomonas euvesicatoria effectors essential for infection",
+    "authors": [
+      "Koh Y",
+      "Jo H",
+      "Kim J",
+      "Cho H",
+      "Kim I",
+      "Kim W",
+      "Kim CM",
+      "Sohn KH",
+      "Segonzac C"
+    ],
+    "effector_names": [
+      "AvrBs2",
+      "XopJ3",
+      "AvrBsT"
+    ],
+    "bacterial_species": "Xanthomonas euvesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum",
+      "Solanum lycopersicum",
+      "Solanum americanum"
+    ],
+    "assay_systems": [
+      "CRISPR/Cas9 quintuple NLR knockout Solanum americanum SP2273-bz (T2 homozygous)",
+      "Agrobacterium and Rhizobium rhizogenes transient complementation",
+      "Xanthomonas leaf infiltration HR assays"
+    ],
+    "host_targets_or_substrates": [
+      "SaBs2a (SP2273_Chr11_NLR96)",
+      "SaBs2b (SP2273_Chr12_NLR01)",
+      "SaBs2c (SP2273_Chr12_NLR40)",
+      "SaBs2d (SP2273_Chr12_NLR41)",
+      "SaZAR1 (SP2273_Chr02_NLR08)"
+    ],
+    "biochemical_activity_or_function": "AvrBs2 is recognized redundantly by each of four Solanum americanum Bs2 homologs (SaBs2a-d) and XopJ3 is recognized by SaZAR1 to activate HR-like ETI.",
+    "experimental_methods": [
+      "multiplex CRISPR/Cas9 editing (16 sgRNAs, 73 T0 transformants, fixed T2 line #42)",
+      "Sanger sequencing genotyping",
+      "genetic complementation cell death assays (two-way ANOVA, Sidak ****P<0.0001)",
+      "specificity controls (Avramr1 and Xcv Bv5-4 carrying AvrBsT/XopJ2)"
+    ],
+    "key_claim": "In the CRISPR/Cas9 homozygous quintuple knockout Solanum americanum line SP2273-bz (SaZAR1, SaBs2a, SaBs2b, SaBs2c, SaBs2d), HR-like cell death to transiently expressed AvrBs2 and XopJ3 is abolished while Avramr1 recognition remains intact; co-expression of SaZAR1 restores XopJ3 cell death, each of the four SaBs2 homologs (55-67% identity to Bs2; SaBs2a/b/d expressed in leaf) restores AvrBs2 cell death, and SP2273-bz shows reduced HR to Xe 85-10 WT, ΔavrBs2, and ΔxopJ3 while retaining recognition of Xcv Bv5-4 (AvrBsT/XopJ2).",
+    "quantitative_or_control_evidence": "SaZAR1 shares 89% amino acid identity with NbZAR1, SaBs2a-d share 55-67% identity with C. chacoense Bs2 (Supplementary Fig. S8A); 4/73 T0 lines (#15, #32, #39, #42) impaired in AvrBs2 and HopZ1a+ZED1 HR (Supplementary Fig. S9); Fig. 4B/D/F (n>=9, n>=6, n>=12; two-way ANOVA Sidak ****P<0.0001); Fig. 5B (3 repeats, n=22; ****P<0.0001).",
+    "section_locator": "Results ('SaBs2 and SaZAR1 homologs recognize AvrBs2 and XopJ3, respectively'), Figures 4-5, Supplementary Figs. S8-S9, pages 6-8, 25-27",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Fixed T2 quintuple CRISPR/Cas9 NLR knockout line paired with complementation of all four SaBs2 paralogs and SaZAR1 plus Avramr1 and Xcv Bv5-4 specificity controls establishes redundant AvrBs2 surveillance and SaZAR1 recognition of XopJ3, expanding ZAR1 and Xanthomonas ETI biology in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.07.27.741084",
+      "license": "cc-by-nc",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.07.27.741084/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Co-expression of AvrBs2 with each of the four SaBs2 homologs successfully restored HR-like cell death (Figure 4E and F)",
+      "fields": {
+        "key_claim": {
+          "target_text": "Co-expression of AvrBs2 with each of the four SaBs2 homologs successfully restored HR-like cell death (Figure 4E and F)",
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7751,
+            "width": 0.7716,
+            "height": 0.0475
+          },
+          "rects": [
+            {
+              "x": 0.1405,
+              "y": 0.7751,
+              "width": 0.7455,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.8006,
+              "width": 0.1925,
+              "height": 0.0221
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Co-expression of XopJ3 and SaZAR1 restored the cell death response in SP2273-bz (Figure 4C and D).",
+          "normalized": [
+            "AvrBs2",
+            "XopJ3",
+            "AvrBsT"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7497,
+            "width": 0.7715,
+            "height": 0.0475
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.7497,
+              "width": 0.7715,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7751,
+              "width": 0.0294,
+              "height": 0.0221
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "three X. euvesicatoria strains, the reference Xe 85-10",
+          "normalized": "Xanthomonas euvesicatoria strain 85-10",
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2918,
+            "width": 0.7717,
+            "height": 0.0476
+          },
+          "rects": [
+            {
+              "x": 0.7141,
+              "y": 0.2918,
+              "width": 0.1721,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3173,
+              "width": 0.2384,
+              "height": 0.0221
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "four Bs2 homologs, denoted SaBs2a (SP2273_Chr11_NLR96), SaBs2b (SP2273_Chr12_NLR01), SaBs2c (SP2273_Chr12_NLR40), and SaBs2d (SP2273_Chr12_NLR41) and one NbZAR1 homolog, SaZAR1 (SP2273_Chr02_NLR08)",
+          "normalized": [
+            "SaBs2a (SP2273_Chr11_NLR96)",
+            "SaBs2b (SP2273_Chr12_NLR01)",
+            "SaBs2c (SP2273_Chr12_NLR40)",
+            "SaBs2d (SP2273_Chr12_NLR41)",
+            "SaZAR1 (SP2273_Chr02_NLR08)"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1138,
+            "width": 0.7716,
+            "height": 0.073
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.1138,
+              "width": 0.7716,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1393,
+              "width": 0.7716,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1647,
+              "width": 0.2633,
+              "height": 0.0221
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Xcv Bv5-4 induced cell death in SP2273 and in SP2273-bz, confirming that SP2273-bz remains capable of AvrBsT recognition (Figure 5).",
+          "page_number": 8,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3173,
+            "width": 0.7715,
+            "height": 0.0728
+          },
+          "rects": [
+            {
+              "x": 0.6243,
+              "y": 0.3173,
+              "width": 0.2616,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3426,
+              "width": 0.7714,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3681,
+              "width": 0.0266,
+              "height": 0.0221
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "While AvrBs2 and XopJ3 triggered robust HR-like cell death in SP2273, this response was completely abolished in 2273-bz (Figure 4A and B).",
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6225,
+            "width": 0.7715,
+            "height": 0.0475
+          },
+          "rects": [
+            {
+              "x": 0.4635,
+              "y": 0.6225,
+              "width": 0.4225,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.648,
+              "width": 0.6742,
+              "height": 0.0221
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.07.27.741084-C5",
+    "preprint_id": "biorxiv_10.64898_2026.07.27.741084",
+    "paper_id": "biorxiv_10.64898_2026.07.27.741084",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.07.27.741084",
+    "server": "biorxiv",
+    "v1_date": "2026-07-28",
+    "title": "Solanum americanum Bs2 and ZAR1 homologs recognize Xanthomonas euvesicatoria effectors essential for infection",
+    "authors": [
+      "Koh Y",
+      "Jo H",
+      "Kim J",
+      "Cho H",
+      "Kim I",
+      "Kim W",
+      "Kim CM",
+      "Sohn KH",
+      "Segonzac C"
+    ],
+    "effector_names": [
+      "AvrBs2",
+      "XopJ3"
+    ],
+    "bacterial_species": "Xanthomonas euvesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum",
+      "Solanum lycopersicum",
+      "Solanum americanum"
+    ],
+    "assay_systems": [
+      "Solanum americanum SP2273 and SP2273-bz in planta bacterial growth assay (6 dpi)"
+    ],
+    "host_targets_or_substrates": [
+      "SaBs2a-d",
+      "SaZAR1"
+    ],
+    "biochemical_activity_or_function": "Dual virulence and avirulence activity: AvrBs2 and XopJ3 both promote Xe 85-10 multiplication in SP2273-bz when immune recognition is removed, with XopJ3 complementation restoring D2E growth to WT levels.",
+    "experimental_methods": [
+      "low-inoculum (OD600 0.0005) CFU bacterial growth assay at 6 dpi (3 repeats, n=12)",
+      "two-way ANOVA with Sidak post hoc and one-way ANOVA with Tukey post hoc"
+    ],
+    "key_claim": "In SP2273-bz at 6 dpi, Xe 85-10 WT reaches significantly higher bacterial populations than in SP2273 (****P<0.0001, n=12), whereas ΔavrBs2 (**P<0.01), ΔxopJ3 (*P<0.05), and D2E (****P<0.0001) exhibit significantly reduced growth relative to WT in SP2273-bz; complementing D2E with XopJ3 restores growth to WT (EV) levels (Tukey group 'a'), whereas D2E (AvrBs2) stays comparable to D2E (EV) (group 'b').",
+    "quantitative_or_control_evidence": "Fig. 6A (3 biological repeats, n=12, 6 dpi, two-way ANOVA Sidak): WT in SP2273-bz vs SP2273 ****P<0.0001, vs ΔavrBs2 **P<0.01, vs ΔxopJ3 *P<0.05, vs D2E ****P<0.0001; Fig. 6B (n=12, one-way ANOVA Tukey P<0.05): WT(EV) group a, D2E(XopJ3) group a, D2E(EV) group b, D2E(AvrBs2) group b.",
+    "section_locator": "Results ('AvrBs2 and XopJ3 are both required for X. euvesicatoria infection in S. americanum'), Figure 6A-B, pages 8, 28",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Decoupling recognition from virulence via the quintuple NLR knockout SP2273-bz demonstrates that both AvrBs2 and XopJ3 promote multiplication when unperceived, adding replicated in planta bacterial-fitness evidence (n=12) for two effectors absent from the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.07.27.741084",
+      "license": "cc-by-nc",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.07.27.741084/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "While D2E (EV) and D2E (AvrBs2) strains showed significantly decreased growth relative to Xe 85-10 WT (EV) in SP2273-bz, D2E (XopJ3) populations were similar to Xe 85-10 WT (Figure 6B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "While D2E (EV) and D2E (AvrBs2) strains showed significantly decreased growth relative to Xe 85-10 WT (EV) in SP2273-bz, D2E (XopJ3) populations were similar to Xe 85-10 WT (Figure 6B).",
+          "page_number": 8,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6733,
+            "width": 0.7716,
+            "height": 0.073
+          },
+          "rects": [
+            {
+              "x": 0.6143,
+              "y": 0.6733,
+              "width": 0.2717,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6987,
+              "width": 0.7715,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7242,
+              "width": 0.4195,
+              "height": 0.0221
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "∆avrBs2, ∆xopJ3, and D2E strains exhibited restricted growth compared to Xe 85-10 WT in SP2273-bz",
+          "normalized": [
+            "AvrBs2",
+            "XopJ3"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.1144,
+            "y": 0.5461,
+            "width": 0.7713,
+            "height": 0.0475
+          },
+          "rects": [
+            {
+              "x": 0.6034,
+              "y": 0.5461,
+              "width": 0.2823,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5716,
+              "width": 0.5208,
+              "height": 0.0221
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "three X. euvesicatoria strains, the reference Xe 85-10",
+          "normalized": "Xanthomonas euvesicatoria strain 85-10",
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2918,
+            "width": 0.7717,
+            "height": 0.0476
+          },
+          "rects": [
+            {
+              "x": 0.7141,
+              "y": 0.2918,
+              "width": 0.1721,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3173,
+              "width": 0.2384,
+              "height": 0.0221
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "bars represent mean +/- SEM from three biological repeats (n=12).",
+          "page_number": 28,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7289,
+            "width": 0.7461,
+            "height": 0.0476
+          },
+          "rects": [
+            {
+              "x": 0.6953,
+              "y": 0.7289,
+              "width": 0.1652,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7544,
+              "width": 0.3463,
+              "height": 0.0221
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "dual role for AvrBs2 and XopJ3, as factors essential for X. euvesicatoria multiplication and, simultaneously, as major determinants of ETI in S. americanum.",
+          "page_number": 8,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7751,
+            "width": 0.7714,
+            "height": 0.073
+          },
+          "rects": [
+            {
+              "x": 0.6099,
+              "y": 0.7751,
+              "width": 0.2754,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.8006,
+              "width": 0.7714,
+              "height": 0.0221
+            },
+            {
+              "x": 0.1144,
+              "y": 0.826,
+              "width": 0.174,
+              "height": 0.0221
+            }
+          ]
+        }
+      }
+    }
+  }
+]

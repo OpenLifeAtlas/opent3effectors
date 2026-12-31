@@ -1,0 +1,390 @@
+[
+  {
+    "claim_id": "PMC10273071-C1",
+    "paper_id": "PMC10273071",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/hr/uhad087",
+    "pmid": "37334181",
+    "pmcid": "PMC10273071",
+    "title": "Ralstonia solanacearum type III effector RipAS associates with potato type one protein phosphatase StTOPP6 to promote bacterial wilt",
+    "authors": [
+      "Bingsen Wang",
+      "Wenfeng He",
+      "Mengshu Huang",
+      "Jiachen Feng",
+      "Yanping Li",
+      "Liu Yu",
+      "Yuqi Wang",
+      "Dan Zhou",
+      "Chengzhen Meng",
+      "Dong Cheng",
+      "Ning Tang",
+      "Botao Song",
+      "Huilan Chen"
+    ],
+    "journal": "Horticulture Research",
+    "pub_date": "2023-05-03",
+    "pub_year": 2023,
+    "effector_names": ["RipAS"],
+    "bacterial_species": "Ralstonia solanacearum strain UW551",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum tuberosum"],
+    "assay_systems": ["Saccharomyces cerevisiae AH109 yeast two-hybrid assay", "Nicotiana benthamiana transient expression co-immunoprecipitation"],
+    "host_targets_or_substrates": ["StTOPP6"],
+    "biochemical_activity_or_function": "Physically interacts with wild-type potato PP1 phosphatase StTOPP6, but not phosphatase-dead StTOPP6m (His121Ala)",
+    "experimental_methods": ["Y2H library screen (52 UW551 T3Es)", "pairwise vector-swap Y2H", "co-immunoprecipitation (HA-RipAS/FLAG-StTOPP6)", "site-directed mutagenesis"],
+    "key_claim": "Ralstonia solanacearum UW551 type III effector RipAS physically interacts with potato type one protein phosphatase StTOPP6 in yeast two-hybrid and in vivo co-immunoprecipitation assays, whereas the phosphatase-dead mutant StTOPP6m (His121Ala) fails to interact with RipAS.",
+    "quantitative_or_control_evidence": "All blue single clones from Y2H screening of 52 cloned UW551 T3Es matched RipAS; pairwise Y2H showed growth on SD/-Leu/-Trp/-His/-Ade with AbA and X-α-gal vs AD-EV/BD-EV negative controls; RipAS failed to interact with StTOPP6m (His121Ala) in Y2H and Co-IP (Fig. S1D-E).",
+    "section_locator": "Results, 'RipAS associates with StTOPP6 in potato', Figure 1A-B, pages 2-3",
+    "data_accessions_or_code": ["NCBI:XM_006350625.2"],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC10273071",
+      "file_path": "t3epedia/downloads/PMC10273071/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "RipAS interacted with StTOPP6 as indicated by growth on quadruple drop-out selection media and induction of α-galactosidase activity, whereas the negative control did not",
+      "fields": {
+        "key_claim": {
+          "target_text": "RipAS interacted with StTOPP6 as indicated by growth on quadruple drop-out selection media",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "RipAS",
+          "normalized": ["RipAS"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum strain UW551",
+          "normalized": "Ralstonia solanacearum strain UW551",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "StTOPP6",
+          "normalized": ["StTOPP6"],
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "RipAS interacted with StTOPP6 in vivo.",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "found that RipAS could not interact with StTOPP6m",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10273071-C2",
+    "paper_id": "PMC10273071",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/hr/uhad087",
+    "pmid": "37334181",
+    "pmcid": "PMC10273071",
+    "title": "Ralstonia solanacearum type III effector RipAS associates with potato type one protein phosphatase StTOPP6 to promote bacterial wilt",
+    "authors": [
+      "Bingsen Wang",
+      "Wenfeng He",
+      "Mengshu Huang",
+      "Jiachen Feng",
+      "Yanping Li",
+      "Liu Yu",
+      "Yuqi Wang",
+      "Dan Zhou",
+      "Chengzhen Meng",
+      "Dong Cheng",
+      "Ning Tang",
+      "Botao Song",
+      "Huilan Chen"
+    ],
+    "journal": "Horticulture Research",
+    "pub_date": "2023-05-03",
+    "pub_year": 2023,
+    "effector_names": ["RipAS"],
+    "bacterial_species": "Ralstonia solanacearum strain UW551",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum tuberosum"],
+    "assay_systems": ["potato cv. E3 soil-drench bacterial wilt assay", "in vitro potato root colonization assay", "stable transgenic potato overexpression (OE-RipAS-6, OE-RipAS-10)"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Contributes to bacterial wilt virulence, root colonization, and suppression of potato disease resistance",
+    "experimental_methods": ["gene deletion and chromosomal complementation", "adenylate cyclase translocation assay", "survival analysis", "AUDPC scoring", "colony-forming unit plating", "stable Agrobacterium transformation"],
+    "key_claim": "RipAS is a T3SS-translocated virulence effector required for full Ralstonia solanacearum UW551 bacterial wilt virulence and root colonization in potato, and stable overexpression of RipAS in transgenic potato lines (OE-RipAS-6, OE-RipAS-10) increases disease AUDPC and bacterial colonization.",
+    "quantitative_or_control_evidence": "48 plants per experiment (3 independent replicates), Gehan-Breslow-Wilcoxon test: UW551 vs UW551ΔripAS p < 0.01 (**), UW551 vs ripAS::ripAS p > 0.05 (ns); root colonization at 7 dpi reduced from ~7.8 to ~7.0 log10(CFU/g); OE-RipAS-6/10 showed higher AUDPC (~40/~38 vs ~27) and bacterial populations (~7.9/~8.0 vs ~7.1 log10(CFU/g)) by Dunnett's test (*P < 0.05).",
+    "section_locator": "Results, 'RipAS contributes to R. solanacearum infection', Figure 2A-G, pages 2 and 4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC10273071",
+      "file_path": "t3epedia/downloads/PMC10273071/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "Consistent with potato infection results, the decreased growth of ripAS mutant was detected in potato roots (Fig. 2C), indicating that RipAS contribute to the R. solanacearum infection.",
+      "fields": {
+        "key_claim": {
+          "target_text": "challenged with R. solanacearum UW551 and showed enhanced disease symptoms, as measured by the AUDPC and bacterial colonization",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "RipAS",
+          "normalized": ["RipAS"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum strain UW551",
+          "normalized": "Ralstonia solanacearum strain UW551",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "RipAS is required for full virulence in potato.",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "each experiment containing 48 plants",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10273071-C3",
+    "paper_id": "PMC10273071",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/hr/uhad087",
+    "pmid": "37334181",
+    "pmcid": "PMC10273071",
+    "title": "Ralstonia solanacearum type III effector RipAS associates with potato type one protein phosphatase StTOPP6 to promote bacterial wilt",
+    "authors": [
+      "Bingsen Wang",
+      "Wenfeng He",
+      "Mengshu Huang",
+      "Jiachen Feng",
+      "Yanping Li",
+      "Liu Yu",
+      "Yuqi Wang",
+      "Dan Zhou",
+      "Chengzhen Meng",
+      "Dong Cheng",
+      "Ning Tang",
+      "Botao Song",
+      "Huilan Chen"
+    ],
+    "journal": "Horticulture Research",
+    "pub_date": "2023-05-03",
+    "pub_year": 2023,
+    "effector_names": ["RipAS"],
+    "bacterial_species": "Ralstonia solanacearum strain UW551",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum tuberosum"],
+    "assay_systems": ["stable transgenic potato overexpression (OE-StTOPP6-6, OE-StTOPP6-10)", "root-irrigation bacterial wilt assay", "survival analysis"],
+    "host_targets_or_substrates": ["StTOPP6"],
+    "biochemical_activity_or_function": "Requires host susceptibility factor StTOPP6 to enhance bacterial wilt virulence",
+    "experimental_methods": ["stable transgenic overexpression", "qRT-PCR", "AUDPC scoring", "survival analysis (Gehan-Breslow-Wilcoxon)"],
+    "key_claim": "Overexpression of StTOPP6 in transgenic potato lines (OE-StTOPP6-6, OE-StTOPP6-10) increases bacterial wilt susceptibility (higher AUDPC and reduced survival) upon inoculation with wild-type UW551, but produces no significant difference compared to E3 control plants upon inoculation with the UW551ΔripAS mutant.",
+    "quantitative_or_control_evidence": "AUDPC 0–21 dpi (Dunnett's test, 3 independent replicates): OE-StTOPP6-6 (~40) and OE-StTOPP6-10 (~38) vs E3 (~29) under UW551 (*P < 0.05), vs ~33/~29/~30 (ns, P ≥ 0.05) under UW551ΔripAS; survival assay n = 48 plants per experiment (Gehan-Breslow-Wilcoxon, P < 0.05); StTOPP6 transcript 20.3-fold (line 6) and 10.1-fold (line 10) vs E3 (1.0).",
+    "section_locator": "Results, 'RipAS requires the presence of StTOPP6 to enhance virulence', Figure 3A-H, pages 3 and 5",
+    "data_accessions_or_code": ["NCBI:XM_006350625.2"],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC10273071",
+      "file_path": "t3epedia/downloads/PMC10273071/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Whereas inoculated with ripAS mutant strains, no significant difference in disease symptoms between OE-StTOPP6 lines and control E3 plants (Fig. 3E and F)",
+      "fields": {
+        "key_claim": {
+          "target_text": "OE-StTOPP6 lines inoculated with WT R. solanacearum UW551 showed significantly greater susceptibility",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "RipAS",
+          "normalized": ["RipAS"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum strain UW551",
+          "normalized": "Ralstonia solanacearum strain UW551",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "StTOPP6",
+          "normalized": ["StTOPP6"],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "RipAS requires StTOPP6 to enhance the virulence of R. solanacearum.",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "P < 0.05, ns P ≥ 0.05",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10273071-C4",
+    "paper_id": "PMC10273071",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/hr/uhad087",
+    "pmid": "37334181",
+    "pmcid": "PMC10273071",
+    "title": "Ralstonia solanacearum type III effector RipAS associates with potato type one protein phosphatase StTOPP6 to promote bacterial wilt",
+    "authors": [
+      "Bingsen Wang",
+      "Wenfeng He",
+      "Mengshu Huang",
+      "Jiachen Feng",
+      "Yanping Li",
+      "Liu Yu",
+      "Yuqi Wang",
+      "Dan Zhou",
+      "Chengzhen Meng",
+      "Dong Cheng",
+      "Ning Tang",
+      "Botao Song",
+      "Huilan Chen"
+    ],
+    "journal": "Horticulture Research",
+    "pub_date": "2023-05-03",
+    "pub_year": 2023,
+    "effector_names": ["RipAS"],
+    "bacterial_species": "Ralstonia solanacearum strain UW551",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum tuberosum"],
+    "assay_systems": ["Nicotiana benthamiana transient expression confocal microscopy", "transgenic potato OE-StTOPP6 root infection confocal microscopy"],
+    "host_targets_or_substrates": ["StTOPP6"],
+    "biochemical_activity_or_function": "Reduces nucleolar accumulation of host StTOPP6 in a nucleoplasm-dependent manner without altering StTOPP6 abundance or phosphatase activity",
+    "experimental_methods": ["confocal laser scanning microscopy", "fluorescence intensity line profiling", "tonoplast retargeting control (CBL6n)", "phosphatase activity assay"],
+    "key_claim": "RipAS reduces the nucleolar accumulation of GFP-StTOPP6 when co-expressed in Nicotiana benthamiana (requiring RipAS nucleoplasmic localization, as tonoplast-retargeted RFPCBL6N-RipAS has no effect) and in transgenic potato root cells during WT UW551 infection compared to UW551ΔripAS infection, without altering StTOPP6 transcript/protein levels or phosphatase activity.",
+    "quantitative_or_control_evidence": "RFP empty-vector and tonoplast-anchored RFPCBL6N-RipAS controls leave nucleolar GFP-StTOPP6 intensity peaks intact; UW551ΔripAS infection preserves the nucleolar peak while WT UW551 flattens it (Figure 4B-C); StTOPP6 expression, protein abundance, and phosphatase activity show no difference with RipAS vs GFP (Fig. S5B-D).",
+    "section_locator": "Results, 'RipAS reduces the nucleolar accumulation of StTOPP6', Figure 4A-C, pages 3 and 6",
+    "data_accessions_or_code": ["NCBI:XM_006350625.2"],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC10273071",
+      "file_path": "t3epedia/downloads/PMC10273071/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The nucleolar accumulation of StTOPP6 was significantly reduced in transgenic potato root cells infected with UW551, compared with infected and uninfected with ripAS mutant (Fig. 4C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The nucleolar accumulation of StTOPP6 was significantly reduced in transgenic potato root cells infected with UW551, compared with infected and uninfected with ripAS mutant (Fig. 4C).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "RipAS",
+          "normalized": ["RipAS"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum strain UW551",
+          "normalized": "Ralstonia solanacearum strain UW551",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "StTOPP6",
+          "normalized": ["StTOPP6"],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "RipAS cannot inhibit phosphatase activity.",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "RipAS did not perturb the expression of StTOPP6.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10273071-C5",
+    "paper_id": "PMC10273071",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/hr/uhad087",
+    "pmid": "37334181",
+    "pmcid": "PMC10273071",
+    "title": "Ralstonia solanacearum type III effector RipAS associates with potato type one protein phosphatase StTOPP6 to promote bacterial wilt",
+    "authors": [
+      "Bingsen Wang",
+      "Wenfeng He",
+      "Mengshu Huang",
+      "Jiachen Feng",
+      "Yanping Li",
+      "Liu Yu",
+      "Yuqi Wang",
+      "Dan Zhou",
+      "Chengzhen Meng",
+      "Dong Cheng",
+      "Ning Tang",
+      "Botao Song",
+      "Huilan Chen"
+    ],
+    "journal": "Horticulture Research",
+    "pub_date": "2023-05-03",
+    "pub_year": 2023,
+    "effector_names": ["RipAS"],
+    "bacterial_species": "Ralstonia solanacearum strains UW551, GMI1000, CFBP2957",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum tuberosum"],
+    "assay_systems": ["Saccharomyces cerevisiae AH109 yeast two-hybrid assay", "Nicotiana benthamiana transient expression confocal microscopy"],
+    "host_targets_or_substrates": ["StPP1-1", "StPP1-2", "StPP1-3", "StPP1-4", "StPP1-5", "TOPP1", "NbStPP1"],
+    "biochemical_activity_or_function": "Conserved interaction with and nucleolar depletion of plant PP1 family members across R. solanacearum phylotypes and host species",
+    "experimental_methods": ["Y2H assay", "confocal microscopy", "sequence homology search"],
+    "key_claim": "RipAS interacts with and reduces nucleolar accumulation of five additional potato PP1 family members (StPP1-1 through StPP1-5), RipAS orthologs from R. solanacearum GMI1000 and CFBP2957 similarly interact with and deplete nucleolar StTOPP6, and RipAS also targets Arabidopsis TOPP1 and Nicotiana benthamiana NbStPP1.",
+    "quantitative_or_control_evidence": "All tested pairs grew on selective Y2H media relative to AD-EV and BD-EV negative controls and displayed reduced nucleolar GFP intensity peaks upon co-expression with RFP-RipAS (Figures 5A-B and 6A-D).",
+    "section_locator": "Results, 'RipAS interactions with PP1s are universal between R. solanacearum and hosts', Figures 5-6, pages 4 and 7-8",
+    "data_accessions_or_code": [
+      "NCBI:XM_006354429.2",
+      "NCBI:XM_006358645.2",
+      "NCBI:XM_006350625.2",
+      "NCBI:XM_006350729.2",
+      "NCBI:XM_006346756.2",
+      "TAIR:AT2G29400",
+      "Niben101Scf03064g08007.1"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC10273071",
+      "file_path": "t3epedia/downloads/PMC10273071/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "RipAS can also interact with StPP1–1, StPP1–2, StPP1–3, StPP1–4, and StPP1–5 (Fig. 5A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "RipAS can also interact with StPP1–1, StPP1–2, StPP1–3, StPP1–4, and StPP1–5 (Fig. 5A).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "RipAS(GMI1000) and RipAS(CFBP2957)",
+          "normalized": ["RipAS"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum",
+          "normalized": "Ralstonia solanacearum strains UW551, GMI1000, CFBP2957",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "StPP1–1, StPP1–2, StPP1–3, StPP1–4, and StPP1–5",
+          "normalized": ["StPP1-1", "StPP1-2", "StPP1-3", "StPP1-4", "StPP1-5", "TOPP1", "NbStPP1"],
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "other PP1 proteins displayed reduced",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "TOPP1 (AT2G29400) in Arabidopsis and NbStPP1 (Niben101Scf03064g08007.1) in N. benthamiana",
+          "page_number": 4
+        }
+      }
+    }
+  }
+]

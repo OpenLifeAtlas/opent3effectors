@@ -1,0 +1,424 @@
+[
+  {
+    "claim_id": "PMC12724140-C1",
+    "paper_id": "PMC12724140",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/msphere.00520-25",
+    "pmid": "41251465",
+    "pmcid": "PMC12724140",
+    "title": "The Edwardsiella T3SS effector EseQ promotes invasion by altering the cell's cytoskeleton and disrupting the epithelial barrier.",
+    "authors": [
+      "Xiu Long Jiang",
+      "Tian Tian He",
+      "Pu Yu Tang",
+      "Qin Wang",
+      "Pin Nie",
+      "Hai Xia Xie"
+    ],
+    "journal": "mSphere",
+    "pub_date": "2025-11-18",
+    "pub_year": 2025,
+    "effector_names": [
+      "EseQ"
+    ],
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "marine and freshwater fish",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "ZF4 zebrafish embryonic fibroblast infection",
+      "HeLa cell transfection",
+      "anti-FLAG co-immunoprecipitation"
+    ],
+    "host_targets_or_substrates": [
+      "alpha-tubulin",
+      "GEF-H1 (ARHGEF2)"
+    ],
+    "biochemical_activity_or_function": "Binds host alpha-tubulin and GEF-H1 and destabilizes the microtubule network (non-WxxxE effector clustering near VirA/EspG/EseG)",
+    "experimental_methods": [
+      "SWISS-MODEL and phylogenetic analysis",
+      "immunofluorescence confocal microscopy",
+      "anti-FLAG M2 affinity gel immunoprecipitation",
+      "immunoblotting"
+    ],
+    "key_claim": "Edwardsiella piscicida T3SS effector EseQ binds both alpha-tubulin and GEF-H1 in HeLa cells and destabilizes host microtubule networks in infected zebrafish ZF4 cells and transfected HeLa cells.",
+    "quantitative_or_control_evidence": "Microtubule destabilization occurred in 81.56% +/- 0.68% of EseQ-HA-expressing HeLa cells vs 3.65% +/- 0.47% of YFP-HA controls (P < 0.001, Student's t-test, >= 3 independent repeats); ZF4 microtubule destabilization occurred with WT and delta-eseQ[eseQ] but not delta-eseQ; anti-FLAG IP precipitated both GEF-H1 and alpha-tubulin with EseQ-3xFLAG but not YFP-3xFLAG.",
+    "section_locator": "Results, Sequence analysis of EseQ & EseQ binds to both tubulin and GEF-H1, destabilizing the microtubule network, Figures 1-2, pages 3-6",
+    "data_accessions_or_code": [
+      "GenBank:WP_081165511",
+      "GenBank:EAQ8020264"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC12724140",
+      "file_path": "t3epedia/downloads/PMC12724140/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "These data indicate that EseQ binds to microtubules and GEF-H1 and also destabilizes microtubule networks.",
+      "fields": {
+        "key_claim": {
+          "target_text": "EseQ binds to microtubules and GEF-H1 and also destabilizes",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "EseQ-3×FLAG specifically binds with GEF-H1.",
+          "normalized": [
+            "EseQ"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Microtubule destabilization was observed in 81.56% ± 0.68%",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "its interaction with α-tubulin was also detected.",
+          "normalized": [
+            "alpha-tubulin",
+            "GEF-H1 (ARHGEF2)"
+          ],
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12724140-C2",
+    "paper_id": "PMC12724140",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/msphere.00520-25",
+    "pmid": "41251465",
+    "pmcid": "PMC12724140",
+    "title": "The Edwardsiella T3SS effector EseQ promotes invasion by altering the cell's cytoskeleton and disrupting the epithelial barrier.",
+    "authors": [
+      "Xiu Long Jiang",
+      "Tian Tian He",
+      "Pu Yu Tang",
+      "Qin Wang",
+      "Pin Nie",
+      "Hai Xia Xie"
+    ],
+    "journal": "mSphere",
+    "pub_date": "2025-11-18",
+    "pub_year": 2025,
+    "effector_names": [
+      "EseQ",
+      "Orf2873"
+    ],
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "marine and freshwater fish",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "ZF4 zebrafish embryonic fibroblast infection",
+      "HeLa cell transient transfection"
+    ],
+    "host_targets_or_substrates": [
+      "F-actin stress fibers"
+    ],
+    "biochemical_activity_or_function": "Induces radial and parallel actin stress fiber formation in host cells despite lacking a canonical WxxxE motif",
+    "experimental_methods": [
+      "TRITC-phalloidin F-actin staining",
+      "immunofluorescence confocal microscopy",
+      "genetic deletion and complementation"
+    ],
+    "key_claim": "Despite lacking a WxxxE motif, translocated and ectopically expressed EseQ stimulates robust F-actin stress fiber formation (radial or parallel depending on localization pattern), a phenotype shared by its Edwardsiella ictaluri homolog Orf2873.",
+    "quantitative_or_control_evidence": "Concentrated and distributed EseQ-HA induced stress fibers in 40.84% +/- 2.91% and 59.16% +/- 2.91% of cells respectively (n = 100 cells, 3 independent repeats; concentrated: 80.35% +/- 9.46% radial vs 0.56% +/- 0.80% parallel; distributed: 17.17% +/- 2.56% radial vs 66.64% +/- 4.32% parallel); EsaB control failed to affect F-actin; E. ictaluri Orf2873 induced stress fibers in 84.90% +/- 2.44% of transfected HeLa cells.",
+    "section_locator": "Results, EseQ triggers the formation of stress fibers, Figure 3A-D, pages 4-8",
+    "data_accessions_or_code": [
+      "GenBank:WP_081165511"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC12724140",
+      "file_path": "t3epedia/downloads/PMC12724140/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "These results suggest that EseQ can stimulate stress fiber formation despite lacking the WxxxE motif.",
+      "fields": {
+        "key_claim": {
+          "target_text": "EseQ can stimulate stress fiber formation despite lacking the WxxxE motif.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "the EseQ homolog in E. ictaluri (Orf2873)",
+          "normalized": [
+            "EseQ",
+            "Orf2873"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "induced stress fiber formation in 84.90% ± 2.44% of transfected HeLa cells",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "robustly stimulates stress fiber formation.",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12724140-C3",
+    "paper_id": "PMC12724140",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/msphere.00520-25",
+    "pmid": "41251465",
+    "pmcid": "PMC12724140",
+    "title": "The Edwardsiella T3SS effector EseQ promotes invasion by altering the cell's cytoskeleton and disrupting the epithelial barrier.",
+    "authors": [
+      "Xiu Long Jiang",
+      "Tian Tian He",
+      "Pu Yu Tang",
+      "Qin Wang",
+      "Pin Nie",
+      "Hai Xia Xie"
+    ],
+    "journal": "mSphere",
+    "pub_date": "2025-11-18",
+    "pub_year": 2025,
+    "effector_names": [
+      "EseQ"
+    ],
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "marine and freshwater fish",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell transfection",
+      "ZF4 zebrafish cell infection",
+      "EPC (Epithelioma papulosum cyprini) fish cell monolayer invasion assay",
+      "Rhotekin-RBD bead GTP-RhoA pull-down"
+    ],
+    "host_targets_or_substrates": [
+      "RhoA-ROCK-MLCII signaling pathway"
+    ],
+    "biochemical_activity_or_function": "Activates GTP-RhoA, ROCK, and MLCII phosphorylation (Thr18/Ser19) to drive actin stress fiber assembly and promote bacterial invasion of epithelial cells",
+    "experimental_methods": [
+      "Rhotekin-RBD pull-down assay",
+      "pharmacological inhibition (10 uM Y27632)",
+      "immunoblotting (pMLCII Thr18/Ser19)",
+      "gentamicin protection invasion assay"
+    ],
+    "key_claim": "EseQ activates the host RhoA-ROCK-pMLCII pathway to trigger stress fiber formation, and promotes ROCK-dependent E. piscicida invasion of EPC fish cell monolayers.",
+    "quantitative_or_control_evidence": "EseQ-HA increased GTP-RhoA (vs EsaB-HA negative control; 20 uM nocodazole positive control) and pMLCII levels in HeLa cells and infected ZF4 cells (WT and delta-eseQ[eseQ] vs delta-eseQ); stress fibers were induced in 91.74% +/- 3.38% of EseQ-HA vs 3.78% +/- 2.87% of EsaB-HA HeLa cells, reduced to 7.44% by 10 uM Y27632 (84.29% +/- 4.81% decrease, P < 0.001); in EPC cells (Fig. 4F), delta-eseQ reduced invasion vs WT, and Y27632 eliminated the difference (ns).",
+    "section_locator": "Results, EseQ activates the RhoA-ROCK-MLCII pathway, Figure 4A-F (text refers to Fig. 4F as 4G), pages 6-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC12724140",
+      "file_path": "t3epedia/downloads/PMC12724140/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "Therefore, EseQ facilitates the invasion of E. piscicida into EPC cells by manipulating the actin cytoskeleton through the RhoA-ROCK pathway.",
+      "fields": {
+        "key_claim": {
+          "target_text": "EseQ facilitates the invasion of E. piscicida into EPC cells by manipulating",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "EseQ stimulates stress fiber formation via activation of the RhoA-ROCK pathway.",
+          "normalized": [
+            "EseQ"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "stimulated the formation of stress fibers in 91.74% ± 3.38% and 3.78% ± 2.87% of cells,",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the formation of actin stress fibers by regulating the RhoA-ROCK-pMLCII signaling",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12724140-C4",
+    "paper_id": "PMC12724140",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/msphere.00520-25",
+    "pmid": "41251465",
+    "pmcid": "PMC12724140",
+    "title": "The Edwardsiella T3SS effector EseQ promotes invasion by altering the cell's cytoskeleton and disrupting the epithelial barrier.",
+    "authors": [
+      "Xiu Long Jiang",
+      "Tian Tian He",
+      "Pu Yu Tang",
+      "Qin Wang",
+      "Pin Nie",
+      "Hai Xia Xie"
+    ],
+    "journal": "mSphere",
+    "pub_date": "2025-11-18",
+    "pub_year": 2025,
+    "effector_names": [
+      "EseQ"
+    ],
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "marine and freshwater fish",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "polarized Caco-2 human intestinal epithelial monolayer infection and transfection",
+      "Transwell FITC-dextran (4.0 kDa) permeability and bacterial translocation assay"
+    ],
+    "host_targets_or_substrates": [
+      "ZO-1 (zonula occludens-1) tight junctions"
+    ],
+    "biochemical_activity_or_function": "Deforms ZO-1-mediated tight junction architecture without degrading junctional proteins, increasing epithelial permeability and bacterial penetration",
+    "experimental_methods": [
+      "ZO-1 immunofluorescence microscopy",
+      "immunoblotting (ZO-1, E-cadherin, occludin)",
+      "Transwell 4.0 kDa FITC-dextran leakage assay",
+      "serial dilution spot plating"
+    ],
+    "key_claim": "EseQ deforms ZO-1-mediated tight junctions in polarized Caco-2 monolayers without reducing steady-state ZO-1, E-cadherin, or occludin protein levels, thereby increasing epithelial barrier permeability and bacterial translocation across the monolayer.",
+    "quantitative_or_control_evidence": "Basolateral 4.0 kDa FITC-dextran leakage (1 h after 0.1 mg/mL apical application): WT 69.61 +/- 4.79 ng/mL, delta-eseQ 39.28 +/- 1.56 ng/mL, complemented delta-eseQ[eseQ] 83.61 +/- 4.87 ng/mL, uninfected 2.13 +/- 1.69 ng/mL (one-way ANOVA, P < 0.001); increased Transwell lower-chamber bacterial translocation for WT and delta-eseQ[eseQ] vs delta-eseQ.",
+    "section_locator": "Results, EseQ disrupts the epithelial barrier, Figure 5A-F, pages 8-12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC12724140",
+      "file_path": "t3epedia/downloads/PMC12724140/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "These data suggest that EseQ disrupts ZO-1-mediated tight junctions, thereby causing epithelial barrier dysfunction.",
+      "fields": {
+        "key_claim": {
+          "target_text": "EseQ disrupts ZO-1-mediated tight",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "Adding a functional copy of EseQ to the ΔeseQ strain restored basolateral dextran",
+          "normalized": [
+            "EseQ"
+          ],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "amount of basolateral dextran increased dramatically (69.61 ± 4.79 ng/mL), compared to",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "immunoblotting revealed similar steady-state levels of ZO-1, E-cadherin, and occludin in",
+          "normalized": [
+            "ZO-1 (zonula occludens-1) tight junctions"
+          ],
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12724140-C5",
+    "paper_id": "PMC12724140",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/msphere.00520-25",
+    "pmid": "41251465",
+    "pmcid": "PMC12724140",
+    "title": "The Edwardsiella T3SS effector EseQ promotes invasion by altering the cell's cytoskeleton and disrupting the epithelial barrier.",
+    "authors": [
+      "Xiu Long Jiang",
+      "Tian Tian He",
+      "Pu Yu Tang",
+      "Qin Wang",
+      "Pin Nie",
+      "Hai Xia Xie"
+    ],
+    "journal": "mSphere",
+    "pub_date": "2025-11-18",
+    "pub_year": 2025,
+    "effector_names": [
+      "EseQ"
+    ],
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Danio rerio",
+      "marine and freshwater fish"
+    ],
+    "assay_systems": [
+      "in vivo wild-type AB zebrafish larvae bath immersion infection (4 dpf, 40 larvae per infection)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Reduces initial bacterial adhesion while promoting in vivo invasion of E. piscicida into zebrafish larvae",
+    "experimental_methods": [
+      "zebrafish bath immersion infection (2 x 10^6 CFU/mL)",
+      "tissue homogenization and CFU plating"
+    ],
+    "key_claim": "In an in vivo zebrafish larva bath immersion model, EseQ reduces initial bacterial adhesion yet significantly promotes E. piscicida invasion into host larvae.",
+    "quantitative_or_control_evidence": "At 0 hpi adhesion: WT 124 +/- 8 CFU/larva vs delta-eseQ 182 +/- 9 CFU/larva (P < 0.01); at 1 hpi invasion: WT 45 +/- 2 CFU/larva vs delta-eseQ 24 +/- 2 CFU/larva (P < 0.01); invasion rate (internalized/adhered): WT ~36.4% (verbatim printed typo: '36.4%2 ± 1.33%') vs delta-eseQ 13.33% +/- 1.64% (P < 0.001, Student's t-test, >= 3 independent repeats in triplicate).",
+    "section_locator": "Results, The EseQ protein enables Edwardsiella to invade fish larvae, Figure 5G (text refers to Fig. 5G as 5F), pages 10-12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC12724140",
+      "file_path": "t3epedia/downloads/PMC12724140/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "These results demonstrate that EseQ inhibits adhesion while promoting the invasion of E. piscicida in zebrafish.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These results demonstrate that EseQ inhibits adhesion while promoting the invasion of E.",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "EseQ inhibits adhesion while promoting the invasion",
+          "normalized": [
+            "EseQ"
+          ],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "strains were 36.4%2 ± 1.33% and 13.33% ± 1.64%, respectively",
+          "page_number": 10
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "adhesion rates were 124 ± 8 CFU/larva for the WT strain and 182 ± 9 CFU/larva for the",
+          "page_number": 10
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,1000 @@
+[
+  {
+    "claim_id": "PMC11796264-C1",
+    "paper_id": "PMC11796264",
+    "claim_type": "primary_experimental",
+    "doi": "10.1186/s13567-025-01461-8",
+    "pmid": "39905497",
+    "pmcid": "PMC11796264",
+    "title": "Lawsonia intracellularis T3SS effector LI0758, an Rce1 ortholog, activates MAPK and NF-\u03baB signaling in mammalian cells.",
+    "authors": [
+      "Zhong Y",
+      "Duan Y",
+      "Lai F",
+      "Zhang J",
+      "Dai Y"
+    ],
+    "journal": "Veterinary research",
+    "pub_date": "2025-02-04",
+    "pub_year": 2025,
+    "effector_names": [
+      "LI0758"
+    ],
+    "bacterial_species": "Lawsonia intracellularis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Sus scrofa"
+    ],
+    "assay_systems": [
+      "heterologous Yersinia enterocolitica MRS40\u0394yopHOPEM and \u0394yscF T3SS secretion assay",
+      "heterologous Yersinia pseudotuberculosis IP2666\u0394yopHOPEMT T3SS secretion assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Secreted as a T3SS effector substrate in a calcium-regulated, YscF-dependent manner in heterologous Yersinia secretion systems.",
+    "experimental_methods": [
+      "heterologous T3SS in vitro secretion assay",
+      "SDS-PAGE and anti-HA immunoblotting"
+    ],
+    "key_claim": "Lawsonia intracellularis LI0758-HA is secreted into culture supernatants by T3SS-competent Yersinia enterocolitica and Yersinia pseudotuberculosis under T3SS-inducing (-Ca2+) conditions, but not under repressive (+Ca2+) conditions or in the T3SS-null \u0394yscF mutant.",
+    "quantitative_or_control_evidence": "Positive control YopE showed identical -Ca2+-dependent, \u0394yscF-abolished secretion, while cytoplasmic negative control RplJ was detected only in whole-cell pellets and not in culture supernatants (6 h at 37 C with L-arabinose induction).",
+    "section_locator": "Results, Figure 1A-B, pages 6-7",
+    "data_accessions_or_code": [
+      "UniProt:Q1MQB5"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC11796264",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11796264/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "LI0758 was abundant in the supernatants of wild-type Y. enterocolitica under T3SS-inducing conditions (\u2212Ca2+),",
+      "fields": {
+        "key_claim": {
+          "target_text": "LI0758 was abundant in the supernatants of wild-type Y. enterocolitica under T3SS-inducing conditions (\u2212Ca2+),",
+          "page_number": 6,
+          "box": {
+            "x": 0.5085,
+            "y": 0.3638,
+            "width": 0.3996,
+            "height": 0.0386
+          },
+          "rects": [
+            {
+              "x": 0.5085,
+              "y": 0.3638,
+              "width": 0.3995,
+              "height": 0.0234
+            },
+            {
+              "x": 0.5085,
+              "y": 0.379,
+              "width": 0.3996,
+              "height": 0.0235
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "LI0758: L. intracellularis, (UniProt: Q1MQB5)",
+          "normalized": [
+            "LI0758"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.6474,
+            "y": 0.8126,
+            "width": 0.2342,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.6474,
+              "y": 0.8126,
+              "width": 0.2342,
+              "height": 0.0165
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "The LI0758 gene was amplified from genomic DNA extracted from L. intracellularis-positive porcine ileal mucosa",
+          "normalized": "Lawsonia intracellularis",
+          "page_number": 4,
+          "box": {
+            "x": 0.0919,
+            "y": 0.5307,
+            "width": 0.3996,
+            "height": 0.0538
+          },
+          "rects": [
+            {
+              "x": 0.1407,
+              "y": 0.5307,
+              "width": 0.3507,
+              "height": 0.0234
+            },
+            {
+              "x": 0.0919,
+              "y": 0.5459,
+              "width": 0.3996,
+              "height": 0.0234
+            },
+            {
+              "x": 0.0919,
+              "y": 0.5611,
+              "width": 0.0926,
+              "height": 0.0234
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "detection of the Yersinia cytoplasmic protein RplJ (a negative control) only in whole-cell pellets and not in the supernatant",
+          "page_number": 6,
+          "box": {
+            "x": 0.5085,
+            "y": 0.4548,
+            "width": 0.3996,
+            "height": 0.0538
+          },
+          "rects": [
+            {
+              "x": 0.5357,
+              "y": 0.4548,
+              "width": 0.3724,
+              "height": 0.0234
+            },
+            {
+              "x": 0.5085,
+              "y": 0.47,
+              "width": 0.3996,
+              "height": 0.0234
+            },
+            {
+              "x": 0.5085,
+              "y": 0.4852,
+              "width": 0.0891,
+              "height": 0.0234
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "LI0758 and YopE were undetected in the supernatant of the \u0394yscF strain",
+          "page_number": 6,
+          "box": {
+            "x": 0.5085,
+            "y": 0.4852,
+            "width": 0.3996,
+            "height": 0.0386
+          },
+          "rects": [
+            {
+              "x": 0.7818,
+              "y": 0.4852,
+              "width": 0.1264,
+              "height": 0.0234
+            },
+            {
+              "x": 0.5085,
+              "y": 0.5003,
+              "width": 0.3996,
+              "height": 0.0234
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11796264-C2",
+    "paper_id": "PMC11796264",
+    "claim_type": "primary_experimental",
+    "doi": "10.1186/s13567-025-01461-8",
+    "pmid": "39905497",
+    "pmcid": "PMC11796264",
+    "title": "Lawsonia intracellularis T3SS effector LI0758, an Rce1 ortholog, activates MAPK and NF-\u03baB signaling in mammalian cells.",
+    "authors": [
+      "Zhong Y",
+      "Duan Y",
+      "Lai F",
+      "Zhang J",
+      "Dai Y"
+    ],
+    "journal": "Veterinary research",
+    "pub_date": "2025-02-04",
+    "pub_year": 2025,
+    "effector_names": [
+      "LI0758"
+    ],
+    "bacterial_species": "Lawsonia intracellularis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Sus scrofa"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae BY4741 and W303-1A heterologous expression"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Inhibits budding yeast growth in a genetic-background- and stress-sensitive manner (augmented by NaCl, sorbitol, and 37 C heat stress).",
+    "experimental_methods": [
+      "GAL1-inducible yeast spotting assay",
+      "liquid growth curve assay",
+      "anti-Flag western blot"
+    ],
+    "key_claim": "Galactose-induced expression of Flag-LI0758 inhibits Saccharomyces cerevisiae growth, causing moderate inhibition in BY4741 that is exacerbated by osmotic/ionic/heat stressors (0.5 M NaCl, 0.8 M sorbitol, 37 C) and severe growth inhibition in W303-1A.",
+    "quantitative_or_control_evidence": "Tenfold serial dilutions (10^0 to 10^-4) and liquid growth assays across three independent clones and three independent experiments; RipI served as positive control, empty vector as negative control, and western blot confirmed similar Flag-LI0758 expression levels across strains.",
+    "section_locator": "Results, Figure 2A-C, pages 6-8",
+    "data_accessions_or_code": [
+      "UniProt:Q1MQB5"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC11796264",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11796264/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "strain W303-1A, where LI0758 exhibited severe growth inhibition (Figure 2A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "strain W303-1A, where LI0758 exhibited severe growth inhibition (Figure 2A).",
+          "page_number": 7,
+          "box": {
+            "x": 0.0919,
+            "y": 0.7797,
+            "width": 0.3996,
+            "height": 0.0386
+          },
+          "rects": [
+            {
+              "x": 0.1965,
+              "y": 0.7797,
+              "width": 0.295,
+              "height": 0.0234
+            },
+            {
+              "x": 0.0919,
+              "y": 0.7949,
+              "width": 0.2693,
+              "height": 0.0234
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "pRS416-GAL1-Flag-LI0758",
+          "normalized": [
+            "LI0758"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.296,
+            "y": 0.7645,
+            "width": 0.1954,
+            "height": 0.0234
+          },
+          "rects": [
+            {
+              "x": 0.296,
+              "y": 0.7645,
+              "width": 0.1954,
+              "height": 0.0234
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Lawsonia intracellularis, a Gram-negative, anaerobic obligate intracellular bacterium",
+          "normalized": "Lawsonia intracellularis",
+          "page_number": 1,
+          "box": {
+            "x": 0.0915,
+            "y": 0.5638,
+            "width": 0.4,
+            "height": 0.0386
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.5638,
+              "width": 0.4,
+              "height": 0.0234
+            },
+            {
+              "x": 0.0918,
+              "y": 0.5789,
+              "width": 0.2274,
+              "height": 0.0234
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "We observed that all three stressors augmented the growth inhibition caused by LI0758.",
+          "page_number": 7,
+          "box": {
+            "x": 0.0919,
+            "y": 0.6583,
+            "width": 0.3996,
+            "height": 0.0538
+          },
+          "rects": [
+            {
+              "x": 0.3936,
+              "y": 0.6583,
+              "width": 0.0979,
+              "height": 0.0234
+            },
+            {
+              "x": 0.0919,
+              "y": 0.6735,
+              "width": 0.3996,
+              "height": 0.0234
+            },
+            {
+              "x": 0.0919,
+              "y": 0.6886,
+              "width": 0.1397,
+              "height": 0.0234
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Western blot analyses confirmed similar LI0758 expression levels in different strains",
+          "page_number": 7,
+          "box": {
+            "x": 0.0919,
+            "y": 0.8252,
+            "width": 0.3433,
+            "height": 0.0386
+          },
+          "rects": [
+            {
+              "x": 0.0919,
+              "y": 0.8252,
+              "width": 0.3433,
+              "height": 0.0234
+            },
+            {
+              "x": 0.1275,
+              "y": 0.8404,
+              "width": 0.1833,
+              "height": 0.0234
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11796264-C3",
+    "paper_id": "PMC11796264",
+    "claim_type": "primary_experimental",
+    "doi": "10.1186/s13567-025-01461-8",
+    "pmid": "39905497",
+    "pmcid": "PMC11796264",
+    "title": "Lawsonia intracellularis T3SS effector LI0758, an Rce1 ortholog, activates MAPK and NF-\u03baB signaling in mammalian cells.",
+    "authors": [
+      "Zhong Y",
+      "Duan Y",
+      "Lai F",
+      "Zhang J",
+      "Dai Y"
+    ],
+    "journal": "Veterinary research",
+    "pub_date": "2025-02-04",
+    "pub_year": 2025,
+    "effector_names": [
+      "LI0758"
+    ],
+    "bacterial_species": "Lawsonia intracellularis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Sus scrofa"
+    ],
+    "assay_systems": [
+      "HEK293T mammalian cell transient transfection"
+    ],
+    "host_targets_or_substrates": [
+      "ERK1/2",
+      "p38",
+      "JNK1/2"
+    ],
+    "biochemical_activity_or_function": "Activates mammalian MAPK signaling cascades by increasing phosphorylation of ERK1/2, p38, and JNK1/2.",
+    "experimental_methods": [
+      "transient plasmid transfection",
+      "phospho-specific immunoblotting",
+      "densitometric quantification"
+    ],
+    "key_claim": "Transient expression of EGFP-LI0758 in HEK293T cells significantly increases phosphorylation of ERK1/2, p38, and JNK1/2 compared to empty vector and EGFP controls, despite lower expression of EGFP-LI0758 than EGFP alone.",
+    "quantitative_or_control_evidence": "Three independent experiments analyzed by two-tailed unpaired Student's t-test (*p<0.05, **p<0.01, ***p<0.001 in Fig. 4A); p-ERK/ERK, p-p38/p38, and p-JNK/JNK were each elevated over both empty vector and EGFP controls (tubulin loading control). In Fig. 4B, nuclear p65 after EGFP-LI0758 transfection showed a slight upward trend without statistical significance annotation versus controls (TNF-alpha positive control **p<0.01 vs vector).",
+    "section_locator": "Results, Figure 4A-B, pages 7-8, 10",
+    "data_accessions_or_code": [
+      "UniProt:Q1MQB5"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC11796264",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11796264/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "induced significant increases in the phosphorylation of ERK1/2, p38, and JNK1/2 compared with the empty EGFP control",
+      "fields": {
+        "key_claim": {
+          "target_text": "induced significant increases in the phosphorylation of ERK1/2, p38, and JNK1/2 compared with the empty EGFP control",
+          "page_number": 7,
+          "box": {
+            "x": 0.5085,
+            "y": 0.6976,
+            "width": 0.3998,
+            "height": 0.0538
+          },
+          "rects": [
+            {
+              "x": 0.5415,
+              "y": 0.6976,
+              "width": 0.3666,
+              "height": 0.0234
+            },
+            {
+              "x": 0.5085,
+              "y": 0.7128,
+              "width": 0.3998,
+              "height": 0.0234
+            },
+            {
+              "x": 0.5085,
+              "y": 0.728,
+              "width": 0.1046,
+              "height": 0.0234
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EGFP-LI0758",
+          "normalized": [
+            "LI0758"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.5085,
+            "y": 0.728,
+            "width": 0.0547,
+            "height": 0.0538
+          },
+          "rects": [
+            {
+              "x": 0.5085,
+              "y": 0.728,
+              "width": 0.0547,
+              "height": 0.0538
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Lawsonia intracellularis, a Gram-negative, anaerobic obligate intracellular bacterium",
+          "normalized": "Lawsonia intracellularis",
+          "page_number": 1,
+          "box": {
+            "x": 0.0915,
+            "y": 0.5638,
+            "width": 0.4,
+            "height": 0.0386
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.5638,
+              "width": 0.4,
+              "height": 0.0234
+            },
+            {
+              "x": 0.0918,
+              "y": 0.5789,
+              "width": 0.2274,
+              "height": 0.0234
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Statistical significance was determined by a two-tailed unpaired Student\u2019s t-test (*p<0.05, **p<0.01, ***p<0.001).",
+          "page_number": 10,
+          "box": {
+            "x": 0.2472,
+            "y": 0.6284,
+            "width": 0.6125,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.2472,
+              "y": 0.6284,
+              "width": 0.6125,
+              "height": 0.0165
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "phosphorylation of ERK1/2, p38, and JNK1/2",
+          "normalized": [
+            "ERK1/2",
+            "p38",
+            "JNK1/2"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.5085,
+            "y": 0.6976,
+            "width": 0.3996,
+            "height": 0.0386
+          },
+          "rects": [
+            {
+              "x": 0.7879,
+              "y": 0.6976,
+              "width": 0.1202,
+              "height": 0.0234
+            },
+            {
+              "x": 0.5085,
+              "y": 0.7128,
+              "width": 0.2094,
+              "height": 0.0234
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "LI0758 can activate multiple downstream MAPK pathways.",
+          "page_number": 7,
+          "box": {
+            "x": 0.5085,
+            "y": 0.8038,
+            "width": 0.3996,
+            "height": 0.0386
+          },
+          "rects": [
+            {
+              "x": 0.8252,
+              "y": 0.8038,
+              "width": 0.0829,
+              "height": 0.0234
+            },
+            {
+              "x": 0.5085,
+              "y": 0.819,
+              "width": 0.3339,
+              "height": 0.0234
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11796264-C4",
+    "paper_id": "PMC11796264",
+    "claim_type": "primary_experimental",
+    "doi": "10.1186/s13567-025-01461-8",
+    "pmid": "39905497",
+    "pmcid": "PMC11796264",
+    "title": "Lawsonia intracellularis T3SS effector LI0758, an Rce1 ortholog, activates MAPK and NF-\u03baB signaling in mammalian cells.",
+    "authors": [
+      "Zhong Y",
+      "Duan Y",
+      "Lai F",
+      "Zhang J",
+      "Dai Y"
+    ],
+    "journal": "Veterinary research",
+    "pub_date": "2025-02-04",
+    "pub_year": 2025,
+    "effector_names": [
+      "LI0758"
+    ],
+    "bacterial_species": "Lawsonia intracellularis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Sus scrofa"
+    ],
+    "assay_systems": [
+      "HEK293T mammalian cell transient transfection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Localizes to the endoplasmic reticulum (ER) in mammalian cells when tagged at its N-terminus (EGFP-LI0758).",
+    "experimental_methods": [
+      "confocal laser scanning microscopy",
+      "ER marker co-transfection (mCherry-KDEL)",
+      "ER-Tracker dye staining"
+    ],
+    "key_claim": "In HEK293T cells, N-terminally tagged EGFP-LI0758 forms a reticular, ring-like pattern that co-localizes with both mCherry-KDEL and ER-Tracker dye at the endoplasmic reticulum, whereas C-terminally tagged LI0758-EGFP exhibits diffuse localization similar to empty EGFP vector.",
+    "quantitative_or_control_evidence": "Co-localization verified by two independent ER markers (mCherry-KDEL ER retention signal and ER-Tracker dye) at 24 h post-transfection; empty pEGFP-C1 and C-terminal LI0758-EGFP served as controls (scale bar 10 um).",
+    "section_locator": "Results, Figure 6A-C, pages 11, 13",
+    "data_accessions_or_code": [
+      "UniProt:Q1MQB5"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC11796264",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11796264/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "mCherry-KDEL and EGFP-LI0758 exhibited similar localization patterns, with significant colocalization (Figure 6B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "mCherry-KDEL and EGFP-LI0758 exhibited similar localization patterns, with significant colocalization (Figure 6B).",
+          "page_number": 11,
+          "box": {
+            "x": 0.0919,
+            "y": 0.3698,
+            "width": 0.3996,
+            "height": 0.0538
+          },
+          "rects": [
+            {
+              "x": 0.2377,
+              "y": 0.3698,
+              "width": 0.2537,
+              "height": 0.0234
+            },
+            {
+              "x": 0.0919,
+              "y": 0.3849,
+              "width": 0.3996,
+              "height": 0.0234
+            },
+            {
+              "x": 0.0919,
+              "y": 0.4001,
+              "width": 0.2064,
+              "height": 0.0234
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EGFP-LI0758",
+          "normalized": [
+            "LI0758"
+          ],
+          "page_number": 11,
+          "box": {
+            "x": 0.5901,
+            "y": 0.2424,
+            "width": 0.0558,
+            "height": 0.0234
+          },
+          "rects": [
+            {
+              "x": 0.5901,
+              "y": 0.2424,
+              "width": 0.0558,
+              "height": 0.0234
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Lawsonia intracellularis, a Gram-negative, anaerobic obligate intracellular bacterium",
+          "normalized": "Lawsonia intracellularis",
+          "page_number": 1,
+          "box": {
+            "x": 0.0915,
+            "y": 0.5638,
+            "width": 0.4,
+            "height": 0.0386
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.5638,
+              "width": 0.4,
+              "height": 0.0234
+            },
+            {
+              "x": 0.0918,
+              "y": 0.5789,
+              "width": 0.2274,
+              "height": 0.0234
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "LI0758 fused with EGFP at the C-terminus exhibited a diffuse distribution, consistent with the empty vector (Figure 6A).",
+          "page_number": 11,
+          "box": {
+            "x": 0.0919,
+            "y": 0.2332,
+            "width": 0.3996,
+            "height": 0.0538
+          },
+          "rects": [
+            {
+              "x": 0.2682,
+              "y": 0.2332,
+              "width": 0.2233,
+              "height": 0.0234
+            },
+            {
+              "x": 0.0919,
+              "y": 0.2484,
+              "width": 0.3996,
+              "height": 0.0234
+            },
+            {
+              "x": 0.0919,
+              "y": 0.2635,
+              "width": 0.2586,
+              "height": 0.0234
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Additionally, ER-Tracker dye labeling confirmed LI0758 localization on the ER (Figure 6C).",
+          "page_number": 11,
+          "box": {
+            "x": 0.0919,
+            "y": 0.4001,
+            "width": 0.3996,
+            "height": 0.0538
+          },
+          "rects": [
+            {
+              "x": 0.303,
+              "y": 0.4001,
+              "width": 0.1885,
+              "height": 0.0234
+            },
+            {
+              "x": 0.0919,
+              "y": 0.4153,
+              "width": 0.3995,
+              "height": 0.0234
+            },
+            {
+              "x": 0.0919,
+              "y": 0.4304,
+              "width": 0.0923,
+              "height": 0.0234
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11796264-C5",
+    "paper_id": "PMC11796264",
+    "claim_type": "primary_experimental",
+    "doi": "10.1186/s13567-025-01461-8",
+    "pmid": "39905497",
+    "pmcid": "PMC11796264",
+    "title": "Lawsonia intracellularis T3SS effector LI0758, an Rce1 ortholog, activates MAPK and NF-\u03baB signaling in mammalian cells.",
+    "authors": [
+      "Zhong Y",
+      "Duan Y",
+      "Lai F",
+      "Zhang J",
+      "Dai Y"
+    ],
+    "journal": "Veterinary research",
+    "pub_date": "2025-02-04",
+    "pub_year": 2025,
+    "effector_names": [
+      "LI0758"
+    ],
+    "bacterial_species": "Lawsonia intracellularis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Sus scrofa"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae W303-1A rce1\u0394ste24\u0394 quantitative mating assay",
+      "Saccharomyces cerevisiae W303-1A rce1\u0394 Ras2 localization assay"
+    ],
+    "host_targets_or_substrates": [
+      "Ras2 (yeast CAAX GTPase reporter)"
+    ],
+    "biochemical_activity_or_function": "Rce1-like ortholog that restores plasma membrane localization of yeast Ras2 in rce1\u0394 cells, yet fails to complement yeast a-factor mating in rce1\u0394ste24\u0394 double mutants.",
+    "experimental_methods": [
+      "quantitative yeast mating assay",
+      "fluorescence microscopy live-cell imaging",
+      "anti-Flag western blot"
+    ],
+    "key_claim": "Unlike ScRce1, LI0758 fails to rescue the mating defect of Saccharomyces cerevisiae rce1\u0394ste24\u0394 double mutants despite comparable Flag-tagged expression, yet co-localizes with Ras2 and restores plasma membrane localization of Ras2 in rce1\u0394 mutant cells.",
+    "quantitative_or_control_evidence": "Triplicate quantitative mating assays normalized to WT (100%): ScRce1 partially rescued rce1\u0394ste24\u0394 (~67% in Fig. 7A), whereas empty vector and 3 clones of LI0758 failed to rescue (~0%); anti-Flag blot confirmed Flag-LI0758 expression was comparable to (or higher than) Flag-ScRce1; in rce1\u0394 yeast, mCherry-LI0758 shifted EGFP-RAS2 from cytoplasm to plasma membrane like mCherry-ScRce1.",
+    "section_locator": "Results, Figure 7A-C, pages 11, 14",
+    "data_accessions_or_code": [
+      "UniProt:Q1MQB5"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC11796264",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11796264/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "when LI0758 was introduced, it co-localized with RAS2 and restored the plasma membrane localization of Ras, mimicking the function of ScRce1 (Figure 7C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "when LI0758 was introduced, it co-localized with RAS2 and restored the plasma membrane localization of Ras, mimicking the function of ScRce1 (Figure 7C).",
+          "page_number": 11,
+          "box": {
+            "x": 0.5085,
+            "y": 0.2424,
+            "width": 0.3996,
+            "height": 0.0538
+          },
+          "rects": [
+            {
+              "x": 0.5466,
+              "y": 0.2424,
+              "width": 0.3615,
+              "height": 0.0234
+            },
+            {
+              "x": 0.5085,
+              "y": 0.2576,
+              "width": 0.3996,
+              "height": 0.0234
+            },
+            {
+              "x": 0.5085,
+              "y": 0.2728,
+              "width": 0.3996,
+              "height": 0.0234
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "LI0758: L. intracellularis, (UniProt: Q1MQB5)",
+          "normalized": [
+            "LI0758"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.6474,
+            "y": 0.8126,
+            "width": 0.2342,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.6474,
+              "y": 0.8126,
+              "width": 0.2342,
+              "height": 0.0165
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Lawsonia intracellularis, a Gram-negative, anaerobic obligate intracellular bacterium",
+          "normalized": "Lawsonia intracellularis",
+          "page_number": 1,
+          "box": {
+            "x": 0.0915,
+            "y": 0.5638,
+            "width": 0.4,
+            "height": 0.0386
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.5638,
+              "width": 0.4,
+              "height": 0.0234
+            },
+            {
+              "x": 0.0918,
+              "y": 0.5789,
+              "width": 0.2274,
+              "height": 0.0234
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the mating defect in double mutants,",
+          "page_number": 11,
+          "box": {
+            "x": 0.1179,
+            "y": 0.2029,
+            "width": 0.1793,
+            "height": 0.5703
+          },
+          "rects": [
+            {
+              "x": 0.1404,
+              "y": 0.2029,
+              "width": 0.0286,
+              "height": 0.0234
+            },
+            {
+              "x": 0.1179,
+              "y": 0.7194,
+              "width": 0.0648,
+              "height": 0.0234
+            },
+            {
+              "x": 0.1198,
+              "y": 0.7497,
+              "width": 0.1775,
+              "height": 0.0234
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "co-localized with RAS2 and restored the plasma membrane localization of Ras",
+          "normalized": [
+            "Ras2 (yeast CAAX GTPase reporter)"
+          ],
+          "page_number": 11,
+          "box": {
+            "x": 0.5085,
+            "y": 0.2424,
+            "width": 0.3996,
+            "height": 0.0538
+          },
+          "rects": [
+            {
+              "x": 0.779,
+              "y": 0.2424,
+              "width": 0.1291,
+              "height": 0.0234
+            },
+            {
+              "x": 0.5085,
+              "y": 0.2576,
+              "width": 0.3996,
+              "height": 0.0234
+            },
+            {
+              "x": 0.5085,
+              "y": 0.2728,
+              "width": 0.0558,
+              "height": 0.0234
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "LI0758 restores the plasma membrane localization of Ras2 in rce1\u0394 mutant strains.",
+          "page_number": 11,
+          "box": {
+            "x": 0.5085,
+            "y": 0.3031,
+            "width": 0.3996,
+            "height": 0.0538
+          },
+          "rects": [
+            {
+              "x": 0.8523,
+              "y": 0.3031,
+              "width": 0.0558,
+              "height": 0.0234
+            },
+            {
+              "x": 0.5085,
+              "y": 0.3183,
+              "width": 0.3995,
+              "height": 0.0234
+            },
+            {
+              "x": 0.5085,
+              "y": 0.3334,
+              "width": 0.1594,
+              "height": 0.0234
+            }
+          ]
+        }
+      }
+    }
+  }
+]

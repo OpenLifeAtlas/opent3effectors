@@ -1,0 +1,12 @@
+{
+  "paper_id": "PMC12818434",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_fields": 0,
+  "interaction_mode": "pathogen_animal",
+  "bacterial_species": "Shigella flexneri serovar 2a strain 2457T",
+  "effectors": ["OspF", "IpaH7.8", "IpaH1.4", "OspI", "OspC3", "IpaH9.8", "SpvC"],
+  "notes": "Curated 5 atomic primary_experimental claims from Results and Figures 1-5 (hybrid OA, CC BY 4.0, pmc_s3). Bottom-up mT3Sf screen of 19 single effectors identified OspF as the strongest specific suppressor of NAIP-NLRC4 pyroptosis in human THP-1 cells; OspF D-domain (blocked by KLA mutation, rescued by Salmonella SpvC) prevents p38/ERK1/2 activation and acts specifically via p38 (PD169316/SB203580/TAK715/LF vs Mirdametinib). Rapid (<=1 h), transient, transcription/translation/S533-independent p38 priming sensitizes NAIP-NLRC4, bypasses ASC, and is governed by low NLRC4 levels (THP-1, mNaip1/2-THP-1, Nlrc4+/- BMMs vs WT BMMs and primary HMDMs). Minor text discrepancy noted: Discussion p. 9 cites Fig. 4C for ASC independence, whereas the ASC-/- panel is Fig. 4D (Fig. 4C is CHX/ActD); Fig. 2 legend repeats 'treated pretreated'."
+}

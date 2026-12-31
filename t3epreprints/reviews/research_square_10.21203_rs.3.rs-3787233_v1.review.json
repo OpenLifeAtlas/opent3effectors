@@ -1,0 +1,42 @@
+{
+  "preprint_id": "research_square_10.21203_rs.3.rs-3787233_v1",
+  "doi": "10.21203/rs.3.rs-3787233/v1",
+  "title": "The C-terminal proline-rich repeats of Enteropathogenic E. coli effector EspF are sufficient for the depletion of tight junction membrane proteins and interactions with early and recycling endosomes",
+  "server": "research_square",
+  "v1_date": "2024-01-04",
+  "bacterial_species": "Enteropathogenic Escherichia coli O127:H6 strain E2348/69",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens"
+  ],
+  "assay_systems": [
+    "stable transgenic MDCK-II epithelial cell lines",
+    "Western blotting and ImageJ densitometry",
+    "immunofluorescence microscopy",
+    "GST pull-down assays with MDCK-II cell lysates"
+  ],
+  "effector_names": [
+    "EspF"
+  ],
+  "experimental_outputs_summary": "This preprint examines the role of the C-terminal proline-rich repeat (PRR) domains of Enteropathogenic Escherichia coli O127:H6 strain E2348/69 effector EspF using progressive N-terminal deletion constructs (PRR-1 containing all three PRRs, PRR-2 containing two, and PRR-3 containing the final repeat) expressed in stable MDCK-II epithelial cell lines. Western blotting and densitometry show that full-length EspF and each PRR truncation reduce total claudin-1, claudin-4, and occludin protein abundance while ZO-1 and actin remain constant, and immunofluorescence microscopy documents cytoplasmic redistribution of claudin-1, claudin-4, and occludin from the apical junctional complex. Using recombinant GST pull-down assays with MDCK-II lysates alongside co-localization imaging, the authors show PRR-mediated association with the tight junction adaptors ZO-1 and ZO-2 as well as caveolin-1, Rab5a, and Rab11.",
+  "strengths": [
+    "Systematic domain-dissection series comparing full-length EspF against three nested C-terminal PRR constructs (PRR-1, PRR-2, PRR-3) expressed stably in two independent MDCK-II clones per construct across three independent replicates with AcGFP and GAPDH controls.",
+    "Combines quantitative Western blot densitometry (Fig. 1C, one-way ANOVA) and subcellular immunofluorescence localization (Figs. 2 and 4) with GST pull-down assays incorporating GST-only negative controls and actin positive binding controls (Fig. 3A-B).",
+    "Maps distinct PRR copy-number profiles across five host partners, showing PRR-3 sufficiency for ZO-2, caveolin-1, and Rab11 pull-down alongside stronger Rab5a pull-down when two or more PRRs are present."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline of 45 curated peer-reviewed studies (2018-2026), Enteropathogenic Escherichia coli and the effector EspF are absent, and host tight junction transmembrane proteins (claudin-1, claudin-4, occludin) and endosomal Rab5a/Rab11/caveolin-1 complexes represent newly covered host pathways. This preprint contributes focused domain-mapping data tying EspF's C-terminal PRR repeats to tight junction protein depletion and endocytic trafficking markers in cultured MDCK-II epithelial cells.",
+  "quality_tier": "Focused / Mechanistic",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "The preprint states that datasets used and analyzed during the study are available from the corresponding author on reasonable request; public repository accession IDs or URLs are outside the stated availability text."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "focused",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Focused domain-mapping study in stable MDCK-II cell lines pairing quantitative Western blots, immunofluorescence microscopy, and controlled GST pull-downs to link EPEC EspF C-terminal PRRs to tight junction depletion and endocytic markers; adds EPEC, EspF, and TJ/endosomal host targets relative to the T3Epedia baseline."
+  }
+}

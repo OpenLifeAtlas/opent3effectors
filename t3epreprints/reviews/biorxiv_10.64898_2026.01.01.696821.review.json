@@ -1,0 +1,44 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.01.01.696821",
+  "doi": "10.64898/2026.01.01.696821",
+  "title": "Salmonella exploits USP32 to coordinate Rab14 and Rab11 recycling pathways for intracellular survival",
+  "server": "biorxiv",
+  "v1_date": "2026-01-05",
+  "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens"
+  ],
+  "assay_systems": [
+    "CRISPR-Cas9 endogenously GFP-tagged HeLa cell lines (eRab14, eRab11, eLAMP1)",
+    "HeLa live-cell spinning-disk confocal time-lapse microscopy",
+    "HeLa gentamicin protection assay",
+    "HEK293T cellular ubiquitination and co-immunoprecipitation assays",
+    "Sf9-purified recombinant USP32 PIP strip phospholipid binding assay"
+  ],
+  "effector_names": [
+    "SopE",
+    "SopE2"
+  ],
+  "experimental_outputs_summary": "This preprint characterizes sequential recruitment of endogenously GFP-tagged Rab14 and Rab11 at nascent Salmonella enterica serovar Typhimurium SL1344 infection sites in HeLa cells and identifies the host deubiquitinase USP32 as a regulator of both GTPases during vacuole remodeling. Cellular ubiquitination assays with wild-type and catalytically inactive USP32 (C743A), gentamicin protection CFU counts, and single-cell LAMP1 time-lapse imaging establish that USP32 deubiquitinates Rab14 and Rab11 and supports intracellular bacterial replication. Co-immunoprecipitation and live-cell imaging show that USP32 shifts Rab14 and Rab11 binding preferences toward Rufy1 and FIP3 respectively while modulating Rab14-AS160 binding and Rab11 recruitment amplitude. Finally, PIP strip assays, LactC2 colocalization, and infection with a SL1344 ΔsopE/E2 double mutant show that USP32 binds phosphatidylserine and phosphatidic acid and that SopE/E2-driven membrane remodeling is required for localized phosphatidylserine enrichment at infection sites.",
+  "strengths": [
+    "Generates and Sanger-validates CRISPR-Cas9 endogenously GFP-tagged HeLa lines (eRab14, eRab11; Fig. 2 and Fig. S1) paired with reciprocal dual-color time-lapse imaging and Rab11 nucleotide-state mutants (S25N/Q70L) to resolve sequential membrane dynamics at physiological expression levels.",
+    "Pairs a catalytically inactive USP32 C743A control in triplicate ubiquitination assays (Fig. 3A-D) with both bulk gentamicin protection (n=5 biological replicates; Fig. 3E) and single-cell eLAMP1 time-lapse tracking of replicating versus non-replicating bacteria (n=4; Fig. 3F-H).",
+    "Uses purified full-length Sf9-expressed USP32 on PIP strip membranes (n=3; Fig. 6A), intracellular LactC2 colocalization (Fig. 6B), and a genetic SL1344 ΔsopE/E2 double effector mutant (Fig. 6C) to connect T3SS effector-driven membrane remodeling to local phosphatidylserine accumulation."
+  ],
+  "scope_and_context": "Relative to the T3Epedia baseline, which includes Salmonella enterica serovar Typhimurium SopE2 roles in enterocyte invasion and macrophage serine/3-phosphoglycerate metabolism (PMC5862521, PMC7873081) as well as SipA, SteC, SteE, and SopF mechanisms, this preprint extends the Salmonella infection-site landscape to host USP32-mediated deubiquitination of Rab14 and Rab11 downstream of SopE/SopE2-dependent phosphatidylserine enrichment. Note that the primary experimental dataset operates in cultured human HeLa and HEK293T cell models and uses recombinant USP32 for phospholipid profiling.",
+  "quality_tier": "Strong Experimental",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": false,
+    "open_data_or_code": true,
+    "data_and_resources_note": "Re-analyzes a previously published PRIDE mass spectrometry dataset (PXD011899; Fig. S3), cites Addgene catalog numbers for key plasmids (#197394, #74753, #12674, #193970, #193971, #74061), and provides supplementary videos and primer Table S1 via a Google Drive URL."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "bridges_existing_themes",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Integrates endogenous CRISPR live-cell imaging, catalytic-mutant ubiquitination assays, triplicate co-immunoprecipitations, PIP strip lipid binding, and ΔsopE/E2 bacterial genetics in cultured human cells, bridging T3Epedia SopE2 effector biology with host ubiquitin-regulated recycling pathways."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "preprint_id": "biorxiv_10.1101_2025.08.19.669813",
+  "doi": "10.1101/2025.08.19.669813",
+  "title": "Virotrap Reveals Salmonella SopB as A Ubiquitinated Cargo for Host ESCRT-0",
+  "server": "biorxiv",
+  "v1_date": "2025-08-19",
+  "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens"
+  ],
+  "assay_systems": [
+    "HEK293T Virotrap virus-like particle (VLP) LFQ-MS interactomics",
+    "HEK293T NanoBiT split-luciferase assay",
+    "inducible HeLa-HGS-mScarlet live Airyscan confocal microscopy",
+    "inducible HeLa-HGS-mScarlet live infection with S. Typhimurium SL1344 WT and ΔsopB",
+    "siRNA knockdown of HGS in HeLa cells"
+  ],
+  "effector_names": [
+    "SopB",
+    "SopE2"
+  ],
+  "experimental_outputs_summary": "Using lysis-free Virotrap VLP LFQ-MS in HEK293T cells, this preprint maps 478 differentially abundant host proteins in the Salmonella Typhimurium SL1344 SopB microenvironment and stratifies them with catalytic mutants SopB-C460S and SopB-K527A, separating catalytic-independent ESCRT-0 core enrichment (HGS, STAM, STAM2) from catalytic-dependent accessory (HD-PTP, Endofin), retromer, sorting nexin, exocyst, and clathrin complexes. Orthogonal NanoBiT split-luciferase assays across all tag orientations and live Airyscan imaging establish direct cellular SopB association with ESCRT-0 subunits and exclusive co-localization on HGS-positive vesicles and macropinosome microdomains. During live-cell infection of inducible HeLa-HGS-mScarlet epithelial cells, deleting sopB reduces HGS recruitment to Salmonella-containing vacuoles by approximately one fourth while leaving recruitment to infection-associated macropinosomes unchanged, and HGS siRNA silencing leaves SopB-Flag localization at SCVs unaltered. DiGly-remnant proteomics detects SopB ubiquitination at lysines K19, K41, K93, and K541 independently of catalytic activity, and NanoBiT domain deletions identify the HGS UIM (with VHS) as the primary determinant for SopB binding.",
+  "strengths": [
+    "Pairs lysis-free Virotrap LFQ-MS (four replicates per condition, Gag-eDHFR control, 1% FDR) with two catalytic mutants (SopB-C460S and SopB-K527A) and VLP incorporation immunoblots (Fig. 1a-j, Suppl. Fig. 1) to separate enzymatic-activity-independent from activity-dependent host associations.",
+    "Confirms SopB-ESCRT-0 binding via NanoBiT split-luciferase across N- and C-terminal SmBiT orientations against HaloTag control (one-way ANOVA, Fig. 2c) and quantifies macropinosome microdomain co-localization against SopE2 control across 26 cells from three independent experiments (Fig. 2d-f).",
+    "Validates physiological recruitment directionality during live S. Typhimurium SL1344 WT and ΔsopB infection of human HeLa cells (over 180 SCVs and over 180 IAMs scored across three independent experiments, Fig. 3c-d) alongside reciprocal HGS siRNA silencing with PI(3)P biosensor and SopB-Flag immunofluorescence (Fig. 3e, Suppl. Fig. 2).",
+    "Maps catalytic-independent diGly ubiquitination sites on SopB (K19, K41, K93, K541) directly from the Virotrap dataset and defines HGS ubiquitin-binding requirements using an immunoblotted domain-deletion panel (ΔVHS, ΔUIM, ΔVHSΔUIM, ΔPR) with tubulin loading control (Fig. 4a-d)."
+  ],
+  "scope_and_context": "In the T3Epedia baseline, SopB is represented genetically in neonatal mouse invasion and microcolony remodeling (PMC5862521). This preprint expands SopB characterization to a host endomembrane interactome and establishes ubiquitin-dependent engagement of the host ESCRT-0 complex (HGS, STAM, STAM2) in human HEK293T and HeLa cell systems, including live epithelial cell infection. The work introduces a host-ubiquitinated-cargo mimicry paradigm for a bacterial type III effector relative to the T3Epedia baseline.",
+  "quality_tier": "Strong Experimental",
+  "badges": {
+    "native_host_tested": true,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "The extracted v1 preprint PDF text cites standard software packages (MaxQuant v1.6.6.0, R/limma, Perseus v1.6.6.0, STRING v12.0, Cytoscape/ClueGO) and commercial plasmid/cell-line sources in Materials and Methods; repository accession IDs are not listed in the v1 PDF."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "extends_existing_effector",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Multiple controlled experimental lines—catalytic-mutant-stratified Virotrap LFQ-MS, NanoBiT complementation, quantitative Airyscan microscopy, live epithelial SL1344 ΔsopB infection, siRNA depletion, and diGly/HGS-deletion mapping—substantially extend SopB biology beyond T3Epedia (PMC5862521) by documenting ESCRT-0 recruitment via ubiquitin-binding motifs, while providing a reusable lysis-free interactomics framework for membrane-associated effectors."
+  }
+}

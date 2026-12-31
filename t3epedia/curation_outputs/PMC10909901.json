@@ -1,0 +1,903 @@
+[
+  {
+    "claim_id": "PMC10909901-C1",
+    "paper_id": "PMC10909901",
+    "claim_type": "primary_experimental",
+    "doi": "10.1016/j.isci.2024.109224",
+    "pmid": "38439954",
+    "pmcid": "PMC10909901",
+    "title": "Bacterial host adaptation through sequence and structural variations of a single type III effector gene.",
+    "authors": [
+      "Lauber E",
+      "González-Fuente M",
+      "Escouboué M",
+      "Vicédo C",
+      "Luneau JS",
+      "Pouzet C",
+      "Jauneau A",
+      "Gris C",
+      "Zhang ZM",
+      "Pichereaux C",
+      "Carrère S",
+      "Deslandes L",
+      "Noël LD"
+    ],
+    "journal": "iScience",
+    "pub_date": "2024-02-15",
+    "pub_year": 2024,
+    "effector_names": [
+      "XopJ6"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. campestris strain CN06",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Brassica oleracea var. botrytis",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Brassica oleracea var. botrytis cv. Clovis leaf infiltration and hydathode dip inoculation",
+      "Arabidopsis thaliana Ws-2 wound inoculation and mesophyll infiltration"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Avirulence YopJ-family effector (encoded within Tn3-family transposon Tn6714, HrpG/HrpX-regulated) that triggers HR and restricts bacterial growth in cauliflower and Arabidopsis",
+    "experimental_methods": [
+      "gene deletion and complementation",
+      "Southern blot",
+      "hypersensitive response assay",
+      "hydathode dip inoculation",
+      "in planta internal growth curve (IGC)"
+    ],
+    "key_claim": "xopJ6 (located within the 9-kb Tn3-family transposon Tn6714 and regulated by HrpG and HrpX) confers avirulence to Xanthomonas campestris pv. campestris in both cauliflower cv. Clovis and Arabidopsis thaliana Ws-2; deleting xopJ6 in CN06R abolished HR on cauliflower and caused disease on Ws-2 with ~10-fold higher bacterial multiplication.",
+    "quantitative_or_control_evidence": "CN06RΔJ6 multiplication increased by 10-fold in cauliflower hydathodes (6 dpi, dip inoculation at 10^8 CFU/mL) and up to 10-fold in Arabidopsis Ws-2 mesophyll (3 dpi, n = 27 values, Kruskal-Wallis/HSD p < 0.01) relative to WT and complemented CN06RΔJ6:1301-J6 strains.",
+    "section_locator": "Results, Figure 1A-F, pages 3-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC10909901",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10909901/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "xopJ6 behaves as an avirulence gene on both cauliflower and Arabidopsis.",
+      "fields": {
+        "key_claim": {
+          "target_text": "xopJ6 behaves as an avirulence gene on both cauliflower and Arabidopsis.",
+          "page_number": 5,
+          "box": {
+            "x": 0.2388,
+            "y": 0.2834,
+            "width": 0.444,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.2388,
+              "y": 0.2834,
+              "width": 0.444,
+              "height": 0.0152
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "xopJ6",
+          "normalized": [
+            "XopJ6"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.7207,
+            "y": 0.1714,
+            "width": 0.1029,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.7207,
+              "y": 0.1714,
+              "width": 0.1029,
+              "height": 0.0152
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas campestris pv. campestris (Xcc)",
+          "normalized": "Xanthomonas campestris pv. campestris strain CN06",
+          "page_number": 3,
+          "box": {
+            "x": 0.1105,
+            "y": 0.1714,
+            "width": 0.2694,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.1105,
+              "y": 0.1714,
+              "width": 0.2694,
+              "height": 0.0152
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "increased by 10-fold as compared to wild-type and CN06RDJ6:1301-J6 strains",
+          "page_number": 5,
+          "box": {
+            "x": 0.1176,
+            "y": 0.1714,
+            "width": 0.4588,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.1714,
+              "width": 0.4588,
+              "height": 0.0152
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "registered as Tn6714 in The Transposon Registry.",
+          "page_number": 3,
+          "box": {
+            "x": 0.3251,
+            "y": 0.7767,
+            "width": 0.2387,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.3251,
+              "y": 0.7767,
+              "width": 0.2387,
+              "height": 0.0152
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10909901-C2",
+    "paper_id": "PMC10909901",
+    "claim_type": "primary_experimental",
+    "doi": "10.1016/j.isci.2024.109224",
+    "pmid": "38439954",
+    "pmcid": "PMC10909901",
+    "title": "Bacterial host adaptation through sequence and structural variations of a single type III effector gene.",
+    "authors": [
+      "Lauber E",
+      "González-Fuente M",
+      "Escouboué M",
+      "Vicédo C",
+      "Luneau JS",
+      "Pouzet C",
+      "Jauneau A",
+      "Gris C",
+      "Zhang ZM",
+      "Pichereaux C",
+      "Carrère S",
+      "Deslandes L",
+      "Noël LD"
+    ],
+    "journal": "iScience",
+    "pub_date": "2024-02-15",
+    "pub_year": 2024,
+    "effector_names": [
+      "XopJ6"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. campestris strains CN06 and 8004",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Brassica oleracea var. botrytis",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Pseudomonas fluorescens Pf0-1 effector delivery in Arabidopsis Ws-2",
+      "Arabidopsis thaliana Ws-2 wild-type, rrs1-1, rps4-21, eds1-1, and rps4-21 rrs1-1 infection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Triggers EDS1- and RRS1-R/RPS4 NLR-dependent immunity in Arabidopsis via its conserved catalytic Cys409 residue",
+    "experimental_methods": [
+      "Pf0-1 T3SS effector delivery HR assay",
+      "gain-of-function chromosomal integration in 8004ΔavrAC",
+      "site-directed mutagenesis (C409A)",
+      "in planta internal growth curve (IGC)"
+    ],
+    "key_claim": "XopJ6 recognition in Arabidopsis thaliana Ws-2 requires the RRS1-R/RPS4 NLR pair, EDS1, and the putative catalytic residue Cys409; Pf0-1-delivered XopJ6 triggered HR in Ws-2 but not in rrs1-1, rps4-21, or eds1-1 mutants, and XopJ6C409A failed to trigger HR or restrict bacterial multiplication of Xcc 8004ΔavrAC.",
+    "quantitative_or_control_evidence": "CN06R and CN06RΔJ6 caused similar disease index and bacterial growth in rps4-21 rrs1-1; 8004ΔavrAC::J6CN06 multiplication was reduced by 10-fold vs 8004ΔavrAC in Ws-2 (3 dpi, n = 27 values, Kruskal-Wallis p < 0.01), whereas 8004ΔavrAC::J6C409A grew similarly to 8004ΔavrAC.",
+    "section_locator": "Results, Figure 3A-E, pages 5 and 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC10909901",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10909901/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "no HR was observed on rrs1-1, rps4-21, and eds1-1 mutant lines.",
+      "fields": {
+        "key_claim": {
+          "target_text": "no HR was observed on rrs1-1, rps4-21, and eds1-1 mutant lines.",
+          "page_number": 5,
+          "box": {
+            "x": 0.2758,
+            "y": 0.6404,
+            "width": 0.3758,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.2758,
+              "y": 0.6404,
+              "width": 0.3758,
+              "height": 0.0152
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopJ6",
+          "normalized": [
+            "XopJ6"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.6691,
+            "y": 0.6263,
+            "width": 0.0439,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.6691,
+              "y": 0.6263,
+              "width": 0.0439,
+              "height": 0.0152
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas campestris pv. campestris (Xcc)",
+          "normalized": "Xanthomonas campestris pv. campestris strains CN06 and 8004",
+          "page_number": 3,
+          "box": {
+            "x": 0.1105,
+            "y": 0.1714,
+            "width": 0.2694,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.1105,
+              "y": 0.1714,
+              "width": 0.2694,
+              "height": 0.0152
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "its multiplication was reduced by 10-fold compared to strain 8004DavrAC",
+          "page_number": 5,
+          "box": {
+            "x": 0.2511,
+            "y": 0.7384,
+            "width": 0.4393,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.2511,
+              "y": 0.7384,
+              "width": 0.4393,
+              "height": 0.0152
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "XopJ6C409A variant mutated in its putative main catalytic Cys409 residue was unable to trigger HR on Ws-2",
+          "page_number": 5,
+          "box": {
+            "x": 0.1995,
+            "y": 0.6524,
+            "width": 0.6144,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.1995,
+              "y": 0.6524,
+              "width": 0.6144,
+              "height": 0.0172
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10909901-C3",
+    "paper_id": "PMC10909901",
+    "claim_type": "primary_experimental",
+    "doi": "10.1016/j.isci.2024.109224",
+    "pmid": "38439954",
+    "pmcid": "PMC10909901",
+    "title": "Bacterial host adaptation through sequence and structural variations of a single type III effector gene.",
+    "authors": [
+      "Lauber E",
+      "González-Fuente M",
+      "Escouboué M",
+      "Vicédo C",
+      "Luneau JS",
+      "Pouzet C",
+      "Jauneau A",
+      "Gris C",
+      "Zhang ZM",
+      "Pichereaux C",
+      "Carrère S",
+      "Deslandes L",
+      "Noël LD"
+    ],
+    "journal": "iScience",
+    "pub_date": "2024-02-15",
+    "pub_year": 2024,
+    "effector_names": [
+      "XopJ6"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. campestris strain CN06",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Brassica oleracea var. botrytis",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid assay",
+      "Nicotiana benthamiana agroinfiltration FRET-FLIM",
+      "E. coli Rosetta (DE3) co-expression and nano-LC-MS/MS"
+    ],
+    "host_targets_or_substrates": [
+      "RRS1-R",
+      "AtWRKY22"
+    ],
+    "biochemical_activity_or_function": "YopJ-family acetyltransferase that physically binds RRS1-R WRKY decoy domain and AtWRKY22 and acetylates AtWRKY22 at Lys-139 in a Cys409-dependent manner",
+    "experimental_methods": [
+      "yeast two-hybrid assay",
+      "FRET-FLIM",
+      "E. coli co-expression acetylation assay",
+      "nano-LC-MS/MS (HCD)"
+    ],
+    "key_claim": "XopJ6CN06 physically interacts with RRS1-R (C-terminal WRKY domain) and AtWRKY22 in yeast two-hybrid and in planta FRET-FLIM (independently of Cys409), and acetylates AtWRKY22 at Lys-139 within the canonical WRKYGQK139 DNA-binding heptad when co-expressed in E. coli, whereas XopJ6C409A does not.",
+    "quantitative_or_control_evidence": "FRET-FLIM efficiencies (Table 1): XopJ6CN06-CFP with RRS1-R-YFP E = 15.02% (n = 61 nuclei, p = 7.17e-35) and with AtWRKY22-YFP E = 9.49% (n = 118, p = 3.59e-19); XopJ6C409A retained binding (12.13% and 9.67%); AtWRKY22 Lys-139 acetylation detected by MS (~50% coverage, PXD038104) with WT XopJ6 and PopP2 but not XopJ6C409A.",
+    "section_locator": "Results, Figure 4A-D and Table 1, pages 5, 8, and 11",
+    "data_accessions_or_code": [
+      "ProteomeXchange:PXD038104"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC10909901",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10909901/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "acetylation of Lys-139 could be detected upon expression with both PopP2 and XopJ6, but not with XopJ6C409A catalytic mutant",
+      "fields": {
+        "key_claim": {
+          "target_text": "acetylation of Lys-139 could be detected upon expression with both PopP2 and XopJ6, but not with XopJ6C409A catalytic mutant",
+          "page_number": 8,
+          "box": {
+            "x": 0.0923,
+            "y": 0.5003,
+            "width": 0.8146,
+            "height": 0.0294
+          },
+          "rects": [
+            {
+              "x": 0.3649,
+              "y": 0.5003,
+              "width": 0.542,
+              "height": 0.0154
+            },
+            {
+              "x": 0.0923,
+              "y": 0.5125,
+              "width": 0.2217,
+              "height": 0.0172
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopJ6",
+          "normalized": [
+            "XopJ6"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.5305,
+            "y": 0.5424,
+            "width": 0.0439,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.5305,
+              "y": 0.5424,
+              "width": 0.0439,
+              "height": 0.0152
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas campestris pv. campestris (Xcc)",
+          "normalized": "Xanthomonas campestris pv. campestris strain CN06",
+          "page_number": 3,
+          "box": {
+            "x": 0.1105,
+            "y": 0.1714,
+            "width": 0.2694,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.1105,
+              "y": 0.1714,
+              "width": 0.2694,
+              "height": 0.0152
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RRS1-R and AtWRKY22",
+          "normalized": [
+            "RRS1-R",
+            "AtWRKY22"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.5547,
+            "y": 0.231,
+            "width": 0.1052,
+            "height": 0.1867
+          },
+          "rects": [
+            {
+              "x": 0.5547,
+              "y": 0.231,
+              "width": 0.0754,
+              "height": 0.0152
+            },
+            {
+              "x": 0.5566,
+              "y": 0.4025,
+              "width": 0.0697,
+              "height": 0.0152
+            },
+            {
+              "x": 0.6309,
+              "y": 0.245,
+              "width": 0.0289,
+              "height": 0.0152
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "3.2694 578 0.2288 0.0293 61 15.02",
+          "page_number": 11,
+          "box": {
+            "x": 0.348,
+            "y": 0.1865,
+            "width": 0.4339,
+            "height": 0.014
+          },
+          "rects": [
+            {
+              "x": 0.348,
+              "y": 0.1865,
+              "width": 0.4339,
+              "height": 0.014
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "XopJ6 targets defensive WRKY TFs by acetylation",
+          "page_number": 8,
+          "box": {
+            "x": 0.5305,
+            "y": 0.5424,
+            "width": 0.2976,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.5305,
+              "y": 0.5424,
+              "width": 0.2976,
+              "height": 0.0152
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10909901-C4",
+    "paper_id": "PMC10909901",
+    "claim_type": "primary_experimental",
+    "doi": "10.1016/j.isci.2024.109224",
+    "pmid": "38439954",
+    "pmcid": "PMC10909901",
+    "title": "Bacterial host adaptation through sequence and structural variations of a single type III effector gene.",
+    "authors": [
+      "Lauber E",
+      "González-Fuente M",
+      "Escouboué M",
+      "Vicédo C",
+      "Luneau JS",
+      "Pouzet C",
+      "Jauneau A",
+      "Gris C",
+      "Zhang ZM",
+      "Pichereaux C",
+      "Carrère S",
+      "Deslandes L",
+      "Noël LD"
+    ],
+    "journal": "iScience",
+    "pub_date": "2024-02-15",
+    "pub_year": 2024,
+    "effector_names": [
+      "XopJ6",
+      "XopJ6CN13"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. campestris strains CN06 and CN13",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Brassica oleracea var. botrytis",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid assay",
+      "Nicotiana benthamiana FRET-FLIM",
+      "Nicotiana benthamiana Pf0-1 PTI suppression and flg22 ROS burst assays",
+      "Arabidopsis Ws-2 and cauliflower cv. Clovis inoculation"
+    ],
+    "host_targets_or_substrates": [
+      "RRS1-R",
+      "AtWRKY22"
+    ],
+    "biochemical_activity_or_function": "Natural N382K substitution disrupts WRKY-domain interaction to evade RRS1-R/RPS4 immunity while retaining catalytic-dependent PTI and ROS burst suppression",
+    "experimental_methods": [
+      "site-directed mutagenesis (C72G, N382K)",
+      "FRET-FLIM",
+      "yeast two-hybrid assay",
+      "PTI suppression (HopQ1 cell death) assay",
+      "flg22-induced ROS burst luminometry"
+    ],
+    "key_claim": "The single natural N382K substitution in XopJ6CN13 abolishes interaction with RRS1-R and AtWRKY22 and enables immune evasion in both cauliflower cv. Clovis and Arabidopsis Ws-2, whereas both XopJ6CN06 and XopJ6CN13 (but not catalytic mutant XopJ6C409A) suppress PTI and flg22-triggered ROS bursts in N. benthamiana.",
+    "quantitative_or_control_evidence": "In FRET-FLIM (Table 1), XopJ6CN13-CFP showed abolished interaction with AtWRKY22-YFP (E = -0.63%, n = 50 nuclei, p = 0.47495) and strongly reduced FRET with RRS1-R-YFP (E = 4.29%, n = 90); both XopJ6CN06 and XopJ6CN13 suppressed flg22 ROS burst (n = 16 leaf discs, 3 experiments, ANOVA Bonferroni p < 0.05) and enabled DC3000 HopQ1 cell death (8 leaves x 3 replicates).",
+    "section_locator": "Results, Figures 3C-E, 4A-C, 5C-D, and Table 1, pages 8, 10, and 11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC10909901",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10909901/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "demonstrate the critical role of the N382K substitution for XopJ6CN13 immune evasion of Xcc in both cauliflower cv. Clovis and Arabidopsis Ws-2.",
+      "fields": {
+        "key_claim": {
+          "target_text": "demonstrate the critical role of the N382K substitution for XopJ6CN13 immune evasion of Xcc in both cauliflower cv. Clovis and Arabidopsis Ws-2.",
+          "page_number": 8,
+          "box": {
+            "x": 0.0923,
+            "y": 0.8397,
+            "width": 0.8147,
+            "height": 0.0293
+          },
+          "rects": [
+            {
+              "x": 0.3084,
+              "y": 0.8397,
+              "width": 0.5985,
+              "height": 0.0162
+            },
+            {
+              "x": 0.0923,
+              "y": 0.8538,
+              "width": 0.2637,
+              "height": 0.0152
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopJ6CN13",
+          "normalized": [
+            "XopJ6",
+            "XopJ6CN13"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.4134,
+            "y": 0.7139,
+            "width": 0.0975,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.4134,
+              "y": 0.7139,
+              "width": 0.0975,
+              "height": 0.0152
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas campestris pv. campestris (Xcc)",
+          "normalized": "Xanthomonas campestris pv. campestris strains CN06 and CN13",
+          "page_number": 3,
+          "box": {
+            "x": 0.1105,
+            "y": 0.1714,
+            "width": 0.2694,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.1105,
+              "y": 0.1714,
+              "width": 0.2694,
+              "height": 0.0152
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "unable to physically interact with RRS1-R or AtWRKY22",
+          "normalized": [
+            "RRS1-R",
+            "AtWRKY22"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.5817,
+            "y": 0.7279,
+            "width": 0.3253,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.5817,
+              "y": 0.7279,
+              "width": 0.3253,
+              "height": 0.0152
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "0.63 0.47495",
+          "page_number": 11,
+          "box": {
+            "x": 0.7465,
+            "y": 0.3187,
+            "width": 0.1251,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.7465,
+              "y": 0.3187,
+              "width": 0.1251,
+              "height": 0.0205
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "alter flg22-induced ROS production in N. benthamiana",
+          "page_number": 10,
+          "box": {
+            "x": 0.3891,
+            "y": 0.6403,
+            "width": 0.3266,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.3891,
+              "y": 0.6403,
+              "width": 0.3266,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10909901-C5",
+    "paper_id": "PMC10909901",
+    "claim_type": "primary_experimental",
+    "doi": "10.1016/j.isci.2024.109224",
+    "pmid": "38439954",
+    "pmcid": "PMC10909901",
+    "title": "Bacterial host adaptation through sequence and structural variations of a single type III effector gene.",
+    "authors": [
+      "Lauber E",
+      "González-Fuente M",
+      "Escouboué M",
+      "Vicédo C",
+      "Luneau JS",
+      "Pouzet C",
+      "Jauneau A",
+      "Gris C",
+      "Zhang ZM",
+      "Pichereaux C",
+      "Carrère S",
+      "Deslandes L",
+      "Noël LD"
+    ],
+    "journal": "iScience",
+    "pub_date": "2024-02-15",
+    "pub_year": 2024,
+    "effector_names": [
+      "XopJ6"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. campestris strain CN12",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Brassica oleracea var. botrytis",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 wound inoculation",
+      "in vitro MME hrp-inducing medium RT-qPCR"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Copy number variation (CNV) modulates virulence on Arabidopsis Col-0 through gene dosage-dependent expression",
+    "experimental_methods": [
+      "serial gene deletion and 1- or 2-copy complementation",
+      "RT-qPCR",
+      "Southern blot",
+      "disease index scoring"
+    ],
+    "key_claim": "xopJ6 copy number variation across natural Xcc strains positively correlates with in vitro xopJ6 expression and aggressiveness on susceptible Arabidopsis Col-0, and serial deletions plus 1- or 2-copy native-promoter complementations in CN12R confirm gene-dosage tuning of virulence.",
+    "quantitative_or_control_evidence": "Across natural Xcc strains (excluding CN18), copy number correlated with aggressiveness on Col-0 at 7 dpi (R^2 = 0.74) and expression in hrp-inducing medium (R^2 = 0.83); in engineered CN12R series (0, 1, 2 copies), copy number, expression, and pathogenicity correlated at 0.94 < R^2 < 0.97; tac-promoter overexpression (3- to 4-fold) further increased growth.",
+    "section_locator": "Results, Figure 6A-F and Fig. S6D, pages 10-11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC10909901",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10909901/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "xopJ6 copy number, xopJ6 expression in hrp-inducing medium, and pathogenicity were again highly correlated with each other (0.94 < R2 values < 0.97, Figures 6D–6F).",
+      "fields": {
+        "key_claim": {
+          "target_text": "xopJ6 copy number, xopJ6 expression in hrp-inducing medium, and pathogenicity were again highly correlated with each other (0.94 < R2 values < 0.97, Figures 6D–6F).",
+          "page_number": 10,
+          "box": {
+            "x": 0.0923,
+            "y": 0.8399,
+            "width": 0.8146,
+            "height": 0.0432
+          },
+          "rects": [
+            {
+              "x": 0.8009,
+              "y": 0.8399,
+              "width": 0.0731,
+              "height": 0.0152
+            },
+            {
+              "x": 0.1198,
+              "y": 0.8519,
+              "width": 0.787,
+              "height": 0.0172
+            },
+            {
+              "x": 0.0923,
+              "y": 0.8678,
+              "width": 0.099,
+              "height": 0.0152
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "xopJ6",
+          "normalized": [
+            "XopJ6"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.1198,
+            "y": 0.8538,
+            "width": 0.0424,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.1198,
+              "y": 0.8538,
+              "width": 0.0424,
+              "height": 0.0152
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "CN12R",
+          "normalized": "Xanthomonas campestris pv. campestris strain CN12",
+          "page_number": 10,
+          "box": {
+            "x": 0.0923,
+            "y": 0.8259,
+            "width": 0.0479,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.0923,
+              "y": 0.8259,
+              "width": 0.0479,
+              "height": 0.0152
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "R2 = 0.74",
+          "page_number": 10,
+          "box": {
+            "x": 0.5454,
+            "y": 0.7679,
+            "width": 0.0669,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.5454,
+              "y": 0.7679,
+              "width": 0.0669,
+              "height": 0.0172
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "variations of xopJ6 copy number modulate the aggressiveness and multiplication of a Xcc strain",
+          "page_number": 11,
+          "box": {
+            "x": 0.0923,
+            "y": 0.4955,
+            "width": 0.8146,
+            "height": 0.0294
+          },
+          "rects": [
+            {
+              "x": 0.4135,
+              "y": 0.4955,
+              "width": 0.4935,
+              "height": 0.0154
+            },
+            {
+              "x": 0.0923,
+              "y": 0.5097,
+              "width": 0.0622,
+              "height": 0.0152
+            }
+          ]
+        }
+      }
+    }
+  }
+]

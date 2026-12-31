@@ -1,0 +1,784 @@
+[
+  {
+    "paper_id": "PMC12688225",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2025.2595775",
+    "pmid": "41340563",
+    "pmcid": "PMC12688225",
+    "title": "The ubiquitin system targets translocated EspH to proteasomal degradation.",
+    "authors": [
+      "Nandi I",
+      "Zlotkin-Rivkin E",
+      "Schoffman H",
+      "Aroeti B"
+    ],
+    "journal": "Gut microbes",
+    "pub_date": "2025-12-04",
+    "pub_year": 2025,
+    "bacterial_species": "Escherichia coli O127:H6 strain E2348/69 (EPEC)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC12688225-C1",
+    "effector_names": [
+      "EspH"
+    ],
+    "assay_systems": [
+      "HeLa cell infection (MOI ~100, MG132-pretreated)",
+      "streptavidin pulldown",
+      "LC-MS/MS proteomics"
+    ],
+    "host_targets_or_substrates": [
+      "host ubiquitin system (K106 ubiquitylation of EspH)"
+    ],
+    "biochemical_activity_or_function": "Translocated effector undergoes host ubiquitylation on lysine 106 (Gly-Gly mass shift of 114.044 Da)",
+    "experimental_methods": [
+      "plasmid-expressed SBP-His6-EspH complementation",
+      "streptavidin agarose pulldown",
+      "LC-MS/MS",
+      "MetaMorpheus PTM discovery"
+    ],
+    "key_claim": "LC-MS/MS analysis of translocated epitope-tagged EspHwt pulled down from MG132-pretreated HeLa cells identifies Gly-Gly ubiquitylation on lysine K106 (peptide IFSFLYGGVTK, positions 96-106), which is absent in translocated EspHK106R.",
+    "quantitative_or_control_evidence": "Quadruplicate LC-MS experiments; K106 ubiquitylation detected at 0.55% (STDEV 0.07) by peptide intensity; precursor mass 1344.710 Da vs 1230.666 Da unmodified (114.044 Da Gly-Gly shift); absent in EspHK106R. Caveat: epitope-tagged overexpressed EspH; published PDF embeds Fig 3 image in Fig 1 slot.",
+    "section_locator": "Results, Figure 1A-B caption, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC12688225",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12688225/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Ubiquitylation at K106 was not observed in the translocated EspHK106R mutant (Table S2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Ubiquitylation at K106 was not observed in the translocated EspHK106R mutant (Table S2).",
+          "page_number": 6,
+          "box": {
+            "x": 0.1176,
+            "y": 0.0634,
+            "width": 0.7648,
+            "height": 0.0347
+          },
+          "rects": [
+            {
+              "x": 0.3634,
+              "y": 0.0634,
+              "width": 0.519,
+              "height": 0.0193
+            },
+            {
+              "x": 0.1176,
+              "y": 0.0799,
+              "width": 0.1456,
+              "height": 0.0183
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EspH",
+          "normalized": [
+            "EspH"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.1729,
+            "y": 0.1126,
+            "width": 0.05,
+            "height": 0.0183
+          },
+          "rects": [
+            {
+              "x": 0.1729,
+              "y": 0.1126,
+              "width": 0.05,
+              "height": 0.0183
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "EPEC O127:H6 (strain E2348/69)",
+          "normalized": "Escherichia coli O127:H6 strain E2348/69 (EPEC)",
+          "page_number": 3,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2207,
+            "width": 0.7648,
+            "height": 0.0346
+          },
+          "rects": [
+            {
+              "x": 0.7191,
+              "y": 0.2207,
+              "width": 0.1633,
+              "height": 0.0183
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2371,
+              "width": 0.0767,
+              "height": 0.0183
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "consistently detected across all replicates at 0.55% (STDEV 0.07), as estimated from peptide intensities.",
+          "page_number": 6,
+          "box": {
+            "x": 0.1176,
+            "y": 0.1126,
+            "width": 0.7648,
+            "height": 0.0347
+          },
+          "rects": [
+            {
+              "x": 0.3042,
+              "y": 0.1126,
+              "width": 0.5782,
+              "height": 0.0183
+            },
+            {
+              "x": 0.1176,
+              "y": 0.129,
+              "width": 0.1843,
+              "height": 0.0183
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Precursor mass of the parent ion is 1344.710, which represents a mass shift of 114.044 Da from the unmodified sequence",
+          "page_number": 6,
+          "box": {
+            "x": 0.1176,
+            "y": 0.8024,
+            "width": 0.7648,
+            "height": 0.0309
+          },
+          "rects": [
+            {
+              "x": 0.4672,
+              "y": 0.8024,
+              "width": 0.4152,
+              "height": 0.017
+            },
+            {
+              "x": 0.1176,
+              "y": 0.8162,
+              "width": 0.3598,
+              "height": 0.017
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "ubiquitylation on lysine K106",
+          "normalized": [
+            "host ubiquitin system (K106 ubiquitylation of EspH)"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.652,
+            "y": 0.9151,
+            "width": 0.2304,
+            "height": 0.0183
+          },
+          "rects": [
+            {
+              "x": 0.652,
+              "y": 0.9151,
+              "width": 0.2304,
+              "height": 0.0183
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC12688225",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2025.2595775",
+    "pmid": "41340563",
+    "pmcid": "PMC12688225",
+    "title": "The ubiquitin system targets translocated EspH to proteasomal degradation.",
+    "authors": [
+      "Nandi I",
+      "Zlotkin-Rivkin E",
+      "Schoffman H",
+      "Aroeti B"
+    ],
+    "journal": "Gut microbes",
+    "pub_date": "2025-12-04",
+    "pub_year": 2025,
+    "bacterial_species": "Escherichia coli O127:H6 strain E2348/69 (EPEC)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC12688225-C2",
+    "effector_names": [
+      "EspH"
+    ],
+    "assay_systems": [
+      "HeLa cell infection (MOI ~100, MG132-pretreated)",
+      "streptavidin pulldown",
+      "immunoblot analysis"
+    ],
+    "host_targets_or_substrates": [
+      "host ubiquitin (mono-/polyubiquitin chains)"
+    ],
+    "biochemical_activity_or_function": "Translocated EspHwt is polyubiquitylated in a K106-dependent manner inside host cells",
+    "experimental_methods": [
+      "streptavidin agarose pulldown",
+      "anti-mono/polyubiquitin (FK2) immunoblot",
+      "anti-SBP immunoblot",
+      "K106R mutagenesis"
+    ],
+    "key_claim": "Immunoblotting of streptavidin-precipitated translocated EspH from EPEC-infected HeLa cells with anti-ubiquitin FK2 antibodies detects high-molecular-weight polyubiquitin bands with EPEC-ΔespH/pEspHwt, but not with EPEC-ΔespH or EPEC-ΔespH/pEspHK106R.",
+    "quantitative_or_control_evidence": "3 independent experiments reported in Fig 1C caption; negative controls EPEC-ΔespH and EPEC-ΔespH/pEspHK106R; cell lysates probed with FK2 and anti-α-tubulin as loading/input controls. Caveat: published PDF mistakenly embeds Fig 3 graphic in Fig 1 slot (blot not visually verifiable).",
+    "section_locator": "Results, Figure 1C caption, page 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC12688225",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12688225/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "multiple protein bands at the high molecular weight range when EspH was pulled down from cells infected with EPEC-ΔespH/pEspHwt, but not from cells infected with EPEC-ΔespH, or cells infected with EPEC-ΔespH/pEspHK106R",
+      "fields": {
+        "key_claim": {
+          "target_text": "multiple protein bands at the high molecular weight range when EspH was pulled down from cells infected with EPEC-ΔespH/pEspHwt, but not from cells infected with EPEC-ΔespH, or cells infected with EPEC-ΔespH/pEspHK106R",
+          "page_number": 6,
+          "box": {
+            "x": 0.1176,
+            "y": 0.1945,
+            "width": 0.7648,
+            "height": 0.052
+          },
+          "rects": [
+            {
+              "x": 0.2483,
+              "y": 0.1945,
+              "width": 0.6342,
+              "height": 0.0183
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2109,
+              "width": 0.7648,
+              "height": 0.0183
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2272,
+              "width": 0.2937,
+              "height": 0.0193
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EspH",
+          "normalized": [
+            "EspH"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.1176,
+            "y": 0.8994,
+            "width": 0.0375,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.8994,
+              "width": 0.0375,
+              "height": 0.017
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "EPEC O127:H6 (strain E2348/69)",
+          "normalized": "Escherichia coli O127:H6 strain E2348/69 (EPEC)",
+          "page_number": 3,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2207,
+            "width": 0.7648,
+            "height": 0.0346
+          },
+          "rects": [
+            {
+              "x": 0.7191,
+              "y": 0.2207,
+              "width": 0.1633,
+              "height": 0.0183
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2371,
+              "width": 0.0767,
+              "height": 0.0183
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Representative gels from 3 independent experiments are shown.",
+          "page_number": 6,
+          "box": {
+            "x": 0.1176,
+            "y": 0.8994,
+            "width": 0.7648,
+            "height": 0.0309
+          },
+          "rects": [
+            {
+              "x": 0.7536,
+              "y": 0.8994,
+              "width": 0.1288,
+              "height": 0.017
+            },
+            {
+              "x": 0.1176,
+              "y": 0.9132,
+              "width": 0.29,
+              "height": 0.017
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Translocated EspHwt, but not EspHK106R, is modified with polyubiquitin identified by IB.",
+          "page_number": 6,
+          "box": {
+            "x": 0.221,
+            "y": 0.8439,
+            "width": 0.5574,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.221,
+              "y": 0.8439,
+              "width": 0.5574,
+              "height": 0.017
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "polyubiquitin",
+          "normalized": [
+            "host ubiquitin (mono-/polyubiquitin chains)"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.1176,
+            "y": 0.8855,
+            "width": 0.0943,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.8855,
+              "width": 0.0943,
+              "height": 0.017
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC12688225",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2025.2595775",
+    "pmid": "41340563",
+    "pmcid": "PMC12688225",
+    "title": "The ubiquitin system targets translocated EspH to proteasomal degradation.",
+    "authors": [
+      "Nandi I",
+      "Zlotkin-Rivkin E",
+      "Schoffman H",
+      "Aroeti B"
+    ],
+    "journal": "Gut microbes",
+    "pub_date": "2025-12-04",
+    "pub_year": 2025,
+    "bacterial_species": "Escherichia coli O127:H6 strain E2348/69 (EPEC)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC12688225-C3",
+    "effector_names": [
+      "EspH"
+    ],
+    "assay_systems": [
+      "HeLa cell infection",
+      "semi-polarized Caco-2BBe human intestinal epithelial cell infection",
+      "streptavidin pulldown",
+      "immunoblot analysis"
+    ],
+    "host_targets_or_substrates": [
+      "host proteasome (26S proteasome / UPS)"
+    ],
+    "biochemical_activity_or_function": "Subject to K106- and MG132-sensitive proteasomal degradation after translocation into host epithelial cells",
+    "experimental_methods": [
+      "gentamicin chase degradation time-course (0-240 min)",
+      "proteasome inhibition (MG132, 10 µM)",
+      "K106R mutagenesis",
+      "anti-SBP and anti-α-tubulin immunoblot"
+    ],
+    "key_claim": "After translocation into either HeLa or semi-polarized Caco-2BBe cells, epitope-tagged EspHwt undergoes time-dependent degradation (depleted over 0-240 min post-gentamicin), whereas both EspHK106R and EspHwt in MG132-pretreated (10 µM) cells remain stable.",
+    "quantitative_or_control_evidence": "3 independent experiments (mean ± SE, EspH normalized to α-tubulin and time 0); Fig 2B-C show statistically significant depletion of EspHwt (*** to **** by 60-240 min in HeLa and Caco-2BBe) while EspHK106R and EspHwt+MG132 remain ns at all time points.",
+    "section_locator": "Results, Figure 2B-C, pages 4 and 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC12688225",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12688225/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Data in Figure 2B show a time-dependent diminishment of EspHwt but not the EspHK106R protein band levels",
+      "fields": {
+        "key_claim": {
+          "target_text": "Data in Figure 2B show a time-dependent diminishment of EspHwt but not the EspHK106R protein band levels",
+          "page_number": 7,
+          "box": {
+            "x": 0.1176,
+            "y": 0.3201,
+            "width": 0.7648,
+            "height": 0.0356
+          },
+          "rects": [
+            {
+              "x": 0.5779,
+              "y": 0.3201,
+              "width": 0.3046,
+              "height": 0.0183
+            },
+            {
+              "x": 0.1176,
+              "y": 0.3364,
+              "width": 0.5238,
+              "height": 0.0193
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EspHwt",
+          "normalized": [
+            "EspH"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.3209,
+            "y": 0.4184,
+            "width": 0.0596,
+            "height": 0.0192
+          },
+          "rects": [
+            {
+              "x": 0.3209,
+              "y": 0.4184,
+              "width": 0.0596,
+              "height": 0.0192
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "EPEC O127:H6 (strain E2348/69)",
+          "normalized": "Escherichia coli O127:H6 strain E2348/69 (EPEC)",
+          "page_number": 3,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2207,
+            "width": 0.7648,
+            "height": 0.0346
+          },
+          "rects": [
+            {
+              "x": 0.7191,
+              "y": 0.2207,
+              "width": 0.1633,
+              "height": 0.0183
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2371,
+              "width": 0.0767,
+              "height": 0.0183
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Representative gels from 3 independent experiments are shown.",
+          "page_number": 4,
+          "box": {
+            "x": 0.18,
+            "y": 0.8855,
+            "width": 0.4141,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.18,
+              "y": 0.8855,
+              "width": 0.4141,
+              "height": 0.017
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "EspHwt, but not EspHK106R, is subjected to proteasomal degradation",
+          "page_number": 4,
+          "box": {
+            "x": 0.1887,
+            "y": 0.8578,
+            "width": 0.4285,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.1887,
+              "y": 0.8578,
+              "width": 0.4285,
+              "height": 0.017
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "proteasomal degradation",
+          "normalized": [
+            "host proteasome (26S proteasome / UPS)"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.4652,
+            "y": 0.4184,
+            "width": 0.2697,
+            "height": 0.0183
+          },
+          "rects": [
+            {
+              "x": 0.4652,
+              "y": 0.4184,
+              "width": 0.2697,
+              "height": 0.0183
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC12688225",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2025.2595775",
+    "pmid": "41340563",
+    "pmcid": "PMC12688225",
+    "title": "The ubiquitin system targets translocated EspH to proteasomal degradation.",
+    "authors": [
+      "Nandi I",
+      "Zlotkin-Rivkin E",
+      "Schoffman H",
+      "Aroeti B"
+    ],
+    "journal": "Gut microbes",
+    "pub_date": "2025-12-04",
+    "pub_year": 2025,
+    "bacterial_species": "Escherichia coli O127:H6 strain E2348/69 (EPEC)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC12688225-C4",
+    "effector_names": [
+      "EspH"
+    ],
+    "assay_systems": [
+      "HeLa cell infection",
+      "semi-polarized Caco-2BBe human intestinal epithelial cell infection",
+      "PI-uptake assay",
+      "LDH-release cytotoxicity assay"
+    ],
+    "host_targets_or_substrates": [
+      "host proteasome (26S proteasome / UPS)"
+    ],
+    "biochemical_activity_or_function": "Proteasomal degradation limits EspH-induced lytic host cell cytotoxicity (measured by PI uptake and LDH release)",
+    "experimental_methods": [
+      "propidium iodide (PI) uptake kinetics (0-300 min)",
+      "LDH release assay (120 min)",
+      "proteasome inhibition (MG132, 10 µM)",
+      "K106R mutagenesis"
+    ],
+    "key_claim": "Both translocated EspHK106R and EspHwt in MG132-pretreated (10 µM) cells trigger significantly higher host cell cytotoxicity than EspHwt in untreated cells, as shown by PI uptake in HeLa cells (300 min) and LDH release in HeLa and Caco-2BBe cells (120 min).",
+    "quantitative_or_control_evidence": "Mean ± SE of 9 independent measurements (one-way ANOVA with Bonferroni multiple-comparison test); Fig 3A (HeLa PI uptake, T=300 min), 3B (HeLa LDH), and 3C (Caco-2BBe LDH) show EspHK106R vs EspHwt **** and EspHwt+MG132 vs EspHwt ** (HeLa) or **** (Caco-2BBe), with EspHK106R vs EspHwt+MG132 ns.",
+    "section_locator": "Results, Figure 3A-C, pages 5 and 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC12688225",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12688225/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "The results also show higher PI uptake and LDH-release levels in cells infected with the ubiquitylation-deficient EspHK106R mutant compared to the wild-type effector",
+      "fields": {
+        "key_claim": {
+          "target_text": "higher PI uptake and LDH-release levels in cells infected with the ubiquitylation-deficient EspHK106R mutant compared to the wild-type effector",
+          "page_number": 7,
+          "box": {
+            "x": 0.1176,
+            "y": 0.6749,
+            "width": 0.7648,
+            "height": 0.0346
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.6749,
+              "width": 0.7648,
+              "height": 0.0193
+            },
+            {
+              "x": 0.1176,
+              "y": 0.6913,
+              "width": 0.3339,
+              "height": 0.0183
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EspH",
+          "normalized": [
+            "EspH"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.2124,
+            "y": 0.1781,
+            "width": 0.046,
+            "height": 0.0183
+          },
+          "rects": [
+            {
+              "x": 0.2124,
+              "y": 0.1781,
+              "width": 0.046,
+              "height": 0.0183
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "EPEC O127:H6 (strain E2348/69)",
+          "normalized": "Escherichia coli O127:H6 strain E2348/69 (EPEC)",
+          "page_number": 3,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2207,
+            "width": 0.7648,
+            "height": 0.0346
+          },
+          "rects": [
+            {
+              "x": 0.7191,
+              "y": 0.2207,
+              "width": 0.1633,
+              "height": 0.0183
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2371,
+              "width": 0.0767,
+              "height": 0.0183
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Results are the mean ± SE of 9 independent measurements.",
+          "page_number": 5,
+          "box": {
+            "x": 0.1176,
+            "y": 0.4366,
+            "width": 0.7648,
+            "height": 0.0309
+          },
+          "rects": [
+            {
+              "x": 0.7129,
+              "y": 0.4366,
+              "width": 0.1695,
+              "height": 0.017
+            },
+            {
+              "x": 0.1176,
+              "y": 0.4505,
+              "width": 0.2167,
+              "height": 0.017
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "increased PI uptake and LDH release levels in cells treated with MG132 and infected with EPEC-ΔespH/pEspHwt.",
+          "page_number": 7,
+          "box": {
+            "x": 0.1176,
+            "y": 0.7241,
+            "width": 0.7648,
+            "height": 0.0346
+          },
+          "rects": [
+            {
+              "x": 0.4642,
+              "y": 0.7241,
+              "width": 0.4183,
+              "height": 0.0183
+            },
+            {
+              "x": 0.1176,
+              "y": 0.7404,
+              "width": 0.4039,
+              "height": 0.0183
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "proteasomal degradation",
+          "normalized": [
+            "host proteasome (26S proteasome / UPS)"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.5491,
+            "y": 0.2372,
+            "width": 0.2055,
+            "height": 0.0183
+          },
+          "rects": [
+            {
+              "x": 0.5491,
+              "y": 0.2372,
+              "width": 0.2055,
+              "height": 0.0183
+            }
+          ]
+        }
+      }
+    }
+  }
+]

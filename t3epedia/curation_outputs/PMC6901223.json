@@ -1,0 +1,640 @@
+[
+  {
+    "claim_id": "PMC6901223-C1",
+    "paper_id": "PMC6901223",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.pone.0226126",
+    "pmid": "31815949",
+    "pmcid": "PMC6901223",
+    "title": "The Salmonella type III effector SpvC triggers the reverse transmigration of infected cells into the bloodstream.",
+    "authors": [
+      "Gopinath A",
+      "Allen TA",
+      "Bridgwater CJ",
+      "Young CM",
+      "Worley MJ"
+    ],
+    "journal": "PloS one",
+    "pub_date": "2019-12-09",
+    "pub_year": 2019,
+    "effector_names": [
+      "SPI-2 effectors"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in_vitro blind well reverse transmigration assay (murine C166 endothelial monolayer and bone marrow-derived dendritic cells)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Stimulates basal-to-apical reverse transmigration of infected dendritic cells across endothelial monolayers",
+    "experimental_methods": [
+      "transwell/blind well reverse transmigration assay",
+      "P22 transduction mutagenesis",
+      "gentamicin protection assay",
+      "CFU plating",
+      "FITC-dextran monolayer integrity control"
+    ],
+    "key_claim": "A Salmonella Typhimurium 14028s SPI-2 T3SS structural mutant (ssaK::km, in ΔsipB background) unable to secrete SPI-2 effectors exhibits a 10.5-fold defect in stimulating reverse transmigration of infected murine bone marrow-derived dendritic cells across C166 endothelial monolayers compared with SPI-2+ bacteria.",
+    "quantitative_or_control_evidence": "10.5-fold defect vs SPI-2+ wild-type background (Fig 3, quadruplicate on two independent occasions, p < 0.01); bacterial survival in dendritic cells showed no difference at 7 h (S1 Fig) and endothelial monolayers excluded >99.9% of FITC-dextran beads and non-invasive E. coli (S2 Fig).",
+    "section_locator": "Results, Figure 3, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6901223",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6901223/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "We observed a very large 10.5-fold defect however in our reverse transmigration assay",
+      "fields": {
+        "key_claim": {
+          "target_text": "We observed a very large 10.5-fold defect however in our reverse transmigration assay",
+          "page_number": 5,
+          "box": {
+            "x": 0.3587,
+            "y": 0.8784,
+            "width": 0.5643,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.3587,
+              "y": 0.8784,
+              "width": 0.5643,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SPI-2 effectors",
+          "normalized": [
+            "SPI-2 effectors"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.4616,
+            "y": 0.4563,
+            "width": 0.1014,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.4616,
+              "y": 0.4563,
+              "width": 0.1014,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium 14028s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 14028s",
+          "page_number": 11,
+          "box": {
+            "x": 0.3431,
+            "y": 0.3249,
+            "width": 0.1631,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3431,
+              "y": 0.3249,
+              "width": 0.1631,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "This experiment was performed in quadruplicate on two independent occasions.",
+          "page_number": 6,
+          "box": {
+            "x": 0.2871,
+            "y": 0.6275,
+            "width": 0.4226,
+            "height": 0.0147
+          },
+          "rects": [
+            {
+              "x": 0.2871,
+              "y": 0.6275,
+              "width": 0.4226,
+              "height": 0.0147
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SPI-2 stimulates reverse transmigration",
+          "page_number": 6,
+          "box": {
+            "x": 0.4062,
+            "y": 0.6155,
+            "width": 0.3509,
+            "height": 0.0141
+          },
+          "rects": [
+            {
+              "x": 0.4062,
+              "y": 0.6155,
+              "width": 0.0353,
+              "height": 0.0141
+            },
+            {
+              "x": 0.6329,
+              "y": 0.6155,
+              "width": 0.1241,
+              "height": 0.0141
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6901223-C2",
+    "paper_id": "PMC6901223",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.pone.0226126",
+    "pmid": "31815949",
+    "pmcid": "PMC6901223",
+    "title": "The Salmonella type III effector SpvC triggers the reverse transmigration of infected cells into the bloodstream.",
+    "authors": [
+      "Gopinath A",
+      "Allen TA",
+      "Bridgwater CJ",
+      "Young CM",
+      "Worley MJ"
+    ],
+    "journal": "PloS one",
+    "pub_date": "2019-12-09",
+    "pub_year": 2019,
+    "effector_names": [
+      "SpvC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in_vitro blind well reverse transmigration competition assay (murine C166 endothelial monolayer and bone marrow-derived dendritic cells)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Triggers reverse transmigration of Salmonella-infected dendritic cells in vitro",
+    "experimental_methods": [
+      "in_vitro reverse transmigration competition assay",
+      "in-frame deletion mutagenesis",
+      "plasmid complementation (pACYC184)",
+      "CFU plating on selective media"
+    ],
+    "key_claim": "An in-frame deletion of spvC (in a sipB::km background) causes a 4.2-fold defect relative to wild type in the in vitro dendritic cell reverse transmigration competition assay, and this defect is complemented by ectopic expression of SpvC.",
+    "quantitative_or_control_evidence": "4.2-fold defect vs wild type (input ratio ~1:1); five replicates performed on four independent occasions, p < 0.05; complemented by ectopic SpvC expression (Fig 4).",
+    "section_locator": "Results, Figure 4, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6901223",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6901223/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "ΔspvC however displayed a 4.2-fold defect.",
+      "fields": {
+        "key_claim": {
+          "target_text": "We were able to complement the phenotype with ectopic expression of SpvC in the mutant background.",
+          "page_number": 8,
+          "box": {
+            "x": 0.3235,
+            "y": 0.1937,
+            "width": 0.5765,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.5243,
+              "y": 0.1937,
+              "width": 0.3757,
+              "height": 0.0171
+            },
+            {
+              "x": 0.3235,
+              "y": 0.2101,
+              "width": 0.3087,
+              "height": 0.0164
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SpvC",
+          "normalized": [
+            "SpvC"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.8465,
+            "y": 0.3978,
+            "width": 0.041,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.8465,
+              "y": 0.3978,
+              "width": 0.041,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium 14028s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 14028s",
+          "page_number": 11,
+          "box": {
+            "x": 0.3431,
+            "y": 0.3249,
+            "width": 0.1631,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3431,
+              "y": 0.3249,
+              "width": 0.1631,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "ΔspvC however displayed a 4.2-fold defect.",
+          "page_number": 7,
+          "box": {
+            "x": 0.7304,
+            "y": 0.8591,
+            "width": 0.1908,
+            "height": 0.0141
+          },
+          "rects": [
+            {
+              "x": 0.7304,
+              "y": 0.8591,
+              "width": 0.1908,
+              "height": 0.0141
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "spvC triggers reverse transmigration in a competition assay.",
+          "page_number": 8,
+          "box": {
+            "x": 0.3537,
+            "y": 0.1607,
+            "width": 0.5902,
+            "height": 0.0503
+          },
+          "rects": [
+            {
+              "x": 0.7273,
+              "y": 0.1607,
+              "width": 0.2165,
+              "height": 0.0177
+            },
+            {
+              "x": 0.7723,
+              "y": 0.1773,
+              "width": 0.0804,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3537,
+              "y": 0.1937,
+              "width": 0.1235,
+              "height": 0.0174
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6901223-C3",
+    "paper_id": "PMC6901223",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.pone.0226126",
+    "pmid": "31815949",
+    "pmcid": "PMC6901223",
+    "title": "The Salmonella type III effector SpvC triggers the reverse transmigration of infected cells into the bloodstream.",
+    "authors": [
+      "Gopinath A",
+      "Allen TA",
+      "Bridgwater CJ",
+      "Young CM",
+      "Worley MJ"
+    ],
+    "journal": "PloS one",
+    "pub_date": "2019-12-09",
+    "pub_year": 2019,
+    "effector_names": [
+      "SrfH",
+      "SpvB"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in_vitro blind well reverse transmigration assay and competition assay (murine C166 endothelial monolayer and bone marrow-derived dendritic cells)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "No detectable requirement for in vitro dendritic cell reverse transmigration in tested assays",
+    "experimental_methods": [
+      "in_vitro reverse transmigration single-strain assay",
+      "in_vitro reverse transmigration competition assay",
+      "transposon disruption and in-frame deletion mutagenesis",
+      "CFU plating"
+    ],
+    "key_claim": "Disruption of srfH (srfH::MudJ) or in-frame deletion of spvB (ΔspvB) has a negligible, non-significant effect on dendritic cell reverse transmigration in vitro in competition assays (and srfH::MudJ also shows no defect in single-strain assays).",
+    "quantitative_or_control_evidence": "Both srfH and spvB marked NS (not significant) in Fig 4 competition assay (5 replicates, 4 independent occasions) and srfH::MudJ showed no statistically significant defect in Fig 3 single-strain assay (quadruplicate, 2 independent occasions).",
+    "section_locator": "Results, Figures 3-4, pages 5, 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6901223",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6901223/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "In this competition assay, srfH and spvB had a negligible effect.",
+      "fields": {
+        "key_claim": {
+          "target_text": "In this competition assay, srfH and spvB had a negligible effect.",
+          "page_number": 7,
+          "box": {
+            "x": 0.3687,
+            "y": 0.8591,
+            "width": 0.3303,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.3687,
+              "y": 0.8591,
+              "width": 0.3303,
+              "height": 0.0152
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "srfH and spvB",
+          "normalized": [
+            "SrfH",
+            "SpvB"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.5034,
+            "y": 0.8591,
+            "width": 0.078,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.5034,
+              "y": 0.8591,
+              "width": 0.078,
+              "height": 0.0152
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium 14028s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 14028s",
+          "page_number": 11,
+          "box": {
+            "x": 0.3431,
+            "y": 0.3249,
+            "width": 0.1631,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3431,
+              "y": 0.3249,
+              "width": 0.1631,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Five replicates of each competition assay were performed on four independent occasions.",
+          "page_number": 7,
+          "box": {
+            "x": 0.1537,
+            "y": 0.8712,
+            "width": 0.4666,
+            "height": 0.0149
+          },
+          "rects": [
+            {
+              "x": 0.1537,
+              "y": 0.8712,
+              "width": 0.4666,
+              "height": 0.0149
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "We were unable to detect a defect in our reverse transmigration assay for the srfH mutant",
+          "page_number": 5,
+          "box": {
+            "x": 0.3431,
+            "y": 0.8127,
+            "width": 0.5891,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3431,
+              "y": 0.8127,
+              "width": 0.5891,
+              "height": 0.0177
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6901223-C4",
+    "paper_id": "PMC6901223",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.pone.0226126",
+    "pmid": "31815949",
+    "pmcid": "PMC6901223",
+    "title": "The Salmonella type III effector SpvC triggers the reverse transmigration of infected cells into the bloodstream.",
+    "authors": [
+      "Gopinath A",
+      "Allen TA",
+      "Bridgwater CJ",
+      "Young CM",
+      "Worley MJ"
+    ],
+    "journal": "PloS one",
+    "pub_date": "2019-12-09",
+    "pub_year": 2019,
+    "effector_names": [
+      "SpvC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "native host infection (female C57BL/6J mouse oral gavage)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Promotes early extra-intestinal dissemination from the gastrointestinal tract into peripheral blood",
+    "experimental_methods": [
+      "oral gavage mouse infection",
+      "heart puncture blood recovery",
+      "detergent lysis and XLD agar CFU plating",
+      "in-frame deletion mutagenesis",
+      "plasmid complementation (pACYC184)"
+    ],
+    "key_claim": "In orally inoculated C57BL/6J mice, an in-frame spvC deletion (14028s ΔspvC) exhibits a 6.5-fold defect relative to wild-type Salmonella Typhimurium in reaching the bloodstream within 30 minutes post-infection, and plasmid-borne SpvC expression (pACYC184 + spvC) complements the defect.",
+    "quantitative_or_control_evidence": "6.5-fold defect for ΔspvC vs wild-type 14028s (p < 0.05) and significant rescue by ΔspvC + pACYC184 + spvC vs empty vector (p < 0.05); groups of 5-8 mice infected with 1 x 10^9 cells on at least three independent occasions (Fig 5).",
+    "section_locator": "Results, Figure 5, page 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6901223",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6901223/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "ΔspvC displayed a 6.5-fold defect versus wild type S. Typhimurium.",
+      "fields": {
+        "key_claim": {
+          "target_text": "ΔspvC displayed a 6.5-fold defect versus wild type S. Typhimurium.",
+          "page_number": 8,
+          "box": {
+            "x": 0.4244,
+            "y": 0.8322,
+            "width": 0.3535,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.4244,
+              "y": 0.8322,
+              "width": 0.3535,
+              "height": 0.0168
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SpvC",
+          "normalized": [
+            "SpvC"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.1877,
+            "y": 0.8219,
+            "width": 0.0325,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.1877,
+              "y": 0.8219,
+              "width": 0.0325,
+              "height": 0.0152
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium 14028s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 14028s",
+          "page_number": 11,
+          "box": {
+            "x": 0.3431,
+            "y": 0.3249,
+            "width": 0.1631,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3431,
+              "y": 0.3249,
+              "width": 0.1631,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "These infections were performed on at least three independent occasions.",
+          "page_number": 8,
+          "box": {
+            "x": 0.1537,
+            "y": 0.8579,
+            "width": 0.7396,
+            "height": 0.0262
+          },
+          "rects": [
+            {
+              "x": 0.564,
+              "y": 0.8579,
+              "width": 0.3293,
+              "height": 0.0147
+            },
+            {
+              "x": 0.1537,
+              "y": 0.8699,
+              "width": 0.0593,
+              "height": 0.0141
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SpvC promotes early extra-intestinal dissemination",
+          "page_number": 8,
+          "box": {
+            "x": 0.3235,
+            "y": 0.2433,
+            "width": 0.4255,
+            "height": 0.0196
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.2433,
+              "width": 0.4255,
+              "height": 0.0196
+            }
+          ]
+        }
+      }
+    }
+  }
+]

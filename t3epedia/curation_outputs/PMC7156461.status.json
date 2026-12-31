@@ -1,0 +1,14 @@
+{
+  "paper_id": "PMC7156461",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_fields": 0,
+  "interaction_mode": "pathogen_plant",
+  "bacterial_species": "Pseudomonas syringae pv. tomato DC3000",
+  "effectors": [
+    "HopQ"
+  ],
+  "notes": "Curated 5 atomic primary_experimental claims from Results/Figures 1-6 (gold OA, pmc_s3, CC BY). Strictly separated interaction_mode (pathogen_plant) and native_hosts (Solanum lycopersicum, Arabidopsis thaliana) from heterologous mammalian assay_systems (B16F10 mouse melanoma, SK-MEL-2/SK-MEL-28/UACC-257 human melanoma, C57BL/6 mouse tail-vein metastasis). Covers motility/invasion suppression without cytotoxicity (C1), Ser51 phosphorylation and 14-3-3 binding requirement (C2), post-transcriptional vimentin destabilization and NH-domain co-IP modulated by 14-3-3 (C3), p62-dependent selective autophagic degradation blocked by BafA1/CQ and ATG5/ATG7 siRNA (C4), and reduced in vivo lung metastasis nodules in C57BL/6 mice (C5). Noted minor Matrigel concentration discrepancy between Methods p. 3 (0.5 mg/ml) and Fig. 1b,c/2g,h captions (10 mg/ml)."
+}

@@ -1,0 +1,1026 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.08.13.744596-C1",
+    "preprint_id": "biorxiv_10.64898_2026.08.13.744596",
+    "paper_id": "biorxiv_10.64898_2026.08.13.744596",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.08.13.744596",
+    "server": "biorxiv",
+    "v1_date": "2026-08-17",
+    "title": "Chaperone structure is not a sufficient determinant for the hierarchy of substrate secretion in bacterial type III secretion systems",
+    "authors": [
+      "Pais SV",
+      "Fauser P",
+      "Schroth S",
+      "Joiner J",
+      "Poncet E",
+      "Schminke S",
+      "Hartmann M",
+      "Wagner S"
+    ],
+    "effector_names": [
+      "SseF",
+      "PipB2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain NCTC 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "SPI-2-inducing culture split-NanoLuc secretion assay",
+      "HeLa-LgBiT split-NanoLuc injection assay",
+      "HeLa-LgBiT intracellular CFU replication assay (16 h p.i.)",
+      "whole-cell SDS-PAGE immunoblot"
+    ],
+    "host_targets_or_substrates": [
+      "SscB (cognate bacterial T3SS chaperone)"
+    ],
+    "biochemical_activity_or_function": "Genomic linkage of sscB upstream of sseF promotes SseF protein stability, T3SS-2 secretion, host-cell injection, and intracellular replication, bypassed by in-trans SscB overexpression without altering PipB2 secretion.",
+    "experimental_methods": [
+      "chromosomal allelic exchange and plasmid gene-order inversion",
+      "split-NanoLuc HiBiT/LgBiT secretion and translocation luminometry",
+      "16 h intracellular CFU enumeration",
+      "anti-HA/anti-FLAG immunoblotting"
+    ],
+    "key_claim": "Reversing the native sscB-sseF gene order on plasmids reduces SseF secretion to 62 ± 12%, HeLa-LgBiT injection to 5 ± 3%, and 16 h intracellular CFU by more than four-fold, and reversing it chromosomally reduces SscB/SseF levels and SseF secretion to 46 ± 11%; in-trans SscB overexpression restores SseF levels and secretion regardless of gene order without altering chromosomal PipB2 expression or secretion.",
+    "quantitative_or_control_evidence": "pSseF-SscB vs pSscB-SseF: secretion 62 ± 12%, injection 5 ± 3%, >4-fold CFU drop at 16 h p.i. (Fig. 1C-E); chrSseF-SscB secretion 46 ± 11% (Fig. 1H); zero secretion/injection in pSseF-only and T3SS-2-deficient sscB ssaV controls; PipB2 control n=4, one-way ANOVA P>0.05 (Fig. S3).",
+    "section_locator": "Results ('The genomic location of sscB directly upstream sseF facilitates secretion of SseF'), Figure 1A-K, Figure S3, pages 5-8, 34",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Combines plasmid and chromosomal gene-order inversions, split-NanoLuc secretion/injection, 16 h CFU assays, ssaV/chaperone-null controls, and PipB2 specificity control for SPI-2 transmembrane effector SseF, which is unrepresented in the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.08.13.744596",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.08.13.744596/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "The change in gene order (pSseF-SscB) led to a drastic decrease in translocated SseF, dropping to 5 ± 3 % compared to the original gene order (pSscB-SseF) (Fig. 1D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The change in gene order (pSseF-SscB) led to a drastic decrease in translocated SseF, dropping to 5 ± 3 % compared to the original gene order (pSscB-SseF) (Fig. 1D).",
+          "page_number": 5,
+          "box": {
+            "x": 0.1176,
+            "y": 0.6856,
+            "width": 0.7651,
+            "height": 0.0647
+          },
+          "rects": [
+            {
+              "x": 0.3463,
+              "y": 0.6856,
+              "width": 0.5364,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.7081,
+              "width": 0.765,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.7309,
+              "width": 0.0841,
+              "height": 0.0194
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "we evaluated the effect of overexpressing SscB in trans on the secretion of PipB2, a T3S effector secreted through T3SS-2.",
+          "normalized": [
+            "SseF",
+            "PipB2"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.1176,
+            "y": 0.3766,
+            "width": 0.765,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.4206,
+              "y": 0.3766,
+              "width": 0.462,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.3991,
+              "width": 0.5798,
+              "height": 0.0194
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "published Salmonella Typhimurium NCTC 12023 strain",
+          "normalized": "Salmonella enterica serovar Typhimurium strain NCTC 12023",
+          "page_number": 29,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2323,
+            "width": 0.765,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.4733,
+              "y": 0.2323,
+              "width": 0.4093,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2549,
+              "width": 0.0571,
+              "height": 0.0194
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Secretion of SseF decreased to 46 ± 11% upon change of gene order (chrSscF-SscB) (Fig. 1H)",
+          "page_number": 6,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2637,
+            "width": 0.765,
+            "height": 0.0422
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.2637,
+              "width": 0.765,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2865,
+              "width": 0.0417,
+              "height": 0.0194
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "translation of sscB upstream sseF and the amount of available SscB are the limiting factors for stability and secretion of SseF.",
+          "page_number": 6,
+          "box": {
+            "x": 0.1176,
+            "y": 0.5793,
+            "width": 0.765,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.5793,
+              "width": 0.765,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.6018,
+              "width": 0.2852,
+              "height": 0.0194
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.08.13.744596-C2",
+    "preprint_id": "biorxiv_10.64898_2026.08.13.744596",
+    "paper_id": "biorxiv_10.64898_2026.08.13.744596",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.08.13.744596",
+    "server": "biorxiv",
+    "v1_date": "2026-08-17",
+    "title": "Chaperone structure is not a sufficient determinant for the hierarchy of substrate secretion in bacterial type III secretion systems",
+    "authors": [
+      "Pais SV",
+      "Fauser P",
+      "Schroth S",
+      "Joiner J",
+      "Poncet E",
+      "Schminke S",
+      "Hartmann M",
+      "Wagner S"
+    ],
+    "effector_names": [
+      "SseF",
+      "SseG"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain NCTC 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "SPI-2-inducing culture split-NanoLuc secretion assay",
+      "chloramphenicol-halt in vivo protein stability chase (sscB ssaV)",
+      "in vitro NanoDSF thermal unfolding assay"
+    ],
+    "host_targets_or_substrates": [
+      "SscB (cognate bacterial T3SS chaperone)"
+    ],
+    "biochemical_activity_or_function": "SscB serves as a T3SS-2 secretion chaperone for both SseF and SseG, displaying reciprocal stabilization with SseF in vivo while SseG CBD and SseF CBD peptides each elevate purified SscB Tm by ~2 C.",
+    "experimental_methods": [
+      "split-NanoLuc secretion luminometry",
+      "chloramphenicol translation-arrest stability time course (15 min intervals, n=3)",
+      "NanoDSF (350/330 nm, 20-80 C, 100 uM peptides)"
+    ],
+    "key_claim": "SscB supports T3SS-2 secretion of both SseF (98 ± 5%) and SseG (11 ± 3%), neither of which is secreted without SscB; in vivo chloramphenicol chase shows SscB and SseF reciprocally stabilize each other whereas SseG persists independently of SscB and does not stabilize SscB to the same extent, while in vitro NanoDSF shows isolated SseF and SseG CBD peptides raise purified SscB Tm from 38.62 °C to 40.79 °C and 40.38 °C, respectively.",
+    "quantitative_or_control_evidence": "Secretion: SseG 11 ± 3% vs SseF 98 ± 5% (Fig. 2A, ****P<0.0001); NanoDSF Tm: SscB alone 38.62 °C, +pepSseF 40.79 °C, +pepSseG 40.38 °C (0.41 °C difference, Fig. 2D); stability chase n=3 independent experiments (except SicA+SseF n=2, Fig. 2C and S4).",
+    "section_locator": "Results ('SscB is a type III secretion chaperone of SseG by aiding its secretion' & 'SscB is stabilised by SseF but not by SseG'), Figure 2A-D, Figure S4, pages 8-10, 35",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Establishes SscB as a shared chaperone for both SseF and SseG and quantifies asymmetric stability using secretion, chloramphenicol chase, and biophysical NanoDSF assays for transmembrane effectors absent from the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.08.13.744596",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.08.13.744596/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "SseG was less secreted (11 ± 3 %) than SseF (98 ± 5 %), despite similar amounts of the two effectors detected in the whole-cell extracts (Fig. 2B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "SseG was less secreted (11 ± 3 %) than SseF (98 ± 5 %), despite similar amounts of the two effectors detected in the whole-cell extracts (Fig. 2B).",
+          "page_number": 8,
+          "box": {
+            "x": 0.1176,
+            "y": 0.6434,
+            "width": 0.7588,
+            "height": 0.0644
+          },
+          "rects": [
+            {
+              "x": 0.6222,
+              "y": 0.6434,
+              "width": 0.2437,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.6659,
+              "width": 0.7588,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.6884,
+              "width": 0.1969,
+              "height": 0.0194
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Secretion of both SseF and SseG was detected only in the presence of SscB (Fig. 2A).",
+          "normalized": [
+            "SseF",
+            "SseG"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.1176,
+            "y": 0.6209,
+            "width": 0.7652,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.6468,
+              "y": 0.6209,
+              "width": 0.236,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.6434,
+              "width": 0.5045,
+              "height": 0.0194
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "published Salmonella Typhimurium NCTC 12023 strain",
+          "normalized": "Salmonella enterica serovar Typhimurium strain NCTC 12023",
+          "page_number": 29,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2323,
+            "width": 0.765,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.4733,
+              "y": 0.2323,
+              "width": 0.4093,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2549,
+              "width": 0.0571,
+              "height": 0.0194
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "SscB alone had a Tm of 38.62 °C",
+          "page_number": 16,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2306,
+            "width": 0.765,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.3382,
+              "y": 0.2306,
+              "width": 0.0547,
+              "height": 0.0194
+            },
+            {
+              "x": 0.8104,
+              "y": 0.2306,
+              "width": 0.0722,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2531,
+              "width": 0.2312,
+              "height": 0.0195
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "pepSseF, Tm = 40.79 °C and pepSseG, Tm = 40.38 °C",
+          "page_number": 16,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2531,
+            "width": 0.765,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.3466,
+              "y": 0.2531,
+              "width": 0.1966,
+              "height": 0.0195
+            },
+            {
+              "x": 0.7693,
+              "y": 0.2531,
+              "width": 0.1133,
+              "height": 0.0195
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2757,
+              "width": 0.1298,
+              "height": 0.0195
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.08.13.744596-C3",
+    "preprint_id": "biorxiv_10.64898_2026.08.13.744596",
+    "paper_id": "biorxiv_10.64898_2026.08.13.744596",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.08.13.744596",
+    "server": "biorxiv",
+    "v1_date": "2026-08-17",
+    "title": "Chaperone structure is not a sufficient determinant for the hierarchy of substrate secretion in bacterial type III secretion systems",
+    "authors": [
+      "Pais SV",
+      "Fauser P",
+      "Schroth S",
+      "Joiner J",
+      "Poncet E",
+      "Schminke S",
+      "Hartmann M",
+      "Wagner S"
+    ],
+    "effector_names": [
+      "SseF",
+      "SseG"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain NCTC 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "site-specific in vivo pBpa UV photocrosslinking in Salmonella Typhimurium",
+      "SEC-MALS of purified SscB/SseF complex",
+      "AlphaFold2 Multimer complex prediction"
+    ],
+    "host_targets_or_substrates": [
+      "SscB (cognate bacterial T3SS chaperone)"
+    ],
+    "biochemical_activity_or_function": "Forms a 1:1 SscB/SseF complex (51 ± 2 kDa) and in vivo SscB/SseG complex involving SscB N-terminal/pocket residues (M3, W56), SseF CBD plus transmembrane segments (A24, L69, V73, L169), and SseG CBD residues (E21, P23).",
+    "experimental_methods": [
+      "amber-suppression pBpa incorporation and 365 nm UV photocrosslinking (+/- UV controls)",
+      "SEC-MALS (Superdex 75 Increase 10/300)",
+      "AlphaFold2 Multimer structural modeling"
+    ],
+    "key_claim": "In vivo pBpa photocrosslinking maps SscB residues M3 and W56 crosslinking to both SseF and SseG, SseF residues A24, L69, V73, and L169 crosslinking to SscB (~50 kDa complex band), and SseG residues E21 and P23 crosslinking to SscB (~48 kDa complex band); SEC-MALS confirms purified SscB/SseF forms a 1:1 complex of 51 ± 2 kDa, consistent with AlphaFold2 Multimer predictions.",
+    "quantitative_or_control_evidence": "SEC-MALS SscB/SseF molecular mass: 51 ± 2 kDa (predicted tagged masses 19.6 kDa 6HisSscB + 29.2 kDa SseFStrepII, Fig. S5); -UV vs +UV negative controls across all amber variants; AF2 Multimer SscB pLDDT >95 (except residues 1-11, pLDDT <70), SseF CBD/TM1 pLDDT >70, SseG residues 22-32 pLDDT >70 (Fig. S6).",
+    "section_locator": "Results ('Mapping the interactions of SscB/SseF and SscB/SseG complexes using in vivo photocrosslinking'), Figure 3A-D, Figures S5-S6, pages 11-13, 36",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Direct in vivo site-specific photocrosslinking (+/- UV controls), biophysical SEC-MALS stoichiometry, and AlphaFold2 Multimer models map both SscB/SseF and previously unreported SscB/SseG interaction interfaces."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.08.13.744596",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.08.13.744596/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "size-exclusion chromatography coupled with multi-angle light scattering (SEC-MALS), which showed a complex with a molecular mass of 51 ± 2 kDa, indicating a 1:1 stoichiometry (Fig. S5).",
+      "fields": {
+        "key_claim": {
+          "target_text": "size-exclusion chromatography coupled with multi-angle light scattering (SEC-MALS), which showed a complex with a molecular mass of 51 ± 2 kDa, indicating a 1:1 stoichiometry (Fig. S5).",
+          "page_number": 11,
+          "box": {
+            "x": 0.1176,
+            "y": 0.807,
+            "width": 0.765,
+            "height": 0.0644
+          },
+          "rects": [
+            {
+              "x": 0.3401,
+              "y": 0.807,
+              "width": 0.5425,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.8295,
+              "width": 0.7648,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.8521,
+              "width": 0.3266,
+              "height": 0.0194
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Next, we analyzed whether SscB and SseG form a complex using in vivo photocrosslinking.",
+          "normalized": [
+            "SseF",
+            "SseG"
+          ],
+          "page_number": 11,
+          "box": {
+            "x": 0.1176,
+            "y": 0.6377,
+            "width": 0.765,
+            "height": 0.0194
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.6377,
+              "width": 0.765,
+              "height": 0.0194
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "published Salmonella Typhimurium NCTC 12023 strain",
+          "normalized": "Salmonella enterica serovar Typhimurium strain NCTC 12023",
+          "page_number": 29,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2323,
+            "width": 0.765,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.4733,
+              "y": 0.2323,
+              "width": 0.4093,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2549,
+              "width": 0.0571,
+              "height": 0.0194
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "crosslinking-specific bands at the predicted molecular mass of the complex, 48 kDa, were only detected for residues E21X and P23X",
+          "page_number": 11,
+          "box": {
+            "x": 0.1176,
+            "y": 0.705,
+            "width": 0.7652,
+            "height": 0.0647
+          },
+          "rects": [
+            {
+              "x": 0.6021,
+              "y": 0.705,
+              "width": 0.2805,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.7278,
+              "width": 0.7652,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.7503,
+              "width": 0.0571,
+              "height": 0.0194
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "stronger crosslinking-specific bands were detected for residues A24X, L69X and V73X with both antibodies",
+          "page_number": 11,
+          "box": {
+            "x": 0.1176,
+            "y": 0.4678,
+            "width": 0.765,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.5809,
+              "y": 0.4678,
+              "width": 0.3018,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.4903,
+              "width": 0.6477,
+              "height": 0.0194
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.08.13.744596-C4",
+    "preprint_id": "biorxiv_10.64898_2026.08.13.744596",
+    "paper_id": "biorxiv_10.64898_2026.08.13.744596",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.08.13.744596",
+    "server": "biorxiv",
+    "v1_date": "2026-08-17",
+    "title": "Chaperone structure is not a sufficient determinant for the hierarchy of substrate secretion in bacterial type III secretion systems",
+    "authors": [
+      "Pais SV",
+      "Fauser P",
+      "Schroth S",
+      "Joiner J",
+      "Poncet E",
+      "Schminke S",
+      "Hartmann M",
+      "Wagner S"
+    ],
+    "effector_names": [
+      "SseF",
+      "SseG"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain NCTC 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "AlphaFold2 structural modeling and comparison with PDB class II chaperones",
+      "circular dichroism spectroscopy (CD, 200-250 nm)",
+      "SEC-MALS of purified untagged SscB",
+      "split-NanoLuc secretion and immunoblot alanine scanning"
+    ],
+    "host_targets_or_substrates": [
+      "SscB (cognate bacterial T3SS chaperone)"
+    ],
+    "biochemical_activity_or_function": "SscB adopts an alpha-helical dimeric class II translocator-chaperone fold whose aromatic pocket residues Y28, Y32, and W35 are required for SseF/SscB stability and SseF secretion.",
+    "experimental_methods": [
+      "AlphaFold2 prediction and structural alignment (PDB 4AM9, 2XCB, 3GZ2, 3WXX)",
+      "circular dichroism (average of 5 scans)",
+      "SEC-MALS",
+      "site-directed alanine scanning of SscB"
+    ],
+    "key_claim": "Purified untagged SscB adopts an alpha-helical fold (CD minima near 208 and 222 nm) and forms dimers in solution (SEC-MALS 31.1 ± 1.2 kDa vs 16.7 kDa predicted monomer), structurally matching class II translocator chaperones (SycD, PcrH, IpgG, AcrH) rather than alpha/beta class I effector chaperones; alanine substitutions in SscB pocket residues Y28A, Y32A, and W35A reduce SseF secretion to 4 ± 1%, 8 ± 1%, and 16 ± 3% of wild type and decrease both SscB and SseF protein accumulation.",
+    "quantitative_or_control_evidence": "SscB SEC-MALS mass 31.1 ± 1.2 kDa (monomer 16.7 kDa, Fig. 4C); CD minima at 208 nm and 222 nm (Fig. 4B); SscB AF2 pLDDT >95 outside residues 1-11 (Fig. 4A); alanine mutants SscBY28A (4 ± 1%), SscBY32A (8 ± 1%), and SscBW35A (16 ± 3%) vs WT SscB (Fig. 4F).",
+    "section_locator": "Results ('SscB is structurally similar to class II chaperones of translocators'), Figure 4A-F, pages 13-15",
+    "data_accessions_or_code": [
+      "PDB:4AM9",
+      "PDB:2XCB",
+      "PDB:3GZ2",
+      "PDB:3WXX"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Combines CD spectroscopy, SEC-MALS oligomerization, AF2 structural comparison against four class II crystal structures, and pocket mutagenesis (Y28A/Y32A/W35A) to establish a class II chaperone fold executing class I effector delivery, a paradigm absent from T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.08.13.744596",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.08.13.744596/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "Expression of the alanine mutants SscBY28A, SscBY32A and SscBW35A drastically reduced the secretion of SseF to 4 ± 1 %, 8 ± 1 % and 16 ± 3 %, respectively, compared to wild-type SscB (Fig. 4F).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Expression of the alanine mutants SscBY28A, SscBY32A and SscBW35A drastically reduced the secretion of SseF to 4 ± 1 %, 8 ± 1 % and 16 ± 3 %, respectively, compared to wild-type SscB (Fig. 4F).",
+          "page_number": 13,
+          "box": {
+            "x": 0.1176,
+            "y": 0.8161,
+            "width": 0.765,
+            "height": 0.0644
+          },
+          "rects": [
+            {
+              "x": 0.3257,
+              "y": 0.8161,
+              "width": 0.5568,
+              "height": 0.0195
+            },
+            {
+              "x": 0.1176,
+              "y": 0.8387,
+              "width": 0.765,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.8612,
+              "width": 0.3156,
+              "height": 0.0194
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "despite binding bona fide effectors, structurally resembles a class II chaperone of translocators.",
+          "normalized": [
+            "SseF",
+            "SseG"
+          ],
+          "page_number": 14,
+          "box": {
+            "x": 0.1176,
+            "y": 0.1736,
+            "width": 0.7655,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.1736,
+              "width": 0.7655,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.1961,
+              "width": 0.1176,
+              "height": 0.0194
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "published Salmonella Typhimurium NCTC 12023 strain",
+          "normalized": "Salmonella enterica serovar Typhimurium strain NCTC 12023",
+          "page_number": 29,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2323,
+            "width": 0.765,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.4733,
+              "y": 0.2323,
+              "width": 0.4093,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2549,
+              "width": 0.0571,
+              "height": 0.0194
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "SEC-MALS analysis revealing a molecular mass of 31.1 ± 1.2 kDa, approximately twice the predicted molecular mass of a SscB monomer (16.7 kDa).",
+          "page_number": 13,
+          "box": {
+            "x": 0.1176,
+            "y": 0.4555,
+            "width": 0.765,
+            "height": 0.0644
+          },
+          "rects": [
+            {
+              "x": 0.7814,
+              "y": 0.4555,
+              "width": 0.1013,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.4781,
+              "width": 0.7649,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.5006,
+              "width": 0.414,
+              "height": 0.0194
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "with minima around 208 nm and 222 nm, was compatible with the CD spectrum of an α-helical protein (Fig. 4B).",
+          "page_number": 13,
+          "box": {
+            "x": 0.1176,
+            "y": 0.388,
+            "width": 0.765,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.5421,
+              "y": 0.388,
+              "width": 0.3404,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.4105,
+              "width": 0.5866,
+              "height": 0.0194
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.08.13.744596-C5",
+    "preprint_id": "biorxiv_10.64898_2026.08.13.744596",
+    "paper_id": "biorxiv_10.64898_2026.08.13.744596",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.08.13.744596",
+    "server": "biorxiv",
+    "v1_date": "2026-08-17",
+    "title": "Chaperone structure is not a sufficient determinant for the hierarchy of substrate secretion in bacterial type III secretion systems",
+    "authors": [
+      "Pais SV",
+      "Fauser P",
+      "Schroth S",
+      "Joiner J",
+      "Poncet E",
+      "Schminke S",
+      "Hartmann M",
+      "Wagner S"
+    ],
+    "effector_names": [
+      "SseF",
+      "SseG",
+      "SipA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain NCTC 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "split-NanoLuc secretion assays (SPI-2 and SPI-1 inducing conditions; ssaV, ssaL, invA mutants)",
+      "in vivo pBpa photocrosslinking (SseF V73X)",
+      "in vitro NanoDSF with wild-type and triple-alanine CBD peptides",
+      "AlphaFold2 Multimer comparison of SscB, SscA, and SicA"
+    ],
+    "host_targets_or_substrates": [
+      "SscB",
+      "SscA",
+      "SicA",
+      "SicP",
+      "SsaL (gatekeeper)"
+    ],
+    "biochemical_activity_or_function": "Translocator-like PXL/IXXP motifs in SseF (PEIPAP, aa 32-37) and SseG (PSLPHP, aa 26-31) mediate SscB binding and secretion, yet SseF and SseG are secreted as late effectors oversecreted in ΔssaL and are not supported by class II chaperones SscA or SicA.",
+    "experimental_methods": [
+      "site-directed CBD mutagenesis (SseF P32A/I34A/P37A/triple/P43L45P48A; SseG P26A/L28A/P31A/triple)",
+      "in vivo pBpa photocrosslinking",
+      "NanoDSF peptide melting temperature assays",
+      "gatekeeper (ssaL) and T3SS-1 (invA) epistasis secretion assays"
+    ],
+    "key_claim": "SseF (PEIPAP, aa 32-37) and SseG (PSLPHP, aa 26-31) contain translocator-like PXL/IXXP CBD motifs essential for SscB binding, thermal stabilization, and secretion (triple-alanine mutants reduce SseF secretion to 2 ± 0% and SseG to 7 ± 2%; SseFI34A to 6 ± 1%, SseGL28A to 9 ± 4%), yet both effectors are oversecreted in the gatekeeper mutant ssaL as late substrates, and neither SscA nor SicA supports T3SS-1/T3SS-2-dependent SseF secretion or stability.",
+    "quantitative_or_control_evidence": "SseF mutants: P32A 36 ± 3%, P37A 40 ± 3%, I34A 6 ± 1%, P32I34P37A 2 ± 0%, control motif P43L45P48A 79 ± 11% (Fig. 5A); SseG mutants: L28A 9 ± 4%, P26L28P31A 7 ± 2% (Fig. 5F); NanoDSF Tm drops from 40.79 °C to 34.89 °C (pepSseF triple) and 40.38 °C to 37.83 °C (pepSseG triple); SicA+SseF yields 11 ± 3% signal equally in sscB, sscB ssaV, sscB ssaL, and invA controls (SipA T3SS-1 positive control, Fig. 6B-C).",
+    "section_locator": "Results (last two sections), Figures 5-6, Figures S7-S8, pages 15-20, 37",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Integrates CBD motif mutagenesis, crosslinking, NanoDSF, chaperone-swap tests (SscA/SicA/SicP), and gatekeeper (ssaL) / T3SS-1 (invA, SipA) controls to prove chaperone structure and PXL/IXXP motifs do not determine late versus intermediate secretion hierarchy across T3SS biology."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.08.13.744596",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.08.13.744596/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "target_text": "while SseF, co-expressed with SscB, was oversecreted in the ssaL mutant, no reduction was observed when co-expressed with SicA (Fig. 6B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "while SseF, co-expressed with SscB, was oversecreted in the ssaL mutant, no reduction was observed when co-expressed with SicA (Fig. 6B).",
+          "page_number": 19,
+          "box": {
+            "x": 0.1176,
+            "y": 0.3315,
+            "width": 0.765,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.2301,
+              "y": 0.3315,
+              "width": 0.6524,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.3541,
+              "width": 0.5752,
+              "height": 0.0194
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "we also observed that SseG co-expressed with SscB, behaved as a bona fide effector and was oversecreted in the ssaL mutant (Fig. S8).",
+          "normalized": [
+            "SseF",
+            "SseG",
+            "SipA"
+          ],
+          "page_number": 19,
+          "box": {
+            "x": 0.1176,
+            "y": 0.3541,
+            "width": 0.765,
+            "height": 0.0644
+          },
+          "rects": [
+            {
+              "x": 0.8074,
+              "y": 0.3541,
+              "width": 0.0751,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.3766,
+              "width": 0.765,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.3991,
+              "width": 0.3536,
+              "height": 0.0194
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "published Salmonella Typhimurium NCTC 12023 strain",
+          "normalized": "Salmonella enterica serovar Typhimurium strain NCTC 12023",
+          "page_number": 29,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2323,
+            "width": 0.765,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.4733,
+              "y": 0.2323,
+              "width": 0.4093,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2549,
+              "width": 0.0571,
+              "height": 0.0194
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Secretion of SseGL28A and SseGP26L28P31A significantly decreased to 9 ± 4 % and 7 ± 2 %, respectively",
+          "page_number": 16,
+          "box": {
+            "x": 0.1176,
+            "y": 0.0835,
+            "width": 0.7649,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.5447,
+              "y": 0.0835,
+              "width": 0.3379,
+              "height": 0.0195
+            },
+            {
+              "x": 0.1176,
+              "y": 0.1061,
+              "width": 0.509,
+              "height": 0.0194
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "In summary, we identified PXL/IXXP motifs in both SseF (PEIPAP; residues 32 to 37; Fig. 5C) and SseG (PSLPHP; residues 26 to 31; Fig. 5G)",
+          "page_number": 16,
+          "box": {
+            "x": 0.1553,
+            "y": 0.3207,
+            "width": 0.0855,
+            "height": 0.0194
+          },
+          "rects": [
+            {
+              "x": 0.1553,
+              "y": 0.3207,
+              "width": 0.0855,
+              "height": 0.0194
+            }
+          ]
+        }
+      }
+    }
+  }
+]

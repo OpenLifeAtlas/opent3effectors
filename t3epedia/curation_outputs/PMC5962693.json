@@ -1,0 +1,1010 @@
+[
+  {
+    "paper_id": "PMC5962693",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fcimb.2018.00145",
+    "pmid": "29868501",
+    "pmcid": "PMC5962693",
+    "title": "The Loss of Expression of a Single Type 3 Effector (CT622) Strongly Reduces Chlamydia trachomatis Infectivity and Growth",
+    "authors": [
+      "Coss\u00e9 MM",
+      "Barta ML",
+      "Fisher DJ",
+      "Oesterlin LK",
+      "Niragire B",
+      "Perrinet S",
+      "Millot GA",
+      "Hefty PS",
+      "Subtil A"
+    ],
+    "journal": "Frontiers in cellular and infection microbiology",
+    "pub_date": "2018-05-15",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC5962693-C1",
+    "effector_names": [
+      "CT622",
+      "CPn0728",
+      "CCA00015"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar D/UW-3/CX",
+    "assay_systems": [
+      "Shigella flexneri heterologous T3S secretion assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3S-dependent secretion via a functional N-terminal T3S signal (CT622, CPn0728, CCA00015) and full-length CT622 export",
+    "experimental_methods": [
+      "Cya reporter fusion",
+      "Shigella flexneri heterologous secretion assay",
+      "SDS-PAGE",
+      "immunoblotting"
+    ],
+    "key_claim": "The N-terminal 25 residues of CT622 and orthologs CPn0728 (C. pneumoniae) and CCA00015 (C. caviae), as well as full-length CT622, are secreted into the culture supernatant by T3S-competent Shigella flexneri ipaB but not T3S-defective mxiD.",
+    "quantitative_or_control_evidence": "IpaD served as positive secreted control; CRP (for Cya fusions) and DnaJ (for full-length CT622) remained in bacterial pellets ruling out lysis; no supernatant signal occurred in mxiD.",
+    "section_locator": "Results, Figure 1A-B,E, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC5962693",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5962693/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "Finally, the Cya reporter was not recovered in the supernatants of the mxiD strain, demonstrating that its secretion was dependent on T3S.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Finally, the Cya reporter was not recovered in the supernatants of the mxiD strain, demonstrating that its secretion was dependent on T3S.",
+          "page_number": 2,
+          "box": {
+            "x": 0.5092,
+            "y": 0.7379,
+            "width": 0.4189,
+            "height": 0.048
+          },
+          "rects": [
+            {
+              "x": 0.6131,
+              "y": 0.7379,
+              "width": 0.3149,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.7526,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.7673,
+              "width": 0.2522,
+              "height": 0.0186
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "CT622 in C. pneumoniae (CPn0728) and C. caviae (CCA00015)",
+          "normalized": [
+            "CT622",
+            "CPn0728",
+            "CCA00015"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.5092,
+            "y": 0.5174,
+            "width": 0.4189,
+            "height": 0.0333
+          },
+          "rects": [
+            {
+              "x": 0.7512,
+              "y": 0.5174,
+              "width": 0.1768,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.5321,
+              "width": 0.2496,
+              "height": 0.0186
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis D/UW-3/CX",
+          "normalized": "Chlamydia trachomatis serovar D/UW-3/CX",
+          "page_number": 12,
+          "box": {
+            "x": 0.2052,
+            "y": 0.3541,
+            "width": 0.1876,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.2052,
+              "y": 0.3541,
+              "width": 0.1876,
+              "height": 0.0186
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Conversely, we found the cAMP receptor protein (CRP), a non-secreted protein, exclusively in the bacterial pellet.",
+          "page_number": 2,
+          "box": {
+            "x": 0.5092,
+            "y": 0.6791,
+            "width": 0.4189,
+            "height": 0.048
+          },
+          "rects": [
+            {
+              "x": 0.8465,
+              "y": 0.6791,
+              "width": 0.0815,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.6938,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.7085,
+              "width": 0.2852,
+              "height": 0.0186
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Altogether, these results demonstrate that the chimeric proteins were translocated via a T3S-dependent mechanism.",
+          "page_number": 2,
+          "box": {
+            "x": 0.5092,
+            "y": 0.7673,
+            "width": 0.4189,
+            "height": 0.048
+          },
+          "rects": [
+            {
+              "x": 0.7619,
+              "y": 0.7673,
+              "width": 0.1662,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.782,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.7967,
+              "width": 0.2007,
+              "height": 0.0186
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC5962693",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fcimb.2018.00145",
+    "pmid": "29868501",
+    "pmcid": "PMC5962693",
+    "title": "The Loss of Expression of a Single Type 3 Effector (CT622) Strongly Reduces Chlamydia trachomatis Infectivity and Growth",
+    "authors": [
+      "Coss\u00e9 MM",
+      "Barta ML",
+      "Fisher DJ",
+      "Oesterlin LK",
+      "Niragire B",
+      "Perrinet S",
+      "Millot GA",
+      "Hefty PS",
+      "Subtil A"
+    ],
+    "journal": "Frontiers in cellular and infection microbiology",
+    "pub_date": "2018-05-15",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC5962693-C2",
+    "effector_names": [
+      "CT622"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2",
+    "assay_systems": [
+      "GST pull-down from bacterial EB lysates",
+      "E. coli His-tag co-purification",
+      "Shigella flexneri heterologous T3S secretion assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Binds the putative T3S chaperone CT635 via its disordered N-terminal 94 amino acids (and binds Slc1 to a lesser extent, not Mcsc)",
+    "experimental_methods": [
+      "GST pull-down",
+      "nano LC-MS/MS",
+      "Ni-NTA co-purification",
+      "deletion mutagenesis"
+    ],
+    "key_claim": "CT622 associates with the 17 kDa hypothetical protein CT635 (pI 6.5) via its first 94 amino acids; deleting residues 1-94 abolishes co-purification with HIS-CT635, and CT622 co-purifies weakly with His-Slc1 and not with His-Mcsc.",
+    "quantitative_or_control_evidence": "GST pull-down performed twice in C. trachomatis L2 EB lysates identified MOMP and CT635 in both replicates with GST-CT622 and not GST alone; co-expression of HIS-CT635 did not significantly increase CT622 secretion in S. flexneri ipaB.",
+    "section_locator": "Results, Figure 1C-E, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC5962693",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5962693/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "CT622 co-purified on a nickel column only in the presence of HIS-CT635 (Figure 1C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "CT622 co-purified on a nickel column only in the presence of HIS-CT635 (Figure 1C).",
+          "page_number": 4,
+          "box": {
+            "x": 0.072,
+            "y": 0.5027,
+            "width": 0.4189,
+            "height": 0.0333
+          },
+          "rects": [
+            {
+              "x": 0.072,
+              "y": 0.5027,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.072,
+              "y": 0.5174,
+              "width": 0.1902,
+              "height": 0.0186
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "CT622",
+          "normalized": [
+            "CT622"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.072,
+            "y": 0.2382,
+            "width": 0.0536,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.072,
+              "y": 0.2382,
+              "width": 0.0536,
+              "height": 0.0186
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis L2",
+          "normalized": "Chlamydia trachomatis serovar L2",
+          "page_number": 4,
+          "box": {
+            "x": 0.2748,
+            "y": 0.2529,
+            "width": 0.1241,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.2748,
+              "y": 0.2529,
+              "width": 0.1241,
+              "height": 0.0186
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The experiment was performed twice, and two proteins were substantially represented in both lists, MOMP and CT635 (Table S1).",
+          "page_number": 4,
+          "box": {
+            "x": 0.0719,
+            "y": 0.1206,
+            "width": 0.4189,
+            "height": 0.048
+          },
+          "rects": [
+            {
+              "x": 0.283,
+              "y": 0.1206,
+              "width": 0.2078,
+              "height": 0.0186
+            },
+            {
+              "x": 0.0719,
+              "y": 0.1353,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.0719,
+              "y": 0.15,
+              "width": 0.2421,
+              "height": 0.0186
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "When we expressed a deletion mutant of CT622 truncated of its first 94 amino acids, it did not co-purify with HIS-CT635 (Figure 1C).",
+          "page_number": 4,
+          "box": {
+            "x": 0.072,
+            "y": 0.5909,
+            "width": 0.4189,
+            "height": 0.048
+          },
+          "rects": [
+            {
+              "x": 0.1476,
+              "y": 0.5909,
+              "width": 0.3432,
+              "height": 0.0186
+            },
+            {
+              "x": 0.072,
+              "y": 0.6056,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.072,
+              "y": 0.6203,
+              "width": 0.1647,
+              "height": 0.0186
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC5962693",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fcimb.2018.00145",
+    "pmid": "29868501",
+    "pmcid": "PMC5962693",
+    "title": "The Loss of Expression of a Single Type 3 Effector (CT622) Strongly Reduces Chlamydia trachomatis Infectivity and Growth",
+    "authors": [
+      "Coss\u00e9 MM",
+      "Barta ML",
+      "Fisher DJ",
+      "Oesterlin LK",
+      "Niragire B",
+      "Perrinet S",
+      "Millot GA",
+      "Hefty PS",
+      "Subtil A"
+    ],
+    "journal": "Frontiers in cellular and infection microbiology",
+    "pub_date": "2018-05-15",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC5962693-C3",
+    "effector_names": [
+      "CTL0886",
+      "CT622"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain 434/Bu",
+    "assay_systems": [
+      "X-ray crystallography",
+      "in_vitro biochemical assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "C-terminal domain (CTL0886C, 353-651) adopts a two-domain 13-helix fold with polyprenyl transferase/GGTase structural similarity in domain 1 (353-517) but lacks detectable Rab6 GGTase or NBD-farnesyl binding activity in vitro",
+    "experimental_methods": [
+      "X-ray crystallography",
+      "Se-SAD phasing",
+      "reductive lysine methylation",
+      "DALI structural alignment",
+      "in vitro prenylation assay",
+      "fluorescence spectrometry"
+    ],
+    "key_claim": "CTL0886C (residues 353-651) was solved at 1.90 A resolution showing 13 alpha-helices in two domains; domain 1 (residues 353-517) structurally aligns with Enterococcus faecalis GGTase (PDB ID: 3P8L; RMSD 2.52 A over 110/164 C-alpha atoms), yet GST-CT622 neither prenylates Rab6 nor inhibits human RabGGTase in vitro.",
+    "quantitative_or_control_evidence": "1.90 A resolution native structure (1 sulfate anion, 98 water molecules); RMSD 2.52 A across 110/164 C-alpha atoms (5% sequence identity) with 3P8L; GST-CT622 showed no Rab6 GGTase activity, no inhibition of human GGTase, and no NBD-farnesyl interaction.",
+    "section_locator": "Results, Figure 2A-B, pages 4-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC5962693",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5962693/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Structural superposition of CTL0886C domain 1 and geranylgeranyl transferase (GGTase) from Enterococcus faecalis (PDB ID: 3P8L, Wallrapp et al., 2013) indicates these proteins align with an RMSD of 2.52 \u00c5 across 110/164 C\u03b1 atoms (Figure 2B) despite sharing only 5% sequence identity.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Purified GST-CT622 did not exhibit GGTase activity and did not interfere with the ability of purified human GGTase to prenylate Rab6 (Figure S4A).",
+          "page_number": 6,
+          "box": {
+            "x": 0.0719,
+            "y": 0.2529,
+            "width": 0.4189,
+            "height": 0.048
+          },
+          "rects": [
+            {
+              "x": 0.2293,
+              "y": 0.2529,
+              "width": 0.2615,
+              "height": 0.0186
+            },
+            {
+              "x": 0.0719,
+              "y": 0.2676,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.0719,
+              "y": 0.2823,
+              "width": 0.3268,
+              "height": 0.0186
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "CTL0886, the CT622 ortholog",
+          "normalized": [
+            "CTL0886",
+            "CT622"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.6701,
+            "y": 0.2378,
+            "width": 0.2103,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.6701,
+              "y": 0.2378,
+              "width": 0.2103,
+              "height": 0.0186
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis L2 434/Bu",
+          "normalized": "Chlamydia trachomatis serovar L2 strain 434/Bu",
+          "page_number": 4,
+          "box": {
+            "x": 0.6854,
+            "y": 0.0357,
+            "width": 0.2038,
+            "height": 0.2354
+          },
+          "rects": [
+            {
+              "x": 0.8085,
+              "y": 0.0357,
+              "width": 0.0807,
+              "height": 0.0135
+            },
+            {
+              "x": 0.6854,
+              "y": 0.2525,
+              "width": 0.0563,
+              "height": 0.0186
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Structural superposition of CTL0886C domain 1 and geranylgeranyl transferase (GGTase) from Enterococcus faecalis (PDB ID: 3P8L, Wallrapp et al., 2013) indicates these proteins align with an RMSD of 2.52 \u00c5 across 110/164 C\u03b1 atoms (Figure 2B) despite sharing only 5% sequence identity.",
+          "page_number": 5,
+          "box": {
+            "x": 0.5092,
+            "y": 0.7448,
+            "width": 0.4189,
+            "height": 0.0793
+          },
+          "rects": [
+            {
+              "x": 0.5573,
+              "y": 0.7448,
+              "width": 0.3708,
+              "height": 0.0206
+            },
+            {
+              "x": 0.5092,
+              "y": 0.7614,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.7761,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.7908,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.8055,
+              "width": 0.3584,
+              "height": 0.0186
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The CTL0886C structure is comprised of 13 \u03b1-helices spanning two separate domains (Figure 2A).",
+          "page_number": 4,
+          "box": {
+            "x": 0.5092,
+            "y": 0.7797,
+            "width": 0.4189,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.6252,
+              "y": 0.7797,
+              "width": 0.3029,
+              "height": 0.0206
+            },
+            {
+              "x": 0.5092,
+              "y": 0.7963,
+              "width": 0.3609,
+              "height": 0.0186
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC5962693",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fcimb.2018.00145",
+    "pmid": "29868501",
+    "pmcid": "PMC5962693",
+    "title": "The Loss of Expression of a Single Type 3 Effector (CT622) Strongly Reduces Chlamydia trachomatis Infectivity and Growth",
+    "authors": [
+      "Coss\u00e9 MM",
+      "Barta ML",
+      "Fisher DJ",
+      "Oesterlin LK",
+      "Niragire B",
+      "Perrinet S",
+      "Millot GA",
+      "Hefty PS",
+      "Subtil A"
+    ],
+    "journal": "Frontiers in cellular and infection microbiology",
+    "pub_date": "2018-05-15",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC5962693-C4",
+    "effector_names": [
+      "CT622",
+      "CTL0886"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain 434/Bu ACE051",
+    "assay_systems": [
+      "native host cell culture infection (HeLa cells)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Required for efficient infectious progeny production, epithelial cell entry, and infection-induced tyrosine phosphorylation including TarP",
+    "experimental_methods": [
+      "TargeTron group II intron mutagenesis",
+      "plasmid complementation",
+      "reinfection IFU assay",
+      "differential LPS internalization staining",
+      "anti-phosphotyrosine immunoblotting"
+    ],
+    "key_claim": "Disrupting ctl0886 (ct622) in C. trachomatis L2 (strain AS9) reduces infectious progeny 25-fold at 48 hpi, lowers internalization at 2 h from ~60% to ~35%, and eliminates detectable early host and TarP tyrosine phosphorylation; complementation (AS9complCT622) partially restores all three phenotypes.",
+    "quantitative_or_control_evidence": "25-fold progeny reduction in AS9 vs WT (48 hpi, n=4, p = 0.03, Mann-Whitney-Wilcoxon); 3.5-fold difference in AS9complCT622 vs WT (n=3, p = 0.10); ~35% vs 60% internalized at 2 h (MOI = 10, n=3-4); TarP (~150 kDa) and ~75 kDa pTyr undetectable at 20 and 120 min with equal MOMP/TarP loading; downstream ct621 expression normal.",
+    "section_locator": "Results, Figures 3A-D and 4A-D, pages 6-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC5962693",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5962693/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "We observed a 25-fold reduction in the progeny in the AS9 strain compared to the wild type strain (Figure 4A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "We observed a 25-fold reduction in the progeny in the AS9 strain compared to the wild type strain (Figure 4A).",
+          "page_number": 6,
+          "box": {
+            "x": 0.5092,
+            "y": 0.5174,
+            "width": 0.4189,
+            "height": 0.048
+          },
+          "rects": [
+            {
+              "x": 0.7716,
+              "y": 0.5174,
+              "width": 0.1564,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.5321,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.5468,
+              "width": 0.1993,
+              "height": 0.0186
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "ctl0886",
+          "normalized": [
+            "CT622",
+            "CTL0886"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.3248,
+            "y": 0.5486,
+            "width": 0.0525,
+            "height": 0.0169
+          },
+          "rects": [
+            {
+              "x": 0.3248,
+              "y": 0.5486,
+              "width": 0.0525,
+              "height": 0.0169
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "L2 434/Bu ACE051",
+          "normalized": "Chlamydia trachomatis serovar L2 strain 434/Bu ACE051",
+          "page_number": 13,
+          "box": {
+            "x": 0.072,
+            "y": 0.7526,
+            "width": 0.4189,
+            "height": 0.0333
+          },
+          "rects": [
+            {
+              "x": 0.4679,
+              "y": 0.7526,
+              "width": 0.0229,
+              "height": 0.0186
+            },
+            {
+              "x": 0.072,
+              "y": 0.7673,
+              "width": 0.109,
+              "height": 0.0186
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "after 2 h only about 35% of bacteria were internalized against 60% for the parental strain (Figure 4C).",
+          "page_number": 6,
+          "box": {
+            "x": 0.5092,
+            "y": 0.8114,
+            "width": 0.4189,
+            "height": 0.0333
+          },
+          "rects": [
+            {
+              "x": 0.6447,
+              "y": 0.8114,
+              "width": 0.2834,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.8261,
+              "width": 0.4189,
+              "height": 0.0186
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "TarP phosphorylation was still not detectable in cells infected with AS9 bacteria for 120 min, showing that absence of phosphorylation was not simply due to the delay in AS9 bacteria internalization.",
+          "page_number": 8,
+          "box": {
+            "x": 0.5092,
+            "y": 0.8461,
+            "width": 0.4189,
+            "height": 0.0627
+          },
+          "rects": [
+            {
+              "x": 0.6844,
+              "y": 0.8461,
+              "width": 0.2437,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.8608,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.8755,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.8902,
+              "width": 0.2657,
+              "height": 0.0186
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC5962693",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fcimb.2018.00145",
+    "pmid": "29868501",
+    "pmcid": "PMC5962693",
+    "title": "The Loss of Expression of a Single Type 3 Effector (CT622) Strongly Reduces Chlamydia trachomatis Infectivity and Growth",
+    "authors": [
+      "Coss\u00e9 MM",
+      "Barta ML",
+      "Fisher DJ",
+      "Oesterlin LK",
+      "Niragire B",
+      "Perrinet S",
+      "Millot GA",
+      "Hefty PS",
+      "Subtil A"
+    ],
+    "journal": "Frontiers in cellular and infection microbiology",
+    "pub_date": "2018-05-15",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC5962693-C5",
+    "effector_names": [
+      "CT622",
+      "CTL0886"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain 434/Bu ACE051",
+    "assay_systems": [
+      "native host cell culture infection (HeLa cells)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Supports inclusion growth, initiation of the EB-to-RB developmental cycle (euo transcription), and extracellular EB viability",
+    "experimental_methods": [
+      "immunofluorescence microscopy",
+      "transmission electron microscopy",
+      "RT-qPCR",
+      "flow cytometry infectivity assay"
+    ],
+    "key_claim": "At 24 hpi, AS9 inclusions average half the diameter of WT inclusions (17% decrease in AS9complCT622), scattered Cap1-negative EB-like bacteria persist in individual vacuoles, early euo transcription remains low at 1 hpi, and AS9 loses half its infectivity after ~40 min preincubation at 37\u00b0C versus ~120 min for WT.",
+    "quantitative_or_control_evidence": "AS9 inclusions averaged half WT diameter (17% decrease in AS9complCT622) at 24 hpi; two-fold IFU decrease after ~40 min at 37\u00b0C (AS9) vs ~120 min (WT), n=3; euo transcripts stayed low at 1 hpi while late genes omcB and hctA mirrored WT.",
+    "section_locator": "Results, Figures 5A-B and 6A-C, pages 9-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC5962693",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5962693/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "Cells infected for 24 h with the AS9 strains contained inclusions that had on average half the diameter of wild type inclusions, while the decrease was only of 17% in the complemented strain (Figure 5A, see also Figure 3C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Cells infected for 24 h with the AS9 strains contained inclusions that had on average half the diameter of wild type inclusions, while the decrease was only of 17% in the complemented strain (Figure 5A, see also Figure 3C).",
+          "page_number": 9,
+          "box": {
+            "x": 0.072,
+            "y": 0.1565,
+            "width": 0.4189,
+            "height": 0.0774
+          },
+          "rects": [
+            {
+              "x": 0.4529,
+              "y": 0.1565,
+              "width": 0.0379,
+              "height": 0.0186
+            },
+            {
+              "x": 0.072,
+              "y": 0.1712,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.072,
+              "y": 0.1859,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.072,
+              "y": 0.2006,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.072,
+              "y": 0.2153,
+              "width": 0.2815,
+              "height": 0.0186
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "CT622",
+          "normalized": [
+            "CT622",
+            "CTL0886"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.7155,
+            "y": 0.428,
+            "width": 0.05,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.7155,
+              "y": 0.428,
+              "width": 0.05,
+              "height": 0.0186
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "wild type L2 (ACE051 strain)",
+          "normalized": "Chlamydia trachomatis serovar L2 strain 434/Bu ACE051",
+          "page_number": 7,
+          "box": {
+            "x": 0.356,
+            "y": 0.7291,
+            "width": 0.1491,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.356,
+              "y": 0.7291,
+              "width": 0.1491,
+              "height": 0.0157
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Indeed, we observed a two-fold decrease in the infection forming units of AS9 stocks when the bacteria were preincubated for about 40 min at 37\u25e6C in complete medium before being added to the cells. In comparison, it took about 120 min of preincubation for the wild type bacteria to observe a similar loss of infectivity (Figure 6C).",
+          "page_number": 9,
+          "box": {
+            "x": 0.5092,
+            "y": 0.2529,
+            "width": 0.4189,
+            "height": 0.0921
+          },
+          "rects": [
+            {
+              "x": 0.7106,
+              "y": 0.2529,
+              "width": 0.2175,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.2676,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.2823,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.297,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.3117,
+              "width": 0.4189,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.3264,
+              "width": 0.3862,
+              "height": 0.0186
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "In contrast, euo transcription remained low in cells infected with AS9 bacteria.",
+          "page_number": 9,
+          "box": {
+            "x": 0.5092,
+            "y": 0.1647,
+            "width": 0.4189,
+            "height": 0.0333
+          },
+          "rects": [
+            {
+              "x": 0.8157,
+              "y": 0.1647,
+              "width": 0.1124,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5092,
+              "y": 0.1794,
+              "width": 0.4189,
+              "height": 0.0186
+            }
+          ]
+        }
+      }
+    }
+  }
+]

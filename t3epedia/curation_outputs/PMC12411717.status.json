@@ -1,0 +1,12 @@
+{
+  "paper_id": "PMC12411717",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_fields": 0,
+  "interaction_mode": "pathogen_plant",
+  "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+  "effectors": ["HopN1", "AvrPtoB"],
+  "notes": "Curated 5 atomic primary_experimental claims from Results, Table 1, and Figures 1-5 (CC BY-NC, gold OA, pmc_s3). Screening 29 active Pst DC3000 T3Es identified putative FFAT motifs in HopN1 (LEGHEEVFFDARSSF, score 2.0) and AvrPtoB (AESEELGFKDAADHH, score 2.5); only HopN1 bound NtVAP12 in Y2H and N. benthamiana GFP-Trap co-IP. Single substitutions (NtVAP12 T46A/T47A/T46A-T47A or HopN1 F57A) did not abolish binding, while HopN1F57A combined with NtVAP12T47A or NtVAP12T46A/T47A abolished Y2H interaction. Unlike XopM and AvrPto, HopN1 did not suppress flg22-triggered ROS burst (n>=10; negative control n=4). In planta HopN1-GFP affinity-MS enriched NbVAP1-2/1-3/2-1/2-2, coatomer, Sec61, syntaxins, and RHO1 (3 technical replicates). HopN1 directly interacted with NtRHO1 in Y2H and in planta co-IP independently of VAP12 (cleavage of RHO1 not tested). Minor copy-paste typos in source paper text ('XopM-GFP' on p.3, 'XopM/NtVAP12' on p.4, 'XopN' in Fig. 2E caption) clearly refer to HopN1."
+}

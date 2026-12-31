@@ -1,0 +1,611 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.01.05.696446-C1",
+    "paper_id": "biorxiv_10.64898_2026.01.05.696446",
+    "preprint_id": "biorxiv_10.64898_2026.01.05.696446",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.01.05.696446",
+    "title": "Salmonella SPI2 evades detection by NAIP/NLRC4 despite utilization of a detectable needle",
+    "authors": [
+      "Jinyi (Sammy) Guo",
+      "Farhan Lakhani",
+      "Cody G. Vientos",
+      "Lupeng Li",
+      "Edward A. Miao"
+    ],
+    "server": "biorxiv",
+    "v1_date": "2026-01-05",
+    "pub_date": "2026-01-05",
+    "pub_year": 2026,
+    "effector_names": [
+      "SsaG"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "murine immortalized bone marrow-derived macrophages (iBMMs, WT vs Nlrc4-/-)",
+      "primary murine bone marrow-derived macrophages (BMMs, WT vs Nlrc4-/-, protein transfection)"
+    ],
+    "host_targets_or_substrates": [
+      "NLRC4 inflammasome"
+    ],
+    "biochemical_activity_or_function": "Cytosolic delivery of the SPI2 T3SS needle subunit SsaG activates the murine NLRC4 inflammasome to drive pyroptosis and IL-1β secretion.",
+    "experimental_methods": [
+      "retroviral transduction (pMXs-IG-IRES-GFP) and flow cytometry",
+      "purified His-tagged protein transfection (Profect P2)",
+      "mouse IL-1β DuoSet ELISA"
+    ],
+    "key_claim": "Both retroviral expression in unprimed iBMMs and cytosolic transfection of purified His-tagged protein into primed murine BMMs demonstrate that the Salmonella Typhimurium SPI2 needle protein SsaG activates the murine NLRC4 inflammasome (reducing GFP+ WT iBMMs and inducing robust IL-1β secretion abolished in Nlrc4-/- cells), whereas the SPI2 rod protein SsaI does not activate NLRC4.",
+    "quantitative_or_control_evidence": "Figure 1A-B GFP+ cells (WT vs Nlrc4-/-): GFP control 31.8% vs 19.1%; PrgJ positive control 1.46% vs 13.8%; PrgI 9.95% vs 13.0%; SsaI 26.4% vs 13.5%; SsaG 2.25% vs 8.25%. Figure 1C protein transfection (0-10 ng/well): SsaG elicited ~3,000 pg/mL IL-1β at 10 ng/well in WT vs background in Nlrc4-/- BMMs (PrgJ ~3,800 pg/mL at 10 ng/well; SsaI at baseline).",
+    "section_locator": "Results, Figure 1A-C, pages 5, 13, 18",
+    "data_accessions_or_code": [
+      "NP_461793.1",
+      "WP_080108695.1",
+      "NP_460373.1",
+      "WP_023216920.1"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Uses two orthogonal cytosolic delivery assays (retroviral expression and recombinant protein transfection) with WT, Nlrc4-/-, PrgJ positive, and SsaI negative controls to identify the SPI2 needle protein SsaG as a murine NLRC4 agonist."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.01.05.696446",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.01.05.696446/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "transduction of the SPI2 needle protein SsaG triggered a similar, robust loss of GFP-positive cells in a strictly NLRC4-dependent manner",
+      "fields": {
+        "key_claim": {
+          "target_text": "transduction of the SPI2 needle protein SsaG triggered a similar, robust loss of GFP-positive cells in a strictly NLRC4-dependent manner",
+          "page_number": 5,
+          "box": {
+            "x": 0.1176,
+            "y": 0.4002,
+            "width": 0.7652,
+            "height": 0.0379
+          },
+          "rects": [
+            {
+              "x": 0.2629,
+              "y": 0.4002,
+              "width": 0.62,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.4187,
+              "width": 0.4952,
+              "height": 0.0194
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the SPI2 needle protein, SsaG",
+          "page_number": 5,
+          "box": {
+            "x": 0.3877,
+            "y": 0.4002,
+            "width": 0.2484,
+            "height": 0.0194
+          },
+          "rects": [
+            {
+              "x": 0.3877,
+              "y": 0.4002,
+              "width": 0.2484,
+              "height": 0.0194
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar Typhimurium",
+          "page_number": 3,
+          "box": {
+            "x": 0.1651,
+            "y": 0.7522,
+            "width": 0.3526,
+            "height": 0.0194
+          },
+          "rects": [
+            {
+              "x": 0.1651,
+              "y": 0.7522,
+              "width": 0.3526,
+              "height": 0.0194
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the cytosolic delivery of SsaG induced robust IL-1β secretion",
+          "page_number": 5,
+          "box": {
+            "x": 0.1176,
+            "y": 0.5855,
+            "width": 0.7652,
+            "height": 0.0379
+          },
+          "rects": [
+            {
+              "x": 0.4327,
+              "y": 0.5855,
+              "width": 0.4502,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.604,
+              "width": 0.0869,
+              "height": 0.0194
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.01.05.696446-C2",
+    "paper_id": "biorxiv_10.64898_2026.01.05.696446",
+    "preprint_id": "biorxiv_10.64898_2026.01.05.696446",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.01.05.696446",
+    "title": "Salmonella SPI2 evades detection by NAIP/NLRC4 despite utilization of a detectable needle",
+    "authors": [
+      "Jinyi (Sammy) Guo",
+      "Farhan Lakhani",
+      "Cody G. Vientos",
+      "Lupeng Li",
+      "Edward A. Miao"
+    ],
+    "server": "biorxiv",
+    "v1_date": "2026-01-05",
+    "pub_date": "2026-01-05",
+    "pub_year": 2026,
+    "effector_names": [
+      "SsaG"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "primary murine BMMs (WT, Naip1-/-, Naip2-/-, Naip5-/-, Naip1-6-/-, Nlrc4-/-)"
+    ],
+    "host_targets_or_substrates": [
+      "NAIP2",
+      "NAIP/NLRC4 inflammasome"
+    ],
+    "biochemical_activity_or_function": "SPI2 needle subunit SsaG is partially sensed by NAIP2 (the canonical rod sensor), with residual activation mediated by other NAIP paralog(s).",
+    "experimental_methods": [
+      "Pam3CSK4-primed BMM protein transfection (10 ng/well and dose response 0-100 ng/well)",
+      "mouse IL-1β ELISA",
+      "MEGA12/Jalview alignment and predicted tertiary structure superposition"
+    ],
+    "key_claim": "Transfection of purified SsaG into a panel of NAIP-deficient murine BMMs showed intact IL-1β release in Naip1-/- and Naip5-/- cells, markedly reduced IL-1β release with residual signaling in Naip2-/- cells, and complete abolition in Naip1-6-/- and Nlrc4-/- cells; alignment of predicted SsaG and PrgJ structures yielded a global RMSD of 6.502 Å and a C-terminal local RMSD of 0.309 Å.",
+    "quantitative_or_control_evidence": "Figure 2A (10 ng/well): SsaG IL-1β ~4,000 pg/mL in WT, Naip1-/-, and Naip5-/-; ~1,100 pg/mL in Naip2-/-; background in Naip1-6-/- and Nlrc4-/- (PrgJ control strictly abolished in Naip2-/-, Naip1-6-/-, and Nlrc4-/-). Figure 2B dose response (0-100 ng/well) confirmed reduced SsaG activation in Naip2-/- across concentrations. C-terminal structural RMSD = 0.309 Å vs global RMSD = 6.502 Å (Fig. 2D).",
+    "section_locator": "Results, Figure 2A-D, pages 6, 13, 19",
+    "data_accessions_or_code": [
+      "NP_461793.1",
+      "WP_023216920.1"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Genetic knockout panel spanning Naip1, Naip2, Naip5, Naip1-6, and Nlrc4 demonstrates unexpected partial cross-recognition of a T3SS needle subunit by the canonical rod sensor NAIP2, unrepresented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.01.05.696446",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.01.05.696446/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "activation was significantly reduced in Naip2–/– macrophages, although a residual detection was observed",
+      "fields": {
+        "key_claim": {
+          "target_text": "activation was significantly reduced in Naip2–/– macrophages, although a residual detection was observed",
+          "page_number": 6,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2139,
+            "width": 0.7652,
+            "height": 0.039
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.2139,
+              "width": 0.7652,
+              "height": 0.0204
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2335,
+              "width": 0.121,
+              "height": 0.0194
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the SPI2 needle SsaG",
+          "page_number": 6,
+          "box": {
+            "x": 0.2093,
+            "y": 0.2705,
+            "width": 0.1966,
+            "height": 0.0194
+          },
+          "rects": [
+            {
+              "x": 0.2093,
+              "y": 0.2705,
+              "width": 0.1966,
+              "height": 0.0194
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar Typhimurium",
+          "page_number": 3,
+          "box": {
+            "x": 0.1651,
+            "y": 0.7522,
+            "width": 0.3526,
+            "height": 0.0194
+          },
+          "rects": [
+            {
+              "x": 0.1651,
+              "y": 0.7522,
+              "width": 0.3526,
+              "height": 0.0194
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The global RMSD is 6.502 Å, indicating the overall structures are distinct. However, alignment of the C-termini reveals a local RMSD of 0.309Å",
+          "page_number": 6,
+          "box": {
+            "x": 0.1176,
+            "y": 0.4187,
+            "width": 0.7652,
+            "height": 0.0565
+          },
+          "rects": [
+            {
+              "x": 0.6177,
+              "y": 0.4187,
+              "width": 0.2385,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.4373,
+              "width": 0.7652,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.4558,
+              "width": 0.1987,
+              "height": 0.0194
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.01.05.696446-C3",
+    "paper_id": "biorxiv_10.64898_2026.01.05.696446",
+    "preprint_id": "biorxiv_10.64898_2026.01.05.696446",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.01.05.696446",
+    "title": "Salmonella SPI2 evades detection by NAIP/NLRC4 despite utilization of a detectable needle",
+    "authors": [
+      "Jinyi (Sammy) Guo",
+      "Farhan Lakhani",
+      "Cody G. Vientos",
+      "Lupeng Li",
+      "Edward A. Miao"
+    ],
+    "server": "biorxiv",
+    "v1_date": "2026-01-05",
+    "pub_date": "2026-01-05",
+    "pub_year": 2026,
+    "effector_names": [
+      "SpvC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "primary murine BMMs (LPS-primed, MOI 10, SPI2-induced bacteria, WT vs Nlrc4-/-)",
+      "in vivo C57BL/6J mouse intraperitoneal co-infection (1x10^5 CFU, 4 dpi, WT vs Nlrc4-/-)"
+    ],
+    "host_targets_or_substrates": [
+      "NLRC4 inflammasome"
+    ],
+    "biochemical_activity_or_function": "SPI2 effector SpvC suppresses NLRC4-dependent IL-1β release during SPI2-preinduced macrophage infection in vitro, yet promotes systemic virulence in mice independently of NLRC4.",
+    "experimental_methods": [
+      "lambda Red recombineering (ΔspvC)",
+      "LPS-primed BMM infection and mouse IL-1β ELISA",
+      "in vivo competitive index (CI) CFU enumeration in spleen and liver",
+      "two-way repeated-measures ANOVA"
+    ],
+    "key_claim": "Deleting the SPI2 effector spvC in S. Typhimurium 14028s elevates NLRC4-dependent IL-1β secretion in primary mouse BMMs infected with SPI2-induced bacteria (abrogated in Nlrc4-/- BMMs), whereas in intraperitoneally infected C57BL/6J mice (4 dpi), ΔspvC exhibits significantly lower spleen and liver bacterial burdens and statistically indistinguishable negative competitive indices relative to WT in both WT and Nlrc4-/- mice.",
+    "quantitative_or_control_evidence": "Figure 3A (BMMs, MOI 10): ΔspvC elicited ~900 pg/mL IL-1β at 5 hpi in WT (vs ~250 pg/mL WT 14028s; FliC-ON positive control ~1,250-1,300 pg/mL at 1-2 hpi), abrogated in Nlrc4-/-. Figure 3B-D (1x10^5 CFU i.p., 4 dpi): spleen ΔspvC vs 14028s (WT ***, Nlrc4-/- **); liver (WT ***, Nlrc4-/- *); CI log(ΔspvC/WT) ~ -0.78 (WT) vs ~ -0.66 (Nlrc4-/-), ns.",
+    "section_locator": "Results, Figure 3A-D, pages 7, 13, 20",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "extends_existing_effector",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Extends T3Epedia's SpvC profile (PMC6901223) by combining primary BMM and in vivo Nlrc4-/- competitive-index infections to separate SpvC's NLRC4-masking phenotype in SPI2-induced macrophages from its NLRC4-independent virulence role in mice."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.01.05.696446",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.01.05.696446/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "the ΔspvC mutant was outcompeted to the same degree in Nlrc4–/– mice",
+      "fields": {
+        "key_claim": {
+          "target_text": "the ΔspvC mutant was outcompeted to the same degree in Nlrc4–/– mice",
+          "page_number": 7,
+          "box": {
+            "x": 0.2153,
+            "y": 0.7141,
+            "width": 0.5854,
+            "height": 0.0204
+          },
+          "rects": [
+            {
+              "x": 0.2153,
+              "y": 0.7141,
+              "width": 0.5854,
+              "height": 0.0204
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SpvC, a known SPI2 T3SS effector protein and phosphothreonine lyase",
+          "page_number": 7,
+          "box": {
+            "x": 0.2866,
+            "y": 0.1964,
+            "width": 0.5966,
+            "height": 0.0194
+          },
+          "rects": [
+            {
+              "x": 0.2866,
+              "y": 0.1964,
+              "width": 0.5966,
+              "height": 0.0194
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "ΔspvC mutant S. Typhimurium strain",
+          "page_number": 7,
+          "box": {
+            "x": 0.421,
+            "y": 0.3446,
+            "width": 0.3232,
+            "height": 0.0194
+          },
+          "rects": [
+            {
+              "x": 0.421,
+              "y": 0.3446,
+              "width": 0.3232,
+              "height": 0.0194
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "infection with the ΔspvC mutant resulted in significantly higher and more rapid activation",
+          "page_number": 7,
+          "box": {
+            "x": 0.1176,
+            "y": 0.4373,
+            "width": 0.7652,
+            "height": 0.0379
+          },
+          "rects": [
+            {
+              "x": 0.6057,
+              "y": 0.4373,
+              "width": 0.2772,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.4558,
+              "width": 0.4536,
+              "height": 0.0194
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.01.05.696446-C4",
+    "paper_id": "biorxiv_10.64898_2026.01.05.696446",
+    "preprint_id": "biorxiv_10.64898_2026.01.05.696446",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.01.05.696446",
+    "title": "Salmonella SPI2 evades detection by NAIP/NLRC4 despite utilization of a detectable needle",
+    "authors": [
+      "Jinyi (Sammy) Guo",
+      "Farhan Lakhani",
+      "Cody G. Vientos",
+      "Lupeng Li",
+      "Edward A. Miao"
+    ],
+    "server": "biorxiv",
+    "v1_date": "2026-01-05",
+    "pub_date": "2026-01-05",
+    "pub_year": 2026,
+    "effector_names": [
+      "SpvC",
+      "SsaG"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in vivo C57BL/6J mouse intraperitoneal co-infection (1x10^5 CFU, 4 dpi, WT vs Casp1/11-/- and Casp1-/-)"
+    ],
+    "host_targets_or_substrates": [
+      "caspase-1/11 inflammasome"
+    ],
+    "biochemical_activity_or_function": "Overexpression of SsaG triggers caspase-1-dependent in vivo clearance of S. Typhimurium at comparable magnitudes in both WT and ΔspvC backgrounds.",
+    "experimental_methods": [
+      "constitutive SsaG overexpression (SsaGON) in WT and ΔspvC backgrounds",
+      "in vivo competitive index (CI) CFU enumeration in spleen and liver",
+      "two-way repeated-measures ANOVA"
+    ],
+    "key_claim": "Constitutive overexpression of SsaG (SsaGON) lowers spleen and liver bacterial burdens of S. Typhimurium 14028s in WT C57BL/6J mice in a Casp1/11-dependent manner, and expressing SsaGON in the ΔspvC mutant triggers Casp1-dependent clearance with a competitive index statistically indistinguishable from WT vs WT-SsaGON.",
+    "quantitative_or_control_evidence": "Figure 4A-B (14028s SsaGON vs 14028s, 4 dpi): spleen WT * / Casp1/11-/- ns; liver WT * / Casp1/11-/- ns. Figure 4C-D (ΔspvC-SsaGON vs ΔspvC): spleen WT ** / Casp1-/- ns; liver WT * / Casp1-/- ns. Figure 4E CI log(ΔspvC-SsaGON/ΔspvC): ~ -0.43 WT vs ~0.0 Casp1-/- (**); Figure 4F CI log(SsaGON/WT): ~ -0.40 WT vs ~0.0 Casp1/11-/- (p=0.0804).",
+    "section_locator": "Results, Figure 4A-F, pages 8, 13, 21",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "incremental_or_confirmatory",
+      "t3epedia_connection": "extends_existing_effector",
+      "utility_scope": "taxon_specific",
+      "rationale": "In vivo epistasis test combining SsaGON and ΔspvC across Casp1/11-/- and Casp1-/- mice corroborates that SpvC acts outside the inflammasome-masking axis when SsaG exceeds endogenous expression levels."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.01.05.696446",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.01.05.696446/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "the Competitive Index (CI) between the ΔspvC strains (ΔspvC vs. ΔspvC-SsaGON) was statistically indistinguishable from the CI between the WT strains (WT vs. WT-SsaGON)",
+      "fields": {
+        "key_claim": {
+          "target_text": "the Competitive Index (CI) between the ΔspvC strains (ΔspvC vs. ΔspvC-SsaGON) was statistically indistinguishable from the CI between the WT strains (WT vs. WT-SsaGON)",
+          "page_number": 8,
+          "box": {
+            "x": 0.1176,
+            "y": 0.6225,
+            "width": 0.7652,
+            "height": 0.0379
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.6225,
+              "width": 0.7652,
+              "height": 0.0194
+            },
+            {
+              "x": 0.1176,
+              "y": 0.6411,
+              "width": 0.6196,
+              "height": 0.0194
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SsaGON",
+          "page_number": 8,
+          "box": {
+            "x": 0.6154,
+            "y": 0.6225,
+            "width": 0.1374,
+            "height": 0.0194
+          },
+          "rects": [
+            {
+              "x": 0.6154,
+              "y": 0.6225,
+              "width": 0.1374,
+              "height": 0.0194
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "WT Salmonella",
+          "page_number": 8,
+          "box": {
+            "x": 0.2793,
+            "y": 0.3261,
+            "width": 0.1366,
+            "height": 0.0194
+          },
+          "rects": [
+            {
+              "x": 0.2793,
+              "y": 0.3261,
+              "width": 0.1366,
+              "height": 0.0194
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the ΔspvC-SsaGON strain was cleared significantly better than the ΔspvC parent strain in WT mice, a defect that was rescued in Casp1–/– mice",
+          "page_number": 8,
+          "box": {
+            "x": 0.1176,
+            "y": 0.5474,
+            "width": 0.7653,
+            "height": 0.039
+          },
+          "rects": [
+            {
+              "x": 0.4632,
+              "y": 0.5474,
+              "width": 0.4197,
+              "height": 0.0204
+            },
+            {
+              "x": 0.1176,
+              "y": 0.5659,
+              "width": 0.7652,
+              "height": 0.0204
+            }
+          ]
+        }
+      }
+    }
+  }
+]

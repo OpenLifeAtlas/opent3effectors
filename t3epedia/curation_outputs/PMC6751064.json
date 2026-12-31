@@ -1,0 +1,930 @@
+[
+  {
+    "claim_id": "PMC6751064-C1",
+    "paper_id": "PMC6751064",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.02074-19",
+    "pmid": "31530678",
+    "pmcid": "PMC6751064",
+    "title": "Control of Type III Secretion System Effector/Chaperone Ratio Fosters Pathogen Adaptation to Host-Adherent Lifestyle.",
+    "authors": [
+      "Netanel Elbaz",
+      "Yaakov Socol",
+      "Naama Katsowich",
+      "Ilan Rosenshine"
+    ],
+    "journal": "mBio",
+    "pub_date": "2019-09-17",
+    "pub_year": 2019,
+    "effector_names": [
+      "Tir",
+      "NleA"
+    ],
+    "bacterial_species": "enteropathogenic Escherichia coli (EPEC)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "bacterial culture in DMEM",
+      "chromosomal gfp reporter fluorimetry",
+      "Western blot",
+      "chloramphenicol translation-arrest stability assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Cis-acting requirement for Tir translation to maintain CesT chaperone levels (independent of Tir-mediated stabilization of CesT protein)",
+    "experimental_methods": [
+      "chromosomal mutagenesis",
+      "gfp transcriptional and translational fusions",
+      "fluorimetry",
+      "Western blotting",
+      "trans complementation",
+      "chloramphenicol chase assay"
+    ],
+    "key_claim": "The EPEC tir*\u039479\u2013873 mutant fails to activate CsrA-repressed NleA-GFP translation and contains markedly reduced CesT protein levels in cis that are not restored by Tir expression in trans or caused by accelerated CesT degradation in the absence of Tir.",
+    "quantitative_or_control_evidence": "In DMEM cultures grown to OD600 of 0.6 (three independent experiments for Fig. 1D-E), wild-type EPEC expressing pCesT induced with 0.5 mM IPTG served as positive control (~265,000 a.u. NleA-GFP) while tir*\u039479\u2013873 remained near WT baseline (~20,000 a.u.); \u0394eae retained normal CesT, \u0394cesT lost Tir, and chloramphenicol (100 \u03bcg/ml) chase up to 140 min showed comparable CesT decay in \u0394cesT/pCesT and \u0394LEE5/pCesT.",
+    "section_locator": "Results, Figures 1D-E and 2A-C, pages 3-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6751064",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6751064/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "the tir*\u039479 \u2013 873 mutant showed a wild-type phenotype, expressing nleA mRNA yet failing to produce NleA-GFP (Fig. 1D and E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the tir*\u039479 \u2013 873 mutant exhibited a marked reduction of CesT levels, whereas deletion of eae had no such effect (Fig. 2A).",
+          "page_number": 4,
+          "box": {
+            "x": 0.0829,
+            "y": 0.7211,
+            "width": 0.5609,
+            "height": 0.031
+          },
+          "rects": [
+            {
+              "x": 0.3011,
+              "y": 0.7211,
+              "width": 0.3427,
+              "height": 0.0156
+            },
+            {
+              "x": 0.0829,
+              "y": 0.7366,
+              "width": 0.4552,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Tir is not required for CesT stability.",
+          "normalized": [
+            "Tir",
+            "NleA"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.1118,
+            "y": 0.7825,
+            "width": 0.2469,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.1118,
+              "y": 0.7825,
+              "width": 0.2469,
+              "height": 0.0157
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "enteropathogenic Escherichia coli (EPEC)",
+          "normalized": "enteropathogenic Escherichia coli (EPEC)",
+          "page_number": 1,
+          "box": {
+            "x": 0.0829,
+            "y": 0.3152,
+            "width": 0.5694,
+            "height": 0.0306
+          },
+          "rects": [
+            {
+              "x": 0.5294,
+              "y": 0.3152,
+              "width": 0.1229,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0829,
+              "y": 0.3305,
+              "width": 0.1524,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "no significant difference in the degradation rate of CesT was observed in the presence or the absence of Tir (Fig. 2C).",
+          "page_number": 5,
+          "box": {
+            "x": 0.0829,
+            "y": 0.6443,
+            "width": 0.5694,
+            "height": 0.031
+          },
+          "rects": [
+            {
+              "x": 0.0829,
+              "y": 0.6443,
+              "width": 0.5694,
+              "height": 0.0157
+            },
+            {
+              "x": 0.0829,
+              "y": 0.6597,
+              "width": 0.1827,
+              "height": 0.0157
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the tir*\u039479 \u2013 873 mutation influences the levels of CesT in cis, regardless of the presence of the Tir protein.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0829,
+            "y": 0.6601,
+            "width": 0.5694,
+            "height": 0.046
+          },
+          "rects": [
+            {
+              "x": 0.5404,
+              "y": 0.6601,
+              "width": 0.1119,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0829,
+              "y": 0.675,
+              "width": 0.5693,
+              "height": 0.0157
+            },
+            {
+              "x": 0.0829,
+              "y": 0.6907,
+              "width": 0.0572,
+              "height": 0.0153
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6751064-C2",
+    "paper_id": "PMC6751064",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.02074-19",
+    "pmid": "31530678",
+    "pmcid": "PMC6751064",
+    "title": "Control of Type III Secretion System Effector/Chaperone Ratio Fosters Pathogen Adaptation to Host-Adherent Lifestyle.",
+    "authors": [
+      "Netanel Elbaz",
+      "Yaakov Socol",
+      "Naama Katsowich",
+      "Ilan Rosenshine"
+    ],
+    "journal": "mBio",
+    "pub_date": "2019-09-17",
+    "pub_year": 2019,
+    "effector_names": [
+      "Tir"
+    ],
+    "bacterial_species": "enteropathogenic Escherichia coli (EPEC)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "bacterial culture in DMEM",
+      "Western blot"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Translation-length-dependent coupling of tir translation to downstream LEE5 gene (cesT and eae/intimin) expression",
+    "experimental_methods": [
+      "chromosomal start-codon mutagenesis",
+      "serial stop-codon insertion",
+      "Western blotting"
+    ],
+    "key_claim": "Serial chromosomal mutations abrogating or prematurely terminating tir translation (tirATG::AAA and stop codons at bp 78, 402, 804, and 1200) show a gradual restoration of downstream CesT and intimin protein levels as the translated Tir fragment lengthens.",
+    "quantitative_or_control_evidence": "In DMEM cultures harvested at OD600 of 0.6, tir*78 (without deletion) reduced CesT even more strongly than tir*\u039479\u2013873; across tirATG::AAA, tir*78, tir*402, tir*804, tir*1200, and WT (1653 bp), CesT and intimin bands increased progressively with translated ORF length (normalized against nonspecific loading control bands).",
+    "section_locator": "Results, Figure 3A-D, page 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6751064",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6751064/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "The results showed a major reduction in CesT levels upon the complete annulment of tir translation, as well as a gradual restoration of CesT production in correlation with an increase in the size of the translated Tir fragment (Fig. 3D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The results showed a major reduction in CesT levels upon the complete annulment of tir translation, as well as a gradual restoration of CesT production in correlation with an increase in the size of the translated Tir fragment (Fig. 3D).",
+          "page_number": 5,
+          "box": {
+            "x": 0.0829,
+            "y": 0.8443,
+            "width": 0.5694,
+            "height": 0.0616
+          },
+          "rects": [
+            {
+              "x": 0.3547,
+              "y": 0.8443,
+              "width": 0.2976,
+              "height": 0.0156
+            },
+            {
+              "x": 0.0829,
+              "y": 0.8595,
+              "width": 0.5694,
+              "height": 0.0158
+            },
+            {
+              "x": 0.0829,
+              "y": 0.8748,
+              "width": 0.5694,
+              "height": 0.0157
+            },
+            {
+              "x": 0.0829,
+              "y": 0.8902,
+              "width": 0.1278,
+              "height": 0.0157
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "tir translation",
+          "normalized": [
+            "Tir"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.3472,
+            "y": 0.8599,
+            "width": 0.0968,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.3472,
+              "y": 0.8599,
+              "width": 0.0968,
+              "height": 0.0153
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "enteropathogenic Escherichia coli (EPEC)",
+          "normalized": "enteropathogenic Escherichia coli (EPEC)",
+          "page_number": 1,
+          "box": {
+            "x": 0.0829,
+            "y": 0.3152,
+            "width": 0.5694,
+            "height": 0.0306
+          },
+          "rects": [
+            {
+              "x": 0.5294,
+              "y": 0.3152,
+              "width": 0.1229,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0829,
+              "y": 0.3305,
+              "width": 0.1524,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "eliminating the first codon (tirATG::AAA) or inserting a stop codon at positions 78, 402, 804, and 1200 along the tir coding region (Fig. 3C).",
+          "page_number": 5,
+          "box": {
+            "x": 0.0829,
+            "y": 0.8135,
+            "width": 0.5694,
+            "height": 0.0311
+          },
+          "rects": [
+            {
+              "x": 0.0829,
+              "y": 0.8135,
+              "width": 0.5694,
+              "height": 0.0158
+            },
+            {
+              "x": 0.0829,
+              "y": 0.829,
+              "width": 0.3395,
+              "height": 0.0157
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Production of intimin showed a pattern similar to that observed for CesT (Fig. 3D).",
+          "page_number": 5,
+          "box": {
+            "x": 0.0829,
+            "y": 0.8902,
+            "width": 0.5694,
+            "height": 0.031
+          },
+          "rects": [
+            {
+              "x": 0.2081,
+              "y": 0.8902,
+              "width": 0.4442,
+              "height": 0.0157
+            },
+            {
+              "x": 0.0829,
+              "y": 0.9058,
+              "width": 0.099,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6751064-C3",
+    "paper_id": "PMC6751064",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.02074-19",
+    "pmid": "31530678",
+    "pmcid": "PMC6751064",
+    "title": "Control of Type III Secretion System Effector/Chaperone Ratio Fosters Pathogen Adaptation to Host-Adherent Lifestyle.",
+    "authors": [
+      "Netanel Elbaz",
+      "Yaakov Socol",
+      "Naama Katsowich",
+      "Ilan Rosenshine"
+    ],
+    "journal": "mBio",
+    "pub_date": "2019-09-17",
+    "pub_year": 2019,
+    "effector_names": [
+      "Tir"
+    ],
+    "bacterial_species": "enteropathogenic Escherichia coli (EPEC)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "bacterial culture in DMEM",
+      "chromosomal cesT-gfp reporter assays",
+      "RT-qPCR"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Protection of LEE5 (tir and cesT) mRNA levels/stability by ongoing tir translation",
+    "experimental_methods": [
+      "chromosomal transcriptional and translational gfp fusions",
+      "Western blotting",
+      "fluorimetry",
+      "quantitative PCR (qPCR)"
+    ],
+    "key_claim": "Preventing tir translation via tir*\u039479\u2013873 or tirATG::AAA sharply reduces expression from both translational (cesT-gfp) and transcriptional (cesT-RBSgfp) chromosomal fusions as well as endogenous cesT and tir mRNA levels measured by qPCR.",
+    "quantitative_or_control_evidence": "Fluorimetry (three independent experiments in triplicate, OD600 of 0.6) showed WT GFP ~210,000 a.u. (translational) / ~275,000 a.u. (transcriptional) versus reduced levels for tir*\u039479\u2013873 and minimal signal for tirATG::AAA; qPCR normalized to 16S rRNA (rrsB) showed ~0.24 relative cesT expression in tir*\u039479\u2013873 and ~0.125 in tirATG::AAA (Fig. 4D).",
+    "section_locator": "Results, Figure 4A-D, page 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6751064",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6751064/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "The results showed a similar reduction in GFP and CesT-GFP when tir was not translated (Fig. 4B and C), supporting the notion that when tir mRNA is not translated, the levels of LEE5-cesT mRNA are reduced.",
+      "fields": {
+        "key_claim": {
+          "target_text": "The results showed a similar reduction in GFP and CesT-GFP when tir was not translated (Fig. 4B and C), supporting the notion that when tir mRNA is not translated, the levels of LEE5-cesT mRNA are reduced.",
+          "page_number": 6,
+          "box": {
+            "x": 0.0829,
+            "y": 0.8137,
+            "width": 0.5698,
+            "height": 0.0462
+          },
+          "rects": [
+            {
+              "x": 0.1918,
+              "y": 0.8137,
+              "width": 0.461,
+              "height": 0.0156
+            },
+            {
+              "x": 0.0829,
+              "y": 0.829,
+              "width": 0.5693,
+              "height": 0.0157
+            },
+            {
+              "x": 0.0829,
+              "y": 0.8442,
+              "width": 0.3478,
+              "height": 0.0157
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "tir and cesT mRNA",
+          "normalized": [
+            "Tir"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.4965,
+            "y": 0.8137,
+            "width": 0.0969,
+            "height": 0.1075
+          },
+          "rects": [
+            {
+              "x": 0.4965,
+              "y": 0.8137,
+              "width": 0.0969,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5189,
+              "y": 0.9059,
+              "width": 0.0658,
+              "height": 0.0153
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "enteropathogenic Escherichia coli (EPEC)",
+          "normalized": "enteropathogenic Escherichia coli (EPEC)",
+          "page_number": 1,
+          "box": {
+            "x": 0.0829,
+            "y": 0.3152,
+            "width": 0.5694,
+            "height": 0.0306
+          },
+          "rects": [
+            {
+              "x": 0.5294,
+              "y": 0.3152,
+              "width": 0.1229,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0829,
+              "y": 0.3305,
+              "width": 0.1524,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Error bars represent the standard deviation from three independent experiments done in triplicate.",
+          "page_number": 12,
+          "box": {
+            "x": 0.0829,
+            "y": 0.8419,
+            "width": 0.4411,
+            "height": 0.0253
+          },
+          "rects": [
+            {
+              "x": 0.0976,
+              "y": 0.8419,
+              "width": 0.4264,
+              "height": 0.0138
+            },
+            {
+              "x": 0.0829,
+              "y": 0.8536,
+              "width": 0.0098,
+              "height": 0.0136
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "we recorded a marked reduction in cesT and tir mRNA levels when tir was not translated (Fig. 4D; Fig. S3).",
+          "page_number": 6,
+          "box": {
+            "x": 0.0829,
+            "y": 0.8906,
+            "width": 0.5694,
+            "height": 0.0306
+          },
+          "rects": [
+            {
+              "x": 0.6225,
+              "y": 0.8906,
+              "width": 0.0297,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0829,
+              "y": 0.9059,
+              "width": 0.0299,
+              "height": 0.0153
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6751064-C4",
+    "paper_id": "PMC6751064",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.02074-19",
+    "pmid": "31530678",
+    "pmcid": "PMC6751064",
+    "title": "Control of Type III Secretion System Effector/Chaperone Ratio Fosters Pathogen Adaptation to Host-Adherent Lifestyle.",
+    "authors": [
+      "Netanel Elbaz",
+      "Yaakov Socol",
+      "Naama Katsowich",
+      "Ilan Rosenshine"
+    ],
+    "journal": "mBio",
+    "pub_date": "2019-09-17",
+    "pub_year": 2019,
+    "effector_names": [
+      "Tir"
+    ],
+    "bacterial_species": "enteropathogenic Escherichia coli (EPEC)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "heterologous Escherichia coli K-12 MG1655 plasmid reporter assay",
+      "temperature-sensitive RNase E mutant (rne3071) assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Intrinsic instability of untranslated tir coding-region mRNA independent of EPEC-specific factors, promoter identity, and RNase E",
+    "experimental_methods": [
+      "heterologous expression in E. coli K-12 MG1655",
+      "promoter/5' UTR replacement",
+      "real-time fluorimetry",
+      "temperature-shift RNase E inactivation"
+    ],
+    "key_claim": "Destabilization of untranslated tir-containing mRNA is reproduced in heterologous E. coli K-12 (MG1655) under either native LEE5 or synthetic tac promoters, is rescued by deleting the entire tir coding region under the tac promoter, and persists after thermal inactivation of RNase E (rne3071).",
+    "quantitative_or_control_evidence": "In M9 medium (three independent experiments in triplicate for Fig. 5B and D; quadruplicates after 42\u00b0C shift for 30 min and 0.25 mM IPTG induction in Fig. 5E), deleting tir under Ptac restored GFP to wild-type tir levels (~35,000 vs ~38,000 a.u.), whereas untranslated tirATG::AAA-gfp remained very low (~0.25 a.u.) in both WT and rne3071.",
+    "section_locator": "Results, Figure 5A-E, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6751064",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6751064/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "deletion of the entire tir coding region restored GFP production levels to those obtained with the wild-type tir-containing plasmid (Fig. 5D, column d), supporting the premise that the untranslated tir mRNA is unstable.",
+      "fields": {
+        "key_claim": {
+          "target_text": "deletion of the entire tir coding region restored GFP production levels to those obtained with the wild-type tir-containing plasmid (Fig. 5D, column d), supporting the premise that the untranslated tir mRNA is unstable.",
+          "page_number": 7,
+          "box": {
+            "x": 0.0829,
+            "y": 0.4924,
+            "width": 0.5694,
+            "height": 0.0464
+          },
+          "rects": [
+            {
+              "x": 0.2455,
+              "y": 0.4924,
+              "width": 0.3508,
+              "height": 0.0158
+            },
+            {
+              "x": 0.1125,
+              "y": 0.5078,
+              "width": 0.5398,
+              "height": 0.0157
+            },
+            {
+              "x": 0.0829,
+              "y": 0.5231,
+              "width": 0.4703,
+              "height": 0.0157
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "untranslated tir mRNA",
+          "normalized": [
+            "Tir"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.2171,
+            "y": 0.078,
+            "width": 0.1663,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.2171,
+              "y": 0.078,
+              "width": 0.1663,
+              "height": 0.0156
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "enteropathogenic Escherichia coli (EPEC)",
+          "normalized": "enteropathogenic Escherichia coli (EPEC)",
+          "page_number": 1,
+          "box": {
+            "x": 0.0829,
+            "y": 0.3152,
+            "width": 0.5694,
+            "height": 0.0306
+          },
+          "rects": [
+            {
+              "x": 0.5294,
+              "y": 0.3152,
+              "width": 0.1229,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0829,
+              "y": 0.3305,
+              "width": 0.1524,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The results showed that the level of untranslated tir-gfp remained very low even upon inactivation of RNase E (Fig. 5E).",
+          "page_number": 7,
+          "box": {
+            "x": 0.0829,
+            "y": 0.6917,
+            "width": 0.5662,
+            "height": 0.031
+          },
+          "rects": [
+            {
+              "x": 0.4355,
+              "y": 0.6917,
+              "width": 0.2132,
+              "height": 0.0156
+            },
+            {
+              "x": 0.0829,
+              "y": 0.7069,
+              "width": 0.5662,
+              "height": 0.0158
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "specific EPEC factors are not required for the degradation of the LEE5 mRNA",
+          "page_number": 7,
+          "box": {
+            "x": 0.0829,
+            "y": 0.2322,
+            "width": 0.5694,
+            "height": 0.0306
+          },
+          "rects": [
+            {
+              "x": 0.5582,
+              "y": 0.2322,
+              "width": 0.094,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0829,
+              "y": 0.2471,
+              "width": 0.4155,
+              "height": 0.0157
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6751064-C5",
+    "paper_id": "PMC6751064",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.02074-19",
+    "pmid": "31530678",
+    "pmcid": "PMC6751064",
+    "title": "Control of Type III Secretion System Effector/Chaperone Ratio Fosters Pathogen Adaptation to Host-Adherent Lifestyle.",
+    "authors": [
+      "Netanel Elbaz",
+      "Yaakov Socol",
+      "Naama Katsowich",
+      "Ilan Rosenshine"
+    ],
+    "journal": "mBio",
+    "pub_date": "2019-09-17",
+    "pub_year": 2019,
+    "effector_names": [
+      "Tir",
+      "NleA"
+    ],
+    "bacterial_species": "enteropathogenic Escherichia coli (EPEC)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "bacterial culture in DMEM",
+      "Western blot",
+      "HeLa cell infection microscopy"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Sequestration of CesT chaperone by Tir to prevent premature CsrA repression and preserve microcolony formation and infectivity",
+    "experimental_methods": [
+      "chromosomal in-frame deletion mutagenesis",
+      "Western blotting",
+      "trans complementation",
+      "HeLa cell infection",
+      "fluorescence microscopy"
+    ],
+    "key_claim": "An in-frame chromosomal tir\u039479\u2013873 deletion that preserves substantial CesT levels increases NleA production, lowers BfpA production, and impairs EPEC microcolony formation and infectivity on HeLa cells\u2014phenocopying \u0394csrA\u2014and is rescued by Tir complementation in trans.",
+    "quantitative_or_control_evidence": "Compared with WT EPEC and \u0394csrA controls, chromosomal tir\u039479\u2013873 grown to OD600 of 0.5 retained CesT (~17 kDa), elevated NleA (~50 kDa), reduced BfpA (~19.5 kDa), and severely impaired microcolony formation after 30 min HeLa infection; pTir complementation restored WT protein levels and microcolony formation (Fig. 8D-E).",
+    "section_locator": "Results, Figure 8C-E, pages 10 and 13",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC6751064",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6751064/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "the EPEC tir\u039479 \u2013 873 mutant showed an increase in NleA production and reduced BfpA production, phenocopying the csrA mutation (Fig. 8D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the EPEC tir\u039479 \u2013 873 mutant showed an increase in NleA production and reduced BfpA production, phenocopying the csrA mutation (Fig. 8D).",
+          "page_number": 10,
+          "box": {
+            "x": 0.0829,
+            "y": 0.6764,
+            "width": 0.5694,
+            "height": 0.0462
+          },
+          "rects": [
+            {
+              "x": 0.3851,
+              "y": 0.6764,
+              "width": 0.2672,
+              "height": 0.0156
+            },
+            {
+              "x": 0.0829,
+              "y": 0.6917,
+              "width": 0.5693,
+              "height": 0.0157
+            },
+            {
+              "x": 0.0829,
+              "y": 0.7072,
+              "width": 0.1311,
+              "height": 0.0154
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Tir expression is essential for sequestering the coexpressed CesT",
+          "normalized": [
+            "Tir",
+            "NleA"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.0829,
+            "y": 0.7682,
+            "width": 0.5694,
+            "height": 0.031
+          },
+          "rects": [
+            {
+              "x": 0.2465,
+              "y": 0.7682,
+              "width": 0.4058,
+              "height": 0.0158
+            },
+            {
+              "x": 0.0829,
+              "y": 0.7839,
+              "width": 0.0404,
+              "height": 0.0153
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "enteropathogenic Escherichia coli (EPEC)",
+          "normalized": "enteropathogenic Escherichia coli (EPEC)",
+          "page_number": 1,
+          "box": {
+            "x": 0.0829,
+            "y": 0.3152,
+            "width": 0.5694,
+            "height": 0.0306
+          },
+          "rects": [
+            {
+              "x": 0.5294,
+              "y": 0.3152,
+              "width": 0.1229,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0829,
+              "y": 0.3305,
+              "width": 0.1524,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "EPEC tir\u039479 \u2013 873 exhibited a poor formation of microcolonies and infectivity, a deficiency that was restored upon complementation with Tir (Fig. 8E).",
+          "page_number": 10,
+          "box": {
+            "x": 0.0829,
+            "y": 0.7376,
+            "width": 0.5694,
+            "height": 0.0312
+          },
+          "rects": [
+            {
+              "x": 0.1385,
+              "y": 0.7376,
+              "width": 0.5139,
+              "height": 0.0157
+            },
+            {
+              "x": 0.0829,
+              "y": 0.753,
+              "width": 0.4644,
+              "height": 0.0158
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "preventing the untimely repression of CsrA by CesT, which is deleterious for EPEC infectivity.",
+          "page_number": 10,
+          "box": {
+            "x": 0.0829,
+            "y": 0.7835,
+            "width": 0.5694,
+            "height": 0.031
+          },
+          "rects": [
+            {
+              "x": 0.1529,
+              "y": 0.7835,
+              "width": 0.4993,
+              "height": 0.0159
+            },
+            {
+              "x": 0.0829,
+              "y": 0.7993,
+              "width": 0.1106,
+              "height": 0.0153
+            }
+          ]
+        }
+      }
+    }
+  }
+]

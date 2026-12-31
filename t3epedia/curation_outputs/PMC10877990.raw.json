@@ -1,0 +1,432 @@
+[
+  {
+    "claim_id": "PMC10877990-C1",
+    "paper_id": "PMC10877990",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2024.2316932",
+    "pmid": "38356294",
+    "pmcid": "PMC10877990",
+    "title": "Salmonella enterica serovar Typhimurium remodels mitochondrial dynamics of macrophages via the T3SS effector SipA to promote intracellular proliferation.",
+    "authors": [
+      "Liu X",
+      "Liu Y",
+      "Zhao X",
+      "Li X",
+      "Yao T",
+      "Liu R",
+      "Wang Q",
+      "Wang Q",
+      "Li D",
+      "Chen X",
+      "Liu B",
+      "Feng L"
+    ],
+    "journal": "Gut microbes",
+    "pub_date": "2024-01-01",
+    "pub_year": 2024,
+    "effector_names": [
+      "SipA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "RAW264.7 macrophage transfection",
+      "mouse bone marrow-derived macrophage (BMDM) infection",
+      "in vitro T3SS-inducing bacterial secretion assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Targets host mitochondria via an N-terminal mitochondrial targeting sequence (MTS) that is dispensable for T3SS secretion and expression",
+    "experimental_methods": [
+      "immunofluorescence confocal microscopy",
+      "Pearson's correlation colocalization",
+      "MTS deletion mutagenesis",
+      "mitochondrial isolation",
+      "immunoblotting",
+      "bacterial secretion assay"
+    ],
+    "key_claim": "Among 34 transfectable SPI1 and SPI2 effectors screened in RAW264.7 macrophages, SipA colocalized with mitochondria (maximum Pearson's correlation coefficient 0.64), and its N-terminal MTS was required for mitochondrial localization during transfection and BMDM infection without affecting SipA expression or secretion.",
+    "quantitative_or_control_evidence": "Maximum Pearson's correlation coefficient of 0.64 (n = 30 fields, P < 0.001 vs GFP control); 13 of 47 effectors could not be transfected; MSipA showed comparable expression and secretion to FSipA in bacterial culture supernatants, bacterial lysates, and infected BMDM lysate supernatants.",
+    "section_locator": "Results, Figure 2A-J, pages 5-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC10877990",
+      "file_path": "t3epedia/downloads/PMC10877990/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "maximum Pearson’s correlation coefficient of 0.64 (Figure 2c), indicating that SipA specifically localizes to the mitochondria.",
+      "fields": {
+        "key_claim": {
+          "target_text": "maximum Pearson’s correlation coefficient of 0.64 (Figure 2c), indicating that SipA specifically localizes to the mitochondria.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "SipA",
+          "normalized": [
+            "SipA"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "S. Tm strain ATCC 14028s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "maximum Pearson’s correlation coefficient of 0.64",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "secretion of SipA does not depend on its MTS.",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10877990-C2",
+    "paper_id": "PMC10877990",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2024.2316932",
+    "pmid": "38356294",
+    "pmcid": "PMC10877990",
+    "title": "Salmonella enterica serovar Typhimurium remodels mitochondrial dynamics of macrophages via the T3SS effector SipA to promote intracellular proliferation.",
+    "authors": [
+      "Liu X",
+      "Liu Y",
+      "Zhao X",
+      "Li X",
+      "Yao T",
+      "Liu R",
+      "Wang Q",
+      "Wang Q",
+      "Li D",
+      "Chen X",
+      "Liu B",
+      "Feng L"
+    ],
+    "journal": "Gut microbes",
+    "pub_date": "2024-01-01",
+    "pub_year": 2024,
+    "effector_names": [
+      "SipA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "mouse bone marrow-derived macrophage (BMDM) infection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Prevents macrophage mitochondrial fragmentation during Salmonella infection in an N-terminal MTS-dependent manner",
+    "experimental_methods": [
+      "gene deletion and plasmid complementation",
+      "MTS deletion mutagenesis",
+      "confocal laser scanning microscopy",
+      "immunofluorescence"
+    ],
+    "key_claim": "SipA is required to prevent mitochondrial fragmentation in S. Tm-infected BMDMs in an N-terminal MTS-dependent manner; deletion of sipA increased fragmented mitochondria relative to WT, which was rescued by full-length SipA (FSipA) but not MTS-deleted SipA (MSipA).",
+    "quantitative_or_control_evidence": "Fragmented mitochondria in ΔsipA-infected BMDMs were 2.91- and 2.92-fold higher than WT at 2 and 8 h p.i., respectively (n = 15 fields, two-way ANOVA, P < 0.001); ΔsipA+pFSipA restored WT-like ratios whereas ΔsipA+pMSipA showed no significant difference from ΔsipA.",
+    "section_locator": "Results, Figure 2K-L, page 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC10877990",
+      "file_path": "t3epedia/downloads/PMC10877990/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "SipA prevents mitochondrial fragmentation during infection.",
+      "fields": {
+        "key_claim": {
+          "target_text": "SipA prevents mitochondrial fragmentation during infection.",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "SipA",
+          "normalized": [
+            "SipA"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "S. Tm strain ATCC 14028s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "ΔsipA-infected BMDMs was 2.91- and 2.92-fold higher than that in WT-infected BMDMs at 2 and 8 h p.i.",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "prevent mitochondrial fragmentation during infection",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10877990-C3",
+    "paper_id": "PMC10877990",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2024.2316932",
+    "pmid": "38356294",
+    "pmcid": "PMC10877990",
+    "title": "Salmonella enterica serovar Typhimurium remodels mitochondrial dynamics of macrophages via the T3SS effector SipA to promote intracellular proliferation.",
+    "authors": [
+      "Liu X",
+      "Liu Y",
+      "Zhao X",
+      "Li X",
+      "Yao T",
+      "Liu R",
+      "Wang Q",
+      "Wang Q",
+      "Li D",
+      "Chen X",
+      "Liu B",
+      "Feng L"
+    ],
+    "journal": "Gut microbes",
+    "pub_date": "2024-01-01",
+    "pub_year": 2024,
+    "effector_names": [
+      "SipA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "mouse bone marrow-derived macrophage (BMDM) infection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Mitigates mitochondrial dysfunction by suppressing mtROS accumulation, loss of ΔΨm, and cytosolic release of mtDNA and cytochrome c in an MTS-dependent manner",
+    "experimental_methods": [
+      "MitoSOX Red immunofluorescence",
+      "TMRM time-lapse confocal microscopy",
+      "digitonin cytosolic mtDNA qPCR",
+      "subcellular fractionation and cytochrome c immunoblotting"
+    ],
+    "key_claim": "During BMDM infection, SipA repressed excessive mtROS production, dissipation of mitochondrial membrane potential (ΔΨm), cytosolic mtDNA release, and cytochrome c release into the cytosol, and its N-terminal MTS was indispensable for all four protective effects.",
+    "quantitative_or_control_evidence": "ΔsipA significantly increased cytosolic cytochrome c levels by 1.36- and 1.61-fold compared with WT at 2 and 8 h p.i. (n = 3 independent experiments, two-way ANOVA); ΔsipA+pFSipA restored WT levels for mtROS, ΔΨm, mtDNA, and cytochrome c, whereas ΔsipA+pMSipA resembled ΔsipA.",
+    "section_locator": "Results, Figure 3A-J, pages 7-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC10877990",
+      "file_path": "t3epedia/downloads/PMC10877990/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "SipA efficiently suppressed the release of cytochrome c from the mitochondria into the cytosol during infection.",
+      "fields": {
+        "key_claim": {
+          "target_text": "SipA efficiently suppressed the release of cytochrome c from the mitochondria into the cytosol during infection.",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "SipA",
+          "normalized": [
+            "SipA"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "S. Tm strain ATCC 14028s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "1.36- and 1.61-fold compared with WT at 2 and 8 h p.i.",
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "N-terminal MTS is essential for mitigating mitochondrial dysfunction by SipA.",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10877990-C4",
+    "paper_id": "PMC10877990",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2024.2316932",
+    "pmid": "38356294",
+    "pmcid": "PMC10877990",
+    "title": "Salmonella enterica serovar Typhimurium remodels mitochondrial dynamics of macrophages via the T3SS effector SipA to promote intracellular proliferation.",
+    "authors": [
+      "Liu X",
+      "Liu Y",
+      "Zhao X",
+      "Li X",
+      "Yao T",
+      "Liu R",
+      "Wang Q",
+      "Wang Q",
+      "Li D",
+      "Chen X",
+      "Liu B",
+      "Feng L"
+    ],
+    "journal": "Gut microbes",
+    "pub_date": "2024-01-01",
+    "pub_year": 2024,
+    "effector_names": [
+      "SipA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "mouse bone marrow-derived macrophage (BMDM) infection",
+      "BALB/c mouse intraperitoneal infection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Promotes intracellular replication in macrophages and systemic bacterial burden in mice through mitochondrial targeting",
+    "experimental_methods": [
+      "intracellular replication CFU assay",
+      "confocal microscopy bacterial quantification",
+      "mouse intraperitoneal infection model",
+      "in vitro growth curve assay"
+    ],
+    "key_claim": "Mitochondrial targeting by SipA enhances S. Tm intracellular replication in BMDMs and systemic pathogenicity in BALB/c mice; ΔsipA and ΔsipA+pMSipA had reduced BMDM replication at 8 h p.i., and ΔsipA+pMSipA only partially restored liver and spleen bacterial burdens at 3 d p.i., with no growth defect in LB or RPMI 1640.",
+    "quantitative_or_control_evidence": "Relative replication fold of ΔsipA and ΔsipA+pMSipA exhibited 2.07- and 1.58-fold decreases compared with WT at 8 h p.i. (n = 3 independent experiments, two-tailed unpaired Student's t-test); mouse liver and spleen CFU at 3 d p.i. (n = 12 mice per group, Mann–Whitney U-test).",
+    "section_locator": "Results, Figure 4A-E, pages 10-11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC10877990",
+      "file_path": "t3epedia/downloads/PMC10877990/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "SipA contributes to the intracellular replication of S. Tm by targeting mitochondria.",
+      "fields": {
+        "key_claim": {
+          "target_text": "SipA contributes to the intracellular replication of S. Tm by targeting mitochondria.",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "SipA",
+          "normalized": [
+            "SipA"
+          ],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "S. Tm strain ATCC 14028s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "2.07- and 1.58-fold decrease compared with that of WT at 8 h p.i.",
+          "page_number": 10
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SipA enhances in vitro replication capacity and in vivo pathogenicity of S. Tm by selectively targeting mitochondria.",
+          "page_number": 11
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10877990-C5",
+    "paper_id": "PMC10877990",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2024.2316932",
+    "pmid": "38356294",
+    "pmcid": "PMC10877990",
+    "title": "Salmonella enterica serovar Typhimurium remodels mitochondrial dynamics of macrophages via the T3SS effector SipA to promote intracellular proliferation.",
+    "authors": [
+      "Liu X",
+      "Liu Y",
+      "Zhao X",
+      "Li X",
+      "Yao T",
+      "Liu R",
+      "Wang Q",
+      "Wang Q",
+      "Li D",
+      "Chen X",
+      "Liu B",
+      "Feng L"
+    ],
+    "journal": "Gut microbes",
+    "pub_date": "2024-01-01",
+    "pub_year": 2024,
+    "effector_names": [
+      "SipA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "mouse bone marrow-derived macrophage (BMDM) infection",
+      "RAW264.7 macrophage transfection and immunoprecipitation"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Indirectly inhibits recruitment of host cytosolic fission protein Drp1 to mitochondria without directly binding Drp1",
+    "experimental_methods": [
+      "mitochondrial isolation",
+      "immunoblotting",
+      "co-immunoprecipitation"
+    ],
+    "key_claim": "SipA attenuates recruitment of Drp1 to host mitochondria in an MTS-dependent manner during BMDM infection, yet SipA did not co-immunoprecipitate with Drp1 in transfected RAW264.7 macrophages, demonstrating indirect inhibition.",
+    "quantitative_or_control_evidence": "ΔsipA-infected BMDMs exhibited 1.62- and 1.54-fold increases in mitochondrial Drp1 levels vs WT at 2 and 8 h p.i. (n = 3 independent experiments, two-way ANOVA); ΔsipA+pFSipA restored WT levels while ΔsipA+pMSipA showed elevated Drp1; anti-Drp1 IP did not pull down SipA.",
+    "section_locator": "Results, Figure 5A-C, pages 11-12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC10877990",
+      "file_path": "t3epedia/downloads/PMC10877990/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "SipA inhibits the recruitment of Drp1 to mitochondria by directly targeting mitochondria.",
+      "fields": {
+        "key_claim": {
+          "target_text": "SipA inhibits the recruitment of Drp1 to mitochondria by directly targeting mitochondria.",
+          "page_number": 11
+        },
+        "effector_names": {
+          "target_text": "SipA",
+          "normalized": [
+            "SipA"
+          ],
+          "page_number": 11
+        },
+        "bacterial_species": {
+          "target_text": "S. Tm strain ATCC 14028s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "1.62- and 1.54-fold increase in Drp1 levels in mitochondria compared to WT-infected BMDMs",
+          "page_number": 11
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SipA cannot directly bind to Drp1.",
+          "page_number": 12
+        }
+      }
+    }
+  }
+]

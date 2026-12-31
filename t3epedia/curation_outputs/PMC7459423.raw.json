@@ -1,0 +1,430 @@
+[
+  {
+    "claim_id": "PMC7459423-C1",
+    "paper_id": "PMC7459423",
+    "claim_type": "primary_experimental",
+    "doi": "10.15252/embj.2020104469",
+    "pmid": "32657447",
+    "pmcid": "PMC7459423",
+    "title": "A unique bacterial tactic to circumvent the cell death crosstalk induced by blockade of caspase-8.",
+    "authors": [
+      "Ashida H",
+      "Sasakawa C",
+      "Suzuki T"
+    ],
+    "journal": "The EMBO journal",
+    "pub_date": "2020-07-13",
+    "pub_year": 2020,
+    "effector_names": [
+      "OspD3"
+    ],
+    "bacterial_species": "Shigella flexneri strain YSH6000",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HT29 human colon epithelial cell infection",
+      "pharmacological inhibition (RIP1 kinase inhibitor III, GSK872, z-VAD-FMK)",
+      "siRNA knockdown"
+    ],
+    "host_targets_or_substrates": [
+      "RIPK1",
+      "RIPK3",
+      "necroptosis pathway"
+    ],
+    "biochemical_activity_or_function": "Inhibits caspase-independent lytic cell death (RIPK1/RIPK3-dependent necroptosis) and MLKL phosphorylation",
+    "experimental_methods": [
+      "gene deletion mutagenesis",
+      "LDH cytotoxicity assay",
+      "immunoblotting",
+      "TUNEL and PI staining",
+      "pharmacological inhibition",
+      "RNAi"
+    ],
+    "key_claim": "Shigella flexneri T3SS effector OspD3 (but not OspD1 or OspD2) inhibits caspase-independent RIPK1/RIPK3-dependent necroptosis and MLKL phosphorylation in infected HT29 human colon epithelial cells.",
+    "quantitative_or_control_evidence": "ΔospD3 and ΔospD123 mutants (but not ΔospD1, ΔospD2, or T3SS-deficient S325) increased LDH release, PI-positive membrane rupture (TUNEL unchanged), and MLKL phosphorylation at 8 hpi (n = 3 independent experiments in triplicate, one-way ANOVA, P < 0.05); RIP1/RIPK3 inhibitors (5 μM) or RIPK1/RIPK3 siRNAs suppressed p-MLKL and cytotoxicity, whereas pan-caspase inhibitor z-VAD-FMK (10 μM) did not.",
+    "section_locator": "Results, Figures 1A-C and 2A-E, pages 2, 4, and 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC7459423",
+      "file_path": "t3epedia/downloads/PMC7459423/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "Treatment with an RIPK1/RIPK3 inhibitor, but not z-VAD, prevented phosphorylation of MLKL and cytotoxicity in DospD3-infected cells (Fig 2B and C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The Shigella effector OspD3 inhibits necroptosis",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "OspD3",
+          "normalized": [
+            "OspD3"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Shigella flexneri strain YSH6000",
+          "normalized": "Shigella flexneri strain YSH6000",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RIPK1 or RIPK3",
+          "normalized": [
+            "RIPK1",
+            "RIPK3",
+            "necroptosis pathway"
+          ],
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Treatment with an RIPK1/RIPK3 inhibitor, but not z-VAD, prevented phosphorylation of MLKL and cytotoxicity in DospD3-infected cells (Fig 2B and C).",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7459423-C2",
+    "paper_id": "PMC7459423",
+    "claim_type": "primary_experimental",
+    "doi": "10.15252/embj.2020104469",
+    "pmid": "32657447",
+    "pmcid": "PMC7459423",
+    "title": "A unique bacterial tactic to circumvent the cell death crosstalk induced by blockade of caspase-8.",
+    "authors": [
+      "Ashida H",
+      "Sasakawa C",
+      "Suzuki T"
+    ],
+    "journal": "The EMBO journal",
+    "pub_date": "2020-07-13",
+    "pub_year": 2020,
+    "effector_names": [
+      "OspD3"
+    ],
+    "bacterial_species": "Shigella flexneri strain YSH6000",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HT29 human colon epithelial cell infection",
+      "HEK293T cell transfection"
+    ],
+    "host_targets_or_substrates": [
+      "RIPK1",
+      "RIPK3"
+    ],
+    "biochemical_activity_or_function": "Cysteine protease (conserved C-H-D catalytic motif, Cys64) that degrades host RIPK1 and RIPK3 to block necroptosis",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "gene complementation",
+      "ectopic expression",
+      "immunoblotting",
+      "LDH cytotoxicity assay"
+    ],
+    "key_claim": "Shigella flexneri OspD3 specifically degrades host RIPK1 and RIPK3 (but not RIPK2) via its conserved C-H-D cysteine protease motif (requiring Cys64) to prevent MLKL phosphorylation and necroptotic cytotoxicity.",
+    "quantitative_or_control_evidence": "In HT29 cells (8 hpi), WT and complemented ΔospD3/D3 degraded RIPK1 and RIPK3 and suppressed p-MLKL and LDH release (one-way ANOVA, P < 0.05, n = 3 independent experiments in triplicate), whereas ΔospD3, catalytically dead ΔospD3/D3CS (C64S), and S325 did not; in 293T cells, alanine mutants of the conserved C-H-D motif failed to cleave RIPK1.",
+    "section_locator": "Results, Figure 3A-F, pages 4, 7, and 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC7459423",
+      "file_path": "t3epedia/downloads/PMC7459423/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "The levels of RIPK1 and RIPK3 were reduced in cells infected with Shigella WT or DospD3/D3, but not DospD3 or DospD3/D3CS (Fig 3E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "OspD3 targets RIPK1 and RIPK3 for degradation via its protease activity, thereby preventing necroptosis.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "OspD3",
+          "normalized": [
+            "OspD3"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Shigella flexneri strain YSH6000",
+          "normalized": "Shigella flexneri strain YSH6000",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RIPK1 and RIPK3, but not those of the family member RIPK2",
+          "normalized": [
+            "RIPK1",
+            "RIPK3"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The levels of RIPK1 and RIPK3 were reduced in cells infected with Shigella WT or DospD3/D3, but not DospD3 or DospD3/D3CS (Fig 3E).",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7459423-C3",
+    "paper_id": "PMC7459423",
+    "claim_type": "primary_experimental",
+    "doi": "10.15252/embj.2020104469",
+    "pmid": "32657447",
+    "pmcid": "PMC7459423",
+    "title": "A unique bacterial tactic to circumvent the cell death crosstalk induced by blockade of caspase-8.",
+    "authors": [
+      "Ashida H",
+      "Sasakawa C",
+      "Suzuki T"
+    ],
+    "journal": "The EMBO journal",
+    "pub_date": "2020-07-13",
+    "pub_year": 2020,
+    "effector_names": [
+      "OspD3"
+    ],
+    "bacterial_species": "Shigella flexneri strain YSH6000",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293T cell transfection",
+      "HeLa cell stable expression and infection (HeLa/RIPK3, HeLa/RIPK3-4A)"
+    ],
+    "host_targets_or_substrates": [
+      "RIPK1 RHIM domain (aa 532-547; IQIG aa 539-542)",
+      "RIPK3 RHIM domain"
+    ],
+    "biochemical_activity_or_function": "RHIM-motif-specific proteolytic cleavage of RIPK1 and RIPK3 targeting the IQIG tetrapeptide (aa 539-542)",
+    "experimental_methods": [
+      "truncation mapping",
+      "site-directed mutagenesis",
+      "ectopic expression",
+      "retroviral stable expression",
+      "immunoblotting"
+    ],
+    "key_claim": "Shigella flexneri OspD3 targets the conserved RHIM domain (aa 532-547; core IQIG motif aa 539-542) of host RIPK1 and RIPK3 for proteolytic cleavage and degradation.",
+    "quantitative_or_control_evidence": "OspD3 cleaved RIPK1 truncations retaining aa 532-547 in 293T cells and failed to cleave truncations lacking it or quadruple-alanine RHIM mutants (RIPK1-4A, RIPK3-4A); in stable HeLa cells infected with WT Shigella, RIPK3 (but not RIPK3-4A) levels decreased relative to ΔospD3 infection.",
+    "section_locator": "Results, Figure EV4A-D, pages 4 and 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC7459423",
+      "file_path": "t3epedia/downloads/PMC7459423/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Consistent with this, OspD3 cleaved RIPK1 and RIPK3, but not the RHIM domain mutants RIPK1 (RIPK1-4A) and RIPK3 (RIPK3-4A) (Fig EV4C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "OspD3 targets the RHIM domain of RIPK1 and RIPK3 for degradation.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "OspD3",
+          "normalized": [
+            "OspD3"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Shigella flexneri strain YSH6000",
+          "normalized": "Shigella flexneri strain YSH6000",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RHIM motif (amino acids 532–547)",
+          "normalized": [
+            "RIPK1 RHIM domain (aa 532-547; IQIG aa 539-542)",
+            "RIPK3 RHIM domain"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "OspD3 cleaved RIPK1 and RIPK3, but not the RHIM domain mutants RIPK1 (RIPK1-4A) and RIPK3 (RIPK3-4A) (Fig EV4C).",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7459423-C4",
+    "paper_id": "PMC7459423",
+    "claim_type": "primary_experimental",
+    "doi": "10.15252/embj.2020104469",
+    "pmid": "32657447",
+    "pmcid": "PMC7459423",
+    "title": "A unique bacterial tactic to circumvent the cell death crosstalk induced by blockade of caspase-8.",
+    "authors": [
+      "Ashida H",
+      "Sasakawa C",
+      "Suzuki T"
+    ],
+    "journal": "The EMBO journal",
+    "pub_date": "2020-07-13",
+    "pub_year": 2020,
+    "effector_names": [
+      "OspC1"
+    ],
+    "bacterial_species": "Shigella flexneri strain YSH6000",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HT29 human colon epithelial cell infection",
+      "luminescent caspase activity and Annexin V assays"
+    ],
+    "host_targets_or_substrates": [
+      "caspase-8",
+      "apoptosis signaling pathway"
+    ],
+    "biochemical_activity_or_function": "Prevents caspase-8 activation, downstream caspase-3/7 activation, and apoptotic epithelial cell death",
+    "experimental_methods": [
+      "gene deletion mutagenesis",
+      "Caspase-Glo 8 and 3/7 luminescence assays",
+      "immunoblotting",
+      "confocal immunofluorescence microscopy",
+      "RealTime-Glo Annexin V assay"
+    ],
+    "key_claim": "Shigella flexneri T3SS effector OspC1 (but not OspC2 or OspC3) blocks caspase-8 activation, downstream caspase-3/7 activation, and apoptotic cell death during HT29 human colon epithelial cell infection.",
+    "quantitative_or_control_evidence": "At 8 hpi (n = 3 independent experiments in triplicate, P < 0.05 by one-way ANOVA or unpaired t-test), ΔospC1 (unlike ΔospC2 or ΔospC3) significantly elevated caspase-8 activity, cleaved caspase-8-positive cells, caspase-3/7 activity, and real-time Annexin V binding without inducing GSDMD cleavage, IL-18 maturation, or LDH release (which were ΔospC3-specific).",
+    "section_locator": "Results, Figure 4A-F, pages 6, 9, and 10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC7459423",
+      "file_path": "t3epedia/downloads/PMC7459423/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "As shown in Fig 4A and B, the DospC1 mutant, but neither DospC2 nor DospC3, greatly increased caspase-8 activation relative to WT.",
+      "fields": {
+        "key_claim": {
+          "target_text": "OspC1 effector can prevent caspase-8 activity during Shigella infection, ultimately inhibiting apoptosis.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "OspC1",
+          "normalized": [
+            "OspC1"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Shigella flexneri strain YSH6000",
+          "normalized": "Shigella flexneri strain YSH6000",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "caspase-8 activation",
+          "normalized": [
+            "caspase-8",
+            "apoptosis signaling pathway"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Caspase-3/7 activity was significantly higher in cells infected with DospC1 than in those infected with WT, leading to apoptotic cell death (Fig 4E and F).",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7459423-C5",
+    "paper_id": "PMC7459423",
+    "claim_type": "primary_experimental",
+    "doi": "10.15252/embj.2020104469",
+    "pmid": "32657447",
+    "pmcid": "PMC7459423",
+    "title": "A unique bacterial tactic to circumvent the cell death crosstalk induced by blockade of caspase-8.",
+    "authors": [
+      "Ashida H",
+      "Sasakawa C",
+      "Suzuki T"
+    ],
+    "journal": "The EMBO journal",
+    "pub_date": "2020-07-13",
+    "pub_year": 2020,
+    "effector_names": [
+      "OspC1",
+      "OspD3"
+    ],
+    "bacterial_species": "Shigella flexneri strain YSH6000",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HT29 human colon epithelial cell infection",
+      "pharmacological inhibition (caspase-8 inhibitor II)",
+      "siRNA knockdown"
+    ],
+    "host_targets_or_substrates": [
+      "caspase-8",
+      "MLKL"
+    ],
+    "biochemical_activity_or_function": "Dual effector epistasis where OspC1-mediated caspase-8 inhibition triggers backup necroptosis that is subsequently suppressed by OspD3",
+    "experimental_methods": [
+      "double-mutant epistasis",
+      "gene complementation",
+      "pharmacological inhibition",
+      "RNAi",
+      "immunoblotting",
+      "LDH cytotoxicity assay"
+    ],
+    "key_claim": "OspC1-mediated blockade of caspase-8 triggers backup necroptosis during Shigella flexneri infection that is counteracted by OspD3, as deletion of ospC1 abolishes MLKL phosphorylation and cytotoxicity in ΔospD3-infected HT29 cells and is rescued by ospC1 complementation, caspase-8 inhibitor, or caspase-8 siRNA.",
+    "quantitative_or_control_evidence": "At 8 hpi (n = 3 independent experiments in triplicate, P < 0.05), ΔospC1ΔospD3 abolished p-MLKL and LDH release compared with ΔospD3 (while ΔospC2ΔospD3 and ΔospC3ΔospD3 retained p-MLKL); ospC1 complementation (ΔospC1ΔospD3/ospC1), caspase-8 inhibitor II (10 μM), or caspase-8 siRNA restored p-MLKL and cytotoxicity. Time-course onset: ΔospC1 caspase-8 activation >5 hpi, ΔospD3 p-MLKL >6 hpi (vs ΔospC3 pyroptosis at 2 hpi).",
+    "section_locator": "Results, Figure 5A-F, pages 8, 10, and 11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC7459423",
+      "file_path": "t3epedia/downloads/PMC7459423/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "siRNA-mediated knockdown of caspase-8 in HT29 cells infected with DospC1DospD3 restored the levels of phosphorylation of MLKL and cytotoxicity to the levels observed in DospD3 infection (Figs 5F and EV5D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "OspC1-mediated caspase-8 inhibition becomes a cue to trigger necroptosis, which was eventually counteracted by OspD3.",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "OspC1-mediated caspase-8 inhibition",
+          "normalized": [
+            "OspC1",
+            "OspD3"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Shigella flexneri strain YSH6000",
+          "normalized": "Shigella flexneri strain YSH6000",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "phosphorylation of MLKL",
+          "normalized": [
+            "caspase-8",
+            "MLKL"
+          ],
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "siRNA-mediated knockdown of caspase-8 in HT29 cells infected with DospC1DospD3 restored the levels of phosphorylation of MLKL and cytotoxicity to the levels observed in DospD3 infection",
+          "page_number": 8
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,443 @@
+[
+  {
+    "paper_id": "PMC7865085",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.13030",
+    "pmid": "33389783",
+    "pmcid": "PMC7865085",
+    "title": "Identification of RipAZ1 as an avirulence determinant of Ralstonia solanacearum in Solanum americanum.",
+    "authors": [
+      "Hayoung Moon",
+      "Ankita Pandey",
+      "Hayeon Yoon",
+      "Sera Choi",
+      "Hyelim Jeon",
+      "Maxim Prokchorchik",
+      "Gayoung Jung",
+      "Kamil Witek",
+      "Marc Valls",
+      "Honour C McCann",
+      "Min-Sung Kim",
+      "Jonathan D G Jones",
+      "Cécile Segonzac",
+      "Kee Hoon Sohn"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2021-01-03",
+    "pub_year": 2021,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum americanum",
+      "Capsicum annuum",
+      "Solanum lycopersicum"
+    ],
+    "claim_id": "PMC7865085-C1",
+    "effector_names": [
+      "RipAZ1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain Pe_26 (phylotype I)",
+    "assay_systems": [
+      "Solanum americanum agroinfiltration cell death assay (SP2273 and SP2275)",
+      "electrolyte leakage conductivity assay",
+      "Nicotiana benthamiana immunoblot (expression check)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Avirulence effector triggering accession-specific cell death and ion leakage in resistant Solanum americanum SP2273",
+    "experimental_methods": [
+      "Agrobacterium-mediated transient expression",
+      "electrolyte leakage conductivity measurement",
+      "western blot (anti-FLAG)"
+    ],
+    "key_claim": "Among 12 candidate avirulence T3Es distinguishing avirulent R. solanacearum Pe_26 from virulent To_1, only RipAZ1 induced accession-specific cell death and increased electrolyte leakage in resistant S. americanum SP2273 (comparable to RipA1GMI1000) without triggering cell death in susceptible SP2275, despite stable protein expression in SP2275.",
+    "quantitative_or_control_evidence": "3 independent experiments; 48 hpi Student's t-test in SP2273: RipAZ1Pe_26 vs RipA1GMI1000 p = 0.343, vs YFP p = 2.33 x 10^-11, RipA1GMI1000 vs YFP p = 6.88 x 10^-11; in SP2275: RipAZ1Pe_26 vs YFP p = 0.885, vs RipA1GMI1000 p = 4.20 x 10^-16.",
+    "section_locator": "Results 2.2, Figure 2a-b, pages 3 and 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC7865085",
+      "file_path": "t3epedia/downloads/PMC7865085/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "candidate avirulence effector RipAZ1 induced strong cell death in SP2273",
+      "fields": {
+        "key_claim": {
+          "target_text": "increased conductivity, comparable to RipA1GMI1000 in S. americanum SP2273 but not in SP2275",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "RipAZ1",
+          "normalized": [
+            "RipAZ1"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum Pe_26",
+          "normalized": "Ralstonia solanacearum strain Pe_26 (phylotype I)",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "0.343, 6.88 × 10−11, and 2.33 × 10−11 in SP2273; 2.20 × 10−16, 0.885, and 4.20 × 10−16 in SP2275",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "RipAZ1-triggered cell death in S. americanum is accession-specific.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC7865085",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.13030",
+    "pmid": "33389783",
+    "pmcid": "PMC7865085",
+    "title": "Identification of RipAZ1 as an avirulence determinant of Ralstonia solanacearum in Solanum americanum.",
+    "authors": [
+      "Hayoung Moon",
+      "Ankita Pandey",
+      "Hayeon Yoon",
+      "Sera Choi",
+      "Hyelim Jeon",
+      "Maxim Prokchorchik",
+      "Gayoung Jung",
+      "Kamil Witek",
+      "Marc Valls",
+      "Honour C McCann",
+      "Min-Sung Kim",
+      "Jonathan D G Jones",
+      "Cécile Segonzac",
+      "Kee Hoon Sohn"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2021-01-03",
+    "pub_year": 2021,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum americanum",
+      "Capsicum annuum",
+      "Solanum lycopersicum"
+    ],
+    "claim_id": "PMC7865085-C2",
+    "effector_names": [
+      "RipAZ1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain Pe_26 (phylotype I)",
+    "assay_systems": [
+      "Solanum americanum soil-drenching native infection assay (SP2273 and SP2275)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Required for avirulence (disease resistance elicitation) of R. solanacearum Pe_26 in resistant S. americanum SP2273 while dispensable for virulence in susceptible SP2275",
+    "experimental_methods": [
+      "homologous recombination gene knockout (SpecR replacement)",
+      "chromosomal genetic complementation (pRCKgg-PhB-ripAZ1-FLAG)",
+      "soil-drenching infection",
+      "Kaplan-Meier survival analysis"
+    ],
+    "key_claim": "Deleting ripAZ1 in R. solanacearum Pe_26 enabled the mutant (Pe_26 ΔripAZ1) to cause severe bacterial wilt and reduce survival in resistant S. americanum SP2273, while chromosomal complementation restored avirulence; loss of ripAZ1 did not diminish virulence on susceptible SP2275.",
+    "quantitative_or_control_evidence": "3 independent experiments (24 plants per strain); Kaplan-Meier log-rank (Mantel-Cox) test p < 0.0001 in SP2273 and p = 0.128 in SP2275 (Fig. 3b); 0% survival of SP2275 plants infected by Pe_26 ΔripAZ1 at 10 dpi.",
+    "section_locator": "Results 2.3, Figure 3a-b, pages 5 and 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC7865085",
+      "file_path": "t3epedia/downloads/PMC7865085/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "R. solanacearum Pe_26 ΔripAZ1 caused comparable wilt",
+      "fields": {
+        "key_claim": {
+          "target_text": "complemented strain Pe_26 ΔripAZ1 carrying ripAZ1, constructed using pRCKgg-PhB-ripAZ1-FLAG",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "RipAZ1",
+          "normalized": [
+            "RipAZ1"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum Pe_26",
+          "normalized": "Ralstonia solanacearum strain Pe_26 (phylotype I)",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Log-rank (Mantel–Cox) test p values are <.0001 and .128 in SP2273 and SP2275, respectively",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "RipAZ1 confers R. solanacearum Pe_26 avirulence in S. americanum.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC7865085",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.13030",
+    "pmid": "33389783",
+    "pmcid": "PMC7865085",
+    "title": "Identification of RipAZ1 as an avirulence determinant of Ralstonia solanacearum in Solanum americanum.",
+    "authors": [
+      "Hayoung Moon",
+      "Ankita Pandey",
+      "Hayeon Yoon",
+      "Sera Choi",
+      "Hyelim Jeon",
+      "Maxim Prokchorchik",
+      "Gayoung Jung",
+      "Kamil Witek",
+      "Marc Valls",
+      "Honour C McCann",
+      "Min-Sung Kim",
+      "Jonathan D G Jones",
+      "Cécile Segonzac",
+      "Kee Hoon Sohn"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2021-01-03",
+    "pub_year": 2021,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum americanum",
+      "Capsicum annuum",
+      "Solanum lycopersicum"
+    ],
+    "claim_id": "PMC7865085-C3",
+    "effector_names": [
+      "RipAZ1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strains Pe_26, Pe_51, Pe_57, To_1 (phylotype I) and SL3022, KACC10722 (phylotype IV)",
+    "assay_systems": [
+      "Solanum americanum SP2273 agroinfiltration cell death assay",
+      "electrolyte leakage conductivity assay",
+      "Nicotiana benthamiana transient expression immunoblot"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "C-terminal 22 amino acids of RipAZ1 are indispensable for recognition/cell death in SP2273; naturally occurring frameshift truncation in To_1 evades recognition",
+    "experimental_methods": [
+      "phylogenetic sequence survey (RalstoT3E and phylotype I database)",
+      "Agrobacterium-mediated transient expression",
+      "electrolyte leakage conductivity measurement",
+      "western blot (anti-FLAG)"
+    ],
+    "key_claim": "Five representative natural RipAZ1 variants spanning phylotypes I and IV (Pe_26, Pe_51, Pe_57, SL3022, KACC10722) triggered strong cell death in S. americanum SP2273, whereas the naturally truncated RipAZ1To_1 variant (1-bp insertion causing a frameshift and 22-aa C-terminal truncation) failed to induce cell death despite accumulating to similar protein levels.",
+    "quantitative_or_control_evidence": "21 nonredundant natural variants surveyed across 168 RSSC strains (33 phylotype I strains carried C-terminal truncations); 5/6 tested variants elicited cell death and high conductivity in SP2273 while RipAZ1To_1 did not, with comparable anti-FLAG band accumulation in N. benthamiana (Fig. 4b-c).",
+    "section_locator": "Results 2.4, Figure 4a-c, pages 5-6 and 9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC7865085",
+      "file_path": "t3epedia/downloads/PMC7865085/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "RipAZ1 natural variants except RipAZ1To_1 induced strong cell death and high conductivity in S. americanum SP2273",
+      "fields": {
+        "key_claim": {
+          "target_text": "RipAZ1To_1 protein accumulated to a similar level to other variants, indicating that the lack of cell death of RipAZ1To_1 is not due to protein instability",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "RipAZ1To_1",
+          "normalized": [
+            "RipAZ1"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum phylotype IV strain SL3022",
+          "normalized": "Ralstonia solanacearum strains Pe_26, Pe_51, Pe_57, To_1 (phylotype I) and SL3022, KACC10722 (phylotype IV)",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "causes a frameshift and C-terminal truncation of 22 amino acids",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the C-terminal region is indispensable for recognition.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC7865085",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.13030",
+    "pmid": "33389783",
+    "pmcid": "PMC7865085",
+    "title": "Identification of RipAZ1 as an avirulence determinant of Ralstonia solanacearum in Solanum americanum.",
+    "authors": [
+      "Hayoung Moon",
+      "Ankita Pandey",
+      "Hayeon Yoon",
+      "Sera Choi",
+      "Hyelim Jeon",
+      "Maxim Prokchorchik",
+      "Gayoung Jung",
+      "Kamil Witek",
+      "Marc Valls",
+      "Honour C McCann",
+      "Min-Sung Kim",
+      "Jonathan D G Jones",
+      "Cécile Segonzac",
+      "Kee Hoon Sohn"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2021-01-03",
+    "pub_year": 2021,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum americanum",
+      "Capsicum annuum",
+      "Solanum lycopersicum"
+    ],
+    "claim_id": "PMC7865085-C4",
+    "effector_names": [
+      "RipAZ1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain Pe_51 (phylotype I)",
+    "assay_systems": [
+      "Solanum americanum SP2273 agroinfiltration cell death assay",
+      "Nicotiana benthamiana transient expression immunoblot"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Central 213-aa core (residues 59-271) is the minimal region sufficient to trigger RipAZ1-mediated cell death in S. americanum SP2273",
+    "experimental_methods": [
+      "secondary structure-guided truncation mutagenesis",
+      "Agrobacterium-mediated transient expression",
+      "western blot (anti-FLAG)"
+    ],
+    "key_claim": "Truncation analysis of RipAZ1Pe_51 established that the 213-amino-acid central region (RipAZ159-271) is sufficient to trigger cell death in S. americanum SP2273 comparable to full-length RipAZ1 (1-277), whereas removing 86 N-terminal residues (87-277) or 22 C-terminal residues (1-255) abolished cell death despite detectable protein expression.",
+    "quantitative_or_control_evidence": "Cell death scored (+) for 1-277, 24-277, 59-277, 1-271, and 59-271, and (-) for 87-277, 1-255, and YFP negative control in SP2273 at 2 dpi; all variants detected by anti-FLAG immunoblot in N. benthamiana (Fig. 5a-c).",
+    "section_locator": "Results 2.5, Figure 5a-c, pages 6-7 and 10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC7865085",
+      "file_path": "t3epedia/downloads/PMC7865085/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "containing 213 amino acids is sufficient for RipAZ1",
+      "fields": {
+        "key_claim": {
+          "target_text": "Agroinfiltration of RipAZ159-271 induced strong cell death that was comparable to that induced by full-length RipAZ1 (1–277)",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "RipAZ159-271",
+          "normalized": [
+            "RipAZ1"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "RipAZ1 Pe_51",
+          "normalized": "Ralstonia solanacearum strain Pe_51 (phylotype I)",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "when N-terminal 86 (87–277) or C-terminal 22 (1–255) amino acids were absent",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC7865085",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.13030",
+    "pmid": "33389783",
+    "pmcid": "PMC7865085",
+    "title": "Identification of RipAZ1 as an avirulence determinant of Ralstonia solanacearum in Solanum americanum.",
+    "authors": [
+      "Hayoung Moon",
+      "Ankita Pandey",
+      "Hayeon Yoon",
+      "Sera Choi",
+      "Hyelim Jeon",
+      "Maxim Prokchorchik",
+      "Gayoung Jung",
+      "Kamil Witek",
+      "Marc Valls",
+      "Honour C McCann",
+      "Min-Sung Kim",
+      "Jonathan D G Jones",
+      "Cécile Segonzac",
+      "Kee Hoon Sohn"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2021-01-03",
+    "pub_year": 2021,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum americanum",
+      "Capsicum annuum",
+      "Solanum lycopersicum"
+    ],
+    "claim_id": "PMC7865085-C5",
+    "effector_names": [
+      "RipAZ1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strains Pe_26, Pe_51, and To_1 (phylotype I)",
+    "assay_systems": [
+      "Nicotiana benthamiana confocal laser scanning microscopy",
+      "Nicotiana benthamiana immunoblot (anti-GFP)",
+      "Solanum americanum SP2273 agroinfiltration cell death assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Nucleocytoplasmic host localization; forced cytoplasmic (NES) or nuclear (NLS) targeting both retain cell death-inducing activity in SP2273",
+    "experimental_methods": [
+      "Agrobacterium-mediated transient expression",
+      "NES/NLS translational fusion with NESmut/NLSmut controls",
+      "confocal laser scanning microscopy",
+      "western blot (anti-GFP)"
+    ],
+    "key_claim": "YFP-tagged RipAZ1Pe_26, RipAZ1Pe_51, and non-recognized RipAZ1To_1 all localized to both the nucleus and cytoplasm in N. benthamiana leaf epidermal cells; fusing RipAZ1Pe_51-YFP to NES or NLS redirected localization mainly to the cytoplasm or nucleus, respectively, yet both fusions retained cell death-inducing activity in S. americanum SP2273 comparable to wild-type RipAZ1Pe_51-YFP.",
+    "quantitative_or_control_evidence": "Confocal imaging and cell death scored at 2 dpi (scale bar = 50 μm) alongside NESmut and NLSmut nucleocytoplasmic controls and RipAZ1To_1-YFP non-death control; stable expression verified by anti-GFP immunoblot (Fig. 6a-b, Fig. S14).",
+    "section_locator": "Results 2.6, Figure 6a-b, pages 7-8 and 11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC7865085",
+      "file_path": "t3epedia/downloads/PMC7865085/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "both RipAZ1Pe_51-YFP-NES and RipAZ1Pe_51-YFP-NLS variants induced cell death comparable to RipAZ1Pe_51-YFP",
+      "fields": {
+        "key_claim": {
+          "target_text": "both RipAZ1Pe_51-YFP-NES and RipAZ1Pe_51-YFP-NLS variants induced cell death comparable to RipAZ1Pe_51-YFP",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "RipAZ1Pe_51-YFP-NES",
+          "normalized": [
+            "RipAZ1"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "RipAZ1Pe_26-YFP and RipAZ1Pe_51- YFP",
+          "normalized": "Ralstonia solanacearum strains Pe_26, Pe_51, and To_1 (phylotype I)",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "RipAZ1Pe_51-YFP-NESmut and RipAZ1Pe_51-YFP-NLSmut still showed the nucleocytoplasmic localization",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "both localized in the nucleus and cytoplasm of N. benthamiana leaf epidermal cells",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "paper_id": "PMC7883537",
+  "pmcid": "PMC7883537",
+  "doi": "10.1128/msystems.00872-20",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_field_counts": {},
+  "interaction_mode": "pathogen_animal",
+  "effector_names": [
+    "VopQ",
+    "VopS"
+  ],
+  "notes": "Curated 5 primary_experimental claims from Results and Figures 1-4. Discovery guild_hint was pathogen_invertebrate_or_marine; mapped to valid enum pathogen_animal (clinical RIMD2210633 derivative POR3; note T3SS1's environmental host target remains explicitly undefined in the paper). PHDFs, MEFs, and S. cerevisiae BY4741 placed strictly in assay_systems. Open data: GEO:GSE120273. Source PDF encoding/typo notes: Methods p.12 renders µM as mM ('10mM U0126', '100mM4m8c', '100mM KIRA6'), Fig 3D caption renders '5 µm' as '5 mm', 'Δ' as 'D', '+' as '1', 'α' as 'a', and '-80°C' as '280°C'; p.7 writes 'included ERK1/2 phosphorylation pattern' (likely typo for 'induced'); Fig 2E label clarifies chloroquine concentration as 25 µM (25uM CQ). Relative file paths only; zero absolute workspace-root paths."
+}

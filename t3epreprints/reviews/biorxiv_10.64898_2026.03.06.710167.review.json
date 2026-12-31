@@ -1,0 +1,80 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.03.06.710167",
+  "doi": "10.64898/2026.03.06.710167",
+  "title": "Systematic real-time profiling of Salmonella type III effector translocation provides quantitative resolution of the T3SS-1/T3SS-2 secretion dichotomy",
+  "server": "biorxiv",
+  "v1_date": "2026-03-09",
+  "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens"
+  ],
+  "assay_systems": [
+    "HeLa-LgBiT stable epithelial cells (MOI 50, 2-26 hpi)",
+    "Triton X-100 host cell fractionation",
+    "LB overnight and early stationary phase cultures (SPI-1-permissive)",
+    "LPM minimal medium pH 5.8 (SPI-2-inducing)"
+  ],
+  "effector_names": [
+    "AvrA",
+    "CigR",
+    "GogB",
+    "GtgA",
+    "GtgE",
+    "PipB",
+    "PipB2",
+    "SifA",
+    "SifB",
+    "SipA",
+    "SipB",
+    "SipC",
+    "SlrP",
+    "SopA",
+    "SopB",
+    "SopD",
+    "SopD2",
+    "SopE",
+    "SopE2",
+    "SopF",
+    "SptP",
+    "SpvB",
+    "SpvC",
+    "SpvD",
+    "SrfJ",
+    "SseF",
+    "SseG",
+    "SseI",
+    "SseJ",
+    "SseK1",
+    "SseK2",
+    "SseK3",
+    "SseL",
+    "SseM",
+    "SspH2",
+    "SteA",
+    "SteB",
+    "SteC",
+    "SteD"
+  ],
+  "experimental_outputs_summary": "Jonckheere, Simoens, and Van Damme generated chromosomal C-terminal HiBiT knock-in strains for all 39 annotated Salmonella enterica serovar Typhimurium SL1344 type III effectors and paired them with HiBiT blotting, secretome analysis, Triton X-100 fractionation, and continuous 24-hour live-cell NanoLuc/Vivazine complementation in HeLa-LgBiT cells. Profiling WT, ΔinvA (T3SS-1-deficient), and ΔssaV (T3SS-2-deficient) backgrounds reproducibly detected translocation of 32 effectors, with phase-resolved AUC analysis classifying 10 as strictly SPI-1-dependent, 7 as strictly SPI-2-dependent, and 15 as dual SPI-1/SPI-2-dependent. Kinetic ordering established median peak translocation times (Tmax) of 9 hpi (SPI-1), 16 hpi (dual), and 22.5 hpi (SPI-2), while cumulative WT AUC decomposition showed 66.6% dual-system, 32.8% SPI-1-restricted, and under 1% (0.7%) SPI-2-restricted signal.",
+  "strengths": [
+    "Chromosomal lambda Red recombineering introduces endogenous C-terminal HiBiT tags across all 39 annotated SL1344 effectors in WT, ΔinvA, and ΔssaV genetic backgrounds (Figs. 1-3, 6; Supplementary Table S2).",
+    "Orthogonal validation pairs long-term Vivazine luminescence kinetics with Triton X-100 endpoint fractionation (Fig. 4) and high-sensitivity 24 hpi Furimazine measurements confirming low-amplitude SPI-2 effectors SseK2 (S/N >360), SseG (S/N 1030), and SspH2 (S/N 713) at adjusted P < 0.01 (Supplementary Fig. S5).",
+    "Phase-resolved trapezoidal AUC analysis (mid-stage 2-10 hpi and late-stage 11-24 hpi) applies ANOVA, Welch's t-tests, and Benjamini-Hochberg FDR <= 0.01 alongside simultaneous GFP-based bacterial replication and brightfield host-cell monitoring (Figs. 5-8; Supplementary Table S5)."
+  ],
+  "scope_and_context": "Whereas T3Epedia documents individual Salmonella enterica effectors (such as SipA, SopA, SopB, SopE2, SopF, SpvB, SpvC, SrfH, SteC, SteE, GogA, GtgA, PipA, and SseK1-3) primarily through host-target and biochemical studies, this preprint contributes a repertoire-wide longitudinal translocation map across 2-26 hpi of epithelial cell infection. It quantitatively situates classical SPI-1 and SPI-2 effector groups along a shared temporal continuum in HeLa-LgBiT cells using an endogenous split-NanoLuc framework transferable to other T3SS-encoding bacteria.",
+  "quality_tier": "Resource / Methodological",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "The preprint reports supplementary tables S1-S5 (annotated SL1344 effector list, PVDxxxx HiBiT-tagged strain identifiers, background strains, primers, and quantitative translocation kinetics metrics) and supplementary figures S1-S6."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "bridges_existing_themes",
+    "utility_scope": "broad_cross_system",
+    "rationale": "Multiple orthogonal assays (endogenous HiBiT blotting, Triton X-100 fractionation, continuous Vivazine and 24 hpi Furimazine NanoLuc complementation) with isogenic ΔinvA and ΔssaV controls and FDR <= 0.01 phase-resolved AUC statistics establish a repertoire-wide translocation atlas that bridges SPI-1 and SPI-2 Salmonella effector cohorts in T3Epedia via a scalable framework applicable across T3SS pathogens."
+  }
+}

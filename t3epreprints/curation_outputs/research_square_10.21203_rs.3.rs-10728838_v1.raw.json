@@ -1,0 +1,469 @@
+[
+  {
+    "claim_id": "research_square_10.21203_rs.3.rs-10728838_v1-C1",
+    "paper_id": "research_square_10.21203_rs.3.rs-10728838_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-10728838_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-10728838/v1",
+    "server": "research_square",
+    "v1_date": "2026-09-22",
+    "title": "A bacterial effector targets a chromatin-associated regulator to suppress plant immunity",
+    "authors": [
+      "Yu G",
+      "Wang Y",
+      "Ouyang Y",
+      "Ge D",
+      "Chen K",
+      "Liu M",
+      "Jiang L",
+      "Shi F",
+      "Sun X"
+    ],
+    "effector_names": [
+      "HopT1-1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000 (WT, ΔhopT1-1, hopT1-1+, Pto D28E)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Pto D28E pEDV6 effector growth screen in Nicotiana benthamiana",
+      "estradiol-inducible transient expression and luminol ROS burst assays in N. benthamiana",
+      "ion leakage conductivity assay",
+      "leaf infiltration infection in tomato cv. Moneymaker"
+    ],
+    "host_targets_or_substrates": [
+      "pattern-triggered immunity (PTI) ROS signaling"
+    ],
+    "biochemical_activity_or_function": "Nucleo-cytoplasmic T3SS effector suppressing ROS bursts triggered by five diverse PAMPs (flg22, csp22, elf18+AtEFR, chitin, nlp20+AtRLP23) without inducing membrane damage and contributing to Pto DC3000 virulence in tomato.",
+    "experimental_methods": [
+      "pEDV6 effector delivery bacterial growth assay",
+      "estradiol-inducible transient expression",
+      "confocal microscopy",
+      "luminol ROS burst assay",
+      "ion leakage assay",
+      "gene deletion and complementation"
+    ],
+    "key_claim": "Pseudomonas syringae pv. tomato DC3000 HopT1-1 localizes to the cytosol and nucleus, enhances Pto D28E growth in Nicotiana benthamiana (p = 0.0054), suppresses ROS bursts triggered by flg22, csp22, elf18 (with AtEFR), chitin, and nlp20 (with AtRLP23) without causing substantial cell death or ion leakage, and is required for full Pto DC3000 virulence in tomato cv. Moneymaker.",
+    "quantitative_or_control_evidence": "Pto D28E-HopT1-1 vs DsRed control in N. benthamiana (n = 16, 4 replicates, p = 0.0054); induced HopT1-1-GFP vs GUS-GFP total 60-min ROS p < 0.0001 for all five PAMPs (n = 16, Fig. S1E-I) with ion leakage assays (n = 4, Fig. S1J-L); tomato cv. Moneymaker infiltration (1x10^5 CFU/mL, 2 dpi, n = 24, 4 replicates): ΔhopT1-1 vs WT p = 0.0172 and complemented hopT1-1+ vs WT p = 0.4753 (Fig. 1G).",
+    "section_locator": "Results, Figure 1A-G and Figure S1, pages 6-7, 36, 44",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "extends_existing_effector",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Establishes broad five-PAMP PTI suppression across RLK, LysM, and RLP pathways with GUS-GFP and ion-leakage controls plus native-host tomato ΔhopT1-1 deletion and complementation, deepening T3Epedia's existing HopT1 family coverage."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "research_square_10.21203_rs.3.rs-10728838_v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-10728838_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Induced expression of HopT1-1 strongly reduced ROS bursts triggered by multiple PAMPs, including flg22, csp22, elf18, chitin, and nlp20",
+      "fields": {
+        "effector_names": {
+          "target_text": "HopT1-1-GFP fusion protein localizes to the cytosol and nucleus",
+          "normalized": [
+            "HopT1-1"
+          ],
+          "page_number": 6
+        },
+        "key_claim": {
+          "target_text": "loss of hopT1-1 reduced bacterial growth compared with the wild-type pathogen (Figure 1G)",
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "generated a hopT1-1 deletion mutant in Pto DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000 (WT, ΔhopT1-1, hopT1-1+, Pto D28E)",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data are represented as the grand mean (n = 24, as data pooled from four independent biological replicates).",
+          "page_number": 36
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "research_square_10.21203_rs.3.rs-10728838_v1-C2",
+    "paper_id": "research_square_10.21203_rs.3.rs-10728838_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-10728838_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-10728838/v1",
+    "server": "research_square",
+    "v1_date": "2026-09-22",
+    "title": "A bacterial effector targets a chromatin-associated regulator to suppress plant immunity",
+    "authors": [
+      "Yu G",
+      "Wang Y",
+      "Ouyang Y",
+      "Ge D",
+      "Chen K",
+      "Liu M",
+      "Jiang L",
+      "Shi F",
+      "Sun X"
+    ],
+    "effector_names": [
+      "HopT1-1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000 (WT, ΔhopT1-1, ΔavrPtoΔavrPtoB, ΔavrPtoΔavrPtoBΔhopT1-1, Pto D36E)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "stable estradiol-inducible HopT1-1 transgenic Arabidopsis (lines #16, #30) and tomato (lines #6, #14)",
+      "luminol and L-012 ROS burst assays",
+      "Arabidopsis spray inoculation and tomato leaf infiltration assays"
+    ],
+    "host_targets_or_substrates": [
+      "pattern-triggered immunity (PTI) signaling"
+    ],
+    "biochemical_activity_or_function": "Conserved cross-species suppression of PAMP-triggered ROS bursts and promotion of bacterial virulence in both Arabidopsis and tomato, revealed genetically in a sensitized ΔavrPtoΔavrPtoB background in Arabidopsis.",
+    "experimental_methods": [
+      "stable transgenic plant generation (pER8-HopT1-1-GFP)",
+      "immunoblotting",
+      "ROS burst assays",
+      "bacterial spray and infiltration virulence assays",
+      "trans-kingdom host complementation"
+    ],
+    "key_claim": "Estradiol-inducible HopT1-1 expression in stable transgenic Arabidopsis (#16, #30) and tomato (#6, #14) suppresses multi-PAMP ROS bursts and increases susceptibility to Pto D36E (and Pto ΔavrPtoΔavrPtoB in tomato); in Arabidopsis Col-0, deleting hopT1-1 in the sensitized ΔavrPtoΔavrPtoB background markedly reduces bacterial growth and is rescued by host-expressed HopT1-1.",
+    "quantitative_or_control_evidence": "Arabidopsis total ROS p <= 0.0001 and tomato total ROS p < 0.0001 (n = 16, Fig. S2D-I); Arabidopsis Pto D36E growth p = 0.0040 (#16) and p < 0.0001 (#30); tomato Pto ΔavrPtoΔavrPtoB and D36E growth p < 0.0001 for both lines (n = 24, Fig. 2J-K); Arabidopsis ΔavrPtoΔavrPtoBΔhopT1-1 vs ΔavrPtoΔavrPtoB p < 0.0001 (Fig. 2E, n = 24), rescued in HopT1-1+ transgenic plants (p = 0.8649 vs parental, Tukey ANOVA, Fig. 2F).",
+    "section_locator": "Results, Figure 2A-K and Figure S2, pages 7-8, 37, 45",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "extends_existing_effector",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Validates conserved cross-species HopT1-1 virulence activity in two independent transgenic lines each in Arabidopsis and tomato, resolving functional redundancy via the sensitized ΔavrPtoΔavrPtoB mutant and host-transgene complementation."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "research_square_10.21203_rs.3.rs-10728838_v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-10728838_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "deletion of hopT1-1 reduced bacterial growth in Arabidopsis wild-type Col-0, as Pto ΔavrPtoΔavrPtoBΔhopT1-1 grows much less than Pto ΔavrPtoΔavrPtoB (Figure 2E)",
+      "fields": {
+        "assay_systems": {
+          "target_text": "generated independent Arabidopsis and tomato lines carrying an estradiol-inducible HopT1-1 transgene",
+          "normalized": [
+            "stable estradiol-inducible HopT1-1 transgenic Arabidopsis (lines #16, #30) and tomato (lines #6, #14)",
+            "luminol and L-012 ROS burst assays",
+            "Arabidopsis spray inoculation and tomato leaf infiltration assays"
+          ],
+          "page_number": 7
+        },
+        "key_claim": {
+          "target_text": "accumulated to similar titers as Pto ΔavrPtoΔavrPtoB when inoculated onto HopT1-1-expressing Arabidopsis plants (Figure 2F)",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "In (D-F), the indicated bacterial suspension (1 × 108 CFU mL-1) containing 0.02% Silwet L-77 was sprayed onto the 2-3-week-old Arabidopsis leaves",
+          "page_number": 37
+        },
+        "native_hosts": {
+          "target_text": "Arabidopsis and tomato",
+          "normalized": [
+            "Arabidopsis thaliana",
+            "Solanum lycopersicum"
+          ],
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "research_square_10.21203_rs.3.rs-10728838_v1-C3",
+    "paper_id": "research_square_10.21203_rs.3.rs-10728838_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-10728838_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-10728838/v1",
+    "server": "research_square",
+    "v1_date": "2026-09-22",
+    "title": "A bacterial effector targets a chromatin-associated regulator to suppress plant immunity",
+    "authors": [
+      "Yu G",
+      "Wang Y",
+      "Ouyang Y",
+      "Ge D",
+      "Chen K",
+      "Liu M",
+      "Jiang L",
+      "Shi F",
+      "Sun X"
+    ],
+    "effector_names": [
+      "HopT1-1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid (Y2H) screen against pathogen-induced tomato cDNA library and targeted Y2H",
+      "Co-IP in Nicotiana benthamiana",
+      "quantitative Split-LUC in N. benthamiana",
+      "nuclear BiFC in N. benthamiana with H2B-5-mCherry marker"
+    ],
+    "host_targets_or_substrates": [
+      "SlLHP1b (Solyc10g024470.3.1)",
+      "AtLHP1 (AT5G17690.1)",
+      "LHP1 C-terminal chromo-shadow domain (CSD)"
+    ],
+    "biochemical_activity_or_function": "Direct nuclear interaction with the conserved chromatin-associated regulator LHP1 (tomato SlLHP1b and Arabidopsis AtLHP1) mediated specifically by the C-terminal chromo-shadow domain (CSD).",
+    "experimental_methods": [
+      "yeast two-hybrid screening and domain mapping",
+      "co-immunoprecipitation",
+      "split-luciferase complementation",
+      "bimolecular fluorescence complementation (BiFC)"
+    ],
+    "key_claim": "HopT1-1 directly interacts in the nucleus with both tomato SlLHP1b (recovered as a 196-aa C-terminal fragment in an unbiased tomato Y2H screen) and Arabidopsis AtLHP1, binding specifically to the C-terminal chromo-shadow domain (CSD) rather than the N-terminal chromodomain or hinge fragments.",
+    "quantitative_or_control_evidence": "Mating-based Y2H screen (>= 2x10^7 cells, 146 His+ colonies, non-autoactivating verified in Fig. S3); confirmed by full-length Co-IP vs GUS-FLAG (Fig. 3D), Split-LUC (n = 8, Student's t-test: AtLHP1 p < 0.0001, SlLHP1b p = 0.0013 vs cLUC control, Fig. 3F), nuclear BiFC vs empty cYFP (Fig. 3G), and CSD-specific Y2H and Co-IP mapping (Fig. 3B-C, 3H-I).",
+    "section_locator": "Results, Figure 3A-I and Figure S3, pages 8-9, 38-39, 46",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Identifies chromatin-associated Polycomb regulator LHP1 via unbiased screening and validates nuclear CSD-specific binding across four orthogonal assays (Y2H, Co-IP, quantitative Split-LUC, BiFC) in both tomato and Arabidopsis orthologs—a host target class not represented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "research_square_10.21203_rs.3.rs-10728838_v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-10728838_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "Both Y2H and co-IP assays showed that HopT1-1 interacts specifically with the LHP1 CSD but not with the isolated CD or hinge fragments (Figures 3B-C and 3H-I).",
+      "fields": {
+        "host_targets_or_substrates": {
+          "target_text": "confirmed robust and specific interaction of HopT1-1 with both tomato SlLHP1b and Arabidopsis AtLHP1",
+          "normalized": [
+            "SlLHP1b (Solyc10g024470.3.1)",
+            "AtLHP1 (AT5G17690.1)",
+            "LHP1 C-terminal chromo-shadow domain (CSD)"
+          ],
+          "page_number": 9
+        },
+        "assay_systems": {
+          "target_text": "unbiased yeast-two-hybrid (Y2H) screen using HopT1-1 as a bait against a tomato cDNA library",
+          "normalized": [
+            "yeast two-hybrid (Y2H) screen against pathogen-induced tomato cDNA library and targeted Y2H",
+            "Co-IP in Nicotiana benthamiana",
+            "quantitative Split-LUC in N. benthamiana",
+            "nuclear BiFC in N. benthamiana with H2B-5-mCherry marker"
+          ],
+          "page_number": 8
+        },
+        "key_claim": {
+          "target_text": "Bimolecular fluorescence complementation (BiFC) assays localized the interaction predominantly to the nucleus",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Split-luciferase complementation (Split-LUC) assays detect HopT1-1-LHP1 interactions qualitatively (E) and quantitatively (F, n=8).",
+          "page_number": 39
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "research_square_10.21203_rs.3.rs-10728838_v1-C4",
+    "paper_id": "research_square_10.21203_rs.3.rs-10728838_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-10728838_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-10728838/v1",
+    "server": "research_square",
+    "v1_date": "2026-09-22",
+    "title": "A bacterial effector targets a chromatin-associated regulator to suppress plant immunity",
+    "authors": [
+      "Yu G",
+      "Wang Y",
+      "Ouyang Y",
+      "Ge D",
+      "Chen K",
+      "Liu M",
+      "Jiang L",
+      "Shi F",
+      "Sun X"
+    ],
+    "effector_names": [
+      "HopT1-1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000 (WT, ΔhrcC, D36E, avrRpt2, avrRps4)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Arabidopsis Atlhp1-3 mutant, AtLHP1-YFP/Atlhp1-3 complementation, and NahG/Atlhp1-3 lines",
+      "tomato CRISPR/Cas9 Sllhp1b#2 and Sllhp1b#5 mutant lines",
+      "ROS burst, MAPK phosphorylation, seedling growth inhibition, and bacterial growth assays",
+      "bulk RNA-seq of Col-0 and Atlhp1-3 seedlings at 0 and 120 min post-PAMP mixture (NGDC:CRA047887)"
+    ],
+    "host_targets_or_substrates": [
+      "AtLHP1 (AT5G17690.1)",
+      "SlLHP1b (Solyc10g024470.3.1)"
+    ],
+    "biochemical_activity_or_function": "Conserved positive contribution of chromatin regulator LHP1 to basal and PAMP-inducible defense gene expression, PTI signaling (ROS, MAPK, growth inhibition), and antibacterial resistance in both Arabidopsis and tomato.",
+    "experimental_methods": [
+      "Arabidopsis T-DNA mutant and genetic complementation",
+      "CRISPR/Cas9 genome editing in tomato",
+      "RT-qPCR, ROS, MAPK, and seedling growth inhibition assays",
+      "DNBSEQ-T7 bulk RNA-seq and edgeR DEG analysis"
+    ],
+    "key_claim": "Loss of LHP1 compromises PTI and bacterial resistance in both Arabidopsis and tomato: Atlhp1-3 mutants show reduced ROS bursts, MAPK activation, PAMP-induced growth inhibition, and elevated growth of Pto DC3000, D36E, avrRpt2, and avrRps4 (all rescued by AtLHP1-YFP), while morphologically normal CRISPR tomato Sllhp1b#2 and Sllhp1b#5 lines display reduced ROS bursts and increased Pto D36E growth; RNA-seq links AtLHP1 loss to lower basal and PAMP-induced defense-gene transcription.",
+    "quantitative_or_control_evidence": "Arabidopsis Atlhp1-3 vs Col-0 (Fig. 4E-J): flg22 growth inhibition p = 0.0010 (comp p = 0.8598), nlp20 p < 0.0001 (comp p = 0.3310; n = 64); bacterial growth (n = 24) Pto DC3000 p = 0.0182, avrRpt2 p = 0.0314, avrRps4 p = 0.0020, D36E p < 0.0001 (all rescued p >= 0.0961); tomato Sllhp1b#2/#5 Pto D36E growth p < 0.0001 (n = 24, Fig. 4N); RNA-seq 3 biological replicates/condition (FDR < 0.05, |log2FC| >= 1, NGDC:CRA047887).",
+    "section_locator": "Results, Figure 4A-P and Figures S4-S5, pages 9-11, 40-41, 47-50; Data availability, page 31",
+    "data_accessions_or_code": [
+      "NGDC:CRA047887"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Establishes conserved positive immune function of LHP1 across two plant species using genetic complementation, NahG control, two independent morphologically normal CRISPR tomato alleles, multi-PAMP PTI assays, bacterial resistance, and publicly deposited RNA-seq (CRA047887)."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "research_square_10.21203_rs.3.rs-10728838_v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-10728838_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "Atlhp1-3 supported significantly higher growth of bacterial strains, including Pto DC3000, Pto D36E, Pto avrRpt2, and Pto avrRps4, following spray inoculation (Figures 4G-J).",
+      "fields": {
+        "assay_systems": {
+          "target_text": "Using CRISPR-Cas9, we generated two independent Sllhp1b mutant lines, Sllhp1b#2 and Sllhp1b#5.",
+          "normalized": [
+            "Arabidopsis Atlhp1-3 mutant, AtLHP1-YFP/Atlhp1-3 complementation, and NahG/Atlhp1-3 lines",
+            "tomato CRISPR/Cas9 Sllhp1b#2 and Sllhp1b#5 mutant lines",
+            "ROS burst, MAPK phosphorylation, seedling growth inhibition, and bacterial growth assays",
+            "bulk RNA-seq of Col-0 and Atlhp1-3 seedlings at 0 and 120 min post-PAMP mixture (NGDC:CRA047887)"
+          ],
+          "page_number": 10
+        },
+        "key_claim": {
+          "target_text": "Both Sllhp1b lines exhibited significantly reduced ROS bursts in response to flg22, csp22, and chitin (Figures 4K-M and S4J-L). Moreover, the mutants supported significantly higher growth of Pto D36E than wild-type plants (Figure 4N).",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "genes expressed at lower levels in untreated Atlhp1-3 seedlings were enriched for “response to stimulus”, “response to biotic stress” and “defense response”",
+          "page_number": 11
+        },
+        "data_accessions_or_code": {
+          "target_text": "accession number CRA047887",
+          "normalized": [
+            "NGDC:CRA047887"
+          ],
+          "page_number": 31
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "research_square_10.21203_rs.3.rs-10728838_v1-C5",
+    "paper_id": "research_square_10.21203_rs.3.rs-10728838_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-10728838_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-10728838/v1",
+    "server": "research_square",
+    "v1_date": "2026-09-22",
+    "title": "A bacterial effector targets a chromatin-associated regulator to suppress plant immunity",
+    "authors": [
+      "Yu G",
+      "Wang Y",
+      "Ouyang Y",
+      "Ge D",
+      "Chen K",
+      "Liu M",
+      "Jiang L",
+      "Shi F",
+      "Sun X"
+    ],
+    "effector_names": [
+      "HopT1-1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000 (ΔavrPtoΔavrPtoB vs ΔavrPtoΔavrPtoBΔhopT1-1)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "in vitro competitive GST pull-down with E. coli-purified proteins",
+      "yeast three-hybrid (Y3H, pBridge PMet-HopT1-1, SlEDS1-SlPAD4 control)",
+      "in planta competitive Split-LUC (RipAC-AtSGT1a control) and competitive BiFC in N. benthamiana",
+      "host-pathogen genetic epistasis in Arabidopsis (Col-0, Atlhp1-3, AtLHP1-YFP/Atlhp1-3) and tomato (MM, Sllhp1b#2, #5)"
+    ],
+    "host_targets_or_substrates": [
+      "AtLHP1 (AT5G17690.1)",
+      "SlLHP1b (Solyc10g024470.3.1)"
+    ],
+    "biochemical_activity_or_function": "Non-degradative perturbation of CSD-dependent homotypic LHP1 self-association, genetically coupled to HopT1-1-dependent virulence in Arabidopsis and tomato.",
+    "experimental_methods": [
+      "competitive in vitro GST pull-down",
+      "yeast three-hybrid competition assay",
+      "competitive Split-LUC and BiFC",
+      "dual-species host-pathogen genetic epistasis"
+    ],
+    "key_claim": "Without detectably altering LHP1 steady-state abundance or nuclear distribution, HopT1-1 disrupts CSD-mediated self-association of AtLHP1 and SlLHP1b in vitro (competitive pull-down relative recovery 0.50 and 0.54 vs 1), in yeast three-hybrid assays, and in planta (competitive Split-LUC and BiFC), and in both Arabidopsis and tomato the enhanced susceptibility of lhp1 mutants to Pto ΔavrPtoΔavrPtoB is abolished when hopT1-1 is deleted.",
+    "quantitative_or_control_evidence": "LHP1 fluorescence abundance unchanged in Fig. S6B (AtLHP1 p = 0.2872, SlLHP1b p = 0.3723); competitive GST pull-down (3 replicates): 0.50 (AtLHP1) and 0.54 (SlLHP1b) vs 1.0 His-GFP control; competitive Split-LUC (n = 8, Fig. 5E): SlLHP1b p = 0.0269, AtLHP1 p = 0.0013, RipAC-AtSGT1a specificity control p = 0.2639; competitive BiFC (Fig. 5G): SlLHP1b p = 0.0170 (n = 25/22), AtLHP1 p = 0.0102 (n = 14/13); dual-species epistasis (n = 18, 3 replicates, ANOVA Tukey p < 0.05, Fig. 5H-I).",
+    "section_locator": "Results, Figure 5A-I and Figures S6-S7, pages 11-13, 42-43, 51-52",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Convergently demonstrates non-degradative disruption of chromatin-regulator self-association via four orthogonal competition assays (with unrelated-pair specificity controls) plus double host-pathogen genetic epistasis in two plant species—a first-in-class effector mechanism relative to T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "research_square_10.21203_rs.3.rs-10728838_v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-10728838_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "addition of HopT1-1 markedly reduced recovery of LHP1-LHP1 complexes, showing that HopT1-1 directly interferes with LHP1 self-association (Figures 5A-B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In planta, competitive split-LUC and competitive BiFC assays showed a significant reduction of LHP1-LHP1 interaction signals when HopT1-1 was co-expressed",
+          "page_number": 12
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The SlEDS1-SlPAD4 interaction served as a specificity control.",
+          "page_number": 43
+        },
+        "host_targets_or_substrates": {
+          "target_text": "in two plant species, the enhanced susceptibility caused by loss of LHP1 depends on the presence of HopT1-1 in the pathogen.",
+          "normalized": [
+            "AtLHP1 (AT5G17690.1)",
+            "SlLHP1b (Solyc10g024470.3.1)"
+          ],
+          "page_number": 13
+        },
+        "effector_names": {
+          "target_text": "HopT1-1 expression does not appreciably change LHP1",
+          "normalized": [
+            "HopT1-1"
+          ],
+          "page_number": 11
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "paper_id": "PMC6105885",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_fields": 0,
+  "interaction_mode": "pathogen_animal",
+  "bacterial_species": "Edwardsiella piscicida EIB202",
+  "effectors": ["EseK"],
+  "notes": "Curated 5 atomic primary_experimental claims from Results and Figures 1-4 (bronze OA, openalex_content, ASM copyright license unknown in OpenAlex). Note guild_hint in discovery metadata was 'pathogen_invertebrate_or_marine', normalized to exact enum 'pathogen_animal' (fish/vertebrate pathogen). Major internal source discrepancies documented honestly: (1) Results text p. 6 writes MAPK inhibitors 'decreased' delta-eseK loads in zebrafish larvae at 36 and 48 hpi, whereas the plotted data in Fig. 4B clearly show significantly INCREASED CFU/larva (24 hpi SP600125 *, U0126-EtOH **; 36 hpi all three ***; 48 hpi all three **), matching the Abstract ('attenuated bacterial clearance'); (2) Fig. 4A caption lists EIB202, delta-eseK, and delta-eseK/pUEseK, but only EIB202 and delta-eseK are plotted (all ns across 6-48 hpi); (3) Fig. 2A/B blots include pMKK3/6, pMKK4, pMKK7, and pMEK1/2 panels not described in the Fig. 2 caption; (4) Discussion p. 8 notes catalytic-triad mutants C101/D193 had no effect in Fig. S1B and H178A failed to express."
+}

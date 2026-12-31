@@ -1,0 +1,438 @@
+[
+  {
+    "claim_id": "PMC12411717-C1",
+    "paper_id": "PMC12411717",
+    "claim_type": "primary_experimental",
+    "doi": "10.1177/25152564251376890",
+    "pmid": "40917164",
+    "pmcid": "PMC12411717",
+    "title": "Pseudomonas syringae HopN1 Binds Plant VAP12 and a Rho-GTPase, Suggesting a Role in Membrane-Associated Processes.",
+    "authors": [
+      "Charlotte Brinkmann",
+      "Jennifer Bortlik",
+      "Frederik Börnke"
+    ],
+    "journal": "Contact (Thousand Oaks (Ventura County, Calif.))",
+    "pub_date": "2025-09-04",
+    "pub_year": 2025,
+    "effector_names": [
+      "HopN1",
+      "AvrPtoB"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "in_silico FFAT motif scan (Murphy and Levine 2016 algorithm)",
+      "Saccharomyces cerevisiae Y190 yeast two-hybrid assay",
+      "Nicotiana benthamiana transient expression GFP-Trap co-IP"
+    ],
+    "host_targets_or_substrates": [
+      "NtVAP12 (Nicotiana tabacum vesicle-associated membrane protein-associated protein 12)"
+    ],
+    "biochemical_activity_or_function": "YopT/AvrPphB-family cysteine protease containing a predicted FFAT motif that physically binds plant VAP12 in yeast and in planta",
+    "experimental_methods": [
+      "FFAT motif sequence scanning",
+      "yeast two-hybrid (HIS3/LacZ)",
+      "Agrobacterium-mediated transient expression",
+      "GFP-Trap co-immunoprecipitation",
+      "immunoblotting"
+    ],
+    "key_claim": "Among the 29 active T3SS effectors of Pseudomonas syringae pv. tomato DC3000, two (HopN1 and AvrPtoB) carry predicted FFAT motifs, and only HopN1 interacts with tobacco NtVAP12 in yeast two-hybrid and in planta GFP-Trap co-immunoprecipitation assays.",
+    "quantitative_or_control_evidence": "FFAT motif scores (Table 1; 0 = perfect): HopN1 (LEGHEEVFFDARSSF) score 2.0, AvrPtoB (AESEELGFKDAADHH) score 2.5; AvrPtoB showed no interaction with NtVAP12 or other VAP isoforms/species in yeast; HopN1-GFP but not free GFP co-IPed NtVAP12-myc in N. benthamiana leaves 24 h post-infiltration.",
+    "section_locator": "Results, Pst Effector Proteins Feature Predicted FFAT Motifs & The Pst Effector Protein HopN1 Interacts with NtVAP12 in Yeast and in Planta, Table 1, Figure 1A-B, pages 3-4",
+    "data_accessions_or_code": [
+      "GenBank:AAO54892.1",
+      "GenBank:AAL71883.1",
+      "RefSeq:XP_016497071.1"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC12411717",
+      "file_path": "t3epedia/downloads/PMC12411717/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "HopN1-GFP, but not free GFP, was able to pull down NtVAP12-myc, verifying the specific interaction of both proteins in planta.",
+      "fields": {
+        "key_claim": {
+          "target_text": "HopN1-GFP, but not free GFP, was able to pull down",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "HopN1 to interact with VAP, while AvrPtoB showed no",
+          "normalized": [
+            "HopN1",
+            "AvrPtoB"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato (Pst) DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "From the 29 known active Pst",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "VAP12 from tobacco confirmed the ability of",
+          "normalized": [
+            "NtVAP12 (Nicotiana tabacum vesicle-associated membrane protein-associated protein 12)"
+          ],
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12411717-C2",
+    "paper_id": "PMC12411717",
+    "claim_type": "primary_experimental",
+    "doi": "10.1177/25152564251376890",
+    "pmid": "40917164",
+    "pmcid": "PMC12411717",
+    "title": "Pseudomonas syringae HopN1 Binds Plant VAP12 and a Rho-GTPase, Suggesting a Role in Membrane-Associated Processes.",
+    "authors": [
+      "Charlotte Brinkmann",
+      "Jennifer Bortlik",
+      "Frederik Börnke"
+    ],
+    "journal": "Contact (Thousand Oaks (Ventura County, Calif.))",
+    "pub_date": "2025-09-04",
+    "pub_year": 2025,
+    "effector_names": [
+      "HopN1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae Y190 yeast two-hybrid assay",
+      "AlphaFold protein complex modeling"
+    ],
+    "host_targets_or_substrates": [
+      "NtVAP12 MSP domain (T46, T47)"
+    ],
+    "biochemical_activity_or_function": "FFAT motif residue F57 in HopN1 and MSP domain residues T46/T47 in NtVAP12 cooperatively contribute to the HopN1-NtVAP12 interaction",
+    "experimental_methods": [
+      "site-directed mutagenesis (HopN1F57A; NtVAP12 T46A, T47A, T46A/T47A)",
+      "yeast two-hybrid serial dilution growth and LacZ assays",
+      "AlphaFold structural prediction"
+    ],
+    "key_claim": "Individual substitutions in NtVAP12 (T46A, T47A, or T46A/T47A) or HopN1 (F57A) do not abolish the HopN1-NtVAP12 interaction in yeast, whereas combining HopN1F57A with NtVAP12T47A or NtVAP12T46A/T47A eliminates binding.",
+    "quantitative_or_control_evidence": "NtVAP12 T47A weakened yeast growth on selective media without abolishing binding; HopN1F57A retained interaction with WT NtVAP12 and showed no binding against NtVAP12T47A or NtVAP12T46A/T47A; pAD empty vector served as negative control; AlphaFold positioned HopN1 F56 in close proximity to NtVAP12 T47.",
+    "section_locator": "Results, Structure Function Analyses Suggest a Contribution of FFAT Motifs to the HopN1/VAP12 Interaction, Figure 2A-E, pages 3-5",
+    "data_accessions_or_code": [
+      "GenBank:AAO54892.1",
+      "RefSeq:XP_016497071.1"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC12411717",
+      "file_path": "t3epedia/downloads/PMC12411717/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "However, when tested against NtVAPT47A or NtVAP12T46A/T47A, HopN1F57A did not show VAP12 binding in yeast",
+      "fields": {
+        "key_claim": {
+          "target_text": "HopN1F57A did not show VAP12 binding in yeast",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "The HopN1 variant HopN1F57A still interacted",
+          "normalized": [
+            "HopN1"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato (Pst) DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "although the T47A substitution appeared to weaken",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "when tested against NtVAPT47A or NtVAP12T46A/",
+          "normalized": [
+            "NtVAP12 MSP domain (T46, T47)"
+          ],
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12411717-C3",
+    "paper_id": "PMC12411717",
+    "claim_type": "primary_experimental",
+    "doi": "10.1177/25152564251376890",
+    "pmid": "40917164",
+    "pmcid": "PMC12411717",
+    "title": "Pseudomonas syringae HopN1 Binds Plant VAP12 and a Rho-GTPase, Suggesting a Role in Membrane-Associated Processes.",
+    "authors": [
+      "Charlotte Brinkmann",
+      "Jennifer Bortlik",
+      "Frederik Börnke"
+    ],
+    "journal": "Contact (Thousand Oaks (Ventura County, Calif.))",
+    "pub_date": "2025-09-04",
+    "pub_year": 2025,
+    "effector_names": [
+      "HopN1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient Agrobacterium-mediated expression",
+      "luminol-based flg22-triggered ROS burst assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Unlike VAP-binding XopM and AvrPto, HopN1 does not significantly suppress flg22-triggered ROS production in N. benthamiana",
+    "experimental_methods": [
+      "luminol-HRP ROS burst assay (100 nM flg22)",
+      "immunoblotting (anti-GFP expression verification)",
+      "one-way ANOVA with Dunnett's multiple comparison test"
+    ],
+    "key_claim": "Transient expression of HopN1-GFP in Nicotiana benthamiana leaves does not significantly suppress the reactive oxygen species (ROS) burst triggered by flg22 treatment, in contrast to XopM and AvrPto.",
+    "quantitative_or_control_evidence": "n >= 10 leaf discs per effector condition (n = 4 for MgCl2 -flg22 negative control); one-way ANOVA with Dunnett's multiple comparison test (significance thresholds *p = 0.05, ***p = 0.001); XopM and AvrPto suppressed flg22-induced ROS whereas HopN1 did not; GFP-tagged protein expression confirmed by anti-GFP immunoblot at 24 h post-infiltration.",
+    "section_locator": "Results, HopN1 Does not Inhibit flg22 - Induced ROS Production in N. Benthmiana, Figure 3A-B, pages 4-6",
+    "data_accessions_or_code": [
+      "GenBank:AAO54892.1"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC12411717",
+      "file_path": "t3epedia/downloads/PMC12411717/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "In contrast to XopM and the Pst T3E AvrPto, HopN1 did not significantly suppress the ROS burst triggered by flg22 treatment",
+      "fields": {
+        "key_claim": {
+          "target_text": "did not significantly suppress the ROS burst triggered by flg22",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "In contrast to XopM and the Pst T3E AvrPto, HopN1",
+          "normalized": [
+            "HopN1"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato (Pst) DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "At Least ten Samples Were Measured (n=≥ 10), Except for the Negative Control Where",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Proper expression of all proteins was verified by",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12411717-C4",
+    "paper_id": "PMC12411717",
+    "claim_type": "primary_experimental",
+    "doi": "10.1177/25152564251376890",
+    "pmid": "40917164",
+    "pmcid": "PMC12411717",
+    "title": "Pseudomonas syringae HopN1 Binds Plant VAP12 and a Rho-GTPase, Suggesting a Role in Membrane-Associated Processes.",
+    "authors": [
+      "Charlotte Brinkmann",
+      "Jennifer Bortlik",
+      "Frederik Börnke"
+    ],
+    "journal": "Contact (Thousand Oaks (Ventura County, Calif.))",
+    "pub_date": "2025-09-04",
+    "pub_year": 2025,
+    "effector_names": [
+      "HopN1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression",
+      "in planta GFP-Trap affinity purification coupled to LC-MS/MS"
+    ],
+    "host_targets_or_substrates": [
+      "NbVAP1-2",
+      "NbVAP1-3",
+      "NbVAP2-1",
+      "NbVAP2-2",
+      "coatomer complex subunits",
+      "Sec61 complex subunits",
+      "syntaxins",
+      "rac-like GTP-binding protein RHO1"
+    ],
+    "biochemical_activity_or_function": "Associates in planta with multiple plant VAP isoforms and membrane-trafficking proteins including coatomer subunits, Sec61, syntaxins, and small GTPases",
+    "experimental_methods": [
+      "GFP-Trap affinity purification",
+      "on-bead trypsin digestion",
+      "LC-MS/MS proteomics (PD2.4, FDR 0.01 high / 0.05 relaxed)"
+    ],
+    "key_claim": "In planta GFP-Trap affinity purification-MS in Nicotiana benthamiana shows HopN1-GFP associates with multiple VAP isoforms (NbVAP1-2, NbVAP1-3, NbVAP2-1, NbVAP2-2) and membrane-trafficking/GTPase proteins, including coatomer subunits, Sec61 subunits, syntaxins, and a rac-like GTP-binding protein RHO1.",
+    "quantitative_or_control_evidence": "Grouped abundances from 3 technical replicates (Figure 4, HopN1-GFP vs GFP EV control): vesicle-associated protein 1-2-like (XP_009770191.1) 1x10^7 vs 2x10^4; coatomer subunit epsilon-1-like (XP_016461833.1) 7x10^6 vs 1x10^6; VAP1-3-like (XP_016488608.1) 6x10^6 vs 7x10^4; VAP2-1-like (XP_019252442.1) 2x10^6 vs 0; rac-like GTP-binding protein RHO1 (XP_016512162.1) 8x10^5 vs 0; VAP2-2-like (XP_016442836.1) 7x10^4 vs 0.",
+    "section_locator": "Results, HopN1 Interacts with a RHO-GTPase in Planta and in Yeast, Figure 4, pages 5-7",
+    "data_accessions_or_code": [
+      "RefSeq:XP_009770191.1",
+      "RefSeq:XP_016488608.1",
+      "RefSeq:XP_019252442.1",
+      "RefSeq:XP_016442836.1",
+      "RefSeq:XP_016512162.1"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC12411717",
+      "file_path": "t3epedia/downloads/PMC12411717/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Among the proteins exclusively interacting with HopN1, but not with the GFP control, were several VAP12 isoforms, including NbVAP1-2, NbVAP1-3, NbVAP2-1, and NbVAP2-2",
+      "fields": {
+        "key_claim": {
+          "target_text": "including NbVAP1-2, NbVAP1-3, NbVAP2-1, and",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "Among the proteins exclusively interacting with HopN1,",
+          "normalized": [
+            "HopN1"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato (Pst) DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Each Cell is Labeled with its Grouped Abundance from Three Technical",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NbVAP2-2, further supporting the notion that HopN1 inter",
+          "normalized": [
+            "NbVAP1-2",
+            "NbVAP1-3",
+            "NbVAP2-1",
+            "NbVAP2-2",
+            "coatomer complex subunits",
+            "Sec61 complex subunits",
+            "syntaxins",
+            "rac-like GTP-binding protein RHO1"
+          ],
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12411717-C5",
+    "paper_id": "PMC12411717",
+    "claim_type": "primary_experimental",
+    "doi": "10.1177/25152564251376890",
+    "pmid": "40917164",
+    "pmcid": "PMC12411717",
+    "title": "Pseudomonas syringae HopN1 Binds Plant VAP12 and a Rho-GTPase, Suggesting a Role in Membrane-Associated Processes.",
+    "authors": [
+      "Charlotte Brinkmann",
+      "Jennifer Bortlik",
+      "Frederik Börnke"
+    ],
+    "journal": "Contact (Thousand Oaks (Ventura County, Calif.))",
+    "pub_date": "2025-09-04",
+    "pub_year": 2025,
+    "effector_names": [
+      "HopN1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae Y190 yeast two-hybrid assay",
+      "Nicotiana benthamiana transient expression GFP-Trap co-IP"
+    ],
+    "host_targets_or_substrates": [
+      "NtRHO1 (Nicotiana tabacum rac-like GTP-binding protein RHO1)"
+    ],
+    "biochemical_activity_or_function": "Directly interacts with plant rac-like GTP-binding protein NtRHO1 independently of VAP12 (proteolytic cleavage of RHO1 was not demonstrated)",
+    "experimental_methods": [
+      "yeast two-hybrid (HIS3/LacZ)",
+      "GFP-Trap co-immunoprecipitation",
+      "immunoblotting (anti-GFP, anti-myc)"
+    ],
+    "key_claim": "HopN1 directly interacts with tobacco rac-like GTP-binding protein NtRHO1 in yeast two-hybrid and in planta GFP-Trap co-IP assays in Nicotiana benthamiana, whereas XopM and NtVAP12 do not bind NtRHO1.",
+    "quantitative_or_control_evidence": "In Y2H (Fig. 5A), BD-HopN1 + pAD-NtRHO1 grew on -LTH and activated lacZ whereas BD-XopM and BD-NtVAP12 negative controls did not; in planta co-IP (Fig. 5B, 24 h post-infiltration), HopN1-GFP but not XopM-GFP or free GFP co-precipitated NtRHO1-3xmyc. Direct cleavage of RHO1 by HopN1 was not demonstrated.",
+    "section_locator": "Results, HopN1 Interacts with a RHO-GTPase in Planta and in Yeast, Figure 5A-B, pages 6-8",
+    "data_accessions_or_code": [
+      "GenBank:AAO54892.1"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC12411717",
+      "file_path": "t3epedia/downloads/PMC12411717/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "HopN1 interacted with NtRHO1 in yeast, while XopM and NtVAP12 did not.",
+      "fields": {
+        "key_claim": {
+          "target_text": "HopN1 interacted with NtRHO1 in yeast, while XopM and",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "The NtRHO1-HopN1 interaction was",
+          "normalized": [
+            "HopN1"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato (Pst) DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "XopM and NtVAP12 did not.",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "with NtRHO1 without requiring VAP12.",
+          "normalized": [
+            "NtRHO1 (Nicotiana tabacum rac-like GTP-binding protein RHO1)"
+          ],
+          "page_number": 6
+        }
+      }
+    }
+  }
+]

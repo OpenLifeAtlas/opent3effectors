@@ -1,0 +1,982 @@
+[
+  {
+    "claim_id": "PMC11898728-C1",
+    "paper_id": "PMC11898728",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.03018-24",
+    "pmid": "39878476",
+    "pmcid": "PMC11898728",
+    "title": "VopX, a novel Vibrio cholerae T3SS effector, modulates host actin dynamics.",
+    "authors": [
+      "Ulbrich M",
+      "Seward CH",
+      "Ivanov AI",
+      "Ward BM",
+      "Butler JS",
+      "Dziejman M"
+    ],
+    "journal": "mBio",
+    "pub_date": "2025-01-29",
+    "pub_year": 2025,
+    "effector_names": [
+      "VopX"
+    ],
+    "bacterial_species": "Vibrio cholerae O39 serogroup strain AM-19226",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell Vaccinia virus vTF7-3/T7 transient overexpression"
+    ],
+    "host_targets_or_substrates": [
+      "F-actin"
+    ],
+    "biochemical_activity_or_function": "Ectopic expression causes mammalian cell rounding, cortical actin periphery localization, and irregular membrane protrusions.",
+    "experimental_methods": [
+      "Vaccinia virus/T7 RNA polymerase hybrid expression",
+      "immunofluorescence microscopy",
+      "cell perimeter quantification"
+    ],
+    "key_claim": "Overexpression of VopX-HA in HeLa cells induces cell rounding with a three- to fourfold reduction in cell perimeter compared to untransfected cells, whereas GFP overexpression does not cause cell rounding.",
+    "quantitative_or_control_evidence": "VopX-HA-expressing HeLa cells had a three- to fourfold lower perimeter measurement than untransfected cells (two-way ANOVA with Sidak's multiple comparison test, *P <= 0.05; GFP control showed no rounding; study conducted three times with similar results).",
+    "section_locator": "Results, Figure 1A-C, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC11898728",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11898728/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "cells expressing VopX-HA had a three- to fourfold lower perimeter measurement compared to cells not transfected with the pVopX-HA plasmid",
+      "fields": {
+        "key_claim": {
+          "target_text": "cells expressing VopX-HA had a three- to fourfold lower perimeter measurement compared to cells not transfected with the pVopX-HA plasmid",
+          "page_number": 4,
+          "box": {
+            "x": 0.0684,
+            "y": 0.7633,
+            "width": 0.5761,
+            "height": 0.0496
+          },
+          "rects": [
+            {
+              "x": 0.5353,
+              "y": 0.7633,
+              "width": 0.1091,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.7786,
+              "width": 0.5761,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.794,
+              "width": 0.26,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "VopX-HA",
+          "normalized": [
+            "VopX"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.0684,
+            "y": 0.7786,
+            "width": 0.0647,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.7786,
+              "width": 0.0647,
+              "height": 0.0189
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "O39 serogroup, TCP/CT-negative, T3SS-positive V. cholerae strain",
+          "normalized": "Vibrio cholerae O39 serogroup strain AM-19226",
+          "page_number": 2,
+          "box": {
+            "x": 0.0684,
+            "y": 0.748,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.3114,
+              "y": 0.748,
+              "width": 0.333,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.7633,
+              "width": 0.0998,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "GFP overexpression did not produce cell rounding or actin-rich cell surface protrusions.",
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.7914,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.2839,
+              "y": 0.7914,
+              "width": 0.3606,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.8067,
+              "width": 0.2232,
+              "height": 0.0189
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "F-actin labeling",
+          "normalized": [
+            "F-actin"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.3618,
+            "y": 0.6841,
+            "width": 0.1069,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.3618,
+              "y": 0.6841,
+              "width": 0.1069,
+              "height": 0.0189
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "atypical, rounded morphology, based on the F-actin labeling",
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.6841,
+            "width": 0.4003,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.6841,
+              "width": 0.4003,
+              "height": 0.0189
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11898728-C2",
+    "paper_id": "PMC11898728",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.03018-24",
+    "pmid": "39878476",
+    "pmcid": "PMC11898728",
+    "title": "VopX, a novel Vibrio cholerae T3SS effector, modulates host actin dynamics.",
+    "authors": [
+      "Ulbrich M",
+      "Seward CH",
+      "Ivanov AI",
+      "Ward BM",
+      "Butler JS",
+      "Dziejman M"
+    ],
+    "journal": "mBio",
+    "pub_date": "2025-01-29",
+    "pub_year": 2025,
+    "effector_names": [
+      "VopX"
+    ],
+    "bacterial_species": "Vibrio cholerae O39 serogroup strain AM-19226",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "polarized human Caco-2/BBE intestinal epithelial monolayer co-culture"
+    ],
+    "host_targets_or_substrates": [
+      "F-actin"
+    ],
+    "biochemical_activity_or_function": "T3SS-delivered VopX collapses lateral F-actin structures and reduces polarized intestinal epithelial cell height.",
+    "experimental_methods": [
+      "isogenic mutant and complementation co-culture",
+      "confocal microscopy xz projections",
+      "immunofluorescence labeling"
+    ],
+    "key_claim": "Native T3SS delivery of VopX during Vibrio cholerae AM-19226 co-culture reduces polarized Caco-2/BBE monolayer cell height by ~50% (from 11-14 um to 6-10 um) and collapses lateral F-actin structures, a phenotype abolished in T3SSNull and VopXNull mutants and restored by in-trans pVopX complementation.",
+    "quantitative_or_control_evidence": "Monolayer height decreased by ~50% from 11-14 um to 6-10 um after 3 h co-culture at MOI ~10 (3 biological replicates; one-way ANOVA with Dunnett's test, *P <= 0.05, **P <= 0.01); mock, T3SSNull, and VopXNull preserved cell height and lateral F-actin, while VopXNull + pVopX restored height reduction.",
+    "section_locator": "Results, Figure 2A-B, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC11898728",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11898728/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Quantitative analysis of confocal images indicated that the height of AM-19226 infected cell monolayers was reduced by ~50% from 11 - 14 \u03bcm to 6\u201310 \u03bcm (Fig. 2B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Quantitative analysis of confocal images indicated that the height of AM-19226 infected cell monolayers was reduced by ~50% from 11 - 14 \u03bcm to 6\u201310 \u03bcm (Fig. 2B).",
+          "page_number": 5,
+          "box": {
+            "x": 0.0684,
+            "y": 0.2269,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.2269,
+              "width": 0.5761,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.2423,
+              "width": 0.5174,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AM-19226 VopXNull",
+          "normalized": [
+            "VopX"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.5716,
+            "y": 0.3572,
+            "width": 0.0728,
+            "height": 0.5783
+          },
+          "rects": [
+            {
+              "x": 0.5716,
+              "y": 0.3572,
+              "width": 0.0728,
+              "height": 0.0189
+            },
+            {
+              "x": 0.5724,
+              "y": 0.9164,
+              "width": 0.0564,
+              "height": 0.0191
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "AM-19226 T3SSWT",
+          "normalized": "Vibrio cholerae O39 serogroup strain AM-19226",
+          "page_number": 6,
+          "box": {
+            "x": 0.4876,
+            "y": 0.7554,
+            "width": 0.1242,
+            "height": 0.0191
+          },
+          "rects": [
+            {
+              "x": 0.4876,
+              "y": 0.7554,
+              "width": 0.1242,
+              "height": 0.0191
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "preserved epithelial cell height and lateral F-actin labeling characteristic of that observed for mock co-cultured monolayers and those co-cultured with the AM-19226 T3SSNull strain",
+          "page_number": 6,
+          "box": {
+            "x": 0.0684,
+            "y": 0.089,
+            "width": 0.5761,
+            "height": 0.0496
+          },
+          "rects": [
+            {
+              "x": 0.2313,
+              "y": 0.089,
+              "width": 0.4131,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.1043,
+              "width": 0.5761,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.1194,
+              "width": 0.236,
+              "height": 0.0191
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "collapse of lateral F-actin structures",
+          "normalized": [
+            "F-actin"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.213,
+            "y": 0.3342,
+            "width": 0.2472,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.213,
+              "y": 0.3342,
+              "width": 0.2472,
+              "height": 0.0189
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "a reduction in cell height, similar to that observed during co-culture with the AM-19226 T3SSWT strain",
+          "page_number": 6,
+          "box": {
+            "x": 0.0684,
+            "y": 0.1963,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.4118,
+              "y": 0.1963,
+              "width": 0.2327,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.2114,
+              "width": 0.4665,
+              "height": 0.0191
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11898728-C3",
+    "paper_id": "PMC11898728",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.03018-24",
+    "pmid": "39878476",
+    "pmcid": "PMC11898728",
+    "title": "VopX, a novel Vibrio cholerae T3SS effector, modulates host actin dynamics.",
+    "authors": [
+      "Ulbrich M",
+      "Seward CH",
+      "Ivanov AI",
+      "Ward BM",
+      "Butler JS",
+      "Dziejman M"
+    ],
+    "journal": "mBio",
+    "pub_date": "2025-01-29",
+    "pub_year": 2025,
+    "effector_names": [
+      "VopX"
+    ],
+    "bacterial_species": "Vibrio cholerae O39 serogroup strain AM-19226",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "polarized human Caco-2/BBE intestinal epithelial monolayer co-culture"
+    ],
+    "host_targets_or_substrates": [
+      "F-actin",
+      "non-muscle myosin IIB"
+    ],
+    "biochemical_activity_or_function": "Reorganizes epithelial F-actin by reducing apical actin staining and promoting basal actomyosin stress fibers containing non-muscle myosin IIB (NM IIB).",
+    "experimental_methods": [
+      "confocal microscopy multi-plane imaging",
+      "dual fluorescence labeling",
+      "isogenic mutant and complementation co-culture"
+    ],
+    "key_claim": "During polarized Caco-2/BBE co-culture, VopX decreases apical F-actin staining and induces assembly of basal actin stress fiber bundles co-localizing with non-muscle myosin IIB (NM IIB), whereas T3SSNull and VopXNull strains fail to induce these basal stress fibers and pVopX complementation restores them.",
+    "quantitative_or_control_evidence": "Co-culture for 3 h at MOI ~10 repeated three times with similar results; mock, AM-19226 T3SSNull, and AM-19226 VopXNull showed minimal basal NM IIB and basal F-actin staining, whereas T3SSWT and VopXNull + pVopX induced co-localized basal F-actin and NM IIB stress fibers.",
+    "section_locator": "Results, Figure 3A-B, page 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC11898728",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11898728/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "co-localization of F-actin and NM IIB staining at the basal cell surface, providing strong evidence that the basal actin-rich fibers are stress fibers",
+      "fields": {
+        "key_claim": {
+          "target_text": "decreased apical F-actin staining, concurrent with increased assembly of basal actin filaments",
+          "page_number": 6,
+          "box": {
+            "x": 0.0684,
+            "y": 0.4951,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.4752,
+              "y": 0.4951,
+              "width": 0.1692,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.5104,
+              "width": 0.4576,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AM-19226 VopXNull + pVopX",
+          "normalized": [
+            "VopX"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.0684,
+            "y": 0.7708,
+            "width": 0.1904,
+            "height": 0.0191
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.7708,
+              "width": 0.1904,
+              "height": 0.0191
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "AM-19226 T3SSWT",
+          "normalized": "Vibrio cholerae O39 serogroup strain AM-19226",
+          "page_number": 6,
+          "box": {
+            "x": 0.4876,
+            "y": 0.7554,
+            "width": 0.1242,
+            "height": 0.0191
+          },
+          "rects": [
+            {
+              "x": 0.4876,
+              "y": 0.7554,
+              "width": 0.1242,
+              "height": 0.0191
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "exhibited minimal NM IIB staining at the epithelial cell base, whereas co-culture with AM-19226 T3SSWT and AM-19226 VopXNull + pVopX showed accumulation of the actin stress fibers associated with NM IIB",
+          "page_number": 6,
+          "box": {
+            "x": 0.0684,
+            "y": 0.7403,
+            "width": 0.5761,
+            "height": 0.0496
+          },
+          "rects": [
+            {
+              "x": 0.4738,
+              "y": 0.7403,
+              "width": 0.1707,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.7554,
+              "width": 0.5761,
+              "height": 0.0191
+            },
+            {
+              "x": 0.0684,
+              "y": 0.7708,
+              "width": 0.5761,
+              "height": 0.0191
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "co-localization of F-actin and NM IIB staining at the basal cell surface",
+          "normalized": [
+            "F-actin",
+            "non-muscle myosin IIB"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.1318,
+            "y": 0.6944,
+            "width": 0.4469,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.1318,
+              "y": 0.6944,
+              "width": 0.4469,
+              "height": 0.0189
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Reduced apical staining and increased basal staining were both restored by expressing VopX in trans using the AM-19226 VopXNull + pVopX strain.",
+          "page_number": 6,
+          "box": {
+            "x": 0.0684,
+            "y": 0.6024,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.1726,
+              "y": 0.6024,
+              "width": 0.4719,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.6175,
+              "width": 0.4684,
+              "height": 0.0191
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11898728-C4",
+    "paper_id": "PMC11898728",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.03018-24",
+    "pmid": "39878476",
+    "pmcid": "PMC11898728",
+    "title": "VopX, a novel Vibrio cholerae T3SS effector, modulates host actin dynamics.",
+    "authors": [
+      "Ulbrich M",
+      "Seward CH",
+      "Ivanov AI",
+      "Ward BM",
+      "Butler JS",
+      "Dziejman M"
+    ],
+    "journal": "mBio",
+    "pub_date": "2025-01-29",
+    "pub_year": 2025,
+    "effector_names": [
+      "VopX"
+    ],
+    "bacterial_species": "Vibrio cholerae O39 serogroup strain AM-19226",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "polarized human Caco-2/BBE intestinal epithelial monolayer co-culture",
+      "Caco-2/BBE 96-well inverted centrifugation cell adhesion assay"
+    ],
+    "host_targets_or_substrates": [
+      "zyxin"
+    ],
+    "biochemical_activity_or_function": "Promotes mature focal adhesion assembly (basal zyxin accumulation) and enhances epithelial cell adherence to extracellular matrix.",
+    "experimental_methods": [
+      "confocal fluorescence microscopy",
+      "maximum intensity quantification",
+      "inverted centrifugation crystal violet adhesion assay"
+    ],
+    "key_claim": "VopX is required for focal adhesion assembly (basal zyxin puncta intensity) and contributes to increased Caco-2/BBE cell attachment to the extracellular matrix during AM-19226 infection.",
+    "quantitative_or_control_evidence": "AM-19226 T3SSWT increased Caco-2/BBE attachment twofold over mock (OD450; ****P <= 0.0001 in Fig. 4C), while T3SSNull reduced adherence ~2-fold compared to mock (P <= 0.0001); VopXNull showed reduced zyxin intensity (***P <= 0.001 for T3SSWT and VopXNull + pVopX vs mock in Fig. 4B) and lower, non-significant adhesion difference vs mock restored by pVopX complementation (4 technical replicates; repeated three times).",
+    "section_locator": "Results, Figure 4A-C, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC11898728",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11898728/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "co-culture with the AM-19226 T3SSWT strain resulted in a twofold increase in cell attachment as measured by optical density at 450 nm (OD450).",
+      "fields": {
+        "key_claim": {
+          "target_text": "VopX is required for FA assembly during infection.",
+          "page_number": 7,
+          "box": {
+            "x": 0.0684,
+            "y": 0.7914,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.381,
+              "y": 0.7914,
+              "width": 0.2634,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.8067,
+              "width": 0.0669,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AM-19226 VopXNull",
+          "normalized": [
+            "VopX"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.1357,
+            "y": 0.7605,
+            "width": 0.1262,
+            "height": 0.0191
+          },
+          "rects": [
+            {
+              "x": 0.1357,
+              "y": 0.7605,
+              "width": 0.1262,
+              "height": 0.0191
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "AM-19226 T3SSWT strain",
+          "normalized": "Vibrio cholerae O39 serogroup strain AM-19226",
+          "page_number": 8,
+          "box": {
+            "x": 0.4852,
+            "y": 0.6354,
+            "width": 0.1593,
+            "height": 0.0191
+          },
+          "rects": [
+            {
+              "x": 0.4852,
+              "y": 0.6354,
+              "width": 0.1593,
+              "height": 0.0191
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "co-culture with the AM-19226 T3SSNull strain reduced adherence ~2-fold compared to mock co-culture (P \u2264 0.0001).",
+          "page_number": 8,
+          "box": {
+            "x": 0.0684,
+            "y": 0.666,
+            "width": 0.5761,
+            "height": 0.0345
+          },
+          "rects": [
+            {
+              "x": 0.2777,
+              "y": 0.666,
+              "width": 0.3667,
+              "height": 0.0191
+            },
+            {
+              "x": 0.0684,
+              "y": 0.6816,
+              "width": 0.4353,
+              "height": 0.0189
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "zyxin staining intensity",
+          "normalized": [
+            "zyxin"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.2754,
+            "y": 0.7761,
+            "width": 0.155,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.2754,
+              "y": 0.7761,
+              "width": 0.155,
+              "height": 0.0189
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "VopX is required for the maximum T3SS-dependent increased adherence of Caco-2/BBE cells during AM-19226 infection.",
+          "page_number": 8,
+          "box": {
+            "x": 0.0684,
+            "y": 0.7735,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.7735,
+              "width": 0.5761,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.7889,
+              "width": 0.2136,
+              "height": 0.0189
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11898728-C5",
+    "paper_id": "PMC11898728",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.03018-24",
+    "pmid": "39878476",
+    "pmcid": "PMC11898728",
+    "title": "VopX, a novel Vibrio cholerae T3SS effector, modulates host actin dynamics.",
+    "authors": [
+      "Ulbrich M",
+      "Seward CH",
+      "Ivanov AI",
+      "Ward BM",
+      "Butler JS",
+      "Dziejman M"
+    ],
+    "journal": "mBio",
+    "pub_date": "2025-01-29",
+    "pub_year": 2025,
+    "effector_names": [
+      "VopX"
+    ],
+    "bacterial_species": "Vibrio cholerae O39 serogroup strain AM-19226",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro biochemical RhoGEF N-MAR-GTP exchange assay"
+    ],
+    "host_targets_or_substrates": [
+      "RhoA"
+    ],
+    "biochemical_activity_or_function": "Acts as a guanine nucleotide exchange factor (GEF) specifically activating RhoA, but not Rac1 or Cdc42.",
+    "experimental_methods": [
+      "purified protein fluorescence-based RhoGEF exchange assay (N-MAR-GTP)"
+    ],
+    "key_claim": "Purified recombinant VopX (amino acids 26-252) functions in vitro as a specific guanine nucleotide exchange factor (GEF) for RhoA, stimulating nucleotide exchange approximately twofold faster than human Dbs, with no detectable activation of Rac1 or Cdc42.",
+    "quantitative_or_control_evidence": "Average exchange rate for VopX + RhoA was 167 umol N-MAR-GTP/umol GTPase/s versus 88 umol N-MAR-GTP/umol GTPase/s for hDBS + RhoA (positive control), 60 for hDBS + Cdc42, 42 for hDBS + Rac1, and <30 for diH2O basal controls; VopX + Rac1 and VopX + Cdc42 were similar to or below diH2O control (two-way ANOVA with Dunnett's test, ****P < 0.0001; assay performed in triplicate).",
+    "section_locator": "Results, Figure 6A-D, page 9; Materials and Methods, page 18",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC11898728",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11898728/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "the average exchange rate of RhoA in the presence of VopX was 167 \u00b5mol N-MAR-GTP/\u03bcmol GTPase/s, approximately a two-fold increase compared to that observed for hDBS.",
+      "fields": {
+        "key_claim": {
+          "target_text": "VopX strongly activated RhoA but had no effect on Rac1 or Cdc42",
+          "page_number": 9,
+          "box": {
+            "x": 0.2045,
+            "y": 0.6484,
+            "width": 0.4399,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.2045,
+              "y": 0.6484,
+              "width": 0.4399,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Purified VopX was kindly provided by the Lacy Lab at Vanderbilt University and included amino acids 26\u2013252",
+          "normalized": [
+            "VopX"
+          ],
+          "page_number": 18,
+          "box": {
+            "x": 0.0684,
+            "y": 0.089,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.2282,
+              "y": 0.089,
+              "width": 0.4162,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.1043,
+              "width": 0.3021,
+              "height": 0.0189
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "O39 serogroup, TCP/CT-negative, T3SS-positive V. cholerae strain",
+          "normalized": "Vibrio cholerae O39 serogroup strain AM-19226",
+          "page_number": 2,
+          "box": {
+            "x": 0.0684,
+            "y": 0.748,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.3114,
+              "y": 0.748,
+              "width": 0.333,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.7633,
+              "width": 0.0998,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The exchange rates of hDBS + Cdc42 and hDBS + RhoA were 60 and 88 \u00b5mol N-MAR-GTP/\u03bcmol GTPase/s, respectively",
+          "page_number": 9,
+          "box": {
+            "x": 0.0684,
+            "y": 0.7557,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.138,
+              "y": 0.7557,
+              "width": 0.5065,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.771,
+              "width": 0.2715,
+              "height": 0.0189
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RhoA is the human homolog of Rho1.",
+          "normalized": [
+            "RhoA"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.0889,
+            "y": 0.5104,
+            "width": 0.2649,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.0889,
+              "y": 0.5104,
+              "width": 0.2649,
+              "height": 0.0189
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "VopX can function as a GEF specifically for RhoA",
+          "page_number": 9,
+          "box": {
+            "x": 0.0684,
+            "y": 0.8476,
+            "width": 0.3226,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.8476,
+              "width": 0.3226,
+              "height": 0.0189
+            }
+          ]
+        }
+      }
+    }
+  }
+]

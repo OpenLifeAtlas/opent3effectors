@@ -1,0 +1,872 @@
+[
+  {
+    "paper_id": "research_square_10.21203_rs.3.rs-6692970_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-6692970_v1",
+    "claim_id": "research_square_10.21203_rs.3.rs-6692970_v1-C1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-6692970/v1",
+    "server": "research_square",
+    "v1_date": "2025-06-04",
+    "pub_date": "2025-06-04",
+    "pub_year": 2025,
+    "title": "A Bacterial Effector Acquired via Horizontal Gene Transfer Suppresses Plant Immunity by Hijacking the Rubisco Small Subunit via Condensate Formation",
+    "authors": [
+      "Zhu B",
+      "Wang P",
+      "Wang S",
+      "Liao W",
+      "Liu X",
+      "Ouyang M",
+      "Chen P",
+      "Lin R",
+      "Sarris P",
+      "Michalopoulou V",
+      "Xu Z",
+      "Chen G",
+      "Guo L"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "comparative genomics and phylogenetic analysis",
+      "XOM3 T3SS-inducing RT-qPCR and secretion immunoblot",
+      "native host Oryza sativa cv. Nipponbare leaf infiltration virulence assay"
+    ],
+    "effector_names": [
+      "CitG",
+      "XopBI",
+      "XOC_2066"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "HrpG/HrpX-regulated, HrcV-dependent type III secreted effector acquired in a genomic island from Paenibacillus sp. that is required for full virulence of Xoc BLS256 on rice",
+    "experimental_methods": [
+      "BRIG comparative genomics",
+      "IslandViewer 4 genomic island analysis",
+      "OrthoFinder/MAFFT/IQ-TREE phylogeny",
+      "T3SEpp effector prediction",
+      "RT-qPCR (XOM3 medium)",
+      "TCA-precipitated secretion immunoblotting (anti-FLAG)",
+      "double-crossover in-frame deletion and complementation",
+      "rice leaf syringe inoculation"
+    ],
+    "key_claim": "In Xanthomonas oryzae pv. oryzicola BLS256, citG (XOC_2066, tentatively named XopBI) resides in an Xoc-specific genomic island (2000-2100 kbp) phylogenetically linked to Paenibacillus sp., is significantly downregulated in a BΔhrpG mutant under XOM3-inducing conditions, is secreted extracellularly in an hrcV-dependent manner, and is required for full virulence on Oryza sativa cv. Nipponbare (BΔcitG lesion length 3.02 cm vs 6.36 cm WT BLS256 and 5.14 cm complemented CBΔcitG at 14 dpi).",
+    "quantitative_or_control_evidence": "Comparative genomics across 24 Xoc and 26 Xoo complete genomes and 2,790 Xanthomonas genomes (46,449 bacterial genomes for citG phylogeny); T3SEpp score 0.6 (>0.5 threshold); hpa1 positive control in RT-qPCR and secretion blots; rice lesion assay n = 10 biological replicates at 14 dpi (Fig. 2l: BLS256 vs BΔcitG ***, CBΔcitG vs BΔcitG *).",
+    "section_locator": "Results, Figures 1a-d, 2a-b, 2k-l, pages 5-7, 24-26",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Establishes CitG (XOC_2066/XopBI), an effector absent from the T3Epedia baseline, using comparative phylogenomics, HrpG/HrpX regulation, HrcV-dependent secretion, and native-host rice deletion/complementation virulence assays."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "research_square_10.21203_rs.3.rs-6692970_v1",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.21203/rs.3.rs-6692970/v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-6692970_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "These results indicate that CitG is secreted extracellularly in a manner dependent on hrcV, a key T3SS-related gene.",
+      "fields": {
+        "key_claim": {
+          "target_text": "BΔcitG (3.02 cm) was significantly shorter than that caused by BLS256 (6.36 cm) and CBΔcitG (5.14 cm)",
+          "page_number": 7,
+          "box": {
+            "x": 0.0421,
+            "y": 0.5923,
+            "width": 0.9158,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.5923,
+              "width": 0.9158,
+              "height": 0.0228
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "The xoc_2066 gene encodes triphosphoribosyl",
+          "page_number": 5,
+          "box": {
+            "x": 0.5032,
+            "y": 0.8831,
+            "width": 0.4112,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.5032,
+              "y": 0.8831,
+              "width": 0.4112,
+              "height": 0.0228
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "from Xoc BLS256. Firstly, the analysis of the 500 bp upstream region of the CitG operon",
+          "page_number": 6,
+          "box": {
+            "x": 0.0421,
+            "y": 0.5166,
+            "width": 0.7764,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.5166,
+              "width": 0.7764,
+              "height": 0.0228
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Error bars represent standard deviation (SD) based on 10 biological replicates per treatment.",
+          "page_number": 26,
+          "box": {
+            "x": 0.0421,
+            "y": 0.4938,
+            "width": 0.8278,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.2802,
+              "y": 0.4938,
+              "width": 0.5897,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.5166,
+              "width": 0.2199,
+              "height": 0.0228
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the expression level of citG was significantly reduced in BΔhrpG",
+          "page_number": 6,
+          "box": {
+            "x": 0.2548,
+            "y": 0.6103,
+            "width": 0.5632,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.2548,
+              "y": 0.6103,
+              "width": 0.5632,
+              "height": 0.0228
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "research_square_10.21203_rs.3.rs-6692970_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-6692970_v1",
+    "claim_id": "research_square_10.21203_rs.3.rs-6692970_v1-C2",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-6692970/v1",
+    "server": "research_square",
+    "v1_date": "2025-06-04",
+    "pub_date": "2025-06-04",
+    "pub_year": 2025,
+    "title": "A Bacterial Effector Acquired via Horizontal Gene Transfer Suppresses Plant Immunity by Hijacking the Rubisco Small Subunit via Condensate Formation",
+    "authors": [
+      "Zhu B",
+      "Wang P",
+      "Wang S",
+      "Liao W",
+      "Liu X",
+      "Ouyang M",
+      "Chen P",
+      "Lin R",
+      "Sarris P",
+      "Michalopoulou V",
+      "Xu Z",
+      "Chen G",
+      "Guo L"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana Agrobacterium transient expression assay"
+    ],
+    "effector_names": [
+      "CitG",
+      "XopBI"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Elicits hypersensitive-like cell death, H2O2 accumulation, and HR/PTI defense gene upregulation upon transient expression in Nicotiana benthamiana",
+    "experimental_methods": [
+      "Agrobacterium-mediated transient expression",
+      "macroscopic HR scoring",
+      "DAB H2O2 staining",
+      "RT-qPCR (normalized to NbEF1α)"
+    ],
+    "key_claim": "Transient Agrobacterium-mediated expression of CitG in Nicotiana benthamiana triggers hypersensitive response cell death in 12/15 infiltration sites (compared with 0/15 for empty vector pHB and 15/15 for Hpa1 positive control), DAB-detectable H2O2 accumulation at 3 dpi, and significant upregulation of NbHIN1, NbWRKY7, NbCYP71D20, NbACRE31, NbPR10, and NbPTI5 transcripts at 48 hpi.",
+    "quantitative_or_control_evidence": "15 infiltration sites per treatment (0/15 pHB, 15/15 Hpa1, 12/15 CitG); RT-qPCR at 48 hpi with Student's t-test (Fig. 2e-j: NbHIN1 and NbWRKY7 ****, NbPR10 and NbACRE31 ***, NbCYP71D20 and NbPTI5 *).",
+    "section_locator": "Results, Figure 2c-j, pages 6-7, 25-26",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "focused",
+      "novelty_vs_t3epedia": "incremental_or_confirmatory",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "taxon_specific",
+      "rationale": "Standard N. benthamiana transient HR/ROS/PTI-marker phenotyping supports immune-eliciting activity of the newly identified effector CitG alongside empty-vector and Hpa1 controls."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "research_square_10.21203_rs.3.rs-6692970_v1",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.21203/rs.3.rs-6692970/v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-6692970_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "with CitG showed a clear HR (12/15)",
+      "fields": {
+        "key_claim": {
+          "target_text": "NbCYP71D20, NbACRE31, NbPR10, and NbPTI5, also exhibited varying degrees of upregulation.",
+          "page_number": 7,
+          "box": {
+            "x": 0.0421,
+            "y": 0.3575,
+            "width": 0.8826,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.3046,
+              "y": 0.3575,
+              "width": 0.6201,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.3802,
+              "width": 0.2183,
+              "height": 0.0228
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "with CitG showed a clear HR (12/15)",
+          "page_number": 7,
+          "box": {
+            "x": 0.0421,
+            "y": 0.0677,
+            "width": 0.323,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.0677,
+              "width": 0.323,
+              "height": 0.0228
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "The CitG coding sequence was amplified and inserted into the pHB::3xflag vector",
+          "page_number": 16,
+          "box": {
+            "x": 0.0421,
+            "y": 0.5251,
+            "width": 0.7086,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.5251,
+              "width": 0.7086,
+              "height": 0.0228
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "15 infiltration sites treated with the empty vector pHB exhibited HR (0/15)",
+          "page_number": 6,
+          "box": {
+            "x": 0.0421,
+            "y": 0.9361,
+            "width": 0.6472,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.9361,
+              "width": 0.6472,
+              "height": 0.0228
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "research_square_10.21203_rs.3.rs-6692970_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-6692970_v1",
+    "claim_id": "research_square_10.21203_rs.3.rs-6692970_v1-C3",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-6692970/v1",
+    "server": "research_square",
+    "v1_date": "2025-06-04",
+    "pub_date": "2025-06-04",
+    "pub_year": 2025,
+    "title": "A Bacterial Effector Acquired via Horizontal Gene Transfer Suppresses Plant Immunity by Hijacking the Rubisco Small Subunit via Condensate Formation",
+    "authors": [
+      "Zhu B",
+      "Wang P",
+      "Wang S",
+      "Liao W",
+      "Liu X",
+      "Ouyang M",
+      "Chen P",
+      "Lin R",
+      "Sarris P",
+      "Michalopoulou V",
+      "Xu Z",
+      "Chen G",
+      "Guo L"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression with live-cell confocal microscopy and FRAP"
+    ],
+    "effector_names": [
+      "CitG",
+      "XopBI"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Forms dynamic liquid-like cytoplasmic condensates in planta via intrinsically disordered regions IDR3 (aa 122-151) and IDR4 (aa 230-263)",
+    "experimental_methods": [
+      "confocal fluorescence microscopy",
+      "time-lapse condensate fusion imaging",
+      "FRAP recovery kinetics",
+      "PONDR VL-XT disorder prediction",
+      "overlap-PCR IDR deletion mutagenesis"
+    ],
+    "key_claim": "CitG-RFP transiently expressed in Nicotiana benthamiana forms dynamic cytoplasmic condensates that undergo droplet fusion and FRAP recovery, and deleting predicted intrinsically disordered regions IDR1 (aa 1-16) or IDR2 (aa 58-95) reduces condensate density whereas deleting IDR3 (aa 122-151) or IDR4 (aa 230-263) completely abolishes condensate formation and disperses CitG into the cytoplasm.",
+    "quantitative_or_control_evidence": "FRAP recovery mean ± SE, n = 3 (recovering to ~0.85-0.9 normalized intensity by 30-50 s in Fig. 3d); RFP-only control shows diffuse localization (Fig. 3a); four individual IDR deletion constructs imaged at 48 hpi (Fig. 3f-g).",
+    "section_locator": "Results, Figure 3a-g, Supplementary Figure S2, pages 7-8, 27-28",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Extends the T3Epedia effector phase-separation theme established by Xanthomonas XopR (PMC8249405) to the unrelated HGT-acquired effector CitG, mapping essential IDR3 and IDR4 regions via fusion, FRAP, and truncation mutagenesis."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "research_square_10.21203_rs.3.rs-6692970_v1",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.21203/rs.3.rs-6692970/v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-6692970_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "fluorescence recovery after photobleaching (FRAP) experiments confirmed their dynamic fluidity (Fig.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Deletion of IDR1 or IDR2 reduced condensate density, while removal of IDR3 or IDR4 completely hindered condensate formation, causing CitG to disperse throughout the cytoplasm",
+          "page_number": 8,
+          "box": {
+            "x": 0.0421,
+            "y": 0.0677,
+            "width": 0.8763,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.228,
+              "y": 0.0677,
+              "width": 0.6858,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.0904,
+              "width": 0.8763,
+              "height": 0.0228
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "transiently expressed CitG-RFP in N. benthamiana leaves. Microscopic observation revealed that the fusion protein aggregated into dot-like condensates",
+          "page_number": 7,
+          "box": {
+            "x": 0.0421,
+            "y": 0.759,
+            "width": 0.8736,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.759,
+              "width": 0.8736,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.7817,
+              "width": 0.4545,
+              "height": 0.0228
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "All Xoc strains used in this study were derived from the wild-type Xoc strain BLS256.",
+          "page_number": 14,
+          "box": {
+            "x": 0.0421,
+            "y": 0.045,
+            "width": 0.7354,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.045,
+              "width": 0.7354,
+              "height": 0.0228
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Quantification of FRAP recovery kinetics (mean ± standard error, n = 3). Scale bar, 5",
+          "page_number": 28,
+          "box": {
+            "x": 0.0421,
+            "y": 0.0677,
+            "width": 0.7261,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.0677,
+              "width": 0.7261,
+              "height": 0.0228
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "research_square_10.21203_rs.3.rs-6692970_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-6692970_v1",
+    "claim_id": "research_square_10.21203_rs.3.rs-6692970_v1-C4",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-6692970/v1",
+    "server": "research_square",
+    "v1_date": "2025-06-04",
+    "pub_date": "2025-06-04",
+    "pub_year": 2025,
+    "title": "A Bacterial Effector Acquired via Horizontal Gene Transfer Suppresses Plant Immunity by Hijacking the Rubisco Small Subunit via Condensate Formation",
+    "authors": [
+      "Zhu B",
+      "Wang P",
+      "Wang S",
+      "Liao W",
+      "Liu X",
+      "Ouyang M",
+      "Chen P",
+      "Lin R",
+      "Sarris P",
+      "Michalopoulou V",
+      "Xu Z",
+      "Chen G",
+      "Guo L"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae Y2H cDNA library screen and validation",
+      "AlphaFold2-Multimer complex prediction",
+      "Nicotiana benthamiana split-LUC, Co-IP, BiFC, Phos-tag SDS-PAGE, and confocal co-localization"
+    ],
+    "effector_names": [
+      "CitG",
+      "XopBI"
+    ],
+    "host_targets_or_substrates": [
+      "OsRbcS2 (Os12g0274700)",
+      "OsRbcS4",
+      "OsLHCB1.1",
+      "OsLHCB2"
+    ],
+    "biochemical_activity_or_function": "Directly interacts with rice Rubisco small subunit OsRbcS2 independently of phosphorylation and relocalizes chloroplast-resident OsRbcS2 into cytoplasmic effector condensates in an IDR3/IDR4-dependent manner",
+    "experimental_methods": [
+      "Y2H library screening and pairwise validation",
+      "AlphaFold2-Multimer complex modeling",
+      "split-luciferase complementation",
+      "co-immunoprecipitation with/without phosphatase inhibitors",
+      "BiFC",
+      "Phos-tag SDS-PAGE",
+      "confocal subcellular localization with IDR3/IDR4 deletions"
+    ],
+    "key_claim": "CitG interacts directly with the rice Rubisco small subunit OsRbcS2 (Os12g0274700)—identified alongside OsLHCB1.1, OsLHCB2, and OsRbcS4 in Y2H—as supported by AlphaFold2-Multimer (ipTM+pTM = 0.81), split-LUC, Co-IP (unaffected by phosphatase inhibitors, with no detectable OsRbcS2 mobility shift on Phos-tag SDS-PAGE), and BiFC; co-expression with CitG-RFP relocalizes chloroplast-resident OsRbcS2-GFP to the cytoplasm and effector condensates, whereas CitGΔIDR3-RFP and CitGΔIDR4-RFP leave OsRbcS2-GFP predominantly in chloroplasts.",
+    "quantitative_or_control_evidence": "AlphaFold2-Multimer ipTM+pTM = 0.81 (positive threshold >= 0.75, Fig. 4a); empty-vector controls for split-LUC (nLUC/cLUC), Co-IP (1301GFP), and BiFC (YN173); Phos-tag SDS-PAGE and phosphatase inhibitor controls (Suppl. Fig. S5, Fig. 4c); CitGΔIDR3 and CitGΔIDR4 mutant controls (Fig. 5b).",
+    "section_locator": "Results, Figures 4a-d, 5a-b, Supplementary Figures S3-S5, pages 8-9, 29-32",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Five orthogonal interaction approaches (Y2H, AlphaFold2-Multimer, split-LUC, Co-IP, BiFC) plus phosphorylation controls and IDR3/IDR4 loss-of-function relocalization establish condensate-mediated hijacking of a nuclear-encoded plastid Rubisco subunit, a mechanism not represented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "research_square_10.21203_rs.3.rs-6692970_v1",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.21203/rs.3.rs-6692970/v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-6692970_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "The interaction between CitG and OsRbcS2 in planta were further confirmed through split-LUC, Co-IP and BiFC assays",
+      "fields": {
+        "key_claim": {
+          "target_text": "OsRbcS2-GFP alone localized to the chloroplasts in plant cells",
+          "page_number": 9,
+          "box": {
+            "x": 0.1582,
+            "y": 0.0677,
+            "width": 0.5447,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.1582,
+              "y": 0.0677,
+              "width": 0.5447,
+              "height": 0.0228
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "four proteins were identified as potential interactors of CitG: chlorophyll a/b-binding protein b (OsLHCB1.1)",
+          "page_number": 8,
+          "box": {
+            "x": 0.0421,
+            "y": 0.2637,
+            "width": 0.8483,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.7255,
+              "y": 0.2637,
+              "width": 0.1649,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.2865,
+              "width": 0.7712,
+              "height": 0.0228
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "All Xoc strains used in this study were derived from the wild-type Xoc strain BLS256.",
+          "page_number": 14,
+          "box": {
+            "x": 0.0421,
+            "y": 0.045,
+            "width": 0.7354,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.045,
+              "width": 0.7354,
+              "height": 0.0228
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Predictions with an ipTM",
+          "page_number": 29,
+          "box": {
+            "x": 0.5244,
+            "y": 0.9048,
+            "width": 0.2224,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.5244,
+              "y": 0.9048,
+              "width": 0.2224,
+              "height": 0.0228
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "The OsRbcS2 gene (Os12g0274700) was amplified and inserted into the pCAMBIA1300-35S::HA vector",
+          "page_number": 19,
+          "box": {
+            "x": 0.0421,
+            "y": 0.1605,
+            "width": 0.9009,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.1605,
+              "width": 0.9009,
+              "height": 0.0228
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "did not significantly alter its subcellular localization, and it remained primarily localized to the chloroplasts",
+          "page_number": 9,
+          "box": {
+            "x": 0.0421,
+            "y": 0.1836,
+            "width": 0.8533,
+            "height": 0.0452
+          },
+          "rects": [
+            {
+              "x": 0.3876,
+              "y": 0.1836,
+              "width": 0.5077,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.206,
+              "width": 0.4185,
+              "height": 0.0228
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "research_square_10.21203_rs.3.rs-6692970_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-6692970_v1",
+    "claim_id": "research_square_10.21203_rs.3.rs-6692970_v1-C5",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-6692970/v1",
+    "server": "research_square",
+    "v1_date": "2025-06-04",
+    "pub_date": "2025-06-04",
+    "pub_year": 2025,
+    "title": "A Bacterial Effector Acquired via Horizontal Gene Transfer Suppresses Plant Immunity by Hijacking the Rubisco Small Subunit via Condensate Formation",
+    "authors": [
+      "Zhu B",
+      "Wang P",
+      "Wang S",
+      "Liao W",
+      "Liu X",
+      "Ouyang M",
+      "Chen P",
+      "Lin R",
+      "Sarris P",
+      "Michalopoulou V",
+      "Xu Z",
+      "Chen G",
+      "Guo L"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "transgenic Oryza sativa cv. Nipponbare OsRBCS2-OE and citG-OE lines",
+      "CRISPR-Cas9 Oryza sativa cv. ZH11 OsRBCS2-KO lines"
+    ],
+    "effector_names": [
+      "CitG",
+      "XopBI"
+    ],
+    "host_targets_or_substrates": [
+      "OsRbcS2 (Os12g0274700)",
+      "Rubisco"
+    ],
+    "biochemical_activity_or_function": "Modulates rice basal immunity and Rubisco activity inversely with OsRBCS2 expression; OsRBCS2 positively regulates Xoc resistance, PR gene induction, and flg22-triggered ROS bursts",
+    "experimental_methods": [
+      "Agrobacterium-mediated stable rice transformation",
+      "CRISPR-Cas9 gene editing",
+      "Xoc BLS256 lesion-length and CFU assays",
+      "RT-qPCR (OsPR1, OsPBZ1)",
+      "L-012 luminol flg22 ROS assay",
+      "plant Rubisco ELISA kit measurement"
+    ],
+    "key_claim": "In rice, three independent OsRBCS2 overexpression lines (SOE#6, SOE#7, SOE#10 in Nipponbare) reduce Xoc BLS256 lesion lengths (1.20, 1.08, 0.90 cm vs 3.08 cm WT) and 7 dpi bacterial loads, elevate OsPR1 and OsPBZ1 transcripts, enhance flg22-triggered ROS production, and display reduced Rubisco measurements, whereas two independent CRISPR-Cas9 OsRBCS2 knockout lines (SKO#1, SKO#2 in ZH11) develop longer lesions (4.08, 4.35 cm vs 3.33 cm WT) and higher 7 dpi bacterial loads (with elevated Rubisco measurement significant in SKO#2 and in citG-OE lines).",
+    "quantitative_or_control_evidence": "Lesion length n = 12 or 4 (OE vs NPB p <= 0.0001; KO vs ZH11 Fig. 6e SKO#1 *, SKO#2 **); bacterial load at 7 dpi (one-way ANOVA, p <= 0.05); RT-qPCR n = 3 normalized to OsActin; flg22 (100 nM) ROS burst n = 8 technical replicates (Fig. 6k total 60-min RLU p = 0.0468, 0.0144, 0.0039); Rubisco ELISA kit n = 3 biological replicates (Fig. 7a-c; SKO#1 ns, SKO#2 **, OE ***, citG-OE ****).",
+    "section_locator": "Results, Figures 6a-k, 7a-c, Supplementary Figure S6, pages 9-10, 32-34",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Complementary stable overexpression (three lines) and CRISPR-Cas9 knockout (two lines) in the native rice host connect bacterial virulence, CFU counts, PR gene expression, flg22 ROS bursts, and Rubisco measurements to the CitG-OsRbcS2 axis."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "research_square_10.21203_rs.3.rs-6692970_v1",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.21203/rs.3.rs-6692970/v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-6692970_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "SOE#6, SOE#7, and SOE#10 exhibited significantly reduced lesion lengths of 1.20 cm, 1.08 cm, and 0.90 cm, respectively",
+      "fields": {
+        "key_claim": {
+          "target_text": "both SKO#1 and SKO#2 developed significantly longer lesions (4.08 cm and 4.35 cm, respectively) than WT ZH11 (3.33 cm)",
+          "page_number": 9,
+          "box": {
+            "x": 0.0421,
+            "y": 0.6378,
+            "width": 0.8999,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.3978,
+              "y": 0.6378,
+              "width": 0.5441,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.6605,
+              "width": 0.5346,
+              "height": 0.0228
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "analyses in citG-OE rice lines, in which total Rubisco activity was significantly elevated relative to controls",
+          "page_number": 10,
+          "box": {
+            "x": 0.0421,
+            "y": 0.437,
+            "width": 0.8724,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.5778,
+              "y": 0.437,
+              "width": 0.3366,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.4598,
+              "width": 0.5823,
+              "height": 0.0228
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "indicating that OsRBCS2 overexpression enhances rice resistance to Xoc BLS256.",
+          "page_number": 9,
+          "box": {
+            "x": 0.1782,
+            "y": 0.5317,
+            "width": 0.716,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.1782,
+              "y": 0.5317,
+              "width": 0.716,
+              "height": 0.0228
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "data are presented as mean ± SD from eight technical replicates.",
+          "page_number": 33,
+          "box": {
+            "x": 0.0421,
+            "y": 0.5298,
+            "width": 0.568,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.0421,
+              "y": 0.5298,
+              "width": 0.568,
+              "height": 0.0228
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OsRBCS2-OE plants displayed significantly reduced Rubisco activity compared to wild-type Nipponbare",
+          "page_number": 10,
+          "box": {
+            "x": 0.0421,
+            "y": 0.3461,
+            "width": 0.9077,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.5729,
+              "y": 0.3461,
+              "width": 0.3769,
+              "height": 0.0228
+            },
+            {
+              "x": 0.0421,
+              "y": 0.3688,
+              "width": 0.5233,
+              "height": 0.0228
+            }
+          ]
+        }
+      }
+    }
+  }
+]

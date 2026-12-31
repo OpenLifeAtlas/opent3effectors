@@ -1,0 +1,439 @@
+[
+  {
+    "paper_id": "PMC6081438",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-018-05663-x",
+    "pmid": "30087346",
+    "pmcid": "PMC6081438",
+    "title": "Variation in bradyrhizobial NopP effector determines symbiotic incompatibility with Rj2-soybeans via effector-triggered immunity",
+    "authors": [
+      "Sugawara M",
+      "Takahashi S",
+      "Umehara Y",
+      "Iwano H",
+      "Tsurumaru H",
+      "Odake H",
+      "Suzuki Y",
+      "Kondo H",
+      "Konno Y",
+      "Yamakawa T",
+      "Sato S",
+      "Mitsui H",
+      "Minamisawa K"
+    ],
+    "journal": "Nature communications",
+    "pub_date": "2018-08-07",
+    "pub_year": 2018,
+    "interaction_mode": "symbiont_mutualist",
+    "claim_id": "PMC6081438-C1",
+    "effector_names": [
+      "NopP"
+    ],
+    "bacterial_species": "Bradyrhizobium diazoefficiens strain USDA 122",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "native host nodulation assay (Glycine max cv. Hardee, CNS, IAC-2, and Lee)",
+      "in vitro culture supernatant secretion assay (10 µM genistein)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Genistein-inducible, T3SS-dependent secreted effector necessary to trigger symbiotic incompatibility with Rj2-soybeans",
+    "experimental_methods": [
+      "spontaneous mutant isolation",
+      "MiSeq whole-genome resequencing",
+      "in-frame deletion mutagenesis",
+      "Western blotting",
+      "nodulation and acetylene reduction assays"
+    ],
+    "key_claim": "NopP is secreted from B. diazoefficiens USDA 122 in a genistein-inducible, rhcJ-dependent manner, and both spontaneous IS-insertion mutants (W3-1a, W9-1a) and an in-frame nopP deletion (122ΔnopP) restore normal nitrogen-fixing nodulation on Rj2-soybean cultivars Hardee, CNS, and IAC-2 without altering nodulation on rj2 cv. Lee.",
+    "quantitative_or_control_evidence": "8 spontaneous Nod+ mutants recovered from 26 Hardee plants (W3-1a and W9-1a had IS insertions in nopP, Nod+/Fix+); 122ΔnopP formed significantly more nodules than USDA 122 on Hardee (n = 4, P < 0.01, Dunnett's test), matching 122ΩrhcJ; NopP undetectable in 122ΩrhcJ supernatant.",
+    "section_locator": "Results, Figures 2a-c and 3a-f, pages 2-5",
+    "data_accessions_or_code": [
+      "DRA:DRA005835",
+      "DRA:DRA005773"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6081438",
+      "file_path": "t3epedia/downloads/PMC6081438/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Plants inoculated with 122ΔnopP formed significantly more nodules than plants inoculated with wild-type USDA 122 (Fig. 3d, e).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Plants inoculated with 122ΔnopP formed significantly more nodules than plants inoculated with wild-type USDA 122 (Fig. 3d, e).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "NopP",
+          "normalized": [
+            "NopP"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "B. diazoefficiens USDA 122",
+          "normalized": "Bradyrhizobium diazoefficiens strain USDA 122",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "We inoculated 26 Hardee plants with wild-type USDA 122, purified eight isolates",
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Genistein, a flavonoid inducer of T3SS genes in bradyrhizobia, greatly increased NopP protein secretion via T3SS",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC6081438",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-018-05663-x",
+    "pmid": "30087346",
+    "pmcid": "PMC6081438",
+    "title": "Variation in bradyrhizobial NopP effector determines symbiotic incompatibility with Rj2-soybeans via effector-triggered immunity",
+    "authors": [
+      "Sugawara M",
+      "Takahashi S",
+      "Umehara Y",
+      "Iwano H",
+      "Tsurumaru H",
+      "Odake H",
+      "Suzuki Y",
+      "Kondo H",
+      "Konno Y",
+      "Yamakawa T",
+      "Sato S",
+      "Mitsui H",
+      "Minamisawa K"
+    ],
+    "journal": "Nature communications",
+    "pub_date": "2018-08-07",
+    "pub_year": 2018,
+    "interaction_mode": "symbiont_mutualist",
+    "claim_id": "PMC6081438-C2",
+    "effector_names": [
+      "NopP"
+    ],
+    "bacterial_species": "Bradyrhizobium diazoefficiens strains USDA 122 and USDA 110T",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "native host nodulation and infection thread assay (Glycine max cv. Hardee)",
+      "in vitro culture supernatant secretion assay (10 µM genistein)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Allelic sequence of NopP (not secretion) controls Rj2 symbiotic compatibility and early infection thread formation at 2 DAI",
+    "experimental_methods": [
+      "reciprocal allelic swap",
+      "Western blotting",
+      "GUS infection thread microscopy",
+      "nodulation assay"
+    ],
+    "key_claim": "Swapping nopP between USDA 122 and compatible USDA 110T reverses Rj2-soybean compatibility without disrupting NopP secretion: 122nopP110 gains nitrogen-fixing nodulation on Hardee, whereas 110nopP122 becomes nodulation-deficient and significantly reduces infection thread numbers at 2 DAI.",
+    "quantitative_or_control_evidence": "Nodule number at 28 DAI (n = 4, two-tailed Student's t-test, P < 0.01); infection threads on whole main roots at 2 DAI (n = 3, *P < 0.05, **P < 0.01); 110nopP122 secreted NopP comparable to WT USDA 110T in 10 µM genistein.",
+    "section_locator": "Results, Figure 4a-e, pages 3 and 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6081438",
+      "file_path": "t3epedia/downloads/PMC6081438/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "A USDA 110T derivative carrying USDA 122-type nopP (110nopP122) showed a nodulation-deficient phenotype similar to that of wild-type USDA 122 (Fig. 4c, d).",
+      "fields": {
+        "key_claim": {
+          "target_text": "A USDA 110T derivative carrying USDA 122-type nopP (110nopP122) showed a nodulation-deficient phenotype similar to that of wild-type USDA 122 (Fig. 4c, d).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "nopP",
+          "normalized": [
+            "NopP"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "USDA 122 and USDA 110T",
+          "normalized": "Bradyrhizobium diazoefficiens strains USDA 122 and USDA 110T",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "ITs were counted on whole region of main roots at 2 days after inoculation. Error bars show SEM (n = 3).",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "110nopP122 secreted the NopP protein as well as the wild-type USDA 110T (Fig. 4a)",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC6081438",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-018-05663-x",
+    "pmid": "30087346",
+    "pmcid": "PMC6081438",
+    "title": "Variation in bradyrhizobial NopP effector determines symbiotic incompatibility with Rj2-soybeans via effector-triggered immunity",
+    "authors": [
+      "Sugawara M",
+      "Takahashi S",
+      "Umehara Y",
+      "Iwano H",
+      "Tsurumaru H",
+      "Odake H",
+      "Suzuki Y",
+      "Kondo H",
+      "Konno Y",
+      "Yamakawa T",
+      "Sato S",
+      "Mitsui H",
+      "Minamisawa K"
+    ],
+    "journal": "Nature communications",
+    "pub_date": "2018-08-07",
+    "pub_year": 2018,
+    "interaction_mode": "symbiont_mutualist",
+    "claim_id": "PMC6081438-C3",
+    "effector_names": [
+      "NopP"
+    ],
+    "bacterial_species": "Bradyrhizobium diazoefficiens strain USDA 122",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "Agrobacterium rhizogenes hairy root complementation (Glycine max cv. Lee rj2)",
+      "native host root qRT-PCR (Glycine max cv. Hardee Rj2)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Triggers Rj2-dependent symbiotic incompatibility (requiring host Rj2 residues E452/I490) and transient early PR-2 defense gene induction while ENOD40 induction proceeds",
+    "experimental_methods": [
+      "Agrobacterium rhizogenes hairy root transformation",
+      "GFP fluorescence selection",
+      "quantitative RT-PCR",
+      "Steel-Dwass multiple comparison test"
+    ],
+    "key_claim": "Complementing rj2-soybean cv. Lee hairy roots with Rj2 (E452/I490), but not rj2 (E452K/I490R) or empty vector, restores incompatibility specifically against USDA 122 relative to 122nopP110; in Hardee (Rj2) roots, USDA 122 transiently induces PR-2 at 2 DAI (decreasing by 4 DAI) without changing PR-1, PR-5, or Rj2 expression, while both strains induce ENOD40 at 4 DAI.",
+    "quantitative_or_control_evidence": "Hairy root complementation at 4 weeks (n = 14 Rj2, n = 12 rj2, n = 13 vector control; P < 0.01 Steel-Dwass test); root qRT-PCR normalized to SUBI2 (n = 3 independent experiments, 2 plants each; PR-2 *P < 0.05 by two-tailed Student's t-test at 2 DAI).",
+    "section_locator": "Results, Figures 5a-m and 6, pages 3-4 and 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6081438",
+      "file_path": "t3epedia/downloads/PMC6081438/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "The average number of nodules was significantly lower on Rj2 transgenic roots inoculated with USDA 122 than on those inoculated with 122nopP110",
+      "fields": {
+        "key_claim": {
+          "target_text": "The average number of nodules was significantly lower on Rj2 transgenic roots inoculated with USDA 122 than on those inoculated with 122nopP110",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "NopP",
+          "normalized": [
+            "NopP"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "B. diazoefficiens strains having 122-type NopP",
+          "normalized": "Bradyrhizobium diazoefficiens strain USDA 122",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "n = 14 for Rj2, n = 12 for rj2, and n = 13 for vector control.",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The expression of PR-2 was significantly increased at 2 DAI with USDA 122 as compared with 122nopP110 inoculation",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC6081438",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-018-05663-x",
+    "pmid": "30087346",
+    "pmcid": "PMC6081438",
+    "title": "Variation in bradyrhizobial NopP effector determines symbiotic incompatibility with Rj2-soybeans via effector-triggered immunity",
+    "authors": [
+      "Sugawara M",
+      "Takahashi S",
+      "Umehara Y",
+      "Iwano H",
+      "Tsurumaru H",
+      "Odake H",
+      "Suzuki Y",
+      "Kondo H",
+      "Konno Y",
+      "Yamakawa T",
+      "Sato S",
+      "Mitsui H",
+      "Minamisawa K"
+    ],
+    "journal": "Nature communications",
+    "pub_date": "2018-08-07",
+    "pub_year": 2018,
+    "interaction_mode": "symbiont_mutualist",
+    "claim_id": "PMC6081438-C4",
+    "effector_names": [
+      "NopP"
+    ],
+    "bacterial_species": "Bradyrhizobium diazoefficiens strain USDA 110T and 55 Bradyrhizobium strains",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "native host nodulation assay (Glycine max cv. Hardee)",
+      "Sanger sequencing and ITS phylogenetic analysis",
+      "Phos-tag SDS-PAGE with alkaline phosphatase"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Residues R60, R67, and H173 (not F/L271) determine Rj2-mediated incompatibility; extracellular USDA 122 NopP is unphosphorylated",
+    "experimental_methods": [
+      "combinatorial site-directed mutagenesis (16 variants)",
+      "nodulation assay",
+      "Sanger sequencing",
+      "Phos-tag SDS-PAGE",
+      "neighbor-joining phylogenetics"
+    ],
+    "key_claim": "Across all 16 combinatorial NopP variants at positions 60, 67, 173, and 271 expressed in 110ΔnopP, residues R60, R67, and H173 are required for maximal suppression of nodulation on Hardee (Rj2), matching natural B. japonicum isolates (HK7-6, TS4-11, J5, KW1-63) among 55 sequenced strains; Phos-tag analysis shows secreted USDA 122 NopP is not phosphorylated.",
+    "quantitative_or_control_evidence": "16 variants tested on Hardee (28 DAI, n = 4, ANOVA/Tukey P < 0.05; second assay n = 10 showed v2 [R67] formed significantly fewer nodules than v4 [Q67], P = 0.022 by two-tailed Student's t-test); 55 Bradyrhizobium strains fell into 9 NopP types.",
+    "section_locator": "Results, Figures 7 and 8a-b, pages 4-7",
+    "data_accessions_or_code": [
+      "GenBank:LC331619-LC331646",
+      "GenBank:LC331679-LC331683"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6081438",
+      "file_path": "t3epedia/downloads/PMC6081438/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Taken together, these results indicate that having R60, R67, and H173 in NopP are required for the suppression of root nodule formation on Rj2- soybeans.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Taken together, these results indicate that having R60, R67, and H173 in NopP are required for the suppression of root nodule formation on Rj2- soybeans.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "NopP",
+          "normalized": [
+            "NopP"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "B. diazoefficiens and B. japonicum strains",
+          "normalized": "Bradyrhizobium diazoefficiens strain USDA 110T and 55 Bradyrhizobium strains",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Hardee inoculated with 110nopP_v2 formed significantly fewer nodules than those inoculated with 110nopP_v4 (P = 0.022 by two-tailed Student’s t-test)",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The results showed that the alkaline phosphatase had no effect on the mobility of NopP, indicating that it was not phosphorylated",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC6081438",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-018-05663-x",
+    "pmid": "30087346",
+    "pmcid": "PMC6081438",
+    "title": "Variation in bradyrhizobial NopP effector determines symbiotic incompatibility with Rj2-soybeans via effector-triggered immunity",
+    "authors": [
+      "Sugawara M",
+      "Takahashi S",
+      "Umehara Y",
+      "Iwano H",
+      "Tsurumaru H",
+      "Odake H",
+      "Suzuki Y",
+      "Kondo H",
+      "Konno Y",
+      "Yamakawa T",
+      "Sato S",
+      "Mitsui H",
+      "Minamisawa K"
+    ],
+    "journal": "Nature communications",
+    "pub_date": "2018-08-07",
+    "pub_year": 2018,
+    "interaction_mode": "symbiont_mutualist",
+    "claim_id": "PMC6081438-C5",
+    "effector_names": [
+      "NopP"
+    ],
+    "bacterial_species": "Bradyrhizobium diazoefficiens strains USDA 110T and USDA 122",
+    "native_hosts": [
+      "Vigna radiata"
+    ],
+    "assay_systems": [
+      "native host nodulation assay (Vigna radiata cv. KPS1)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Opposing allele-specific roles on mung bean nodulation: 122-type NopP inhibits nodulation and biomass, whereas 110-type NopP promotes nodulation",
+    "experimental_methods": [
+      "nodulation assay",
+      "dry biomass measurement",
+      "Dunnett's multiple comparison test"
+    ],
+    "key_claim": "On Vigna radiata (mung bean) cv. KPS1, strains carrying 122-type NopP (USDA 122, 110nopP122) form significantly fewer nodules and lower plant dry mass than strains carrying 110-type NopP (USDA 110T, 122nopP110); moreover, 110ΔnopP forms fewer nodules than WT USDA 110T, demonstrating a positive nodulation role for 110-type NopP.",
+    "quantitative_or_control_evidence": "Table 1 (28 DAI, 2 experiments; n = 11 USDA 110T, n = 18 USDA 122, n = 12 others; Dunnett's test): USDA 110T 79.7 ± 4.3 nodules / 600 ± 26 mg vs 110nopP122 13.8 ± 2.4** / 367 ± 18* mg and 110ΔnopP 61.3 ± 4.5** / 481 ± 36 mg; USDA 122 2.4 ± 0.6 / 292 ± 9 mg vs 122nopP110 27.0 ± 2.6** / 359 ± 25** mg and 122ΔnopP 21.7 ± 1.5** / 348 ± 26* mg.",
+    "section_locator": "Results, Table 1, page 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC6081438",
+      "file_path": "t3epedia/downloads/PMC6081438/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "In contrast, the plant inoculated with 110ΔnopP formed significantly fewer nodules and had a lower biomass than plants inoculated with wild-type USDA 110T (Table 1)",
+      "fields": {
+        "key_claim": {
+          "target_text": "In contrast, the plant inoculated with 110ΔnopP formed significantly fewer nodules and had a lower biomass than plants inoculated with wild-type USDA 110T (Table 1)",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "NopP",
+          "normalized": [
+            "NopP"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "wild-type B. diazoefficiens strains and their nopP mutants",
+          "normalized": "Bradyrhizobium diazoefficiens strains USDA 110T and USDA 122",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "110nopP122 122 13.8 ± 2.4** 35.9 ± 3.4** 367 ± 18*",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Inoculation with the strains having the gene encoding 122-type NopP resulted in significantly fewer nodules and lower plant biomass",
+          "page_number": 8
+        }
+      }
+    }
+  }
+]

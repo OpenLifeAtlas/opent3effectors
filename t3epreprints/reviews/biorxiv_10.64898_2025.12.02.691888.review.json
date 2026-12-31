@@ -1,0 +1,44 @@
+{
+  "preprint_id": "biorxiv_10.64898_2025.12.02.691888",
+  "doi": "10.64898/2025.12.02.691888",
+  "title": "Ubiquitylome Rewiring by Bacterial E3 Ligases Reveals Multifaceted Host Subversion",
+  "server": "biorxiv",
+  "v1_date": "2025-12-02",
+  "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens"
+  ],
+  "assay_systems": [
+    "HEK293T transient co-transfection with UBIQAPTURE-Q ubiquitin enrichment and LC-MS/MS",
+    "purified in vitro ubiquitylation assay (human E1, UbcH5b E2, HA-ubiquitin, GST-tagged substrates)",
+    "Saccharomyces cerevisiae galactose-inducible expression growth spot assay",
+    "Saccharomyces cerevisiae 10-50% sucrose gradient polysome profiling"
+  ],
+  "effector_names": [
+    "SlrP",
+    "SspH1",
+    "SspH2"
+  ],
+  "experimental_outputs_summary": "This preprint profiles host ubiquitylome changes triggered by co-expression of the three Salmonella enterica serovar Typhimurium ATCC 14028 NEL-family E3 ubiquitin ligases (SlrP, SspH1, and SspH2) in HEK293T cells with and without MG132 proteasome inhibition, identifying 214 putative substrates (110 without MG132 and 104 with MG132) enriched in RNA processing, ribosome biogenesis, translation, cytoskeleton organization, and post-translational modification pathways. Purified in vitro ubiquitylation assays confirm direct modification of five human targets (AURKAIP1, DCD, NCLN, PRC1, and SKP1) and distinguish paralog specificity and mono- versus polyubiquitylation signatures across SlrP, SspH1, and SspH2. In Saccharomyces cerevisiae, galactose-induced SspH1—unlike SlrP, SspH2, or catalytically inactive SspH1C492A—inhibits growth and collapses polysome profiles in a pattern characteristic of translation initiation impairment. Genetic analysis across gcn2Δ, caf20Δ, eap1Δ, and caf20Δ eap1Δ strains demonstrates that the eIF4E-binding protein Eap1 mediates SspH1-driven translation inhibition and polysome/80S ratio reduction.",
+  "strengths": [
+    "Deposits the full Orbitrap Q-Exactive Plus LC-MS/MS ubiquitylome dataset to PRIDE (PXD060966; 10.6019/PXD060966) with replicate Pearson correlation diagnostics (up to r = 0.96; Fig. 1B, 1E, Fig. S2) under both active and MG132-inhibited proteasome conditions.",
+    "Reconstitutes direct in vitro ubiquitylation across all three NEL paralogs against five purified GST-tagged human substrates alongside GST negative controls in three independent experiments (Fig. 3A-C), separating SlrP monoubiquitylation from SspH1 (NCLN-specific) and SspH2 (AURKAIP1-specific) polyubiquitylation.",
+    "Pairs catalytic-dead SspH1C492A, anti-HA/anti-PGK expression immunoblots, and a four-strain yeast mutant panel (gcn2Δ, caf20Δ, eap1Δ, caf20Δ eap1Δ) with quantitative sucrose-gradient polysome/80S AUC measurements (n = 3, Welch's t-test p < 0.05; Fig. 4-5)."
+  ],
+  "scope_and_context": "Relative to the T3Epedia baseline, none of the three Salmonella enterica serovar Typhimurium NEL-family E3 ubiquitin ligases (SlrP, SspH1, SspH2) are currently represented among the 109 curated effectors, nor is effector-mediated perturbation of cap-dependent translation initiation via a 4E-BP homolog (Eap1). This preprint adds an open ubiquitylome dataset, direct purified substrate assignments, and a yeast translational mechanism obtained using heterologous HEK293T transfection, reconstituted in vitro reactions, and S. cerevisiae assays.",
+  "quality_tier": "Strong Experimental",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": false,
+    "open_data_or_code": true,
+    "data_and_resources_note": "Mass spectrometry proteomics data are deposited in ProteomeXchange via PRIDE under accession PXD060966 (DOI: 10.6019/PXD060966)."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "broad_cross_system",
+    "rationale": "Combines open PRIDE-deposited ubiquitin-enrichment proteomics of pooled NEL ligases in HEK293T cells, triplicate purified in vitro ubiquitylation assays resolving paralog specificity across five substrates, and yeast genetic epistasis with catalytic-dead SspH1C492A and polysome profiling, introducing three Salmonella E3 ligases and a 4E-BP-dependent translation initiation phenotype absent from T3Epedia."
+  }
+}

@@ -1,0 +1,511 @@
+[
+  {
+    "claim_id": "biorxiv_10.1101_2024.04.11.589074-C1",
+    "paper_id": "biorxiv_10.1101_2024.04.11.589074",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2024.04.11.589074",
+    "server": "biorxiv",
+    "v1_date": "2024-04-14",
+    "pub_date": "2024-04-14",
+    "pub_year": 2024,
+    "title": "An effector XopL enhances ethylene biosynthesis to promote Xanthomonas fragariae infection in strawberry",
+    "authors": [
+      "Cai X",
+      "Zhang W",
+      "Luo J",
+      "Li W",
+      "Chen R",
+      "Xu X",
+      "Wen Y",
+      "Feng J"
+    ],
+    "effector_names": [
+      "XopL",
+      "XopH",
+      "XopC1",
+      "XopE5",
+      "AvrBs1",
+      "XopX1",
+      "XopR"
+    ],
+    "bacterial_species": "Xanthomonas fragariae strain YL19",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Fragaria vesca"
+    ],
+    "assay_systems": [
+      "split-ubiquitin membrane yeast two-hybrid (MYTH-Seq)",
+      "nuclear yeast two-hybrid (nY2H-Seq)",
+      "targeted yeast two-hybrid assay"
+    ],
+    "host_targets_or_substrates": [
+      "FveACO9",
+      "FveACO14",
+      "FveACO16",
+      "FveACO18",
+      "FveACO21"
+    ],
+    "biochemical_activity_or_function": "Convergent protein-protein interaction hub targeting strawberry 1-aminocyclopropane-1-carboxylic acid oxidases (FveACOs), including XopL association with five of 31 cloned FveACO members in yeast",
+    "experimental_methods": [
+      "Y2H-Seq (Illumina Hi-Seq 2000)",
+      "split-ubiquitin MYTH",
+      "targeted Y2H on DDO/QDO plates"
+    ],
+    "key_claim": "Y2H-Seq screening of 20 putative Xanthomonas fragariae YL19 T3Es against a Xaf-challenged Fragaria vesca cv. 'Hawaii 4' cDNA library identified 1,089 interactions between 20 baits and 741 preys, with seven T3Es (XopL, XopH, XopC1, XopE5, AvrBs1, XopX1, XopR) converging on FveACO9; targeted Y2H confirmed XopL interaction with five of 31 cloned FveACOs (FveACO9, FveACO14, FveACO16, FveACO18, FveACO21).",
+    "quantitative_or_control_evidence": "22 putative T3Es tested for localization/autoactivation (XopAE and XopB discarded); 20 baits produced 1,089 interactions with 741 strawberry preys (42% associated with >1 T3E; 2 to 204 interactors per effector, average 55); BD-XopL + AD-EV served as negative control on DDO and QDO plates.",
+    "section_locator": "Results 2.1, Figure 1a-b, Supplementary Figures S1-S4, pages 5-6 and 29",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Builds a pathogen-host Y2H-Seq interactome for the understudied strawberry pathogen X. fragariae and identifies host ACC oxidases as a convergent T3E target hub; neither X. fragariae, XopL, nor ACO proteins are present in the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.1101_2024.04.11.589074",
+      "file_path": "t3epreprints/downloads/10.1101_2024.04.11.589074/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "The final data consisted of 1089 interactions between 20 T3E baits and 741 strawberry preys (Table S2; Fig. S3a).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The final data consisted of 1089 interactions between 20 T3E baits and 741 strawberry preys (Table S2; Fig. S3a).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "XopL",
+          "normalized": [
+            "XopL",
+            "XopH",
+            "XopC1",
+            "XopE5",
+            "AvrBs1",
+            "XopX1",
+            "XopR"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Xaf YL19",
+          "normalized": "Xanthomonas fragariae strain YL19",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "XopL interacts with FveACO9, FveACO14, FveACO16, FveACO18, and FveACO21 in yeast",
+          "normalized": [
+            "FveACO9",
+            "FveACO14",
+            "FveACO16",
+            "FveACO18",
+            "FveACO21"
+          ],
+          "page_number": 29
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "42% of the identified proteins were associated with more than one of the tested candidate effectors (Fig. S3b), on average, a candidate effector associated with 55 host proteins, ranging from 2 for XopX2 to 204 for XopL",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "strawberry ACOs are possibly the target hub of multiple Xaf T3Es",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.1101_2024.04.11.589074-C2",
+    "paper_id": "biorxiv_10.1101_2024.04.11.589074",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2024.04.11.589074",
+    "server": "biorxiv",
+    "v1_date": "2024-04-14",
+    "pub_date": "2024-04-14",
+    "pub_year": 2024,
+    "title": "An effector XopL enhances ethylene biosynthesis to promote Xanthomonas fragariae infection in strawberry",
+    "authors": [
+      "Cai X",
+      "Zhang W",
+      "Luo J",
+      "Li W",
+      "Chen R",
+      "Xu X",
+      "Wen Y",
+      "Feng J"
+    ],
+    "effector_names": [
+      "XopL"
+    ],
+    "bacterial_species": "Xanthomonas fragariae strain YL19",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Fragaria vesca"
+    ],
+    "assay_systems": [
+      "split-GFP translocation assay in Fragaria vesca leaves",
+      "Nicotiana benthamiana BiFC assay",
+      "Nicotiana benthamiana GFP-Trap co-immunoprecipitation"
+    ],
+    "host_targets_or_substrates": [
+      "FveACO9"
+    ],
+    "biochemical_activity_or_function": "Translocates into strawberry host cells during infection and physically associates with FveACO9 in planta",
+    "experimental_methods": [
+      "split-GFP confocal microscopy",
+      "bimolecular fluorescence complementation (BiFC)",
+      "co-immunoprecipitation (Co-IP) and immunoblotting"
+    ],
+    "key_claim": "Split-GFP delivery assays in strawberry leaves detected nuclear GFP fluorescence upon inoculation with X. fragariae YL19 expressing XopL-GFP11 (sfGFP11-HA) on NLS-GFP1-10-expressing leaves, and XopL physically interacted with strawberry FveACO9 in N. benthamiana by both BiFC and GFP-Trap co-immunoprecipitation.",
+    "quantitative_or_control_evidence": "Negative controls (wild-type leaves inoculated with Xaf YL19(XopL-GFP11) and NLS-GFP1-10 leaves alone) showed no GFP signal; YN-EV + YC-XopL BiFC control showed no YFP signal; FveACO9-Myc (41 kDa) copurified with XopL-GFP (81 kDa) but not free GFP (26.8 kDa).",
+    "section_locator": "Results 2.2, Figure 2a-c, pages 6-7 and 30",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "taxon_specific",
+      "rationale": "Combines native-host split-GFP effector translocation in strawberry with orthogonal BiFC and Co-IP controls in N. benthamiana to verify XopL delivery and FveACO9 association in planta."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.1101_2024.04.11.589074",
+      "file_path": "t3epreprints/downloads/10.1101_2024.04.11.589074/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "green fluorescence was seen in the nucleus when Xaf YL19(XopL-GFP11) infected NLS-GFP1-10 transiently expressed strawberry leaves.",
+      "fields": {
+        "key_claim": {
+          "target_text": "green fluorescence was seen in the nucleus when Xaf YL19(XopL-GFP11) infected NLS-GFP1-10 transiently expressed strawberry leaves.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "XopL",
+          "normalized": [
+            "XopL"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Xaf YL19",
+          "normalized": "Xanthomonas fragariae strain YL19",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "FveACO9",
+          "normalized": [
+            "FveACO9"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "FveACO9-Myc copurified with XopL-GFP but not GFP.",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "XopL physically associates with FveACO9 in plant extracts.",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.1101_2024.04.11.589074-C3",
+    "paper_id": "biorxiv_10.1101_2024.04.11.589074",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2024.04.11.589074",
+    "server": "biorxiv",
+    "v1_date": "2024-04-14",
+    "pub_date": "2024-04-14",
+    "pub_year": 2024,
+    "title": "An effector XopL enhances ethylene biosynthesis to promote Xanthomonas fragariae infection in strawberry",
+    "authors": [
+      "Cai X",
+      "Zhang W",
+      "Luo J",
+      "Li W",
+      "Chen R",
+      "Xu X",
+      "Wen Y",
+      "Feng J"
+    ],
+    "effector_names": [
+      "XopL"
+    ],
+    "bacterial_species": "Xanthomonas fragariae strain YL19",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Fragaria vesca"
+    ],
+    "assay_systems": [
+      "stable transgenic XopL-OX Fragaria vesca plants",
+      "X. fragariae YL19-GFP whole-plant spray inoculation assay",
+      "gas chromatography ethylene measurement",
+      "total ACO enzymatic activity assay",
+      "qRT-PCR gene expression and bacterial load quantification"
+    ],
+    "host_targets_or_substrates": [
+      "FveACO9"
+    ],
+    "biochemical_activity_or_function": "Elevates endogenous ethylene accumulation, total ACO enzymatic activity, ethylene signaling gene transcripts, and susceptibility to X. fragariae YL19 in transgenic strawberry",
+    "experimental_methods": [
+      "Agrobacterium-mediated stable strawberry transformation",
+      "gas chromatography",
+      "in vitro leaf-extract ACO enzyme activity assay",
+      "spray inoculation pathology assay",
+      "qRT-PCR"
+    ],
+    "key_claim": "Three independent stable transgenic XopL-OX strawberry lines accumulated significantly higher ethylene levels and total ACO enzyme activity than wild type, upregulated ethylene signaling genes (FveEIN3, FveERF2, FveERF4, FveERF061, FveRAP2.4) without significant changes in tested ET biosynthesis gene mRNAs, and displayed increased angular leaf spot disease index (7 dpi), crown dry cavity rot incidence (45 dpi), and X. fragariae YL19 bacterial loads.",
+    "quantitative_or_control_evidence": "Three independent transgenic lines confirmed by confocal microscopy and Western blot; ethylene n = 4 (* P < 0.05); ACO enzymatic activity n = 5 (* P < 0.05, *** P < 0.001); disease index, crown rot incidence, and bacterial population n = 3 (* P < 0.05, ** P < 0.01, *** P < 0.001 by two-way ANOVA with Dunnett's test); qRT-PCR n = 3.",
+    "section_locator": "Results 2.3-2.5, Figures 3a-e, 4b, and 5d, Supplementary Figures S5-S6, pages 7-9 and 31-33",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Demonstrates effector-driven ethylene elevation, total ACO enzymatic activation, downstream ET signaling induction, and enhanced bacterial susceptibility directly in three independent stable transgenic lines of the natural host strawberry."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.1101_2024.04.11.589074",
+      "file_path": "t3epreprints/downloads/10.1101_2024.04.11.589074/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "more severe infection symptoms with a larger area of angular spot in leaves at 7 dpi (Fig. 2b-c) and higher percentage of crown dry cavity rot in the inoculated plants at 45 dpi than the WT plants (Figs. 2b, d).",
+      "fields": {
+        "key_claim": {
+          "target_text": "more severe infection symptoms with a larger area of angular spot in leaves at 7 dpi (Fig. 2b-c) and higher percentage of crown dry cavity rot in the inoculated plants at 45 dpi than the WT plants (Figs. 2b, d).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "XopL-OX",
+          "normalized": [
+            "XopL"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Xaf YL19",
+          "normalized": "Xanthomonas fragariae strain YL19",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "FveACOs",
+          "normalized": [
+            "FveACO9"
+          ],
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "FveEIN3, FveERF2, FveERF4, FveERF061, and FveRAP2.4 were significantly up-regulated in XopL-OX lines (Fig. 4b).",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the three XopL-OX strawberry lines presented significantly higher ACO enzyme activity than the wild type (Fig. 6d).",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.1101_2024.04.11.589074-C4",
+    "paper_id": "biorxiv_10.1101_2024.04.11.589074",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2024.04.11.589074",
+    "server": "biorxiv",
+    "v1_date": "2024-04-14",
+    "pub_date": "2024-04-14",
+    "pub_year": 2024,
+    "title": "An effector XopL enhances ethylene biosynthesis to promote Xanthomonas fragariae infection in strawberry",
+    "authors": [
+      "Cai X",
+      "Zhang W",
+      "Luo J",
+      "Li W",
+      "Chen R",
+      "Xu X",
+      "Wen Y",
+      "Feng J"
+    ],
+    "effector_names": [
+      "XopL"
+    ],
+    "bacterial_species": "Xanthomonas fragariae strain YL19",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Fragaria vesca"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient agroinfiltration",
+      "gas chromatography ethylene assay",
+      "firefly luciferase (LUC) protein stabilization assay",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "FveACO9"
+    ],
+    "biochemical_activity_or_function": "Stabilizes FveACO9 protein accumulation and stimulates FveACO9-catalyzed ethylene production in planta",
+    "experimental_methods": [
+      "agroinfiltration co-expression",
+      "gas chromatography",
+      "in planta CCD bioluminescence imaging",
+      "anti-luciferase and anti-GFP immunoblotting"
+    ],
+    "key_claim": "In Nicotiana benthamiana transient co-expression assays, FveACO9 increased ethylene evolution relative to GFP control, and co-expression with XopL significantly amplified FveACO9-catalyzed ethylene production (whereas XopL alone did not markedly alter ethylene) and increased FveACO9-LUC luminescence intensity and protein accumulation relative to GFP co-expression.",
+    "quantitative_or_control_evidence": "Ethylene assay n = 10 with GFP and XopL-GFP negative controls (Fig. 4a); LUC stabilization assay n = 6 with GFP/LUC, XopL-GFP/LUC, and GFP/FveACO9-LUC controls (** P < 0.01, Student's t-test, Fig. 5b); anti-luciferase immunoblot with Ponceau S equal loading control (Fig. 5c).",
+    "section_locator": "Results 2.4-2.5, Figures 4a and 5a-c, pages 8-9 and 32-33",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Pairs quantitative ethylene output (n = 10) with both LUC luminescence (n = 6) and immunoblot readouts to demonstrate post-transcriptional stabilization and functional enhancement of host FveACO9 by XopL; contrasts with phytohormone suppression effectors in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.1101_2024.04.11.589074",
+      "file_path": "t3epreprints/downloads/10.1101_2024.04.11.589074/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "XopL alone did not markedly alter the ET production, but significantly promoted the ET production catalyzed by FveACO9 (Fig. 4a).",
+      "fields": {
+        "key_claim": {
+          "target_text": "XopL alone did not markedly alter the ET production, but significantly promoted the ET production catalyzed by FveACO9 (Fig. 4a).",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "XopL",
+          "normalized": [
+            "XopL"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Xaf YL19",
+          "normalized": "Xanthomonas fragariae strain YL19",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "FveACO9",
+          "normalized": [
+            "FveACO9"
+          ],
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "FveACO9-LUC coexpressed with XopL-GFP had more strong luminescence intensity than it coexpressed with GFP (Figs. 5a, b).",
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the protein level of FveACO9 could be stabilized in the presence of XopL. Also, immunoblotting analysis supported the result (Fig. 5c).",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.1101_2024.04.11.589074-C5",
+    "paper_id": "biorxiv_10.1101_2024.04.11.589074",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2024.04.11.589074",
+    "server": "biorxiv",
+    "v1_date": "2024-04-14",
+    "pub_date": "2024-04-14",
+    "pub_year": 2024,
+    "title": "An effector XopL enhances ethylene biosynthesis to promote Xanthomonas fragariae infection in strawberry",
+    "authors": [
+      "Cai X",
+      "Zhang W",
+      "Luo J",
+      "Li W",
+      "Chen R",
+      "Xu X",
+      "Wen Y",
+      "Feng J"
+    ],
+    "effector_names": [
+      "XopL"
+    ],
+    "bacterial_species": "Xanthomonas fragariae strain YL19",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Fragaria vesca"
+    ],
+    "assay_systems": [
+      "stable transgenic FveACO9-OX and FveACO9-RNAi Fragaria vesca plants",
+      "exogenous ACC and ACO inhibitor (AIB) strawberry pretreatments",
+      "X. fragariae YL19-GFP whole-plant spray inoculation assay",
+      "gas chromatography and qRT-PCR"
+    ],
+    "host_targets_or_substrates": [
+      "FveACO9"
+    ],
+    "biochemical_activity_or_function": "Target enzyme FveACO9 and host ethylene accumulation act as negative regulators of strawberry resistance to X. fragariae YL19 associated with reduced FvePR1 and FvePR5.3 transcript levels",
+    "experimental_methods": [
+      "transgenic overexpression and RNAi silencing",
+      "pharmacological pretreatment (30 μM ACC, 50 μM AIB)",
+      "gas chromatography",
+      "spray inoculation pathology assay",
+      "qRT-PCR"
+    ],
+    "key_claim": "Stable overexpression of FveACO9 in strawberry raised ethylene levels, suppressed FvePR1 and FvePR5.3 transcripts at 6 and 12 hpi, and heightened susceptibility to X. fragariae YL19 (higher leaf disease index, crown dry cavity rot averaging 63.8% vs 47.2% WT at 45 dpi, and higher bacterial load), whereas FveACO9-RNAi lines (21.9%-40.7% knockdown) resembled WT; exogenous ACC (30 μM) promoted and ACO inhibitor AIB (50 μM) lowered both ethylene evolution and X. fragariae infection.",
+    "quantitative_or_control_evidence": "15 seedlings inoculated per line (WT, OX1, OX2); crown dry cavity rot 63.8% (OX) vs 47.2% (WT) at 45 dpi; FveACO9-RNAi knockdown 21.9%-40.7% with WT-like symptoms and bacterial load; FvePR1 and FvePR5.3 qRT-PCR n = 3 (* P < 0.05 to **** P < 0.0001); ethylene time course over 96 h n = 3; ACC/AIB ethylene n = 5 and bacterial qPCR n = 3.",
+    "section_locator": "Results 2.6-2.7, Figures 6a-f and 7a-f, Supplementary Figures S7-S8, pages 9-11 and 34-35",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Establishes the causal host-target and hormone link in strawberry using transgenic overexpression, RNAi, infection ethylene time courses, defense-gene qRT-PCR, and pharmacological ACC/AIB perturbation."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.1101_2024.04.11.589074",
+      "file_path": "t3epreprints/downloads/10.1101_2024.04.11.589074/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "higher percentage of crown dry cavity rot at 45 dpi (average at 63.8 %) than the wild type control plants (average at 47.2%).",
+      "fields": {
+        "key_claim": {
+          "target_text": "higher percentage of crown dry cavity rot at 45 dpi (average at 63.8 %) than the wild type control plants (average at 47.2%).",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "XopL",
+          "normalized": [
+            "XopL"
+          ],
+          "page_number": 11
+        },
+        "bacterial_species": {
+          "target_text": "Xaf YL19",
+          "normalized": "Xanthomonas fragariae strain YL19",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "FveACO9",
+          "normalized": [
+            "FveACO9"
+          ],
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the AIB-treated plants showed enhanced disease tolerance, as shown by less bacterial accumulation and milder disease symptoms, when compared with the Xaf-infected plants treated with H2O (Fig. 7d-f).",
+          "page_number": 11
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The expression level of both FvePR1 and FvePR5.3 exhibited a significant decrease in FveACO9-OX lines than the wild type control plants at 6 and 12 h post inoculation (Fig. 6e, f).",
+          "page_number": 10
+        }
+      }
+    }
+  }
+]

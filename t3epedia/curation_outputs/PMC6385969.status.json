@@ -1,0 +1,12 @@
+{
+  "paper_id": "PMC6385969",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_fields": 0,
+  "interaction_mode": "pathogen_plant",
+  "bacterial_species": "Pseudomonas syringae (multiple pathovars: PtoDC3000, PsyB728a, Pph1448a, PmaES4326, and HopZ/HopF family alleles)",
+  "effectors": ["AvrE", "HopAA1", "HopAA1-1", "HopAA1-2", "HopAD1", "HopAE1", "HopAG1", "HopAO1", "HopAV1", "HopBB1", "HopF2", "HopG1", "HopM1", "HopN1", "HopT1-1", "HopW1-1", "HopW1-2", "HopX1", "HopZ1a"],
+  "notes": "Curated 5 atomic primary_experimental claims from Results and Figures 1-5 (CC BY, pmc_s3; MassIVE:MSV000083076; Figshare 10.25387/g3.7318505). Built 75-strain S. cerevisiae Y7092 library (16 rich-media inhibitors, 9 stress-altering including HopW1-2Pph1448a increased fitness on 1 M sorbitol); PGA screens confirmed HopZ1a (95 suppressors/10 negative), HopF2 (105/20), and HopX1 (0/32); congruence analysis of HopZ1a (81 genes, score >=2) highlighted microtubule-based processes/kinesins; yeast co-expression + anti-FLAG IP + LC-MS/MS established catalysis-dependent acetylation (WT vs C216A) of Arabidopsis HINKEL (S88, T90) and MKRP1 (T425, T820) plus HopZ1a auto-acetylation (T342, S344, T346). Noted minor source discrepancies: p.4 Data availability lists 'HopX2' for Table S3 (Results p.5 says HopX1); p.8 text lists VIK1 among congruent kinesins though VIK1 is absent from Fig. 4C; p.10 prints MKRP1 peptide D as 'residues 815-33' (typo for 815-833); Fig. 1 caption prints '(Hong et al.)' instead of '(YP)'; Fig. 1 also shows HopH1 PtoDC3000 fitness 0.8 (Glu) / 0.5 (Gal) on 1 M NaCl not mentioned in text."
+}

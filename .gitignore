@@ -1,0 +1,10 @@
+# Exclude downloaded third-party PDFs/PNGs and generated release archives
+**/downloads/
+releases/
+automation/logs/
+
+# OS and Python artifacts
+.DS_Store
+__pycache__/
+*.py[cod]
+*.log

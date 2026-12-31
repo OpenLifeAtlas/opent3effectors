@@ -1,0 +1,47 @@
+{
+  "preprint_id": "research_square_10.21203_rs.3.rs-5679948_v1",
+  "doi": "10.21203/rs.3.rs-5679948/v1",
+  "title": "Genetic design of soybean hosts and bradyrhizobial endosymbionts reduces N2O emissions from soybean farming",
+  "server": "research_square",
+  "v1_date": "2025-01-16",
+  "bacterial_species": "Bradyrhizobium ottawaense strains FY2, FY2-m1, GMA461, GMA461-m4, OSA024, and SG09",
+  "interaction_mode": "symbiont_mutualist",
+  "native_hosts": [
+    "Glycine max"
+  ],
+  "assay_systems": [
+    "free-living anaerobic gas chromatography N2O-reduction assay",
+    "whole-genome resequencing survey of 193 soybean accessions",
+    "native host Glycine max Leonard jar nodulation and 4-strain competitive assays",
+    "Wagener pot culture in natural NARO Andosol field soil",
+    "Kashimadai agricultural soybean field trial (Tohoku University)"
+  ],
+  "effector_names": [
+    "NopP",
+    "NopPUSDA6",
+    "NopPUSDA110",
+    "NopPUSDA122"
+  ],
+  "experimental_outputs_summary": "This preprint harnesses the rhizobial type III effector NopP and soybean TIR-NBS-LRR incompatibility receptors Rj2 and GmNNL1 to steer nodule occupancy toward high-N2O-reducing (Nos++) Bradyrhizobium ottawaense inoculants. Three Japanese B. ottawaense isolates (FY2, GMA461, and natural nopP mutant OSA024) exhibit >99% ITS identity to SG09 and high free-living N2O reduction, and selection on Rj2 soybean cv. Hardee yields ISRj2-disrupted nopPUSDA122 mutants FY2-m1 and GMA461-m4 (alongside ISBj11-disrupted nopPUSDA6 in OSA024). Whole-genome resequencing across 193 soybean accessions identifies individual Rj2 (5.18%) and GmNNL1 (2.07%) carriers with zero natural double carriers; crossing Bonminori and GmWC108 establishes homozygous Rj2/GmNNL1 lines on which nopP-disrupted Nos++ strains achieve 92.1-97.4% occupancy in 4-strain competition against USDA6/USDA110/USDA122, 57.0-86.5% occupancy in Andosol field-soil pots, and >60% occupancy for GMA461-m4 in an open-field trial (versus 0% for parental GMA461 and ~10% for SG09). Across laboratory, pot, and open-field scales, elevated occupancy by incompatibility-avoiding Nos++ strains substantially lowers rhizosphere N2O emissions while preserving symbiotic nodulation and plant dry weights.",
+  "strengths": [
+    "Translates effector-triggered symbiotic incompatibility across three progressive ecological scales: controlled 4-strain Leonard jar competition (Fig. 4a-f), natural Andosol field-soil Wagener pots with genotype-matched rj2/Gmnnl1 cv. Akuden Shirazu (Fig. 5a-c, Suppl. Fig. 4), and a full-season Kashimadai open-field agricultural trial using a mid-infrared N2O sensor (Fig. 6a-b).",
+    "Genetically maps exact endogenous insertion sequence disruptions in the T3SS effector gene nopP (ISRj2 1364 bp at nt 554-555 in FY2-m1 and nt 154-155 in GMA461-m4; ISBj11 2649 bp at nt 764-765 in OSA024) and pairs them with PCR-RFLP and B. ottawaense nosZ-specific occupancy typing (Figs. 2b-c, 4-6).",
+    "Screens 193 soybean accessions by whole-genome resequencing (Bonminori 20x WGS plus 192 mini-core accessions) using BWA-MEM/GATK4/Manta/SURVIVOR to guide marker-assisted breeding of homozygous Rj2/GmNNL1 and rj2/Gmnnl1 lines (Fig. 3a, Suppl. Table 1).",
+    "Evaluates three independent incompatibility-avoiding Nos++ strains (FY2-m1, GMA461-m4, OSA024) and directly assesses host symbiotic growth and N2-fixation traits (nodule number, nodule dry weight, shoot and root dry weight; Suppl. Fig. 3a-f)."
+  ],
+  "scope_and_context": "In the T3Epedia baseline, Bradyrhizobium diazoefficiens NopP allelic variation and spontaneous IS-insertion disruption are characterized for Rj2-soybean incompatibility in laboratory nodulation assays (PMC6081438). This preprint builds directly on that mutualist effector paradigm, combining NopP-deficient B. ottawaense Nos++ strains with newly stacked Rj2/GmNNL1 soybean hosts to resolve indigenous rhizobial competition and reduce agricultural greenhouse-gas (N2O) emissions from soybean pots and fields.",
+  "quality_tier": "Rigorous Multi-Modal",
+  "badges": {
+    "native_host_tested": true,
+    "structural_data": false,
+    "open_data_or_code": true,
+    "data_and_resources_note": "The Data Availability statement specifies DDBJ Sequence Read Archive accession DRR610375 for the Bonminori whole-genome resequencing dataset (upon acceptance), alongside SupplementaryTables.docx and SupplementalFigures.docx."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "bridges_existing_themes",
+    "utility_scope": "broad_cross_system",
+    "rationale": "Rigorous genetic, genomic (193 accessions), gas-chromatography, field-soil pot, and open-field experiments bridge T3Epedia's mutualist NopP-Rj2 compatibility mechanism (PMC6081438) with ecological competition management and climate-relevant agricultural N2O mitigation—an applied translational paradigm not previously represented in T3Epedia."
+  }
+}

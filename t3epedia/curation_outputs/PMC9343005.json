@@ -1,0 +1,937 @@
+[
+  {
+    "claim_id": "PMC9343005-C1",
+    "paper_id": "PMC9343005",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/plphys/kiac205",
+    "pmid": "35543503",
+    "pmcid": "PMC9343005",
+    "title": "Effector-triggered inhibition of nodulation: A rhizobial effector protease targets soybean kinase GmPBS1-1",
+    "authors": [
+      "Asaf Khan",
+      "Syed F. Wadood",
+      "Min Chen",
+      "Yan Wang",
+      "Zhi-Ping Xie",
+      "Christian Staehelin"
+    ],
+    "journal": "Plant Physiology",
+    "pub_date": "2022-08-01",
+    "pub_year": 2022,
+    "effector_names": [
+      "NopT"
+    ],
+    "bacterial_species": "Sinorhizobium sp. NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Crotalaria pallida",
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "Xanthomonas campestris 8004-Capsicum annuum cv. ECW-10R translocation assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3SS-dependent effector translocation mediated by N-terminal residues 1-58",
+    "experimental_methods": [
+      "AvrBs1 fusion translocation reporter assay",
+      "leaf infiltration"
+    ],
+    "key_claim": "N-terminal residues 1-58 of Sinorhizobium sp. NGR234 NopT mediate T3SS-dependent translocation of a NopT-AvrBs1 fusion protein into pepper leaves.",
+    "quantitative_or_control_evidence": "Leaf chlorosis was induced by X. campestris 8004 delta-avrBs1 carrying pnopT-avrBs1 (first differences at 24 h, photographed at 36 h and 75 h postinfiltration), whereas the translocon-deficient 8004 delta-hrpF mutant carrying pnopT-avrBs1 did not cause symptoms.",
+    "section_locator": "Results, Figure 1A, Supplemental Figure S1, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC9343005",
+      "oa_status": "bronze",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC9343005/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "N-terminal NopT residues of the expressed fusion protein were indispensable for T3SS-dependent protein translocation into pepper cells.",
+      "fields": {
+        "key_claim": {
+          "target_text": "N-terminal NopT residues of the expressed fusion protein were indispensable for T3SS-dependent protein translocation into pepper cells.",
+          "page_number": 3,
+          "box": {
+            "x": 0.0633,
+            "y": 0.5278,
+            "width": 0.4183,
+            "height": 0.0482
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.5278,
+              "width": 0.4183,
+              "height": 0.0172
+            },
+            {
+              "x": 0.0633,
+              "y": 0.5433,
+              "width": 0.4183,
+              "height": 0.0172
+            },
+            {
+              "x": 0.0633,
+              "y": 0.5589,
+              "width": 0.1226,
+              "height": 0.0171
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopT",
+          "normalized": [
+            "NopT"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.1444,
+            "y": 0.5279,
+            "width": 0.0454,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.1444,
+              "y": 0.5279,
+              "width": 0.0454,
+              "height": 0.0171
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium sp. NGR234",
+          "normalized": "Sinorhizobium sp. NGR234",
+          "page_number": 3,
+          "box": {
+            "x": 0.1686,
+            "y": 0.3416,
+            "width": 0.1885,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.1686,
+              "y": 0.3416,
+              "width": 0.1885,
+              "height": 0.0173
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "First phenotypic differences between the two strains were observed at 24 h and a picture taken at 36 h is shown in Supplemental Figure S1.",
+          "page_number": 3,
+          "box": {
+            "x": 0.0633,
+            "y": 0.4503,
+            "width": 0.4183,
+            "height": 0.0482
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.4503,
+              "width": 0.4183,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0633,
+              "y": 0.4658,
+              "width": 0.4183,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0633,
+              "y": 0.4814,
+              "width": 0.1707,
+              "height": 0.0171
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "T3SS-dependent protein translocation into pepper cells",
+          "page_number": 3,
+          "box": {
+            "x": 0.0633,
+            "y": 0.5434,
+            "width": 0.4183,
+            "height": 0.0326
+          },
+          "rects": [
+            {
+              "x": 0.2185,
+              "y": 0.5434,
+              "width": 0.2631,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0633,
+              "y": 0.5589,
+              "width": 0.1226,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9343005-C2",
+    "paper_id": "PMC9343005",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/plphys/kiac205",
+    "pmid": "35543503",
+    "pmcid": "PMC9343005",
+    "title": "Effector-triggered inhibition of nodulation: A rhizobial effector protease targets soybean kinase GmPBS1-1",
+    "authors": [
+      "Asaf Khan",
+      "Syed F. Wadood",
+      "Min Chen",
+      "Yan Wang",
+      "Zhi-Ping Xie",
+      "Christian Staehelin"
+    ],
+    "journal": "Plant Physiology",
+    "pub_date": "2022-08-01",
+    "pub_year": 2022,
+    "effector_names": [
+      "NopT"
+    ],
+    "bacterial_species": "Sinorhizobium sp. NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Crotalaria pallida"
+    ],
+    "assay_systems": [
+      "native host nodulation assay (Crotalaria pallida)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Protease-dependent negative regulation of legume nodulation, promoted by autocleavage and lipidation",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "nodulation assay",
+      "Western blot secretion assay"
+    ],
+    "key_claim": "Sinorhizobium sp. NGR234 NopT negatively affects nodule formation on Crotalaria pallida in a manner strictly dependent on its protease catalytic triad and enhanced by autocleavage and lipidation residues.",
+    "quantitative_or_control_evidence": "NGR delta-nopT and NGR omega-nopT mutants induced significantly more nodules per plant than wild-type NGR234 on C. pallida at 28 dpi (mean +/- SE, n = 9, Student's t test P <= 0.05); complementation with NopT3A (G50A/C51A/C52A) and NopT6A (D47-M49/G50-C52 to A) caused reduced negative effects while catalytic triad mutant NopTcatA (C93A/H205A/D220A) was completely inactive (n = 8, P <= 0.05).",
+    "section_locator": "Results, Figure 1B-E, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC9343005",
+      "oa_status": "bronze",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC9343005/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "NopT has a negative effect on nodule formation of this legume",
+      "fields": {
+        "key_claim": {
+          "target_text": "NopT has a negative effect on nodule formation of this legume",
+          "page_number": 3,
+          "box": {
+            "x": 0.0633,
+            "y": 0.6669,
+            "width": 0.4182,
+            "height": 0.0327
+          },
+          "rects": [
+            {
+              "x": 0.0964,
+              "y": 0.6669,
+              "width": 0.3851,
+              "height": 0.0172
+            },
+            {
+              "x": 0.0633,
+              "y": 0.6825,
+              "width": 0.0555,
+              "height": 0.0171
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopT",
+          "normalized": [
+            "NopT"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.2198,
+            "y": 0.3262,
+            "width": 0.0972,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.2198,
+              "y": 0.3262,
+              "width": 0.0972,
+              "height": 0.0171
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium sp. NGR234",
+          "normalized": "Sinorhizobium sp. NGR234",
+          "page_number": 3,
+          "box": {
+            "x": 0.1686,
+            "y": 0.3416,
+            "width": 0.1885,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.1686,
+              "y": 0.3416,
+              "width": 0.1885,
+              "height": 0.0173
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the asymbiotic NopT effects were reduced for NopT3A and NopT6A while NopTcatA was completely inactive",
+          "page_number": 3,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8066,
+            "width": 0.4183,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.1555,
+              "y": 0.8066,
+              "width": 0.3261,
+              "height": 0.0172
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8193,
+              "width": 0.3783,
+              "height": 0.0201
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "protease activity was indispensable for asymbiotic effector activity",
+          "page_number": 3,
+          "box": {
+            "x": 0.0892,
+            "y": 0.8687,
+            "width": 0.3922,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.0892,
+              "y": 0.8687,
+              "width": 0.3922,
+              "height": 0.0172
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9343005-C3",
+    "paper_id": "PMC9343005",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/plphys/kiac205",
+    "pmid": "35543503",
+    "pmcid": "PMC9343005",
+    "title": "Effector-triggered inhibition of nodulation: A rhizobial effector protease targets soybean kinase GmPBS1-1",
+    "authors": [
+      "Asaf Khan",
+      "Syed F. Wadood",
+      "Min Chen",
+      "Yan Wang",
+      "Zhi-Ping Xie",
+      "Christian Staehelin"
+    ],
+    "journal": "Plant Physiology",
+    "pub_date": "2022-08-01",
+    "pub_year": 2022,
+    "effector_names": [
+      "NopT"
+    ],
+    "bacterial_species": "Sinorhizobium sp. NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "Sinorhizobium fredii USDA257 heterologous expression",
+      "native host nodulation assay (Glycine max)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Cultivar-specific inhibition of soybean nodulation",
+    "experimental_methods": [
+      "heterologous effector expression",
+      "Western blot secretion assay",
+      "nodulation assay",
+      "site-directed mutagenesis"
+    ],
+    "key_claim": "Full-length NopT from Sinorhizobium sp. NGR234 expressed in Sinorhizobium fredii USDA257 (which naturally carries a 19-bp deletion frameshift in nopT) impairs nodulation specifically on soybean cv. Nenfeng 15 but not on cvs. Hua Xia 3, Hua Xia 10, or Beidou 35.",
+    "quantitative_or_control_evidence": "Significant nodule reduction observed on soybean cv. Nenfeng 15 compared to empty vector pFAJ1703 control at 28 dpi (mean +/- SE, n = 10, Student's t test P <= 0.05); NopT3A, NopT6A, and NopTcatA variants caused significantly weaker effects than nonmodified NopT (n = 10, P <= 0.05).",
+    "section_locator": "Results, Figures 2B and 3A-C, pages 3, 5-6",
+    "data_accessions_or_code": [
+      "CP029453",
+      "U00090"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC9343005",
+      "oa_status": "bronze",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC9343005/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "nopT of NGR234 expressed in USDA257 negatively affected nodulation of cv. Nenfeng 15",
+      "fields": {
+        "key_claim": {
+          "target_text": "nopT of NGR234 expressed in USDA257 negatively affected nodulation of cv. Nenfeng 15",
+          "page_number": 3,
+          "box": {
+            "x": 0.5049,
+            "y": 0.5929,
+            "width": 0.4183,
+            "height": 0.0326
+          },
+          "rects": [
+            {
+              "x": 0.6373,
+              "y": 0.5929,
+              "width": 0.2859,
+              "height": 0.0174
+            },
+            {
+              "x": 0.5049,
+              "y": 0.6083,
+              "width": 0.3359,
+              "height": 0.0172
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "nopT",
+          "normalized": [
+            "NopT"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.6373,
+            "y": 0.593,
+            "width": 0.0417,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.6373,
+              "y": 0.593,
+              "width": 0.0417,
+              "height": 0.0173
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium sp. NGR234",
+          "normalized": "Sinorhizobium sp. NGR234",
+          "page_number": 3,
+          "box": {
+            "x": 0.1686,
+            "y": 0.3416,
+            "width": 0.1885,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.1686,
+              "y": 0.3416,
+              "width": 0.1885,
+              "height": 0.0173
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "NopT3A, NopT6A, and NopTcatA caused significantly weaker effects than nonmodified NopT",
+          "page_number": 3,
+          "box": {
+            "x": 0.5049,
+            "y": 0.6237,
+            "width": 0.4184,
+            "height": 0.0479
+          },
+          "rects": [
+            {
+              "x": 0.8607,
+              "y": 0.6237,
+              "width": 0.0623,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5049,
+              "y": 0.6362,
+              "width": 0.4184,
+              "height": 0.0201
+            },
+            {
+              "x": 0.5049,
+              "y": 0.6545,
+              "width": 0.177,
+              "height": 0.0171
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "negatively affected nodulation of cv. Nenfeng 15",
+          "page_number": 3,
+          "box": {
+            "x": 0.5049,
+            "y": 0.6083,
+            "width": 0.3359,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.5049,
+              "y": 0.6083,
+              "width": 0.3359,
+              "height": 0.0172
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9343005-C4",
+    "paper_id": "PMC9343005",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/plphys/kiac205",
+    "pmid": "35543503",
+    "pmcid": "PMC9343005",
+    "title": "Effector-triggered inhibition of nodulation: A rhizobial effector protease targets soybean kinase GmPBS1-1",
+    "authors": [
+      "Asaf Khan",
+      "Syed F. Wadood",
+      "Min Chen",
+      "Yan Wang",
+      "Zhi-Ping Xie",
+      "Christian Staehelin"
+    ],
+    "journal": "Plant Physiology",
+    "pub_date": "2022-08-01",
+    "pub_year": 2022,
+    "effector_names": [
+      "NopT"
+    ],
+    "bacterial_species": "Sinorhizobium sp. NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "Agrobacterium tumefaciens-mediated transient expression in Arabidopsis thaliana",
+      "DEX-inducible transient expression in Nicotiana benthamiana"
+    ],
+    "host_targets_or_substrates": [
+      "AtPBS1",
+      "AtRPS5",
+      "GmPBS1-1"
+    ],
+    "biochemical_activity_or_function": "Activation of PBS1/RPS5-dependent effector-triggered cell death/chlorosis responses",
+    "experimental_methods": [
+      "transient gene expression",
+      "mutant complementation/loss-of-function test",
+      "UV necrosis imaging"
+    ],
+    "key_claim": "NopT-triggered chlorosis in Arabidopsis thaliana requires AtPBS1 and AtRPS5, and soybean GmPBS1-1 can functionally replace AtPBS1 with AtRPS5 to mediate NopT-induced chlorosis and necrosis-associated UV signals in Nicotiana benthamiana.",
+    "quantitative_or_control_evidence": "Full-length NopT induced leaf chlorosis in Col-0 wild-type Arabidopsis at 4 dpi but not in pbs1-2 or rps5-2 mutants; in N. benthamiana (50 uM DEX induction), processed NopT (lacking residues 1-48) triggered chlorosis/UV signals with AtPBS1/AtRPS5 or GmPBS1-1/AtRPS5, whereas two-protein controls (AtPBS1/AtRPS5, AtPBS1/NopT, NopT/AtRPS5, GmPBS1-1/AtRPS5, GmPBS1-1/NopT) or NopT alone caused no obvious responses.",
+    "section_locator": "Results, Figure 4A-C, Supplemental Figure S6, pages 3-5, 7",
+    "data_accessions_or_code": [
+      "OK338064",
+      "AY078037",
+      "BT010583"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC9343005",
+      "oa_status": "bronze",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC9343005/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Expression of NopT (processed form) with GmPBS1-1/AtRPS5 in N. benthamiana resulted in chlorosis and necrosis-associated UV signals, indicating that GmPBS1-1 could functionally replace AtPBS1.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Expression of NopT (processed form) with GmPBS1-1/AtRPS5 in N. benthamiana resulted in chlorosis and necrosis-associated UV signals, indicating that GmPBS1-1 could functionally replace AtPBS1.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0633,
+            "y": 0.7238,
+            "width": 0.4184,
+            "height": 0.065
+          },
+          "rects": [
+            {
+              "x": 0.3421,
+              "y": 0.7238,
+              "width": 0.1395,
+              "height": 0.0172
+            },
+            {
+              "x": 0.0633,
+              "y": 0.7396,
+              "width": 0.4184,
+              "height": 0.0176
+            },
+            {
+              "x": 0.0633,
+              "y": 0.7558,
+              "width": 0.3825,
+              "height": 0.0171
+            },
+            {
+              "x": 0.1134,
+              "y": 0.7716,
+              "width": 0.3682,
+              "height": 0.0172
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopT",
+          "normalized": [
+            "NopT"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.5049,
+            "y": 0.7546,
+            "width": 0.0504,
+            "height": 0.0182
+          },
+          "rects": [
+            {
+              "x": 0.5049,
+              "y": 0.7546,
+              "width": 0.0504,
+              "height": 0.0182
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium sp. NGR234",
+          "normalized": "Sinorhizobium sp. NGR234",
+          "page_number": 3,
+          "box": {
+            "x": 0.1686,
+            "y": 0.3416,
+            "width": 0.1885,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.1686,
+              "y": 0.3416,
+              "width": 0.1885,
+              "height": 0.0173
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GmPBS1-1/AtRPS5",
+          "normalized": [
+            "AtPBS1",
+            "AtRPS5",
+            "GmPBS1-1"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.2179,
+            "y": 0.7399,
+            "width": 0.1329,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.2179,
+              "y": 0.7399,
+              "width": 0.1329,
+              "height": 0.0171
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Agrobacterium-mediated NopT expression resulted in rapid leaf chlorosis in wild-type plants whereas no visible effects were observed for the pbs1-2 and rps5-2 mutants.",
+          "page_number": 3,
+          "box": {
+            "x": 0.5047,
+            "y": 0.8848,
+            "width": 0.4186,
+            "height": 0.048
+          },
+          "rects": [
+            {
+              "x": 0.5047,
+              "y": 0.8848,
+              "width": 0.4186,
+              "height": 0.0173
+            },
+            {
+              "x": 0.5049,
+              "y": 0.9001,
+              "width": 0.4182,
+              "height": 0.0172
+            },
+            {
+              "x": 0.5049,
+              "y": 0.9154,
+              "width": 0.3703,
+              "height": 0.0174
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "activate AtPBS1 or GmPBS1-1 to trigger AtRPS5-mediated responses in N. benthamiana",
+          "page_number": 5,
+          "box": {
+            "x": 0.5306,
+            "y": 0.7081,
+            "width": 0.3581,
+            "height": 0.0333
+          },
+          "rects": [
+            {
+              "x": 0.6538,
+              "y": 0.7081,
+              "width": 0.2349,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5306,
+              "y": 0.7241,
+              "width": 0.3277,
+              "height": 0.0173
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9343005-C5",
+    "paper_id": "PMC9343005",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/plphys/kiac205",
+    "pmid": "35543503",
+    "pmcid": "PMC9343005",
+    "title": "Effector-triggered inhibition of nodulation: A rhizobial effector protease targets soybean kinase GmPBS1-1",
+    "authors": [
+      "Asaf Khan",
+      "Syed F. Wadood",
+      "Min Chen",
+      "Yan Wang",
+      "Zhi-Ping Xie",
+      "Christian Staehelin"
+    ],
+    "journal": "Plant Physiology",
+    "pub_date": "2022-08-01",
+    "pub_year": 2022,
+    "effector_names": [
+      "NopT"
+    ],
+    "bacterial_species": "Sinorhizobium sp. NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "DEX-inducible co-expression in Nicotiana benthamiana"
+    ],
+    "host_targets_or_substrates": [
+      "AtPBS1",
+      "GmPBS1-1"
+    ],
+    "biochemical_activity_or_function": "Cysteine protease that cleaves Arabidopsis AtPBS1 and soybean GmPBS1-1 with preference for a DKM cleavage-site motif",
+    "experimental_methods": [
+      "in planta co-expression",
+      "site-directed mutagenesis",
+      "Western blot cleavage assay"
+    ],
+    "key_claim": "Processed NopT cleaves AtPBS1 and soybean GmPBS1-1 in Nicotiana benthamiana leaves, and insertion of a DKM motif into the GmPBS1-1 activation loop enhances cleavage efficiency whereas a PDKM insertion blocks cleavage and NopTcatA is catalytically inactive.",
+    "quantitative_or_control_evidence": "Cleavage products of AtPBS1-FLAG and GmPBS1-1-FLAG were undetected at 7 h but observed at 42 h after 50 uM DEX induction with NopT-HA; GmPBS1-1DKM-FLAG was efficiently cleaved by 20 h after DEX induction, GmPBS1-1PDKM-FLAG was not cleaved, only a faint product appeared with NopT6A, and NopTcatA showed no cleavage at 22 h.",
+    "section_locator": "Results, Figure 5A-D, Supplemental Figure S8, pages 5-6, 8",
+    "data_accessions_or_code": [
+      "OK338064"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC9343005",
+      "oa_status": "bronze",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC9343005/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "the appearance of a cleavage product band indicated that NopT-HA could cleave AtPBS1-FLAG as well as GmPBS1-1-FLAG",
+      "fields": {
+        "key_claim": {
+          "target_text": "the appearance of a cleavage product band indicated that NopT-HA could cleave AtPBS1-FLAG as well as GmPBS1-1-FLAG",
+          "page_number": 6,
+          "box": {
+            "x": 0.0776,
+            "y": 0.7109,
+            "width": 0.4181,
+            "height": 0.0487
+          },
+          "rects": [
+            {
+              "x": 0.2229,
+              "y": 0.7109,
+              "width": 0.2728,
+              "height": 0.0172
+            },
+            {
+              "x": 0.0776,
+              "y": 0.7267,
+              "width": 0.4181,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0776,
+              "y": 0.7425,
+              "width": 0.1698,
+              "height": 0.0171
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopT-HA",
+          "normalized": [
+            "NopT"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.218,
+            "y": 0.7267,
+            "width": 0.0726,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.218,
+              "y": 0.7267,
+              "width": 0.0726,
+              "height": 0.0171
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium sp. NGR234",
+          "normalized": "Sinorhizobium sp. NGR234",
+          "page_number": 3,
+          "box": {
+            "x": 0.1686,
+            "y": 0.3416,
+            "width": 0.1885,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.1686,
+              "y": 0.3416,
+              "width": 0.1885,
+              "height": 0.0173
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "AtPBS1-FLAG as well as GmPBS1-1-FLAG",
+          "normalized": [
+            "AtPBS1",
+            "GmPBS1-1"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.0776,
+            "y": 0.7267,
+            "width": 0.4181,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.3786,
+              "y": 0.7267,
+              "width": 0.1171,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0776,
+              "y": 0.7425,
+              "width": 0.1698,
+              "height": 0.0171
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "GmPBS1-1PDKM-FLAG was not cleaved by NopT-HA under the used test conditions",
+          "page_number": 6,
+          "box": {
+            "x": 0.5192,
+            "y": 0.8209,
+            "width": 0.4129,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.5859,
+              "y": 0.8209,
+              "width": 0.3462,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5192,
+              "y": 0.8366,
+              "width": 0.2499,
+              "height": 0.0171
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "could cleave AtPBS1-FLAG as well as GmPBS1-1-FLAG",
+          "page_number": 6,
+          "box": {
+            "x": 0.0776,
+            "y": 0.7267,
+            "width": 0.4181,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.2895,
+              "y": 0.7267,
+              "width": 0.2062,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0776,
+              "y": 0.7425,
+              "width": 0.1698,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  }
+]

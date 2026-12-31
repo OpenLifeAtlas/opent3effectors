@@ -1,0 +1,378 @@
+[
+  {
+    "claim_id": "PMC11321762-C1",
+    "paper_id": "PMC11321762",
+    "claim_type": "primary_experimental",
+    "doi": "10.7554/eLife.91684",
+    "pmid": "39136681",
+    "pmcid": "PMC11321762",
+    "title": "Xanthomonas citri subsp. citri type III effector PthA4 directs the dynamical expression of a putative citrus carbohydrate-binding protein gene for canker formation",
+    "authors": [
+      "Xinyu Chen",
+      "Huasong Zou",
+      "Tao Zhuo",
+      "Wei Rou",
+      "Wei Wu",
+      "Xiaojing Fan"
+    ],
+    "journal": "eLife",
+    "pub_date": "2024-08-13",
+    "pub_year": 2024,
+    "effector_names": ["PthA4"],
+    "bacterial_species": "Xanthomonas citri subsp. citri strain 29-1",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Citrus sinensis"],
+    "assay_systems": [
+      "native host leaf infiltration (Citrus sinensis)"
+    ],
+    "host_targets_or_substrates": ["Cs9g12620", "CsLOB1 (Cs7g27640.1)"],
+    "biochemical_activity_or_function": "TAL effector required for Xcc-induced transcriptional activation of citrus genes Cs9g12620 and CsLOB1 during citrus canker infection",
+    "experimental_methods": [
+      "syringe leaf infiltration (10^8 CFU/ml)",
+      "qRT-PCR normalized to CsActin",
+      "promoter EBE bioinformatics scan"
+    ],
+    "key_claim": "During Xanthomonas citri subsp. citri (Xcc 29-1) infection of sweet orange (Citrus sinensis), transcriptional induction of the putative carbohydrate-binding protein gene Cs9g12620 (and CsLOB1) depends on PthA4: expression is induced by WT Xcc 29-1 but reduced in the pthA4 Tn5 insertion mutant Mxac126-80 and in Xcc 29-1 expressing avrXa7.",
+    "quantitative_or_control_evidence": "qRT-PCR at 5 dpi (3 biological replicates, mean +/- SD, ANOVA p < 0.01) showed Cs9g12620 and CsLOB1 were markedly induced by WT Xcc 29-1 vs uninoculated control (=1), but not by Xcc 29-1/avrXa7, and downregulated in pthA4 mutant Mxac126-80 (1789 bp Tn5 insertion) relative to WT Xcc 29-1.",
+    "section_locator": "Results, Figure 1A-E, pages 2-4",
+    "data_accessions_or_code": ["CitrusGenomeDB:Cs9g12620", "CitrusGenomeDB:Cs7g27640.1"],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC11321762",
+      "file_path": "t3epedia/downloads/PMC11321762/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "In comparison with the plants inoculated with the WT Xcc 29-1, Cs9g12620, and CsLOB1 were downregulated in the plants infected with Mxac126-80 (Figure 1E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In comparison with the plants inoculated with the WT Xcc 29-1, Cs9g12620, and CsLOB1 were downregulated in the plants infected with Mxac126-80 (Figure 1E).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "PthA4",
+          "normalized": ["PthA4"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas citri subsp. citri",
+          "normalized": "Xanthomonas citri subsp. citri strain 29-1",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values are the mean results from three biological replicates and are the means ± SD (ANOVA, p < 0.01).",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Cs9g12620 and CsLOB1 (Cs7g27640.1)",
+          "normalized": ["Cs9g12620", "CsLOB1 (Cs7g27640.1)"],
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11321762-C2",
+    "paper_id": "PMC11321762",
+    "claim_type": "primary_experimental",
+    "doi": "10.7554/eLife.91684",
+    "pmid": "39136681",
+    "pmcid": "PMC11321762",
+    "title": "Xanthomonas citri subsp. citri type III effector PthA4 directs the dynamical expression of a putative citrus carbohydrate-binding protein gene for canker formation",
+    "authors": [
+      "Xinyu Chen",
+      "Huasong Zou",
+      "Tao Zhuo",
+      "Wei Rou",
+      "Wei Wu",
+      "Xiaojing Fan"
+    ],
+    "journal": "eLife",
+    "pub_date": "2024-08-13",
+    "pub_year": 2024,
+    "effector_names": ["PthA4"],
+    "bacterial_species": "Xanthomonas citri subsp. citri strain 29-1",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Citrus sinensis"],
+    "assay_systems": [
+      "Saccharomyces cerevisiae EGY48 yeast one-hybrid (Y1H) assay",
+      "in_vitro EMSA (E. coli BL21(DE3) purified GST-PthA4)",
+      "Nicotiana benthamiana transient expression (GUS and luciferase promoter assays)"
+    ],
+    "host_targets_or_substrates": ["Cs9g12620 promoter (PCs9g12620)"],
+    "biochemical_activity_or_function": "Binds the putative 19 bp EBE (-TCCCACTTTAATATATAAA-) in the Cs9g12620 promoter (position-0 T dependent) yet suppresses Cs9g12620 promoter activity in planta independently of EBE binding",
+    "experimental_methods": [
+      "yeast one-hybrid (Miller beta-galactosidase quantification)",
+      "electrophoretic mobility shift assay (EMSA)",
+      "site-directed mutagenesis of EBE position-0 T",
+      "GUS histochemical staining and qRT-PCR",
+      "luciferase reporter assay"
+    ],
+    "key_claim": "PthA4 binds the 463 bp Cs9g12620 promoter and its synthetic 19 bp EBE (-TCCCACTTTAATATATAAA-) in Y1H and EMSA assays—binding that is abolished when position-0 'T' is mutated to 'A', 'C', or 'G'—yet co-expression of PthA4 suppresses Cs9g12620 promoter activity in Nicotiana benthamiana even on the non-binding EBE mutants MA and MC.",
+    "quantitative_or_control_evidence": "GST-PthA4 completely shifted 25 ng Cs9g12620 promoter DNA at 7.5, 30, and 120 ug (partially at 0.117-1.875 ug; GST tag control failed to shift) and shifted the 19 bp EBE at 6, 12, and 24 ug. Mutants PCs9g12620-MA, -MC, and -MG abolished binding in Y1H (ANOVA, p < 0.01) and EMSA; in Fig. 3G luciferase assays (n=3), PthA4 suppressed WT (**p < 0.01), MA (*p < 0.05), and MC (**p < 0.01), while MG had minimal baseline signal and no significance marker.",
+    "section_locator": "Results, Figure 3A-G, pages 4-8",
+    "data_accessions_or_code": ["CitrusGenomeDB:Cs9g12620"],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC11321762",
+      "file_path": "t3epedia/downloads/PMC11321762/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "The Y1H and EMSA assays demonstrated that PthA4 could not bind PCs9g12620-MA, PCs9g12620-MC, or PCs9g12620-MG (Figure 3F).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The Y1H and EMSA assays demonstrated that PthA4 could not bind PCs9g12620-MA, PCs9g12620-MC, or PCs9g12620-MG (Figure 3F).",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "PthA4",
+          "normalized": ["PthA4"],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas citri subsp. citri",
+          "normalized": "Xanthomonas citri subsp. citri strain 29-1",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "7.5, 30, and 120 µg GST-PthA4 proteins completely retarded the mobility of 25 ng promoter DNA (Figure 3B).",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "synthetic PthA4 EBE (-TCCCACTTTAATATATAAA-)",
+          "normalized": ["Cs9g12620 promoter (PCs9g12620)"],
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11321762-C3",
+    "paper_id": "PMC11321762",
+    "claim_type": "primary_experimental",
+    "doi": "10.7554/eLife.91684",
+    "pmid": "39136681",
+    "pmcid": "PMC11321762",
+    "title": "Xanthomonas citri subsp. citri type III effector PthA4 directs the dynamical expression of a putative citrus carbohydrate-binding protein gene for canker formation",
+    "authors": [
+      "Xinyu Chen",
+      "Huasong Zou",
+      "Tao Zhuo",
+      "Wei Rou",
+      "Wei Wu",
+      "Xiaojing Fan"
+    ],
+    "journal": "eLife",
+    "pub_date": "2024-08-13",
+    "pub_year": 2024,
+    "effector_names": ["PthA4"],
+    "bacterial_species": "Xanthomonas citri subsp. citri strain 29-1",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Citrus sinensis"],
+    "assay_systems": [
+      "Saccharomyces cerevisiae EGY48 yeast one-hybrid (Y1H) assay",
+      "in_vitro EMSA (E. coli BL21(DE3) purified GST-CsLOB1)",
+      "Nicotiana benthamiana transient expression (GUS and luciferase assays)",
+      "Citrus sinensis CTV33-induced gene silencing"
+    ],
+    "host_targets_or_substrates": ["CsLOB1 promoter (PCsLOB1)", "Cs9g12620 promoter (PCs9g12620)"],
+    "biochemical_activity_or_function": "Initiates a PthA4-CsLOB1-Cs9g12620 transcriptional cascade by activating the CsLOB1 promoter, which directly binds and activates the Cs9g12620 promoter",
+    "experimental_methods": [
+      "yeast one-hybrid (Y1H)",
+      "EMSA",
+      "GUS and luciferase reporter assays",
+      "CTV33 virus-induced gene silencing and qRT-PCR"
+    ],
+    "key_claim": "PthA4 activates the CsLOB1 promoter (unaffected by co-expressed CsLOB1), and CsLOB1 binds and activates the Cs9g12620 promoter even after deletion of both putative -CGGC- binding sites (LB1 at -268 and LB2 at -151); silencing CsLOB1 in Citrus sinensis via CTV33 significantly reduces Cs9g12620 transcript levels.",
+    "quantitative_or_control_evidence": "All Y1H, GUS qRT-PCR, and CTV-silencing assays used 3 biological replicates (ANOVA, p < 0.01); luciferase assays on MLB1, MLB2, and MLB1/2 deletion mutants showed CsLOB1 induction vs empty pHB vector (n=3, Student's t-test, **p < 0.01); CTV33 infection confirmed by P23 transcript expression.",
+    "section_locator": "Results, Figures 4A-G and 5A, pages 8-9 and 11",
+    "data_accessions_or_code": ["CitrusGenomeDB:Cs9g12620", "CitrusGenomeDB:Cs7g27640.1"],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC11321762",
+      "file_path": "t3epedia/downloads/PMC11321762/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "In comparison with the empty CTV-infected plants, the transcript level of Cs9g12620 was significantly reduced in the CsLOB1-silenced plants (Figure 4G).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In comparison with the empty CTV-infected plants, the transcript level of Cs9g12620 was significantly reduced in the CsLOB1-silenced plants (Figure 4G).",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "PthA4",
+          "normalized": ["PthA4"],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas citri subsp. citri",
+          "normalized": "Xanthomonas citri subsp. citri strain 29-1",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values are the means ± SD (n = 3 biological replicates, **p ˂ 0.01 [Student’s t-test]).",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "CsLOB1 promoter GUS fusion (PCsLOB1-GUS)",
+          "normalized": ["CsLOB1 promoter (PCsLOB1)", "Cs9g12620 promoter (PCs9g12620)"],
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11321762-C4",
+    "paper_id": "PMC11321762",
+    "claim_type": "primary_experimental",
+    "doi": "10.7554/eLife.91684",
+    "pmid": "39136681",
+    "pmcid": "PMC11321762",
+    "title": "Xanthomonas citri subsp. citri type III effector PthA4 directs the dynamical expression of a putative citrus carbohydrate-binding protein gene for canker formation",
+    "authors": [
+      "Xinyu Chen",
+      "Huasong Zou",
+      "Tao Zhuo",
+      "Wei Rou",
+      "Wei Wu",
+      "Xiaojing Fan"
+    ],
+    "journal": "eLife",
+    "pub_date": "2024-08-13",
+    "pub_year": 2024,
+    "effector_names": ["PthA4"],
+    "bacterial_species": "Xanthomonas citri subsp. citri strain 29-1",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Citrus sinensis"],
+    "assay_systems": [
+      "Saccharomyces cerevisiae AH109 yeast two-hybrid (Y2H) assay",
+      "in_vitro GST pull-down (E. coli BL21(DE3) purified proteins)",
+      "Nicotiana benthamiana transient expression (split-luciferase, GUS, and luciferase assays)",
+      "native host leaf infiltration (Citrus sinensis with Xcc 29-1, 049, 049E, 049E/pthA4)"
+    ],
+    "host_targets_or_substrates": ["CsLOB1 (Cs7g27640.1)"],
+    "biochemical_activity_or_function": "Physically interacts with host transcription factor CsLOB1 and exerts dose-dependent feedback suppression on CsLOB1-driven Cs9g12620 promoter activation",
+    "experimental_methods": [
+      "yeast two-hybrid (Y2H)",
+      "GST pull-down and anti-MBP Western blot",
+      "split-luciferase complementation assay",
+      "dose-gradient agroinfiltration luciferase assay",
+      "time-course qRT-PCR (0, 5, 10 dpi)"
+    ],
+    "key_claim": "PthA4 physically interacts with CsLOB1 (confirmed by Y2H, GST pull-down, and split-luciferase assays) and suppresses CsLOB1-induced Cs9g12620 promoter activity in a dose-dependent manner; correspondingly, during Xcc 29-1, Xcc 049, and Xcc 049E/pthA4 infections of Citrus sinensis, Cs9g12620 transcript levels decline from 5 to 10 dpi while pthA4 and CsLOB1 continue rising.",
+    "quantitative_or_control_evidence": "MBP-PthA4 was pulled down by GST-CsLOB1 but not GST control (3 replicates); Agrobacterium OD600 gradient of PthA4-FLAG (0.05, 0.1, 0.2, 0.4, 0.6) progressively suppressed PCs9g12620-LUC + CsLOB1 signal (n=3, ANOVA p < 0.01); in C. sinensis infections, pthA4 and CsLOB1 peaked at 10 dpi whereas Cs9g12620 (plus pectin esterase orange1.1t02719 and expansin cs9g15150) declined vs 5 dpi (ANOVA p < 0.01). Note: text states Xcc 29-1 grew 1.5-fold at 10 vs 5 dpi, whereas Fig. 5F plots ~7.0 to ~7.4 log10 CFU/cm^2 (~2.5-fold).",
+    "section_locator": "Results, Figures 5B-G and 6A-C, pages 8-13",
+    "data_accessions_or_code": ["CitrusGenomeDB:Cs7g27640.1", "CitrusGenomeDB:Cs9g12620"],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC11321762",
+      "file_path": "t3epedia/downloads/PMC11321762/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "In a GST pull-down assay, GST-CsLOB1 successfully pulled down MBP-PthA4. In the control lane, the GST tag did not pull down MBP-PthA4 (Figure 6B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In a GST pull-down assay, GST-CsLOB1 successfully pulled down MBP-PthA4. In the control lane, the GST tag did not pull down MBP-PthA4 (Figure 6B).",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "PthA4",
+          "normalized": ["PthA4"],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "Xcc 29-1",
+          "normalized": "Xanthomonas citri subsp. citri strain 29-1",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "OD600 values of 0.05, 0.1, 0.2, and 0.4. The results showed that the efficiency of suppression correlated with the high level of expression of PthA4-FLAG (Figure 5C).",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "CsLOB1",
+          "normalized": ["CsLOB1 (Cs7g27640.1)"],
+          "page_number": 10
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11321762-C5",
+    "paper_id": "PMC11321762",
+    "claim_type": "primary_experimental",
+    "doi": "10.7554/eLife.91684",
+    "pmid": "39136681",
+    "pmcid": "PMC11321762",
+    "title": "Xanthomonas citri subsp. citri type III effector PthA4 directs the dynamical expression of a putative citrus carbohydrate-binding protein gene for canker formation",
+    "authors": [
+      "Xinyu Chen",
+      "Huasong Zou",
+      "Tao Zhuo",
+      "Wei Rou",
+      "Wei Wu",
+      "Xiaojing Fan"
+    ],
+    "journal": "eLife",
+    "pub_date": "2024-08-13",
+    "pub_year": 2024,
+    "effector_names": ["PthA4"],
+    "bacterial_species": "Xanthomonas citri subsp. citri strain 29-1",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Citrus sinensis"],
+    "assay_systems": [
+      "native host transient overexpression (Citrus sinensis leaves, OD600=0.01)",
+      "Citrus sinensis CTV33-induced gene silencing and Xcc challenge (10^7 CFU/ml)"
+    ],
+    "host_targets_or_substrates": ["Cs9g12620"],
+    "biochemical_activity_or_function": "PthA4-mediated citrus canker symptom formation and in planta bacterial growth require the downstream host gene Cs9g12620",
+    "experimental_methods": [
+      "Agrobacterium-mediated transient overexpression in citrus leaves",
+      "transmission electron microscopy (TEM) of leaf cross sections",
+      "CTV33 virus-induced gene silencing",
+      "bacterial CFU growth assays (2, 4, and 6 dpi)",
+      "qRT-PCR"
+    ],
+    "key_claim": "Transient overexpression of Cs9g12620 in Citrus sinensis induces yellowing, hypertrophy, and spongy mesophyll compaction resembling weaker PthA4 symptoms, whereas CTV33-induced silencing of Cs9g12620 (~70% transcript reduction) attenuates canker symptoms and reduces bacterial growth of WT Xcc 29-1, Xcc 049, and complemented Xcc 049E/pthA4 (but not TAL-free 049E).",
+    "quantitative_or_control_evidence": "Cs9g12620 transcripts were reduced by ~70% in CTV33-silenced plants (n=3, Student's t-test, **p < 0.01); Xcc 29-1 growth was significantly lower at 2, 4, and 6 dpi (**p < 0.01 in Fig. 7E) and induced Cs9g12620, CsLOB1, and pthA4 levels decreased by 38%, 15%, and 16% respectively; at 6 dpi in silenced plants, Xcc 049 (**p < 0.01) and 049E/pthA4 (*p < 0.05) reached lower titers while TAL-free 049E showed no difference (nd).",
+    "section_locator": "Results, Figure 7A-H, pages 10, 12, and 14-16",
+    "data_accessions_or_code": ["CitrusGenomeDB:Cs9g12620"],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC11321762",
+      "file_path": "t3epedia/downloads/PMC11321762/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "target_text": "This demonstrated expression of pthA4 in 049E did not restore bacterial virulence on Cs9g12620-silenced plants.",
+      "fields": {
+        "key_claim": {
+          "target_text": "This demonstrated expression of pthA4 in 049E did not restore bacterial virulence on Cs9g12620-silenced plants.",
+          "page_number": 14
+        },
+        "effector_names": {
+          "target_text": "pthA4",
+          "normalized": ["PthA4"],
+          "page_number": 14
+        },
+        "bacterial_species": {
+          "target_text": "Xcc 29-1",
+          "normalized": "Xanthomonas citri subsp. citri strain 29-1",
+          "page_number": 14
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The transcript level of Cs9g12620 was then verified to be reduced by approximately 70% in the gene-silenced C. sinensis plants (Figure 7C).",
+          "page_number": 12
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Cs9g12620",
+          "normalized": ["Cs9g12620"],
+          "page_number": 14
+        }
+      }
+    }
+  }
+]

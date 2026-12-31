@@ -1,0 +1,487 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.06.02.729563-C1",
+    "paper_id": "biorxiv_10.64898_2026.06.02.729563",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.06.02.729563",
+    "server": "biorxiv",
+    "v1_date": "2026-06-03",
+    "title": "Neutrophil degranulation and extracellular ROS production are inactivated by Yersinia pseudotuberculosis YopE through a SKAP2 independent pathway",
+    "authors": [
+      "Leus PA",
+      "Manan Mejias CM",
+      "Ren A",
+      "de la Rosa M",
+      "Lofgren E",
+      "Bunnell SC",
+      "Sykes DB",
+      "Mecsas J"
+    ],
+    "effector_names": [
+      "YopE",
+      "YopH",
+      "YopO",
+      "YopJ",
+      "YopM"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain YPIII pIB1",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Cas9-GFP-ER-HoxB8-derived murine neutrophil (CG12-PMN) spectral flow cytometry"
+    ],
+    "host_targets_or_substrates": [
+      "CD63+ primary granule mobilization pathway"
+    ],
+    "biochemical_activity_or_function": "Redundant and individually partial effector-mediated inhibition of neutrophil CD63 plasma membrane mobilization by YopH, YopE, and YopO.",
+    "experimental_methods": [
+      "Cas9-GFP-ER-HoxB8 myeloid progenitor immortalization and pXPR-011 reporter validation",
+      "pCVD442 allelic exchange single, double, triple, and Yop-only mutants",
+      "spectral flow cytometry (Cytek Aurora) for surface CD63, CD11b, and Gr-1",
+      "one-way ANOVA and mixed-effects analysis with Tukey's test"
+    ],
+    "key_claim": "In Cas9-GFP-ER-HoxB8-derived CG12-PMNs (94.4% pXPR-011 GFP-editing efficiency), Yersinia pseudotuberculosis YPIII pIB1 WT blocks CD63 surface mobilization to uninfected levels whereas Δ5 and ΔyopEHO trigger high mobilization (>50% CD63+); single and double deletions among yopE, yopH, and yopO remain inhibitory, and native-locus Yop-only strains each partially block mobilization (H-only to ~50% of Δ5; E-only and O-only modestly and significantly).",
+    "quantitative_or_control_evidence": "pXPR-011 editing: 94.1% pool, 94.4% CG12 clone vs 98.2% GFP+ WT-ER-HoxB8 control; CD63 assays represent n = 6-8 (Figure 2A, C) or n = 3-5 (Figure 2B) biological replicates with 2-3 technical replicates each (one-way ANOVA / mixed-effects analysis + Tukey's test).",
+    "section_locator": "Results, Figures 1A-E and 2A-C, Table 1, pages 7-10, 30, 35, and 40-41",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Establishes a Cas9-GFP-ER-HoxB8 neutrophil system and maps combinatorial genetic redundancy across Yersinia YopE, YopH, and YopO—an effector family and host cell type absent from the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.06.02.729563",
+      "file_path": "t3epreprints/downloads/10.64898_2026.06.02.729563/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "Infection with a triple deletion mutant, ∆yopEHO, induced levels of CD63 plasma membrane localization comparable to Yptb-∆5 infected levels (Fig. 2B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Infection with a triple deletion mutant, ∆yopEHO, induced levels of CD63 plasma membrane localization comparable to Yptb-∆5 infected levels (Fig. 2B).",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a single cell clone derived from the Cas9-GFP-ER-HoxB8 pool, also exhibited robust Cas9 activity with 94.4% of cells losing GFP expression (Fig. 1D).",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "Infection with “H-only” (∆yopEMOJ) resulted in the most potent blockage of CD63 plasma membrane localization to approximately half of the CD63 mobilization observed in a Yptb-∆5 infection (Fig. 2C).",
+          "page_number": 9,
+          "normalized": [
+            "YopE",
+            "YopH",
+            "YopO",
+            "YopJ",
+            "YopM"
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "JM301 YPIII pIB1",
+          "page_number": 30,
+          "normalized": "Yersinia pseudotuberculosis strain YPIII pIB1"
+        },
+        "assay_systems": {
+          "target_text": "After infection, cells were stained, fixed, and analyzed on Aurora Cytek Spectral Cytometer.",
+          "page_number": 35,
+          "normalized": [
+            "Cas9-GFP-ER-HoxB8-derived murine neutrophil (CG12-PMN) spectral flow cytometry"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.06.02.729563-C2",
+    "paper_id": "biorxiv_10.64898_2026.06.02.729563",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.06.02.729563",
+    "server": "biorxiv",
+    "v1_date": "2026-06-03",
+    "title": "Neutrophil degranulation and extracellular ROS production are inactivated by Yersinia pseudotuberculosis YopE through a SKAP2 independent pathway",
+    "authors": [
+      "Leus PA",
+      "Manan Mejias CM",
+      "Ren A",
+      "de la Rosa M",
+      "Lofgren E",
+      "Bunnell SC",
+      "Sykes DB",
+      "Mecsas J"
+    ],
+    "effector_names": [
+      "YopE",
+      "YopH",
+      "YopO",
+      "YopJ",
+      "YopM"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain YPIII pIB1",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "single-cell-cloned Cas9-GFP-ER-HoxB8 KO-PMN panel (13 genes) spectral flow cytometry"
+    ],
+    "host_targets_or_substrates": [
+      "PLCgamma2",
+      "SYK",
+      "SLP-76",
+      "BTK",
+      "RhoG",
+      "CYBB"
+    ],
+    "biochemical_activity_or_function": "Host neutrophil signaling requirements (integrin-proximal kinases/adaptors and RhoG) supporting basal and Yptb-Δ5-induced CD63 plasma membrane mobilization.",
+    "experimental_methods": [
+      "lentiviral CRISPR/Cas9 sgRNA knockout and single-cell cloning",
+      "permeabilized total CD63 flow cytometry control",
+      "surface CD63 gMFI spectral flow cytometry (one-way ANOVA + Dunnett's test)"
+    ],
+    "key_claim": "Across 13 single-cell-cloned Cas9-ER-HoxB8 KO-PMN lines, deletions of Plcg2, Syk, Slp76, Btk, and Rhog (plus the Cybb single-cell clone) significantly reduce surface CD63 levels following Yptb-Δ5 infection relative to CG12-PMN and eGFP-KO controls without reducing total permeabilized CD63 protein; all 13 KO lines retain 4- to 12-fold Δ5-induced CD63 mobilization that WT Yptb completely blocks.",
+    "quantitative_or_control_evidence": "n = 7-8 biological replicates for basal, Δ5-infected, and fold-change surface CD63 gMFI (Figure 3A, C, D); n = 2-3 for total permeabilized CD63 (Figure 3B); eGFP-KO editing control; one-way ANOVA with Dunnett's test.",
+    "section_locator": "Results, Figure 3A-D, pages 10-13, 36, and 42",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Characterizes 13 genetically edited neutrophil clones with eGFP-KO and total-protein controls, identifying RhoG alongside integrin-pathway factors (PLCgamma2, SYK, SLP-76, BTK) as contributors to Yptb-Δ5-triggered CD63 mobilization."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.06.02.729563",
+      "file_path": "t3epreprints/downloads/10.64898_2026.06.02.729563/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "The absence of Syk, Plcg2, Slp76, and Btk demonstrated a significant defect in CD63 mobilization after infection with Yptb-∆5 compared to CG12-PMN and eGFP-KO (Fig. 3C)",
+      "fields": {
+        "key_claim": {
+          "target_text": "The absence of Syk, Plcg2, Slp76, and Btk demonstrated a significant defect in CD63 mobilization after infection with Yptb-∆5 compared to CG12-PMN and eGFP-KO (Fig. 3C)",
+          "page_number": 12
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Importantly, WT-Yptb effectively blocked CD63 plasma membrane localization in all KO cell lines (Fig. 3D).",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "In addition, Cybb and Rhog also played important roles in regulating levels of CD63 on the membrane (Fig. 3C).",
+          "page_number": 12,
+          "normalized": [
+            "PLCgamma2",
+            "SYK",
+            "SLP-76",
+            "BTK",
+            "RhoG",
+            "CYBB"
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "JM301 YPIII pIB1",
+          "page_number": 30,
+          "normalized": "Yersinia pseudotuberculosis strain YPIII pIB1"
+        },
+        "effector_names": {
+          "target_text": "YPIII pIB1 ∆yopEMOJH (∆5)",
+          "page_number": 30,
+          "normalized": [
+            "YopE",
+            "YopH",
+            "YopO",
+            "YopJ",
+            "YopM"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.06.02.729563-C3",
+    "paper_id": "biorxiv_10.64898_2026.06.02.729563",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.06.02.729563",
+    "server": "biorxiv",
+    "v1_date": "2026-06-03",
+    "title": "Neutrophil degranulation and extracellular ROS production are inactivated by Yersinia pseudotuberculosis YopE through a SKAP2 independent pathway",
+    "authors": [
+      "Leus PA",
+      "Manan Mejias CM",
+      "Ren A",
+      "de la Rosa M",
+      "Lofgren E",
+      "Bunnell SC",
+      "Sykes DB",
+      "Mecsas J"
+    ],
+    "effector_names": [
+      "YopE",
+      "YopH",
+      "YopO"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain YPIII pIB1",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "dual-genetics KO-PMN by Yop-only Relative Yop Potency flow cytometry screen"
+    ],
+    "host_targets_or_substrates": [
+      "SKAP2",
+      "SLP-76",
+      "PLCgamma2",
+      "RhoG",
+      "CYBB",
+      "PYK2",
+      "SYK",
+      "BTK"
+    ],
+    "biochemical_activity_or_function": "Reciprocal pathway targeting separating YopE (enhanced in SKAP2-, SLP-76-, and PLCgamma2-deficient PMNs) from YopH (enhanced in RhoG-, CYBB-, and PYK2-deficient PMNs).",
+    "experimental_methods": [
+      "paired host-KO x single-Yop genetic interaction screen",
+      "Relative Yop Potency normalization against Δ5 and CG12-PMN",
+      "RM one-way ANOVA followed by Dunnett's test (n = 6)"
+    ],
+    "key_claim": "Relative Yop Potency profiling across 13 KO-PMN lines shows that YopE-only exhibits significantly enhanced suppression of CD63 mobilization in Skap2-, Slp76-, and Plcg2-KO PMNs (known YopH-targeted signaling nodes), whereas YopH-only exhibits enhanced suppression in Rhog-, Cybb-, and Pyk2-KO PMNs (including the YopE target RhoG); both effectors show increased potency in Syk- and Btk-KO PMNs, while YopO-only shows no enhanced potency across the panel.",
+    "quantitative_or_control_evidence": "n = 6 biological replicates (2-6 technical replicates each); RM one-way ANOVA with Dunnett's test comparing each KO-PMN against eGFP-KO control (Figure 4B-D).",
+    "section_locator": "Results, Figure 4A-D, pages 13-15, 26, 36, and 43",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Applies a quantitative dual-genetics interaction matrix (13 cloned KO-PMN lines x 3 Yop-only strains, n = 6) to resolve reciprocal pathway specificity between YopE and YopH, offering a reusable effector-epistasis framework."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.06.02.729563",
+      "file_path": "t3epreprints/downloads/10.64898_2026.06.02.729563/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "target_text": "YopE-only was significantly better at uniquely dampening CD63 plasma membrane localization in the absence of SKAP2, SLP-76, and PLCγ2 (Fig. 4B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "YopE-only was significantly better at uniquely dampening CD63 plasma membrane localization in the absence of SKAP2, SLP-76, and PLCγ2 (Fig. 4B).",
+          "page_number": 14
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "N=6 biological replicates are indicated by a symbol, each biological replicate had 2-6 technical replicates. Statistical analysis was performed by comparing eGFP-KO with KO cell lines using RM One-Way ANOVA followed by Dunnett’s test.",
+          "page_number": 36
+        },
+        "effector_names": {
+          "target_text": "YopH-only was significantly better at uniquely dampening CD63 plasma membrane localization in the absence of RhoG, CYBB, and PYK2 (Fig. 4C).",
+          "page_number": 14,
+          "normalized": [
+            "YopE",
+            "YopH",
+            "YopO"
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "JM301 YPIII pIB1",
+          "page_number": 30,
+          "normalized": "Yersinia pseudotuberculosis strain YPIII pIB1"
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "both YopE-only and YopH-only were more effective at blocking the residual signaling for CD63 mobilization in the SYK-KO and BTK-KO",
+          "page_number": 15
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.06.02.729563-C4",
+    "paper_id": "biorxiv_10.64898_2026.06.02.729563",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.06.02.729563",
+    "server": "biorxiv",
+    "v1_date": "2026-06-03",
+    "title": "Neutrophil degranulation and extracellular ROS production are inactivated by Yersinia pseudotuberculosis YopE through a SKAP2 independent pathway",
+    "authors": [
+      "Leus PA",
+      "Manan Mejias CM",
+      "Ren A",
+      "de la Rosa M",
+      "Lofgren E",
+      "Bunnell SC",
+      "Sykes DB",
+      "Mecsas J"
+    ],
+    "effector_names": [
+      "YopE",
+      "YopH"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain YPIII pIB1",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "SKAP2-KO PMN (F7-3 and F8-4) CD63 flow cytometry, MPO ELISA, isoluminol ROS, and phospho-ERK1/2 immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "ERK1/2",
+      "NADPH oxidase extracellular ROS pathway",
+      "myeloperoxidase (MPO) primary granule release"
+    ],
+    "biochemical_activity_or_function": "SKAP2-independent inhibition of neutrophil primary granule exocytosis (MPO), residual extracellular ROS production, and upstream ERK1/2 phosphorylation by YopE.",
+    "experimental_methods": [
+      "independent sgRNA clone validation (SKAP2-KO F7-3 and F8-4)",
+      "MPO DuoSet ELISA (1 h p.i., MOI 20)",
+      "isoluminol/HRP chemiluminescence ROS assay normalized to Cell Titer Glo 2.0",
+      "phospho-ERK1/2 (Thr202/Tyr204) quantitative Western blotting (5 min p.i.)"
+    ],
+    "key_claim": "In SKAP2-KO PMNs (replicated in independent sgRNA clones F7-3 and F8-4), YopE-only robustly reduces CD63 mobilization, blocks primary-granule MPO release down to WT/uninfected levels, suppresses residual extracellular ROS production, and inhibits ERK1/2 phosphorylation at 5 min p.i. (whereas YopH-only blocks MPO release completely in CG12-PMNs despite partial CD63 inhibition).",
+    "quantitative_or_control_evidence": "Independent SKAP2-KO clone F8-4 replicates F7-3 CD63 potency (one-way ANOVA + Dunnett's); MPO ELISA n = 3-6 biological replicates x 2 technical replicates (mixed-effects + Dunnett's); log-transformed ROS AUC normalized to Cell Titer Glo (two-way ANOVA + Tukey's); p-ERK1/2 normalized to RhoGDI and Δ5 (n = 3, two-way ANOVA + Sidak's).",
+    "section_locator": "Results, Figure 5A-F, pages 15-17, 27-28, 37, and 44",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Corroborates SKAP2-independent YopE action across four distinct functional readouts (CD63 mobilization, MPO exocytosis, extracellular ROS, and ERK1/2 phosphorylation) with an independent second SKAP2 sgRNA clone."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.06.02.729563",
+      "file_path": "t3epreprints/downloads/10.64898_2026.06.02.729563/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "target_text": "However, in the absence of SKAP2, infection with YopE-only blocked MPO release to the same degree as the WT-Yptb condition (Fig. 5B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "However, in the absence of SKAP2, infection with YopE-only blocked MPO release to the same degree as the WT-Yptb condition (Fig. 5B).",
+          "page_number": 15
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "YopE-only had similar impacts on both SKAP2-KO single cell clones (Fig. 5A).",
+          "page_number": 15
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "In a SKAP2-KO, infection with a YopE-only strain blocked ERK activation, demonstrating that the inhibitory activity of YopE occurs upstream of ERK activation",
+          "page_number": 16
+        },
+        "effector_names": {
+          "target_text": "infection with YopH-only effectively blocked MPO release",
+          "page_number": 15,
+          "normalized": [
+            "YopE",
+            "YopH"
+          ]
+        },
+        "assay_systems": {
+          "target_text": "in the absence of SKAP2, infection with YopE-only significantly reduced the remaining extracellular ROS produced (Fig. 5C).",
+          "page_number": 16,
+          "normalized": [
+            "SKAP2-KO PMN (F7-3 and F8-4) CD63 flow cytometry, MPO ELISA, isoluminol ROS, and phospho-ERK1/2 immunoblotting"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.06.02.729563-C5",
+    "paper_id": "biorxiv_10.64898_2026.06.02.729563",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.06.02.729563",
+    "server": "biorxiv",
+    "v1_date": "2026-06-03",
+    "title": "Neutrophil degranulation and extracellular ROS production are inactivated by Yersinia pseudotuberculosis YopE through a SKAP2 independent pathway",
+    "authors": [
+      "Leus PA",
+      "Manan Mejias CM",
+      "Ren A",
+      "de la Rosa M",
+      "Lofgren E",
+      "Bunnell SC",
+      "Sykes DB",
+      "Mecsas J"
+    ],
+    "effector_names": [
+      "YopE"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain YPIII",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "BALB/c WT and Skap2-/- mouse oral and intravenous competitive-index infection models"
+    ],
+    "host_targets_or_substrates": [
+      "SKAP2-independent neutrophil defense axis"
+    ],
+    "biochemical_activity_or_function": "In vivo virulence contribution of YopE during intestinal and systemic mouse colonization independent of host Skap2.",
+    "experimental_methods": [
+      "1:1 oral gavage (2 x 10^9 CFU) and intravenous (1,000 CFU) co-infections",
+      "small intestinal contents and spleen competitive-index plating (3 dpi)",
+      "one-way ANOVA with Dunnett's comparison test on log-transformed CI"
+    ],
+    "key_claim": "In 3-day competitive-index infections of BALB/c WT and Skap2-/- mice, Yptb ΔyopE remains significantly attenuated relative to WT (kanR) in small intestinal contents after oral infection and in spleens after intravenous infection, with no statistically significant rescue in Skap2-/- mice relative to isogenic WT/WT competition controls.",
+    "quantitative_or_control_evidence": "Female 8-11 week BALB/c WT vs Skap2-/- mice; oral gavage (2 x 10^9 CFU total) and i.v. (1,000 CFU total); 100 colonies patched per sample for kanamycin resistance; log-transformed CI analyzed by one-way ANOVA with Dunnett's test (** p < 0.01; Figure 6A-B).",
+    "section_locator": "Results, Figure 6A-B, pages 17, 28, 37-38, and 45",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Tests SKAP2-independent YopE virulence directly in both oral and systemic murine infection models alongside isogenic WT/WT competition controls, validating the ex vivo Cas9-ER-HoxB8 neutrophil screen findings in vivo."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.06.02.729563",
+      "file_path": "t3epreprints/downloads/10.64898_2026.06.02.729563/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 17,
+      "target_text": "Intravenous administration of Yptb similarly demonstrated that ∆yopE was defective in colonizing the spleen in the systemic infection model in both the BALB/c WT and Skap2-/- mice (Fig. 6B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Intravenous administration of Yptb similarly demonstrated that ∆yopE was defective in colonizing the spleen in the systemic infection model in both the BALB/c WT and Skap2-/- mice (Fig. 6B).",
+          "page_number": 17
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "CI values were log transformed and statistical significance was calculated using One-Way ANOVA followed by Dunnett’s comparison test. P-value **< 0.01.",
+          "page_number": 38
+        },
+        "native_hosts": {
+          "target_text": "Female BALB/c 8 to 11 week old mice (Charles River Laboratory) or Skap2-/-",
+          "page_number": 28,
+          "normalized": [
+            "Mus musculus",
+            "Homo sapiens"
+          ]
+        },
+        "effector_names": {
+          "target_text": "WS125c YPIII ∆yopE",
+          "page_number": 30,
+          "normalized": [
+            "YopE"
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "JM301 YPIII pIB1",
+          "page_number": 30,
+          "normalized": "Yersinia pseudotuberculosis strain YPIII"
+        }
+      }
+    }
+  }
+]

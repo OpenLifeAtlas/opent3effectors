@@ -1,0 +1,494 @@
+[
+  {
+    "paper_id": "PMC13055249",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/spectrum.03871-25",
+    "pmid": "41733340",
+    "pmcid": "PMC13055249",
+    "title": "XopA: a novel type III secretion system effector in Xenorhabdus that modulates host cell responses through apoptosis, autophagy, and immune evasion.",
+    "authors": [
+      "Xiyin Huang",
+      "Xingya Dong",
+      "Chen Li",
+      "Jiajie Xie",
+      "Yunjun Sun",
+      "Yibo Hu",
+      "Liqiu Xia",
+      "Qiang Tu",
+      "Youming Zhang",
+      "Shengbiao Hu"
+    ],
+    "journal": "Microbiology spectrum",
+    "pub_date": "2026-02-24",
+    "pub_year": 2026,
+    "bacterial_species": "Xenorhabdus stockiae strain HN_xs01",
+    "interaction_mode": "pathogen_invertebrate",
+    "native_hosts": [
+      "insects (entomopathogenic host)",
+      "entomopathogenic nematodes (symbiotic partner)"
+    ],
+    "claim_id": "PMC13055249-C1",
+    "effector_names": [
+      "XopA"
+    ],
+    "assay_systems": [
+      "HeLa cell transient transfection (pEGFP-XopA)",
+      "MTT viability assay",
+      "flow cytometry (Annexin V/PI)",
+      "immunoblot analysis"
+    ],
+    "host_targets_or_substrates": [
+      "Caspase-3",
+      "PARP"
+    ],
+    "biochemical_activity_or_function": "YopJ-family effector inducing cytotoxicity and apoptosis in HeLa cells; conserved residue C158 is required for full cytotoxicity",
+    "experimental_methods": [
+      "Lipofectamine 3000 plasmid transfection",
+      "site-directed mutagenesis (Q152A, S154A, C158A, L163A, N183A)",
+      "MTT assay",
+      "colony formation",
+      "Caspase-3 activity kit",
+      "PARP immunoblot",
+      "Annexin V-AF647/PI flow cytometry"
+    ],
+    "key_claim": "Transient expression of pEGFP-XopA in HeLa cells reduces viability, increases Caspase-3 activity threefold, promotes PARP cleavage, and yields 61.3% late apoptotic cells (Q2) at 18 h; only the C158A mutation restores MTT viability to empty-vector levels and yields the lowest apoptosis rate (40.4% in Fig 1g plot).",
+    "quantitative_or_control_evidence": "Fig 1f MTT assay (5 replicates/group, 3 repeats; C158A vs Empty vector ns, vs WT ****P<0.0001); Fig 1g-h flow cytometry Q2 61.3% (WT) vs 40.4% (C158A, ****P<0.0001; note C158A remains above baseline); Mock and Empty vector pEGFP-N1 negative controls.",
+    "section_locator": "Results, Figure 1a-h, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC13055249",
+      "file_path": "t3epedia/downloads/PMC13055249/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "only the mutation at the C158 site restored cell viability to levels comparable to the empty vector control (Fig. 1f).",
+      "fields": {
+        "key_claim": {
+          "target_text": "only the mutation at the C158 site restored cell viability to levels comparable to the empty vector control (Fig. 1f).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "XopA",
+          "normalized": [
+            "XopA"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "X. stockiae HN_xs01",
+          "normalized": "Xenorhabdus stockiae strain HN_xs01",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the apoptosis rate of HeLa cells reached 61.3% after XopA expression for 18 h (Fig. 1g and h).",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "threefold increase in intracellular Caspase-3 levels (Fig. 1c).",
+          "normalized": [
+            "Caspase-3",
+            "PARP"
+          ],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "XopA induced apoptosis of HeLa cells.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC13055249",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/spectrum.03871-25",
+    "pmid": "41733340",
+    "pmcid": "PMC13055249",
+    "title": "XopA: a novel type III secretion system effector in Xenorhabdus that modulates host cell responses through apoptosis, autophagy, and immune evasion.",
+    "authors": [
+      "Xiyin Huang",
+      "Xingya Dong",
+      "Chen Li",
+      "Jiajie Xie",
+      "Yunjun Sun",
+      "Yibo Hu",
+      "Liqiu Xia",
+      "Qiang Tu",
+      "Youming Zhang",
+      "Shengbiao Hu"
+    ],
+    "journal": "Microbiology spectrum",
+    "pub_date": "2026-02-24",
+    "pub_year": 2026,
+    "bacterial_species": "Xenorhabdus stockiae strain HN_xs01",
+    "interaction_mode": "pathogen_invertebrate",
+    "native_hosts": [
+      "insects (entomopathogenic host)",
+      "entomopathogenic nematodes (symbiotic partner)"
+    ],
+    "claim_id": "PMC13055249-C2",
+    "effector_names": [
+      "XopA"
+    ],
+    "assay_systems": [
+      "HeLa cell transient transfection (pEGFP-XopA)",
+      "HEK-293T cell transient transfection",
+      "confocal immunofluorescence microscopy",
+      "transmission electron microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "LC3",
+      "autophagosomes",
+      "Caspase-3"
+    ],
+    "biochemical_activity_or_function": "Induces autophagy (LC3-I to LC3-II conversion, LC3 puncta, double-membrane autophagosomes) downstream of caspase/apoptosis activation",
+    "experimental_methods": [
+      "LC3 immunoblot",
+      "anti-LC3 immunofluorescence",
+      "TEM",
+      "pharmacological inhibitors (Z-VAD-fmk, 3-MA, CQ)",
+      "MDC staining",
+      "qRT-PCR (Caspase-3, ATG-5)"
+    ],
+    "key_claim": "Expression of pEGFP-XopA in HeLa cells induces LC3-I to LC3-II conversion, ~118 LC3 puncta per cell (vs ~62 under serum starvation), and double-membrane autophagosomes; Z-VAD-fmk reduces Cleaved Caspase-3, LC3-II, and MDC fluorescence, whereas chloroquine (CQ) significantly decreases cell viability.",
+    "quantitative_or_control_evidence": "Fig 2c: 5 groups x 5 fields of view, mean ± SD (~118 puncta/cell in pEGFP-XopA vs serum starvation positive control, ****P<0.0001). Fig 3a (3 independent experiments): Z-VAD and 3-MA raise viability vs DMSO; CQ lowers viability (****P<0.0001). Fig 3d (2 independent experiments): Z-VAD and 3-MA lower Q2 late apoptosis, CQ ns vs DMSO.",
+    "section_locator": "Results, Figure 2a-d and Figure 3a-f, pages 3-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC13055249",
+      "file_path": "t3epedia/downloads/PMC13055249/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Quantitative analysis confirmed that the average number of LC3 puncta per cell was approximately 118 in XopA-expressing cells, nearly double that of the serum-starved control group (Fig. 2c).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the average number of LC3 puncta per cell was approximately 118 in XopA-expressing cells, nearly double that of the serum-starved control group (Fig. 2c).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "XopA",
+          "normalized": [
+            "XopA"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "X. stockiae HN_xs01",
+          "normalized": "Xenorhabdus stockiae strain HN_xs01",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The data presented in the chart represents the average value of five result groups, with each group consisting of data from five fields of view.",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "significant conversion of LC3-I to LC3-II in cells expressing XopA (Fig. 2a)",
+          "normalized": [
+            "LC3",
+            "autophagosomes",
+            "Caspase-3"
+          ],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "XopA-induced autophagy is positively regulated by apoptosis",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC13055249",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/spectrum.03871-25",
+    "pmid": "41733340",
+    "pmcid": "PMC13055249",
+    "title": "XopA: a novel type III secretion system effector in Xenorhabdus that modulates host cell responses through apoptosis, autophagy, and immune evasion.",
+    "authors": [
+      "Xiyin Huang",
+      "Xingya Dong",
+      "Chen Li",
+      "Jiajie Xie",
+      "Yunjun Sun",
+      "Yibo Hu",
+      "Liqiu Xia",
+      "Qiang Tu",
+      "Youming Zhang",
+      "Shengbiao Hu"
+    ],
+    "journal": "Microbiology spectrum",
+    "pub_date": "2026-02-24",
+    "pub_year": 2026,
+    "bacterial_species": "Xenorhabdus stockiae strain HN_xs01",
+    "interaction_mode": "pathogen_invertebrate",
+    "native_hosts": [
+      "insects (entomopathogenic host)",
+      "entomopathogenic nematodes (symbiotic partner)"
+    ],
+    "claim_id": "PMC13055249-C3",
+    "effector_names": [
+      "XopA"
+    ],
+    "assay_systems": [
+      "HeLa cell transient transfection (pEGFP-XopA)",
+      "RAW264.7 cell transient transfection",
+      "dia-PASEF LC-MS/MS lysine acetylomics",
+      "RNA-seq transcriptomics"
+    ],
+    "host_targets_or_substrates": [
+      "host lysine-acetylated proteome (917 upregulated Kac sites, 608 downregulated Kac sites)"
+    ],
+    "biochemical_activity_or_function": "Alters host global lysine acetylation (Kac) profile and transcriptome upon ectopic expression (no cell-free enzyme assay or C158A Kac control performed)",
+    "experimental_methods": [
+      "dia-PASEF LC-MS/MS acetyl-proteomics (timsTOF Pro 2)",
+      "RNA sequencing",
+      "GO/KEGG enrichment analysis"
+    ],
+    "key_claim": "Eighteen hours after pEGFP-XopA transfection in HeLa cells, quantitative Kac proteomics identifies 917 upregulated lysine acetylation sites (446 at 1.5-2.0x and 471 at >2.0x vs empty vector) and 608 downregulated sites (177 at <0.5x and 431 at 0.5-0.667x); RNA-seq in RAW264.7 cells shows enrichment in regulation, immunity, and signaling pathways.",
+    "quantitative_or_control_evidence": "n=3 replicates shown in Fig 4d heatmap (XopA_1-3 vs CK_1-3 empty vector control); Fig 4g site counts: Q1=177 (<0.5), Q2=431 (0.5-0.667), Q3=446 (1.5-2.0), Q4=471 (>2.0); Q3+Q4=917. Caveat: catalytic mutant C158A was not tested in acetylomics or RNA-seq.",
+    "section_locator": "Results, Figure 4a-h, pages 7-8",
+    "data_accessions_or_code": [
+      "GSA:CRA036646"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC13055249",
+      "file_path": "t3epedia/downloads/PMC13055249/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "A detailed statistical analysis identified 917 sites with markedly upregulated acetylation modification levels (Fig. 4g).",
+      "fields": {
+        "key_claim": {
+          "target_text": "A detailed statistical analysis identified 917 sites with markedly upregulated acetylation modification levels (Fig. 4g).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "XopA",
+          "normalized": [
+            "XopA"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "X. stockiae HN_xs01",
+          "normalized": "Xenorhabdus stockiae strain HN_xs01",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "HeLa cells expressing an empty vector were used as control.",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the acetylation profile of host cells (Fig. 4d).",
+          "normalized": [
+            "host lysine-acetylated proteome (917 upregulated Kac sites, 608 downregulated Kac sites)"
+          ],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "XopA induced significant alterations in the acetylation profile of host cells",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC13055249",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/spectrum.03871-25",
+    "pmid": "41733340",
+    "pmcid": "PMC13055249",
+    "title": "XopA: a novel type III secretion system effector in Xenorhabdus that modulates host cell responses through apoptosis, autophagy, and immune evasion.",
+    "authors": [
+      "Xiyin Huang",
+      "Xingya Dong",
+      "Chen Li",
+      "Jiajie Xie",
+      "Yunjun Sun",
+      "Yibo Hu",
+      "Liqiu Xia",
+      "Qiang Tu",
+      "Youming Zhang",
+      "Shengbiao Hu"
+    ],
+    "journal": "Microbiology spectrum",
+    "pub_date": "2026-02-24",
+    "pub_year": 2026,
+    "bacterial_species": "Xenorhabdus stockiae strain HN_xs01",
+    "interaction_mode": "pathogen_invertebrate",
+    "native_hosts": [
+      "insects (entomopathogenic host)",
+      "entomopathogenic nematodes (symbiotic partner)"
+    ],
+    "claim_id": "PMC13055249-C4",
+    "effector_names": [
+      "XopA"
+    ],
+    "assay_systems": [
+      "HeLa cell transient transfection (pEGFP-XopA)",
+      "immunoblot analysis",
+      "ELISA (acetyl-CoA)"
+    ],
+    "host_targets_or_substrates": [
+      "IκB (NF-κB pathway)",
+      "ERK (MAPK pathway)"
+    ],
+    "biochemical_activity_or_function": "Suppresses IL-1β-stimulated p-IκB and EGF-stimulated p-ERK activation at 18 h while causing transient early p-ERK activation and a 7 h acetyl-CoA peak",
+    "experimental_methods": [
+      "IL-1β and EGF stimulation",
+      "anti-p-ERK and anti-p-IκB immunoblots",
+      "acetyl-CoA ELISA time-course"
+    ],
+    "key_claim": "At 18 h post-transfection in HeLa cells, pEGFP-XopA suppresses both IL-1β-induced p-IκB and EGF-induced p-ERK compared with empty vector; during earlier time points (5-9 h), p-ERK rises transiently before declining alongside an acetyl-CoA peak at 7 h.",
+    "quantitative_or_control_evidence": "Empty vector controls ± IL-1β or EGF (Fig 5e); Fig 5g acetyl-CoA ELISA shows peak at XopA-7h (****P<0.0001 vs CK). Note: p.9 prose mentions p-IκB in Fig 5f time-course, but Fig 5f blot displays only p-ERK and β-actin.",
+    "section_locator": "Results, Figure 5e-g, pages 9-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC13055249",
+      "file_path": "t3epedia/downloads/PMC13055249/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "using EGF and IL-1β to induce MAPK and NF-κB activation, respectively, demonstrated that XopA effectively suppressed the activation of both pathways (Fig. 5e).",
+      "fields": {
+        "key_claim": {
+          "target_text": "using EGF and IL-1β to induce MAPK and NF-κB activation, respectively, demonstrated that XopA effectively suppressed the activation of both pathways (Fig. 5e).",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "XopA",
+          "normalized": [
+            "XopA"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "X. stockiae HN_xs01",
+          "normalized": "Xenorhabdus stockiae strain HN_xs01",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the peak concentration of acetyl-CoA was reached 7 h post-XopA transfection (Fig. 5g).",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "expression levels of p-ERK and p-IκB",
+          "normalized": [
+            "IκB (NF-κB pathway)",
+            "ERK (MAPK pathway)"
+          ],
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "XopA suppresses host cell inflammatory and global responses",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC13055249",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/spectrum.03871-25",
+    "pmid": "41733340",
+    "pmcid": "PMC13055249",
+    "title": "XopA: a novel type III secretion system effector in Xenorhabdus that modulates host cell responses through apoptosis, autophagy, and immune evasion.",
+    "authors": [
+      "Xiyin Huang",
+      "Xingya Dong",
+      "Chen Li",
+      "Jiajie Xie",
+      "Yunjun Sun",
+      "Yibo Hu",
+      "Liqiu Xia",
+      "Qiang Tu",
+      "Youming Zhang",
+      "Shengbiao Hu"
+    ],
+    "journal": "Microbiology spectrum",
+    "pub_date": "2026-02-24",
+    "pub_year": 2026,
+    "bacterial_species": "Xenorhabdus stockiae strain HN_xs01",
+    "interaction_mode": "pathogen_invertebrate",
+    "native_hosts": [
+      "insects (entomopathogenic host)",
+      "entomopathogenic nematodes (symbiotic partner)"
+    ],
+    "claim_id": "PMC13055249-C5",
+    "effector_names": [
+      "XopA"
+    ],
+    "assay_systems": [
+      "HeLa cell transient transfection (pEGFP-XopA)",
+      "EGFP co-immunoprecipitation + LC-MS",
+      "confocal immunofluorescence microscopy",
+      "transmission electron microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "Actin, cytoplasmic 1 (P60709)",
+      "HSP90-beta (P08238)"
+    ],
+    "biochemical_activity_or_function": "Associates with host actin (top Co-IP/MS hit; tubulin absent from Co-IP/MS table), induces microtubule/tubulin disruption and mitochondrial signal loss, and inhibits extracellular vesicle (EV) secretion",
+    "experimental_methods": [
+      "EGFP-bead co-IP",
+      "in-gel digestion + LTQ XL mass spectrometry",
+      "immunofluorescence (Tubulin-Alex, Mito-Tracker)",
+      "TEM EV counting"
+    ],
+    "key_claim": "Co-IP/MS of pEGFP-XopA from HeLa cells identifies cytoplasmic actin 1 (UniProt P60709, score 2469, 23 peptides) as the top co-precipitating protein (followed by HSP90-beta, P08238, score 2064, 35 peptides); XopA expression also disrupts tubulin architecture and significantly lowers extracellular vesicle (EV) counts per cell on TEM.",
+    "quantitative_or_control_evidence": "Fig 6e MS scores: P60709 Actin (2469, 99.9%, 23 peptides), P08238 HSP90-beta (2064, 99.9%, 35 peptides); Mock/Empty vector negative controls. Fig 6h TEM EV counts: 10 randomly selected fields of view (mean ± SD, pEGFP-XopA vs CK/Empty vector ****P<0.0001). Caveat: tubulin is absent from Fig 6e Co-IP/MS table.",
+    "section_locator": "Results, Figure 6b-h, pages 9-12",
+    "data_accessions_or_code": [
+      "UniProt:P60709",
+      "UniProt:P08238"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC13055249",
+      "file_path": "t3epedia/downloads/PMC13055249/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "Electron microscopy further revealed a significant reduction in the number of extracellular vesicles (EVs) in the presence of XopA (Fig. 6g and h).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Electron microscopy further revealed a significant reduction in the number of extracellular vesicles (EVs) in the presence of XopA (Fig. 6g and h).",
+          "page_number": 12
+        },
+        "effector_names": {
+          "target_text": "XopA",
+          "normalized": [
+            "XopA"
+          ],
+          "page_number": 12
+        },
+        "bacterial_species": {
+          "target_text": "X. stockiae HN_xs01",
+          "normalized": "Xenorhabdus stockiae strain HN_xs01",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Ten fields of view are randomly selected for counting.",
+          "page_number": 12
+        },
+        "host_targets_or_substrates": {
+          "target_text": "identified actin as the principal intracellular binding partner of XopA (Fig. 6d and e).",
+          "normalized": [
+            "Actin, cytoplasmic 1 (P60709)",
+            "HSP90-beta (P08238)"
+          ],
+          "page_number": 10
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "indicative of cytoskeletal depolymerization, and a notable attenuation of the red fluorescence of labeled mitochondria",
+          "page_number": 12
+        }
+      }
+    }
+  }
+]

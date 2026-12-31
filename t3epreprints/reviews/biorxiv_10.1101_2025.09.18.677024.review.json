@@ -1,0 +1,47 @@
+{
+  "preprint_id": "biorxiv_10.1101_2025.09.18.677024",
+  "doi": "10.1101/2025.09.18.677024",
+  "title": "Enteropathogenic Escherichia coli manipulates the host exocyst complex to enhance pedestal formation",
+  "server": "biorxiv",
+  "v1_date": "2025-09-18",
+  "bacterial_species": "Enteropathogenic Escherichia coli O127:H6 strains E2348/69 and JPN15",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens"
+  ],
+  "assay_systems": [
+    "HeLa cell infection with exofacial VAMP3-EGFP confocal microscopy",
+    "HeLa cell RNAi knockdown and co-depletion infection assays",
+    "3D confocal Z-stack reconstruction",
+    "Airyscan 2 super-resolution microscopy with arivis Pro 3D segmentation",
+    "serial block face scanning electron microscopy (SBF-SEM)"
+  ],
+  "effector_names": [
+    "EspH",
+    "Tir",
+    "Map",
+    "NleA",
+    "EspF"
+  ],
+  "experimental_outputs_summary": "This preprint demonstrates that enteropathogenic Escherichia coli (EPEC) O127:H6 stimulates polarized recycling-endosome exocytosis via the host exocyst complex (Sec3, Sec6, Sec8, Sec10, Exo70) and SNARE proteins (VAMP3, Stx4) to increase both the frequency and volume of plasma-membrane pedestals on HeLa cells. Exofacial VAMP3-EGFP labeling establishes that pedestal-localized exocytosis depends on the T3SS (escN), intimin (eae), Tir, and Tir Y474 signaling, while RNAi knockdown and Arp3 co-depletion show that exocytosis acts independently and additively with Arp2/3-mediated actin polymerization. A 14-effector deletion screen identifies EspH (strongest effect), NleA, Map, and EspF as contributors to exocytosis induction, and complementation of ΔespH in the BFP-negative JPN15 background restores exocytosis, EGFP-tagged and endogenous Exo70 recruitment, and pedestal formation efficiency. Three-dimensional confocal reconstruction, Airyscan super-resolution volumetry, and SBF-SEM further show that EspH, Sec3, and Stx4 maintain contiguous peripedestal exocytosis and promote pedestal volume, length, and area expansion.",
+  "strengths": [
+    "Combines bacterial genetics—including ΔescN, Δtir, Δeae, Tir Y474F complementation, a 14-effector deletion screen, and pACYC184-espH complementation in JPN15—with permeabilization controls (cytosolic actin-EGFP) and endogenous Exo70 immunolabeling (Fig. 1-2, 8-9, S1, S3-S5).",
+    "Interrogates host exocytosis with a seven-gene exocyst/SNARE RNAi panel (Sec3, Sec6, Sec8, Sec10, Exo70, VAMP3, Stx4), Western blot knockdown verification, F-actin enrichment controls, and dual Arp3 co-depletion epistasis (Fig. 3-7, S2).",
+    "Integrates three orthogonal imaging modalities—3D confocal Z-stacks, Airyscan 2 super-resolution 3D volumetry (75-163 pedestals per condition), and SBF-SEM ultrastructural morphometry—to quantify pedestal architecture across both ΔespH and host Sec3/Stx4 perturbations (Fig. 10-11, S6-S7)."
+  ],
+  "scope_and_context": "Relative to the T3Epedia baseline, which currently contains zero attaching/effacing Escherichia coli effectors (Tir, EspH, Map, NleA, EspF) and zero instances of exocyst-mediated polarized exocytosis, this preprint establishes a new effector-driven membrane-trafficking axis operating alongside Arp2/3 actin remodeling in cultured human HeLa cells. The study draws a parallel between EPEC pedestal expansion and exocyst hijacking previously described for intracellular bacterial protrusions.",
+  "quality_tier": "Rigorous Multi-Modal",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "No public data repository accession IDs or code repository URLs are stated in this preprint version; plasmid pEGFP-Exo70 cites Addgene #53761 and supplemental movies 1-4 are referenced."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "broad_cross_system",
+    "rationale": "Integrates a 14-effector deletion screen, genetic complementation (Tir Y474F and pACYC184-espH), a seven-gene exocyst/SNARE RNAi panel with Arp3 co-depletion and Western blot confirmation, and orthogonal 3D confocal, Airyscan super-resolution, and SBF-SEM imaging to establish polarized exocytosis as a second host pathway in EPEC pedestal biogenesis absent from T3Epedia."
+  }
+}

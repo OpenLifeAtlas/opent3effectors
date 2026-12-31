@@ -1,0 +1,50 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.06.02.729563",
+  "doi": "10.64898/2026.06.02.729563",
+  "title": "Neutrophil degranulation and extracellular ROS production are inactivated by Yersinia pseudotuberculosis YopE through a SKAP2 independent pathway",
+  "server": "biorxiv",
+  "v1_date": "2026-06-03",
+  "bacterial_species": "Yersinia pseudotuberculosis strain YPIII pIB1",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens",
+    "Mus musculus"
+  ],
+  "assay_systems": [
+    "Cas9-GFP-ER-HoxB8-derived murine neutrophil (CG12-PMN) and 13 single-cell-cloned KO-PMN lines",
+    "spectral flow cytometry for surface and total CD63 mobilization",
+    "myeloperoxidase (MPO) DuoSet ELISA and isoluminol extracellular ROS chemiluminescence",
+    "phospho-ERK1/2 (Thr202/Tyr204) quantitative Western blotting",
+    "BALB/c WT and Skap2-/- mouse oral and intravenous competitive-index infection models"
+  ],
+  "effector_names": [
+    "YopE",
+    "YopH",
+    "YopO",
+    "YopJ",
+    "YopM"
+  ],
+  "experimental_outputs_summary": "This preprint establishes a Cas9-GFP-ER-HoxB8 myeloid progenitor platform (clone CG12, 94.4% editing efficiency) to generate 13 single-cell-cloned knockout neutrophil (KO-PMN) lines and interrogate them against Yersinia pseudotuberculosis YPIII pIB1 deletion and native-locus single-Yop strains. Combinatorial deletions show redundant suppression of CD63 plasma membrane mobilization by YopH, YopE, and YopO, while Yptb-Δ5 infection of KO-PMNs implicates PLCgamma2, SYK, SLP-76, BTK, RhoG, and CYBB in CD63 mobilization. Dual-genetics Relative Yop Potency profiling reveals reciprocal pathway targeting: YopE-only displays enhanced suppression in Skap2-, Slp76-, and Plcg2-KO PMNs, whereas YopH-only displays enhanced suppression in Rhog-, Cybb-, and Pyk2-KO PMNs. In SKAP2-KO PMNs (replicated across independent sgRNA clones F7-3 and F8-4), YopE-only suppresses CD63 mobilization, primary-granule MPO release, residual extracellular ROS, and ERK1/2 phosphorylation, and competitive-index oral and intravenous infections in BALB/c WT and Skap2-/- mice corroborate SKAP2-independent YopE virulence.",
+  "strengths": [
+    "Validated Cas9-GFP-ER-HoxB8 neutrophil editing platform (pXPR-011 editing 94.4% in CG12, eGFP-KO control, and 13 single-cell-cloned KO-PMN lines verified by Western blot, flow cytometry, or functional assays; Figures 1 and 3).",
+    "Comprehensive combinatorial bacterial genetics spanning Yptb WT, Δ5, Δ6, single/double/triple deletions of yopE/yopH/yopO, and native-locus Yop-only strains (Figure 2, Table 1).",
+    "Quantitative dual-genetics Relative Yop Potency matrix (n = 6 biological replicates) normalizing each KO-PMN x Yop-only interaction to both Δ5 and parental CG12-PMNs with RM one-way ANOVA and Dunnett's test (Figure 4).",
+    "Four orthogonal functional readouts in SKAP2-KO PMNs (independent sgRNA clones F7-3 and F8-4) spanning CD63 mobilization, MPO release ELISA, Cell Titer Glo-normalized isoluminol ROS, and phospho-ERK1/2 immunoblots (Figure 5).",
+    "Physiological in vivo validation using oral and intravenous competitive-index infections in BALB/c WT and Skap2-/- mice alongside isogenic WT/WT competition controls (Figure 6)."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline of 45 curated VoRs, Yersinia T3SS effectors and neutrophil primary-granule signaling are unrepresented. This preprint introduces YopE, YopH, and YopO alongside a reusable Cas9-ER-HoxB8 dual-genetics neutrophil screening framework connecting effector biochemistry to distinct host innate immune signaling pathways.",
+  "quality_tier": "Strong Experimental",
+  "badges": {
+    "native_host_tested": true,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "Strain lineages and mouse sources are reported in Table 1 and Materials and Methods (The Jackson Laboratory strain #26179 for Rosa26-Cas9 knock-in mice); supplementary table S1 and figures S1-S5 are referenced as accompanying files."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Integrates a reusable Cas9-ER-HoxB8 KO-PMN platform, combinatorial Yersinia Yop genetics, four orthogonal neutrophil antimicrobial readouts, and oral/intravenous murine competitive-index infections to separate SKAP2-independent YopE activity from YopH-targeted signaling relative to the T3Epedia baseline."
+  }
+}

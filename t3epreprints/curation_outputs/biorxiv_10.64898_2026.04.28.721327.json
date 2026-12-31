@@ -1,0 +1,906 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.04.28.721327-C1",
+    "preprint_id": "biorxiv_10.64898_2026.04.28.721327",
+    "paper_id": "biorxiv_10.64898_2026.04.28.721327",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.04.28.721327",
+    "server": "biorxiv",
+    "v1_date": "2026-05-01",
+    "title": "The Shigella E3 ubiquitin ligase IpaH7.8 reprograms host kinase signaling to suppress NOX2-dependent oxidative burst responses in human monocytes",
+    "authors": [
+      "Karagöz T",
+      "Ngueya Yango I",
+      "Norkowski S",
+      "Teschke Y",
+      "Körner B",
+      "Fernandes J",
+      "Boergeling Y",
+      "Dersch P",
+      "Rüter C"
+    ],
+    "effector_names": [
+      "IpaH7.8"
+    ],
+    "bacterial_species": "Shigella flexneri strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cells",
+      "HEK293T cells",
+      "THP-1-derived macrophages",
+      "flow cytometry quenched uptake assay",
+      "confocal microscopy",
+      "subcellular fractionation"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Autonomous T3SS-independent cell-penetrating effector that enters human cells via its N-terminal two-α-helix protein transduction domain (aa 1–57) using lipid-raft- and actin-dependent macropinocytosis, traffics through Rab5/Rab7/CD63 compartments, and reaches the cytosol.",
+    "experimental_methods": [
+      "trypan-blue-quenched flow cytometry (n = 3)",
+      "endocytic inhibitor panel (cytochalasin D, amiloride, dynasore, MβCD, nocodazole)",
+      "naphthofluorescein pH-sensitive endosomal escape assay",
+      "cytoplasmic/membrane fractionation with GAPDH and TF-R markers"
+    ],
+    "key_claim": "Recombinant Shigella flexneri IpaH7.8 (rIpaH7.8) enters HeLa, HEK293T, and THP-1 cells autonomously via its N-terminal α-helical protein transduction domain (aa 1–57; sufficient to deliver GFP cargo), depends on temperature, actin, macropinocytosis, and lipid rafts, and escapes endosomes into the cytosol.",
+    "quantitative_or_control_evidence": "Flow cytometry AUC mean ± SD (n = 3, one-way ANOVA with Tukey post hoc): rIpaH7.8 and ΔC vs Medium (**p < 0.01) and vs ΔN (*p < 0.05 / **p < 0.01, Fig. 2C); Cytochalasin D, Amiloride, MβCD, and Nocodazole significantly reduced uptake (****p < 0.0001) whereas Dynasore was ns (Fig. 2E); naphthofluorescein signal exceeded BSA control (**p < 0.01 in Fig. 2F).",
+    "section_locator": "Results, pages 9-11, Figure 2A-G, Supplemental Figures S1-S2",
+    "data_accessions_or_code": [
+      "UniProt:P18014"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Establishes T3SS-independent cell-penetrating cytosolic delivery of the canonical LPX effector IpaH7.8 via its N-terminal 2αH PTD using orthogonal deletion (ΔN, ΔC), cargo-fusion (2αH-IpaH7.8-GFP), temperature, pharmacological inhibitor, tracer co-localization, naphthofluorescein, and fractionation assays; cell-penetrating effectors are unrepresented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.04.28.721327",
+      "license": "CC BY",
+      "oa_status": "green",
+      "download_source": "pmc_s3",
+      "file_path": "t3epreprints/downloads/10.64898_2026.04.28.721327/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "The C-terminal truncation mutant (ΔC), which lacks E3 ubiquitin ligase (NEL) activity, was efficiently internalized, whereas the N-terminal deletion variant (ΔN) displayed markedly reduced uptake",
+      "fields": {
+        "key_claim": {
+          "target_text": "This 2αH-IpaH7.8-GFP construct was efficiently taken up by host cells, comparable to the positive control 2αH-YopM-GFP",
+          "page_number": 10,
+          "box": {
+            "x": 0.1156,
+            "y": 0.0803,
+            "width": 0.769,
+            "height": 0.0898
+          },
+          "rects": [
+            {
+              "x": 0.6708,
+              "y": 0.0803,
+              "width": 0.2137,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.1131,
+              "width": 0.762,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.1459,
+              "width": 0.1081,
+              "height": 0.0242
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "we characterize the Shigella flexneri LPX effector IpaH7.8",
+          "normalized": [
+            "IpaH7.8"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.2853,
+            "y": 0.2168,
+            "width": 0.5406,
+            "height": 0.0242
+          },
+          "rects": [
+            {
+              "x": 0.2853,
+              "y": 0.2168,
+              "width": 0.5406,
+              "height": 0.0242
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "domain architecture of IpaH7.8 (strain M90T)",
+          "page_number": 50,
+          "box": {
+            "x": 0.4762,
+            "y": 0.8059,
+            "width": 0.3498,
+            "height": 0.0211
+          },
+          "rects": [
+            {
+              "x": 0.4762,
+              "y": 0.8059,
+              "width": 0.3498,
+              "height": 0.0211
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Pharmacological inhibition revealed that Cytochalasin D and Amiloride, which interfere with actin polymerization and macropinocytosis, significantly impaired uptake",
+          "page_number": 10,
+          "box": {
+            "x": 0.1156,
+            "y": 0.3098,
+            "width": 0.7691,
+            "height": 0.057
+          },
+          "rects": [
+            {
+              "x": 0.1156,
+              "y": 0.3098,
+              "width": 0.7691,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.3426,
+              "width": 0.6885,
+              "height": 0.0242
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Subcellular fractionation further confirmed the presence of rIpaH7.8 in the cytoplasmic fraction",
+          "page_number": 10,
+          "box": {
+            "x": 0.1156,
+            "y": 0.8015,
+            "width": 0.7691,
+            "height": 0.057
+          },
+          "rects": [
+            {
+              "x": 0.2103,
+              "y": 0.8015,
+              "width": 0.6744,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.8343,
+              "width": 0.1893,
+              "height": 0.0242
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.04.28.721327-C2",
+    "preprint_id": "biorxiv_10.64898_2026.04.28.721327",
+    "paper_id": "biorxiv_10.64898_2026.04.28.721327",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.04.28.721327",
+    "server": "biorxiv",
+    "v1_date": "2026-05-01",
+    "title": "The Shigella E3 ubiquitin ligase IpaH7.8 reprograms host kinase signaling to suppress NOX2-dependent oxidative burst responses in human monocytes",
+    "authors": [
+      "Karagöz T",
+      "Ngueya Yango I",
+      "Norkowski S",
+      "Teschke Y",
+      "Körner B",
+      "Fernandes J",
+      "Boergeling Y",
+      "Dersch P",
+      "Rüter C"
+    ],
+    "effector_names": [
+      "IpaH7.8"
+    ],
+    "bacterial_species": "Shigella flexneri strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in vitro ubiquitination assay",
+      "THP-1-derived macrophages",
+      "ASC::GFP THP-1 reporter cells",
+      "primary human monocytes",
+      "primary human monocyte-derived macrophages (hMDMs)"
+    ],
+    "host_targets_or_substrates": [
+      "GSDMD",
+      "GLMN"
+    ],
+    "biochemical_activity_or_function": "Novel E3 ubiquitin ligase (NEL) that selectively polyubiquitinates cytosolic human GSDMD (and not GLMN) after autonomous entry to suppress LPS+nigericin-triggered IL-1β secretion downstream of ASC speck assembly.",
+    "experimental_methods": [
+      "in vitro E1/E2 (UbcH5b)/HA-Ub assay",
+      "3xFLAG-bead pull-down from THP-1 lysates",
+      "TUBE agarose pull-down with USP2 deubiquitinase assay",
+      "ASC::GFP flow-cytometry speck assay and human IL-1β ELISA"
+    ],
+    "key_claim": "After T3SS-independent entry, full-length rIpaH7.8—but not catalytically deleted rIpaH7.8ΔC—selectively polyubiquitinates endogenous GSDMD (while leaving GLMN unmodified) and significantly suppresses LPS+nigericin-induced IL-1β release in THP-1 macrophages and primary human monocytes without altering ASC::GFP speck formation.",
+    "quantitative_or_control_evidence": "THP-1 IL-1β ELISA (duplicates from 3 independent experiments, one-way ANOVA with Tukey post hoc): rIpaH7.8 vs LPS+Nigericin and vs rIpaH7.8ΔC (****p < 0.0001 in Fig. 3E); primary human monocyte uptake n = 7 donors (**p < 0.01 to ****p < 0.0001, Fig. 3H); primary monocyte IL-1β ELISA n = 6 donors (*p < 0.05 vs rIpaH7.8ΔC, Fig. 3I).",
+    "section_locator": "Results, pages 11-12, Figure 3B-I, Supplemental Figure S3",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Demonstrates retained cytosolic NEL E3 ligase catalysis of autonomously delivered rIpaH7.8 across biochemical, THP-1, and primary human monocyte assays with ΔC, rGFP, USP2, and caspase-inhibitor controls; bacterial NEL E3 ligases targeting human GSDMD are not yet represented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.04.28.721327",
+      "license": "CC BY",
+      "oa_status": "green",
+      "download_source": "pmc_s3",
+      "file_path": "t3epreprints/downloads/10.64898_2026.04.28.721327/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "analysis revealed pronounced polyubiquitination of GSDMD, particularly its N-terminal pore-forming unit/fragment (PFU), in cells treated with catalytically active rIpaH7.8, whereas GLMN was unaffected",
+      "fields": {
+        "key_claim": {
+          "target_text": "catalytically active rIpaH7.8, but not its ΔC mutant, significantly reduced IL-1β release upon LPS and Nigericin stimulation",
+          "page_number": 12,
+          "box": {
+            "x": 0.1156,
+            "y": 0.7032,
+            "width": 0.7687,
+            "height": 0.057
+          },
+          "rects": [
+            {
+              "x": 0.2329,
+              "y": 0.7032,
+              "width": 0.6514,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.7359,
+              "width": 0.4373,
+              "height": 0.0242
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the full-length rIpaH7.8 and its N-terminal deletion variant (ΔN) catalyzed the formation of polyubiquitin chains",
+          "normalized": [
+            "IpaH7.8"
+          ],
+          "page_number": 11,
+          "box": {
+            "x": 0.1156,
+            "y": 0.507,
+            "width": 0.7693,
+            "height": 0.057
+          },
+          "rects": [
+            {
+              "x": 0.5104,
+              "y": 0.507,
+              "width": 0.3745,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.5398,
+              "width": 0.6458,
+              "height": 0.0242
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "both GLMN, a known regulatory component of SCF-type E3 complexes [3], and Gasdermin D (GSDMD), a key executor of pyroptosis [9], physically interact with rIpaH7.8 independent of its catalytic activity",
+          "page_number": 11,
+          "box": {
+            "x": 0.1156,
+            "y": 0.6382,
+            "width": 0.7692,
+            "height": 0.0898
+          },
+          "rects": [
+            {
+              "x": 0.372,
+              "y": 0.6382,
+              "width": 0.5127,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.6709,
+              "width": 0.7692,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.7037,
+              "width": 0.6144,
+              "height": 0.0242
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "analysis of ASC::GFP reporter cells revealed that speck formation, characteristic of inflammasome assembly [29], was not affected by rIpaH7.8 treatment",
+          "page_number": 12,
+          "box": {
+            "x": 0.1156,
+            "y": 0.4737,
+            "width": 0.7691,
+            "height": 0.0898
+          },
+          "rects": [
+            {
+              "x": 0.4733,
+              "y": 0.4737,
+              "width": 0.4115,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.5065,
+              "width": 0.7691,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.5392,
+              "width": 0.2059,
+              "height": 0.0242
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.04.28.721327-C3",
+    "preprint_id": "biorxiv_10.64898_2026.04.28.721327",
+    "paper_id": "biorxiv_10.64898_2026.04.28.721327",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.04.28.721327",
+    "server": "biorxiv",
+    "v1_date": "2026-05-01",
+    "title": "The Shigella E3 ubiquitin ligase IpaH7.8 reprograms host kinase signaling to suppress NOX2-dependent oxidative burst responses in human monocytes",
+    "authors": [
+      "Karagöz T",
+      "Ngueya Yango I",
+      "Norkowski S",
+      "Teschke Y",
+      "Körner B",
+      "Fernandes J",
+      "Boergeling Y",
+      "Dersch P",
+      "Rüter C"
+    ],
+    "effector_names": [
+      "IpaH7.8"
+    ],
+    "bacterial_species": "Shigella flexneri strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "primary human monocytes (ex vivo, LPS-stimulated)",
+      "bulk poly(A)-enriched Illumina RNA-seq"
+    ],
+    "host_targets_or_substrates": [
+      "NCF1",
+      "NCF1B",
+      "CD24",
+      "IL10",
+      "LMAN2L",
+      "YIPF6",
+      "RUFY4"
+    ],
+    "biochemical_activity_or_function": "Catalytically (NEL-) dependent transcriptional reprogramming across four gene clusters suppressing immune-effector, vesicular-trafficking, and NOX2-subunit transcripts while elevating regulatory genes in LPS-stimulated human monocytes.",
+    "experimental_methods": [
+      "Illumina NovaSeq X Plus PE150 poly(A) RNA-seq (3 donor pools of 3 donors per condition)",
+      "pairwise DEG intersection filtering (p <= 0.05)",
+      "Euclidean Z-score clustering and clusterProfiler GO enrichment"
+    ],
+    "key_claim": "Bulk RNA-seq of LPS-stimulated primary human monocytes (GSE324547) identifies ~250 DEGs between rIpaH7.8 and catalytically deleted rIpaH7.8ΔC clustering into four NEL-dependent expression patterns, including downregulation of NOX2 subunits NCF1 and NCF1B and trafficking regulators (YIPF6, LMAN2L, RUFY4) alongside upregulation of CD24 and IL10.",
+    "quantitative_or_control_evidence": "Three biological replicates per condition (each pooled from 3 donors, 6 h treatment, p <= 0.05); Supplemental Table 1 reports rIpaH7.8 vs rIpaH7.8ΔC log2FC values of -0.819 (p = 8.31E-05) for NCF1, -0.977 (p = 0.010) for NCF1B, +2.958 (p = 0.022) for CD24, -1.582 (p = 0.020) for YIPF6, -1.764 (p = 0.017) for LMAN2L, and -1.905 (p = 0.008) for RUFY4.",
+    "section_locator": "Results, pages 13-18, Figures 4-5, Supplemental Table 1",
+    "data_accessions_or_code": [
+      "GEO:GSE324547"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Provides a public, donor-pooled RNA-seq dataset (GSE324547) separating NEL-dependent from NEL-independent transcriptional effects of IpaH7.8 in primary human monocytes and linking effector catalysis to NOX2-subunit and vesicular-trafficking transcript modulation."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.04.28.721327",
+      "license": "CC BY",
+      "oa_status": "green",
+      "download_source": "pmc_s3",
+      "file_path": "t3epreprints/downloads/10.64898_2026.04.28.721327/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "Comparison of rIpaH7.8 versus rIpaH7.8ΔC under LPS stimulated conditions identified only ~250 DEGs",
+      "fields": {
+        "key_claim": {
+          "target_text": "neutrophil cytosolic factor 1 (NCF1) in Cluster 4 and its paralog NCF1b in Cluster 3 were both downregulated only upon rIpaH7.8 treatment in LPS-stimulated monocytes",
+          "page_number": 15,
+          "box": {
+            "x": 0.1156,
+            "y": 0.8343,
+            "width": 0.7689,
+            "height": 0.0898
+          },
+          "rects": [
+            {
+              "x": 0.7894,
+              "y": 0.8343,
+              "width": 0.0951,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.8671,
+              "width": 0.7687,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.8998,
+              "width": 0.664,
+              "height": 0.0242
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "evaluate the overall impact of IpaH7.8 on host gene expression in primary human monocytes",
+          "normalized": [
+            "IpaH7.8"
+          ],
+          "page_number": 13,
+          "box": {
+            "x": 0.1156,
+            "y": 0.2607,
+            "width": 0.7692,
+            "height": 0.057
+          },
+          "rects": [
+            {
+              "x": 0.2333,
+              "y": 0.2607,
+              "width": 0.6515,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.2935,
+              "width": 0.1789,
+              "height": 0.0242
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Bulk poly(A)-enriched RNA-seq was performed using three biological replicates per condition, each consisting of pooled RNA from three independent donors.",
+          "page_number": 55,
+          "box": {
+            "x": 0.1156,
+            "y": 0.6385,
+            "width": 0.7693,
+            "height": 0.0485
+          },
+          "rects": [
+            {
+              "x": 0.8455,
+              "y": 0.6385,
+              "width": 0.0394,
+              "height": 0.0211
+            },
+            {
+              "x": 0.1156,
+              "y": 0.6522,
+              "width": 0.7692,
+              "height": 0.0211
+            },
+            {
+              "x": 0.1156,
+              "y": 0.6659,
+              "width": 0.4342,
+              "height": 0.0211
+            }
+          ]
+        },
+        "data_accessions_or_code": {
+          "target_text": "(RNA seq data GSE324547)",
+          "page_number": 22,
+          "box": {
+            "x": 0.2684,
+            "y": 0.7037,
+            "width": 0.2639,
+            "height": 0.0242
+          },
+          "rects": [
+            {
+              "x": 0.2684,
+              "y": 0.7037,
+              "width": 0.2639,
+              "height": 0.0242
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.04.28.721327-C4",
+    "preprint_id": "biorxiv_10.64898_2026.04.28.721327",
+    "paper_id": "biorxiv_10.64898_2026.04.28.721327",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.04.28.721327",
+    "server": "biorxiv",
+    "v1_date": "2026-05-01",
+    "title": "The Shigella E3 ubiquitin ligase IpaH7.8 reprograms host kinase signaling to suppress NOX2-dependent oxidative burst responses in human monocytes",
+    "authors": [
+      "Karagöz T",
+      "Ngueya Yango I",
+      "Norkowski S",
+      "Teschke Y",
+      "Körner B",
+      "Fernandes J",
+      "Boergeling Y",
+      "Dersch P",
+      "Rüter C"
+    ],
+    "effector_names": [
+      "IpaH7.8"
+    ],
+    "bacterial_species": "Shigella flexneri strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "primary human monocytes (ex vivo, LPS-stimulated)",
+      "PamGene PamChip PTK and STK peptide arrays"
+    ],
+    "host_targets_or_substrates": [
+      "NCF1 (Ser328 peptide)",
+      "VASP peptides",
+      "PRKCD",
+      "PRKCA",
+      "PRKACA",
+      "AKT2",
+      "AKT3",
+      "CAMK2A/B/G"
+    ],
+    "biochemical_activity_or_function": "NEL-dependent reprogramming of host PTK and STK peptide phosphorylation and inferred upstream kinase activity, attenuating PKC/PKA/Akt/CaMKII signaling and NCF1 (Ser328) phosphorylation while restoring select PTK activities relative to LPS and ΔC.",
+    "experimental_methods": [
+      "PamStation12 PamChip PTK (5 µg lysate) and STK (1 µg lysate) arrays",
+      "BioNavigator upstream kinase analysis (median final score > 1.2)"
+    ],
+    "key_claim": "PamGene PTK and STK kinome profiling of LPS-stimulated primary human monocytes identifies 28 NEL-dependent differentially active kinases (rIpaH7.8 vs rIpaH7.8ΔC), including attenuated PRKACA, PRKCA, PRKCD, AKT2/3, CAMK2A/B/G, and MYLK3 alongside elevated PTK7, TXK, FES, EPHA10, and RPS6KL1, and reduced phosphorylation of NCF1 (Ser328) and VASP peptides.",
+    "quantitative_or_control_evidence": "Supplemental Table 3 lists 28 NEL-dependent kinases exceeding median final score > 1.2 (e.g., MYLK3: score 3.854, stat -0.874; PTK7: 2.601, +0.719; PRKACA: 2.322, -0.356; AKT3: 2.088, -0.559; PRKCA: 1.834, -0.412; PRKCD: 1.299, -0.372; RPS6KL1: 1.379, +0.488), contrasted against unstimulated, LPS-only, and LPS + rIpaH7.8ΔC controls.",
+    "section_locator": "Results, pages 18-21, Figure 6A-D, Supplemental Table 3",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Applies peptide-array kinome activity profiling in primary human monocytes to map NEL-dependent shifts across AGC, CMGC, TK, and TKL kinase families and links them to reduced NCF1 (Ser328) phosphorylation, a profiling modality and target axis not represented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.04.28.721327",
+      "license": "CC BY",
+      "oa_status": "green",
+      "download_source": "pmc_s3",
+      "file_path": "t3epreprints/downloads/10.64898_2026.04.28.721327/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "target_text": "Additional regulated phospho-targets included peptides involved in signaling, migration, and cellular stress responses, including NCF1 (Ser328)",
+      "fields": {
+        "key_claim": {
+          "target_text": "catalytically active rIpaH7.8 exhibited lower PTK activity and modulated STK activity in a pattern not observed with the ΔC mutant",
+          "page_number": 19,
+          "box": {
+            "x": 0.1156,
+            "y": 0.8015,
+            "width": 0.7691,
+            "height": 0.0898
+          },
+          "rects": [
+            {
+              "x": 0.6176,
+              "y": 0.8015,
+              "width": 0.2671,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.8343,
+              "width": 0.7691,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.8671,
+              "width": 0.1418,
+              "height": 0.0242
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "IpaH7.8 catalytically reprograms the host kinome by counteracting LPS-induced kinase responses in primary human monocytes",
+          "normalized": [
+            "IpaH7.8"
+          ],
+          "page_number": 18,
+          "box": {
+            "x": 0.1156,
+            "y": 0.5555,
+            "width": 0.7686,
+            "height": 0.0579
+          },
+          "rects": [
+            {
+              "x": 0.1156,
+              "y": 0.5555,
+              "width": 0.7686,
+              "height": 0.0252
+            },
+            {
+              "x": 0.1156,
+              "y": 0.5883,
+              "width": 0.4627,
+              "height": 0.0252
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "List of relevant kinases significantly regulated by rIpaH7.8 treatment (NEL dependent; IpaH7.8 vs. IpaH7.8 ΔC).",
+          "page_number": 80,
+          "box": {
+            "x": 0.3192,
+            "y": 0.0939,
+            "width": 0.1235,
+            "height": 0.0219
+          },
+          "rects": [
+            {
+              "x": 0.3192,
+              "y": 0.0939,
+              "width": 0.1235,
+              "height": 0.0219
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Several central STKs, including PRKACA, PRKCA, SGK1/2, and MYLK3, were attenuated across conditions",
+          "page_number": 20,
+          "box": {
+            "x": 0.1156,
+            "y": 0.7359,
+            "width": 0.7692,
+            "height": 0.057
+          },
+          "rects": [
+            {
+              "x": 0.6656,
+              "y": 0.7359,
+              "width": 0.2192,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.7687,
+              "width": 0.7692,
+              "height": 0.0242
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.04.28.721327-C5",
+    "preprint_id": "biorxiv_10.64898_2026.04.28.721327",
+    "paper_id": "biorxiv_10.64898_2026.04.28.721327",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.04.28.721327",
+    "server": "biorxiv",
+    "v1_date": "2026-05-01",
+    "title": "The Shigella E3 ubiquitin ligase IpaH7.8 reprograms host kinase signaling to suppress NOX2-dependent oxidative burst responses in human monocytes",
+    "authors": [
+      "Karagöz T",
+      "Ngueya Yango I",
+      "Norkowski S",
+      "Teschke Y",
+      "Körner B",
+      "Fernandes J",
+      "Boergeling Y",
+      "Dersch P",
+      "Rüter C"
+    ],
+    "effector_names": [
+      "IpaH7.8"
+    ],
+    "bacterial_species": "Shigella flexneri strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "primary human monocytes (ex vivo, LPS + PMA stimulated)",
+      "DCFDA cellular ROS microplate assay",
+      "STRING and Enrichr KEGG network integration"
+    ],
+    "host_targets_or_substrates": [
+      "NOX2 complex (NCF1/p47phox, p40phox, gp91phox)",
+      "reactive oxygen species (ROS)"
+    ],
+    "biochemical_activity_or_function": "Suppresses NOX2-dependent oxidative burst / intracellular ROS production in primary human monocytes in a catalytic NEL-domain-dependent manner.",
+    "experimental_methods": [
+      "STRING v11.5 and Enrichr KEGG pathway integration",
+      "DCFDA/H2DCFDA fluorescence assay (485/535 nm, CLARIOstar)",
+      "one-way ANOVA with Tukey post hoc"
+    ],
+    "key_claim": "Integrated transcriptomic and kinome profiling converges on downregulation of multiple NOX2 complex components (NCF1/p47phox, p40phox, gp91phox), and catalytically active rIpaH7.8—but not rIpaH7.8ΔC—significantly lowers LPS+PMA-induced intracellular ROS production in primary human monocytes.",
+    "quantitative_or_control_evidence": "DCFDA ROS assay (n = 3, triplicates per well, one-way ANOVA with Tukey post hoc, Fig. 8B): LPS+PMA increased ROS ~3.8-fold vs unstimulated (**p < 0.01); rIpaH7.8 reduced LPS+PMA-induced ROS to ~1.7-fold (*p < 0.05 vs LPS+PMA); rIpaH7.8ΔC showed ~2.6-fold (ns vs LPS+PMA).",
+    "section_locator": "Results, pages 22-23, Figures 7-8",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Functionally links multi-omic convergence on the NOX2-PKC/PKA-NCF1 axis to measurable suppression of phagocyte ROS production by an animal-pathogen T3SS effector, extending oxidative-burst suppression beyond the plant-immunity flg22 ROS assays represented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.04.28.721327",
+      "license": "CC BY",
+      "oa_status": "green",
+      "download_source": "pmc_s3",
+      "file_path": "t3epreprints/downloads/10.64898_2026.04.28.721327/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 23,
+      "target_text": "multiple NOX2 complex components (NCF1/p47phox, p40phox, and gp91phox) were transcriptionally downregulated, indicating a coordinated suppression of the oxidative burst machinery",
+      "fields": {
+        "key_claim": {
+          "target_text": "treatment with rIpaH7.8 significantly reduced LPS-induced ROS levels (Fig 8B). In contrast, the catalytically inactive rIpaH7.8ΔC variant had no significant effect on ROS production.",
+          "page_number": 23,
+          "box": {
+            "x": 0.1156,
+            "y": 0.4081,
+            "width": 0.7691,
+            "height": 0.0898
+          },
+          "rects": [
+            {
+              "x": 0.1995,
+              "y": 0.4081,
+              "width": 0.6853,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.4409,
+              "width": 0.7688,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.4737,
+              "width": 0.2002,
+              "height": 0.0242
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "rIpaH7.8 reduces ROS production in LPS-stimulated human monocytes.",
+          "normalized": [
+            "IpaH7.8"
+          ],
+          "page_number": 61,
+          "box": {
+            "x": 0.1906,
+            "y": 0.3653,
+            "width": 0.5768,
+            "height": 0.0219
+          },
+          "rects": [
+            {
+              "x": 0.1906,
+              "y": 0.3653,
+              "width": 0.5768,
+              "height": 0.0219
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Cellular reactive oxygen species (ROS) production in LPS-stimulated primary human monocytes following 2h PMA stimulation in the presence or absence of rIpaH7.8 or rIpaH7.8ΔC.",
+          "page_number": 61,
+          "box": {
+            "x": 0.1156,
+            "y": 0.4339,
+            "width": 0.7687,
+            "height": 0.0485
+          },
+          "rects": [
+            {
+              "x": 0.8209,
+              "y": 0.4339,
+              "width": 0.0634,
+              "height": 0.0211
+            },
+            {
+              "x": 0.1156,
+              "y": 0.4475,
+              "width": 0.7686,
+              "height": 0.0211
+            },
+            {
+              "x": 0.1156,
+              "y": 0.4612,
+              "width": 0.5372,
+              "height": 0.0211
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "demonstrate that rIpaH7.8-mediated reprogramming of host kinase signaling translates into a measurable suppression of NOX2-dependent oxidative burst responses in human monocytes.",
+          "page_number": 23,
+          "box": {
+            "x": 0.1156,
+            "y": 0.4737,
+            "width": 0.7699,
+            "height": 0.0898
+          },
+          "rects": [
+            {
+              "x": 0.5378,
+              "y": 0.4737,
+              "width": 0.3466,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.5065,
+              "width": 0.7699,
+              "height": 0.0242
+            },
+            {
+              "x": 0.1156,
+              "y": 0.5392,
+              "width": 0.5954,
+              "height": 0.0242
+            }
+          ]
+        }
+      }
+    }
+  }
+]

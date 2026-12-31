@@ -1,0 +1,337 @@
+[
+  {
+    "claim_id": "PMC10353436-C1",
+    "paper_id": "PMC10353436",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/iai.00491-22",
+    "pmid": "37347192",
+    "pmcid": "PMC10353436",
+    "title": "Identification and Preliminary Characterization of Novel Type III Secreted Effector Proteins in Chlamydia trachomatis.",
+    "authors": [
+      "Paige N McCaslin",
+      "Shelby E Andersen",
+      "Carolina M Icardi",
+      "Robert Faris",
+      "Brianna Steiert",
+      "Parker Smith",
+      "Jawad Haider",
+      "Mary M Weber"
+    ],
+    "journal": "Infection and immunity",
+    "pub_date": "2023-06-22",
+    "pub_year": 2023,
+    "effector_names": ["CT131", "CT668", "CT691", "CT696", "CT736", "CT768"],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["Yersinia pseudotuberculosis surrogate secretion assay"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Putative T3SS secretion signals (first 40 amino acids) confer supernatant secretion as NPT-FLAG fusions in the surrogate host Y. pseudotuberculosis under low-calcium inducing conditions (with CT668 and CT691 also secreted under inhibiting +Ca2+ conditions).",
+    "experimental_methods": ["bioinformatic screening (SMART, pEffect, Effective T3S, BLAST)", "NPT-FLAG fusion secretion assay", "TCA precipitation", "Western blot"],
+    "key_claim": "Out of 18 bioinformatically selected C. trachomatis candidates, six (CT131, CT668, CT691, CT696, CT736, and CT768) were detected in the supernatant of Y. pseudotuberculosis, with four reported as T3SS-inducing-condition-specific in Results text and CT668/CT691 secreted under both inducing and inhibiting conditions (note: Table 1 lists Yes/Yes for CT696 and CT736).",
+    "quantitative_or_control_evidence": "18 candidate substrates screened using the first 40 aa fused to NPT in Y. pseudotuberculosis grown in -Ca2+ (inducing) or +Ca2+ (inhibiting) medium; 6 secreted in supernatant across 3 independent experiments (Table 1, Fig. 1).",
+    "section_locator": "Results, Table 1, Figure 1, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC10353436",
+      "file_path": "t3epedia/downloads/PMC10353436/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "Using this approach, we identified six putative substrates that are capable of being secreted when using Y. pseudotuberculosis as a surrogate host: CTL0037 (CT668), CTL0060 (CT691), CTL0386 (CT131), CTL0137 (CT768), CTL0065 (CT696), and CTL0105 (CT736) (Fig. 1).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Using this approach, we identified six putative substrates that are capable of being secreted when using Y. pseudotuberculosis as a surrogate host: CTL0037 (CT668), CTL0060 (CT691), CTL0386 (CT131), CTL0137 (CT768), CTL0065 (CT696), and CTL0105 (CT736) (Fig. 1).",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "CTL0037 (CT668), CTL0060 (CT691), CTL0386 (CT131), CTL0137 (CT768), CTL0065 (CT696), and CTL0105 (CT736)",
+          "normalized": ["CT131", "CT668", "CT691", "CT696", "CT736", "CT768"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis serovar L2 (LGV 434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the first 40 amino acids (aa), representing the putative secretion signal, were fused to neomycin phosphotransferase (NPT)",
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "CT696, and CT736) were detected in the supernatant only under T3SS-inducing conditions",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10353436-C2",
+    "paper_id": "PMC10353436",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/iai.00491-22",
+    "pmid": "37347192",
+    "pmcid": "PMC10353436",
+    "title": "Identification and Preliminary Characterization of Novel Type III Secreted Effector Proteins in Chlamydia trachomatis.",
+    "authors": [
+      "Paige N McCaslin",
+      "Shelby E Andersen",
+      "Carolina M Icardi",
+      "Robert Faris",
+      "Brianna Steiert",
+      "Parker Smith",
+      "Jawad Haider",
+      "Mary M Weber"
+    ],
+    "journal": "Infection and immunity",
+    "pub_date": "2023-06-22",
+    "pub_year": 2023,
+    "effector_names": ["CT392", "CT460", "CT537", "CT627", "CT691", "CT736"],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["C. trachomatis native-host HeLa cell infection", "adenylate cyclase (CyaA) translocation assay"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Translocated from C. trachomatis serovar L2 into the HeLa cell cytosol as C-terminal CyaA fusions, elevating host calmodulin-dependent cAMP production.",
+    "experimental_methods": ["CyaA-fusion secretion assay", "competitive cAMP ELISA", "Western blot", "one-way ANOVA"],
+    "key_claim": "In the native-host CyaA translocation assay during HeLa cell infection, six expressed C. trachomatis effector fusions (CT392, CT460, CT537, CT627, CT691, and CT736) significantly elevated cytosolic cAMP levels relative to CyaA alone.",
+    "quantitative_or_control_evidence": "10 expressed CyaA fusions tested at MOI 5, 24 hpi (CT131, CT149, CT503, and CT768 negative/not elevated); 6 positive effectors showed elevated cAMP vs CyaA-only control (CT460/CT537 P < 0.01; CT392/CT627/CT691/CT736 P < 0.0001; 3 independent experiments with 3 replicates).",
+    "section_locator": "Results, Table 2, Figure 2A-B, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC10353436",
+      "file_path": "t3epedia/downloads/PMC10353436/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Significantly elevated levels of cAMP were noted in cells infected with CT392, CT460, CT537, CT627, CT691, and CT736 relative to CyaA alone, indicating secretion (Fig. 2B; Table 2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Significantly elevated levels of cAMP were noted in cells infected with CT392, CT460, CT537, CT627, CT691, and CT736 relative to CyaA alone, indicating secretion (Fig. 2B; Table 2).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "CT392, CT460, CT537, CT627, CT691, and CT736",
+          "normalized": ["CT392", "CT460", "CT537", "CT627", "CT691", "CT736"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis serovar L2 (LGV 434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data are representative of three independent experiments with three replicates (A and B).",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "CT392, CT460, CT537, CT627, CT691, and CT736 exhibited elevated levels of cAMP relative to C. trachomatis expressing CyaA alone",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10353436-C3",
+    "paper_id": "PMC10353436",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/iai.00491-22",
+    "pmid": "37347192",
+    "pmcid": "PMC10353436",
+    "title": "Identification and Preliminary Characterization of Novel Type III Secreted Effector Proteins in Chlamydia trachomatis.",
+    "authors": [
+      "Paige N McCaslin",
+      "Shelby E Andersen",
+      "Carolina M Icardi",
+      "Robert Faris",
+      "Brianna Steiert",
+      "Parker Smith",
+      "Jawad Haider",
+      "Mary M Weber"
+    ],
+    "journal": "Infection and immunity",
+    "pub_date": "2023-06-22",
+    "pub_year": 2023,
+    "effector_names": ["CT149", "CT584"],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["C. trachomatis native-host HeLa cell infection", "beta-lactamase (BlaM/CCF4-AM) FRET translocation assay"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Translocated from C. trachomatis serovar L2 into the host cell cytosol as C-terminal BlaM fusions, cleaving CCF4-AM to shift fluorescence from 535 nm to 460 nm.",
+    "experimental_methods": ["BlaM/TEM1 FRET translocation assay", "Western blot", "one-way ANOVA"],
+    "key_claim": "Among the five expressed C. trachomatis candidate BlaM fusions tested in HeLa cells, only CT149 and CT584 produced a significantly higher 460:535 nm fluorescence ratio than BlaM alone, indicating cytosolic translocation.",
+    "quantitative_or_control_evidence": "5 expressed fusions tested (CT584, CT768, CT736, CT149, CT627) at MOI 5, 24 hpi; positive control CT694/TmeA (P < 0.0001); CT149 and CT584 positive (P < 0.01) while CT627, CT736, and CT768 were not elevated relative to BlaM alone (3 experiments).",
+    "section_locator": "Results, Table 2, Figure 3A-B, pages 4, 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC10353436",
+      "file_path": "t3epedia/downloads/PMC10353436/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "only CT149 and CT584 had a higher 460:535 ratio than C. trachomatis expressing BlaM alone (negative control) (Fig. 3B; Table 2)",
+      "fields": {
+        "key_claim": {
+          "target_text": "only CT149 and CT584 had a higher 460:535 ratio than C. trachomatis expressing BlaM alone (negative control) (Fig. 3B; Table 2)",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "CT149 and CT584",
+          "normalized": ["CT149", "CT584"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis serovar L2 (LGV 434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "CT584, CT768, CT736, CT149, and CT627 were expressed (Fig. 3A)",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "A shift from 535-nm fluorescence to increased 460-nm fluorescence is indicative of secretion into the host cell cytosol.",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10353436-C4",
+    "paper_id": "PMC10353436",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/iai.00491-22",
+    "pmid": "37347192",
+    "pmcid": "PMC10353436",
+    "title": "Identification and Preliminary Characterization of Novel Type III Secreted Effector Proteins in Chlamydia trachomatis.",
+    "authors": [
+      "Paige N McCaslin",
+      "Shelby E Andersen",
+      "Carolina M Icardi",
+      "Robert Faris",
+      "Brianna Steiert",
+      "Parker Smith",
+      "Jawad Haider",
+      "Mary M Weber"
+    ],
+    "journal": "Infection and immunity",
+    "pub_date": "2023-06-22",
+    "pub_year": 2023,
+    "effector_names": ["CT131", "CT149", "CT584", "CT627"],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["C. trachomatis native-host HeLa cell infection", "GSK-FLAG phosphorylation translocation assay"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Translocated into the host cytosol during infection as GSK-FLAG fusions and phosphorylated by host eukaryotic kinases (detected by anti-phospho-GSK immunoblotting); integration across CyaA, BlaM, and GSK classifies CT149, CT584, and CT627 as secreted effectors.",
+    "experimental_methods": ["GSK-FLAG epitope translocation assay", "anti-FLAG immunoprecipitation", "Western blot (anti-GSK and anti-P-GSK)"],
+    "key_claim": "In the GSK-FLAG phosphorylation assay in HeLa cells, CT149, CT131, CT627, and CT584 were secreted whereas CT503 and CT736 showed no detectable phosphorylation; across all three native-host assays, CT149, CT584, and CT627 met the criterion for secreted effectors (positive in at least two assays).",
+    "quantitative_or_control_evidence": "MOI 5, 24 hpi, 3 independent experiments; 4 positive (CT149, CT131, CT627, CT584) and 2 negative (CT503, CT736) in GSK-FLAG IP blot; Table 2 summarizes 3 secreted (CT149, CT584, CT627), 6 possibly secreted (CT131, CT392, CT460, CT537, CT691, CT736), and 2 not secreted (CT503, CT768).",
+    "section_locator": "Results, Table 2, Figure 4, pages 4-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC10353436",
+      "file_path": "t3epedia/downloads/PMC10353436/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "As shown in Fig. 4, CT149, CT131, CT627, and CT584 were secreted, whereas phosphorylation of CT503 and CT736 was not detected, suggesting they are not secreted in this assay.",
+      "fields": {
+        "key_claim": {
+          "target_text": "As shown in Fig. 4, CT149, CT131, CT627, and CT584 were secreted, whereas phosphorylation of CT503 and CT736 was not detected, suggesting they are not secreted in this assay.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "CT149, CT131, CT627, and CT584",
+          "normalized": ["CT131", "CT149", "CT584", "CT627"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis serovar L2 (LGV 434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Candidates secreted in at least two assays were considered secreted, and those positive in only one assay were considered possibly secreted.",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "glycogen synthase kinase (GSK), which is phosphorylated by eukaryotic kinases when relocated to the cytosol",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10353436-C5",
+    "paper_id": "PMC10353436",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/iai.00491-22",
+    "pmid": "37347192",
+    "pmcid": "PMC10353436",
+    "title": "Identification and Preliminary Characterization of Novel Type III Secreted Effector Proteins in Chlamydia trachomatis.",
+    "authors": [
+      "Paige N McCaslin",
+      "Shelby E Andersen",
+      "Carolina M Icardi",
+      "Robert Faris",
+      "Brianna Steiert",
+      "Parker Smith",
+      "Jawad Haider",
+      "Mary M Weber"
+    ],
+    "journal": "Infection and immunity",
+    "pub_date": "2023-06-22",
+    "pub_year": 2023,
+    "effector_names": ["CT392", "CT691"],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["HeLa cell transient ectopic expression", "Saccharomyces cerevisiae galactose-inducible toxicity assay"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "CT392 (DUF1207-containing) localizes to cytoplasmic puncta in HeLa cells and induces eukaryotic cell growth toxicity in S. cerevisiae requiring N-terminal residues 100-200; CT691 localizes to the cytoplasm and is excluded from the nucleus.",
+    "experimental_methods": ["immunofluorescence microscopy", "GFP fusion ectopic expression", "yeast spot-dilution toxicity assay", "truncation mutagenesis"],
+    "key_claim": "When ectopically expressed in HeLa cells, CT392 localizes in cytoplasmic puncta and CT691 is cytoplasmic and excluded from the nucleus; among six tested candidates in S. cerevisiae, only CT392 causes toxicity, which is abolished by N-terminal truncation between amino acids 100 and 200.",
+    "quantitative_or_control_evidence": "3 independent experiments for both HeLa localization and yeast serial-dilution (to 10^-5) toxicity assays; positive control CT105/CteG toxic, CT460/CT537/CT627/CT691/CT736 non-toxic; CT392 -100C modestly reduced toxicity whereas -200N abolished toxicity (Fig. 5, Fig. 6A-B).",
+    "section_locator": "Results, Figures 5 and 6A-B, pages 5-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC10353436",
+      "file_path": "t3epedia/downloads/PMC10353436/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "In contrast, CT392 localized in cytoplasmic puncta whereas CT691 was cytoplasmic and excluded from the nucleus.",
+      "fields": {
+        "key_claim": {
+          "target_text": "In contrast, CT392 localized in cytoplasmic puncta whereas CT691 was cytoplasmic and excluded from the nucleus.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "CT392 localized in cytoplasmic puncta whereas CT691",
+          "normalized": ["CT392", "CT691"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis serovar L2 (LGV 434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Of the six effectors tested here, we demonstrate that only CT392 displayed a toxic phenotype",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "deletion of a region between amino acids 100 and 200 from the N terminus abolished toxicity (Fig. 6B)",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

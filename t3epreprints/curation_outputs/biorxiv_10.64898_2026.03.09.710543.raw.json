@@ -1,0 +1,413 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.03.09.710543-C1",
+    "preprint_id": "biorxiv_10.64898_2026.03.09.710543",
+    "paper_id": "biorxiv_10.64898_2026.03.09.710543",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.03.09.710543",
+    "server": "biorxiv",
+    "v1_date": "2026-03-11",
+    "title": "Effector-triggered stomatal immunity prevents leaf invasion by bacterial pathogens",
+    "authors": [
+      "Av-Shalom TV",
+      "Lai Y",
+      "Singh RA",
+      "Wang DY",
+      "Gohmann R",
+      "Mackey D",
+      "Desveaux D",
+      "Guttman DS"
+    ],
+    "effector_names": [
+      "AvrE1",
+      "AvrE1a"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 surface spray inoculation",
+      "Arabidopsis thaliana pressure syringe infiltration",
+      "in planta CFU bacterial growth assay"
+    ],
+    "host_targets_or_substrates": [
+      "CAR1 (At1g50180)"
+    ],
+    "biochemical_activity_or_function": "Elicits CAR1-dependent pre-invasive effector-triggered immunity specifically during surface inoculation (bypassed by apoplastic pressure infiltration), alongside a CAR1-independent post-invasive growth reduction.",
+    "experimental_methods": [
+      "matched-inoculum surface spray (4x10^8 CFU/mL) vs pressure infiltration (1x10^5 CFU/mL)",
+      "3 dpi leaf-disk CFU plating (n = 6-8 per treatment across 3 biological replicates)",
+      "one-way ANOVA with Tukey-HSD test (adjusted p < 0.05)"
+    ],
+    "key_claim": "In Arabidopsis thaliana, loss of CAR1 (car1-1) increases growth of PtoDC3000::avrE1 (AvrE1a) by ~2 log10 CFU/cm2 following surface inoculation but has no effect following pressure infiltration into the apoplast, whereas AvrE1 still triggers a ~1.5 log10 CAR1-independent growth reduction during pressure infiltration.",
+    "quantitative_or_control_evidence": "Pooled 3 dpi CFU/cm2 across 3 biological replicates (n = 6-8 per treatment, adjusted p < 0.05, ANOVA/Tukey-HSD, Fig. 1A): surface inoculation PtoDC3000::avrE1 grew ~2.5 log10 less than EV on WT (a vs b) and ~2 log10 more on car1-1 than WT (c vs b); pressure infiltration showed WT and car1-1 both at ~1.5 log10 below EV (b vs b).",
+    "section_locator": "Results, page 5, Figure 1A",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Uses matched-inoculum surface versus pressure infections across three replicated experiments with EV and car1-1 controls to spatially separate CAR1-dependent pre-invasive immunity from CAR1-independent post-invasive immunity, extending the AvrE1–CAR1 ETI pair already cataloged in T3Epedia (PMC9135338) to entry-barrier biology."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.03.09.710543",
+      "license": "preprint_open_access",
+      "oa_status": "green",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.03.09.710543v1.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.03.09.710543/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "PtoDC3000::avrE1 grew ~2.5 log10 less than the virulent empty vector control PtoDC3000:::EV at 3 dpi when surface inoculated",
+      "fields": {
+        "key_claim": {
+          "target_text": "PtoDC3000::avrE1 grew ~2 logs more on the car1-1 knock-out line than it did on WT plants.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "carrying the type III secreted effector avrE1 encoded under its native promoter",
+          "normalized": [
+            "AvrE1",
+            "AvrE1a"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato PtoDC3000",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "PtoDC3000::avrE1 grew ~1.5 log less than PtoDC3000::EV on WT plants; however, it did not grow to a higher level on car1-1 plants as observed following surface inoculation",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.03.09.710543-C2",
+    "preprint_id": "biorxiv_10.64898_2026.03.09.710543",
+    "paper_id": "biorxiv_10.64898_2026.03.09.710543",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.03.09.710543",
+    "server": "biorxiv",
+    "v1_date": "2026-03-11",
+    "title": "Effector-triggered stomatal immunity prevents leaf invasion by bacterial pathogens",
+    "authors": [
+      "Av-Shalom TV",
+      "Lai Y",
+      "Singh RA",
+      "Wang DY",
+      "Gohmann R",
+      "Mackey D",
+      "Desveaux D",
+      "Guttman DS"
+    ],
+    "effector_names": [
+      "AvrE1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Bio-Analytic Resource (BAR) Arabidopsis Col-0 expression dataset",
+      "guard-cell-enriched epidermal extracts vs whole-leaf qRT-PCR"
+    ],
+    "host_targets_or_substrates": [
+      "CAR1 (At1g50180)"
+    ],
+    "biochemical_activity_or_function": "Guard-cell-enriched transcript expression of the AvrE1-recognizing NLR CAR1 relative to mesophyll and whole-leaf tissue.",
+    "experimental_methods": [
+      "guard-cell-to-mesophyll expression ratio outlier analysis (>1.5 x IQR above Q3)",
+      "qRT-PCR (modified 2^-ddCt normalized to ACT8 and GAPC2; n = 3 biological replicates x 3 technical replicates)",
+      "Student's t-test"
+    ],
+    "key_claim": "Among 167 Arabidopsis thaliana Col-0 NLR and NLR-like genes surveyed in the Bio-Analytic Resource, 15 are significantly enriched in guard cells over mesophyll—led by CAR1 (At1g50180) ranked third at a 10.3-fold ratio—and qRT-PCR validates strong CAR1 enrichment in guard-cell-enriched epidermal extracts relative to whole leaves.",
+    "quantitative_or_control_evidence": "Supplemental Table 1 reports CAR1 (At1g50180) guard/mesophyll expression ratio = 10.3 (3rd of 15 outliers >1.5 x IQR above Q3); qRT-PCR (3 biological x 3 technical replicates, Fig. 1C): CAR1 and positive control KAT1 significantly higher in guard cells (**p < 0.01, Student's t-test), negative control RPM1 ns.",
+    "section_locator": "Results, page 6, Figure 1B-C, Supplemental Table 1",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Combines genome-wide guard-cell versus mesophyll NLR expression analysis with independent qRT-PCR validation (including KAT1 positive and RPM1 negative controls) to reveal cell-type-enriched deployment of CAR1 alongside 14 additional guard-cell-enriched NLRs."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.03.09.710543",
+      "license": "preprint_open_access",
+      "oa_status": "green",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.03.09.710543v1.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.03.09.710543/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "We found that 15 NLRs (Supplemental Table 1) were significantly overexpressed in guard cells, including CAR1, which ranked third with ~10-fold higher relative expression.",
+      "fields": {
+        "key_claim": {
+          "target_text": "CAR1 transcript abundance is significantly higher in the guard cell tissue compared to the whole leaf, similar to the guard cell marker KAT1",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "At1g50180 CAR1 NB-ARC domain-containing disease resistance protein 10.3",
+          "page_number": 17
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RPM1 transcript abundance was similar in both extracts as predicted from the Bio-Analytical Resource data",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.03.09.710543-C3",
+    "preprint_id": "biorxiv_10.64898_2026.03.09.710543",
+    "paper_id": "biorxiv_10.64898_2026.03.09.710543",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.03.09.710543",
+    "server": "biorxiv",
+    "v1_date": "2026-03-11",
+    "title": "Effector-triggered stomatal immunity prevents leaf invasion by bacterial pathogens",
+    "authors": [
+      "Av-Shalom TV",
+      "Lai Y",
+      "Singh RA",
+      "Wang DY",
+      "Gohmann R",
+      "Mackey D",
+      "Desveaux D",
+      "Guttman DS"
+    ],
+    "effector_names": [
+      "AvrE1",
+      "AvrE1a"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 surface spray inoculation",
+      "confocal stomatal aperture microscopy (Rhodamine 6G)"
+    ],
+    "host_targets_or_substrates": [
+      "CAR1 (At1g50180)",
+      "stomatal guard cells"
+    ],
+    "biochemical_activity_or_function": "Triggers CAR1-dependent sustained stomatal closure at 4 hours post-inoculation, preventing coronatine-associated stomatal reopening.",
+    "experimental_methods": [
+      "Rhodamine 6G fixation and Leica SP8 confocal tile imaging (40x oil)",
+      "stomatal width/length measurement (n > 100 per treatment across 2 biological replicates)",
+      "Kruskal-Wallis test with Dunn's post-hoc test (adjusted p < 0.05)"
+    ],
+    "key_claim": "Whereas surface inoculation with PtoDC3000::EV induces an open-closed-open stomatal cycle across 0, 1, and 4 hpi on wild-type A. thaliana, PtoDC3000::avrE1 maintains closed stomata through 4 hpi, and this sustained closure is abolished in car1-1 plants where apertures match PtoDC3000::EV.",
+    "quantitative_or_control_evidence": "n > 100 stomata per treatment across 2 independent biological replicates (Kruskal-Wallis + Dunn's test, adjusted p < 0.05): on WT, EV returned to 0 h aperture at 4 hpi (a/b/a) while AvrE1a remained closed and further reduced at 4 hpi (a/b/c, Fig. 2B); at 4 hpi (Fig. 2D), WT AvrE1a (b) differed from WT EV (a), whereas car1-1 EV (ac) and car1-1 AvrE1a (c) overlapped.",
+    "section_locator": "Results, pages 6-7, Figure 2A-D",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Directly demonstrates effector-triggered, NLR-dependent maintenance of stomatal closure past 4 hpi with large single-stomata sample sizes (n > 100) and car1-1 genetic controls, introducing a tissue-specific stomatal ETI mechanism not previously represented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.03.09.710543",
+      "license": "preprint_open_access",
+      "oa_status": "green",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.03.09.710543v1.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.03.09.710543/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Like PtoDC3000::EV, PtoDC3000::avrE1 caused stomatal closure at 1 hr after spray infection on WT plants. However, unlike PtoDC3000::EV, the stomata reopening was not observed 4 hrs after infection with PtoDC3000::avrE1",
+      "fields": {
+        "key_claim": {
+          "target_text": "the NLR CAR1 sustains stomatal closure until at least 4 hrs after infection in response to the P. syringae effector AvrE1.",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "response to the P. syringae effector AvrE1",
+          "normalized": [
+            "AvrE1",
+            "AvrE1a"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "stomatal apertures did not differ following inoculation of the two strains on car1-1 plants.",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.03.09.710543-C4",
+    "preprint_id": "biorxiv_10.64898_2026.03.09.710543",
+    "paper_id": "biorxiv_10.64898_2026.03.09.710543",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.03.09.710543",
+    "server": "biorxiv",
+    "v1_date": "2026-03-11",
+    "title": "Effector-triggered stomatal immunity prevents leaf invasion by bacterial pathogens",
+    "authors": [
+      "Av-Shalom TV",
+      "Lai Y",
+      "Singh RA",
+      "Wang DY",
+      "Gohmann R",
+      "Mackey D",
+      "Desveaux D",
+      "Guttman DS"
+    ],
+    "effector_names": [
+      "AvrE1",
+      "AvrE1a"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana bak1-4 and fls2 mutants",
+      "surface spray inoculation vs pressure infiltration",
+      "confocal stomatal aperture microscopy (Rhodamine 6G)"
+    ],
+    "host_targets_or_substrates": [
+      "BAK1",
+      "FLS2",
+      "CAR1 (At1g50180)"
+    ],
+    "biochemical_activity_or_function": "CAR1-mediated stomatal closure and pre-invasive ETI against AvrE1 depend on prior BAK1- and FLS2-mediated pattern-triggered immunity.",
+    "experimental_methods": [
+      "3 dpi leaf-disk CFU assays in bak1-4 and fls2 (3 biological replicates, n = 6-8 per treatment)",
+      "Rhodamine 6G confocal stomatal aperture assay on bak1-4 (n > 100 per treatment)",
+      "Kruskal-Wallis test with Dunn's post-hoc test (adjusted p < 0.05)"
+    ],
+    "key_claim": "In A. thaliana, both the PRR coreceptor BAK1 and the flagellin receptor FLS2 are required for AvrE1-triggered pre-invasive immunity following surface inoculation (while bak1-4 shows no rescue during pressure infiltration), and loss of BAK1 compromises stomatal closure at both 1 and 4 hpi with PtoDC3000::avrE1.",
+    "quantitative_or_control_evidence": "Surface inoculation 3 dpi (Fig. 3A, Fig. S1A–B, Kruskal-Wallis + Dunn's, adj. p < 0.05): WT AvrE1a grouped separately (b/c) from WT EV, car1-1 AvrE1a, bak1-4 AvrE1a, and fls2 AvrE1a (all a/b group restored toward EV); pressure infiltration WT/car1-1/bak1-4 AvrE1a all shared group b; on bak1-4 (Fig. 3C), EV stayed open (a/a/a) and AvrE1a failed to close at 1 or 4 hpi (a/b/ab, slightly wider at 1 hpi).",
+    "section_locator": "Results, pages 7-8, Figure 3A-D, Supplemental Figure 1A-B",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Establishes causal dependence of guard-cell CAR1 ETI on upstream FLS2/BAK1 PTI closure using two PRR-pathway mutants, matched inoculation routes, and direct stomatal aperture imaging, connecting PTI-ETI cooperativity to effector-triggered stomatal defense."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.03.09.710543",
+      "license": "preprint_open_access",
+      "oa_status": "green",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.03.09.710543v1.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.03.09.710543/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "like CAR1, BAK1 was required for AvrE1-triggered immunity only when bacteria were surface inoculated and not during pressure infiltration",
+      "fields": {
+        "key_claim": {
+          "target_text": "stomatal closure was compromised at both 1 and 4 hrs after infection of bak1-4 plants with PtoDC3000::avrE1",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "FLS2 was required for AvrE1-triggered immunity when bacteria were surface inoculated",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "requires prior PTI-induced closure that is dependent on BAK1 and FLS2",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.03.09.710543-C5",
+    "preprint_id": "biorxiv_10.64898_2026.03.09.710543",
+    "paper_id": "biorxiv_10.64898_2026.03.09.710543",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.03.09.710543",
+    "server": "biorxiv",
+    "v1_date": "2026-03-11",
+    "title": "Effector-triggered stomatal immunity prevents leaf invasion by bacterial pathogens",
+    "authors": [
+      "Av-Shalom TV",
+      "Lai Y",
+      "Singh RA",
+      "Wang DY",
+      "Gohmann R",
+      "Mackey D",
+      "Desveaux D",
+      "Guttman DS"
+    ],
+    "effector_names": [
+      "AvrE1"
+    ],
+    "bacterial_species": "Pseudomonas syringae phylogroup 1 strains PtoDC3000, Pma4981, and PtoICMP2844",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 and car1-1 surface spray vs pressure infiltration",
+      "PIDIQ image-based chlorosis quantification (7 dpi)",
+      "core-genome phylogenetic mapping"
+    ],
+    "host_targets_or_substrates": [
+      "CAR1 (At1g50180)"
+    ],
+    "biochemical_activity_or_function": "Endogenous ETI-eliciting AvrE1 alleles carried by natural phylogroup-1 P. syringae isolates are restricted pre-invasively by CAR1 during surface inoculation.",
+    "experimental_methods": [
+      "7 dpi PIDIQ chlorosis quantification (n = 3-4 plants per treatment, Wilcoxon-Mann-Whitney)",
+      "3 dpi matched surface vs pressure CFU assays (3 biological replicates, n = 6-8 per treatment, Wilcoxon-Mann-Whitney)",
+      "maximum-likelihood core-genome phylogeny overlay"
+    ],
+    "key_claim": "Three natural phylogroup-1 Pseudomonas syringae isolates carrying endogenous ETI-eliciting AvrE1 and coronatine (PtoDC3000, Pma4981, and PtoICMP2844) cause significantly greater chlorosis and grow ~0.5 to ~1.0 log10 CFU/cm2 more on car1-1 than on WT A. thaliana after surface inoculation, with no growth difference between genotypes after pressure infiltration.",
+    "quantitative_or_control_evidence": "PIDIQ arcsine % yellow pixels at 7 dpi (n = 3-4, Wilcoxon-Mann-Whitney, Fig. 4C): *p < 0.05 for all three strains on car1-1 vs WT; 3 dpi growth (3 biological replicates, n = 6-8, Fig. 4D): surface inoculation PtoDC3000 (****), Pma4981 (*), PtoICMP2844 (****) higher on car1-1 (~0.5 to ~1 log10 CFU/cm2); pressure infiltration ns for all three strains.",
+    "section_locator": "Results, page 8, Figure 4A-D",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Validates native-expression physiological relevance of CAR1-mediated stomatal immunity across three independent natural P. syringae isolates (without plasmid overexpression) using paired symptom quantification and route-matched CFU assays."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.03.09.710543",
+      "license": "preprint_open_access",
+      "oa_status": "green",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.03.09.710543v1.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.03.09.710543/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "All three strains showed increased growth on car1-1 plants relative to WT when surface inoculated, varying from ~0.5 log CFU/cm2 for PtoDC3000 to ~1 log CFU/cm2 for PtoICMP2844",
+      "fields": {
+        "key_claim": {
+          "target_text": "Surface inoculation revealed that each strain produced more chlorotic disease symptoms on car1-1 plants than on WT",
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "PtoDC3000 and two related strains from phylogroup 1: PtoICMP2844, and Pma4981.",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "growth did not differ between WT and car1-1 for any of the strains following pressure infiltration.",
+          "page_number": 8
+        }
+      }
+    }
+  }
+]

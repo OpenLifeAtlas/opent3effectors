@@ -1,0 +1,472 @@
+[
+  {
+    "claim_id": "PMC8811161-C1",
+    "paper_id": "PMC8811161",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2021.825743",
+    "pmid": "35126337",
+    "pmcid": "PMC8811161",
+    "title": "Arginine GlcNAcylation and Activity Regulation of PhoP by a Type III Secretion System Effector in Salmonella",
+    "authors": [
+      "Juan Xue",
+      "Yuxuan Huang",
+      "Hua Zhang",
+      "Jiaqingzi Hu",
+      "Xing Pan",
+      "Ting Peng",
+      "Jun Lv",
+      "Kun Meng",
+      "Shan Li"
+    ],
+    "journal": "Frontiers in Microbiology",
+    "pub_date": "2022-01-20",
+    "pub_year": 2022,
+    "effector_names": [
+      "SseK1",
+      "SseK2",
+      "SseK3"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in vitro bacterial culture in LPM medium (pH 5.8) vs LB",
+      "qRT-PCR",
+      "whole-cell lysate anti-Arg-GlcNAc immunoblotting"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Upregulation of sseK1/2/3 under SCV-mimicking LPM conditions increases endogenous intra-bacterial Arg-GlcNAcylation",
+    "experimental_methods": [
+      "GEO RNA-seq reanalysis",
+      "qRT-PCR",
+      "Western blotting"
+    ],
+    "key_claim": "Growth of Salmonella Typhimurium SL1344 in SCV-mimicking LPM medium strongly induces sseK1/2/3 expression (with sseK3 upregulated ~80-fold versus LB) and elevates endogenous bacterial Arg-GlcNAcylation.",
+    "quantitative_or_control_evidence": "qRT-PCR at OD600 = 2.0 normalized to gyrB (n = 6 biological replicates, ***P < 0.001, two-tailed Student's t-test) showed ~80-fold induction of sseK3 in LPM versus LB, accompanied by elevated anti-Arg-GlcNAc signal in SL1344 whole-cell lysates.",
+    "section_locator": "Results, Figure 1A-C, pages 4-5",
+    "data_accessions_or_code": [
+      "GEO:GSE49829",
+      "GEO:GSE117256",
+      "NC_016857.1",
+      "NC_016810.1"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC8811161",
+      "file_path": "t3epedia/downloads/PMC8811161/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Especially for sseK3, it was significantly activated in LPM medium with about 80-fold changes (Figure 1B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Especially for sseK3, it was significantly activated in LPM medium with about 80-fold changes (Figure 1B).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "sseK1/2/3",
+          "normalized": [
+            "SseK1",
+            "SseK2",
+            "SseK3"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values are means (bars) ± standard deviations (SD) (error bars) from six biological replicate experiments. ***P < 0.001.",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "increasing the levels of bacterial endogenous Arg-GlcNAcylation.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8811161-C2",
+    "paper_id": "PMC8811161",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2021.825743",
+    "pmid": "35126337",
+    "pmcid": "PMC8811161",
+    "title": "Arginine GlcNAcylation and Activity Regulation of PhoP by a Type III Secretion System Effector in Salmonella",
+    "authors": [
+      "Juan Xue",
+      "Yuxuan Huang",
+      "Hua Zhang",
+      "Jiaqingzi Hu",
+      "Xing Pan",
+      "Ting Peng",
+      "Jun Lv",
+      "Kun Meng",
+      "Shan Li"
+    ],
+    "journal": "Frontiers in Microbiology",
+    "pub_date": "2022-01-20",
+    "pub_year": 2022,
+    "effector_names": [
+      "SseK1",
+      "SseK2",
+      "SseK3"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HEK293T cell infection with isolated intracellular bacteria",
+      "anti-Arg-GlcNAc immunoprecipitation and LC-MS/MS"
+    ],
+    "host_targets_or_substrates": [
+      "PhoP (intra-bacterial substrate)"
+    ],
+    "biochemical_activity_or_function": "Endogenous intra-bacterial arginine GlcNAcylation of >60 bacterial proteins including two-component regulator PhoP at Arg118 and Arg215",
+    "experimental_methods": [
+      "intracellular bacteria isolation",
+      "immunoprecipitation",
+      "LC-MS/MS",
+      "GO/KEGG enrichment analysis"
+    ],
+    "key_claim": "Anti-Arg-GlcNAc immunoprecipitation and LC-MS/MS of intracellular Salmonella Typhimurium SL1344 isolated from infected 293T cells identifies >60 Arg-GlcNAcylated bacterial proteins (absent in delta-sseK1/2/3), including the two-component regulator PhoP modified at Arg118 and Arg215.",
+    "quantitative_or_control_evidence": "Anti-Arg-GlcNAc signal present in WT intracellular bacteria across biological replicates and absent in the delta-sseK1/2/3 mutant (anti-DnaK loading control); >60 modified proteins (~30% in two-component/signal transduction pathways); two PhoP peptides carried a +203.079 Da HexNAc mass shift mapped to Arg118 and Arg215 (FDR 1%).",
+    "section_locator": "Results, Figure 2A-E, pages 5-7",
+    "data_accessions_or_code": [
+      "PRIDE:PXD010769",
+      "iProX:IPX0001304001",
+      "UniProt:UP000008963"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC8811161",
+      "file_path": "t3epedia/downloads/PMC8811161/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "By MS/MS analysis, the modification sites were mapped to Arg118 and Arg215, respectively (Figures 2D,E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "By MS/MS analysis, the modification sites were mapped to Arg118 and Arg215, respectively (Figures 2D,E).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "1sseK1/2/3 deletion mutant strain",
+          "normalized": [
+            "SseK1",
+            "SseK2",
+            "SseK3"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "two-component regulatory system protein PhoP",
+          "normalized": [
+            "PhoP (intra-bacterial substrate)"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "more than 60 Arg-GlcNAcylated proteins had been identified",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "two peptides of two-component regulatory system protein PhoP protein had a mass shift of 203.079 Da",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8811161-C3",
+    "paper_id": "PMC8811161",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2021.825743",
+    "pmid": "35126337",
+    "pmcid": "PMC8811161",
+    "title": "Arginine GlcNAcylation and Activity Regulation of PhoP by a Type III Secretion System Effector in Salmonella",
+    "authors": [
+      "Juan Xue",
+      "Yuxuan Huang",
+      "Hua Zhang",
+      "Jiaqingzi Hu",
+      "Xing Pan",
+      "Ting Peng",
+      "Jun Lv",
+      "Kun Meng",
+      "Shan Li"
+    ],
+    "journal": "Frontiers in Microbiology",
+    "pub_date": "2022-01-20",
+    "pub_year": 2022,
+    "effector_names": [
+      "SseK3"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Salmonella Typhimurium LPM culture affinity purification",
+      "in vitro GlcNAcylation assay",
+      "Escherichia coli BL21 (DE3) co-expression and LC-MS/MS"
+    ],
+    "host_targets_or_substrates": [
+      "PhoP (intra-bacterial substrate)"
+    ],
+    "biochemical_activity_or_function": "Arginine N-GlcNAc transferase specifically modifying bacterial PhoP at Arg65, Arg66, Arg118, and Arg215",
+    "experimental_methods": [
+      "combinatorial gene deletion",
+      "Flag affinity purification",
+      "in vitro glycosyltransferase assay",
+      "site-directed mutagenesis",
+      "LC-MS/MS",
+      "size exclusion chromatography"
+    ],
+    "key_claim": "Among the Salmonella SseK effectors, SseK3 specifically Arg-GlcNAcylates PhoP both in LPM-grown bacteria and in vitro at four sites — Arg65, Arg66, Arg118, and Arg215 — and substituting all four residues to alanine (PhoP 4RA) completely abolishes modification.",
+    "quantitative_or_control_evidence": "Flag-PhoP modification detected only in SseK3-expressing strains (WT and delta-sseK1/2) and absent in delta-sseK2/3 and delta-sseK1/2/3; confirmed in vitro (5 ug PhoP, 1 ug GST-SseK3, 1 mM UDP-GlcNAc, 2 h at 37 C); R118A/R215A retained residual signal until Arg65 and Arg66 were also mutated (PhoP 4RA eliminated anti-Arg-GlcNAc signal; >=3 independent experiments).",
+    "section_locator": "Results, Figure 3A-C, pages 7-8",
+    "data_accessions_or_code": [
+      "PDB:4S04"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC8811161",
+      "file_path": "t3epedia/downloads/PMC8811161/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Immunoblotting showed that only strains expressed SseK3 could modify PhoP, while no GlcNAcylation was detected in the 1sseK2/3 and 1sseK1/2/3 mutants, suggesting that SseK3 catalyzed the GlcNAcylation of PhoP (Figure 3A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Immunoblotting showed that only strains expressed SseK3 could modify PhoP, while no GlcNAcylation was detected in the 1sseK2/3 and 1sseK1/2/3 mutants, suggesting that SseK3 catalyzed the GlcNAcylation of PhoP (Figure 3A).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "SseK3",
+          "normalized": [
+            "SseK3"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "PhoP",
+          "normalized": [
+            "PhoP (intra-bacterial substrate)"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The results showed that the PhoP (4RA) mutants completely abolished the arginine-GlcNAcylation signal",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Arg65/66/118/215 in PhoP were the bona fide modification sites (Figure 3C).",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8811161-C4",
+    "paper_id": "PMC8811161",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2021.825743",
+    "pmid": "35126337",
+    "pmcid": "PMC8811161",
+    "title": "Arginine GlcNAcylation and Activity Regulation of PhoP by a Type III Secretion System Effector in Salmonella",
+    "authors": [
+      "Juan Xue",
+      "Yuxuan Huang",
+      "Hua Zhang",
+      "Jiaqingzi Hu",
+      "Xing Pan",
+      "Ting Peng",
+      "Jun Lv",
+      "Kun Meng",
+      "Shan Li"
+    ],
+    "journal": "Frontiers in Microbiology",
+    "pub_date": "2022-01-20",
+    "pub_year": 2022,
+    "effector_names": [
+      "SseK3"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in vitro EMSA with phoP promoter DNA probe",
+      "Escherichia coli BL21 (DE3) co-expression and LC-MS/MS stoichiometry"
+    ],
+    "host_targets_or_substrates": [
+      "PhoP (intra-bacterial substrate)"
+    ],
+    "biochemical_activity_or_function": "Impairs DNA-binding activity of the PhoP transcriptional regulator via Arg215 GlcNAcylation",
+    "experimental_methods": [
+      "electrophoretic mobility shift assay (EMSA)",
+      "site-directed mutagenesis",
+      "LC-MS/MS stoichiometry"
+    ],
+    "key_claim": "SseK3-mediated Arg-GlcNAcylation of PhoP — occurring most abundantly on Arg215 — significantly weakens PhoP DNA-binding activity to the phoP promoter, and the R215A or 4RA substitutions strongly reduce or abolish DNA binding, respectively.",
+    "quantitative_or_control_evidence": "PhoP R65A, R66A, and R118A bound DNA similarly to WT (0-240 pmol), whereas R215A strongly reduced and 4RA completely eliminated binding (Figure 4A); Arg215 showed the highest modification ratio (52.1% with trypsin, 7.5% with Glu-C/Lys-C); GlcNAcylated-PhoP exhibited significantly lower bound DNA at 30, 60, 120, and 240 pmol (*P < 0.05, **P < 0.01; >=3 independent experiments).",
+    "section_locator": "Results, Figure 4A-C, pages 7, 9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC8811161",
+      "file_path": "t3epedia/downloads/PMC8811161/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "comparing with non-GlcNAcylated-PhoP, the GlcNAcylated-PhoP weakened the DNA-binding activity",
+      "fields": {
+        "key_claim": {
+          "target_text": "comparing with non-GlcNAcylated-PhoP, the GlcNAcylated-PhoP weakened the DNA-binding activity",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "SseK3",
+          "normalized": [
+            "SseK3"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "PhoP",
+          "normalized": [
+            "PhoP (intra-bacterial substrate)"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Arg215 had the highest modification ratio whether the samples being digested by trypsin (52.1%) or by Glu-C/Lys-C (7.5%)",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Arg215 is essential for the DNA-binding activity of PhoP",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8811161-C5",
+    "paper_id": "PMC8811161",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2021.825743",
+    "pmid": "35126337",
+    "pmcid": "PMC8811161",
+    "title": "Arginine GlcNAcylation and Activity Regulation of PhoP by a Type III Secretion System Effector in Salmonella",
+    "authors": [
+      "Juan Xue",
+      "Yuxuan Huang",
+      "Hua Zhang",
+      "Jiaqingzi Hu",
+      "Xing Pan",
+      "Ting Peng",
+      "Jun Lv",
+      "Kun Meng",
+      "Shan Li"
+    ],
+    "journal": "Frontiers in Microbiology",
+    "pub_date": "2022-01-20",
+    "pub_year": 2022,
+    "effector_names": [
+      "SseK3"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Salmonella Typhimurium LPM exponential-phase culture qRT-PCR"
+    ],
+    "host_targets_or_substrates": [
+      "PhoP (intra-bacterial substrate)"
+    ],
+    "biochemical_activity_or_function": "Negative feedback regulation of PhoP downstream genes (pmrD, mgtC, ssrB) dependent on SseK3 glycosyltransferase catalytic activity",
+    "experimental_methods": [
+      "gene deletion and complementation",
+      "catalytic DxD mutagenesis",
+      "qRT-PCR"
+    ],
+    "key_claim": "Enzymatically active SseK3 decreases transcription of the PhoP downstream-regulated genes pmrD, mgtC, and ssrB in exponential-phase Salmonella Typhimurium grown in LPM without changing phoP or phoQ transcript levels.",
+    "quantitative_or_control_evidence": "qRT-PCR at OD600 = 0.6 in LPM normalized to gyrB (n = 6 biological replicates, two-tailed Student's t-test *P < 0.05, **P < 0.01, ***P < 0.001): phoQ and phoP showed no significant difference (n.s.), whereas pmrD, mgtC, and ssrB were significantly decreased in WT and pSseK3 versus delta-sseK1/2/3 and catalytically inactive pSseK3-DxD.",
+    "section_locator": "Results, Figure 5A-B, pages 7-8, 10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC8811161",
+      "file_path": "t3epedia/downloads/PMC8811161/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "However, the downstream genes pmrD, mgtC, and ssrB were significantly decreased in the strains expressing SseK3 (WT and pSseK3) (Figure 5B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "However, the downstream genes pmrD, mgtC, and ssrB were significantly decreased in the strains expressing SseK3 (WT and pSseK3) (Figure 5B).",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "SseK3",
+          "normalized": [
+            "SseK3"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "PhoP",
+          "normalized": [
+            "PhoP (intra-bacterial substrate)"
+          ],
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values are means (bars) ± standard deviations (SD) (error bars) from six biological replicate experiments. *P < 0.05, **P < 0.01, ***P < 0.001, ns, not statistically significant.",
+          "page_number": 10
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "GlcNAcylation of PhoP decreased the expression of its downstream-regulated genes.",
+          "page_number": 8
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "generated_at_utc": "2026-12-31T00:06:17.321913+00:00",
+  "curated_papers_total": 98,
+  "total_verified_claims": 482,
+  "claims_per_paper_range": [
+    4,
+    5
+  ],
+  "status_counts": {
+    "curated": 98,
+    "excluded_fulltext": 1
+  },
+  "non_curated_papers": [
+    {
+      "paper_id": "PMC13556937",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review: non-T3SS secretion system (mycobacterial ESX-1 / Type VII secretion system, T7SS). The paper characterizes mycobacterial ESX-1 effector EspF (Gene ID: 886172) as a scaffold bridging TRIM25 to NLRP3; it appears to have entered the animal_shigella stratum via a gene-name collision with EPEC T3SS effector EspF and a single Discussion citation to Shigella T3SS effector IpaH4.5 (Wang et al., 2020, ref [31]). Zero primary T3SS effector experiments. (Gold OA, CC BY, pmc_s3; Figshare 10.6084/m9.figshare.31143826.)"
+    }
+  ],
+  "by_year": {
+    "2018": 11,
+    "2019": 11,
+    "2020": 11,
+    "2021": 11,
+    "2022": 11,
+    "2023": 11,
+    "2024": 11,
+    "2025": 11,
+    "2026": 10
+  },
+  "by_interaction_mode": {
+    "pathogen_animal": 46,
+    "pathogen_invertebrate": 1,
+    "pathogen_plant": 36,
+    "symbiont_mutualist": 15
+  },
+  "max_single_mode_share": 0.469,
+  "temporal_continuity": {
+    "window": [
+      2018,
+      2026
+    ],
+    "empty_years": [],
+    "zero_gaps": true
+  },
+  "provenance_gate": {
+    "rejected_records": 0,
+    "ungrounded_field_counts": {},
+    "missing_box_fields": 0
+  },
+  "linters": {
+    "hardcoded_users_path_leaks": 0,
+    "legacy_framework_leaks": 0
+  }
+}

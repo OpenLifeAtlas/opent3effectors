@@ -1,0 +1,372 @@
+[
+  {
+    "claim_id": "PMC10779406-C1",
+    "paper_id": "PMC10779406",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms25010183",
+    "pmid": "38203354",
+    "pmcid": "PMC10779406",
+    "title": "The Ralstonia solanacearum Type III Effector RipAW Targets the Immune Receptor Complex to Suppress PAMP-Triggered Immunity.",
+    "authors": [
+      "Sun ZM",
+      "Zhang Q",
+      "Feng YX",
+      "Zhang SX",
+      "Bai BX",
+      "Ouyang X",
+      "Xiao ZL",
+      "Meng H",
+      "Wang XT",
+      "He JM",
+      "An YY",
+      "Zhang MX"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2023-12-22",
+    "pub_year": 2023,
+    "effector_names": ["RipAW"],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Arabidopsis thaliana"],
+    "assay_systems": ["transgenic Arabidopsis thaliana Col-0", "soil-drenching inoculation assay", "Petri-dish seedling inoculation assay", "leaf syringe-infiltration assay"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Enhances plant disease susceptibility to both wild-type and T3SS-deficient bacterial pathogens in a manner dependent on its novel E3 ubiquitin ligase (NEL) catalytic residue C177.",
+    "experimental_methods": ["Agrobacterium floral-dip transgenesis", "soil-drenching bacterial wilt assay", "Petri-dish seedling inoculation", "bacterial CFU quantification", "catalytic mutant analysis (C177A)"],
+    "key_claim": "Transgenic Arabidopsis thaliana expressing wild-type RipAW, but not the catalytically inactive RipAWC177A mutant, exhibits increased disease index, reduced survival, and higher bacterial populations of R. solanacearum GMI1000, P. syringae DC3000, and T3SS-deficient mutants GMI1000 HrcV- and DC3000 HrcC- compared with GFP controls.",
+    "quantitative_or_control_evidence": "n = 12 plants for disease index and survival (GMI1000 soil-drenching, 10^8 CFU/mL) and n = 6 for bacterial population assays (Petri-dish and leaf-infiltration, 3 independent experiments); significant differences vs GFP and RipAWC177A (p < 0.05, Fig. 1B-G).",
+    "section_locator": "Results Section 2.1, Figure 1A-G, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC10779406",
+      "file_path": "t3epedia/downloads/PMC10779406/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The results revealed a significant increase in the disease index and a decrease in the survival rate in RipAW-transgenic plants compared to GFP control plants after soil-drenching inoculation with GMI1000.",
+      "fields": {
+        "key_claim": {
+          "target_text": "The results revealed a significant increase in the disease index and a decrease in the survival rate in RipAW-transgenic plants compared to GFP control plants after soil-drenching inoculation with GMI1000.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "RipAW",
+          "normalized": ["RipAW"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "n = 12 for (B,C), and n = 6 for (D–G)). Different lowercase letters indicate significant differences (p < 0.05).",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "RipAW significantly contributes to the virulence of R. solanacearum, and this contribution is dependent on its E3 ligase activity.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10779406-C2",
+    "paper_id": "PMC10779406",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms25010183",
+    "pmid": "38203354",
+    "pmcid": "PMC10779406",
+    "title": "The Ralstonia solanacearum Type III Effector RipAW Targets the Immune Receptor Complex to Suppress PAMP-Triggered Immunity.",
+    "authors": [
+      "Sun ZM",
+      "Zhang Q",
+      "Feng YX",
+      "Zhang SX",
+      "Bai BX",
+      "Ouyang X",
+      "Xiao ZL",
+      "Meng H",
+      "Wang XT",
+      "He JM",
+      "An YY",
+      "Zhang MX"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2023-12-22",
+    "pub_year": 2023,
+    "effector_names": ["RipAW"],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Arabidopsis thaliana"],
+    "assay_systems": ["transgenic Arabidopsis thaliana Col-0", "flg22 elicitation assays"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Suppresses flg22-triggered PAMP-triggered immunity (ROS burst, WRKY29/FRK1 induction, callose deposition, and defense priming) in an E3-ligase-activity-dependent manner.",
+    "experimental_methods": ["ROS burst luminometry", "qRT-PCR", "aniline blue callose deposition assay", "flg22 defense priming assay"],
+    "key_claim": "In A. thaliana, RipAW—but not RipAWC177A—suppresses flg22-induced ROS burst, WRKY29 and FRK1 transcript induction at 3 h, callose deposition, and flg22-primed resistance against P. syringae DC3000.",
+    "quantitative_or_control_evidence": "1 µM flg22 treatment; in the defense priming assay (n = 6, p < 0.05), DC3000 populations decreased to 62.95% in GFP, 80.73% in RipAW, and 62.59% in RipAWC177A transgenic plants (2 dpi, Fig. 2D).",
+    "section_locator": "Results Section 2.2, Figure 2A-D, pages 3-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC10779406",
+      "file_path": "t3epedia/downloads/PMC10779406/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "The DC3000 population was decreased to 62.95%, 80.73%, and 62.59% in GFP-, RipAW-, and RipAWC177A-transgenic plants, respectively (Figure 2D)",
+      "fields": {
+        "key_claim": {
+          "target_text": "flg22-induced ROS burst was severely suppressed in RipAW-transgenic plants compared with the RipAWC177A- and GFP-transgenic plants (Figure 2A).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "RipAW",
+          "normalized": ["RipAW"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The DC3000 population was decreased to 62.95%, 80.73%, and 62.59% in GFP-, RipAW-, and RipAWC177A-transgenic plants, respectively (Figure 2D)",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "RipAW suppresses host PTI in an E3 ligase activity-dependent manner.",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10779406-C3",
+    "paper_id": "PMC10779406",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms25010183",
+    "pmid": "38203354",
+    "pmcid": "PMC10779406",
+    "title": "The Ralstonia solanacearum Type III Effector RipAW Targets the Immune Receptor Complex to Suppress PAMP-Triggered Immunity.",
+    "authors": [
+      "Sun ZM",
+      "Zhang Q",
+      "Feng YX",
+      "Zhang SX",
+      "Bai BX",
+      "Ouyang X",
+      "Xiao ZL",
+      "Meng H",
+      "Wang XT",
+      "He JM",
+      "An YY",
+      "Zhang MX"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2023-12-22",
+    "pub_year": 2023,
+    "effector_names": ["RipAW"],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Arabidopsis thaliana"],
+    "assay_systems": ["Nicotiana benthamiana Agrobacterium-mediated transient expression"],
+    "host_targets_or_substrates": ["FLS2", "XLG2", "BIK1"],
+    "biochemical_activity_or_function": "Associates with the plasma-membrane-localized immune receptor complex components FLS2, XLG2, and BIK1 (strongest association detected with FLS2 and BIK1 by co-IP).",
+    "experimental_methods": ["split-luciferase complementation assay (LCA)", "bimolecular fluorescence complementation (BiFC)", "co-immunoprecipitation (co-IP)"],
+    "key_claim": "In Nicotiana benthamiana, RipAW associates with immune receptor complex components FLS2, XLG2, and BIK1 in split-luciferase and BiFC assays, and co-immunoprecipitates with FLS2 and BIK1 (but not XLG2).",
+    "quantitative_or_control_evidence": "36 h post-infiltration in 5-week-old N. benthamiana; positive control BIK1-nLUC+XLG2-cLUC and negative controls BIK1-nLUC+CPR5-cLUC (LCA), EV-YN+EV-YC (BiFC), and JAZ8-HA (co-IP blot, note Fig. 3C blot labels RipAWC177A-FLAG while legend states RipAW-FLAG).",
+    "section_locator": "Results Section 2.3, Figure 3A-C, pages 4-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC10779406",
+      "file_path": "t3epedia/downloads/PMC10779406/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Initially, a split-luciferase complementation assay (LCA) was conducted, revealing that RipAW associated with FLS2, XLG2, and BIK1 in vivo (Figure 3A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Initially, a split-luciferase complementation assay (LCA) was conducted, revealing that RipAW associated with FLS2, XLG2, and BIK1 in vivo (Figure 3A).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "RipAW",
+          "normalized": ["RipAW"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "in the co-IP assay, we observed the association of RipAW with FLS2 and BIK1, while the interaction between RipAW and XLG2 was not detected",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "FLS2, XLG2, and BIK1",
+          "normalized": ["FLS2", "XLG2", "BIK1"],
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "These results highlight a robust association of RipAW with FLS2 and BIK1 and a comparatively weak association with XLG2.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10779406-C4",
+    "paper_id": "PMC10779406",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms25010183",
+    "pmid": "38203354",
+    "pmcid": "PMC10779406",
+    "title": "The Ralstonia solanacearum Type III Effector RipAW Targets the Immune Receptor Complex to Suppress PAMP-Triggered Immunity.",
+    "authors": [
+      "Sun ZM",
+      "Zhang Q",
+      "Feng YX",
+      "Zhang SX",
+      "Bai BX",
+      "Ouyang X",
+      "Xiao ZL",
+      "Meng H",
+      "Wang XT",
+      "He JM",
+      "An YY",
+      "Zhang MX"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2023-12-22",
+    "pub_year": 2023,
+    "effector_names": ["RipAW"],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Arabidopsis thaliana"],
+    "assay_systems": ["Nicotiana benthamiana Agrobacterium-mediated transient expression", "MG132 proteasome-inhibition assay"],
+    "host_targets_or_substrates": ["FLS2", "XLG2", "BIK1"],
+    "biochemical_activity_or_function": "E3 ubiquitin ligase activity (C177-dependent) elevates ubiquitination of FLS2, XLG2, and BIK1 and drives their 26S-proteasome-dependent degradation.",
+    "experimental_methods": ["co-expression protein accumulation assay", "MG132 inhibition", "anti-FLAG immunoprecipitation", "in vivo ubiquitination assay (anti-ubiquitin Western blot)"],
+    "key_claim": "RipAW increases in vivo ubiquitination of FLS2, XLG2, and BIK1 and reduces their protein accumulation in N. benthamiana in a C177-dependent manner, and this reduction is abolished by the 26S proteasome inhibitor MG132.",
+    "quantitative_or_control_evidence": "Co-expression harvested at 36 hpi plus 8 h treatment with 20 µM MG132 vs DMSO; controls RipAWC177A and LTI6b-MYC (3 independent experiments, Fig. 3D-F, Fig. 4A-F).",
+    "section_locator": "Results Sections 2.3-2.4, Figures 3D-F and 4A-F, pages 5-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC10779406",
+      "file_path": "t3epedia/downloads/PMC10779406/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Under the DMSO control treatment, the protein accumulation of FLS2, XLG2, or BIK1 in leaves co-expressed with RipAW was obviously lower compared to the group co-expressed with RipAWC177A. However, this difference was abolished by MG132 treatment (Figure 4A–C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Under the DMSO control treatment, the protein accumulation of FLS2, XLG2, or BIK1 in leaves co-expressed with RipAW was obviously lower compared to the group co-expressed with RipAWC177A. However, this difference was abolished by MG132 treatment (Figure 4A–C).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "RipAW",
+          "normalized": ["RipAW"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "we treated plant leaves with 20 µM proteasome inhibitor MG132 for 8 h",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "FLS2, XLG2, and BIK1",
+          "normalized": ["FLS2", "XLG2", "BIK1"],
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "FLS2, XLG2, and BIK1 showed significantly higher levels of ubiquitination when co-expressed with RipAW compared to the control and RipAWC177A",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10779406-C5",
+    "paper_id": "PMC10779406",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms25010183",
+    "pmid": "38203354",
+    "pmcid": "PMC10779406",
+    "title": "The Ralstonia solanacearum Type III Effector RipAW Targets the Immune Receptor Complex to Suppress PAMP-Triggered Immunity.",
+    "authors": [
+      "Sun ZM",
+      "Zhang Q",
+      "Feng YX",
+      "Zhang SX",
+      "Bai BX",
+      "Ouyang X",
+      "Xiao ZL",
+      "Meng H",
+      "Wang XT",
+      "He JM",
+      "An YY",
+      "Zhang MX"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2023-12-22",
+    "pub_year": 2023,
+    "effector_names": ["RipAW"],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Arabidopsis thaliana"],
+    "assay_systems": ["Nicotiana benthamiana Agrobacterium-mediated transient expression", "flg22-induced ROS burst rescue assay"],
+    "host_targets_or_substrates": ["FLS2", "XLG2", "BIK1"],
+    "biochemical_activity_or_function": "Suppression of flg22-induced ROS burst is causally linked to targeting FLS2, XLG2, and BIK1, as overexpressing each individual component partially rescues the defect.",
+    "experimental_methods": ["transient co-expression complementation", "flg22-induced ROS burst luminometry"],
+    "key_claim": "Co-expression of FLS2, XLG2, or BIK1 with RipAW in N. benthamiana partially but significantly rescues the flg22-induced ROS burst suppressed by RipAW.",
+    "quantitative_or_control_evidence": "Compared against LTI6b-flg22 positive control, RipAW-LTI6b-flg22 suppressed control, and H2O mock controls; all three rescues reached statistical significance (p < 0.05, Fig. 5A-C; repeated at least three times).",
+    "section_locator": "Results Section 2.5, Figure 5A-C, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC10779406",
+      "file_path": "t3epedia/downloads/PMC10779406/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "Clearly, the expression of FLS2, XLG2, or BIK1 could partially but significantly rescue the RipAW-suppressed ROS burst (Figure 5).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Clearly, the expression of FLS2, XLG2, or BIK1 could partially but significantly rescue the RipAW-suppressed ROS burst (Figure 5).",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "RipAW",
+          "normalized": ["RipAW"],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Different lowercase letters indicate significant differences (p < 0.05).",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "FLS2, XLG2, or BIK1",
+          "normalized": ["FLS2", "XLG2", "BIK1"],
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Expression of FLS2, XLG2, or BIK1 partially reverses the defect in ROS burst caused by RipAW in N. benthamiana.",
+          "page_number": 8
+        }
+      }
+    }
+  }
+]

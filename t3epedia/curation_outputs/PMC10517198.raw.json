@@ -1,0 +1,352 @@
+[
+  {
+    "claim_id": "PMC10517198-C1",
+    "paper_id": "PMC10517198",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/plphys/kiad318",
+    "pmid": "37432453",
+    "pmcid": "PMC10517198",
+    "title": "G-type receptor-like kinase AsNIP43 interacts with rhizobia effector nodulation outer protein P and is required for symbiosis.",
+    "authors": [
+      "Yuan Liu",
+      "Ye Lin",
+      "Feng Wei",
+      "Yanfei Lv",
+      "Fuli Xie",
+      "Dasong Chen",
+      "Hui Lin",
+      "Youguo Li"
+    ],
+    "journal": "Plant physiology",
+    "pub_date": "2023-Sep-22",
+    "pub_year": 2023,
+    "effector_names": ["NopP"],
+    "bacterial_species": "Mesorhizobium huakuii strain 7653R",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Astragalus sinicus"],
+    "assay_systems": ["Astragalus sinicus root nodulation assay", "GFP-tagged early infection microscopy"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Negatively regulates early rhizobial infection events (root hair curling, infection threads, nodule primordia), nodule number, and host aboveground biomass during A. sinicus symbiosis.",
+    "experimental_methods": ["Cre-loxP gene deletion", "genetic complementation and overexpression", "nodulation phenotyping", "acetylene reduction nitrogenase assay", "fluorescence microscopy"],
+    "key_claim": "Deleting nopP (QGU20929.1) in Mesorhizobium huakuii 7653R significantly increases root hair curling, infection threads, nodule primordia, nodule number, and aboveground biomass on Astragalus sinicus, whereas nopP overexpression significantly reduces nodules, shoot biomass, and nitrogenase activity.",
+    "quantitative_or_control_evidence": "Harvested at 28 dpi (nodulation) and 7 dpi (infection events, n = 6), 3 independent experiments; 7653RΔnopP increased AGB, nodule number, and early infection events (***P < 0.001, Student's t-test), complemented to WT by 7653RΔnopP-C (ns); 7653RnopP-O (>70-fold nopP transcript) reduced all four symbiotic metrics (***P < 0.001, Fig. 1H-L).",
+    "section_locator": "Results, Figure 1A-L, pages 2-4",
+    "data_accessions_or_code": ["GenBank:QGU20929.1"],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC10517198",
+      "file_path": "t3epedia/downloads/PMC10517198/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Examination of the symbiotic phenotypes revealed that the mutant 7653RΔnopP induced significant increases in nodule number and above-ground biomass per plant on A. sinicus.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Examination of the symbiotic phenotypes revealed that the mutant 7653RΔnopP induced significant increases in nodule number and above-ground biomass per plant on A. sinicus.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "7653R NopP (QGU20929.1)",
+          "normalized": ["NopP"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "M. huakuii 7653R",
+          "normalized": "Mesorhizobium huakuii strain 7653R",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the expression level of nopP in the overexpression strain is over 70 times higher than that of in wild-type strains",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the mutant formed significantly more root hair curling, infection threads, and nodule primordia (Fig. 1L)",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10517198-C2",
+    "paper_id": "PMC10517198",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/plphys/kiad318",
+    "pmid": "37432453",
+    "pmcid": "PMC10517198",
+    "title": "G-type receptor-like kinase AsNIP43 interacts with rhizobia effector nodulation outer protein P and is required for symbiosis.",
+    "authors": [
+      "Yuan Liu",
+      "Ye Lin",
+      "Feng Wei",
+      "Yanfei Lv",
+      "Fuli Xie",
+      "Dasong Chen",
+      "Hui Lin",
+      "Youguo Li"
+    ],
+    "journal": "Plant physiology",
+    "pub_date": "2023-Sep-22",
+    "pub_year": 2023,
+    "effector_names": ["NopP"],
+    "bacterial_species": "Mesorhizobium huakuii strain 7653R",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Astragalus sinicus"],
+    "assay_systems": ["Astragalus sinicus root RNA-seq profiling"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Presence of nopP is associated with elevated expression of host defense-response genes during early symbiotic infection, as nopP deletion leads to their downregulation.",
+    "experimental_methods": ["RNA-seq transcriptomics", "differential gene expression analysis", "KEGG enrichment"],
+    "key_claim": "Compared with wild-type M. huakuii 7653R, A. sinicus roots inoculated with 7653RΔnopP exhibited downregulation of defense-response genes at both 1 and 6 dpi, including WRKY transcription factors, NBS-LRR/disease resistance proteins, defensin-like proteins, and a pathogenesis-related protein.",
+    "quantitative_or_control_evidence": "Table 1 lists 13 downregulated defense-related DEGs at 1 dpi (log2FC −0.69807 to −2.1491) and Table 2 lists 24 downregulated defense-related DEGs at 6 dpi (log2FC −0.64047 to −2.99212) in 7653RΔnopP vs WT 7653R roots.",
+    "section_locator": "Results, Tables 1 and 2, pages 3, 5",
+    "data_accessions_or_code": ["GenBank:QGU20929.1"],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC10517198",
+      "file_path": "t3epedia/downloads/PMC10517198/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "in the 7653RΔnopP roots at 1 and 6 dpi, the genes related to defense response showed downregulated expression.",
+      "fields": {
+        "key_claim": {
+          "target_text": "in the 7653RΔnopP roots at 1 and 6 dpi, the genes related to defense response showed downregulated expression.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "7653R NopP (QGU20929.1)",
+          "normalized": ["NopP"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "M. huakuii 7653R",
+          "normalized": "Mesorhizobium huakuii strain 7653R",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Table 1. DEGs related to defense response in WT-1 vs ΔnopP-1 group",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "7653RΔnopP inoculation may result in a weakened defense response in the host plant",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10517198-C3",
+    "paper_id": "PMC10517198",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/plphys/kiad318",
+    "pmid": "37432453",
+    "pmcid": "PMC10517198",
+    "title": "G-type receptor-like kinase AsNIP43 interacts with rhizobia effector nodulation outer protein P and is required for symbiosis.",
+    "authors": [
+      "Yuan Liu",
+      "Ye Lin",
+      "Feng Wei",
+      "Yanfei Lv",
+      "Fuli Xie",
+      "Dasong Chen",
+      "Hui Lin",
+      "Youguo Li"
+    ],
+    "journal": "Plant physiology",
+    "pub_date": "2023-Sep-22",
+    "pub_year": 2023,
+    "effector_names": ["NopP"],
+    "bacterial_species": "Mesorhizobium huakuii strain 7653R",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Astragalus sinicus"],
+    "assay_systems": ["Saccharomyces cerevisiae yeast two-hybrid assay", "in vitro GST pull-down assay", "Nicotiana benthamiana Co-IP and BiFC assays"],
+    "host_targets_or_substrates": ["AsNIP43"],
+    "biochemical_activity_or_function": "Binds directly to the extracellular N-terminal B-lectin domain of the legume G-type lectin receptor-like kinase AsNIP43 (877 aa) in vitro and in planta.",
+    "experimental_methods": ["yeast two-hybrid library screening", "beta-galactosidase activity assay", "in vitro GST pull-down", "co-immunoprecipitation (Co-IP)", "bimolecular fluorescence complementation (BiFC)"],
+    "key_claim": "M. huakuii 7653R NopP directly interacts with the Astragalus sinicus G-type lectin receptor-like kinase AsNIP43 (MT435087) via its N-terminal B-lectin domain, as confirmed by Y2H, GST-PAN pull-down, Co-IP, and plasma-membrane BiFC assays.",
+    "quantitative_or_control_evidence": "Y2H screen yielded 12 candidate interactors; B-lectin (67-477 bp), B-lectin+S-locus, and PAN (B-lectin+S-locus+PAN-APP) all interacted with NopP in Y2H/beta-gal and BiFC, while the cytoplasmic STKs domain (1,504-2,196 bp) and negative controls did not; GST-PAN pulled down His-NopP (20 µg) vs GST/resin controls; AsNIP43-GFP co-immunoprecipitated NopP-HA vs GFP control (Fig. 2B-E).",
+    "section_locator": "Results, Figure 2A-E, pages 3, 5-6",
+    "data_accessions_or_code": ["GenBank:QGU20929.1", "GenBank:MT435087"],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC10517198",
+      "file_path": "t3epedia/downloads/PMC10517198/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "This indicates that B-lectin domain is sufficient to mediate the interaction of NopP-AsNIP43 (Fig. 2B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "This indicates that B-lectin domain is sufficient to mediate the interaction of NopP-AsNIP43 (Fig. 2B).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "NopP-AsNIP43",
+          "normalized": ["NopP"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "M. huakuii 7653R",
+          "normalized": "Mesorhizobium huakuii strain 7653R",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "His-NopP protein was pulled down by the GST-PAN resin instead of by the GST protein or the resin",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "AsNIP43",
+          "normalized": ["AsNIP43"],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "NopP was co-immunoprecipitated with AsNIP43-GFP but not with GFP (Fig. 2D)",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10517198-C4",
+    "paper_id": "PMC10517198",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/plphys/kiad318",
+    "pmid": "37432453",
+    "pmcid": "PMC10517198",
+    "title": "G-type receptor-like kinase AsNIP43 interacts with rhizobia effector nodulation outer protein P and is required for symbiosis.",
+    "authors": [
+      "Yuan Liu",
+      "Ye Lin",
+      "Feng Wei",
+      "Yanfei Lv",
+      "Fuli Xie",
+      "Dasong Chen",
+      "Hui Lin",
+      "Youguo Li"
+    ],
+    "journal": "Plant physiology",
+    "pub_date": "2023-Sep-22",
+    "pub_year": 2023,
+    "effector_names": ["NopP"],
+    "bacterial_species": "Mesorhizobium huakuii strain 7653R",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Astragalus sinicus"],
+    "assay_systems": ["Nicotiana benthamiana transient expression", "Astragalus sinicus transgenic hairy root promoter-GUS reporter"],
+    "host_targets_or_substrates": ["AsNIP43"],
+    "biochemical_activity_or_function": "Co-localizes with AsNIP43 at the plasma membrane and ER in planta and shares an early-infection-stage expression profile in root hairs, nodule primordia, and young nodule infection zones.",
+    "experimental_methods": ["confocal fluorescence microscopy", "promoter-GUS histochemical staining", "RT-qPCR"],
+    "key_claim": "AsNIP43-GFP and NopP-DsRed co-localize at the plasma membrane and endoplasmic reticulum in N. benthamiana cells, and promoter-GUS assays reveal overlapping expression of AsNIP43 and nopP during early A. sinicus infection (root hairs and young nodule infection zones) but not in mature nodules.",
+    "quantitative_or_control_evidence": "Co-localization verified against CERK1-DsRed (PM marker), HDEL-mCherry (ER marker), and free eGFP/DsRed controls (48-60 hpi); pnopP:GUS (600-bp promoter) detected at 3 dpi (root hair curling) and 6-24 dpi (young nodules/infection zone) but absent at 30 dpi mature nodules (Fig. 3A-F, Fig. 4A-O).",
+    "section_locator": "Results, Figures 3A-F and 4A-O, pages 5, 7-9",
+    "data_accessions_or_code": ["GenBank:QGU20929.1", "GenBank:MT435087"],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC10517198",
+      "file_path": "t3epedia/downloads/PMC10517198/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "AsNIP43-GFP was co-localized with NopP-DsRed at the plasma membrane and ER (Fig. 3F).",
+      "fields": {
+        "key_claim": {
+          "target_text": "AsNIP43-GFP was co-localized with NopP-DsRed at the plasma membrane and ER (Fig. 3F).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "NopP-DsRed",
+          "normalized": ["NopP"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "M. huakuii 7653R",
+          "normalized": "Mesorhizobium huakuii strain 7653R",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "At 3 dpi, GUS activity was detected at root hair curling (Fig. 4J).",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "AsNIP43-GFP",
+          "normalized": ["AsNIP43"],
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "both AsNIP43-GFP and NopP-GFP were co-localized with the plasma membrane marker and the ER marker.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10517198-C5",
+    "paper_id": "PMC10517198",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/plphys/kiad318",
+    "pmid": "37432453",
+    "pmcid": "PMC10517198",
+    "title": "G-type receptor-like kinase AsNIP43 interacts with rhizobia effector nodulation outer protein P and is required for symbiosis.",
+    "authors": [
+      "Yuan Liu",
+      "Ye Lin",
+      "Feng Wei",
+      "Yanfei Lv",
+      "Fuli Xie",
+      "Dasong Chen",
+      "Hui Lin",
+      "Youguo Li"
+    ],
+    "journal": "Plant physiology",
+    "pub_date": "2023-Sep-22",
+    "pub_year": 2023,
+    "effector_names": ["NopP"],
+    "bacterial_species": "Mesorhizobium huakuii strain 7653R",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Astragalus sinicus"],
+    "assay_systems": ["Astragalus sinicus hairy root RNAi and overexpression", "Medicago truncatula Tnt1 mutant inoculation with Sinorhizobium meliloti 2011", "RNA-seq transcriptomics"],
+    "host_targets_or_substrates": ["AsNIP43", "MtRLK"],
+    "biochemical_activity_or_function": "Host target AsNIP43 (and its M. truncatula homolog MtRLK, Medtr3g072800) positively regulates infection thread formation, nodule primordia, and nodule number while restraining early host defense gene induction.",
+    "experimental_methods": ["hairy root RNAi knockdown", "35S overexpression", "Tnt1 insertional mutant phenotyping", "RNA-seq transcriptomics", "RT-qPCR"],
+    "key_claim": "RNAi knockdown of AsNIP43 in A. sinicus decreases infection threads, nodule primordia, nodule number, and shoot biomass while increasing defense gene expression, whereas AsNIP43 overexpression increases infection threads, primordia, and nodules; Tnt1 null mutants of its M. truncatula homolog MtRLK (Medtr3g072800) similarly reduce nodulation and upregulate defense genes.",
+    "quantitative_or_control_evidence": "18 independent AsNIP43-RNAi lines and 23 AsNIP43-OE lines vs empty-vector controls (**P < 0.01, *P < 0.05, 3 independent experiments; Fig. 5G-T). In M. truncatula (28 dpi, n = 6, 3 experiments), rlk-1 (NF15380) and rlk-2 (NF11649) reduced AGB and nodule number (***P < 0.001, Fig. 6I-K), with 185 DEGs (154 up, 31 down) at 1 dpi and 48 DEGs (40 up, 8 down) at 6 dpi (S. meliloti 2011; Fig. 7 legend lists S. meliloti 1021).",
+    "section_locator": "Results, Figures 5-8, pages 9-14",
+    "data_accessions_or_code": ["GenBank:QGU20929.1", "GenBank:MT435087", "Medtr3g072800"],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC10517198",
+      "file_path": "t3epedia/downloads/PMC10517198/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "The silencing of AsNIP43 resulted in significant decreases in nodule number and shoot biomass per plant compared with the control plants (Fig. 5, H and I).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The silencing of AsNIP43 resulted in significant decreases in nodule number and shoot biomass per plant compared with the control plants (Fig. 5, H and I).",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "NopP",
+          "normalized": ["NopP"],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "M. huakuii 7653R",
+          "normalized": "Mesorhizobium huakuii strain 7653R",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "there were 185 DEGs (154 upregulated and 31 downregulated) in the mutant roots.",
+          "page_number": 12
+        },
+        "host_targets_or_substrates": {
+          "target_text": "AsNIP43 putatively orthologous gene of MtRLK is Medtr3g072800.",
+          "normalized": ["AsNIP43", "MtRLK"],
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The number of infection threads and primordia was significantly increased in OE lines while significantly reduced in the RNAi lines",
+          "page_number": 9
+        }
+      }
+    }
+  }
+]

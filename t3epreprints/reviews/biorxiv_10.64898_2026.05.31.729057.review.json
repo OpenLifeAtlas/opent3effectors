@@ -1,0 +1,53 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.05.31.729057",
+  "doi": "10.64898/2026.05.31.729057",
+  "title": "Improved HaloTag for analyses of translocation of type III secretion system effector proteins",
+  "server": "biorxiv",
+  "v1_date": "2026-06-01",
+  "bacterial_species": "Salmonella enterica serovar Typhimurium strain NCTC12023 (and enteropathogenic Escherichia coli E2348/69)",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens",
+    "Mus musculus"
+  ],
+  "assay_systems": [
+    "HeLa epithelial cell culture (ATCC CCL-2, LAMP1-GFP, Lifeact-eGFP)",
+    "RAW264.7 murine macrophage-like cell line (ATCC TIB-71)",
+    "gentamicin protection invasion and intracellular replication assays",
+    "live-cell confocal laser-scanning microscopy (cLSM)",
+    "differential scanning fluorimetry (ROX / SYPRO Orange)",
+    "single-molecule localization and tracking microscopy (TALM)",
+    "lattice light-sheet microscopy (LLSM) with fluorogenic MaP555",
+    "flow cytometry and bacterial secretion assays"
+  ],
+  "effector_names": [
+    "PipB2",
+    "SifA",
+    "SseJ",
+    "SopB",
+    "SopE",
+    "SipA",
+    "Map"
+  ],
+  "experimental_outputs_summary": "This methodological preprint introduces HT-SP5 (HaloTag M175Y V245A L271D), a destabilized self-labeling enzyme variant engineered for improved compatibility with type III secretion system translocation. Fusing HT-SP5 to Salmonella Typhimurium SPI2 (PipB2, SifA, SseJ) and SPI1 (SopB, SopE, SipA) effectors reduces intra-bacterial retention (2.3-fold lower PipB2 TMR intensity in isolated bacteria), improves functional complementation of ΔpipB2 SIF/STM volume ratio (2.5-fold), ΔsifA macrophage replication, and Δ5 invasion with SopE (4-fold), and supports single-copy chromosomal sseJ tagging as well as translocation imaging of enteropathogenic E. coli Map. Differential scanning fluorimetry links this translocation gain to a lower melting temperature (39 °C vs 57 °C for parent HaloTag), while single-molecule TALM (6 h p.i. SIF trajectories; unaltered diffusion coefficient) and no-wash MaP555 lattice light-sheet microscopy capture early SopE and synchronized PipB2 dynamics in live HeLa cells.",
+  "strengths": [
+    "Quantitative functional complementation across SPI2 (ΔpipB2 SIF-positive frequency and 3D Imaris SIF/STM volume ratio; ΔsifA RAW264.7 replication) and SPI1 (Δ5 invasion with sopE) assays compares HT-SP5 directly against parent HaloTag and T3SS-null controls (ΔssaV, ΔinvC) (Figs. 1-2, Figs. S1-S4).",
+    "Mechanistic control experiments separate T3SS translocation efficiency from intrinsic dye brightness using Tom20-P2A-sfGFP ratiometric HeLa transfection alongside ROX/SYPRO Orange differential scanning fluorimetry of purified HaloTag vs HT-SP5 (Fig. 4C-D, Fig. S5).",
+    "Demonstrates utility across expression contexts (single-copy chromosomal sseJ::HT-SP5), a second pathogen species (EPEC E2348/69 Map), single-molecule tracking (TALM diffusion coefficients), and fluorogenic MaP555 lattice light-sheet microscopy with ΔssaV and uninduced controls (Figs. 5-7, Figs. S6-S7)."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline, Salmonella effectors SopB and SipA are represented in functional infection studies (PMC5862521, PMC10877990), whereas PipB2, SifA, SseJ, SopE, EPEC Map, and T3SS-compatible live-cell self-labeling reporters are not yet represented. HT-SP5 provides a broadly reusable imaging resource that complements existing translocation and cell-biology approaches across Gram-negative T3SS effectors in cultured mammalian cells.",
+  "quality_tier": "Resource / Methodological",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "Microscopy post-processing used the published third-party utility LLSpy (https://github.com/tlambert03/LLSpy); specific repository accession IDs for newly generated imaging datasets or plasmid sequences are unstated in this preprint version."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "broad_cross_system",
+    "rationale": "First T3SS-optimized self-labeling enzyme reporter in T3Epedia, supported by functional complementation, DSF thermal stability measurement, chromosomal tagging, cross-pathogen EPEC Map imaging, single-molecule TALM, and fluorogenic LLSM."
+  }
+}

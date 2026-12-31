@@ -1,0 +1,461 @@
+[
+  {
+    "claim_id": "PMC7883537-C1",
+    "paper_id": "PMC7883537",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/msystems.00872-20",
+    "pmid": "33563785",
+    "pmcid": "PMC7883537",
+    "title": "Manipulation of IRE1-Dependent MAPK Signaling by a Vibrio Agonist-Antagonist Effector Pair.",
+    "authors": [
+      "Nicole J De Nisco",
+      "Amanda K Casey",
+      "Mohammed Kanchwala",
+      "Alexander E Lafrance",
+      "Fatma S Coskun",
+      "Lisa N Kinch",
+      "Nick V Grishin",
+      "Chao Xing",
+      "Kim Orth"
+    ],
+    "journal": "mSystems",
+    "pub_date": "2021-02-09",
+    "pub_year": 2021,
+    "effector_names": [
+      "VopQ",
+      "VopS"
+    ],
+    "bacterial_species": "Vibrio parahaemolyticus strain POR3 (RIMD2210633 ΔtdhAS ΔvcrD2)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "primary human dermal fibroblasts (PHDFs) infection (MOI 10, 90 min)",
+      "RNA sequencing (Illumina HiSeq 2500) and RT-qPCR",
+      "Ingenuity Pathway Analysis (IPA)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "VopQ activates T3SS1-specific prosurvival transcriptional networks (including EGR1/FOS, NF-κB, Rac, and Rho GTPase signaling) while VopS antagonizes and dampens this transcriptional response",
+    "experimental_methods": [
+      "RNA sequencing",
+      "differential expression analysis",
+      "Ingenuity Pathway Analysis",
+      "quantitative RT-PCR",
+      "effector gene deletion mutagenesis"
+    ],
+    "key_claim": "RNA-seq of primary human dermal fibroblasts infected for 90 min with Vibrio parahaemolyticus POR3 T3SS1+ showed that of 398 T3SS1-specific genes, 252 lost or reversed differential expression in ΔvopQ and 201 in ΔvopS, with VopQ driving prosurvival/MAPK/Rho GTPase network activation and cell-death repression while ΔvopS amplified these changes.",
+    "quantitative_or_control_evidence": "Triplicate RNA-seq (MOI 10, 90 min, ≥25 million 50-nt single-end reads/sample, RIN ≥9, FDR ≤0.01, log2CPM ≥0, |FC| ≥1.5, GEO:GSE120273); 146/398 genes similarly DE in ΔvopQ vs 197/398 in ΔvopS; IPA cutoff P < 0.05; multi-deletion RT-qPCR controls (ΔvopQRΔvpa0450 and ΔvopRSΔvpa0450) in Fig S2C-D.",
+    "section_locator": "Results ('VopQ and VopS have antagonistic effects on T3SS1-specific pathway and network induction', 'VopQ induces prosurvival signaling networks'), Figure 1B-D, pages 3-5",
+    "data_accessions_or_code": [
+      "GEO:GSE120273"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC7883537",
+      "file_path": "t3epedia/downloads/PMC7883537/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "we focused on the 398 host genes previously found to be differentially expressed specifically in response to T3SS1 (18).",
+      "fields": {
+        "key_claim": {
+          "target_text": "VopQ and VopS have antagonistic effects on T3SS1-specific pathway and network induction.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "VopQ and VopS have antagonistic effects on T3SS1-specific pathway and network induction.",
+          "normalized": [
+            "VopQ",
+            "VopS"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "POR3, a derivative of the clinical strain RIMD2210633",
+          "normalized": "Vibrio parahaemolyticus strain POR3 (RIMD2210633 ΔtdhAS ΔvcrD2)",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Complete RNA-sequencing data have been deposited on the Gene Expression Omnibus server (GSE120273).",
+          "page_number": 13
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "VopQ is necessary and sufficient for the elevated expression of both FOS and EGR1 (Fig. S2C and D).",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7883537-C2",
+    "paper_id": "PMC7883537",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/msystems.00872-20",
+    "pmid": "33563785",
+    "pmcid": "PMC7883537",
+    "title": "Manipulation of IRE1-Dependent MAPK Signaling by a Vibrio Agonist-Antagonist Effector Pair.",
+    "authors": [
+      "Nicole J De Nisco",
+      "Amanda K Casey",
+      "Mohammed Kanchwala",
+      "Alexander E Lafrance",
+      "Fatma S Coskun",
+      "Lisa N Kinch",
+      "Nick V Grishin",
+      "Chao Xing",
+      "Kim Orth"
+    ],
+    "journal": "mSystems",
+    "pub_date": "2021-02-09",
+    "pub_year": 2021,
+    "effector_names": [
+      "VopQ",
+      "VopS"
+    ],
+    "bacterial_species": "Vibrio parahaemolyticus strain POR3 (RIMD2210633 ΔtdhAS ΔvcrD2)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "mouse embryonic fibroblasts (MEFs) infection (MOI 10, 45-90 min)",
+      "immunoblotting",
+      "SyntTax comparative genome synteny analysis (58 Vibrio strains)"
+    ],
+    "host_targets_or_substrates": [
+      "ERK1/2"
+    ],
+    "biochemical_activity_or_function": "VopQ induces an early pulse of ERK1/2 phosphorylation and Egr1 protein expression that is terminated by the AMPylation activity of VopS",
+    "experimental_methods": [
+      "immunoblotting",
+      "effector deletion and complementation",
+      "catalytically dead mutagenesis (vopSH348A)",
+      "synteny analysis (SyntTax)"
+    ],
+    "key_claim": "In starved MEFs, VopQ is required for a transient T3SS1-induced pulse of ERK1/2 phosphorylation (peaking ~45 min, gone by 90 min) and downstream Egr1 accumulation, whereas deleting vopS amplifies and prolongs ERK1/2 phosphorylation and Egr1 levels in a manner reverted by wild-type vopS but not catalytically dead vopSH348A.",
+    "quantitative_or_control_evidence": "Blots representative of 3 independent experiments; MOI 10 at 45, 60, 75, and 90 min; T3SS1- (POR4) and uninfected controls; β-actin loading control; MEK1/2 inhibitor U0126 control (Fig S3B); vopSH348A catalytically dead complementation control (Fig S3C); SyntTax: 53/58 (91.4%) Vibrio genomes containing vopQ also carry vopS across 8 species.",
+    "section_locator": "Results ('VopQ induces a pulse of ERK1/2 signaling that is dampened by VopS'), Figure 2A-D, pages 5-7",
+    "data_accessions_or_code": [
+      "GEO:GSE120273"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC7883537",
+      "file_path": "t3epedia/downloads/PMC7883537/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "We found that the T3SS1 induced a pulse of ERK1/2 phosphorylation that peaked around 45 min and had completely disappeared by 90 min postinfection (Fig. 2A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "We found that the T3SS1 induced a pulse of ERK1/2 phosphorylation that peaked around 45 min and had completely disappeared by 90 min postinfection (Fig. 2A).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "the combined actions of VopQ and VopS create a pulse of ERK1/2 MAPK signaling",
+          "normalized": [
+            "VopQ",
+            "VopS"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "POR3, a derivative of the clinical strain RIMD2210633",
+          "normalized": "Vibrio parahaemolyticus strain POR3 (RIMD2210633 ΔtdhAS ΔvcrD2)",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "we observed not only an amplified induction of ERK1/2 phosphorylation and Egr1 production",
+          "normalized": [
+            "ERK1/2"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "91.4% of genomes containing vopQ also contained vopS (53/58) (Table S3).",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Blots are representative of 3 independent experiments.",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7883537-C3",
+    "paper_id": "PMC7883537",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/msystems.00872-20",
+    "pmid": "33563785",
+    "pmcid": "PMC7883537",
+    "title": "Manipulation of IRE1-Dependent MAPK Signaling by a Vibrio Agonist-Antagonist Effector Pair.",
+    "authors": [
+      "Nicole J De Nisco",
+      "Amanda K Casey",
+      "Mohammed Kanchwala",
+      "Alexander E Lafrance",
+      "Fatma S Coskun",
+      "Lisa N Kinch",
+      "Nick V Grishin",
+      "Chao Xing",
+      "Kim Orth"
+    ],
+    "journal": "mSystems",
+    "pub_date": "2021-02-09",
+    "pub_year": 2021,
+    "effector_names": [
+      "VopQ"
+    ],
+    "bacterial_species": "Vibrio parahaemolyticus strain POR3 (RIMD2210633 ΔtdhAS ΔvcrD2)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "mouse embryonic fibroblasts (MEFs) infection (MOI 10, 45-90 min)",
+      "pharmacological lysosomal deacidification control (25 µM chloroquine)",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "V-ATPase"
+    ],
+    "biochemical_activity_or_function": "Induces ERK1/2 phosphorylation and Egr1 accumulation via a mechanism disrupted by the V-ATPase-binding-impaired VopQS200P mutation, independent of lysosomal deacidification alone",
+    "experimental_methods": [
+      "chromosomal allelic exchange (vopQS200P)",
+      "plasmid complementation",
+      "immunoblotting",
+      "chloroquine treatment control"
+    ],
+    "key_claim": "Chromosomal replacement of vopQ with the V-ATPase-binding-reduced mutant vopQS200P (which retains vacuole/lysosome neutralization and cytotoxicity) abolished ERK1/2 phosphorylation and Egr1 induction in MEFs, and chloroquine treatment failed to induce ERK1/2 phosphorylation, showing activation is independent of lysosomal deacidification alone.",
+    "quantitative_or_control_evidence": "Blots representative of 3 independent experiments; MOI 10 at 45, 60, 75, and 90 min; 25 µM chloroquine (labeled 25uM CQ in Fig 2E) control; ΔvopQ and ΔvopQ + pvopQ complementation controls; β-actin loading control.",
+    "section_locator": "Results ('VopQ-induced prosurvival signaling is independent of endosomal deacidification'), Figure 2E-F, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC7883537",
+      "file_path": "t3epedia/downloads/PMC7883537/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "treatment of MEFs with chloroquine, a drug that prevents lysosomal acidification, was not able to induce phosphorylation of ERK1/2 (Fig. 2E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "treatment of MEFs with chloroquine, a drug that prevents lysosomal acidification, was not able to induce phosphorylation of ERK1/2 (Fig. 2E).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "No pulse of pERK1/2 was observed in T3SS11vopQS200P-infected MEFs.",
+          "normalized": [
+            "VopQ"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "POR3, a derivative of the clinical strain RIMD2210633",
+          "normalized": "Vibrio parahaemolyticus strain POR3 (RIMD2210633 ΔtdhAS ΔvcrD2)",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "reduced binding of VopQS200P to the V-ATPase (19).",
+          "normalized": [
+            "V-ATPase"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Blots are representative of 3 independent experiments.",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "ERK1/2 MAPK signaling is not activated by lysosomal deacidification alone",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7883537-C4",
+    "paper_id": "PMC7883537",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/msystems.00872-20",
+    "pmid": "33563785",
+    "pmcid": "PMC7883537",
+    "title": "Manipulation of IRE1-Dependent MAPK Signaling by a Vibrio Agonist-Antagonist Effector Pair.",
+    "authors": [
+      "Nicole J De Nisco",
+      "Amanda K Casey",
+      "Mohammed Kanchwala",
+      "Alexander E Lafrance",
+      "Fatma S Coskun",
+      "Lisa N Kinch",
+      "Nick V Grishin",
+      "Chao Xing",
+      "Kim Orth"
+    ],
+    "journal": "mSystems",
+    "pub_date": "2021-02-09",
+    "pub_year": 2021,
+    "effector_names": [
+      "VopQ"
+    ],
+    "bacterial_species": "Vibrio parahaemolyticus strain POR3 (RIMD2210633 ΔtdhAS ΔvcrD2)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "WT, Ire1-/-, Atf6-/-, and Perk-/- mouse embryonic fibroblasts (MEFs) infection (MOI 10, 45-60 min)",
+      "Saccharomyces cerevisiae BY4741 IRE1-GFP galactose-inducible expression and confocal microscopy",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "IRE1"
+    ],
+    "biochemical_activity_or_function": "Activates the IRE1 branch of the unfolded protein response (IRE1p-GFP clustering in yeast and IRE1α Ser724 phosphorylation in MEFs) to trigger IRE1-dependent ERK1/2 and Egr1 induction",
+    "experimental_methods": [
+      "knockout cell line analysis (Ire1-/-, Atf6-/-, Perk-/-)",
+      "immunoblotting (p-IRE1α pSer724, p-ERK1/2, Egr1)",
+      "heterologous yeast expression",
+      "confocal microscopy"
+    ],
+    "key_claim": "VopQ-induced ERK1/2 phosphorylation and Egr1 accumulation are specifically lost in Ire1-/- MEFs (but intact in Atf6-/-, Perk-/-, and FBS-stimulated Ire1-/- MEFs), and WT VopQ—unlike VopQS200P or VopA—triggers IRE1p-GFP clustering in yeast and IRE1α phosphorylation in MEFs.",
+    "quantitative_or_control_evidence": "Yeast IRE1p-GFP foci: ~15% of VopQ-expressing cells vs ~70% of 5 mM DTT-treated cells (n = 100 cells/experiment, 3 independent experiments, unpaired t-test P < 0.0001; VopQS200P, VopA, and empty vector negative controls); MEF immunoblots representative of 3 independent experiments (45 and 60 min, MOI 10, FBS stimulation positive control, ΔvopQ, ΔvopQ + pvopQ, and vopQS200P).",
+    "section_locator": "Results ('VopQ-induced prosurvival ERK1/2 signaling is dependent on IRE1', 'VopQ expression results in IRE1 activation in yeast', 'VopQ causes induction of the IRE1 branch of the UPR of mammalian cells during infection'), Figure 3A-F, pages 7-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC7883537",
+      "file_path": "t3epedia/downloads/PMC7883537/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "Yeast expressing VopQ but not VopQS200P or VopA induced IRE1p-GFP focus formation (Fig. 3D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Yeast expressing VopQ but not VopQS200P or VopA induced IRE1p-GFP focus formation (Fig. 3D).",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "Activation of ERK1/2 MAPK signaling by VopQ is dependent on IRE1 activation.",
+          "normalized": [
+            "VopQ"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "POR3, a derivative of the clinical strain RIMD2210633",
+          "normalized": "Vibrio parahaemolyticus strain POR3 (RIMD2210633 ΔtdhAS ΔvcrD2)",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "induces IRE1a phosphorylation in a VopQ-dependent manner (Fig. 3F)",
+          "normalized": [
+            "IRE1"
+          ],
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "average percentage of cells (n = 100) with Ire1p-GFP foci from 3 independent experiments.",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "FBS-stimulated ERK1/2 phosphorylation and downstream Egr1 expression were observed in all cell lines (Fig. 3C).",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7883537-C5",
+    "paper_id": "PMC7883537",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/msystems.00872-20",
+    "pmid": "33563785",
+    "pmcid": "PMC7883537",
+    "title": "Manipulation of IRE1-Dependent MAPK Signaling by a Vibrio Agonist-Antagonist Effector Pair.",
+    "authors": [
+      "Nicole J De Nisco",
+      "Amanda K Casey",
+      "Mohammed Kanchwala",
+      "Alexander E Lafrance",
+      "Fatma S Coskun",
+      "Lisa N Kinch",
+      "Nick V Grishin",
+      "Chao Xing",
+      "Kim Orth"
+    ],
+    "journal": "mSystems",
+    "pub_date": "2021-02-09",
+    "pub_year": 2021,
+    "effector_names": [
+      "VopQ"
+    ],
+    "bacterial_species": "Vibrio parahaemolyticus strain POR3 (RIMD2210633 ΔtdhAS ΔvcrD2)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "wild-type mouse embryonic fibroblasts (MEFs) infection (MOI 10, 45-60 min)",
+      "pharmacological IRE1 kinase (KIRA6) and endoribonuclease (4µ8C) inhibition",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "IRE1"
+    ],
+    "biochemical_activity_or_function": "Requires IRE1 kinase activity (sensitive to KIRA6), but not IRE1 RNase activity (insensitive to 4µ8C), to trigger ERK1/2 phosphorylation and Egr1 expression",
+    "experimental_methods": [
+      "pharmacological kinase inhibition (KIRA6)",
+      "pharmacological RNase inhibition (4µ8C)",
+      "immunoblotting"
+    ],
+    "key_claim": "Pretreatment of wild-type MEFs with the IRE1 kinase inhibitor KIRA6 (1 h) abolished VopQ-induced ERK1/2 phosphorylation and Egr1 protein expression during infection, whereas the IRE1 endoribonuclease inhibitor 4µ8C (24 h) had no effect.",
+    "quantitative_or_control_evidence": "Blots representative of 3 independent experiments; starved WT MEFs infected at MOI 10 for 45 and 60 min with T3SS1+ vs T3SS1- controls; untreated vs 4µ8C (24 h) vs KIRA6 (1 h) pretreatments; β-actin loading control (note: PDF text renders µM as mM on p.12).",
+    "section_locator": "Results ('VopQ-induced prosurvival ERK signaling is dependent on IRE1 kinase activity'), Figure 4A, pages 9-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC7883537",
+      "file_path": "t3epedia/downloads/PMC7883537/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "ERK1/2 phosphorylation and Egr1 protein expression were not observed in infected MEFs treated with the kinase inhibitor KIRA6.",
+      "fields": {
+        "key_claim": {
+          "target_text": "ERK1/2 phosphorylation and Egr1 protein expression were not observed in infected MEFs treated with the kinase inhibitor KIRA6.",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "Activation of ERK1/2 MAPK signaling by VopQ is dependent on IRE1 kinase activity.",
+          "normalized": [
+            "VopQ"
+          ],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "POR3, a derivative of the clinical strain RIMD2210633",
+          "normalized": "Vibrio parahaemolyticus strain POR3 (RIMD2210633 ΔtdhAS ΔvcrD2)",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the prosurvival ERK signaling induced by VopQ during V. parahaemolyticus infection is dependent on IRE1 kinase activity.",
+          "normalized": [
+            "IRE1"
+          ],
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "untreated or treated with 4m8c or KIRA6 inhibitors for 24 h and 1 h, respectively, and infected for 45 and 60 min",
+          "page_number": 10
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "4m8c treatment appeared to have no effect on VopQ-induced ERK1/2 phosphorylation and Egr1 protein expression.",
+          "page_number": 10
+        }
+      }
+    }
+  }
+]

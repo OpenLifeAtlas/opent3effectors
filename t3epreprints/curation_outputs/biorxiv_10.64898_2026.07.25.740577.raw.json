@@ -1,0 +1,479 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.07.25.740577-C1",
+    "paper_id": "biorxiv_10.64898_2026.07.25.740577",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.07.25.740577",
+    "server": "biorxiv",
+    "v1_date": "2026-07-25",
+    "title": "Targeting of ELMO2 by the Shigella E3 Ligase IpaH4.5 Reveals Key Differences Between ELMO Paralogs",
+    "authors": [
+      "Schad DF",
+      "de Jong MF",
+      "Seo D",
+      "Kocsis BL",
+      "Alto NM"
+    ],
+    "effector_names": [
+      "IpaH4.5",
+      "IpaH5",
+      "IpaH2.5",
+      "IpaH7.8",
+      "IpaH9.8"
+    ],
+    "bacterial_species": "Shigella flexneri serotype 5a strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "IFNgamma and LPS-primed Caco-2 cell lysate UBAIT mass spectrometry",
+      "in vitro recombinant protein UBAIT assay"
+    ],
+    "host_targets_or_substrates": [
+      "ELMO2",
+      "GBP1",
+      "GBP2"
+    ],
+    "biochemical_activity_or_function": "Ubiquitin-Activated Interaction Trap (UBAIT) E3 ubiquitin ligase activity capturing ELMO2 covalently in a catalytic-cysteine (C379) and ubiquitin di-glycine (G76) motif-dependent manner.",
+    "experimental_methods": [
+      "Ubiquitin-Activated Interaction Trap (UBAIT) tandem affinity purification",
+      "Orbitrap LC-MS/MS proteomics",
+      "site-directed mutagenesis (C379S, delta-GG)",
+      "in vitro UBAIT pull-down and Western blot"
+    ],
+    "key_claim": "Across three replicate UBAIT mass spectrometry screens in IFNgamma- and LPS-primed Caco-2 cell lysates, Shigella flexneri IpaH4.5UBAIT selectively enriched ELMO2 (alongside GBP1 and GBP2) relative to IpaH5UBAIT, and recombinant IpaH4.5UBAIT—but not C379S, delta-GG, IpaH2.5UBAIT, IpaH7.8UBAIT, or IpaH9.8UBAIT—formed high-molecular-weight covalent conjugates with purified His-ELMO2.",
+    "quantitative_or_control_evidence": "Three independent Caco-2 lysate UBAIT screens analyzed by paired two-tailed t-test with Benjamini-Krieger-Yekutieli FDR correction (Q = 1%); in vitro controls include catalytic-dead C379S, ubiquitin di-glycine deletion (delta-GG), CS-delta-GG double mutant, and paralogs IpaH2.5UBAIT, IpaH7.8UBAIT, and IpaH9.8UBAIT.",
+    "section_locator": "Results, Figure 1A-D, pages 4-5 and 25-26",
+    "data_accessions_or_code": [
+      "UniProt:P18009",
+      "UniProt:Q96JJ3-1"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Combines triplicate discovery UBAIT mass spectrometry in Caco-2 lysates with reconstituted catalytic-cysteine, ubiquitin-moiety, and paralog-specificity controls for an IpaH E3 ligase family and host target class absent from the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.07.25.740577",
+      "file_path": "t3epreprints/downloads/10.64898_2026.07.25.740577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "as determined by differential abundance analysis across three replicate screens (Figure 1b). Interestingly, GBP1 and GBP2 were also identified as top hits.",
+      "fields": {
+        "key_claim": {
+          "target_text": "as determined by differential abundance analysis across three replicate screens (Figure 1b). Interestingly, GBP1 and GBP2 were also identified as top hits.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "Of these related proteins, only IpaH4.5UBAIT reacted strongly with His-ELMO2 (Figure 1d).",
+          "page_number": 5,
+          "normalized": [
+            "IpaH4.5",
+            "IpaH5",
+            "IpaH2.5",
+            "IpaH7.8",
+            "IpaH9.8"
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "The IpaH4.5 (UniProt: P18009) gene was cloned from the virulence plasmid of S.flexneri serotype 5a strain M90T",
+          "page_number": 16,
+          "normalized": "Shigella flexneri serotype 5a strain M90T"
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "capture of His-ELMO2 was fully abrogated, indicating that IpaH4.5UBAIT/ELMO2 covalent fusion is ubiquitin moiety-dependent (Figure 1c).",
+          "page_number": 5
+        },
+        "assay_systems": {
+          "target_text": "we probed the human colorectal adenocarcinoma cell line Caco-2 for putative IpaH4.5 substrates.",
+          "page_number": 4,
+          "normalized": [
+            "IFNgamma and LPS-primed Caco-2 cell lysate UBAIT mass spectrometry",
+            "in vitro recombinant protein UBAIT assay"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.07.25.740577-C2",
+    "paper_id": "biorxiv_10.64898_2026.07.25.740577",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.07.25.740577",
+    "server": "biorxiv",
+    "v1_date": "2026-07-25",
+    "title": "Targeting of ELMO2 by the Shigella E3 Ligase IpaH4.5 Reveals Key Differences Between ELMO Paralogs",
+    "authors": [
+      "Schad DF",
+      "de Jong MF",
+      "Seo D",
+      "Kocsis BL",
+      "Alto NM"
+    ],
+    "effector_names": [
+      "IpaH4.5",
+      "IpaH9.8"
+    ],
+    "bacterial_species": "Shigella flexneri serotype 5a strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK-293-T cell co-transfection degradation assay"
+    ],
+    "host_targets_or_substrates": [
+      "ELMO2"
+    ],
+    "biochemical_activity_or_function": "E3-ligase-dependent (C379) proteasomal degradation of host ELMO2, distinct from IpaH9.8 degradation of GBP1, GBP2, GBP4, GBP5, and GBP6.",
+    "experimental_methods": [
+      "mammalian co-transfection degradation assay",
+      "26S proteasome inhibition (20 uM MG132)",
+      "Western blotting"
+    ],
+    "key_claim": "In HEK-293-T co-transfection assays, EGFP-IpaH4.5—but not free EGFP, the eight other unique S. flexneri IpaH effectors, or catalytically inactive EGFP-IpaH4.5C379S—depletes FLAG-ELMO2 in a manner prevented by MG132 proteasome inhibition, while leaving FLAG-tagged GBP1-7, p65, TBK1, and RPN13 steady; by contrast, EGFP-IpaH9.8 reduces GBP1, GBP2, GBP4, GBP5, and GBP6.",
+    "quantitative_or_control_evidence": "Tested all nine unique S. flexneri IpaH family members as negative specificity controls; 20 uM MG132 (16 h) vs DMSO vehicle rescue; catalytic-dead C379S (IpaH4.5) and C337S (IpaH9.8) controls; direct head-to-head comparison with GBP1-7, p65, TBK1, and RPN13.",
+    "section_locator": "Results, Figure 1E-I, pages 6-7 and 26",
+    "data_accessions_or_code": [
+      "UniProt:P18009",
+      "UniProt:Q96JJ3-1"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Establishes selective proteasomal degradation of ELMO2 using the full nine-member S. flexneri IpaH panel, catalytic-dead controls, MG132 rescue, and direct side-by-side testing of GBP1-7 and previously reported candidate substrates p65, TBK1, and RPN13."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.07.25.740577",
+      "file_path": "t3epreprints/downloads/10.64898_2026.07.25.740577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "FLAG-ELMO2 protein was undetectable when transfected alongside EGFP-IpaH4.5 but was unaffected when transfected alongside free EGFP or any one of the eight other unique IpaH family members",
+      "fields": {
+        "key_claim": {
+          "target_text": "FLAG-ELMO2 protein was undetectable when transfected alongside EGFP-IpaH4.5 but was unaffected when transfected alongside free EGFP or any one of the eight other unique IpaH family members",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "However, in the presence of MG132, the level of FLAG-ELMO2 was unaffected by EGFP-IpaH4.5 expression (Figure 1f).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "the levels of FLAG-GBP1, GBP2, GBP4, and GBP6 protein levels were reduced when transfected alongside EGFP-IpaH9.8",
+          "page_number": 6,
+          "normalized": [
+            "IpaH4.5",
+            "IpaH9.8"
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Unlike FLAG-ELMO2, the levels of FLAG-tagged p65, TBK1, and RPN13 were consistent between cotransfection with EGFP-IpaH4.5 and EGFP-IpaH4.5C379S",
+          "page_number": 7,
+          "normalized": [
+            "ELMO2"
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "The IpaH4.5 (UniProt: P18009) gene was cloned from the virulence plasmid of S.flexneri serotype 5a strain M90T",
+          "page_number": 16,
+          "normalized": "Shigella flexneri serotype 5a strain M90T"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.07.25.740577-C3",
+    "paper_id": "biorxiv_10.64898_2026.07.25.740577",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.07.25.740577",
+    "server": "biorxiv",
+    "v1_date": "2026-07-25",
+    "title": "Targeting of ELMO2 by the Shigella E3 Ligase IpaH4.5 Reveals Key Differences Between ELMO Paralogs",
+    "authors": [
+      "Schad DF",
+      "de Jong MF",
+      "Seo D",
+      "Kocsis BL",
+      "Alto NM"
+    ],
+    "effector_names": [
+      "IpaH4.5",
+      "IpaH2.5",
+      "IpaH7.8",
+      "IpaH9.8"
+    ],
+    "bacterial_species": "Shigella flexneri serotype 5a strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK-293-T co-immunoprecipitation and degradation assays",
+      "in vitro ubiquitination, GST pull-down, and size-exclusion chromatography"
+    ],
+    "host_targets_or_substrates": [
+      "ELMO2",
+      "ELMO2 Armadillo Repeat Region (ARR, aa 80-300)"
+    ],
+    "biochemical_activity_or_function": "Direct binding and polyubiquitination of the ELMO2 N-terminal Armadillo Repeat Region (aa 80-300), leaving the DOCK-binding C-terminal region (aa 521-720) unbound and intact.",
+    "experimental_methods": [
+      "anti-FLAG co-immunoprecipitation",
+      "in vitro polyubiquitination assay",
+      "GST pull-down of ELMO2 truncations",
+      "Superdex 200 size-exclusion chromatography",
+      "truncation degradation assay"
+    ],
+    "key_claim": "IpaH4.5C379S selectively co-immunoprecipitates with FLAG-ELMO2 in HEK-293-T cells, purified GST-IpaH4.5 polyubiquitinates His-ELMO2 in vitro in a C379- and UbE1-dependent manner, and binding plus degradation assays map targeting to the ELMO2 Armadillo Repeat Region (aa 80-300) rather than residues 1-81 or the DOCK-binding C-terminus (aa 521-720).",
+    "quantitative_or_control_evidence": "Co-IP compared catalytically dead IpaH2.5C368S, IpaH7.8C368S, and IpaH9.8C337S; in vitro ubiquitination titrated 0.5, 5, and 10 uM GST-IpaH4.5 against 5 uM GST-IpaH4.5C379S and no-E1 negative controls; SEC confirmed stable complex shift between His-ELMO2(1-300) and His-MBP-IpaH4.5.",
+    "section_locator": "Results, Figure 2A-F, pages 7-9 and 27-28",
+    "data_accessions_or_code": [
+      "UniProt:P18009",
+      "UniProt:Q96JJ3-1"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Multiple orthogonal interaction and activity assays (Co-IP, reconstituted polyubiquitination, GST truncation pull-downs, SEC co-elution, and cellular degradation of isolated ARR aa 80-300) pinpoint the exact substrate recognition domain."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.07.25.740577",
+      "file_path": "t3epreprints/downloads/10.64898_2026.07.25.740577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "His-ELMO2 was strongly ubiquitinated in the presence of GST-IpaH4.5 as demonstrated by the generation of high molecular weight His-ELMO2 smears, which were also positive for ubiquitin.",
+      "fields": {
+        "key_claim": {
+          "target_text": "We found that the amino acid 1-300 region of ELMO2 was sufficient for IpaH4.5 binding while the amino acid 1-81 region was not (Figure 2d).",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "These data demonstrate that the ARR of ELMO2, comprised of amino acids 80-300 is bound and ubiquitinated by IpaH4.5.",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "His-ELMO2 was strongly ubiquitinated in the presence of GST-IpaH4.5 as demonstrated by the generation of high molecular weight His-ELMO2 smears, which were also positive for ubiquitin.",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "EGFP-IpaH4.5C379S coimmunoprecipitated with FLAG-ELMO2, while EGFP-tagged IpaH2.5C368S, IpaH7.8C368S, and IpaH9.8C337S did not (Figure 2a).",
+          "page_number": 7,
+          "normalized": [
+            "IpaH4.5",
+            "IpaH2.5",
+            "IpaH7.8",
+            "IpaH9.8"
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "The IpaH4.5 (UniProt: P18009) gene was cloned from the virulence plasmid of S.flexneri serotype 5a strain M90T",
+          "page_number": 16,
+          "normalized": "Shigella flexneri serotype 5a strain M90T"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.07.25.740577-C4",
+    "paper_id": "biorxiv_10.64898_2026.07.25.740577",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.07.25.740577",
+    "server": "biorxiv",
+    "v1_date": "2026-07-25",
+    "title": "Targeting of ELMO2 by the Shigella E3 Ligase IpaH4.5 Reveals Key Differences Between ELMO Paralogs",
+    "authors": [
+      "Schad DF",
+      "de Jong MF",
+      "Seo D",
+      "Kocsis BL",
+      "Alto NM"
+    ],
+    "effector_names": [
+      "IpaH4.5"
+    ],
+    "bacterial_species": "Shigella flexneri serotype 5a strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in vitro recombinant ELMO1-3 ubiquitination assay",
+      "HEK-293-T degradation assay with ARR-swap chimeras",
+      "CRISPR-Cas9 ELMO1/ELMO2 knockout immunoblot profiling across six human cell lines"
+    ],
+    "host_targets_or_substrates": [
+      "ELMO2"
+    ],
+    "biochemical_activity_or_function": "Paralog-selective ubiquitination and degradation of ELMO2 over ELMO1 (75% identical) and ELMO3 (51% identical), governed by sequence divergence concentrated in the ELMO2 ARR domain.",
+    "experimental_methods": [
+      "in vitro ubiquitination assay",
+      "BLOSUM62 pairwise sequence alignment",
+      "chimeric ARR domain swapping",
+      "antibody specificity panel Western blotting",
+      "dual-sgRNA CRISPR-Cas9 gene deletion (ELMO1, ELMO2, DKO)"
+    ],
+    "key_claim": "IpaH4.5 selectively ubiquitinates and degrades ELMO2—and not ELMO1 or ELMO3—because of divergence within the ELMO2 ARR (aa 80-300, housing ~42% of ELMO1/ELMO2 substitutions and insertions); swapping the ELMO2 ARR into ELMO1 (ELMO1EL2(80-300)) confers IpaH4.5-mediated degradation, whereas ELMO2EL1(80-308) is resistant, and CRISPR-Cas9 knockouts establish ELMO2 as the predominant ELMO1/2 paralog expressed across HEK-293-T, HeLa, U-2 OS, Caco-2, T84, and THP-1 cells.",
+    "quantitative_or_control_evidence": "In vitro ubiquitination with 200 nM free GST, GST-IpaH4.5, or GST-IpaH4.5C379S; reciprocal ARR-swap chimeras tested alongside EGFP, EGFP-IpaH4.5, and C379S; six commercial antibodies benchmarked against overexpressed FLAG-ELMO1-3 and HEK-293-T CRISPR-Cas9 knockouts (nontarget, delta-ELMO1, delta-ELMO2, double knockout).",
+    "section_locator": "Results, Figures 3A-E and 4A-G, pages 9-11 and 29-32",
+    "data_accessions_or_code": [
+      "UniProt:Q92556-1",
+      "UniProt:Q96JJ3-1",
+      "UniProt:Q96BJ8-1",
+      "Addgene:83480",
+      "Addgene:98290"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Uses reciprocal gain- and loss-of-targeting ARR-swap chimeras plus dual-sgRNA CRISPR-Cas9 knockouts across six human cell lines to resolve both paralog selectivity and endogenous antibody cross-reactivity."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.07.25.740577",
+      "file_path": "t3epreprints/downloads/10.64898_2026.07.25.740577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "approximately 42% of all amino acid substitutions and insertions that constitute differences between ELMO1 and ELMO2 are found within the 80-300 amino acid region of ELMO2.",
+      "fields": {
+        "key_claim": {
+          "target_text": "approximately 42% of all amino acid substitutions and insertions that constitute differences between ELMO1 and ELMO2 are found within the 80-300 amino acid region of ELMO2.",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "protein was completely resistant to degradation by EGFP-IpaH4.5 during cotransfection (Figure 3e).",
+          "page_number": 10
+        },
+        "assay_systems": {
+          "target_text": "ELMO2 was the sole contributor to ELMO1/2 expression across cell lines (Figure 4f).",
+          "page_number": 11,
+          "normalized": [
+            "in vitro recombinant ELMO1-3 ubiquitination assay",
+            "HEK-293-T degradation assay with ARR-swap chimeras",
+            "CRISPR-Cas9 ELMO1/ELMO2 knockout immunoblot profiling across six human cell lines"
+          ]
+        },
+        "effector_names": {
+          "target_text": "ELMO2 was heavily ubiquitinated, while ELMO1 and ELMO3 were largely unaffected (Figure 3a).",
+          "page_number": 9,
+          "normalized": [
+            "IpaH4.5"
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "The IpaH4.5 (UniProt: P18009) gene was cloned from the virulence plasmid of S.flexneri serotype 5a strain M90T",
+          "page_number": 16,
+          "normalized": "Shigella flexneri serotype 5a strain M90T"
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.07.25.740577-C5",
+    "paper_id": "biorxiv_10.64898_2026.07.25.740577",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.07.25.740577",
+    "server": "biorxiv",
+    "v1_date": "2026-07-25",
+    "title": "Targeting of ELMO2 by the Shigella E3 Ligase IpaH4.5 Reveals Key Differences Between ELMO Paralogs",
+    "authors": [
+      "Schad DF",
+      "de Jong MF",
+      "Seo D",
+      "Kocsis BL",
+      "Alto NM"
+    ],
+    "effector_names": [
+      "IpaH4.5",
+      "IpaH7.8",
+      "IpaH9.8"
+    ],
+    "bacterial_species": "Shigella flexneri serotype 5a strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in vitro GST pull-down and size-exclusion chromatography",
+      "HEK-293-T PAK1-PBD RAC1 activation assay"
+    ],
+    "host_targets_or_substrates": [
+      "ELMO2",
+      "RhoG/ELMO2/DOCK-RAC1 signaling axis"
+    ],
+    "biochemical_activity_or_function": "Forms a trimeric complex with active RhoGQ61L-bound ELMO2(1-300) and disrupts endogenous ELMO2/DOCK-mediated RAC1-GTP activation in an E3-ligase-dependent manner.",
+    "experimental_methods": [
+      "GST-RhoG(1-184, Q61L) pull-down",
+      "Superdex 200 size-exclusion chromatography",
+      "CRISPR-Cas9 ELMO2 knockout",
+      "GST-PAK1-PBD pull-down RAC1 activity assay",
+      "one-way ANOVA with Geisser-Greenhouse correction and Tukey's multiple comparison test"
+    ],
+    "key_claim": "IpaH4.5 forms a stable trimeric complex with His-ELMO2(1-300) and constitutively active GST-RhoG(1-184, Q61L), and in HEK-293-T cells both CRISPR-Cas9 ELMO2 knockout and wild-type EGFP-IpaH4.5—but not catalytic-dead EGFP-IpaH4.5C379S, IpaH7.8, or IpaH9.8—significantly reduce Myc-RhoGQ61L-induced HA-RAC1 activation.",
+    "quantitative_or_control_evidence": "Three biological replicates quantified by normalized HA-RAC1 pull-down/input ratios; one-way ANOVA with Tukey's test shows significant reduction for WT EGFP-IpaH4.5 vs C379S (**, p < 0.01) and non-significant differences for IpaH7.8 and IpaH9.8 vs their respective CS mutants (Figure 5h).",
+    "section_locator": "Results, Figure 5A-H, pages 11-13 and 33-34",
+    "data_accessions_or_code": [
+      "UniProt:P63000-1",
+      "UniProt:P84095",
+      "UniProt:Q13153-1"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Connects IpaH E3-ligase-mediated ubiquitination directly to modulation of host small-GTPase (RAC1/RhoG) signaling—extending small-GTPase manipulation themes represented by Salmonella SopE2 and Vibrio VopX in T3Epedia—via trimeric SEC reconstitution, ELMO2 knockout, and replicated quantitative RAC1-GTP assays."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.07.25.740577",
+      "file_path": "t3epreprints/downloads/10.64898_2026.07.25.740577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "Together, these data indicate that IpaH4.5 can bind RhoG-bound ELMO2 and that IpaH4.5 and RhoG have distinct binding sites on ELMO2.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Together, these data indicate that IpaH4.5 can bind RhoG-bound ELMO2 and that IpaH4.5 and RhoG have distinct binding sites on ELMO2.",
+          "page_number": 12
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Statistical significance across three biological replicates was determined using one-way ANOVA followed by Tukey’s multiple comparison test. **, p < 0.01; ns, not significant.",
+          "page_number": 34
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "This inhibitory activity was dependent upon the E3 ligase activity of IpaH4.5 as EGFP-IpaH4.5C379S had no effect on HA-RAC1 activity.",
+          "page_number": 13
+        },
+        "effector_names": {
+          "target_text": "when tested among a panel of IpaH proteins, EGFP-IpaH4.5 reduced Myc-RhoGQ61L-mediated HA-RAC1 activation (Figure 5g and 5h).",
+          "page_number": 13,
+          "normalized": [
+            "IpaH4.5",
+            "IpaH7.8",
+            "IpaH9.8"
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "The IpaH4.5 (UniProt: P18009) gene was cloned from the virulence plasmid of S.flexneri serotype 5a strain M90T",
+          "page_number": 16,
+          "normalized": "Shigella flexneri serotype 5a strain M90T"
+        }
+      }
+    }
+  }
+]

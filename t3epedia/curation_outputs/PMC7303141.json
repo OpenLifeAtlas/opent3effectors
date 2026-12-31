@@ -1,0 +1,848 @@
+[
+  {
+    "claim_id": "PMC7303141-C1",
+    "paper_id": "PMC7303141",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-020-67069-4",
+    "pmid": "32555346",
+    "pmcid": "PMC7303141",
+    "title": "Structural and enzymatic characterisation of the Type III effector NopAA (=GunA) from Sinorhizobium fredii USDA257 reveals a Xyloglucan hydrolase activity.",
+    "authors": [
+      "Dorival J",
+      "Philys S",
+      "Giuntini E",
+      "Brailly R",
+      "de Ruyck J",
+      "Czjzek M",
+      "Biondi E",
+      "Bompard C"
+    ],
+    "journal": "Scientific reports",
+    "pub_date": "2020-06-18",
+    "pub_year": 2020,
+    "effector_names": [
+      "NopAA",
+      "GunA"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain USDA257",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "recombinant protein expression in E. coli BL21(DE3)",
+      "in_vitro X-ray crystallography"
+    ],
+    "host_targets_or_substrates": [
+      "cellobiose",
+      "xyloglucan"
+    ],
+    "biochemical_activity_or_function": "GH12 family \u03b2-jelly roll glycoside hydrolase catalytic domain with conserved catalytic glutamates Glu117 (nucleophile) and Glu216 (acid/base)",
+    "experimental_methods": [
+      "X-ray crystallography",
+      "molecular replacement (PHASER)",
+      "DALI structural alignment"
+    ],
+    "key_claim": "The crystal structure of Sinorhizobium fredii USDA257 NopAA\u039448 in complex with cellobiose (PDB:6SDU, 2.2 \u00c5) adopts a GH12 \u03b2-jelly roll fold with catalytic residues Glu117 (nucleophile) and Glu216 (acid/base) and shows closest structural similarity to a xyloglucan-specific endoglucanase (PDB:4NPR).",
+    "quantitative_or_control_evidence": "Space group C2, refinement resolution 44.47\u20132.2 \u00c5 (Rfactor 18.07%, Rfree 21.45%, 4 molecules/ASU, 53% solvent, Ramachandran favored 97.49%). DALI vs 4NPR: Z-score 28.9, rmsd 1.5 \u00c5 (221 C\u03b1) vs cellulase 1OLR: Z-score 27.4, rmsd 1.6 \u00c5 (224 C\u03b1). Ligand occupancy 0.3 for cellobiose (chain D) and glucose (chain A).",
+    "section_locator": "Results and Discussion, Table 1 and Figure 1A-D, pages 2-4",
+    "data_accessions_or_code": [
+      "PDB:6SDU",
+      "GenBank:JX135409"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC7303141",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7303141/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "In NopAA, these conserved residues are Glu117 (nucleophile) and Glu216 (acid/base residue).",
+      "fields": {
+        "key_claim": {
+          "target_text": "NopAA\u039448 adopts a \u03b2-jelly roll fold typical of enzymes of family GH12",
+          "page_number": 2,
+          "box": {
+            "x": 0.2783,
+            "y": 0.787,
+            "width": 0.3962,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2783,
+              "y": 0.787,
+              "width": 0.3962,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopAA",
+          "normalized": [
+            "NopAA",
+            "GunA"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.2581,
+            "y": 0.6848,
+            "width": 0.0825,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2581,
+              "y": 0.6848,
+              "width": 0.0825,
+              "height": 0.0206
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium fredii USDA257",
+          "normalized": "Sinorhizobium fredii strain USDA257",
+          "page_number": 2,
+          "box": {
+            "x": 0.3724,
+            "y": 0.6846,
+            "width": 0.1981,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.3724,
+              "y": 0.6846,
+              "width": 0.1981,
+              "height": 0.0208
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "cellobiose",
+          "normalized": [
+            "cellobiose",
+            "xyloglucan"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.6723,
+            "y": 0.6848,
+            "width": 0.0715,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6723,
+              "y": 0.6848,
+              "width": 0.0715,
+              "height": 0.0206
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Xyloglucan specific endoglucanase (4NPR, Z score 28.9, rmsd 1.5\u00c5 for 221 matched C\u03b1 positions) versus cellulases (1OLR26, Z score 27.4, rmsd 1.6\u00c5 for 224 matched C\u03b1 positions).",
+          "page_number": 2,
+          "box": {
+            "x": 0.2964,
+            "y": 0.8254,
+            "width": 0.6052,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.3729,
+              "y": 0.8254,
+              "width": 0.5286,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2964,
+              "y": 0.8382,
+              "width": 0.4981,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7303141-C2",
+    "paper_id": "PMC7303141",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-020-67069-4",
+    "pmid": "32555346",
+    "pmcid": "PMC7303141",
+    "title": "Structural and enzymatic characterisation of the Type III effector NopAA (=GunA) from Sinorhizobium fredii USDA257 reveals a Xyloglucan hydrolase activity.",
+    "authors": [
+      "Dorival J",
+      "Philys S",
+      "Giuntini E",
+      "Brailly R",
+      "de Ruyck J",
+      "Czjzek M",
+      "Biondi E",
+      "Bompard C"
+    ],
+    "journal": "Scientific reports",
+    "pub_date": "2020-06-18",
+    "pub_year": 2020,
+    "effector_names": [
+      "NopAA",
+      "GunA"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain USDA257",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "in_vitro X-ray crystallography",
+      "asymmetric unit comparison of ligand-bound vs ligand-free chains"
+    ],
+    "host_targets_or_substrates": [
+      "cellobiose",
+      "xyloglucan"
+    ],
+    "biochemical_activity_or_function": "Substrate-binding-induced conformational stabilization of the elongated 25-residue \u03b29/\u03b210 active-site loop",
+    "experimental_methods": [
+      "X-ray crystallography",
+      "structural comparison"
+    ],
+    "key_claim": "In the NopAA\u039448 crystal structure, residues 141\u2013146 of the elongated 25-residue \u03b29/\u03b210 loop (residues 125\u2013154) are disordered in ligand-free molecule B but stabilized by interactions with bound cellobiose in molecules A and D.",
+    "quantitative_or_control_evidence": "NopAA \u03b29/\u03b210 insertion loop is 25 residues (aa 125\u2013154) vs 10 residues in XEG (3VL9) and 4 residues in BlXG12 (2JEN); residues 141\u2013146 lack electron density in apo chain B but are resolved in ligand-bound chains A and D (subsites +1/+2, Lys135 H-bonds).",
+    "section_locator": "Results and Discussion, pages 3 and 5",
+    "data_accessions_or_code": [
+      "PDB:6SDU"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC7303141",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7303141/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "In molecule B which is not in complex with cellobiose, the residues 141\u2013146 of the long \u03b29/\u03b210 loop are not defined in the electron density map whereas in molecules D and A, this region is stabilized by the interaction with cellobiose",
+      "fields": {
+        "key_claim": {
+          "target_text": "In molecule B which is not in complex with cellobiose, the residues 141\u2013146 of the long \u03b29/\u03b210 loop are not defined in the electron density map whereas in molecules D and A, this region is stabilized by the interaction with cellobiose",
+          "page_number": 3,
+          "box": {
+            "x": 0.2581,
+            "y": 0.7338,
+            "width": 0.677,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.2782,
+              "y": 0.7338,
+              "width": 0.6568,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.7466,
+              "width": 0.6768,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopAA\u039448",
+          "normalized": [
+            "NopAA",
+            "GunA"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.5446,
+            "y": 0.7721,
+            "width": 0.0807,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5446,
+              "y": 0.7721,
+              "width": 0.0807,
+              "height": 0.0206
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium fredii USDA257",
+          "normalized": "Sinorhizobium fredii strain USDA257",
+          "page_number": 2,
+          "box": {
+            "x": 0.256,
+            "y": 0.4032,
+            "width": 0.6791,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.8413,
+              "y": 0.4032,
+              "width": 0.0938,
+              "height": 0.0208
+            },
+            {
+              "x": 0.256,
+              "y": 0.416,
+              "width": 0.1049,
+              "height": 0.0208
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "cellobiose",
+          "normalized": [
+            "cellobiose",
+            "xyloglucan"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.5444,
+            "y": 0.7338,
+            "width": 0.07,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5444,
+              "y": 0.7338,
+              "width": 0.07,
+              "height": 0.0206
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "NopAA possesses a specific insertion loop between \u03b29 and \u03b210 longer (25 residues, from 125 to 154) than the equivalent loops in the other xyloglucanases (10 amino-acid residues in XEG, and 4 residues in BlXG12).",
+          "page_number": 5,
+          "box": {
+            "x": 0.2581,
+            "y": 0.6462,
+            "width": 0.6772,
+            "height": 0.0462
+          },
+          "rects": [
+            {
+              "x": 0.4956,
+              "y": 0.6462,
+              "width": 0.4395,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.659,
+              "width": 0.6772,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.6718,
+              "width": 0.1674,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7303141-C3",
+    "paper_id": "PMC7303141",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-020-67069-4",
+    "pmid": "32555346",
+    "pmcid": "PMC7303141",
+    "title": "Structural and enzymatic characterisation of the Type III effector NopAA (=GunA) from Sinorhizobium fredii USDA257 reveals a Xyloglucan hydrolase activity.",
+    "authors": [
+      "Dorival J",
+      "Philys S",
+      "Giuntini E",
+      "Brailly R",
+      "de Ruyck J",
+      "Czjzek M",
+      "Biondi E",
+      "Bompard C"
+    ],
+    "journal": "Scientific reports",
+    "pub_date": "2020-06-18",
+    "pub_year": 2020,
+    "effector_names": [
+      "NopAA",
+      "GunA"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain USDA257",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "in_vitro ferricyanide reducing sugar enzymatic assay",
+      "in_vitro fluorophore-assisted carbohydrate electrophoresis (FACE)"
+    ],
+    "host_targets_or_substrates": [
+      "xyloglucan"
+    ],
+    "biochemical_activity_or_function": "Endo-xyloglucanase (xyloglucan-specific endo-glycoside hydrolase) active optimally at pH 5.5",
+    "experimental_methods": [
+      "ferricyanide reducing sugar assay",
+      "pH buffer screening",
+      "FACE (ANTS-labeled oligosaccharide electrophoresis)"
+    ],
+    "key_claim": "Recombinant NopAA\u039448 exhibits pH 5.5-optimal endo-xyloglucanase activity, strongly hydrolyzing tamarind xyloglucan into oligosaccharides of varied lengths while showing faint or no activity on CMC, \u03b2-glucan (MLG), glucomannan, or laminarin in the ferricyanide assay.",
+    "quantitative_or_control_evidence": "Optimal buffer among 6 tested (pH 5.5\u20138.6) was sodium acetate pH 5.5 (150 mM NaCl, 1.9 \u03bcM enzyme); FACE (2.4 \u03bcM enzyme, 4 h at 20\u00b0C) revealed a ladder of oligosaccharide degradation products absent in no-enzyme and boiled-enzyme negative controls.",
+    "section_locator": "Results and Discussion, Figure 2a-b, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC7303141",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7303141/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "NopAA appears to be highly active exclusively on xyloglucan (Fig. 2a). Interestingly, the activity on CMC or \u03b2-glucan is only very faint or inexistent",
+      "fields": {
+        "key_claim": {
+          "target_text": "NopAA appears to be highly active exclusively on xyloglucan (Fig. 2a).",
+          "page_number": 4,
+          "box": {
+            "x": 0.5043,
+            "y": 0.659,
+            "width": 0.4307,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5043,
+              "y": 0.659,
+              "width": 0.4307,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopAA",
+          "normalized": [
+            "NopAA",
+            "GunA"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5043,
+            "y": 0.659,
+            "width": 0.054,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5043,
+              "y": 0.659,
+              "width": 0.054,
+              "height": 0.0206
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium fredii USDA257",
+          "normalized": "Sinorhizobium fredii strain USDA257",
+          "page_number": 2,
+          "box": {
+            "x": 0.256,
+            "y": 0.4032,
+            "width": 0.6791,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.8413,
+              "y": 0.4032,
+              "width": 0.0938,
+              "height": 0.0208
+            },
+            {
+              "x": 0.256,
+              "y": 0.416,
+              "width": 0.1049,
+              "height": 0.0208
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "xyloglucan",
+          "normalized": [
+            "xyloglucan"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.8051,
+            "y": 0.659,
+            "width": 0.0727,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.8051,
+              "y": 0.659,
+              "width": 0.0727,
+              "height": 0.0206
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The best activity was found using the acetate buffer at pH 5.5 (data not shown)",
+          "page_number": 4,
+          "box": {
+            "x": 0.4313,
+            "y": 0.6335,
+            "width": 0.5039,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.4313,
+              "y": 0.6335,
+              "width": 0.5039,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7303141-C4",
+    "paper_id": "PMC7303141",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-020-67069-4",
+    "pmid": "32555346",
+    "pmcid": "PMC7303141",
+    "title": "Structural and enzymatic characterisation of the Type III effector NopAA (=GunA) from Sinorhizobium fredii USDA257 reveals a Xyloglucan hydrolase activity.",
+    "authors": [
+      "Dorival J",
+      "Philys S",
+      "Giuntini E",
+      "Brailly R",
+      "de Ruyck J",
+      "Czjzek M",
+      "Biondi E",
+      "Bompard C"
+    ],
+    "journal": "Scientific reports",
+    "pub_date": "2020-06-18",
+    "pub_year": 2020,
+    "effector_names": [
+      "NopAA",
+      "GunA"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain USDA257",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "in_vitro ferricyanide reducing sugar kinetic assay"
+    ],
+    "host_targets_or_substrates": [
+      "xyloglucan"
+    ],
+    "biochemical_activity_or_function": "Michaelis-Menten hydrolysis kinetics on polymeric tamarind xyloglucan",
+    "experimental_methods": [
+      "ferricyanide reducing sugar assay",
+      "non-linear Michaelis-Menten regression"
+    ],
+    "key_claim": "Michaelis-Menten fitting of recombinant NopAA\u039448 hydrolysis of tamarind xyloglucan at pH 5.5 yields a reported KM value of 0.38 (w/v %; estimated by authors as ~10 \u03bcM for ~100 kDa xyloglucan).",
+    "quantitative_or_control_evidence": "Three replicate experiments (mean \u00b1 s.d., Fig. 2c) fitted to the Michaelis-Menten equation yielded KM = 0.38 (authors' reported equivalent ~10 \u03bcM assuming ~100 kDa average MW); higher substrate concentrations could not be tested due to viscosity limiting the reaction plateau.",
+    "section_locator": "Results and Discussion, Figure 2c, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC7303141",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7303141/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Moreover the KM value of 0.38 (equivalent to about 10\u00b5M considering an average MW for the xyloglucan around 100 kDa28",
+      "fields": {
+        "key_claim": {
+          "target_text": "We also determined the kinetic parameters for NopAA on xyloglucan (Fig. 2c).",
+          "page_number": 4,
+          "box": {
+            "x": 0.2783,
+            "y": 0.8124,
+            "width": 0.4979,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2783,
+              "y": 0.8124,
+              "width": 0.4979,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopAA",
+          "normalized": [
+            "NopAA",
+            "GunA"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5708,
+            "y": 0.8124,
+            "width": 0.0547,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5708,
+              "y": 0.8124,
+              "width": 0.0547,
+              "height": 0.0206
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium fredii USDA257",
+          "normalized": "Sinorhizobium fredii strain USDA257",
+          "page_number": 2,
+          "box": {
+            "x": 0.256,
+            "y": 0.4032,
+            "width": 0.6791,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.8413,
+              "y": 0.4032,
+              "width": 0.0938,
+              "height": 0.0208
+            },
+            {
+              "x": 0.256,
+              "y": 0.416,
+              "width": 0.1049,
+              "height": 0.0208
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "xyloglucan",
+          "normalized": [
+            "xyloglucan"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.6426,
+            "y": 0.8124,
+            "width": 0.0742,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6426,
+              "y": 0.8124,
+              "width": 0.0742,
+              "height": 0.0206
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The errors bars represent s.d. from three replicate experiments.",
+          "page_number": 5,
+          "box": {
+            "x": 0.3177,
+            "y": 0.5216,
+            "width": 0.3823,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3177,
+              "y": 0.5216,
+              "width": 0.3823,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7303141-C5",
+    "paper_id": "PMC7303141",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-020-67069-4",
+    "pmid": "32555346",
+    "pmcid": "PMC7303141",
+    "title": "Structural and enzymatic characterisation of the Type III effector NopAA (=GunA) from Sinorhizobium fredii USDA257 reveals a Xyloglucan hydrolase activity.",
+    "authors": [
+      "Dorival J",
+      "Philys S",
+      "Giuntini E",
+      "Brailly R",
+      "de Ruyck J",
+      "Czjzek M",
+      "Biondi E",
+      "Bompard C"
+    ],
+    "journal": "Scientific reports",
+    "pub_date": "2020-06-18",
+    "pub_year": 2020,
+    "effector_names": [
+      "NopAA",
+      "GunA"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain USDA257",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "in_vitro SEC-SAXS (SWING beamline, Synchrotron SOLEIL)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Two-domain monomeric solution architecture comprising an elongated, disordered N-terminal 48-aa T3SS secretion domain opposite the catalytic cleft of the globular GH12 domain",
+    "experimental_methods": [
+      "SEC-SAXS",
+      "Guinier and P(r) analysis",
+      "DAMMIF/DAMAVER ab initio modeling",
+      "AllosMod-FoXS hybrid modeling"
+    ],
+    "key_claim": "SEC-SAXS analysis of full-length monomeric NopAA (SASBDB:SASDHG4) reveals a two-domain organization in which the elongated disordered N-terminal secretion domain emerges on the side of the globular GH12 catalytic domain opposite the catalytic cleft.",
+    "quantitative_or_control_evidence": "Non-aggregated monomeric NopAA exhibited Guinier Rg = 25.93 \u00b1 0.02 \u00c5 (R^2 = 0.999), P(r) Rg = 26.14 \u00b1 0.02 \u00c5, Dmax = 99 \u00c5, and Porod volume = 44,900 \u00c5^3; 10 DAMMIF ab initio envelopes fit with \u03c7^2 = 2.35\u20132.54 and the AllosMod-FoXS hybrid model fit with \u03c7^2 = 3.4.",
+    "section_locator": "Results and Discussion, Figure 4a-d and Table 2, pages 7 and 9",
+    "data_accessions_or_code": [
+      "SASBDB:SASDHG4",
+      "PDB:6SDU"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC7303141",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7303141/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "With respect to the catalytic cleft, SAXS results show that the secretion domain is located on the opposite side of the enzyme suggesting that it doesn\u2019t interfere with substrate binding and enzymatic process.",
+      "fields": {
+        "key_claim": {
+          "target_text": "With respect to the catalytic cleft, SAXS results show that the secretion domain is located on the opposite side of the enzyme suggesting that it doesn\u2019t interfere with substrate binding and enzymatic process.",
+          "page_number": 7,
+          "box": {
+            "x": 0.2581,
+            "y": 0.7581,
+            "width": 0.677,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.2783,
+              "y": 0.7581,
+              "width": 0.6569,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.7709,
+              "width": 0.5751,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopAA",
+          "normalized": [
+            "NopAA",
+            "GunA"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.293,
+            "y": 0.5791,
+            "width": 0.0538,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.293,
+              "y": 0.5791,
+              "width": 0.0538,
+              "height": 0.0206
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium fredii USDA257",
+          "normalized": "Sinorhizobium fredii strain USDA257",
+          "page_number": 2,
+          "box": {
+            "x": 0.256,
+            "y": 0.4032,
+            "width": 0.6791,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.8413,
+              "y": 0.4032,
+              "width": 0.0938,
+              "height": 0.0208
+            },
+            {
+              "x": 0.256,
+              "y": 0.416,
+              "width": 0.1049,
+              "height": 0.0208
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "For NopAA, the Rg (26\u00c5) and Dmax (99\u00c5) were consistent with a rather monomeric globular structure prolonged by an elongated domain",
+          "page_number": 7,
+          "box": {
+            "x": 0.2581,
+            "y": 0.5919,
+            "width": 0.6769,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.5779,
+              "y": 0.5919,
+              "width": 0.3572,
+              "height": 0.0215
+            },
+            {
+              "x": 0.2581,
+              "y": 0.6047,
+              "width": 0.4793,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  }
+]

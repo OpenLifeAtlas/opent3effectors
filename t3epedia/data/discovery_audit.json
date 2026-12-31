@@ -1,0 +1,96 @@
+{
+  "generated_at_utc": "2026-12-30T22:35:34.268457+00:00",
+  "date_window": {
+    "start": "2018-01-01",
+    "end": "2026-12-30"
+  },
+  "raw_counts_by_api": {
+    "europepmc": 3065,
+    "pubmed": 583,
+    "openalex": 460,
+    "crossref": 600
+  },
+  "unique_merged_total": 2783,
+  "kept_pool_total": 487,
+  "excluded_non_vor_or_preprint_total": 855,
+  "exclusion_breakdown": {
+    "EXCLUDE_OUT_OF_WINDOW:YEAR_2016": 1,
+    "EXCLUDE_OUT_OF_WINDOW:YEAR_2017": 15,
+    "EXCLUDE_SCOPE:FALSE_ACRONYM_OR_NON_T3SS": 63,
+    "EXCLUDE_SCOPE:NO_EXPERIMENTAL_OR_BENCHMARK_SIGNAL": 26,
+    "EXCLUDE_SCOPE:NO_T3E_ANCHOR": 1291,
+    "EXCLUDE_SCOPE:OTHER_SECRETION_SYSTEM": 38,
+    "EXCLUDE_SCOPE:PURE_INJECTISOME_STRUCTURE": 1,
+    "EXCLUDE_SCOPE:PURE_IN_SILICO_OR_GENOME": 6,
+    "NON_VOR:NON_PRIMARY_PUBTYPE": 827,
+    "NON_VOR:PREPRINT": 1,
+    "NON_VOR:REVIEW_OR_CORRECTION_TITLE": 27
+  },
+  "pool_by_year": {
+    "2018": 54,
+    "2019": 52,
+    "2020": 59,
+    "2021": 58,
+    "2022": 47,
+    "2023": 49,
+    "2024": 48,
+    "2025": 64,
+    "2026": 56
+  },
+  "pool_by_guild": {
+    "multi_kingdom_or_general": 15,
+    "pathogen_animal": 182,
+    "pathogen_invertebrate_or_marine": 36,
+    "pathogen_plant": 193,
+    "symbiont_mutualist": 61
+  },
+  "selected_total": 45,
+  "selected_with_pmcid": 45,
+  "selected_by_year": {
+    "2018": 5,
+    "2019": 5,
+    "2020": 5,
+    "2021": 5,
+    "2022": 5,
+    "2023": 5,
+    "2024": 5,
+    "2025": 5,
+    "2026": 5
+  },
+  "selected_by_guild": {
+    "pathogen_animal": 18,
+    "pathogen_invertebrate_or_marine": 3,
+    "pathogen_plant": 18,
+    "symbiont_mutualist": 6
+  },
+  "selected_by_genus": {
+    "Salmonella": 6,
+    "Xanthomonas": 5,
+    "Ralstonia": 5,
+    "Pseudomonas_syringae": 5,
+    "Chlamydia": 4,
+    "Rhizobium": 3,
+    "Edwardsiella": 3,
+    "Bradyrhizobium": 2,
+    "Pseudomonas_aeruginosa": 2,
+    "Shigella": 2,
+    "Sinorhizobium_Ensifer": 2,
+    "Yersinia": 2,
+    "Acidovorax": 1,
+    "Mesorhizobium": 1,
+    "Vibrio": 1,
+    "Pantoea": 1
+  },
+  "backup_total": 54,
+  "temporal_continuity": {
+    "empty_years_in_pool": [],
+    "empty_years_in_selected": [],
+    "zero_gaps": true
+  },
+  "output_files": {
+    "discovery_pool": "t3epedia/data/discovery_pool.json",
+    "excluded_non_vor_or_preprint": "t3epedia/data/excluded_non_vor_or_preprint.json",
+    "selected_vors": "t3epedia/data/selected_vors.json",
+    "backup_vors": "t3epedia/data/backup_vors.json"
+  }
+}

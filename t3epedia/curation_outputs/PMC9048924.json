@@ -1,0 +1,1131 @@
+[
+  {
+    "claim_id": "PMC9048924-C1",
+    "paper_id": "PMC9048924",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/plcell/koac032",
+    "pmid": "35134217",
+    "pmcid": "PMC9048924",
+    "title": "The Xanthomonas type-III effector XopS stabilizes CaWRKY40a to regulate defense responses and stomatal immunity in pepper (Capsicum annuum)",
+    "authors": [
+      "Margot Raffeiner",
+      "Suayib Üstün",
+      "Tiziana Guerra",
+      "Daniela Spinti",
+      "Maria Fitzner",
+      "Sophia Sonnewald",
+      "Susanne Baldermann",
+      "Frederik Börnke"
+    ],
+    "journal": "The Plant Cell",
+    "pub_date": "2022-04-01",
+    "pub_year": 2022,
+    "effector_names": [
+      "XopS"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "native host dip-inoculation assay (Capsicum annuum cv. Early Cal Wonder)",
+      "native host stomatal aperture assay (Capsicum annuum cv. Early Cal Wonder)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Required for full surface-inoculation virulence, symptom development, and suppression of stomatal closure on pepper",
+    "experimental_methods": [
+      "gene deletion (571-bp deletion in XCV0324)",
+      "genetic complementation (XopS-HA)",
+      "dip-inoculation CFU assay",
+      "chlorophyll quantification",
+      "stomatal aperture microscopy"
+    ],
+    "key_claim": "Deleting xopS in Xanthomonas campestris pv. vesicatoria 85-10 reduces bacterial multiplication, disease symptoms (higher chlorophyll content), and suppression of stomatal closure on susceptible pepper leaves upon surface inoculation, and ectopic XopS-HA restores all phenotypes.",
+    "quantitative_or_control_evidence": "Dip-inoculation at OD600 = 0.2 (1 x 10^8 CFU/mL), CFU and chlorophyll measured at 7 dpi (n = 8 biological replicates, two technical replicates each, one-way ANOVA ***P < 0.001 for CFU and P < 0.05 for chlorophyll); stomatal aperture measured 2 h post-treatment (~100 apertures from n = 4 plants, one-way ANOVA P < 0.05) with Xcv delta-hrpF included as T3SS control.",
+    "section_locator": "Results, Figure 1A-D, pages 3-4",
+    "data_accessions_or_code": [
+      "XCV0324",
+      "CAJ21955"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC9048924",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9048924/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Complementation of the XcvDxopS strain by ectopic XopS expression fully restored growth to WT levels.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Complementation of the XcvDxopS strain by ectopic XopS expression fully restored growth to WT levels.",
+          "page_number": 4,
+          "box": {
+            "x": 0.5712,
+            "y": 0.15,
+            "width": 0.359,
+            "height": 0.0324
+          },
+          "rects": [
+            {
+              "x": 0.6244,
+              "y": 0.15,
+              "width": 0.3059,
+              "height": 0.0173
+            },
+            {
+              "x": 0.5712,
+              "y": 0.1653,
+              "width": 0.2726,
+              "height": 0.0171
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopS",
+          "normalized": [
+            "XopS"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.9143,
+            "y": 0.15,
+            "width": 0.0159,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.9143,
+              "y": 0.15,
+              "width": 0.0159,
+              "height": 0.0171
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xcv 85-10 xopS mutant carrying a 571-bp deletion within the XopS coding sequence",
+          "normalized": "Xanthomonas campestris pv. vesicatoria 85-10",
+          "page_number": 3,
+          "box": {
+            "x": 0.5049,
+            "y": 0.5588,
+            "width": 0.4183,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.6359,
+              "y": 0.5588,
+              "width": 0.2874,
+              "height": 0.0173
+            },
+            {
+              "x": 0.5049,
+              "y": 0.5743,
+              "width": 0.3093,
+              "height": 0.0173
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Approximately 100 apertures from n = 4 different plants were measured per individual treatment and are represented as width/length ratio.",
+          "page_number": 6,
+          "box": {
+            "x": 0.1146,
+            "y": 0.9181,
+            "width": 0.8121,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.5585,
+              "y": 0.9181,
+              "width": 0.3683,
+              "height": 0.0154
+            },
+            {
+              "x": 0.1146,
+              "y": 0.9322,
+              "width": 0.4133,
+              "height": 0.0154
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "suppresses stomatal closing in a T3E dependent manner and that XopS is a major effector contributing to this effect.",
+          "page_number": 4,
+          "box": {
+            "x": 0.5338,
+            "y": 0.3649,
+            "width": 0.3979,
+            "height": 0.0478
+          },
+          "rects": [
+            {
+              "x": 0.6443,
+              "y": 0.3649,
+              "width": 0.2873,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5583,
+              "y": 0.3803,
+              "width": 0.2611,
+              "height": 0.0171
+            },
+            {
+              "x": 0.8921,
+              "y": 0.3803,
+              "width": 0.0367,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5338,
+              "y": 0.3956,
+              "width": 0.063,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9048924-C2",
+    "paper_id": "PMC9048924",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/plcell/koac032",
+    "pmid": "35134217",
+    "pmcid": "PMC9048924",
+    "title": "The Xanthomonas type-III effector XopS stabilizes CaWRKY40a to regulate defense responses and stomatal immunity in pepper (Capsicum annuum)",
+    "authors": [
+      "Margot Raffeiner",
+      "Suayib Üstün",
+      "Tiziana Guerra",
+      "Daniela Spinti",
+      "Maria Fitzner",
+      "Sophia Sonnewald",
+      "Susanne Baldermann",
+      "Frederik Börnke"
+    ],
+    "journal": "The Plant Cell",
+    "pub_date": "2022-04-01",
+    "pub_year": 2022,
+    "effector_names": [
+      "XopS"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "transgenic Arabidopsis thaliana Col-0 (beta-estradiol inducible XopS-GFP)",
+      "Pseudomonas syringae pv. tomato DC3000 delta-hrcC growth assay",
+      "Pseudomonas syringae pv. tomato DC3000 COR- complementation assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Suppression of MTI and stomatal immunity and activation of jasmonic acid (JA) responses, functionally substituting for coronatine",
+    "experimental_methods": [
+      "transgenic inducible expression",
+      "bacterial growth assay",
+      "RT-qPCR",
+      "LC-MS/MS JA quantification",
+      "stomatal aperture assay",
+      "heterologous effector delivery"
+    ],
+    "key_claim": "Inducible expression of XopS-GFP in Arabidopsis promotes growth of T3SS-deficient Pst DC3000 delta-hrcC, induces JA marker genes (AtMYC2, AtJAZ10) and JA accumulation, and prevents flg22-induced stomatal closure, while XopS-HA delivery by COR- Pst DC3000 increases bacterial growth by ~1 log CFU/cm2 and suppresses stomatal closure.",
+    "quantitative_or_control_evidence": "50 uM beta-estradiol induction in Col-0 transgenic lines: Pst DC3000 delta-hrcC CFU at 5 dpi (n >= 3, one-way ANOVA P < 0.05), AtMYC2/AtJAZ10 RT-qPCR at 4 h (n = 5, **P < 0.01), JA levels at 24 h (n = 5 pools of 4 plants, P < 0.05), flg22 (25 uM) stomatal closure at 2 h (~100 apertures, n = 3, P < 0.05); COR- Pst DC3000 (XopS-HA) gained ~1 log CFU/cm2 at 5 dpi (n = 8, **P < 0.01) versus EV control.",
+    "section_locator": "Results, Figure 2A-G, pages 4-6",
+    "data_accessions_or_code": [
+      "CAJ21955"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC9048924",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9048924/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "The growth of Pst DC3000 COR– (XopS-HA) bacteria was increased by 1 log (CFU/cm2 ) when compared to that of the same strain containing an empty vector (EV) construct (Figure 2F).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The growth of Pst DC3000 COR– (XopS-HA) bacteria was increased by 1 log (CFU/cm2 ) when compared to that of the same strain containing an empty vector (EV) construct (Figure 2F).",
+          "page_number": 6,
+          "box": {
+            "x": 0.0776,
+            "y": 0.3479,
+            "width": 0.4137,
+            "height": 0.0664
+          },
+          "rects": [
+            {
+              "x": 0.0776,
+              "y": 0.3479,
+              "width": 0.3946,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1351,
+              "y": 0.3653,
+              "width": 0.3562,
+              "height": 0.0185
+            },
+            {
+              "x": 0.0835,
+              "y": 0.3817,
+              "width": 0.4066,
+              "height": 0.0171
+            },
+            {
+              "x": 0.1106,
+              "y": 0.3969,
+              "width": 0.0504,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopS-HA",
+          "normalized": [
+            "XopS"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.0776,
+            "y": 0.32,
+            "width": 0.0688,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.0776,
+              "y": 0.32,
+              "width": 0.0688,
+              "height": 0.0171
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xcv 85-10 xopS mutant carrying a 571-bp deletion within the XopS coding sequence",
+          "normalized": "Xanthomonas campestris pv. vesicatoria 85-10",
+          "page_number": 3,
+          "box": {
+            "x": 0.5049,
+            "y": 0.5588,
+            "width": 0.4183,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.6359,
+              "y": 0.5588,
+              "width": 0.2874,
+              "height": 0.0173
+            },
+            {
+              "x": 0.5049,
+              "y": 0.5743,
+              "width": 0.3093,
+              "height": 0.0173
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "increased by 1 log (CFU/cm2 ) when compared to that of the same strain containing an empty vector (EV) construct",
+          "page_number": 6,
+          "box": {
+            "x": 0.0835,
+            "y": 0.3653,
+            "width": 0.4079,
+            "height": 0.0335
+          },
+          "rects": [
+            {
+              "x": 0.1351,
+              "y": 0.3653,
+              "width": 0.3562,
+              "height": 0.0185
+            },
+            {
+              "x": 0.0835,
+              "y": 0.3817,
+              "width": 0.4066,
+              "height": 0.0171
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "interferes with postinvasive MTI and triggers a JA-response when ectopically expressed in Arabidopsis.",
+          "page_number": 6,
+          "box": {
+            "x": 0.1149,
+            "y": 0.5205,
+            "width": 0.372,
+            "height": 0.048
+          },
+          "rects": [
+            {
+              "x": 0.2774,
+              "y": 0.5205,
+              "width": 0.0496,
+              "height": 0.0171
+            },
+            {
+              "x": 0.4037,
+              "y": 0.5205,
+              "width": 0.0832,
+              "height": 0.0171
+            },
+            {
+              "x": 0.1149,
+              "y": 0.5359,
+              "width": 0.0124,
+              "height": 0.0171
+            },
+            {
+              "x": 0.2298,
+              "y": 0.5359,
+              "width": 0.0633,
+              "height": 0.0171
+            },
+            {
+              "x": 0.3701,
+              "y": 0.5359,
+              "width": 0.1167,
+              "height": 0.0171
+            },
+            {
+              "x": 0.1496,
+              "y": 0.5514,
+              "width": 0.0128,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9048924-C3",
+    "paper_id": "PMC9048924",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/plcell/koac032",
+    "pmid": "35134217",
+    "pmcid": "PMC9048924",
+    "title": "The Xanthomonas type-III effector XopS stabilizes CaWRKY40a to regulate defense responses and stomatal immunity in pepper (Capsicum annuum)",
+    "authors": [
+      "Margot Raffeiner",
+      "Suayib Üstün",
+      "Tiziana Guerra",
+      "Daniela Spinti",
+      "Maria Fitzner",
+      "Sophia Sonnewald",
+      "Susanne Baldermann",
+      "Frederik Börnke"
+    ],
+    "journal": "The Plant Cell",
+    "pub_date": "2022-04-01",
+    "pub_year": 2022,
+    "effector_names": [
+      "XopS"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid screen (Nicotiana tabacum cDNA library)",
+      "pairwise yeast two-hybrid (Saccharomyces cerevisiae Y190)",
+      "Nicotiana benthamiana GFP-Trap co-immunoprecipitation",
+      "in vitro MBP/GST recombinant protein pull-down"
+    ],
+    "host_targets_or_substrates": [
+      "CaWRKY40a",
+      "NbWRKY40",
+      "NtWRKY40",
+      "AtWRKY40"
+    ],
+    "biochemical_activity_or_function": "Direct, specific physical binding to group IIa WRKY40 transcription factor orthologs including pepper CaWRKY40a",
+    "experimental_methods": [
+      "yeast two-hybrid",
+      "confocal microscopy",
+      "co-immunoprecipitation",
+      "in vitro recombinant pull-down",
+      "immunoblotting"
+    ],
+    "key_claim": "XopS directly and specifically binds WRKY40 orthologs from tobacco (NtWRKY40), N. benthamiana (NbWRKY40), Arabidopsis (AtWRKY40), and pepper (CaWRKY40a, Ca03g32070), but not CaWRKY40 (Ca00g87690), NbWRKY40a, NbWRKY40e, NbWRKY8, or CaWRKY1, both in planta and in vitro.",
+    "quantitative_or_control_evidence": "Y2H cDNA screen of 41 x 10^6 CFU identified NtWRKY40 twice (65% similarity to AtWRKY40; 82.2% similarity to CaWRKY40a); GFP-Trap IP in N. benthamiana pulled down NbWRKY40-HA with XopS-GFP (not free GFP or NbWRKY8-HA); in vitro amylose pull-down showed MBP-NbWRKY40 (not MBP-NbWRKY8 or free MBP) directly bound GST-XopS (not free GST).",
+    "section_locator": "Results, Figures 3 and 4A-C, Supplemental Figure S5, pages 6-8",
+    "data_accessions_or_code": [
+      "XM_016624265",
+      "XP_016562883",
+      "Niben101Scf06091g04005.1",
+      "AT1G80840",
+      "CAJ21955"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC9048924",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9048924/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "XopS-GFP, but not free GFP, was able to pull down NbWRKY40-HA, verifying the specific interaction of both proteins in planta (Figure 4B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "XopS-GFP, but not free GFP, was able to pull down NbWRKY40-HA, verifying the specific interaction of both proteins in planta (Figure 4B).",
+          "page_number": 7,
+          "box": {
+            "x": 0.5049,
+            "y": 0.6972,
+            "width": 0.4183,
+            "height": 0.0639
+          },
+          "rects": [
+            {
+              "x": 0.8153,
+              "y": 0.6972,
+              "width": 0.1078,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5049,
+              "y": 0.7127,
+              "width": 0.3714,
+              "height": 0.0174
+            },
+            {
+              "x": 0.5369,
+              "y": 0.7282,
+              "width": 0.3863,
+              "height": 0.0172
+            },
+            {
+              "x": 0.5049,
+              "y": 0.7436,
+              "width": 0.0879,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopS-GFP",
+          "normalized": [
+            "XopS"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.6859,
+            "y": 0.7439,
+            "width": 0.0739,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.6859,
+              "y": 0.7439,
+              "width": 0.0739,
+              "height": 0.0171
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xcv 85-10 xopS mutant carrying a 571-bp deletion within the XopS coding sequence",
+          "normalized": "Xanthomonas campestris pv. vesicatoria 85-10",
+          "page_number": 3,
+          "box": {
+            "x": 0.5049,
+            "y": 0.5588,
+            "width": 0.4183,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.6359,
+              "y": 0.5588,
+              "width": 0.2874,
+              "height": 0.0173
+            },
+            {
+              "x": 0.5049,
+              "y": 0.5743,
+              "width": 0.3093,
+              "height": 0.0173
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NtWRKY40, XopS is able to interact with WRKY40 proteins from Arabidopsis and N. benthamiana as well as with pepper WRKY40a (Figure 3).",
+          "normalized": [
+            "CaWRKY40a",
+            "NbWRKY40",
+            "NtWRKY40",
+            "AtWRKY40"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.5238,
+            "y": 0.5503,
+            "width": 0.3986,
+            "height": 0.0479
+          },
+          "rects": [
+            {
+              "x": 0.5793,
+              "y": 0.5503,
+              "width": 0.3431,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5238,
+              "y": 0.5657,
+              "width": 0.3618,
+              "height": 0.0173
+            },
+            {
+              "x": 0.5356,
+              "y": 0.5811,
+              "width": 0.1494,
+              "height": 0.0171
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "In contrast, XopS-GFP was not able to pull down NbWRKY8-HA, indicating that the two proteins do not interact in planta (Figure 4B).",
+          "page_number": 7,
+          "box": {
+            "x": 0.5049,
+            "y": 0.7439,
+            "width": 0.4183,
+            "height": 0.0484
+          },
+          "rects": [
+            {
+              "x": 0.5955,
+              "y": 0.7439,
+              "width": 0.3276,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5049,
+              "y": 0.7595,
+              "width": 0.4183,
+              "height": 0.0173
+            },
+            {
+              "x": 0.5049,
+              "y": 0.7748,
+              "width": 0.2342,
+              "height": 0.0174
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "direct and specific physical interaction between XopS and its potential target protein without any additional eukaryotic factors",
+          "page_number": 8,
+          "box": {
+            "x": 0.5192,
+            "y": 0.0888,
+            "width": 0.4183,
+            "height": 0.0484
+          },
+          "rects": [
+            {
+              "x": 0.5838,
+              "y": 0.0888,
+              "width": 0.3536,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5192,
+              "y": 0.1045,
+              "width": 0.4183,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5192,
+              "y": 0.12,
+              "width": 0.0518,
+              "height": 0.0172
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9048924-C4",
+    "paper_id": "PMC9048924",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/plcell/koac032",
+    "pmid": "35134217",
+    "pmcid": "PMC9048924",
+    "title": "The Xanthomonas type-III effector XopS stabilizes CaWRKY40a to regulate defense responses and stomatal immunity in pepper (Capsicum annuum)",
+    "authors": [
+      "Margot Raffeiner",
+      "Suayib Üstün",
+      "Tiziana Guerra",
+      "Daniela Spinti",
+      "Maria Fitzner",
+      "Sophia Sonnewald",
+      "Susanne Baldermann",
+      "Frederik Börnke"
+    ],
+    "journal": "The Plant Cell",
+    "pub_date": "2022-04-01",
+    "pub_year": 2022,
+    "effector_names": [
+      "XopS"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "native host TRV VIGS assay (Capsicum annuum cv. Early Cal Wonder)",
+      "Nicotiana benthamiana TRV VIGS assay",
+      "stomatal aperture assay"
+    ],
+    "host_targets_or_substrates": [
+      "CaWRKY40a",
+      "NbWRKY40"
+    ],
+    "biochemical_activity_or_function": "Suppression of stomatal immunity strictly depends on host WRKY40 (CaWRKY40a in pepper, NbWRKY40 in N. benthamiana)",
+    "experimental_methods": [
+      "virus-induced gene silencing (TRV-VIGS)",
+      "RT-qPCR off-target verification",
+      "dip-inoculation CFU assay",
+      "stomatal aperture microscopy"
+    ],
+    "key_claim": "VIGS of CaWRKY40a (but not its paralog CaWRKY40) in pepper abolishes XopS-dependent prevention of stomatal closure and reduces surface-inoculated Xcv multiplication by ~2 log, and VIGS of NbWRKY40 in N. benthamiana (~90% knockdown) abolishes XopS-GFP suppression of flg22-induced stomatal closure.",
+    "quantitative_or_control_evidence": "In pTRV2-CaWRKY40a pepper (n = 4, ***P < 0.001 silencing), WT Xcv and Xcv delta-xopS(XopS-HA) failed to keep stomata open (~100 apertures, n = 4 plants, one-way ANOVA P < 0.05) and dip-inoculated Xcv CFU dropped ~2 log at 6 dpi (n = 4, ****P < 0.0001), whereas pTRV2-CaWRKY40 showed no effect (n = 6, ns); in pTRV2-NbWRKY40 (~90% knockdown, **P < 0.01), XopS-GFP failed to prevent 25 uM flg22-induced closure (~100 apertures, n = 4) while HopX1-GFP control remained active.",
+    "section_locator": "Results, Figures 8A-G and 9A-E, pages 10, 12-14",
+    "data_accessions_or_code": [
+      "XP_016562883",
+      "Niben101Scf06091g04005.1"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC9048924",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9048924/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "We observed an approximately 2 log reduction of bacterial multiplication in CaWRKY40a silenced plants after dip-inoculation with WT Xcv (Figure 8C)",
+      "fields": {
+        "key_claim": {
+          "target_text": "We observed an approximately 2 log reduction of bacterial multiplication in CaWRKY40a silenced plants after dip-inoculation with WT Xcv (Figure 8C)",
+          "page_number": 12,
+          "box": {
+            "x": 0.0773,
+            "y": 0.0732,
+            "width": 0.4186,
+            "height": 0.0636
+          },
+          "rects": [
+            {
+              "x": 0.3154,
+              "y": 0.0732,
+              "width": 0.1185,
+              "height": 0.0171
+            },
+            {
+              "x": 0.1366,
+              "y": 0.0885,
+              "width": 0.359,
+              "height": 0.0172
+            },
+            {
+              "x": 0.0776,
+              "y": 0.1041,
+              "width": 0.4183,
+              "height": 0.0173
+            },
+            {
+              "x": 0.0773,
+              "y": 0.1193,
+              "width": 0.1289,
+              "height": 0.0176
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopS",
+          "normalized": [
+            "XopS"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.1167,
+            "y": 0.0354,
+            "width": 0.0143,
+            "height": 0.0148
+          },
+          "rects": [
+            {
+              "x": 0.1167,
+              "y": 0.0354,
+              "width": 0.0143,
+              "height": 0.0148
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xcv 85-10 xopS mutant carrying a 571-bp deletion within the XopS coding sequence",
+          "normalized": "Xanthomonas campestris pv. vesicatoria 85-10",
+          "page_number": 3,
+          "box": {
+            "x": 0.5049,
+            "y": 0.5588,
+            "width": 0.4183,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.6359,
+              "y": 0.5588,
+              "width": 0.2874,
+              "height": 0.0173
+            },
+            {
+              "x": 0.5049,
+              "y": 0.5743,
+              "width": 0.3093,
+              "height": 0.0173
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "CaWRKY40a",
+          "normalized": [
+            "CaWRKY40a",
+            "NbWRKY40"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.2532,
+            "y": 0.7775,
+            "width": 0.1246,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.2532,
+              "y": 0.7775,
+              "width": 0.1246,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "VIGS resulted in a reduction of WRKY40 gene expression by around 90% as compared to the pTRV2 control (Figure 9A).",
+          "page_number": 12,
+          "box": {
+            "x": 0.0776,
+            "y": 0.3514,
+            "width": 0.4182,
+            "height": 0.0481
+          },
+          "rects": [
+            {
+              "x": 0.3972,
+              "y": 0.3514,
+              "width": 0.0985,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0776,
+              "y": 0.3667,
+              "width": 0.4182,
+              "height": 0.0174
+            },
+            {
+              "x": 0.0776,
+              "y": 0.382,
+              "width": 0.3388,
+              "height": 0.0174
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Expression of XopS-GFP had no significant effect on stomatal aperture in plants with reduced WRKY40 expression (Figure 9C).",
+          "page_number": 12,
+          "box": {
+            "x": 0.0776,
+            "y": 0.6449,
+            "width": 0.4181,
+            "height": 0.0483
+          },
+          "rects": [
+            {
+              "x": 0.2391,
+              "y": 0.6449,
+              "width": 0.2276,
+              "height": 0.0172
+            },
+            {
+              "x": 0.1345,
+              "y": 0.6604,
+              "width": 0.3611,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0776,
+              "y": 0.6756,
+              "width": 0.2279,
+              "height": 0.0176
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9048924-C5",
+    "paper_id": "PMC9048924",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/plcell/koac032",
+    "pmid": "35134217",
+    "pmcid": "PMC9048924",
+    "title": "The Xanthomonas type-III effector XopS stabilizes CaWRKY40a to regulate defense responses and stomatal immunity in pepper (Capsicum annuum)",
+    "authors": [
+      "Margot Raffeiner",
+      "Suayib Üstün",
+      "Tiziana Guerra",
+      "Daniela Spinti",
+      "Maria Fitzner",
+      "Sophia Sonnewald",
+      "Susanne Baldermann",
+      "Frederik Börnke"
+    ],
+    "journal": "The Plant Cell",
+    "pub_date": "2022-04-01",
+    "pub_year": 2022,
+    "effector_names": [
+      "XopS"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient co-expression",
+      "MG132 proteasome inhibition assay",
+      "GFP-Trap ubiquitination assay",
+      "in planta pCaPR4:GUS reporter assay"
+    ],
+    "host_targets_or_substrates": [
+      "NbWRKY40",
+      "CaWRKY40a"
+    ],
+    "biochemical_activity_or_function": "Prevents 26S proteasomal degradation of WRKY40 without inhibiting global proteasome activity or removing ubiquitin conjugates, enhancing transcriptional repression of defense genes",
+    "experimental_methods": [
+      "MG132 inhibitor time-course",
+      "immunoblotting with densitometry",
+      "GFP-Trap IP with anti-ubiquitin blot",
+      "proteasome activity assay",
+      "GUS fluorometric reporter assay"
+    ],
+    "key_claim": "XopS specifically stabilizes WRKY40 against 26S proteasomal degradation in Nicotiana benthamiana without reducing overall proteasome activity or blocking WRKY40 ubiquitination, thereby synergistically enhancing WRKY40-mediated repression of the CaPR4 promoter.",
+    "quantitative_or_control_evidence": "Relative quantity (RQ) of NbWRKY40-HA increased to 6.54 with XopS-GFP versus 1.0 without XopS-GFP (while NbWRKY8-HA stayed at 0.97 vs 1.0; PopP2-GFP control gave NbWRKY40-HA RQ = 0.84 vs 1.0 and NbWRKY8-HA RQ = 0.82 vs 1.0; Figure 10C); 200 uM MG132 confirmed proteasomal turnover over 6 h; ubiquitinated NbWRKY40-GFP accumulated with both MG132 and XopS-HA (Figure 10D); pCaPR4:GUS repression assayed at 24 hpi (n = 6, one-way ANOVA P < 0.05).",
+    "section_locator": "Results, Figures 10A-D and 11A-C, Supplemental Figures S12-S13, pages 12, 14-16",
+    "data_accessions_or_code": [
+      "JX030397.1",
+      "Niben101Scf06091g04005.1",
+      "CAJ21955"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC9048924",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9048924/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "target_text": "However, when co-expressed with XopS-GFP, NbWRKY40 accumulated to high levels, suggesting that the effector renders WRKY40 resistant to proteasomal degradation (Figure 10B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "However, when co-expressed with XopS-GFP, NbWRKY40 accumulated to high levels, suggesting that the effector renders WRKY40 resistant to proteasomal degradation (Figure 10B).",
+          "page_number": 14,
+          "box": {
+            "x": 0.5192,
+            "y": 0.8744,
+            "width": 0.4183,
+            "height": 0.0631
+          },
+          "rects": [
+            {
+              "x": 0.613,
+              "y": 0.8744,
+              "width": 0.3243,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5192,
+              "y": 0.8897,
+              "width": 0.418,
+              "height": 0.0173
+            },
+            {
+              "x": 0.5192,
+              "y": 0.9051,
+              "width": 0.4183,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5192,
+              "y": 0.9201,
+              "width": 0.1864,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopS-GFP",
+          "normalized": [
+            "XopS"
+          ],
+          "page_number": 14,
+          "box": {
+            "x": 0.6789,
+            "y": 0.6706,
+            "width": 0.0681,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.6789,
+              "y": 0.6706,
+              "width": 0.0681,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xcv 85-10 xopS mutant carrying a 571-bp deletion within the XopS coding sequence",
+          "normalized": "Xanthomonas campestris pv. vesicatoria 85-10",
+          "page_number": 3,
+          "box": {
+            "x": 0.5049,
+            "y": 0.5588,
+            "width": 0.4183,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.6359,
+              "y": 0.5588,
+              "width": 0.2874,
+              "height": 0.0173
+            },
+            {
+              "x": 0.5049,
+              "y": 0.5743,
+              "width": 0.3093,
+              "height": 0.0173
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NbWRKY40",
+          "normalized": [
+            "NbWRKY40",
+            "CaWRKY40a"
+          ],
+          "page_number": 14,
+          "box": {
+            "x": 0.0768,
+            "y": 0.6706,
+            "width": 0.1189,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.0768,
+              "y": 0.6706,
+              "width": 0.1189,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Inhibition of WRKY40 proteasomal degradation either by MG132 or by XopS allowed purification of NbWRKY40-GFP in its ubiquitinated form (Figure 10D).",
+          "page_number": 15,
+          "box": {
+            "x": 0.5049,
+            "y": 0.4623,
+            "width": 0.4194,
+            "height": 0.0485
+          },
+          "rects": [
+            {
+              "x": 0.5724,
+              "y": 0.4623,
+              "width": 0.329,
+              "height": 0.0172
+            },
+            {
+              "x": 0.5464,
+              "y": 0.4779,
+              "width": 0.3779,
+              "height": 0.0172
+            },
+            {
+              "x": 0.5049,
+              "y": 0.4933,
+              "width": 0.3849,
+              "height": 0.0176
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "We did not detect any effect on overall proteasome activity in leaves transiently expressing XopS",
+          "page_number": 15,
+          "box": {
+            "x": 0.5192,
+            "y": 0.2132,
+            "width": 0.3617,
+            "height": 0.0327
+          },
+          "rects": [
+            {
+              "x": 0.5192,
+              "y": 0.2132,
+              "width": 0.3617,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5335,
+              "y": 0.2288,
+              "width": 0.2802,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  }
+]

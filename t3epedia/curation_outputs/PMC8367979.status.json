@@ -1,0 +1,16 @@
+{
+  "paper_id": "PMC8367979",
+  "pmcid": "PMC8367979",
+  "doi": "10.1038/s41598-021-95925-4",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_field_counts": {},
+  "interaction_mode": "symbiont_mutualist",
+  "effector_names": [
+    "NopE1",
+    "NopE2"
+  ],
+  "notes": "Curated 5 primary_experimental claims from Results and Figures 1-7. Mutualistic rhizobium-legume symbiosis (Bradyrhizobium diazoefficiens USDA110 x Vigna radiata). No GEO/SRA accession reported for the RNA-seq dataset. Source paper notes: p.6 prose states GA2ox was induced at 1 dpi and decreased afterward in KPS1, whereas Fig 6 KPS1 GA2ox plot shows lower USDA110 vs 110nopE1E2 at 1 dpi (squares) and higher at 4 dpi (circles); p.3 prose states 'approximately 5 nodules per plant' for 110nopE1E2 in CN72 while Fig 3B bar appears ~10-12; p.4/Fig 4/p.10 vary threshold phrasing (P<=0.05 vs Padj<0.05 and FC>2); Fig 1B includes unlabeled bar '110spc4'; Fig 6 caption spells '1 dip'; Methods p.10 alternates 'BNM' and 'BMN'; Fig 7 caption has wording duplication ('at P<0.05 is indicated by...') and does not specify cultivar name on the figure/Results heading. Relative file paths only; zero absolute workspace-root paths."
+}

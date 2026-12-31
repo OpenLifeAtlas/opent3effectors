@@ -1,0 +1,562 @@
+[
+  {
+    "paper_id": "research_square_10.21203_rs.3.rs-9571766_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-9571766_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-9571766/v1",
+    "pmid": "",
+    "pmcid": "",
+    "epmc_id": "PPR1243717",
+    "server": "research_square",
+    "title": "Host-Derived Localized Acidification Triggers Chaperone-Primed Effector Unfolding at the T3SS Gate",
+    "authors": [
+      "Xing Q",
+      "Jiang W",
+      "Wu M",
+      "Cheng X",
+      "Shi D",
+      "Dong X",
+      "Gong Z",
+      "Ma L"
+    ],
+    "journal": "Research Square (preprint)",
+    "pub_date": "2026-06-02",
+    "v1_date": "2026-06-02",
+    "pub_year": 2026,
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain LT2 (SGSC1412 / ATCC 700720)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell culture (ATCC CCL-2)",
+      "live-cell confocal pHluorin imaging",
+      "differential scanning fluorimetry (SYPRO Orange)",
+      "isothermal titration calorimetry (ITC)",
+      "solution-state 1H-15N HSQC NMR",
+      "cryo-EM single-particle reconstruction",
+      "all-atom molecular dynamics simulations",
+      "analytical size-exclusion chromatography",
+      "subtilisin proteolysis and A340 turbidity assays",
+      "malachite green phosphatase assay",
+      "Salmonella secretion immunoblots, immunofluorescence, and adhesion/invasion CFU assays"
+    ],
+    "claim_id": "research_square_10.21203_rs.3.rs-9571766_v1-C1",
+    "effector_names": [
+      "InvA (export apparatus sensor)",
+      "SopB",
+      "SptP",
+      "SopA",
+      "SipA"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Spatially restricted, PMF-dependent acidic microenvironment (pH 5.64 ± 0.17) generated at the cytosolic face of the T3SS export apparatus upon host-cell contact, licensing effector unfolding.",
+    "experimental_methods": [
+      "live-cell ratiometric pHluorin confocal microscopy",
+      "FCCP protonophore perturbation"
+    ],
+    "key_claim": "Upon HeLa cell contact, the InvA-pHluorin reporter at the cytosolic face of the Salmonella Typhimurium T3SS export apparatus acidifies from pH 7.09 ± 0.25 in broth to pH 5.64 ± 0.17 (bulk cytosolic pH 7.42 ± 0.24), and protonophore FCCP restores neutral pH (7.08 ± 0.14).",
+    "quantitative_or_control_evidence": "T3SS InvA-pHluorin in broth: pH 7.09 ± 0.25 (Fig. 1d caption: 7.10 ± 0.25); cytosolic pHluorin during infection: pH 7.42 ± 0.24; InvA-pHluorin upon host contact: pH 5.64 ± 0.17; InvA-pHluorin + 20 μM FCCP: pH 7.08 ± 0.14 (n > 15 bacteria per condition).",
+    "section_locator": "Results, Figure 1b-d, page 5",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Direct live-cell ratiometric measurement with cytosolic and FCCP protonophore controls identifies a previously unrepresented localized acidic trigger at the T3SS gate relative to the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "research_square_10.21203_rs.3.rs-9571766_v1",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-9571766_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "upon host cell contact—a condition that activates secretion—we observed a\npronounced and sustained acidification specifically at the InvA-pHluorin reporter, reaching a stable set\npoint of pH 5.64 ± 0.17",
+      "fields": {
+        "key_claim": {
+          "target_text": "upon host cell contact—a condition that activates secretion—we observed a\npronounced and sustained acidification specifically at the InvA-pHluorin reporter, reaching a stable set\npoint of pH 5.64 ± 0.17",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "In contrast, upon host cell contact—a condition that activates secretion—we observed a\npronounced and sustained acidification specifically at the InvA-pHluorin reporter, reaching a stable set\npoint of pH 5.64 ± 0.17 (Fig. 1c, d, Supplementary Fig. 1e). This acidification was eliminated by the\nprotonophore FCCP (pH 7.08 ± 0.14)",
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella strain expressing a ratiometric, pH-sensitive fluorescent probe",
+          "normalized": "Salmonella enterica serovar Typhimurium strain LT2 (SGSC1412 / ATCC 700720)",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "InvA-pHluorin reporter",
+          "normalized": [
+            "InvA (export apparatus sensor)",
+            "SopB",
+            "SptP",
+            "SopA",
+            "SipA"
+          ],
+          "page_number": 5
+        },
+        "cytosolic_and_broth_controls": {
+          "target_text": "local pH reported at InvA was near neutral (pH 7.09 ± 0.25), closely matching the bulk\ncytosolic pH measured using a cytosolic pHluorin control (pH 7.42 ± 0.24)",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "research_square_10.21203_rs.3.rs-9571766_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-9571766_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-9571766/v1",
+    "pmid": "",
+    "pmcid": "",
+    "epmc_id": "PPR1243717",
+    "server": "research_square",
+    "title": "Host-Derived Localized Acidification Triggers Chaperone-Primed Effector Unfolding at the T3SS Gate",
+    "authors": [
+      "Xing Q",
+      "Jiang W",
+      "Wu M",
+      "Cheng X",
+      "Shi D",
+      "Dong X",
+      "Gong Z",
+      "Ma L"
+    ],
+    "journal": "Research Square (preprint)",
+    "pub_date": "2026-06-02",
+    "v1_date": "2026-06-02",
+    "pub_year": 2026,
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain LT2 (SGSC1412 / ATCC 700720)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell culture (ATCC CCL-2)",
+      "live-cell confocal pHluorin imaging",
+      "differential scanning fluorimetry (SYPRO Orange)",
+      "isothermal titration calorimetry (ITC)",
+      "solution-state 1H-15N HSQC NMR",
+      "cryo-EM single-particle reconstruction",
+      "all-atom molecular dynamics simulations",
+      "analytical size-exclusion chromatography",
+      "subtilisin proteolysis and A340 turbidity assays",
+      "malachite green phosphatase assay",
+      "Salmonella secretion immunoblots, immunofluorescence, and adhesion/invasion CFU assays"
+    ],
+    "claim_id": "research_square_10.21203_rs.3.rs-9571766_v1-C2",
+    "effector_names": [
+      "SopB",
+      "SptP",
+      "SopA",
+      "SipA"
+    ],
+    "host_targets_or_substrates": [
+      "SpaS (SpaSc, residues 217-356)"
+    ],
+    "biochemical_activity_or_function": "Chaperone-induced conditional acid lability across four unrelated effector-chaperone pairs (SigE-SopB, SicP-SptP, InvB-SopA, InvB-SipA) that enables acid- or heat-dependent recognition by the gatekeeper SpaSc without complex dissociation.",
+    "experimental_methods": [
+      "differential scanning fluorimetry (SYPRO Orange)",
+      "isothermal titration calorimetry (ITC)",
+      "2D 1H-15N HSQC NMR titration"
+    ],
+    "key_claim": "Acidification below pH ~5.5 cooperatively destabilizes four chaperone-effector complexes (SigE-SopB, SicP-SptP, InvB-SopA, InvB-SipA) below 37°C without disrupting chaperone affinity (ITC pH 6.0-8.0), selectively licensing engagement by the gatekeeper SpaSc (residues 217-356) in solution NMR.",
+    "quantitative_or_control_evidence": "SigE-SopB Tm decreased from 44.5 ± 0.04°C (pH 7.0) to 34.8 ± 0.02°C (pH 5.5) while SigE and SopB alone stayed above 40°C; ITC KD unchanged between pH 6.0 and 8.0 (n = 3); SpaSc showed no binding at pH 7.5 but robust CSP/broadening at pH 5.5 or 40°C.",
+    "section_locator": "Results, Figure 1e-i, Supplementary Figures 2-4, pages 5-6",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Orthogonal DSF, ITC, and solution-NMR assays across four distinct Salmonella chaperone-effector pairs bridge T3Epedia effectors SopB, SopA, and SipA (plus SptP) to a general acid-triggered gate-recognition mechanism."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "research_square_10.21203_rs.3.rs-9571766_v1",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-9571766_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "thermal shift assays to assess the pH-dependent stability of multiple chaperone–effector complexes,\nincluding SigE–SopB, SicP–SptP, InvB–SopA, and InvB–SipA",
+      "fields": {
+        "key_claim": {
+          "target_text": "thermal shift assays to assess the pH-dependent stability of multiple chaperone–effector complexes,\nincluding SigE–SopB, SicP–SptP, InvB–SopA, and InvB–SipA",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "SigE–SopB, SicP–SptP, InvB–SopA, and InvB–SipA",
+          "normalized": [
+            "SopB",
+            "SptP",
+            "SopA",
+            "SipA"
+          ],
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the Tm of the SigE–SopB complex decreased from 44.5 ± 0.04°C at pH 7.0 to 34.8 ± 0.02°C at\npH 5.5, while both SigE and SopB individually retained Tm values above 40°C",
+          "page_number": 5
+        },
+        "itc_affinity_retention": {
+          "target_text": "chaperone–effector binding affinities remained tight and largely unchanged between pH\n6.0 and 8.0",
+          "page_number": 6
+        },
+        "spas_nmr_binding": {
+          "target_text": "under acidic conditions (pH 5.5), or at elevated temperature (40°C)\nthat mimics thermal destabilization, SpaS engaged robustly with the chaperone–effector complexes",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "research_square_10.21203_rs.3.rs-9571766_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-9571766_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-9571766/v1",
+    "pmid": "",
+    "pmcid": "",
+    "epmc_id": "PPR1243717",
+    "server": "research_square",
+    "title": "Host-Derived Localized Acidification Triggers Chaperone-Primed Effector Unfolding at the T3SS Gate",
+    "authors": [
+      "Xing Q",
+      "Jiang W",
+      "Wu M",
+      "Cheng X",
+      "Shi D",
+      "Dong X",
+      "Gong Z",
+      "Ma L"
+    ],
+    "journal": "Research Square (preprint)",
+    "pub_date": "2026-06-02",
+    "v1_date": "2026-06-02",
+    "pub_year": 2026,
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain LT2 (SGSC1412 / ATCC 700720)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell culture (ATCC CCL-2)",
+      "live-cell confocal pHluorin imaging",
+      "differential scanning fluorimetry (SYPRO Orange)",
+      "isothermal titration calorimetry (ITC)",
+      "solution-state 1H-15N HSQC NMR",
+      "cryo-EM single-particle reconstruction",
+      "all-atom molecular dynamics simulations",
+      "analytical size-exclusion chromatography",
+      "subtilisin proteolysis and A340 turbidity assays",
+      "malachite green phosphatase assay",
+      "Salmonella secretion immunoblots, immunofluorescence, and adhesion/invasion CFU assays"
+    ],
+    "claim_id": "research_square_10.21203_rs.3.rs-9571766_v1-C3",
+    "effector_names": [
+      "SopB"
+    ],
+    "host_targets_or_substrates": [
+      "SigE (cognate chaperone)"
+    ],
+    "biochemical_activity_or_function": "Allosteric chaperone priming dismantling the double-layered SopB homohexamer into a single trimeric layer of heterodimers, liberating the CBD-PD hinge (residues 520-539) and disrupting CBD-PD hydrophobic contacts (L76/L79/L83 with I555/L558/I559).",
+    "experimental_methods": [
+      "cryo-EM single-particle reconstruction",
+      "all-atom molecular dynamics simulations",
+      "analytical size-exclusion chromatography"
+    ],
+    "key_claim": "Cryo-EM structures across pH 8.0-6.0 show that apo SopB remains a stable double-layered homohexamer (2.62 Å at pH 8.0, 3.10 Å at pH 7.0), whereas SigE binding dismantles it into a single-layer trimer of heterodimers (2.9 Å at pH 8.0, 3.6 Å at pH 7.0, diffuse particles at pH 6.0), reorienting the CBD by ~10° and liberating the hinge loop (residues 520-539).",
+    "quantitative_or_control_evidence": "Apo SopB cryo-EM resolutions: 2.62 Å (pH 8.0, PDB:8JZL/EMD-36746) and 3.10 Å (pH 7.0); SigE-SopB resolutions: 2.9 Å (pH 8.0) and 3.6 Å (pH 7.0) with extreme heterogeneity at pH 6.0; CBD-PD reorientation ~10° and hinge loop residues 520-539.",
+    "section_locator": "Results, Figures 2a-e and 3a-h, Data Availability, pages 7-9, 22",
+    "data_accessions_or_code": [
+      "EMD-36746",
+      "EMD-67333",
+      "EMD-67332",
+      "EMD-67342",
+      "EMD-67334",
+      "PDB:8JZL",
+      "PDB:9XWE",
+      "PDB:9XWB",
+      "PDB:9XWS",
+      "PDB:9XWF"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Multiple deposited cryo-EM structures of apo SopB and SigE-SopB across a pH series paired with MD simulations resolve a previously unrepresented structural mechanism of chaperone-mediated effector destabilization."
+    },
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "research_square_10.21203_rs.3.rs-9571766_v1",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-9571766_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "At pH 8.0, the cryo-EM structure of the SigE–\nSopB complex (2.9 Å) revealed that SigE dimers engage the CBD and dismantle the double-layered\nhexamer into a single layer of SopB trimers",
+      "fields": {
+        "key_claim": {
+          "target_text": "At pH 8.0, the cryo-EM structure of the SigE–\nSopB complex (2.9 Å) revealed that SigE dimers engage the CBD and dismantle the double-layered\nhexamer into a single layer of SopB trimers",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "SigE–\nSopB complex",
+          "normalized": [
+            "SopB"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Structures determined at pH 8.0 and 7.0 were essentially identical\n(2.62 Å and 3.10 Å resolution, respectively)",
+          "page_number": 7
+        },
+        "sigE_sopB_pH7_heterogeneity": {
+          "target_text": "At pH 7.0, the\nSigE–SopB complex exhibited increased conformational heterogeneity, reflected by reduced map\nresolution (3.6 Å)",
+          "page_number": 7
+        },
+        "hinge_reorientation": {
+          "target_text": "reorientation of the CBD relative to the PD by ~ 10° and liberation of a flexible hinge\nloop (residues 520–539)",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "research_square_10.21203_rs.3.rs-9571766_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-9571766_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-9571766/v1",
+    "pmid": "",
+    "pmcid": "",
+    "epmc_id": "PPR1243717",
+    "server": "research_square",
+    "title": "Host-Derived Localized Acidification Triggers Chaperone-Primed Effector Unfolding at the T3SS Gate",
+    "authors": [
+      "Xing Q",
+      "Jiang W",
+      "Wu M",
+      "Cheng X",
+      "Shi D",
+      "Dong X",
+      "Gong Z",
+      "Ma L"
+    ],
+    "journal": "Research Square (preprint)",
+    "pub_date": "2026-06-02",
+    "v1_date": "2026-06-02",
+    "pub_year": 2026,
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain LT2 (SGSC1412 / ATCC 700720)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell culture (ATCC CCL-2)",
+      "live-cell confocal pHluorin imaging",
+      "differential scanning fluorimetry (SYPRO Orange)",
+      "isothermal titration calorimetry (ITC)",
+      "solution-state 1H-15N HSQC NMR",
+      "cryo-EM single-particle reconstruction",
+      "all-atom molecular dynamics simulations",
+      "analytical size-exclusion chromatography",
+      "subtilisin proteolysis and A340 turbidity assays",
+      "malachite green phosphatase assay",
+      "Salmonella secretion immunoblots, immunofluorescence, and adhesion/invasion CFU assays"
+    ],
+    "claim_id": "research_square_10.21203_rs.3.rs-9571766_v1-C4",
+    "effector_names": [
+      "SopB"
+    ],
+    "host_targets_or_substrates": [
+      "SpaS (SpaSc, residues 217-356)"
+    ],
+    "biochemical_activity_or_function": "Interface-disrupting SopB mutants constitutively mimic the chaperone-primed, trimeric, acid-sensitive state governed by histidine protonation and bind SpaSc at neutral pH.",
+    "experimental_methods": [
+      "cryo-EM single-particle reconstruction",
+      "differential scanning fluorimetry",
+      "A340 turbidity aggregation assay",
+      "malachite green phosphatase assay",
+      "solution-state NMR titration"
+    ],
+    "key_claim": "Disrupting either the hexameric interface (I309G, F370G, L535G) or the intradomain CBD-PD interface (L76/79G, V526/M527G, I555G/L558G) converts SopB into a chaperone-free trimer with disordered CBD/hinge (cryo-EM of F370G and I555G/L558G), Tm near 37°C, histidine-regulated pH sensitivity (H180, H263, H482), and constitutive SpaSc binding at pH 7.5.",
+    "quantitative_or_control_evidence": "Deposited cryo-EM maps/models for F370G and I555G/L558G (EMD-67350/67351, PDB:9XX6/9XX7); H->R substitutions increase low-pH aggregation (A340) whereas H->D/E restore stability and suppress aggregation while preserving phosphatase activity (n = 3); SpaSc binds F370G and I555G/L558G at pH 7.5 in NMR.",
+    "section_locator": "Results, Figure 4a-i, Supplementary Figures 11-13, pages 10-11, 22",
+    "data_accessions_or_code": [
+      "EMD-67350",
+      "EMD-67351",
+      "PDB:9XX6",
+      "PDB:9XX7"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Structure-guided mutagenesis verified by cryo-EM, DSF, aggregation, phosphatase, and NMR assays demonstrates both histidine-switch chemistry and constitutive gatekeeper recognition by unfolded segments."
+    },
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "research_square_10.21203_rs.3.rs-9571766_v1",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-9571766_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "Representatively, we determined the cryoEM structures of\nSopB F370G and SopB I555/L558G, which showed well-defined density only for the trimeric PD, with the\nCBD and the hinge region completely disordered",
+      "fields": {
+        "key_claim": {
+          "target_text": "Representatively, we determined the cryoEM structures of\nSopB F370G and SopB I555/L558G, which showed well-defined density only for the trimeric PD, with the\nCBD and the hinge region completely disordered",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "SopB F370G and SopB I555/L558G",
+          "normalized": [
+            "SopB"
+          ],
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "hexamer-disrupting mutants (I309G, F370G,\nL535G) and intradomain-disrupting mutants (L76/79G, V526/M527G, I555G/L558G)",
+          "page_number": 10
+        },
+        "histidine_sensors": {
+          "target_text": "residues within the PD (H180, H263, and H482) remained structurally ordered",
+          "page_number": 10
+        },
+        "spas_constitutive_binding": {
+          "target_text": "robust binding to the F370G and I555G/L558G mutants",
+          "page_number": 11
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "research_square_10.21203_rs.3.rs-9571766_v1",
+    "preprint_id": "research_square_10.21203_rs.3.rs-9571766_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-9571766/v1",
+    "pmid": "",
+    "pmcid": "",
+    "epmc_id": "PPR1243717",
+    "server": "research_square",
+    "title": "Host-Derived Localized Acidification Triggers Chaperone-Primed Effector Unfolding at the T3SS Gate",
+    "authors": [
+      "Xing Q",
+      "Jiang W",
+      "Wu M",
+      "Cheng X",
+      "Shi D",
+      "Dong X",
+      "Gong Z",
+      "Ma L"
+    ],
+    "journal": "Research Square (preprint)",
+    "pub_date": "2026-06-02",
+    "v1_date": "2026-06-02",
+    "pub_year": 2026,
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain LT2 (SGSC1412 / ATCC 700720)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell culture (ATCC CCL-2)",
+      "live-cell confocal pHluorin imaging",
+      "differential scanning fluorimetry (SYPRO Orange)",
+      "isothermal titration calorimetry (ITC)",
+      "solution-state 1H-15N HSQC NMR",
+      "cryo-EM single-particle reconstruction",
+      "all-atom molecular dynamics simulations",
+      "analytical size-exclusion chromatography",
+      "subtilisin proteolysis and A340 turbidity assays",
+      "malachite green phosphatase assay",
+      "Salmonella secretion immunoblots, immunofluorescence, and adhesion/invasion CFU assays"
+    ],
+    "claim_id": "research_square_10.21203_rs.3.rs-9571766_v1-C5",
+    "effector_names": [
+      "SopB"
+    ],
+    "host_targets_or_substrates": [
+      "SigE (cognate chaperone)"
+    ],
+    "biochemical_activity_or_function": "Constitutively primed SopB interface mutants bypass the requirement for cognate chaperone SigE during T3SS secretion, translocation into host cells, and Salmonella invasion.",
+    "experimental_methods": [
+      "secretion immunoblotting",
+      "immunofluorescence microscopy",
+      "HeLa gentamicin-protection invasion and adhesion CFU assays"
+    ],
+    "key_claim": "In chaperone-free Salmonella Typhimurium (ΔsopBΔsigE), constitutively primed SopB interface mutants (hexameric and intradomain CBD-PD) restore robust secretion (I555G/L558G up to fourfold higher than WT in ΔsopB), host-cell injection (F370G, I555G/L558G), and HeLa invasion in ΔsopBΔsopE2 independently of SigE.",
+    "quantitative_or_control_evidence": "Wild-type SopB secretion is abolished in ΔsopBΔsigE; I555G/L558G yields up to fourfold elevated secretion in ΔsopB; adhesion unaffected; invasion restored to WT levels independently of SigE (n = 3 independent experiments; IF n >= 8 cells per condition).",
+    "section_locator": "Results, Figure 5a-g, Supplementary Figures 14-15, pages 11-12",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Direct in-bacterium and host-cell-culture genetic bypass establishes causality from structural priming to chaperone-independent secretion, injection, and invasion, extending SopB biology in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "research_square_10.21203_rs.3.rs-9571766_v1",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-9571766_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "Strikingly, the constitutively primed mutants (I309G, F310G, L364G F370G, L535G\nand L76/79G, V526/M527G, I555G/L558G) were robustly secreted in this chaperone-free background",
+      "fields": {
+        "key_claim": {
+          "target_text": "Strikingly, the constitutively primed mutants (I309G, F310G, L364G F370G, L535G\nand L76/79G, V526/M527G, I555G/L558G) were robustly secreted in this chaperone-free background",
+          "page_number": 11
+        },
+        "effector_names": {
+          "target_text": "SopB mutant",
+          "normalized": [
+            "SopB"
+          ],
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Among these, the I555G/L558G mutant exhibited up to a fourfold\nincrease in secretion.",
+          "page_number": 11
+        },
+        "invasion_rescue": {
+          "target_text": "primed SopB mutants\nrestored bacterial invasion to wild-type levels and did so independently of SigE",
+          "page_number": 12
+        },
+        "translocation_bypass": {
+          "target_text": "F370G and I555G/L558G mutants were efficiently injected into host cells even in the\nΔsigE strain",
+          "page_number": 11
+        },
+        "bacterial_species": {
+          "target_text": "enterica serovar Typhimurium strains (wild-type LT2 or isogenic",
+          "normalized": "Salmonella enterica serovar Typhimurium strain LT2 (SGSC1412 / ATCC 700720)",
+          "page_number": 20
+        }
+      }
+    }
+  }
+]

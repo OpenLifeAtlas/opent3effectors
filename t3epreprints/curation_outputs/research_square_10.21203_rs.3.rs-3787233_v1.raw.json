@@ -1,0 +1,392 @@
+[
+  {
+    "claim_id": "research_square_10.21203_rs.3.rs-3787233_v1-C1",
+    "paper_id": "research_square_10.21203_rs.3.rs-3787233_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-3787233/v1",
+    "server": "research_square",
+    "v1_date": "2024-01-04",
+    "pub_date": "2024-01-04",
+    "pub_year": 2024,
+    "title": "The C-terminal proline-rich repeats of Enteropathogenic E. coli effector EspF are sufficient for the depletion of tight junction membrane proteins and interactions with early and recycling endosomes",
+    "authors": [
+      "Ansari I",
+      "Mandal A",
+      "Kansal K",
+      "Walling P",
+      "Khan S",
+      "Aijaz S"
+    ],
+    "effector_names": [
+      "EspF"
+    ],
+    "bacterial_species": "Enteropathogenic Escherichia coli O127:H6 strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "stable transgenic MDCK-II epithelial cell lines",
+      "Western blotting and ImageJ densitometry"
+    ],
+    "host_targets_or_substrates": [
+      "claudin-1",
+      "claudin-4",
+      "occludin"
+    ],
+    "biochemical_activity_or_function": "C-terminal proline-rich repeat (PRR) domains—including a single PRR3 repeat—are sufficient to deplete total levels of tight junction transmembrane proteins claudin-1, claudin-4, and occludin without altering ZO-1 or actin levels",
+    "experimental_methods": [
+      "N-terminal deletion mutagenesis",
+      "stable G418-selected MDCK-II cell line generation",
+      "Western blotting with GAPDH loading control",
+      "ImageJ densitometry and one-way ANOVA"
+    ],
+    "key_claim": "Stable expression of full-length GFP-EspF or progressive N-terminal deletion constructs GFP-PRR-1 (three PRRs), GFP-PRR-2 (two PRRs), and GFP-PRR-3 (one C-terminal PRR) in MDCK-II cells significantly reduces total protein levels of claudin-1, claudin-4, and occludin relative to parental MDCK cells while leaving ZO-1 and actin levels unchanged, demonstrating that a single PRR domain is sufficient for tight junction membrane protein depletion.",
+    "quantitative_or_control_evidence": "Three independent experiments with two independent clones per construct, normalized to MDCK and GAPDH loading control with AcGFP vector control (NS); claudin-1 reduced to ~0.50 (EspF), ~0.39 (PRR-1), ~0.49 (PRR-2), ~0.55 (PRR-3) fold; claudin-4 to ~0.65, ~0.45, ~0.65, ~0.68 fold; occludin to ~0.73, ~0.45, ~0.33, ~0.39 fold (**p < 0.005, ***p < 0.0005, one-way ANOVA).",
+    "section_locator": "Results, Figure 1A-C, pages 5 and 11-12",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "focused",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Uses stable MDCK-II clones with AcGFP and GAPDH controls across three replicates to define the minimal C-terminal PRR requirement for EspF-driven tight junction protein depletion; introduces EPEC, EspF, and tight junction membrane proteins absent from the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "research_square_10.21203_rs.3.rs-3787233_v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-3787233_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "All stable cell lines expressing the mutant EspF proteins exhibited a significant decrease in the levels of claudin-1, claudin-4 and occludin while no change was seen in the levels of ZO-1.",
+      "fields": {
+        "key_claim": {
+          "target_text": "All stable cell lines expressing the mutant EspF proteins exhibited a significant decrease in the levels of claudin-1, claudin-4 and occludin while no change was seen in the levels of ZO-1.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "EspF",
+          "normalized": [
+            "EspF"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Enteropathogenic Escherichia coli O127:H6 strain E2348/69",
+          "normalized": "Enteropathogenic Escherichia coli O127:H6 strain E2348/69",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "claudin-1, claudin-4 and occludin",
+          "normalized": [
+            "claudin-1",
+            "claudin-4",
+            "occludin"
+          ],
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The expression of claudin-1 was reduced to ~ 0.50, ~ 0.39, ~ 0.49 and ~ 0.55 fold, respectively in GFP-tagged EspF, GFP-PRR-1, GFP-PRR-2 and GFP-PRR-3 cell lines as compared to MDCK cells.",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "a single PRR domain is sufficient to deplete the total levels of claudin-1, claudin-4 and occludin (Fig. 1).",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "research_square_10.21203_rs.3.rs-3787233_v1-C2",
+    "paper_id": "research_square_10.21203_rs.3.rs-3787233_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-3787233/v1",
+    "server": "research_square",
+    "v1_date": "2024-01-04",
+    "pub_date": "2024-01-04",
+    "pub_year": 2024,
+    "title": "The C-terminal proline-rich repeats of Enteropathogenic E. coli effector EspF are sufficient for the depletion of tight junction membrane proteins and interactions with early and recycling endosomes",
+    "authors": [
+      "Ansari I",
+      "Mandal A",
+      "Kansal K",
+      "Walling P",
+      "Khan S",
+      "Aijaz S"
+    ],
+    "effector_names": [
+      "EspF"
+    ],
+    "bacterial_species": "Enteropathogenic Escherichia coli O127:H6 strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "stable transgenic MDCK-II epithelial cell lines",
+      "immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "claudin-1",
+      "claudin-4",
+      "occludin",
+      "ZO-1"
+    ],
+    "biochemical_activity_or_function": "Dislocates tight junction transmembrane proteins claudin-1, claudin-4, and occludin from the apical junctional complex to the cytoplasm while leaving ZO-1 at cell junctions",
+    "experimental_methods": [
+      "immunofluorescence staining",
+      "ApoTome fluorescence microscopy (100x)"
+    ],
+    "key_claim": "In confluent MDCK-II stable cell lines, full-length GFP-EspF and all three truncated PRR constructs (GFP-PRR-1, GFP-PRR-2, GFP-PRR-3) localize mainly to the cytoplasm with lesser plasma membrane signal and cause relocalization of claudin-1, claudin-4, and occludin from the apical junctional complex into the cytoplasm, whereas ZO-1 remains at the junctional complex.",
+    "quantitative_or_control_evidence": "Confluent monolayers comparing parental MDCK and GFP vector-alone controls against GFP-EspF, GFP-PRR-1, GFP-PRR-2, and GFP-PRR-3 stable lines imaged at 100x magnification (scale bars 10 μm).",
+    "section_locator": "Results, Figure 2A-D, pages 5 and 13",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "focused",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "taxon_specific",
+      "rationale": "Focused immunofluorescence imaging corroborating protein-depletion findings by mapping subcellular displacement of TJ transmembrane proteins driven by EspF PRR truncations."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "research_square_10.21203_rs.3.rs-3787233_v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-3787233_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "The expression of truncated EspF proteins caused the delocalization of claudin-1, claudin-4 and occludin from the apical junctional complex to the cytoplasm while ZO-1 remained at the junctional complex (Fig. 2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The expression of truncated EspF proteins caused the delocalization of claudin-1, claudin-4 and occludin from the apical junctional complex to the cytoplasm while ZO-1 remained at the junctional complex (Fig. 2).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "GFP-EspF",
+          "normalized": [
+            "EspF"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Enteropathogenic Escherichia coli O127:H6 strain E2348/69",
+          "normalized": "Enteropathogenic Escherichia coli O127:H6 strain E2348/69",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "claudin-1, claudin-4 and occludin",
+          "normalized": [
+            "claudin-1",
+            "claudin-4",
+            "occludin",
+            "ZO-1"
+          ],
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Scale bars: 10 µm.",
+          "page_number": 13
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "all three truncated proteins were found to be localized mostly in the cytoplasm and to a lesser extent at the plasma membrane.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "research_square_10.21203_rs.3.rs-3787233_v1-C3",
+    "paper_id": "research_square_10.21203_rs.3.rs-3787233_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-3787233/v1",
+    "server": "research_square",
+    "v1_date": "2024-01-04",
+    "pub_date": "2024-01-04",
+    "pub_year": 2024,
+    "title": "The C-terminal proline-rich repeats of Enteropathogenic E. coli effector EspF are sufficient for the depletion of tight junction membrane proteins and interactions with early and recycling endosomes",
+    "authors": [
+      "Ansari I",
+      "Mandal A",
+      "Kansal K",
+      "Walling P",
+      "Khan S",
+      "Aijaz S"
+    ],
+    "effector_names": [
+      "EspF"
+    ],
+    "bacterial_species": "Enteropathogenic Escherichia coli O127:H6 strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "GST pull-down assays with MDCK-II cell lysates"
+    ],
+    "host_targets_or_substrates": [
+      "ZO-1",
+      "ZO-2",
+      "actin"
+    ],
+    "biochemical_activity_or_function": "Associates with host tight junction cytoplasmic adaptor proteins ZO-1 and ZO-2 (and actin) via C-terminal proline-rich repeat domains",
+    "experimental_methods": [
+      "recombinant GST-fusion expression in BL21(DE3)pLysS",
+      "glutathione-sepharose pull-down",
+      "immunoblotting"
+    ],
+    "key_claim": "In GST pull-down assays using MDCK-II cell extracts, recombinant EspF proteins containing all three PRR domains interacted with the tight junction adaptor ZO-1, and GST-EspF, GST-PRR-1, GST-PRR-2, and GST-PRR-3 all pulled down ZO-2 (alongside positive control actin and negative control GST alone).",
+    "quantitative_or_control_evidence": "Pull-down specificity verified with GST-only negative control (no ZO-1, ZO-2, or actin bands) and anti-actin positive binding control across all PRR constructs (Fig. 3A).",
+    "section_locator": "Results, Figure 3A, pages 6 and 13",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "focused",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "taxon_specific",
+      "rationale": "Controlled GST pull-down mapping shows PRR-dependent association of EPEC EspF with TJ adaptor proteins ZO-1 and ZO-2, neither of which appears in the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "research_square_10.21203_rs.3.rs-3787233_v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-3787233_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "EspF mutant proteins containing all three PRR domains were found to interact with ZO-1. Additionally, we also found ZO-2 in the pull-down complex with GST-EspF, GST-PRR-1, GST-PRR-2 and GST-PRR-3 mutant proteins (Fig. 3A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "EspF mutant proteins containing all three PRR domains were found to interact with ZO-1. Additionally, we also found ZO-2 in the pull-down complex with GST-EspF, GST-PRR-1, GST-PRR-2 and GST-PRR-3 mutant proteins (Fig. 3A).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "GST-EspF",
+          "normalized": [
+            "EspF"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Enteropathogenic Escherichia coli O127:H6 strain E2348/69",
+          "normalized": "Enteropathogenic Escherichia coli O127:H6 strain E2348/69",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "ZO-1 and ZO-2",
+          "normalized": [
+            "ZO-1",
+            "ZO-2",
+            "actin"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The specificity of the pull-down reactions was first confirmed by probing the blots with anti-actin antibody",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "we also found ZO-2 in the pull-down complex with GST-EspF, GST-PRR-1, GST-PRR-2 and GST-PRR-3 mutant proteins (Fig. 3A).",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "research_square_10.21203_rs.3.rs-3787233_v1-C4",
+    "paper_id": "research_square_10.21203_rs.3.rs-3787233_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-3787233/v1",
+    "server": "research_square",
+    "v1_date": "2024-01-04",
+    "pub_date": "2024-01-04",
+    "pub_year": 2024,
+    "title": "The C-terminal proline-rich repeats of Enteropathogenic E. coli effector EspF are sufficient for the depletion of tight junction membrane proteins and interactions with early and recycling endosomes",
+    "authors": [
+      "Ansari I",
+      "Mandal A",
+      "Kansal K",
+      "Walling P",
+      "Khan S",
+      "Aijaz S"
+    ],
+    "effector_names": [
+      "EspF"
+    ],
+    "bacterial_species": "Enteropathogenic Escherichia coli O127:H6 strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "stable transgenic MDCK-II epithelial cell lines",
+      "immunofluorescence microscopy",
+      "GST pull-down assays with MDCK-II cell lysates"
+    ],
+    "host_targets_or_substrates": [
+      "caveolin-1",
+      "Rab5a",
+      "Rab11"
+    ],
+    "biochemical_activity_or_function": "Co-localizes with and binds endocytic and endosomal trafficking markers caveolin-1, Rab5a (early endosome), and Rab11 (recycling endosome) through C-terminal PRR domains",
+    "experimental_methods": [
+      "immunofluorescence co-localization microscopy",
+      "glutathione-sepharose GST pull-down",
+      "immunoblotting"
+    ],
+    "key_claim": "GFP-EspF co-localizes with caveolin-1 and Rab5a at the plasma membrane and in the cytoplasm/perinuclear area, and with Rab11 mainly in the perinuclear region in MDCK-II cells; GST pull-down assays demonstrate that full-length GST-EspF and PRR deletion constructs (PRR-1, PRR-2, PRR-3) pull down caveolin-1, Rab5a (more efficiently with two or more PRR domains), and Rab11 (single PRR domain sufficient).",
+    "quantitative_or_control_evidence": "Input and GST-only negative control lanes included alongside GST-EspF, GST-PRR-1, GST-PRR-2, and GST-PRR-3 (Fig. 3B); GFP vector-alone stable MDCK-II cells served as localization control (Fig. 4); anti-clathrin vesicle localization and interaction were also probed without detected change or binding (data not shown).",
+    "section_locator": "Results, Figures 3B and 4, pages 6-7 and 13-14",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "focused",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Links EspF C-terminal PRR repeats to both caveolin-1 and Rab5a/Rab11 endosomal markers by orthogonal co-localization and GST pull-down assays, adding endocytic host-trafficking targets not represented in the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "research_square_10.21203_rs.3.rs-3787233_v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-3787233_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "a single PRR domain was able to interact with Rab11 while the interaction with Rab5a was more efficient when two or more PRR domains were present (Fig. 3B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "a single PRR domain was able to interact with Rab11 while the interaction with Rab5a was more efficient when two or more PRR domains were present (Fig. 3B).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "GST-PRR-3",
+          "normalized": [
+            "EspF"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Enteropathogenic Escherichia coli O127:H6 strain E2348/69",
+          "normalized": "Enteropathogenic Escherichia coli O127:H6 strain E2348/69",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "caveolin-1, Rab5a and Rab11",
+          "normalized": [
+            "caveolin-1",
+            "Rab5a",
+            "Rab11"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Full length EspF and the PRR mutant proteins were found to interact with caveolin-1 and the last PRR domain (PRR-3) was sufficient for this interaction (Fig. 3B).",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "in stable cell lines expressing EspF, Rab5a co-localized with EspF at the plasma membrane as well as in the cytoplasm (Fig. 4).",
+          "page_number": 6
+        }
+      }
+    }
+  }
+]

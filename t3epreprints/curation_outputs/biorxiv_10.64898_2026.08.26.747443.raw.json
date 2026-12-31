@@ -1,0 +1,489 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.08.26.747443-C1",
+    "preprint_id": "biorxiv_10.64898_2026.08.26.747443",
+    "paper_id": "biorxiv_10.64898_2026.08.26.747443",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.08.26.747443",
+    "server": "biorxiv",
+    "v1_date": "2026-08-27",
+    "title": "Pseudomonas effector AvrC is a rhamnosyltransferase with broad substrate specificity",
+    "authors": [
+      "Payne N",
+      "Servage KA",
+      "Orth K",
+      "Fernandez J",
+      "Peng W"
+    ],
+    "effector_names": [
+      "AvrC"
+    ],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "E. coli BL21 (DE3) recombinant protein expression",
+      "LC-MS/MS PTM mapping (AspN, chymotrypsin, trypsin)",
+      "intact mass spectrometry",
+      "in vitro rhamnosylation assay",
+      "AlphaFold 3 complex prediction"
+    ],
+    "host_targets_or_substrates": [
+      "AvrC (auto-rhamnosylation at S14)"
+    ],
+    "biochemical_activity_or_function": "Glycosyltransferase with auto-rhamnosylation activity (+146 Da) predominantly at N-terminal residue S14.",
+    "experimental_methods": [
+      "multi-protease LC-MS/MS PTM search",
+      "intact mass analysis",
+      "site-directed mutagenesis (S11A, S14A, S18A)",
+      "N-terminal truncation (AvrCΔ1-51)",
+      "AlphaFold 3 complex modeling"
+    ],
+    "key_claim": "Recombinant Pseudomonas syringae AvrC (352 aa, ~46% sequence identity to AvrB) auto-rhamnosylates (+146 Da) predominantly at S14 when expressed in E. coli BL21 (DE3), as shown by multi-protease LC-MS/MS mapping (overlapping S11-F17 region), loss of modification upon N-terminal truncation (AvrCΔ1-51), AlphaFold 3 placement of S14 in the active site, and selective repression of GST-AvrC1-51 rhamnosylation by S14A (unlike S11A or S18A) with no extra product in full-length AvrCS14A.",
+    "quantitative_or_control_evidence": "Multiple peptides carrying +146 Da across AspN, chymotrypsin, and trypsin digests converging on S11-F17 (highest hit counts, e.g. residues 11-29: 71 hits, 2x: 27, 3x: 9 in Fig. 1A); S11A and S18A retain modification while S14A strongly represses GST-AvrC1-51 rhamnosylation (Fig. 2B-D); full-length AvrCS14A shows no additional rhamnosylation peak by intact mass analysis (Fig. S4).",
+    "section_locator": "Results ('AvrC is a glycosyltransferase that auto-rhamnosylates at S14'), Figures 1-2, S1, S4, pages 4-5, 20-22",
+    "data_accessions_or_code": [
+      "PDB:8TWS"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Multiple orthogonal lines (multi-protease LC-MS/MS, truncation, intact mass analysis, site-directed mutagenesis S11A/S14A/S18A, and AlphaFold 3 modeling) localize auto-rhamnosylation to S14; glycosyltransferase/rhamnosyltransferase Fido effectors are unrepresented in the 45-VoR T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.08.26.747443",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.08.26.747443/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "S14A mutation, but not S11A or S18A, greatly repressed the rhamnosylation of AvrC∆1-51 (Fig. 2B-D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "S14A mutation, but not S11A or S18A, greatly repressed the rhamnosylation of AvrC∆1-51 (Fig. 2B-D).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "AvrC is a bacterial effector containing 352 amino acids",
+          "normalized": [
+            "AvrC"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "The cDNA encoding P. syringae AvrC was cloned into the pET-29b vector",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "overlapping eight amino acid region (S11-F17) to be the most significant modification site with the highest numbers of positive peptide hits.",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Therefore, we conclude that S14 is the dominant auto-rhamnosylation site in the full-length AvrC protein.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.08.26.747443-C2",
+    "preprint_id": "biorxiv_10.64898_2026.08.26.747443",
+    "paper_id": "biorxiv_10.64898_2026.08.26.747443",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.08.26.747443",
+    "server": "biorxiv",
+    "v1_date": "2026-08-27",
+    "title": "Pseudomonas effector AvrC is a rhamnosyltransferase with broad substrate specificity",
+    "authors": [
+      "Payne N",
+      "Servage KA",
+      "Orth K",
+      "Fernandez J",
+      "Peng W"
+    ],
+    "effector_names": [
+      "AvrC"
+    ],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "384-well differential scanning fluorimetry (thermal shift assay)",
+      "in vitro rhamnosylation assay with immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "UDP-rhamnose (co-substrate)",
+      "dTDP-rhamnose (co-substrate)",
+      "RIN4"
+    ],
+    "biochemical_activity_or_function": "Binds multiple nucleotides with strongest thermal stabilization by UDP; prefers plant-associated UDP-rhamnose over bacterial dTDP-rhamnose as rhamnosyltransferase co-substrate.",
+    "experimental_methods": [
+      "differential scanning fluorimetry (SYPRO Orange, triplicate 18 uL reactions)",
+      "in vitro rhamnosylation time comparison (30 min vs overnight)",
+      "immunoblotting (RIN4T166-Rha antibody)"
+    ],
+    "key_claim": "In 384-well thermal shift assays, AvrC interacts with multiple nucleotides with UDP producing the most significant binding, and AvrCΔ1-51 preferentially uses UDP-rhamnose (30 min reaction) over dTDP-rhamnose (requiring overnight incubation) to rhamnosylate RIN4 in vitro.",
+    "quantitative_or_control_evidence": "Triplicate 18 uL DSF reactions with ~5 uM protein and 1 mM or 4 mM small molecule (Fig. S2, S3); UDP-rhamnose supports modification in a 30 min reaction whereas dTDP-rhamnose yields detectable RIN4 modification upon overnight incubation (Fig. 3E, 3F).",
+    "section_locator": "Results, Figures 3E-F, S2-S3, Experimental procedures, pages 5, 7, 14, 23-24",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Controlled triplicate thermal shift assays and comparative co-substrate immunoblots establish UDP-rhamnose preference over dTDP-rhamnose for an effector glycosyltransferase class not present in the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.08.26.747443",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.08.26.747443/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "we found dTDP-rhamnose to be a co-substrate for AvrC upon overnight incubation (Fig. 3F), albeit less favorable than UDP-rhamnose, which required a shorter 30-minute incubation (Fig. 3E, 3F).",
+      "fields": {
+        "key_claim": {
+          "target_text": "we found dTDP-rhamnose to be a co-substrate for AvrC upon overnight incubation (Fig. 3F), albeit less favorable than UDP-rhamnose, which required a shorter 30-minute incubation (Fig. 3E, 3F).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "we observed AvrC, like AvrB, interacted with multiple nucleotides, with UDP showing the most significant binding (Fig. S2, S3)",
+          "normalized": [
+            "AvrC"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "The cDNA encoding P. syringae AvrC was cloned into the pET-29b vector",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Triplicate 18 μL reaction systems contained 0.2 mg/mL of AvrB or AvrC protein (~5 µM).",
+          "page_number": 14
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "UDP showing the most significant binding (Fig. S2, S3)",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.08.26.747443-C3",
+    "preprint_id": "biorxiv_10.64898_2026.08.26.747443",
+    "paper_id": "biorxiv_10.64898_2026.08.26.747443",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.08.26.747443",
+    "server": "biorxiv",
+    "v1_date": "2026-08-27",
+    "title": "Pseudomonas effector AvrC is a rhamnosyltransferase with broad substrate specificity",
+    "authors": [
+      "Payne N",
+      "Servage KA",
+      "Orth K",
+      "Fernandez J",
+      "Peng W"
+    ],
+    "effector_names": [
+      "AvrC",
+      "AvrB"
+    ],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana leaf lysate pull-down with MS",
+      "in vitro GST pull-down assay",
+      "in vitro rhamnosylation assay with intact mass MS and immunoblotting",
+      "Nicotiana benthamiana recombinant Nb-RIN4 in vitro assay"
+    ],
+    "host_targets_or_substrates": [
+      "RIN4 (Arabidopsis thaliana, T166)",
+      "Nb-RIN4 (Nicotiana benthamiana)"
+    ],
+    "biochemical_activity_or_function": "Binds and rhamnosylates A. thaliana RIN4 specifically at T166 via the core Fido domain (AvrCΔ1-51), with activity inhibited by the AvrC N-terminus and dependent on catalytic residue R297.",
+    "experimental_methods": [
+      "leaf lysate pull-down MS",
+      "GST pull-down",
+      "fragment mapping (RIN4 1-148 vs 149-211)",
+      "substrate mutagenesis (RIN4 T166A)",
+      "catalytic mutagenesis (AvrC R297A)",
+      "intact mass MS",
+      "immunoblotting (RIN4T166-Rha)"
+    ],
+    "key_claim": "The core Fido domain AvrCΔ1-51 binds Arabidopsis thaliana RIN4 and rhamnosylates it specifically at T166 (modifying GST-RIN4 149-211 but not GST-RIN4 1-148 or GST-RIN4 T166A) as confirmed by intact mass MS and the RIN4T166-Rha antibody, whereas full-length AvrC (WT, S14A, S14F), AvrCΔ6-30, and AvrB1-9-AvrCΔ1-51 show no RIN4 rhamnosylation activity in vitro; AvrCΔ1-51 also rhamnosylates recombinant Nb-RIN4 in vitro.",
+    "quantitative_or_control_evidence": "AvrCΔ1-51 shifts GST-RIN4 mass by +146 Da (51542.20 vs 51395.65 Da, Fig. 3A), modifies GST-RIN4 149-211 (+146 Da, Fig. 3C) but not GST-RIN4 1-148 (Fig. 3B) or GST-RIN4 T166A (Fig. 3D); catalytic-site mutant AvrCΔ1-51,R297A abolishes T166-Rha immunoblot signal (Fig. 3E-F); full-length AvrC, S14A, S14F, AvrCΔ6-30, and AvrB1-9-AvrCΔ1-51 fail to modify RIN4 (Fig. S8B, S19C).",
+    "section_locator": "Results ('The core Fido domain of AvrC can rhamnosylate plant protein RIN4' & 'Activity of AvrB and AvrC in N. benthamiana leaves'), Figures 3, S5-S8, S16, S19C, pages 5-7, 10, 23-24",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Combines plant-lysate pull-down MS, GST pull-down, intact mass MS, domain/point substrate mutants (RIN4 1-148, 149-211, T166A), catalytic mutant R297A, modification-specific antibody, and orthologous Nb-RIN4; extends the known AvrB RIN4-T166 rhamnosylation paradigm to AvrC and reveals N-terminal inhibition."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.08.26.747443",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.08.26.747443/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Indeed, we observed the mutant GST-RIN4T166A was not rhamnosylated by AvrC∆1-51 (Fig. 3D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Indeed, we observed the mutant GST-RIN4T166A was not rhamnosylated by AvrC∆1-51 (Fig. 3D).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "Rhamnosylation of RIN4 by either AvrB or AvrC∆1-51 was detected by our RIN4T166-Rha antibody (Fig. 3E).",
+          "normalized": [
+            "AvrC",
+            "AvrB"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "The cDNA encoding P. syringae AvrC was cloned into the pET-29b vector",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Hence, T166 of A. thaliana RIN4 is the rhamnosylation site for both AvrB and AvrC.",
+          "normalized": [
+            "RIN4 (Arabidopsis thaliana, T166)",
+            "Nb-RIN4 (Nicotiana benthamiana)"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "we only observed rhamnosylation of GST-RIN4149-211, but not GST-RIN41-148 (Fig. 3B, 3C)",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The presence of AvrC N-terminus inhibited RIN4 rhamnosylation (Fig. 3E, 3F, S8B).",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.08.26.747443-C4",
+    "preprint_id": "biorxiv_10.64898_2026.08.26.747443",
+    "paper_id": "biorxiv_10.64898_2026.08.26.747443",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.08.26.747443",
+    "server": "biorxiv",
+    "v1_date": "2026-08-27",
+    "title": "Pseudomonas effector AvrC is a rhamnosyltransferase with broad substrate specificity",
+    "authors": [
+      "Payne N",
+      "Servage KA",
+      "Orth K",
+      "Fernandez J",
+      "Peng W"
+    ],
+    "effector_names": [
+      "AvrC",
+      "AvrB"
+    ],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana leaf lysate pull-down with MS",
+      "in vitro rhamnosylation assay with intact mass MS",
+      "LC-MS/MS PTM mapping",
+      "AlphaFold 3 complex prediction"
+    ],
+    "host_targets_or_substrates": [
+      "COPE1 (Arabidopsis thaliana, S258)",
+      "GSTΔ1-99, L100M (truncated tag substrate)"
+    ],
+    "biochemical_activity_or_function": "Broad-specificity rhamnosyltransferase modifying A. thaliana coatomer subunit COPE1 at S258 (distinct from AvrB) and truncated GSTΔ1-99, L100M in vitro.",
+    "experimental_methods": [
+      "intact mass analysis",
+      "PTM mass spectrometry",
+      "site-directed mutagenesis (S256A, S257A, S258A)",
+      "GST pull-down assay"
+    ],
+    "key_claim": "Unlike AvrB, AvrCΔ1-51 rhamnosylates Arabidopsis thaliana COPI coatomer subunit COPE1 (both 1-292 and truncated 1-274) specifically at S258 (abolished by S258A, retained by S256A and S257A) in vitro, and also rhamnosylates truncated GST (GSTΔ1-99, L100M) without modifying intact GST, demonstrating broad substrate specificity despite weak GST pull-down interaction with COPE1.",
+    "quantitative_or_control_evidence": "AvrB shows no modification of COPE1 1-292 or 1-274 while AvrCΔ1-51 modifies both (Fig. 4A); PTM MS narrows the site to H252-Y260 (Fig. S10); S258A completely abolishes rhamnosylation of COPE1 1-274 whereas S256A and S257A remain modified (Fig. 4C-E); truncated GSTΔ1-99, L100M is rhamnosylated while complete GST tag is unmodified (Fig. S13B).",
+    "section_locator": "Results ('AvrC shows broad substrate specificity'), Figure 4, S5, S9-S13, pages 7-9, 25",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "In vitro intact mass MS, PTM mapping, comparative AvrB specificity control, and single-residue mutagenesis (S256A/S257A/S258A) establish plant COPI subunit COPE1 as a substrate for a bacterial rhamnosyltransferase, a host target/activity class absent from the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.08.26.747443",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.08.26.747443/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "Only S258A was observed to completely abolish rhamnosylation, suggesting that S258 is likely the rhamnosylation site on COPE1 for AvrC∆1-51.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Only S258A was observed to completely abolish rhamnosylation, suggesting that S258 is likely the rhamnosylation site on COPE1 for AvrC∆1-51.",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "In the in vitro rhamnosylation assay, AvrB did not modify COPE11-292 or COPE11-274 (Fig. 4A). However, COPE11-292 and COPE11-274 could both be modified by AvrC∆1-51 (Fig. 4A).",
+          "normalized": [
+            "AvrC",
+            "AvrB"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "The cDNA encoding P. syringae AvrC was cloned into the pET-29b vector",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "A. thaliana coatomer (or coat protein complex I, COPI) subunit epsilon-1 (COPE1",
+          "normalized": [
+            "COPE1 (Arabidopsis thaliana, S258)",
+            "GSTΔ1-99, L100M (truncated tag substrate)"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "We then tested all serine/threonine mutants (S256A, S257A, and S258A) within H252-Y260 (Fig. 4C-4E).",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the truncated GST was rhamnosylated by AvrC∆1-51 while the complete GST tag was not (Fig. S13B)",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.08.26.747443-C5",
+    "preprint_id": "biorxiv_10.64898_2026.08.26.747443",
+    "paper_id": "biorxiv_10.64898_2026.08.26.747443",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.08.26.747443",
+    "server": "biorxiv",
+    "v1_date": "2026-08-27",
+    "title": "Pseudomonas effector AvrC is a rhamnosyltransferase with broad substrate specificity",
+    "authors": [
+      "Payne N",
+      "Servage KA",
+      "Orth K",
+      "Fernandez J",
+      "Peng W"
+    ],
+    "effector_names": [
+      "AvrC"
+    ],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "AlphaFold 3 complex prediction",
+      "in vitro GST pull-down assay",
+      "in vitro rhamnosylation assay",
+      "PTM mass spectrometry"
+    ],
+    "host_targets_or_substrates": [
+      "COPZ1 (Arabidopsis thaliana)",
+      "COPZ2 (Homo sapiens, binding partner, unmodified)"
+    ],
+    "biochemical_activity_or_function": "Selectively rhamnosylates A. thaliana COPI subunit COPZ1 in vitro while binding both A. thaliana COPZ1 and human COPZ2.",
+    "experimental_methods": [
+      "AlphaFold Server complex prediction",
+      "GST pull-down",
+      "in vitro rhamnosylation assay",
+      "PTM mass spectrometry"
+    ],
+    "key_claim": "Guided by AlphaFold 3 predictions (ipTM1=0.77, ipTM2=0.77 for A. thaliana COPZ1; ipTM1=0.64, ipTM2=0.72 for human COPZ2), both AvrC and AvrCΔ1-51 interact with A. thaliana COPZ1 and human COPZ2 in GST pull-downs, whereas in vitro rhamnosylation assays and PTM mass spectrometry show modification of A. thaliana COPZ1 but not human COPZ2.",
+    "quantitative_or_control_evidence": "AlphaFold interaction scores: A. thaliana COPZ1 ipTM1=0.77, ipTM2=0.77; human COPZ2 ipTM1=0.64, ipTM2=0.72; pull-down interactions in Fig. S14; selective rhamnosylation of A. thaliana COPZ1 (not human COPZ2) in Fig. S15A-C.",
+    "section_locator": "Results ('AvrC shows broad substrate specificity'), Figures S14-S15, page 9",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Combines AlphaFold 3 screening across plant and human COPI complexes with pull-down and MS-confirmed rhamnosylation assays demonstrating selective modification of plant COPZ1 over human COPZ2, expanding the characterized substrate range of AvrC relative to the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.08.26.747443",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.08.26.747443/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "In vitro rhamnosylation assay indicated A. thaliana COPZ1, but not human COPZ2, was modified by AvrC∆1-51 (Fig. S15A, S15B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In vitro rhamnosylation assay indicated A. thaliana COPZ1, but not human COPZ2, was modified by AvrC∆1-51 (Fig. S15A, S15B).",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "A. thaliana COPZ1 showed an interaction with AvrC and AvrC∆1-51 (Fig. S14).",
+          "normalized": [
+            "AvrC"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "The cDNA encoding P. syringae AvrC was cloned into the pET-29b vector",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Our PTM mass spectrometry analysis confirmed the rhamnosylation of A. thaliana COPZ1 by AvrC∆1-51 (Fig. S15C).",
+          "normalized": [
+            "COPZ1 (Arabidopsis thaliana)",
+            "COPZ2 (Homo sapiens, binding partner, unmodified)"
+          ],
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "COPZ1 (or ζ-1-COP) (ipTM1=0.77, ipTM2=0.77)",
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Human COPZ2 interacted with both AvrC∆1-51 and AvrC as well in the pull-down assays (Fig. S14).",
+          "page_number": 9
+        }
+      }
+    }
+  }
+]

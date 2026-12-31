@@ -1,0 +1,50 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.06.15.732069",
+  "doi": "10.64898/2026.06.15.732069",
+  "title": "Plant pathogens cleave 2′cADPR to suppress TIR immune signaling",
+  "server": "biorxiv",
+  "v1_date": "2026-06-16",
+  "bacterial_species": "Xanthomonas euvesicatoria, Xanthomonas oryzae, Pseudomonas syringae pv. tomato DC3000, Ralstonia solanacearum, Acidovorax sp. SUPP3334, and Erwinia mallotivora",
+  "interaction_mode": "pathogen_plant",
+  "native_hosts": [
+    "Arabidopsis thaliana",
+    "Capsicum annuum",
+    "Solanum lycopersicum",
+    "Oryza sativa"
+  ],
+  "assay_systems": [
+    "AlphaFold3 protein-ligand co-folding structural modeling",
+    "Escherichia coli MG1655 BdTIR and type VI Thoeris phage SECphi18 assays",
+    "in vitro purified enzyme UPLC-PDA-QDa mass spectrometry and steady-state kinetics",
+    "Nicotiana benthamiana epss Agrobacterium co-infiltration and IC-MS metabolomics",
+    "Arabidopsis thaliana Col-0, sag101-3, and pad4-1 P. syringae spray-inoculation assay"
+  ],
+  "effector_names": [
+    "XopQ",
+    "HopQ1",
+    "AvrRps4"
+  ],
+  "experimental_outputs_summary": "This preprint combines AlphaFold3 ligand co-folding, E. coli reconstitution, steady-state enzyme kinetics, anti-phage assays, comparative genomics, in planta IC-MS metabolomics, and Arabidopsis infection genetics to establish the conserved plant pathogen T3SS effector XopQ (HopQ1 in Pseudomonas syringae) as a highly specific 2'cADPR O-glycosyl hydrolase. Purified XopQ homologs from Xanthomonas euvesicatoria, Xanthomonas oryzae, and P. syringae hydrolyze the 1''-2' ribose-ribose O-glycosidic bond of 2'cADPR to linear ADPR with near diffusion-limited efficiency (kcat/Km = 1.429 x 10^7 M^-1 s^-1, Km = 336 nM) and show no detectable cleavage of 3'cADPR (even at 1,000-fold excess), pRib-AMP, 2'3'cAMP, 2'3'cGMP, or canonical cADPR. Active XopQ abolishes bacterial 2'cADPR-dependent type VI Thoeris anti-phage defense (consistent with mutual exclusion across 1,076 XopQ-encoding Pseudomonadota genomes), clears both 2'cADPR and downstream free pRib-AMP in Nicotiana benthamiana epss leaves, and confers ~300-fold increased P. syringae growth during AvrRps4-triggered immunity on Arabidopsis sag101-3 plants.",
+  "strengths": [
+    "Multi-homolog AlphaFold3 co-folding across five pathogen genera (Xanthomonas, Pseudomonas, Ralstonia, Acidovorax, Erwinia) anchored against experimental crystal structures PDB 4P5F and 3B9X (Figures 1A-B, 2H, S1, S3).",
+    "Purified enzyme biochemistry with catalytic double active-site mutants (D120N, D399N in X. euvesicatoria XopQ; D105N, D384N in HopQ1), 1,000-fold 3'cADPR competition, broad nucleotide specificity panel, and weighted Michaelis-Menten kinetics benchmarked against BRENDA PF01156 hydrolases (Figures 2, S4, S5).",
+    "Cross-kingdom validation via E. coli type VI Thoeris phage SECphi18 plaque, liquid-culture, and exogenous 2'cADPR toxicity assays (n = 3) coupled with DefenseFinder genomic analysis of 1,076 XopQ-encoding Pseudomonadota genomes (Fisher's exact P = 0.03; Figure 3).",
+    "Dedicated Dionex Integrion IC-MS method resolving free pRib-AMP from ADPR in Nicotiana benthamiana epss leaves (n = 4) with anti-HA expression verification and metabolite standards (Figures 4, S7, S8).",
+    "Natural-host spray inoculations of P. syringae pv. tomato DC3000 delta-hopQ1 carrying native-promoter hopQ1-avrRps4 operons across Arabidopsis Col-0, sag101-3, and pad4-1 genotypes (n = 12 across three independent experiments, Mann-Whitney U with Benjamini-Hochberg correction; Figures 5, S9)."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline of 45 curated VoRs, HopQ1 appears as a metaeffector suppressing AvrPto1m ETI (PMC9135338) and as a c-di-GMP/HrcN-regulated export substrate (PMC12774368), while HopAM1 exemplifies pathogen synthesis of a cADPR isomer (v2-cADPR, PMC9298051). This preprint resolves the catalytic function of XopQ/HopQ1 as a repurposed PF01156 O-glycosyl hydrolase that selectively degrades host and bacterial TIR-derived 2'cADPR to disarm EDS1-PAD4 immunity.",
+  "quality_tier": "Rigorous Multi-Modal",
+  "badges": {
+    "native_host_tested": true,
+    "structural_data": true,
+    "open_data_or_code": false,
+    "data_and_resources_note": "Structural modeling references existing PDB structures (4P5F, 3B9X), phage SECphi18 (GenBank: LT960609.1), and NCBI protein accessions (AAW77720.1, WP_218502434.1, AAO54411.1, WP_284415567.1, WP_379890586.1); Supplementary Tables S1-S6 and Dataset S1 are referenced in the text."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "bridges_existing_themes",
+    "utility_scope": "broad_cross_system",
+    "rationale": "Establishes a first-in-class 2'cADPR O-glycosyl hydrolase activity across five plant pathogen genera using orthogonal AlphaFold3 modeling, steady-state kinetics, catalytic mutants, bacterial Thoeris anti-phage assays, in planta IC-MS metabolomics, and Arabidopsis genetic epistasis, bridging HopQ1 and cADPR/TIR signaling themes in T3Epedia."
+  }
+}

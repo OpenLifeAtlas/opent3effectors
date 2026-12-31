@@ -1,0 +1,375 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.02.05.703958-C1",
+    "paper_id": "biorxiv_10.64898_2026.02.05.703958",
+    "preprint_id": "biorxiv_10.64898_2026.02.05.703958",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.02.05.703958",
+    "title": "Identification of protein secretion systems and type III effectors in wood-associated bacteria of the genus Xylophilus",
+    "authors": [
+      "Roux Z",
+      "Wagner N",
+      "Brottier L",
+      "Pupko T",
+      "Koebnik R"
+    ],
+    "server": "biorxiv",
+    "v1_date": "2026-02-09",
+    "pub_date": "2026-02-09",
+    "pub_year": 2026,
+    "effector_names": [
+      "SctU",
+      "SctV"
+    ],
+    "bacterial_species": "Xylophilus spp. (including X. ampelinus CECT7646/CFBP 1192 and X. rhododendri KACC 21265)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Vitis vinifera"
+    ],
+    "assay_systems": [
+      "comparative genomics (TYGS, MiGA, FastANI, digital DDH)",
+      "core-genome phylogenomics (M1CR0B1AL1Z3R)",
+      "secretion system annotation (TXSScan, SeCreT4, SeCreT6, Clinker)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Resolves taxonomic placement of public Xylophilus genomes and maps two distinct Hrp2/Hrc2-class T3SS gene clusters across the genus.",
+    "experimental_methods": [
+      "TYGS and MiGA taxonomic classification",
+      "FastANI and digital DDH",
+      "BLASTP/TBLASTN SctU/SctV phylogeny",
+      "M1CR0B1AL1Z3R core-genome tree (644 proteins, 231,120 aa)",
+      "Clinker synteny comparison"
+    ],
+    "key_claim": "Taxonomic curation of 19 NCBI genomes assigned to Xylophilus established 12 quality genomes from 11 strains (10 species), among which SctV/SctU phylogenies and gene-cluster synteny identified two distinct Hrp2/Hrc2-class T3SSs containing 13 conserved sct genes each: SctV1-type exclusively in X. ampelinus CECT7646/CFBP 1192 (with two HrpX paralogs and a distant HrpF/NolX-like gene) and SctV2-type in X. rhododendri KACC 21265, Xylophilus sp. Kf1, and GOD-11R.",
+    "quantitative_or_control_evidence": "CFBP 1192 and CECT7646 shared >99.99% ANI (same type strain); SP51_3 and SP210_2 shared >97.8% ANI (86% DDH); BgEED09, CCH5-B3, and ERR594292 shared >98.5% ANI (>=96% DDH) and grouped with Xenophilus (Table 1; Supp. Tables S1-S2). Core-genome tree (644 proteins, 231,120 aligned aa) had 100% bootstrap support at all nodes (Fig. 2). BLASTP identified 19 SctU/FlhB and 19 SctV/FlhA hits across 11 annotated strains (20 SctV sequences including unannotated SP51_3 TBLASTN).",
+    "section_locator": "Results, Table 1, Figures 1-3, Supplementary Figures S1-S2, pages 8-16, 36-37, 39-41",
+    "data_accessions_or_code": [
+      "BioProject:PRJNA463320",
+      "BioProject:PRJNA843606",
+      "BioProject:PRJNA600143",
+      "BioProject:PRJNA1034763",
+      "BioProject:PRJNA593051"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "focused",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "taxon_specific",
+      "rationale": "Curated genus-level genomic survey placing Hrp2/Hrc2 T3SSs into two distinct lineages within Xylophilus, a plant-associated genus unrepresented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.02.05.703958",
+      "license": "CC BY-NC-ND 4.0",
+      "oa_status": "green",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.02.05.703958v2.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.02.05.703958/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "The Hrp2/Hrc2 T3SS with SctU1 and SctV1 was only found in the X. ampelinus strain (CECT7646/CFPB 1192). The second Hrp2/Hrc2 T3SS type was present in a lineage comprising the strains Kf1, GOD-11R, and KACC 21265.",
+      "fields": {
+        "key_claim": {
+          "target_text": "The Hrp2/Hrc2 T3SS with SctU1 and SctV1 was only found in the X. ampelinus strain (CECT7646/CFPB 1192). The second Hrp2/Hrc2 T3SS type was present in a lineage comprising the strains Kf1, GOD-11R, and KACC 21265.",
+          "page_number": 12
+        },
+        "effector_names": {
+          "target_text": "SctV1, SctV2, FlhA1, FlhA2 and FlhA3",
+          "page_number": 12
+        },
+        "bacterial_species": {
+          "target_text": "the twelve Xylophilus genomes correspond to 10 species",
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "BLASTP searches against the predicted proteomes of eleven Xylophilus strains identified 19 hits for SctU/FlhB and 19 hits for SctV/FlhA.",
+          "page_number": 12
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.02.05.703958-C2",
+    "paper_id": "biorxiv_10.64898_2026.02.05.703958",
+    "preprint_id": "biorxiv_10.64898_2026.02.05.703958",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.02.05.703958",
+    "title": "Identification of protein secretion systems and type III effectors in wood-associated bacteria of the genus Xylophilus",
+    "authors": [
+      "Roux Z",
+      "Wagner N",
+      "Brottier L",
+      "Pupko T",
+      "Koebnik R"
+    ],
+    "server": "biorxiv",
+    "v1_date": "2026-02-09",
+    "pub_date": "2026-02-09",
+    "pub_year": 2026,
+    "effector_names": [
+      "AvrA",
+      "AvrB",
+      "AvrBs1",
+      "HopAJ",
+      "HopAR",
+      "HopD",
+      "HopQ",
+      "RipA",
+      "RipAC",
+      "RipAQ",
+      "RipAY",
+      "RipC",
+      "RipE",
+      "RipL",
+      "RipTPS",
+      "RipV",
+      "RipW",
+      "XopAC",
+      "XopAG",
+      "XopAI",
+      "XopBG",
+      "XopD",
+      "XopH",
+      "XopL",
+      "XopN",
+      "XopO",
+      "XopV",
+      "XopX",
+      "XopZ"
+    ],
+    "bacterial_species": "Xylophilus ampelinus (CECT7646/CFBP 1192) and Xylophilus rhododendri KACC 21265 / Xylophilus sp. Kf1, GOD-11R",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Vitis vinifera"
+    ],
+    "assay_systems": [
+      "in silico PIP-box promoter scanning (TTCGB-N15-TTCGB-N30-32-YANNNT)",
+      "Effectidor II pan-genomic AI-based T3E prediction"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Predicts HrpX-regulated promoters and contrasting candidate T3E repertoires between SctV1-type X. ampelinus and SctV2-type Xylophilus strains.",
+    "experimental_methods": [
+      "PIP-box promoter pattern search",
+      "Effectidor II prediction with 5 T3SS-positive vs 5 T3SS-negative genomes (cutoff >0.25)",
+      "BLASTP comparison against Hop/Rip/Xop databases (>=25% coverage)"
+    ],
+    "key_claim": "PIP-box promoter analysis identified 16 candidate HrpX-regulated promoters in X. ampelinus CECT7646 (nine upstream of T3E genes hopQ, ripC, ripE, ripAC, ripAQ, xopD, xopZ, xopAI, and xopBG, plus ripW) versus 35 in X. rhododendri KACC 21265 (two remote T3E homologs, XopN and RipL), while Effectidor II (score >0.25) predicted 35 bona fide orthology groups in X. ampelinus (30 with Hop/Rip/Xop database homologs) versus 6 orthology groups (4 with homologs: HopAJ, RipA, RipL, RipTPS) across SctV2-type strains.",
+    "quantitative_or_control_evidence": "Table 2 lists 16 PIP-box promoters in CECT7646 and 35 in KACC 21265. Table 3 lists 36 Effectidor II hits (>0.25; 35 bona fide after merging OG_3401/OG_1546) in X. ampelinus, with 30 matching plant-pathogen T3E database classes (28 classes; scores 0.254-0.899). Table 4 lists 6 hits (>0.25; scores 0.251-0.638) across GOD-11R, KACC 21265, and Kf1.",
+    "section_locator": "Results, Tables 2-4, pages 13-14, 16-19",
+    "data_accessions_or_code": [
+      "GCA_003217575.1",
+      "GCA_024832295.1",
+      "GCA_009906855.1",
+      "GCA_033546935.1",
+      "GCA_026951875.1"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "focused",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Combines HrpX PIP-box promoter scanning with Effectidor II pan-genomic prediction using T3SS-negative Xylophilus strains as negative controls to define contrasting effectorome sizes between X. ampelinus and SctV2 strains."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.02.05.703958",
+      "license": "CC BY-NC-ND 4.0",
+      "oa_status": "green",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.02.05.703958v2.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.02.05.703958/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 17,
+      "target_text": "Among the 35 bona fide orthology groups, 30 had homologs in a T3E database of plant-pathogenic bacteria",
+      "fields": {
+        "key_claim": {
+          "target_text": "Among the 35 bona fide orthology groups, 30 had homologs in a T3E database of plant-pathogenic bacteria",
+          "page_number": 17
+        },
+        "effector_names": {
+          "target_text": "hopQ, ripC, ripE, ripAC, ripAQ, xopD, xopZ, xopAI, xopBG",
+          "page_number": 13
+        },
+        "bacterial_species": {
+          "target_text": "X. ampelinus with the SctV1-type T3SS",
+          "page_number": 17
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Effectidor II predicted only six orthology groups with scores higher than 0.25",
+          "page_number": 17
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.02.05.703958-C3",
+    "paper_id": "biorxiv_10.64898_2026.02.05.703958",
+    "preprint_id": "biorxiv_10.64898_2026.02.05.703958",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.02.05.703958",
+    "title": "Identification of protein secretion systems and type III effectors in wood-associated bacteria of the genus Xylophilus",
+    "authors": [
+      "Roux Z",
+      "Wagner N",
+      "Brottier L",
+      "Pupko T",
+      "Koebnik R"
+    ],
+    "server": "biorxiv",
+    "v1_date": "2026-02-09",
+    "pub_date": "2026-02-09",
+    "pub_year": 2026,
+    "effector_names": [
+      "AvrBs1",
+      "OG_1115 (NBM50_RS05540)",
+      "OG_1116 (NBM50_RS05530)",
+      "OG_3308 (NBM50_RS17175)"
+    ],
+    "bacterial_species": "Xylophilus ampelinus (CFBP 1192/CECT7646; reporter delivered via Xanthomonas campestris 8004ΔavrBs1 and 8004ΔhrcV)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Vitis vinifera"
+    ],
+    "assay_systems": [
+      "Capsicum annuum cv. ECW-10R leaf infiltration (OD600 = 0.1, scored over 7 days)",
+      "Xanthomonas campestris 8004ΔavrBs1 / 8004ΔhrcV AvrBs159-445 reporter fusion system"
+    ],
+    "host_targets_or_substrates": [
+      "pepper Bs1 resistance protein (reporter readout)"
+    ],
+    "biochemical_activity_or_function": "N-terminal 100 amino acids of three novel X. ampelinus effector candidates (OG_1115, OG_1116, OG_3308) function as T3SS-dependent secretion and translocation signals.",
+    "experimental_methods": [
+      "translational fusion to avrBs159-445 in pBBR1MCS-3",
+      "triparental mating via pRK2013",
+      "pepper ECW-10R hypersensitive response assay"
+    ],
+    "key_claim": "Three novel X. ampelinus effector candidates without plant-pathogen T3E database homologs—OG_1116 (NBM50_RS05530, score 0.720), OG_1115 (NBM50_RS05540, score 0.703), and C-terminally truncated OG_3308 (NBM50_RS17175, score 0.671)—encode functional type III secretion/translocation signals: fusing their 100-bp upstream region and first 100 codons to avrBs159-445 elicited a Bs1-dependent hypersensitive response in pepper cv. ECW-10R from X. campestris 8004ΔavrBs1, whereas no response occurred from the T3SS-deficient 8004ΔhrcV mutant.",
+    "quantitative_or_control_evidence": "Inoculations performed on >=2 leaves from >=2 plants across >=2 independent experiments, scored over 7 days (Fig. 4). Positive control X. campestris 8004 triggered HR; negative controls (8004ΔavrBs1 without plasmid, 8004ΔhrcV fusions, and buffer mock) elicited no HR. Pairwise sequence identity: OG_1116 vs OG_1115 = 58%; OG_3308 vs OG_1116 = 54%; OG_3308 vs OG_1115 = 80%; atypical G+C = 56.7% (OG_1115), 56.9% (OG_1116), and 53.8% (OG_3308) vs 67.8% genome.",
+    "section_locator": "Results, Table 3, Figure 4, pages 19-21, 37, 42",
+    "data_accessions_or_code": [
+      "JAMOFZ010000052.1",
+      "QJTC01000054.1"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "focused",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Provides direct in planta heterologous translocation validation (with WT, ΔavrBs1, ΔhrcV, and mock controls) for three previously uncharacterized betaproteobacterial X. ampelinus effectors not represented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.02.05.703958",
+      "license": "CC BY-NC-ND 4.0",
+      "oa_status": "green",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.02.05.703958v2.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.02.05.703958/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "target_text": "bacteria expressing AvrBs1 reporter fusions triggered a Bs1-dependent hypersensitive response in pepper plants of the cultivar ECW-10R",
+      "fields": {
+        "key_claim": {
+          "target_text": "bacteria expressing AvrBs1 reporter fusions triggered a Bs1-dependent hypersensitive response in pepper plants of the cultivar ECW-10R",
+          "page_number": 20
+        },
+        "effector_names": {
+          "target_text": "OG_1116 (DFQ15_105107, NBM50_05530), OG_1115 (DFQ15_105106, NBM50_05540) and OG_3308 (DFQ15_1541, NBM50_17140)",
+          "page_number": 20
+        },
+        "bacterial_species": {
+          "target_text": "X. campestris reporter strain 8004DavrBs1",
+          "page_number": 20
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "showed no reaction upon infiltration with bacteria that expressed the chimeric proteins but were mutated in the essential T3SS gene hrcV",
+          "page_number": 21
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.02.05.703958-C4",
+    "paper_id": "biorxiv_10.64898_2026.02.05.703958",
+    "preprint_id": "biorxiv_10.64898_2026.02.05.703958",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.02.05.703958",
+    "title": "Identification of protein secretion systems and type III effectors in wood-associated bacteria of the genus Xylophilus",
+    "authors": [
+      "Roux Z",
+      "Wagner N",
+      "Brottier L",
+      "Pupko T",
+      "Koebnik R"
+    ],
+    "server": "biorxiv",
+    "v1_date": "2026-02-09",
+    "pub_date": "2026-02-09",
+    "pub_year": 2026,
+    "effector_names": [
+      "HopAV1",
+      "HsvB",
+      "HsvG",
+      "OG_1115 (NBM50_RS05540)",
+      "OG_1116 (NBM50_RS05530)"
+    ],
+    "bacterial_species": "Xylophilus ampelinus (CECT7646/CFBP 1192)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Vitis vinifera"
+    ],
+    "assay_systems": [
+      "NCBI ClusteredNR BLASTP and CD-Hit / InterProScan",
+      "AlphaFold3 structural modeling and Foldseek search"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Predicts disordered N-terminal secretion regions and distant sequence/structural homology between OG_1115/OG_1116 and effectors or Ulp1-domain proteins from plant pathogens and rhizobia.",
+    "experimental_methods": [
+      "ClusteredNR BLASTP (e-value < 10^-10)",
+      "CD-Hit clustering (0.5 identity) and InterProScan",
+      "AlphaFold3 structure prediction (full-length and C-terminal domains)",
+      "Foldseek structural homology search"
+    ],
+    "key_claim": "Homology searches for OG_1115 and OG_1116 identified 70 unique ClusteredNR hits (e-value < 10^-10) across both plant pathogens and Bradyrhizobium symbionts, while AlphaFold3 modeling revealed disordered N-termini (135 aa and 109 aa; pTM 0.39 and 0.36 full-length, 0.42 and 0.40 for C-terminal domains) whose Foldseek structural neighbors included T3Es (HopAV1, HsvG, HsvB) and Ulp1-domain proteins from rhizobia (e-values 2.3e-59 to 1.7e-11 for pathogen hits vs >3.6e-12 for symbiont hits).",
+    "quantitative_or_control_evidence": "70 unique ClusteredNR hits (e-value < 10^-10) clustered via CD-Hit (0.5 identity, word size 2) into 21 representatives (5 with InterPro Ulp1 hits outside the aligned region of OG_1115/OG_1116). AlphaFold3 pTM: full-length OG_1115 = 0.39, OG_1116 = 0.36; folded C-terminal domains OG_1115_149-636 = 0.42, OG_1116_117-598 = 0.40 (Supp. Fig. S3; Supp. Tables S5-S7).",
+    "section_locator": "Results, Supplementary Figure S3, Supplementary Tables S5-S7, pages 21-22, 38",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "focused",
+      "novelty_vs_t3epedia": "incremental_or_confirmatory",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Documents sequence and predicted structural conservation of OG_1115 and OG_1116 across pathogenic and symbiotic plant-associated bacteria using AlphaFold3 and Foldseek."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.02.05.703958",
+      "license": "CC BY-NC-ND 4.0",
+      "oa_status": "green",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.02.05.703958v2.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.02.05.703958/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "target_text": "The predicted template modeling (pTM) scores were 0.39 for OG_1115 and 0.36 for OG_1116.",
+      "fields": {
+        "key_claim": {
+          "target_text": "The predicted template modeling (pTM) scores were 0.39 for OG_1115 and 0.36 for OG_1116.",
+          "page_number": 21
+        },
+        "effector_names": {
+          "target_text": "HopAV1 from Pseudomonas amygdali, HsvG and HsvB from Pantoea agglomerans",
+          "page_number": 21
+        },
+        "bacterial_species": {
+          "target_text": "X. ampelinus",
+          "page_number": 20
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Sequences corresponding to OG_1115 and OG_1116 had 70 unique hits with an e-value lower than 10-10",
+          "page_number": 21
+        }
+      }
+    }
+  }
+]

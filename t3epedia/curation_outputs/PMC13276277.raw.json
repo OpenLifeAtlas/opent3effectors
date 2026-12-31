@@ -1,0 +1,463 @@
+[
+  {
+    "claim_id": "PMC13276277-C1",
+    "paper_id": "PMC13276277",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.70300",
+    "pmid": "42311005",
+    "pmcid": "PMC13276277",
+    "title": "Xanthomonas Type III Effector XopN Targets Scaffold Protein OsRACK1B to Suppress Rice Immunity.",
+    "authors": [
+      "Wang J",
+      "Ni Z",
+      "Chen X",
+      "Zhang Y",
+      "Qin H",
+      "Wang H",
+      "He Y",
+      "Tang J",
+      "Huang S"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2026-06-01",
+    "pub_year": 2026,
+    "effector_names": [
+      "XopN"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain GX01",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "rice (Oryza sativa cv. Nipponbare) leaf infiltration",
+      "callose deposition microscopy",
+      "DAB ROS staining",
+      "RT-qPCR"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Suppresses rice basal immunity (callose deposition, H2O2 accumulation, and OsPR10a/OsPAL1 defense gene induction).",
+    "experimental_methods": [
+      "aniline blue callose staining",
+      "DAB staining",
+      "RT-qPCR (2^-ddCt vs OsACTIN1)",
+      "Student's t test"
+    ],
+    "key_claim": "In Oryza sativa cv. Nipponbare leaves, the Xanthomonas oryzae pv. oryzicola GX01 ΔxopN mutant triggered significantly higher callose deposition (72 hpi), greater H2O2 accumulation (72 hpi), and elevated OsPR10a and OsPAL1 expression (24 hpi) compared with wild-type GX01 and complemented CΔxopN.",
+    "quantitative_or_control_evidence": "Callose deposition at 72 hpi: n=5, **p<0.01 vs GX01 and CΔxopN (Student's t test, Fig. 1b); OsPR10a and OsPAL1 RT-qPCR at 24 hpi: n=3, **p<0.01 vs GX01 and CΔxopN (Fig. 1d-e).",
+    "section_locator": "Results Section 2.1, Figure 1a-e, pages 2-3",
+    "data_accessions_or_code": [
+      "KEGG:Xoc_0350"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC13276277",
+      "file_path": "t3epedia/downloads/PMC13276277/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "leaves infected with the ΔxopN mutant exhibited significantly enhanced callose accumulation relative to those inoculated with either GX01 or CΔxopN",
+      "fields": {
+        "key_claim": {
+          "target_text": "leaves infected with the ΔxopN mutant exhibited significantly enhanced callose accumulation relative to those inoculated with either GX01 or CΔxopN",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "the Xoc effector XopN",
+          "normalized": [
+            "XopN"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "wild-type strain GX01, the ΔxopN mutant, and the complemented strain CΔxopN.",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain GX01",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The expression of OsPR10a and OsPAL1 was significantly upregulated in ΔxopN-infected leaves compared to GX01",
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "XopN functions to dampen rice immune responses at multiple levels, including callose deposition, ROS production, and defence gene induction.",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13276277-C2",
+    "paper_id": "PMC13276277",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.70300",
+    "pmid": "42311005",
+    "pmcid": "PMC13276277",
+    "title": "Xanthomonas Type III Effector XopN Targets Scaffold Protein OsRACK1B to Suppress Rice Immunity.",
+    "authors": [
+      "Wang J",
+      "Ni Z",
+      "Chen X",
+      "Zhang Y",
+      "Qin H",
+      "Wang H",
+      "He Y",
+      "Tang J",
+      "Huang S"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2026-06-01",
+    "pub_year": 2026,
+    "effector_names": [
+      "XopN"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain GX01",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid (Y2HGold)",
+      "in vitro Ni-NTA pull-down (E. coli purified proteins)",
+      "Nicotiana benthamiana transient co-expression (Co-IP)",
+      "rice protoplast BiFC"
+    ],
+    "host_targets_or_substrates": [
+      "OsRACK1B (Os05g0552300)"
+    ],
+    "biochemical_activity_or_function": "Directly and selectively binds the rice WD40-repeat scaffold protein OsRACK1B (and not paralog OsRACK1A in Y2H).",
+    "experimental_methods": [
+      "Y2H library screen and reciprocal validation",
+      "in vitro pull-down",
+      "Co-IP",
+      "BiFC"
+    ],
+    "key_claim": "XopN physically and selectively interacts with the rice WD40-repeat scaffold protein OsRACK1B (not OsRACK1A in Y2H), as demonstrated by reciprocal Y2H, in vitro pull-down (His-XopN/GST-OsRACK1B), Co-IP in Nicotiana benthamiana, and BiFC in rice protoplasts.",
+    "quantitative_or_control_evidence": "Positive and negative Y2H controls (p53+T vs Lam+T); GST-only negative control in His-XopN Ni-NTA pull-down; empty vector controls in rice protoplast BiFC; no detectable interaction between XopN and OsRACK1A in Y2H (Fig. S2).",
+    "section_locator": "Results Section 2.2, Figure 2a-d, pages 3-4",
+    "data_accessions_or_code": [
+      "KEGG:Xoc_0350",
+      "KEGG:Os05g0552300"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC13276277",
+      "file_path": "t3epedia/downloads/PMC13276277/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "His-tagged XopN was specifically pulled down by GST–RACK1B, but not by GST alone, further supporting the direct interaction",
+      "fields": {
+        "key_claim": {
+          "target_text": "His-tagged XopN was specifically pulled down by GST–RACK1B, but not by GST alone, further supporting the direct interaction",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "XopN interacts with OsRACK1B in yeast",
+          "normalized": [
+            "XopN"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola (Xoc) wild-type strain GX01",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain GX01",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "XopN selectively targets the OsRACK1B isoform.",
+          "normalized": [
+            "OsRACK1B (Os05g0552300)"
+          ],
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Y2H results showed no detectable interaction between XopN and OsRACK1A",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "XopN physically interacts with OsRACK1B both in vivo and in vitro",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13276277-C3",
+    "paper_id": "PMC13276277",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.70300",
+    "pmid": "42311005",
+    "pmcid": "PMC13276277",
+    "title": "Xanthomonas Type III Effector XopN Targets Scaffold Protein OsRACK1B to Suppress Rice Immunity.",
+    "authors": [
+      "Wang J",
+      "Ni Z",
+      "Chen X",
+      "Zhang Y",
+      "Qin H",
+      "Wang H",
+      "He Y",
+      "Tang J",
+      "Huang S"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2026-06-01",
+    "pub_year": 2026,
+    "effector_names": [
+      "XopN"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain GX01",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid (Y2HGold) truncation mapping"
+    ],
+    "host_targets_or_substrates": [
+      "OsRACK1B (Os05g0552300)"
+    ],
+    "biochemical_activity_or_function": "Interacts with OsRACK1B via the XopN C-terminal region (aa 240-358) and the seventh WD40 repeat (WD7) domain of OsRACK1B.",
+    "experimental_methods": [
+      "Y2H truncation domain mapping"
+    ],
+    "key_claim": "Yeast two-hybrid truncation mapping showed that the C-terminal region of XopN (amino acids 240-358) is necessary for interacting with OsRACK1B, and the OsRACK1B WD7 domain alone is sufficient to bind XopN.",
+    "quantitative_or_control_evidence": "Co-transformation of GAL4-AD XopN truncations with BD-OsRACK1B and truncated OsRACK1B variants with XopN on SD/-Leu-Trp vs selective SD/-Leu-Trp-His-Ade plates incubated 3 days at 30 C (Fig. 2e-f).",
+    "section_locator": "Results Section 2.2, Figure 2e-f, page 3",
+    "data_accessions_or_code": [
+      "KEGG:Xoc_0350",
+      "KEGG:Os05g0552300"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC13276277",
+      "file_path": "t3epedia/downloads/PMC13276277/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The results indicated that the C-terminal region of XopN (amino acids 240–358) is necessary for the interaction",
+      "fields": {
+        "key_claim": {
+          "target_text": "The results indicated that the C-terminal region of XopN (amino acids 240–358) is necessary for the interaction",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "XopN truncations",
+          "normalized": [
+            "XopN"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola (Xoc) wild-type strain GX01",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain GX01",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OsRACK1B encodes a 336-amino-acid protein containing seven WD40 repeats",
+          "normalized": [
+            "OsRACK1B (Os05g0552300)"
+          ],
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "amino acids 240–358",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the WD7 domain alone was sufficient to mediate the interaction",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13276277-C4",
+    "paper_id": "PMC13276277",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.70300",
+    "pmid": "42311005",
+    "pmcid": "PMC13276277",
+    "title": "Xanthomonas Type III Effector XopN Targets Scaffold Protein OsRACK1B to Suppress Rice Immunity.",
+    "authors": [
+      "Wang J",
+      "Ni Z",
+      "Chen X",
+      "Zhang Y",
+      "Qin H",
+      "Wang H",
+      "He Y",
+      "Tang J",
+      "Huang S"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2026-06-01",
+    "pub_year": 2026,
+    "effector_names": [
+      "XopN"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain GX01",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "stable CRISPR-Cas9 OsRACK1B knockout rice (Oryza sativa cv. Nipponbare)",
+      "in planta leaf lesion and bacterial growth assay"
+    ],
+    "host_targets_or_substrates": [
+      "OsRACK1B (Os05g0552300)"
+    ],
+    "biochemical_activity_or_function": "Virulence function of XopN in rice is genetically dependent on the positive immune regulator OsRACK1B.",
+    "experimental_methods": [
+      "CRISPR-Cas9 gene editing",
+      "lesion length measurement (14 dpi)",
+      "in planta CFU growth assay (0, 3, 6 dpi)",
+      "Student's t test"
+    ],
+    "key_claim": "The attenuated lesion length (14 dpi) and reduced bacterial population growth (3 and 6 dpi) of the ΔxopN mutant on wild-type Nipponbare rice were completely abolished in CRISPR-Cas9 OsRACK1B knockout lines (KO-2 and KO-8).",
+    "quantitative_or_control_evidence": "OsRACK1BKO-2 (-2 bp/+1 bp) and OsRACK1BKO-8 (+1 bp/+1 bp); lesion length at 14 dpi: n=20, **p<0.01 (Fig. 4c); bacterial growth at 0, 3, and 6 dpi: n=3, **p<0.01 (Fig. 4d).",
+    "section_locator": "Results Section 2.4, Figure 4a-d, pages 5-6",
+    "data_accessions_or_code": [
+      "KEGG:Xoc_0350",
+      "KEGG:Os05g0552300"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC13276277",
+      "file_path": "t3epedia/downloads/PMC13276277/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Notably, this growth defect was completely abolished in the OsRACK1B knockout background",
+      "fields": {
+        "key_claim": {
+          "target_text": "Notably, this growth defect was completely abolished in the OsRACK1B knockout background",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "the virulence function of XopN is genetically dependent on the presence of OsRACK1B.",
+          "normalized": [
+            "XopN"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "wild-type GX01 and the ΔxopN mutant.",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain GX01",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OsRACK1B knockout lines",
+          "normalized": [
+            "OsRACK1B (Os05g0552300)"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "ΔxopN populations were significantly lower than those of GX01 in NIP at 3 and 6 dpi.",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the virulence function of XopN is genetically dependent on the presence of OsRACK1B.",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13276277-C5",
+    "paper_id": "PMC13276277",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.70300",
+    "pmid": "42311005",
+    "pmcid": "PMC13276277",
+    "title": "Xanthomonas Type III Effector XopN Targets Scaffold Protein OsRACK1B to Suppress Rice Immunity.",
+    "authors": [
+      "Wang J",
+      "Ni Z",
+      "Chen X",
+      "Zhang Y",
+      "Qin H",
+      "Wang H",
+      "He Y",
+      "Tang J",
+      "Huang S"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2026-06-01",
+    "pub_year": 2026,
+    "effector_names": [
+      "XopN"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain GX01",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "yeast three-hybrid (Y3H, Y2HGold)",
+      "Nicotiana benthamiana transient competitive Co-IP"
+    ],
+    "host_targets_or_substrates": [
+      "OsRACK1B (Os05g0552300)",
+      "OsRap2.6 (Os04g0398000)"
+    ],
+    "biochemical_activity_or_function": "Competitively disrupts the OsRACK1B-OsRap2.6 scaffold-transcription factor immune complex.",
+    "experimental_methods": [
+      "yeast three-hybrid (Y3H) competition assay",
+      "competitive in planta Co-IP"
+    ],
+    "key_claim": "Co-expression of full-length XopN or truncated XopN1-358 diminished the OsRACK1B-OsRap2.6 interaction in yeast three-hybrid assays, and XopN-FLAG markedly reduced OsRACK1B-HA co-immunoprecipitation with OsRap2.6-MYC in Nicotiana benthamiana leaves.",
+    "quantitative_or_control_evidence": "Y3H plated at 1/10 and 1/100 dilutions on SD/-LWM vs selective SD/-LWHAM (3 days at 30 C) with empty-vector controls (Fig. 6c); competitive Co-IP with FLAG empty-vector control in N. benthamiana (Fig. 6d).",
+    "section_locator": "Results Section 2.7, Figure 6c-d, pages 7-8",
+    "data_accessions_or_code": [
+      "KEGG:Xoc_0350",
+      "KEGG:Os05g0552300",
+      "KEGG:Os04g0398000"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC13276277",
+      "file_path": "t3epedia/downloads/PMC13276277/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "co-expression of either form of XopN significantly diminished the interaction between OsRACK1B and OsRap2.6",
+      "fields": {
+        "key_claim": {
+          "target_text": "co-expression of either form of XopN significantly diminished the interaction between OsRACK1B and OsRap2.6",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "full-length XopN or a truncated variant, XopN1–358.",
+          "normalized": [
+            "XopN"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola (Xoc) wild-type strain GX01",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain GX01",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the interaction between OsRACK1B and OsRap2.6",
+          "normalized": [
+            "OsRACK1B (Os05g0552300)",
+            "OsRap2.6 (Os04g0398000)"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the interactions between OsRACK1B and OsRap2.6 were significantly reduced",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "XopN competes with OsRap2.6 for binding to OsRACK1B, thereby destabilizing their complex.",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

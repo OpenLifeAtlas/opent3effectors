@@ -1,0 +1,307 @@
+[
+  {
+    "claim_id": "PMC7971870-C1",
+    "paper_id": "PMC7971870",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.pone.0248975",
+    "pmid": "33735297",
+    "pmcid": "PMC7971870",
+    "title": "A Salmonella type III effector, PipA, works in a different manner than the PipA family effectors GogA and GtgA.",
+    "authors": ["Takemura M", "Haneda T", "Idei H", "Miki T", "Okada N"],
+    "journal": "PloS one",
+    "pub_date": "2021-03-18",
+    "pub_year": 2021,
+    "effector_names": ["GogA", "GtgA", "PipA", "SseK1", "SseK2", "SseK3", "SteE"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028 / SH100",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": ["HeLa cell transfection", "NF-kappaB luciferase reporter assay"],
+    "host_targets_or_substrates": ["NF-kappaB"],
+    "biochemical_activity_or_function": "Inhibition of TNF-alpha-stimulated NF-kappaB activation upon transient expression in HeLa cells",
+    "experimental_methods": ["ectopic EGFP-fusion expression", "dual-luciferase NF-kappaB reporter assay", "immunoblotting", "fluorescence microscopy"],
+    "key_claim": "Transient expression of seven S. Typhimurium T3SS effectors—GogA, GtgA, PipA, SseK1, SseK2, SseK3, and SteE—significantly reduces TNF-alpha-induced NF-kappaB luciferase activity in HeLa cells compared with control effector SpvC.",
+    "quantitative_or_control_evidence": "Relative NF-kappaB activity was significantly lower than in pEGFP-SpvC-transfected control cells (p < 0.05, one-way ANOVA with Dunnett's multiple comparison test; Fig 1).",
+    "section_locator": "Results, Fig 1, page 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC7971870",
+      "file_path": "t3epedia/downloads/PMC7971870/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Those seven plasmids contained the gogA, gtgA, pipA, sseK1, sseK2, sseK3, or steE gene.",
+      "fields": {
+        "key_claim": {
+          "target_text": "As with the NleB1 transfection, the relative NF-κB activity of HeLa cells transfected with seven plasmids was significantly reduced compared to that in the cells transfected with SpvC (Fig 1).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "gogA, gtgA, pipA, sseK1, sseK2, sseK3, or steE gene",
+          "normalized": ["GogA", "GtgA", "PipA", "SseK1", "SseK2", "SseK3", "SteE"],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "The S. Typhimurium wild-type strains used were ATCC 14028 and its spontaneous nalidixic acid-resistant derivative strain SH100",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028 / SH100",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NF-κB activity",
+          "normalized": ["NF-kappaB"],
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "inhibit NF-κB activation",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Asterisks indicate statistically significant differences (p < 0.05).",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7971870-C2",
+    "paper_id": "PMC7971870",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.pone.0248975",
+    "pmid": "33735297",
+    "pmcid": "PMC7971870",
+    "title": "A Salmonella type III effector, PipA, works in a different manner than the PipA family effectors GogA and GtgA.",
+    "authors": ["Takemura M", "Haneda T", "Idei H", "Miki T", "Okada N"],
+    "journal": "PloS one",
+    "pub_date": "2021-03-18",
+    "pub_year": 2021,
+    "effector_names": ["GogA", "GtgA", "PipA"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028 / SH100",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": ["HeLa cell infection", "NF-kappaB luciferase reporter assay"],
+    "host_targets_or_substrates": ["NF-kappaB"],
+    "biochemical_activity_or_function": "Attenuation of host NF-kappaB activation during early infection requiring the conserved HEXXH zinc metalloprotease motif (H182 in GogA/GtgA, H180 in PipA)",
+    "experimental_methods": ["gene deletion", "plasmid complementation", "site-directed mutagenesis", "dual-luciferase NF-kappaB reporter assay"],
+    "key_claim": "In HeLa cells infected with S. Typhimurium at 4 hpi, GogA and GtgA—but not endogenous PipA—suppress NF-κB activation, whereas IPTG-induced plasmid expression of PipA suppresses NF-κB in the ΔgogAΔgtgA mutant in a manner abolished by the H180Y point mutation.",
+    "quantitative_or_control_evidence": "ΔgogAΔgtgA showed the same elevated NF-κB activity as ΔgogAΔgtgAΔpipA::Km; pGogAH182Y, pGtgAH182Y, and pPipAH180Y failed to complement ΔgogAΔgtgA (at least three independent experiments, Student's t-test, p < 0.05; Fig 2C-D).",
+    "section_locator": "Results, Fig 2C-D, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC7971870",
+      "file_path": "t3epedia/downloads/PMC7971870/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Surprisingly, the increased level of NF-κB activity in HeLa cells infected with ΔgogAΔgtgA was the same as that of the cells infected with ΔgogAΔgtgAΔpipA::Km (Fig 2C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Surprisingly, the increased level of NF-κB activity in HeLa cells infected with ΔgogAΔgtgA was the same as that of the cells infected with ΔgogAΔgtgAΔpipA::Km (Fig 2C).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "gogA, gtgA, or pipA",
+          "normalized": ["GogA", "GtgA", "PipA"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "The S. Typhimurium wild-type strains used were ATCC 14028 and its spontaneous nalidixic acid-resistant derivative strain SH100",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028 / SH100",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NF-κB activity",
+          "normalized": ["NF-kappaB"],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the consensus zinc metalloprotease motif on GogA, GtgA, or PipA",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the phenotype of ΔgogAΔgtgA could not be restored by induction of the plasmid pGogAH182Y, pGtgAH182Y, or pPipAH180Y",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7971870-C3",
+    "paper_id": "PMC7971870",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.pone.0248975",
+    "pmid": "33735297",
+    "pmcid": "PMC7971870",
+    "title": "A Salmonella type III effector, PipA, works in a different manner than the PipA family effectors GogA and GtgA.",
+    "authors": ["Takemura M", "Haneda T", "Idei H", "Miki T", "Okada N"],
+    "journal": "PloS one",
+    "pub_date": "2021-03-18",
+    "pub_year": 2021,
+    "effector_names": ["GogA", "GtgA", "PipA"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028 / SH100",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": ["HeLa cell infection", "HEK293T cell transfection", "cytoplasmic fractionation and immunoblotting"],
+    "host_targets_or_substrates": ["NF-kappaB p65"],
+    "biochemical_activity_or_function": "Zinc metalloprotease cleavage of cytoplasmic NF-kappaB p65 dependent on catalytic histidine residue (H182/H180)",
+    "experimental_methods": ["gene deletion", "plasmid complementation", "site-directed mutagenesis", "subcellular fractionation", "immunoblotting"],
+    "key_claim": "GogA and GtgA redundantly cleave cytoplasmic NF-κB p65 in HeLa cells at 2 h post-infection, whereas ΔgogAΔgtgA fails to cleave p65 unless complemented with wild-type pGogA, pGtgA, or pPipA (and not H182Y/H180Y active-site mutants).",
+    "quantitative_or_control_evidence": "Cleaved p65 was detected in ΔgogAΔpipA::Km and ΔgtgAΔpipA::Km but not ΔgogAΔgtgA or ΔgogAΔgtgAΔpipA::Km at 2 hpi (representative of at least three independent experiments; Fig 3A-C).",
+    "section_locator": "Results, Fig 3A-C, page 9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC7971870",
+      "file_path": "t3epedia/downloads/PMC7971870/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "In HeLa cells infected with double mutants, ΔgogAΔpipA::Km and ΔgtgAΔpipA::Km could cleave p65, but ΔgogAΔgtgA could not (Fig 3B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In HeLa cells infected with double mutants, ΔgogAΔpipA::Km and ΔgtgAΔpipA::Km could cleave p65, but ΔgogAΔgtgA could not (Fig 3B).",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "GogA, GtgA, and PipA",
+          "normalized": ["GogA", "GtgA", "PipA"],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "The S. Typhimurium wild-type strains used were ATCC 14028 and its spontaneous nalidixic acid-resistant derivative strain SH100",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028 / SH100",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NF-κB p65",
+          "normalized": ["NF-kappaB p65"],
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "GogA and GtgA act in a redundant manner to digest the p65 protein",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "complemented by pGogA, pGtgA, or pPipA, but not by pGogAH182Y, pGtgAH182Y, or PipAH180Y (Fig 3C)",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7971870-C4",
+    "paper_id": "PMC7971870",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.pone.0248975",
+    "pmid": "33735297",
+    "pmcid": "PMC7971870",
+    "title": "A Salmonella type III effector, PipA, works in a different manner than the PipA family effectors GogA and GtgA.",
+    "authors": ["Takemura M", "Haneda T", "Idei H", "Miki T", "Okada N"],
+    "journal": "PloS one",
+    "pub_date": "2021-03-18",
+    "pub_year": 2021,
+    "effector_names": ["PipA", "GogA", "GtgA"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028 / SH100",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": ["in_vitro broth induction (LB 0.3M NaCl / LPM pH 5.8)", "RAW264.7 macrophage infection", "CyaA translocation assay"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "SPI-2/T3SS-2-specific gene induction and T3SS-2-dependent translocation into macrophages without altering macrophage intracellular survival or LDH cytotoxicity",
+    "experimental_methods": ["RT-qPCR", "CyaA translocation assay", "cAMP EIA", "CFU survival assay", "LDH cytotoxicity assay"],
+    "key_claim": "Unlike gogA/gtgA, pipA is induced only under T3SS-2-inducing conditions (LPM, pH 5.8) and not under T3SS-1-inducing conditions (LB 0.3M NaCl), and PipA-CyaA is translocated into RAW264.7 macrophages via T3SS-2 at 20 h post-infection.",
+    "quantitative_or_control_evidence": "qRT-PCR normalized to gyrA (Fig 4A-B) and CyaA cAMP assay comparing WT, invA (T1), and invA ssaV (T1T2) strains at 20 hpi (P < 0.05, WT vs T1T2; NS, WT vs T1; Fig 4C).",
+    "section_locator": "Results, Fig 4A-E, pages 10-11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC7971870",
+      "file_path": "t3epedia/downloads/PMC7971870/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "Under the T3SS-1-inducing conditions, a SPI-1 positive regulator, invF, and gogA/gtgA were induced, but a SPI-2 positive regulator, ssrB, and pipA were not (Fig 4A). On the other hand, under the T3SS-2-inducing conditions, ssrB, gogA/gtgA, and pipA were induced (Fig 4B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Under the T3SS-1-inducing conditions, a SPI-1 positive regulator, invF, and gogA/gtgA were induced, but a SPI-2 positive regulator, ssrB, and pipA were not (Fig 4A). On the other hand, under the T3SS-2-inducing conditions, ssrB, gogA/gtgA, and pipA were induced (Fig 4B).",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "gogA/gtgA, and pipA were induced",
+          "normalized": ["PipA", "GogA", "GtgA"],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "The S. Typhimurium wild-type strains used were ATCC 14028 and its spontaneous nalidixic acid-resistant derivative strain SH100",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028 / SH100",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Translocation of PipA–CyaA was analyzed at 20 hrs after infection of RAW cells with the indicated S. Typhimurium strains.",
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Asterisks indicate statistically significant differences (P < 0.05). NS, not significant.",
+          "page_number": 11
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7971870-C5",
+    "paper_id": "PMC7971870",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.pone.0248975",
+    "pmid": "33735297",
+    "pmcid": "PMC7971870",
+    "title": "A Salmonella type III effector, PipA, works in a different manner than the PipA family effectors GogA and GtgA.",
+    "authors": ["Takemura M", "Haneda T", "Idei H", "Miki T", "Okada N"],
+    "journal": "PloS one",
+    "pub_date": "2021-03-18",
+    "pub_year": 2021,
+    "effector_names": ["PipA"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028 / SH100",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": ["C57BL/6 mouse intragastric competitive infection", "C57BL/6 mouse intraperitoneal competitive infection"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Promotion of systemic bacterial dissemination to mesenteric lymph nodes and spleen via a T3SS-1-independent, H180-dependent zinc metalloprotease activity",
+    "experimental_methods": ["gene deletion", "chromosomal phoN locus complementation", "site-directed mutagenesis", "competitive index (CI) mouse infection assay"],
+    "key_claim": "In intragastrically infected C57BL/6 mice, deleting pipA in a T3SS-1-deficient (invA) background significantly lowers the competitive index in mesenteric lymph nodes and spleens (but not colon contents or i.p.-infected spleens), and chromosomal complementation with wild-type pipA but not pipAH180Y restores dissemination.",
+    "quantitative_or_control_evidence": "One-sample t-test against logCI = 0 (hypothetical value 1): MLNs and spleens significantly < 1 after intragastric inoculation, whereas colon contents and i.p. spleens were not significantly different from 1 (Fig 6A-C).",
+    "section_locator": "Results, Fig 6A-C, page 12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC7971870",
+      "file_path": "t3epedia/downloads/PMC7971870/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "On the other hand, the average of the CIs of the mesenteric lymph nodes (MLNs) and spleens of the mice were significantly lower than 1 (Fig 6A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "On the other hand, the average of the CIs of the mesenteric lymph nodes (MLNs) and spleens of the mice were significantly lower than 1 (Fig 6A).",
+          "page_number": 12
+        },
+        "effector_names": {
+          "target_text": "pipA gene or pipAH180Y gene",
+          "normalized": ["PipA"],
+          "page_number": 12
+        },
+        "bacterial_species": {
+          "target_text": "The S. Typhimurium wild-type strains used were ATCC 14028 and its spontaneous nalidixic acid-resistant derivative strain SH100",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028 / SH100",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the zinc protease activity of PipA through T3SS-2 is conducive to dissemination of S. Typhimurium to systemic sites of infection",
+          "page_number": 12
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Successful complementation was achieved for T1 PipA by the expression of the wild-type pipA gene, but not the pipAH180Y mutant (Fig 6C).",
+          "page_number": 12
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "preprint_id": "research_square_10.21203_rs.3.rs-5246079_v1",
+  "doi": "10.21203/rs.3.rs-5246079/v1",
+  "title": "The discovery and molecular mechanism of the subversion of human E3 ligase RNF213 by the Shigella effector IpaH1.4",
+  "server": "research_square",
+  "v1_date": "2024-10-23",
+  "bacterial_species": "Shigella flexneri 2a strain M90T",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens"
+  ],
+  "assay_systems": [
+    "HEK293F AP-MS",
+    "GST pull-down",
+    "HEK293T Co-IP",
+    "SEC, MALS, AUC, and ITC with purified proteins",
+    "in vitro reconstituted ubiquitination assay and HCD LC-MS/MS",
+    "single-particle cryo-EM",
+    "X-ray crystallography",
+    "HeLa cell degradation and oleic acid lipid droplet assays",
+    "S. flexneri M90T infection of WT and CRISPR-Cas9 RNF213-KO HeLa cells"
+  ],
+  "effector_names": [
+    "IpaH1.4",
+    "IpaH2.5"
+  ],
+  "experimental_outputs_summary": "This preprint identifies the giant human E3 ubiquitin ligase RNF213 as a direct host target of the Shigella flexneri T3SS effector IpaH1.4 (and paralog IpaH2.5 in vitro) through AP-MS, GST pull-down, Co-IP, and SEC. It shows that IpaH1.4 catalyzes K48-linked ubiquitination on the RNF213 E3 module (including K4335) and drives MG132-sensitive degradation of ectopic and endogenous RNF213 in HeLa cells, reducing RNF213- and ubiquitin-coat accumulation on intracellular S. flexneri. The authors determined the 3.46 Å cryo-EM structure of human RNF213(371-5207), a locally refined E3 module/IpaH1.4 LRR map, and the 1.70 Å X-ray crystal structure of the RNF213 RING/IpaH1.4 LRR complex, validating the interface through reciprocal ITC, ubiquitination, lipid droplet recruitment, and S. flexneri M90T HeLa infection CFU assays using CRISPR-Cas9 RNF213-KO cells and chromosomal ipaH1.4 rescues.",
+  "strengths": [
+    "Convergent biochemical, biophysical, and structural characterization combining AP-MS, GST pull-down, Co-IP, SEC, MALS, AUC (1:1 stoichiometry, 34.3 kDa), ITC (KD = 0.18 ± 0.02 μM across eight mutant pairs), a 3.46 Å human RNF213 cryo-EM structure (EMD-61848, PDB 9JW1), local refinement (EMD-61852, PDB 9JWG), and a 1.70 Å RNF213 RING/IpaH1.4 LRR crystal structure (PDB 9JTA).",
+    "Direct functional linkage between the atomic binding interface and intracellular infection outcomes through reciprocal point mutations (IpaH1.4 R157A/R215E, A197R, C368A; RNF213 L4036R), CRISPR-Cas9 RNF213 knockout epistasis in HeLa cells, and chromosomal ipaH1.4 rescues in S. flexneri M90T ΔipaH1.4/ΔipaH2.5.",
+    "Mechanistic resolution of modification chemistry using catalytic-dead RNF213 C4516A, ubiquitin lysine-mutant linkage profiling (K48-linked), HCD LC-MS/MS site mapping (e.g., K4335), and proteasomal versus autophagy inhibitor assays (MG132 and BafA1)."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline of 45 curated peer-reviewed studies (2018-2026), Shigella flexneri is represented by OspB, OspC1, and OspD3, with zero representation of IpaH/NEL-family E3 ubiquitin ligase effectors or host RNF213 targeting. This preprint expands the T3Epedia landscape into bacterial E3 ligase subversion of an LPS-ubiquitinating host immune sensor through atomic-resolution effector-target complex structures and epistasis assays in infected human HeLa cells.",
+  "quality_tier": "Rigorous Multi-Modal",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": true,
+    "open_data_or_code": true,
+    "data_and_resources_note": "Deposited cryo-EM maps and atomic coordinates in EMDB and PDB: EMD-61848 and PDB 9JW1 (human RNF213), EMD-61852 and PDB 9JWG (RNF213 E3 module/IpaH1.4 LRR local refinement), and PDB 9JTA (RNF213 RING/IpaH1.4 LRR crystal structure)."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Multiple orthogonal biochemical, structural (cryo-EM and 1.70 Å X-ray), mutagenesis, host-KO, and chromosomal-rescue infection lines establish how Shigella IpaH1.4 binds, K48-ubiquitinates, and degrades RNF213; both the IpaH/NEL E3 effector family and RNF213 host target are new relative to the T3Epedia baseline."
+  }
+}

@@ -1,0 +1,866 @@
+[
+  {
+    "claim_id": "PMC7718035-C1",
+    "paper_id": "PMC7718035",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2020.579218",
+    "pmid": "33329640",
+    "pmcid": "PMC7718035",
+    "title": "Acidovorax citrulli Type III Effector AopP Suppresses Plant Immunity by Targeting the Watermelon Transcription Factor WRKY6.",
+    "authors": [
+      "Zhang X",
+      "Yang Y",
+      "Zhao M",
+      "Yang L",
+      "Jiang J",
+      "Walcott R",
+      "Yang S",
+      "Zhao T"
+    ],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2020-11-20",
+    "pub_year": 2020,
+    "effector_names": [
+      "AopP"
+    ],
+    "bacterial_species": "Acidovorax citrulli strain Aac5",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Citrullus lanatus"
+    ],
+    "assay_systems": [
+      "T3SS-inducing broth secretion assay",
+      "watermelon cotyledon CyaA translocation assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "HrpX-regulated, HrcJ-dependent Type III secreted and host-translocated effector protein (642 aa)",
+    "experimental_methods": [
+      "qPCR",
+      "anti-CyaA immunoblotting",
+      "CyaA cAMP translocation reporter immunoassay"
+    ],
+    "key_claim": "Acidovorax citrulli Aac5 AopP (642 aa) is transcriptionally regulated by hrpX, secreted into T3SS-inducing medium in an hrcJ-dependent manner, and translocated into watermelon cotyledon cells via the T3SS.",
+    "quantitative_or_control_evidence": "AopP mRNA was reduced in the hrpX mutant vs WT Aac5 (t-test, p < 0.05); AopP-CyaA was detected in cell lysates of WT and \u0394hrcJ but absent from \u0394hrcJ supernatants; cAMP levels in watermelon cotyledons at 8 hpi were significantly lower for \u0394hrcJ than WT Aac5 (n = 3 independent repeats, p < 0.05).",
+    "section_locator": "Results, Figure 1A-C, pages 5-6",
+    "data_accessions_or_code": [
+      "RefSeq:NC_008752"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC7718035",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7718035/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "These findings showed that AopP was secreted from cells depending on the T3SS activity.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These findings showed that AopP was secreted from cells depending on the T3SS activity.",
+          "page_number": 5,
+          "box": {
+            "x": 0.5068,
+            "y": 0.1662,
+            "width": 0.4212,
+            "height": 0.0318
+          },
+          "rects": [
+            {
+              "x": 0.5897,
+              "y": 0.1662,
+              "width": 0.3383,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5068,
+              "y": 0.1809,
+              "width": 0.2561,
+              "height": 0.0171
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AopP",
+          "normalized": [
+            "AopP"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.7667,
+            "y": 0.1662,
+            "width": 0.0432,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.7667,
+              "y": 0.1662,
+              "width": 0.0432,
+              "height": 0.0171
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Ac strain Aac5",
+          "normalized": "Acidovorax citrulli strain Aac5",
+          "page_number": 2,
+          "box": {
+            "x": 0.6323,
+            "y": 0.4308,
+            "width": 0.103,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.6323,
+              "y": 0.4308,
+              "width": 0.103,
+              "height": 0.0171
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The transcriptional level of AopP was reduced in the hrpX mutant compared to that in the WT Aac5 strain cultured under T3SS-inducing medium conditions (Figure 1A).",
+          "page_number": 5,
+          "box": {
+            "x": 0.0722,
+            "y": 0.7982,
+            "width": 0.4218,
+            "height": 0.0466
+          },
+          "rects": [
+            {
+              "x": 0.0722,
+              "y": 0.7982,
+              "width": 0.4218,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0722,
+              "y": 0.8129,
+              "width": 0.4212,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0722,
+              "y": 0.8276,
+              "width": 0.3187,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7718035-C2",
+    "paper_id": "PMC7718035",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2020.579218",
+    "pmid": "33329640",
+    "pmcid": "PMC7718035",
+    "title": "Acidovorax citrulli Type III Effector AopP Suppresses Plant Immunity by Targeting the Watermelon Transcription Factor WRKY6.",
+    "authors": [
+      "Zhang X",
+      "Yang Y",
+      "Zhao M",
+      "Yang L",
+      "Jiang J",
+      "Walcott R",
+      "Yang S",
+      "Zhao T"
+    ],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2020-11-20",
+    "pub_year": 2020,
+    "effector_names": [
+      "AopP"
+    ],
+    "bacterial_species": "Acidovorax citrulli strain Aac5",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Citrullus lanatus"
+    ],
+    "assay_systems": [
+      "watermelon cotyledon syringe infiltration virulence assay (cv. Ruixin)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Contributes to bacterial fruit blotch symptom development and in planta bacterial growth in watermelon",
+    "experimental_methods": [
+      "markerless gene deletion mutagenesis",
+      "disease symptom photography",
+      "bacterial population CFU counting",
+      "one-way ANOVA with Tukey HSD"
+    ],
+    "key_claim": "Deletion of aopP in Acidovorax citrulli Aac5 attenuates bacterial fruit blotch symptoms and significantly reduces bacterial growth in watermelon cotyledons compared with wild-type Aac5.",
+    "quantitative_or_control_evidence": "Watermelon cotyledons (n = 6, 3 independent repeats) inoculated at 1 \u00d7 10^4 CFU/mL showed reduced symptoms at 72 hpi and significantly lower \u0394aopP bacterial titers than WT Aac5 (but higher than \u0394hrcJ) at 48 hpi (no difference at 4 hpi; one-way ANOVA, Tukey HSD, p < 0.05).",
+    "section_locator": "Results, Figure 2A-B, pages 5 and 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC7718035",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7718035/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "These results showed that AopP contributed to the virulence of Ac in watermelon plants.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These results showed that AopP contributed to the virulence of Ac in watermelon plants.",
+          "page_number": 5,
+          "box": {
+            "x": 0.5068,
+            "y": 0.4514,
+            "width": 0.4212,
+            "height": 0.0465
+          },
+          "rects": [
+            {
+              "x": 0.8364,
+              "y": 0.4514,
+              "width": 0.0916,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5068,
+              "y": 0.4661,
+              "width": 0.4212,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5068,
+              "y": 0.4808,
+              "width": 0.1291,
+              "height": 0.0171
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AopP",
+          "normalized": [
+            "AopP"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.5068,
+            "y": 0.1956,
+            "width": 0.0432,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.5068,
+              "y": 0.1956,
+              "width": 0.0432,
+              "height": 0.0171
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Ac strain Aac5",
+          "normalized": "Acidovorax citrulli strain Aac5",
+          "page_number": 2,
+          "box": {
+            "x": 0.6323,
+            "y": 0.4308,
+            "width": 0.103,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.6323,
+              "y": 0.4308,
+              "width": 0.103,
+              "height": 0.0171
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Different letters above bars indicate statistically significant differences as determined by one-way analysis of variance and Tukey\u2019s honest significant difference test, p < 0.05.",
+          "page_number": 7,
+          "box": {
+            "x": 0.0827,
+            "y": 0.5923,
+            "width": 0.8037,
+            "height": 0.0255
+          },
+          "rects": [
+            {
+              "x": 0.5911,
+              "y": 0.5923,
+              "width": 0.2953,
+              "height": 0.0134
+            },
+            {
+              "x": 0.0827,
+              "y": 0.6045,
+              "width": 0.5833,
+              "height": 0.0134
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7718035-C3",
+    "paper_id": "PMC7718035",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2020.579218",
+    "pmid": "33329640",
+    "pmcid": "PMC7718035",
+    "title": "Acidovorax citrulli Type III Effector AopP Suppresses Plant Immunity by Targeting the Watermelon Transcription Factor WRKY6.",
+    "authors": [
+      "Zhang X",
+      "Yang Y",
+      "Zhao M",
+      "Yang L",
+      "Jiang J",
+      "Walcott R",
+      "Yang S",
+      "Zhao T"
+    ],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2020-11-20",
+    "pub_year": 2020,
+    "effector_names": [
+      "AopP"
+    ],
+    "bacterial_species": "Acidovorax citrulli strain Aac5",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Citrullus lanatus"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression (Agrobacterium GV3101)",
+      "watermelon cotyledon DAB staining"
+    ],
+    "host_targets_or_substrates": [
+      "pattern-triggered immunity (PTI) signaling"
+    ],
+    "biochemical_activity_or_function": "Suppresses flg22-triggered reactive oxygen species (ROS) burst and PTI marker gene induction",
+    "experimental_methods": [
+      "luminol-based ROS burst assay",
+      "qPCR",
+      "DAB staining",
+      "Agrobacterium-mediated transient expression"
+    ],
+    "key_claim": "Transient expression of Acidovorax citrulli AopP suppresses the flg22-triggered reactive oxygen species (ROS) burst and reduces transcript levels of PTI marker genes NbPti5, NbAcre31, and NbGras2 in Nicotiana benthamiana.",
+    "quantitative_or_control_evidence": "Relative to empty vector control (pBI121-3\u00d7FLAG), AopP significantly reduced flg22 (100 nM)-induced ROS luminescence and decreased NbPti5, NbAcre31, and NbGras2 expression (t-test, p < 0.05; n = 3 independent repeats); \u0394aopP also produced stronger DAB staining than WT Aac5 in watermelon.",
+    "section_locator": "Results, Figure 2C-D, pages 5 and 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC7718035",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7718035/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Transient expression of AopP in N. benthamiana significantly suppressed flg22-triggered ROS burst compared to that in the EV control (Figure 2C)",
+      "fields": {
+        "key_claim": {
+          "target_text": "Transient expression of AopP in N. benthamiana significantly suppressed flg22-triggered ROS burst compared to that in the EV control (Figure 2C)",
+          "page_number": 5,
+          "box": {
+            "x": 0.5068,
+            "y": 0.5456,
+            "width": 0.4215,
+            "height": 0.0465
+          },
+          "rects": [
+            {
+              "x": 0.5068,
+              "y": 0.5456,
+              "width": 0.4215,
+              "height": 0.0172
+            },
+            {
+              "x": 0.5068,
+              "y": 0.5603,
+              "width": 0.4212,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5068,
+              "y": 0.575,
+              "width": 0.1703,
+              "height": 0.0171
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AopP",
+          "normalized": [
+            "AopP"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.5068,
+            "y": 0.1956,
+            "width": 0.0432,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.5068,
+              "y": 0.1956,
+              "width": 0.0432,
+              "height": 0.0171
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Ac strain Aac5",
+          "normalized": "Acidovorax citrulli strain Aac5",
+          "page_number": 2,
+          "box": {
+            "x": 0.6323,
+            "y": 0.4308,
+            "width": 0.103,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.6323,
+              "y": 0.4308,
+              "width": 0.103,
+              "height": 0.0171
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "plant PTI responses",
+          "normalized": [
+            "pattern-triggered immunity (PTI) signaling"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.5068,
+            "y": 0.7073,
+            "width": 0.1446,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.5068,
+              "y": 0.7073,
+              "width": 0.1446,
+              "height": 0.0171
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the expression levels of NbPti5, NbAcre31, and NbGras2 were significantly reduced with the AopP treatment compared to that with the EV control treatment after flg22 treatment.",
+          "page_number": 5,
+          "box": {
+            "x": 0.5068,
+            "y": 0.6485,
+            "width": 0.4212,
+            "height": 0.0612
+          },
+          "rects": [
+            {
+              "x": 0.716,
+              "y": 0.6485,
+              "width": 0.2119,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5068,
+              "y": 0.6631,
+              "width": 0.4212,
+              "height": 0.0172
+            },
+            {
+              "x": 0.5068,
+              "y": 0.6779,
+              "width": 0.4212,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5068,
+              "y": 0.6926,
+              "width": 0.1123,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7718035-C4",
+    "paper_id": "PMC7718035",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2020.579218",
+    "pmid": "33329640",
+    "pmcid": "PMC7718035",
+    "title": "Acidovorax citrulli Type III Effector AopP Suppresses Plant Immunity by Targeting the Watermelon Transcription Factor WRKY6.",
+    "authors": [
+      "Zhang X",
+      "Yang Y",
+      "Zhao M",
+      "Yang L",
+      "Jiang J",
+      "Walcott R",
+      "Yang S",
+      "Zhao T"
+    ],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2020-11-20",
+    "pub_year": 2020,
+    "effector_names": [
+      "AopP"
+    ],
+    "bacterial_species": "Acidovorax citrulli strain Aac5",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Citrullus lanatus"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid (Y2H) assay",
+      "in vitro GST pull-down assay",
+      "Nicotiana benthamiana BiFC, LCI, and confocal co-localization assays"
+    ],
+    "host_targets_or_substrates": [
+      "ClWRKY6 (Cla97C10G206240)"
+    ],
+    "biochemical_activity_or_function": "Directly binds the nuclear watermelon transcription factor ClWRKY6 and co-localizes with it in the plant nucleus",
+    "experimental_methods": [
+      "Y2H screening",
+      "BiFC",
+      "luciferase complementation imaging (LCI)",
+      "GST pull-down",
+      "confocal co-localization microscopy",
+      "subcellular fractionation immunoblotting"
+    ],
+    "key_claim": "Acidovorax citrulli AopP directly interacts with the watermelon nuclear transcription factor ClWRKY6 (Cla97C10G206240) in vitro and in vivo and co-localizes with ClWRKY6 exclusively in the nucleus.",
+    "quantitative_or_control_evidence": "GST-AopP (but not GST alone) pulled down His-ClWRKY6 in vitro; AopP-nYFP/ClWRKY6-cYFP (BiFC) and AopP-nLUC/ClWRKY6-cLUC (LCI) produced specific signals vs empty-vector negative controls in N. benthamiana (3 independent repeats); 35S::AopP-GFP and 35S::ClWRKY6-mCherry co-localized exclusively in the nucleus.",
+    "section_locator": "Results, Figures 3A-C and 4A-C, pages 6, 8, and 9",
+    "data_accessions_or_code": [
+      "WatermelonV2:Cla97C10G206240"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC7718035",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7718035/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "These results indicate that AopP directly targets and interacts with ClWRKY6 in vivo and in vitro.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These results indicate that AopP directly targets and interacts with ClWRKY6 in vivo and in vitro.",
+          "page_number": 6,
+          "box": {
+            "x": 0.3481,
+            "y": 0.4306,
+            "width": 0.5799,
+            "height": 0.4874
+          },
+          "rects": [
+            {
+              "x": 0.5068,
+              "y": 0.4306,
+              "width": 0.4212,
+              "height": 0.0172
+            },
+            {
+              "x": 0.5068,
+              "y": 0.4453,
+              "width": 0.0934,
+              "height": 0.0171
+            },
+            {
+              "x": 0.3481,
+              "y": 0.901,
+              "width": 0.1453,
+              "height": 0.0171
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AopP",
+          "normalized": [
+            "AopP"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.5371,
+            "y": 0.4307,
+            "width": 0.0432,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.5371,
+              "y": 0.4307,
+              "width": 0.0432,
+              "height": 0.0171
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Ac strain Aac5",
+          "normalized": "Acidovorax citrulli strain Aac5",
+          "page_number": 2,
+          "box": {
+            "x": 0.6323,
+            "y": 0.4308,
+            "width": 0.103,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.6323,
+              "y": 0.4308,
+              "width": 0.103,
+              "height": 0.0171
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Cla97C10G206240",
+          "normalized": [
+            "ClWRKY6 (Cla97C10G206240)"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.0933,
+            "y": 0.4307,
+            "width": 0.127,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.0933,
+              "y": 0.4307,
+              "width": 0.127,
+              "height": 0.0171
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "GST-AopP, but not GST alone, co-purified with His-tagged ClWRKY6 (Figure 3C), indicating a direct interaction between AopP and ClWRKY6.",
+          "page_number": 6,
+          "box": {
+            "x": 0.0722,
+            "y": 0.7834,
+            "width": 0.4212,
+            "height": 0.0465
+          },
+          "rects": [
+            {
+              "x": 0.1693,
+              "y": 0.7834,
+              "width": 0.3241,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0722,
+              "y": 0.7981,
+              "width": 0.4212,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0722,
+              "y": 0.8128,
+              "width": 0.224,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7718035-C5",
+    "paper_id": "PMC7718035",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2020.579218",
+    "pmid": "33329640",
+    "pmcid": "PMC7718035",
+    "title": "Acidovorax citrulli Type III Effector AopP Suppresses Plant Immunity by Targeting the Watermelon Transcription Factor WRKY6.",
+    "authors": [
+      "Zhang X",
+      "Yang Y",
+      "Zhao M",
+      "Yang L",
+      "Jiang J",
+      "Walcott R",
+      "Yang S",
+      "Zhao T"
+    ],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2020-11-20",
+    "pub_year": 2020,
+    "effector_names": [
+      "AopP"
+    ],
+    "bacterial_species": "Acidovorax citrulli strain Aac5",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Citrullus lanatus"
+    ],
+    "assay_systems": [
+      "watermelon cotyledon delivery via Pst DC3000 D36E surrogate strain",
+      "Nicotiana benthamiana transient co-expression (Agrobacterium GV3101)"
+    ],
+    "host_targets_or_substrates": [
+      "ClWRKY6 (Cla97C10G206240)"
+    ],
+    "biochemical_activity_or_function": "Reduces ClWRKY6 mRNA transcript levels in watermelon and decreases ClWRKY6 protein abundance upon co-expression in planta",
+    "experimental_methods": [
+      "heterologous T3SS effector delivery (Pst DC3000 D36E)",
+      "qPCR",
+      "Agrobacterium-mediated co-expression",
+      "immunoblotting"
+    ],
+    "key_claim": "Acidovorax citrulli AopP suppresses watermelon ClWRKY6 transcript levels when delivered via Pst DC3000 D36E and decreases ClWRKY6 protein levels when co-expressed in Nicotiana benthamiana.",
+    "quantitative_or_control_evidence": "In Figure 6C, relative ClWRKY6 mRNA in watermelon dropped sharply from 1.0 at 0 h to much lower levels at 3 h and 6 h after D36E-aopP inoculation (t-test, p < 0.05; note: Results p. 8 text contains an apparent typo stating 'induced' before concluding 'suppresses'). In Figure 6D, AopP-FLAG + ClWRKY6-HA showed reduced anti-HA signal vs mCherry-FLAG + ClWRKY6-HA control with equal anti-Actin loading.",
+    "section_locator": "Results, Figure 6C-D, pages 8 and 10",
+    "data_accessions_or_code": [
+      "WatermelonV2:Cla97C10G206240"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC7718035",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7718035/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "indicating that AopP suppresses the mRNA expression of ClWRKY6 (Figure 6C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "indicating that AopP suppresses the mRNA expression of ClWRKY6 (Figure 6C).",
+          "page_number": 8,
+          "box": {
+            "x": 0.5068,
+            "y": 0.6729,
+            "width": 0.4212,
+            "height": 0.0318
+          },
+          "rects": [
+            {
+              "x": 0.6172,
+              "y": 0.6729,
+              "width": 0.3107,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5068,
+              "y": 0.6875,
+              "width": 0.2445,
+              "height": 0.0171
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AopP",
+          "normalized": [
+            "AopP"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.7249,
+            "y": 0.6729,
+            "width": 0.0432,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.7249,
+              "y": 0.6729,
+              "width": 0.0432,
+              "height": 0.0171
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Ac strain Aac5",
+          "normalized": "Acidovorax citrulli strain Aac5",
+          "page_number": 2,
+          "box": {
+            "x": 0.6323,
+            "y": 0.4308,
+            "width": 0.103,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.6323,
+              "y": 0.4308,
+              "width": 0.103,
+              "height": 0.0171
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "ClWRKY6",
+          "normalized": [
+            "ClWRKY6 (Cla97C10G206240)"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.5068,
+            "y": 0.8051,
+            "width": 0.0737,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.5068,
+              "y": 0.8051,
+              "width": 0.0737,
+              "height": 0.0171
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the expression of ClWRKY6 was inhibited compared with the co-expression of mCherry fused with FLAG and of ClWRKY6 fused with HA in N. benthamiana leaves (negative control)",
+          "page_number": 8,
+          "box": {
+            "x": 0.5068,
+            "y": 0.7316,
+            "width": 0.4212,
+            "height": 0.0465
+          },
+          "rects": [
+            {
+              "x": 0.5068,
+              "y": 0.7316,
+              "width": 0.4212,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5068,
+              "y": 0.7464,
+              "width": 0.4212,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5068,
+              "y": 0.761,
+              "width": 0.4212,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  }
+]

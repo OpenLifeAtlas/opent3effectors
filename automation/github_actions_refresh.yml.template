@@ -1,0 +1,47 @@
+# Copy to .github/workflows/refresh_living_evidence.yml to enable automated refreshes.
+name: Refresh OpenT3Effectors Living Evidence
+
+on:
+  schedule:
+    # Weekly on Mondays at 09:00 UTC
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run living-evidence refresh pipeline
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          USER_EMAIL: ${{ secrets.USER_EMAIL }}
+        run: |
+          python3 automation/refresh_living_evidence.py --max-e7 10 --e7-delay 3.0
+
+      - name: Upload refresh log artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: refresh-logs
+          path: automation/logs/*.json
+
+      - name: Commit updated data and portal bundle
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "opent3effectors-bot"
+            git config user.email "noreply@example.invalid"
+            git add t3epreprints/data reft3effectors/data portal/data search_results
+            git commit -m "chore: weekly living-evidence refresh"
+            git push
+          fi

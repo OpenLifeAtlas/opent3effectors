@@ -1,0 +1,55 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.02.05.703958",
+  "doi": "10.64898/2026.02.05.703958",
+  "title": "Identification of protein secretion systems and type III effectors in wood-associated bacteria of the genus Xylophilus",
+  "server": "biorxiv",
+  "v1_date": "2026-02-09",
+  "bacterial_species": "Xylophilus ampelinus (CECT7646/CFBP 1192) and Xylophilus spp. (translocation reporter via Xanthomonas campestris 8004ΔavrBs1/ΔhrcV)",
+  "interaction_mode": "pathogen_plant",
+  "native_hosts": [
+    "Vitis vinifera"
+  ],
+  "assay_systems": [
+    "Capsicum annuum cv. ECW-10R AvrBs159-445 translocation reporter assay",
+    "comparative genomics (TYGS, MiGA, FastANI, dDDH, TXSScan, SeCreT4/6, M1CR0B1AL1Z3R)",
+    "PIP-box promoter scanning and Effectidor II prediction",
+    "AlphaFold3 and Foldseek structural modeling"
+  ],
+  "effector_names": [
+    "OG_1115 (NBM50_RS05540)",
+    "OG_1116 (NBM50_RS05530)",
+    "OG_3308 (NBM50_RS17175)",
+    "AvrBs1",
+    "HopQ",
+    "RipC",
+    "RipE",
+    "RipAC",
+    "RipAQ",
+    "RipW",
+    "XopD",
+    "XopZ",
+    "XopAI",
+    "XopBG"
+  ],
+  "experimental_outputs_summary": "Roux et al. curated 19 public NCBI genomes assigned to Xylophilus into 12 quality genomes (11 strains, 10 species) and mapped two distinct Hrp2/Hrc2-class T3SSs: SctV1-type in the grapevine pathogen X. ampelinus (CECT7646/CFBP 1192) and SctV2-type in X. rhododendri KACC 21265, Xylophilus sp. Kf1, and GOD-11R. Combining HrpX PIP-box promoter scanning with Effectidor II prediction identified 35 bona fide orthology groups (30 matching Hop/Rip/Xop effector classes) in X. ampelinus versus 6 orthology groups in SctV2-type strains. Heterologous AvrBs159-445 reporter fusions in Xanthomonas campestris 8004ΔavrBs1 confirmed functional T3SS-dependent N-terminal translocation signals for three novel X. ampelinus effector candidates (OG_1115, OG_1116, and OG_3308) on pepper cv. ECW-10R, complemented by AlphaFold3 and Foldseek homology analyses.",
+  "strengths": [
+    "Systematic taxonomic curation (TYGS, MiGA, FastANI, dDDH) removes misclassified Xenophilus genomes and low-quality metagenome assemblies before core-genome phylogenomics (644 proteins, 231,120 aa, 100% bootstrap support; Table 1, Fig. 2).",
+    "Integrates HrpX PIP-box promoter discovery with Effectidor II pan-genomic prediction using T3SS-negative Xylophilus genomes as negative training references (Tables 2-4).",
+    "Experimentally confirms T3SS-dependent translocation signals for three novel betaproteobacterial X. ampelinus effector candidates (OG_1115, OG_1116, OG_3308) in pepper cv. ECW-10R using positive (8004), ΔavrBs1, ΔhrcV, and mock controls across >=2 independent experiments (Fig. 4)."
+  ],
+  "scope_and_context": "T3Epedia covers plant-pathogen T3Es primarily in Xanthomonas, Ralstonia, Pseudomonas, and Acidovorax citrulli, with the woody-tissue Burkholderiales genus Xylophilus not yet represented. This preprint adds a genus-level T3SS and candidate effectorome catalog alongside heterologous translocation confirmation for three X. ampelinus effectors showing sequence and Foldseek hits across both plant pathogens and rhizobial symbionts.",
+  "quality_tier": "Resource / Methodological",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": true,
+    "open_data_or_code": false,
+    "data_and_resources_note": "Analyzes publicly available NCBI GenBank/RefSeq genomes listed with exact assembly and BioProject IDs in Table 1 (including PRJNA463320, PRJNA843606, PRJNA600143, PRJNA1034763, and PRJNA593051) and reports Supplementary Tables S1-S7 and Supplementary Data S1-S3; newly deposited repository URLs are not reported in the preprint."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "focused",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Pairs genus-wide genomic curation and effectorome prediction with focused heterologous AvrBs1-HR translocation validation (with WT, ΔavrBs1, ΔhrcV, and mock controls) and AlphaFold3/Foldseek modeling for three novel X. ampelinus effectors not represented in T3Epedia."
+  }
+}

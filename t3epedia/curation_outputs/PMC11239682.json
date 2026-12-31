@@ -1,0 +1,1044 @@
+[
+  {
+    "claim_id": "PMC11239682-C1",
+    "paper_id": "PMC11239682",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-024-50228-w",
+    "pmid": "38992018",
+    "pmcid": "PMC11239682",
+    "title": "The type III effector NopL interacts with GmREM1a and GmNFR5 to promote symbiosis in soybean.",
+    "authors": [
+      "Ma C",
+      "Wang J",
+      "Gao Y",
+      "Dong X",
+      "Feng H",
+      "Yang M",
+      "Yu Y",
+      "Liu C",
+      "Wu X",
+      "Qi Z",
+      "Mur LAJ",
+      "Magne K",
+      "Zou J",
+      "Hu Z",
+      "Tian Z",
+      "Su C",
+      "Ratet P",
+      "Chen Q",
+      "Xin D"
+    ],
+    "journal": "Nature communications",
+    "pub_date": "2024-07-12",
+    "pub_year": 2024,
+    "effector_names": [
+      "NopL"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain HH103",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "soybean (Glycine max cv. SN14) nodulation assay",
+      "adenylate cyclase (Cya) effector translocation assay in soybean roots",
+      "immunohistochemistry, immunofluorescence, and immunogold TEM of soybean nodules"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3SS-translocated rhizobial effector (Nodulation Outer Protein L) required for Nod factor-dependent infection thread formation, primordia development, and nodulation in soybean",
+    "experimental_methods": [
+      "mutant construction (nopL, nodA, nodAΩnopL, ttsI)",
+      "nodulation phenotyping",
+      "GUS staining of infection threads and primordia",
+      "Cya reporter translocation assay",
+      "IHC, IF, and immunogold TEM"
+    ],
+    "key_claim": "Sinorhizobium fredii HH103 NopL is translocated into soybean root cells in a ttsI-dependent manner (localizing to the nucleus, plasma membrane, cytoplasm, and symbiosome membrane) and acts non-additively with Nod factors (nodA) to promote infection thread formation, nodule primordia development, and soybean nodulation.",
+    "quantitative_or_control_evidence": "nopL, nodA, and nodAΩnopL mutants showed similarly reduced nodule numbers and dry weights at 28 dpi (n = 20 plants, two-sided Student's t-test) as well as fewer infection threads (1 dpi, n = 15) and primordia (7 dpi, n = 15) vs WT HH103; no cAMP was detected in roots inoculated with WT HH103 or ttsI NopL-Cya controls (n = 3).",
+    "section_locator": "Results, Figures 1a-g and 2a-k, pages 2-4",
+    "data_accessions_or_code": [
+      "NCBI:CEO91525.1"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC11239682",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11239682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "there were no significant differences in nodule number and dry weights in the nopL, nodA, and nodAΩnopL mutants at 28 days post-inoculation (dpi)",
+      "fields": {
+        "key_claim": {
+          "target_text": "there were no significant differences in nodule number and dry weights in the nopL, nodA, and nodAΩnopL mutants at 28 days post-inoculation (dpi)",
+          "page_number": 2,
+          "box": {
+            "x": 0.5109,
+            "y": 0.0731,
+            "width": 0.4353,
+            "height": 0.0425
+          },
+          "rects": [
+            {
+              "x": 0.8224,
+              "y": 0.0731,
+              "width": 0.0968,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5623,
+              "y": 0.0866,
+              "width": 0.3839,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5109,
+              "y": 0.1001,
+              "width": 0.4353,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopL",
+          "normalized": [
+            "NopL"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.0633,
+            "y": 0.7903,
+            "width": 0.043,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.7903,
+              "width": 0.043,
+              "height": 0.016
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. fredii HH103",
+          "normalized": "Sinorhizobium fredii strain HH103",
+          "page_number": 2,
+          "box": {
+            "x": 0.1395,
+            "y": 0.9126,
+            "width": 0.0955,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.1395,
+              "y": 0.9126,
+              "width": 0.0955,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "No cAMP was detected in soybean roots inoculated with wild-type HH103 or with the ttsI mutant strain",
+          "page_number": 2,
+          "box": {
+            "x": 0.5109,
+            "y": 0.8314,
+            "width": 0.4353,
+            "height": 0.029
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.8314,
+              "width": 0.4353,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5109,
+              "y": 0.845,
+              "width": 0.2236,
+              "height": 0.0154
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "positive role of NopL in promoting rhizobium infection",
+          "page_number": 2,
+          "box": {
+            "x": 0.5109,
+            "y": 0.6283,
+            "width": 0.3485,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.6283,
+              "width": 0.3485,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11239682-C2",
+    "paper_id": "PMC11239682",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-024-50228-w",
+    "pmid": "38992018",
+    "pmcid": "PMC11239682",
+    "title": "The type III effector NopL interacts with GmREM1a and GmNFR5 to promote symbiosis in soybean.",
+    "authors": [
+      "Ma C",
+      "Wang J",
+      "Gao Y",
+      "Dong X",
+      "Feng H",
+      "Yang M",
+      "Yu Y",
+      "Liu C",
+      "Wu X",
+      "Qi Z",
+      "Mur LAJ",
+      "Magne K",
+      "Zou J",
+      "Hu Z",
+      "Tian Z",
+      "Su C",
+      "Ratet P",
+      "Chen Q",
+      "Xin D"
+    ],
+    "journal": "Nature communications",
+    "pub_date": "2024-07-12",
+    "pub_year": 2024,
+    "effector_names": [
+      "NopL"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain HH103",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "semi-in-vivo His-NopL pull-down from soybean root hairs (LC-MS/MS)",
+      "yeast two-hybrid assay",
+      "Nicotiana benthamiana BiFC and co-localization",
+      "in vitro GST pull-down assay",
+      "soybean hairy root Co-IP"
+    ],
+    "host_targets_or_substrates": [
+      "GmREM1a",
+      "GmREM1b"
+    ],
+    "biochemical_activity_or_function": "Directly interacts with soybean plasma-membrane scaffolding remorins GmREM1a and GmREM1b",
+    "experimental_methods": [
+      "semi-pull-down LC-MS/MS",
+      "yeast two-hybrid assay",
+      "bimolecular fluorescence complementation (BiFC)",
+      "in vitro GST pull-down",
+      "co-immunoprecipitation (Co-IP)"
+    ],
+    "key_claim": "A semi-pull-down assay from soybean root hairs using His-NopL identified the remorin GmREM1a (among 246 LC-MS/MS candidates, PXD052987), and NopL directly interacted with both GmREM1a (Glyma.08G012800) and GmREM1b (Glyma.05G205900) in vitro and in planta at the plasma membrane.",
+    "quantitative_or_control_evidence": "246 candidate proteins identified by LC-MS/MS (FDR <= 0.01); direct interaction confirmed by Y2H, BiFC in N. benthamiana, in vitro GST pull-down, and soybean hairy root Co-IP (three independent replicates each, IgG/GST negative controls).",
+    "section_locator": "Results, Figure 3a-c, pages 4-5",
+    "data_accessions_or_code": [
+      "ProteomeXchange:PXD052987",
+      "NCBI:CEO91525.1"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC11239682",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11239682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "NopL can directly interact with GmREM1a (Fig. 3b) as did in vivo co-immunoprecipitation (Co-IP) assays using soybean hairy roots (Fig. 3c).",
+      "fields": {
+        "key_claim": {
+          "target_text": "NopL can directly interact with GmREM1a (Fig. 3b) as did in vivo co-immunoprecipitation (Co-IP) assays using soybean hairy roots (Fig. 3c).",
+          "page_number": 4,
+          "box": {
+            "x": 0.5109,
+            "y": 0.7501,
+            "width": 0.4353,
+            "height": 0.0425
+          },
+          "rects": [
+            {
+              "x": 0.7404,
+              "y": 0.7501,
+              "width": 0.2059,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7637,
+              "width": 0.4353,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7772,
+              "width": 0.2732,
+              "height": 0.0154
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopL",
+          "normalized": [
+            "NopL"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.728,
+            "y": 0.8314,
+            "width": 0.0403,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.728,
+              "y": 0.8314,
+              "width": 0.0403,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium fredii HH103",
+          "normalized": "Sinorhizobium fredii strain HH103",
+          "page_number": 1,
+          "box": {
+            "x": 0.5798,
+            "y": 0.487,
+            "width": 0.2041,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5798,
+              "y": 0.487,
+              "width": 0.2041,
+              "height": 0.0176
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GmREM1a and GmREM1b",
+          "normalized": [
+            "GmREM1a",
+            "GmREM1b"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.6984,
+            "y": 0.7908,
+            "width": 0.1702,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.6984,
+              "y": 0.7908,
+              "width": 0.1702,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "A total of 246 candidate proteins was identified (Supplementary Data 2).",
+          "page_number": 4,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8314,
+            "width": 0.4353,
+            "height": 0.029
+          },
+          "rects": [
+            {
+              "x": 0.1907,
+              "y": 0.8314,
+              "width": 0.3079,
+              "height": 0.0154
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8449,
+              "width": 0.1571,
+              "height": 0.0154
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "NopL can indeed interact with GmREM1b",
+          "page_number": 4,
+          "box": {
+            "x": 0.5109,
+            "y": 0.8314,
+            "width": 0.4353,
+            "height": 0.029
+          },
+          "rects": [
+            {
+              "x": 0.728,
+              "y": 0.8314,
+              "width": 0.2182,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5109,
+              "y": 0.845,
+              "width": 0.0704,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11239682-C3",
+    "paper_id": "PMC11239682",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-024-50228-w",
+    "pmid": "38992018",
+    "pmcid": "PMC11239682",
+    "title": "The type III effector NopL interacts with GmREM1a and GmNFR5 to promote symbiosis in soybean.",
+    "authors": [
+      "Ma C",
+      "Wang J",
+      "Gao Y",
+      "Dong X",
+      "Feng H",
+      "Yang M",
+      "Yu Y",
+      "Liu C",
+      "Wu X",
+      "Qi Z",
+      "Mur LAJ",
+      "Magne K",
+      "Zou J",
+      "Hu Z",
+      "Tian Z",
+      "Su C",
+      "Ratet P",
+      "Chen Q",
+      "Xin D"
+    ],
+    "journal": "Nature communications",
+    "pub_date": "2024-07-12",
+    "pub_year": 2024,
+    "effector_names": [
+      "NopL"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain HH103",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "CRISPR/Cas9 Gmrem1a knockout soybean (cv. DN50) nodulation assay",
+      "stable pGmREM1a:NopL-GFP transgenic soybean (cv. DN50) nodulation assay"
+    ],
+    "host_targets_or_substrates": [
+      "GmREM1a"
+    ],
+    "biochemical_activity_or_function": "Requires both host GmREM1a and rhizobial Nod factors to promote soybean nodulation and infection thread formation",
+    "experimental_methods": [
+      "CRISPR/Cas9 gene knockout",
+      "stable plant transformation",
+      "hairy root complementation",
+      "nodulation and infection thread phenotyping"
+    ],
+    "key_claim": "Three independent CRISPR/Cas9 Gmrem1a knockout soybean lines exhibited ~50% reduced nodule number and dry weight upon HH103 inoculation and lost differential responses to nopL, nodA, nodAΩnopL, or NopL-overexpressing strains; conversely, in planta NopL-GFP expression complemented the nopL mutant in WT DN50 but not nodA or nodAΩnopL mutants or Gmrem1a knockouts.",
+    "quantitative_or_control_evidence": "Gmrem1a-1 to Gmrem1a-3 lines exhibited reduced (50%) nodule number and dry weights vs WT DN50 at 28 dpi (n >= 15 plants, three biological replicates, two-sided Student's t-test); no significant differences among WT HH103, nodA, nopL, and nodAΩnopL in Gmrem1a KO lines.",
+    "section_locator": "Results, Figure 4a-h, pages 5-7",
+    "data_accessions_or_code": [
+      "NCBI:CEO91525.1"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC11239682",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11239682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "there was no significant difference in nodule number or dry weight in the Gmrem1a KO lines inoculated with the HH103 WT strain or the nodA, nopL, and nodAΩnopL mutants (Fig. 4a, b).",
+      "fields": {
+        "key_claim": {
+          "target_text": "there was no significant difference in nodule number or dry weight in the Gmrem1a KO lines inoculated with the HH103 WT strain or the nodA, nopL, and nodAΩnopL mutants (Fig. 4a, b).",
+          "page_number": 5,
+          "box": {
+            "x": 0.5109,
+            "y": 0.7366,
+            "width": 0.4353,
+            "height": 0.0561
+          },
+          "rects": [
+            {
+              "x": 0.8583,
+              "y": 0.7366,
+              "width": 0.0879,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7501,
+              "width": 0.4352,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7637,
+              "width": 0.4353,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7772,
+              "width": 0.2859,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopL",
+          "normalized": [
+            "NopL"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.6952,
+            "y": 0.8856,
+            "width": 0.0391,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.6952,
+              "y": 0.8856,
+              "width": 0.0391,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium fredii HH103",
+          "normalized": "Sinorhizobium fredii strain HH103",
+          "page_number": 1,
+          "box": {
+            "x": 0.5798,
+            "y": 0.487,
+            "width": 0.2041,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5798,
+              "y": 0.487,
+              "width": 0.2041,
+              "height": 0.0176
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GmREM1a",
+          "normalized": [
+            "GmREM1a"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.0817,
+            "y": 0.8855,
+            "width": 0.0818,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.0817,
+              "y": 0.8855,
+              "width": 0.0818,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "exhibited reduced (50%) nodule number and dry weights compared to the wild-type DN50",
+          "page_number": 5,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8855,
+            "width": 0.4352,
+            "height": 0.029
+          },
+          "rects": [
+            {
+              "x": 0.3335,
+              "y": 0.8855,
+              "width": 0.165,
+              "height": 0.0154
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8991,
+              "width": 0.4352,
+              "height": 0.0154
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "both NF signaling and NopL action depend on GmREM1a.",
+          "page_number": 7,
+          "box": {
+            "x": 0.1469,
+            "y": 0.845,
+            "width": 0.3517,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.1469,
+              "y": 0.845,
+              "width": 0.3517,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11239682-C4",
+    "paper_id": "PMC11239682",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-024-50228-w",
+    "pmid": "38992018",
+    "pmcid": "PMC11239682",
+    "title": "The type III effector NopL interacts with GmREM1a and GmNFR5 to promote symbiosis in soybean.",
+    "authors": [
+      "Ma C",
+      "Wang J",
+      "Gao Y",
+      "Dong X",
+      "Feng H",
+      "Yang M",
+      "Yu Y",
+      "Liu C",
+      "Wu X",
+      "Qi Z",
+      "Mur LAJ",
+      "Magne K",
+      "Zou J",
+      "Hu Z",
+      "Tian Z",
+      "Su C",
+      "Ratet P",
+      "Chen Q",
+      "Xin D"
+    ],
+    "journal": "Nature communications",
+    "pub_date": "2024-07-12",
+    "pub_year": 2024,
+    "effector_names": [
+      "NopL"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain HH103",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "split-ubiquitin membrane yeast two-hybrid (MbY2H)",
+      "Nicotiana benthamiana BiFC and co-localization",
+      "soybean hairy root Co-IP and TurboID proximity labeling",
+      "in vitro/semi-in-vivo pull-down assays"
+    ],
+    "host_targets_or_substrates": [
+      "GmNFR5",
+      "GmREM1a"
+    ],
+    "biochemical_activity_or_function": "Binds the Nod factor receptor GmNFR5 (not GmNFR1a) and bridges/enhances GmREM1a-mediated recruitment of GmNFR5 into plasma-membrane nanodomain clusters",
+    "experimental_methods": [
+      "membrane yeast two-hybrid (MbY2H)",
+      "BiFC and nanodomain cluster quantification",
+      "Co-IP",
+      "TurboID proximity labeling",
+      "semi-pull-down assay"
+    ],
+    "key_claim": "NopL physically interacts with the soybean Nod factor receptor GmNFR5 (Glyma.11G063100) — but not GmNFR1a — in MbY2H, N. benthamiana BiFC, and soybean hairy root Co-IP, and enhances GmREM1a-GmNFR5 association, TurboID biotinylation of GmNFR5 by GmREM1a, and GmREM1a-YC/GmNFR5-YN cluster size.",
+    "quantitative_or_control_evidence": "Confirmed across MbY2H (vs GmNFR1a negative), BiFC, Co-IP, TurboID proximity labeling (GmREM1a-GFP-TbID vs GFP-TbID control, n = 3 biological replicates, Student's t-test), semi-pull-down, and BiFC cluster size quantification (n = 3 replicates).",
+    "section_locator": "Results, Figures 5a-e and 6a-k, pages 7-9",
+    "data_accessions_or_code": [
+      "NCBI:CEO91525.1"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC11239682",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11239682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "NopL interacts with GmNFR5 but not with GmNFR1a in yeast cells (Fig. 5a).",
+      "fields": {
+        "key_claim": {
+          "target_text": "NopL interacts with GmNFR5 but not with GmNFR1a in yeast cells (Fig. 5a).",
+          "page_number": 7,
+          "box": {
+            "x": 0.5109,
+            "y": 0.7366,
+            "width": 0.4353,
+            "height": 0.029
+          },
+          "rects": [
+            {
+              "x": 0.814,
+              "y": 0.7366,
+              "width": 0.1322,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7501,
+              "width": 0.354,
+              "height": 0.0154
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopL",
+          "normalized": [
+            "NopL"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.0633,
+            "y": 0.7501,
+            "width": 0.037,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.7501,
+              "width": 0.037,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium fredii HH103",
+          "normalized": "Sinorhizobium fredii strain HH103",
+          "page_number": 1,
+          "box": {
+            "x": 0.5798,
+            "y": 0.487,
+            "width": 0.2041,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5798,
+              "y": 0.487,
+              "width": 0.2041,
+              "height": 0.0176
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GmNFR5",
+          "normalized": [
+            "GmNFR5",
+            "GmREM1a"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.5109,
+            "y": 0.7501,
+            "width": 0.0611,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.7501,
+              "width": 0.0611,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "co-expression of the NopL protein promoted GmREM1a-GFP-TbID labeling of GmNFR5 in soybean root cells",
+          "page_number": 8,
+          "box": {
+            "x": 0.5109,
+            "y": 0.872,
+            "width": 0.4364,
+            "height": 0.0425
+          },
+          "rects": [
+            {
+              "x": 0.8537,
+              "y": 0.872,
+              "width": 0.0925,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5109,
+              "y": 0.8855,
+              "width": 0.4364,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5109,
+              "y": 0.8991,
+              "width": 0.2122,
+              "height": 0.0154
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "increases GmREM1a-YC/GmNFR5-YN cluster sizes in N. benthamiana",
+          "page_number": 9,
+          "box": {
+            "x": 0.0633,
+            "y": 0.4251,
+            "width": 0.4352,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.4251,
+              "width": 0.4352,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11239682-C5",
+    "paper_id": "PMC11239682",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-024-50228-w",
+    "pmid": "38992018",
+    "pmcid": "PMC11239682",
+    "title": "The type III effector NopL interacts with GmREM1a and GmNFR5 to promote symbiosis in soybean.",
+    "authors": [
+      "Ma C",
+      "Wang J",
+      "Gao Y",
+      "Dong X",
+      "Feng H",
+      "Yang M",
+      "Yu Y",
+      "Liu C",
+      "Wu X",
+      "Qi Z",
+      "Mur LAJ",
+      "Magne K",
+      "Zou J",
+      "Hu Z",
+      "Tian Z",
+      "Su C",
+      "Ratet P",
+      "Chen Q",
+      "Xin D"
+    ],
+    "journal": "Nature communications",
+    "pub_date": "2024-07-12",
+    "pub_year": 2024,
+    "effector_names": [
+      "NopL"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain HH103",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "soybean (cv. DN50 and Gmrem1a KO) inoculated root RNA-seq",
+      "soybean root qRT-PCR"
+    ],
+    "host_targets_or_substrates": [
+      "GmREM1a"
+    ],
+    "biochemical_activity_or_function": "Co-regulates Nod factor-responsive and common symbiosis signaling pathway (CSSP) transcriptome including GmRINRK1 and GmNIN1a in a GmREM1a-dependent manner",
+    "experimental_methods": [
+      "RNA-seq (Illumina NovaSeq 6000, DESeq2)",
+      "qRT-PCR"
+    ],
+    "key_claim": "RNA-seq profiling of soybean roots showed strongly correlated transcriptomic signatures between nodA and nopL mutants (554 shared DEGs, R = 0.8), between nopL and Gmrem1a mutants (83 shared DEGs, R = 0.68), and between Gmrem1a roots inoculated with WT HH103 vs nopL (R = 0.98), with GmRINRK1 induction strictly requiring GmREM1a, NopL, and NF signaling.",
+    "quantitative_or_control_evidence": "2658 (nodA) and 2006 (nopL) DEGs vs HH103 with 554 shared DEGs (Pearson R = 0.8, p < 2.2e-16); 83 shared DEGs between nopL and Gmrem1a (R = 0.68, p < 2.2e-16); Gmrem1a inoculated with HH103 vs nopL correlated at R = 0.98 (p < 2.2e-16); n = 3 biological replicates (SRA:PRJNA1000775, GEO:GSE269425).",
+    "section_locator": "Results, Figure 7a-g, pages 9-10",
+    "data_accessions_or_code": [
+      "SRA:PRJNA1000775",
+      "GEO:GSE269425"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC11239682",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11239682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "GmRINRK1 expression strictly depends on a functional GmREM1a and on the NF signaling",
+      "fields": {
+        "key_claim": {
+          "target_text": "GmRINRK1 expression strictly depends on a functional GmREM1a and on the NF signaling",
+          "page_number": 9,
+          "box": {
+            "x": 0.5109,
+            "y": 0.6418,
+            "width": 0.4353,
+            "height": 0.029
+          },
+          "rects": [
+            {
+              "x": 0.7044,
+              "y": 0.6418,
+              "width": 0.2418,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5109,
+              "y": 0.6554,
+              "width": 0.3262,
+              "height": 0.0154
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopL",
+          "normalized": [
+            "NopL"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.5109,
+            "y": 0.3439,
+            "width": 0.037,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.3439,
+              "width": 0.037,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium fredii HH103",
+          "normalized": "Sinorhizobium fredii strain HH103",
+          "page_number": 1,
+          "box": {
+            "x": 0.5798,
+            "y": 0.487,
+            "width": 0.2041,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5798,
+              "y": 0.487,
+              "width": 0.2041,
+              "height": 0.0176
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GmREM1a",
+          "normalized": [
+            "GmREM1a"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.2367,
+            "y": 0.3439,
+            "width": 0.069,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.2367,
+              "y": 0.3439,
+              "width": 0.069,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "554 of differentially expressed genes (DEGs) were common to nodA and nopL mutants",
+          "page_number": 9,
+          "box": {
+            "x": 0.0633,
+            "y": 0.5876,
+            "width": 0.4353,
+            "height": 0.0425
+          },
+          "rects": [
+            {
+              "x": 0.4702,
+              "y": 0.5876,
+              "width": 0.0284,
+              "height": 0.0154
+            },
+            {
+              "x": 0.0633,
+              "y": 0.6011,
+              "width": 0.4353,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0633,
+              "y": 0.6147,
+              "width": 0.0911,
+              "height": 0.0154
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "clearer positive correlation (R = 0.98; p < 2.2 × 10−16; Fig. 7d;",
+          "page_number": 9,
+          "box": {
+            "x": 0.8413,
+            "y": 0.3575,
+            "width": 0.0531,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.8413,
+              "y": 0.3575,
+              "width": 0.0531,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  }
+]

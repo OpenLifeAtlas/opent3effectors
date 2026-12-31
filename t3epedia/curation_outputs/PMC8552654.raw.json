@@ -1,0 +1,395 @@
+[
+  {
+    "paper_id": "PMC8552654",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/spectrum.00496-21",
+    "pmid": "34319170",
+    "pmcid": "PMC8552654",
+    "title": "Yersinia pseudotuberculosis YopJ Limits Macrophage Response by Downregulating COX-2-Mediated Biosynthesis of PGE2 in a MAPK/ERK-Dependent Manner.",
+    "authors": [
+      "Austin E F Sheppe",
+      "John Santelices",
+      "Daniel M Czyz",
+      "Mariola J Edelmann"
+    ],
+    "journal": "Microbiology spectrum",
+    "pub_date": "2021-07-28",
+    "pub_year": 2021,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "claim_id": "PMC8552654-C1",
+    "effector_names": [
+      "YopB",
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia enterocolitica strain W22703 and Yersinia pseudotuberculosis strain 32777 (serotype O3; printed as 32666 in Methods text)",
+    "assay_systems": [
+      "human PMA-differentiated THP-1 macrophages",
+      "monoclonal PGE2 and IL-1beta ELISA"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3SS effector translocation (requiring YopB translocon pore) suppresses macrophage PGE2 and IL-1beta secretion during infection",
+    "experimental_methods": [
+      "isogenic ΔyopB mutant infection",
+      "heat-killed bacterial control",
+      "ELISA (PGE2 and IL-1beta)"
+    ],
+    "key_claim": "In PMA-differentiated human THP-1 macrophages infected at MOI 50:1 for 2 h, wild-type Y. enterocolitica and Y. pseudotuberculosis suppressed PGE2 and IL-1beta release, whereas heat-killed bacteria and T3SS translocon-deficient ΔyopB mutants of both species induced strong PGE2 and IL-1beta secretion.",
+    "quantitative_or_control_evidence": "MOI 50:1 for 2 h, n = 3 (representative of 3 independent experiments), one-way ANOVA with Tukey's post hoc test (Fig. 1A-D): Ye ΔyopB vs WT PGE2 and IL-1beta (p <= 0.0001 / p <= 0.001); Yptb ΔyopB vs WT PGE2 (p <= 0.0001) and IL-1beta (p <= 0.05).",
+    "section_locator": "Results, Figure 1A-D, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC8552654",
+      "file_path": "t3epedia/downloads/PMC8552654/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "PGE2 secretion was upregulated in macrophages in response to both heat-killed and DyopB Y. enterocolitica infection",
+      "fields": {
+        "key_claim": {
+          "target_text": "wild-type Y. pseudotuberculosis did not induce PGE2 biosynthesis under the tested conditions",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "DyopB Y. enterocolitica",
+          "normalized": [
+            "YopB",
+            "YopJ"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Y. enterocolitica and Y. pseudotuberculosis",
+          "normalized": "Yersinia enterocolitica strain W22703 and Yersinia pseudotuberculosis strain 32777 (serotype O3; printed as 32666 in Methods text)",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Tukey’s post hoc test were used to calculate significance (n = 3).",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC8552654",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/spectrum.00496-21",
+    "pmid": "34319170",
+    "pmcid": "PMC8552654",
+    "title": "Yersinia pseudotuberculosis YopJ Limits Macrophage Response by Downregulating COX-2-Mediated Biosynthesis of PGE2 in a MAPK/ERK-Dependent Manner.",
+    "authors": [
+      "Austin E F Sheppe",
+      "John Santelices",
+      "Daniel M Czyz",
+      "Mariola J Edelmann"
+    ],
+    "journal": "Microbiology spectrum",
+    "pub_date": "2021-07-28",
+    "pub_year": 2021,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "claim_id": "PMC8552654-C2",
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain 32777 (serotype O3; printed as 32666 in Methods text)",
+    "assay_systems": [
+      "human PMA-differentiated THP-1 macrophages",
+      "Western blot densitometry",
+      "RT-qPCR",
+      "monoclonal PGE2 ELISA"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Cys172-dependent acetyltransferase activity suppresses LPS/infection-induced COX-2 (PTGS2) transcription, COX-2 protein accumulation, and PGE2 synthesis without altering cPLA2 protein levels",
+    "experimental_methods": [
+      "catalytically inactive YopJC172A mutant infection",
+      "IPTG-inducible pYopJ-M45 complementation",
+      "Western blot",
+      "qRT-PCR (normalized to GAPDH)",
+      "ELISA (PGE2)"
+    ],
+    "key_claim": "Catalytically active Y. pseudotuberculosis YopJ downregulated host COX-2 protein, COX-2 mRNA, and PGE2 secretion in THP-1 macrophages without changing cPLA2 protein levels; ΔyopB and catalytically inactive YopJC172A failed to suppress COX-2/PGE2, and IPTG-induced complementation with wild-type YopJ-M45 (at 0.1 and 0.4 mM IPTG) restored repression.",
+    "quantitative_or_control_evidence": "MOI 50:1 for 2 h, n = 3 (representative of 3 independent experiments). Fig. 2B: COX-2 protein elevated for ΔyopB (p <= 0.05) and YopJC172A (p <= 0.01) vs WT; Fig. 2C: cPLA2 unchanged; Fig. 6A-C: 0.01 mM IPTG failed to repress while 0.1 mM (++) and 0.4 mM (+++) IPTG reduced COX-2 protein and PGE2 to WT/Ctrl levels (p <= 0.0001 vs YopJC172A); Fig. 6D: COX-2 mRNA reduced by YopJ-M45 (++).",
+    "section_locator": "Results, Figures 2A-C and 6A-D, pages 4-5 and 12-14",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC8552654",
+      "file_path": "t3epedia/downloads/PMC8552654/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "COX-2 protein levels were increased in response to heat-killed, DyopB, and a YopJC172A mutant Y. pseudotuberculosis",
+      "fields": {
+        "key_claim": {
+          "target_text": "0.4 mM IPTG, COX-2 protein levels (Fig. 6A and B) and PGE2 levels (Fig. 6C)",
+          "page_number": 14
+        },
+        "effector_names": {
+          "target_text": "YopJC172A",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis",
+          "normalized": "Yersinia pseudotuberculosis strain 32777 (serotype O3; printed as 32666 in Methods text)",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "cPLA2 levels remained unchanged in response to Y. pseudotuberculosis (Fig. 2A and C).",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "YopJ was due to transcription changes.",
+          "page_number": 14
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC8552654",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/spectrum.00496-21",
+    "pmid": "34319170",
+    "pmcid": "PMC8552654",
+    "title": "Yersinia pseudotuberculosis YopJ Limits Macrophage Response by Downregulating COX-2-Mediated Biosynthesis of PGE2 in a MAPK/ERK-Dependent Manner.",
+    "authors": [
+      "Austin E F Sheppe",
+      "John Santelices",
+      "Daniel M Czyz",
+      "Mariola J Edelmann"
+    ],
+    "journal": "Microbiology spectrum",
+    "pub_date": "2021-07-28",
+    "pub_year": 2021,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "claim_id": "PMC8552654-C3",
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain 32777 (serotype O3; printed as 32666 in Methods text)",
+    "assay_systems": [
+      "human PMA-differentiated THP-1 macrophages",
+      "Orbitrap Fusion LC-MS/MS shotgun proteomics",
+      "Ingenuity Pathway Analysis"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Global remodeling of host macrophage proteome by catalytically active YopJ suppressing LPS-responsive, JUN/EGR1, eicosanoid/COX-2, and mitochondrial oxidative phosphorylation proteins",
+    "experimental_methods": [
+      "in-gel tryptic digestion",
+      "LC-MS/MS (Orbitrap Fusion)",
+      "weighted spectral count quantification",
+      "Ingenuity Pathway Analysis"
+    ],
+    "key_claim": "Shotgun proteomics of THP-1 macrophages infected for 2 h with WT or YopJC172A Y. pseudotuberculosis identified 2,048 shared host proteins (and 212 Yersinia proteins); relative to WT infection, catalytically inactive YopJC172A elevated LPS signaling (z = +12.223), EGR1 (z = +12.162), JUN (FC = 23, p = 0.0014), NDRG1 (Table 1 FC = 29, p = 0.02), TOMM40 (FC = 35, p = 0.016), and oxidative phosphorylation proteins (COX17, NDUFA4, NDUFA12, NDUFS2).",
+    "quantitative_or_control_evidence": "n = 3 biological replicates; peptide FDR 0.02%, protein FDR 0.4%; 2,048 shared proteins, 367 unique across groups, 234 unique in YopJC172A vs Ctrl, 82 unique in YopJC172A vs WT; COX17 (Q14061, FC=3.5, p=0.036), NDUFA4 (O00483, FC=4.1, p=0.016), NDUFA12 (Q9UI09, FC=1.8, p=0.042), NDUFS2 (O75306, FC=3.7, p=0.04), JUN (P05412, FC=23, p=0.0014), NDRG1 (Q92597, Table 1 FC=29, p=0.02; note p.21 prose prints FC=35), TOMM40 (O96008, FC=35, p=0.016).",
+    "section_locator": "Results, Figure 3A-G and Table 1, pages 4-10",
+    "data_accessions_or_code": [
+      "Mendeley:10.17632/xfwf2nkfg4.1"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC8552654",
+      "file_path": "t3epedia/downloads/PMC8552654/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "JUN (c-JUN; AP-1, P05412) was highly",
+      "fields": {
+        "key_claim": {
+          "target_text": "2,048 proteins were detected in all three",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "YopJC172A",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis",
+          "normalized": "Yersinia pseudotuberculosis strain 32777 (serotype O3; printed as 32666 in Methods text)",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "COX17 (Q14061, fold change [FC] = 3.5), NDUFA4 (O00483, FC = 4.1), NDUFA12 (Q9UI09, FC = 1.8), or NDUFS2 (O75306, FC = 3.7)",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC8552654",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/spectrum.00496-21",
+    "pmid": "34319170",
+    "pmcid": "PMC8552654",
+    "title": "Yersinia pseudotuberculosis YopJ Limits Macrophage Response by Downregulating COX-2-Mediated Biosynthesis of PGE2 in a MAPK/ERK-Dependent Manner.",
+    "authors": [
+      "Austin E F Sheppe",
+      "John Santelices",
+      "Daniel M Czyz",
+      "Mariola J Edelmann"
+    ],
+    "journal": "Microbiology spectrum",
+    "pub_date": "2021-07-28",
+    "pub_year": 2021,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "claim_id": "PMC8552654-C4",
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain 32777 (serotype O3; printed as 32666 in Methods text) and Yersinia enterocolitica strain W22703",
+    "assay_systems": [
+      "human PMA-differentiated THP-1 macrophages",
+      "pharmacological MEK1/2 inhibition (PD184161)",
+      "Western blot",
+      "monoclonal PGE2 and IL-1beta ELISA",
+      "RT-qPCR"
+    ],
+    "host_targets_or_substrates": [
+      "MEK1/2"
+    ],
+    "biochemical_activity_or_function": "Blocks MEK1/2 Ser217/221 phosphorylation to suppress MAPK/ERK-dependent PGE2 biosynthesis and downstream pro-IL-1beta transcription and secretion",
+    "experimental_methods": [
+      "MEK1/2 inhibitor treatment (10 uM PD184161)",
+      "phospho-MEK1/2 Ser217/221 Western blot",
+      "ELISA (PGE2 and IL-1beta)",
+      "pro-IL-1beta Western blot and qRT-PCR"
+    ],
+    "key_claim": "Wild-type Y. pseudotuberculosis inhibited MEK1/2 Ser217/221 phosphorylation in THP-1 macrophages relative to uninfected, ΔyopB, and YopJC172A-infected cells; pharmacological MEK1/2 inhibition (PD184161) suppressed elevated PGE2 release from ΔyopB Y. enterocolitica- and YopJC172A Y. pseudotuberculosis-infected macrophages, and active YopJ likewise suppressed pro-IL-1beta protein, IL-1beta mRNA, and secreted IL-1beta.",
+    "quantitative_or_control_evidence": "10 uM PD184161 (printed as 10 mM due to font symbol mapping in Fig. 4 legend) pretreatment 1 h prior to MOI 50:1 infection (n = 3, two-way ANOVA + Tukey): Fig. 4A Ye ΔyopB vs +PD184161 (p <= 0.001); Fig. 4B Yptb YopJC172A vs +PD184161 (p <= 0.0001); Fig. 4D pMEK/MEK WT vs Ctrl (p <= 0.05), vs ΔyopB (p <= 0.001), vs YopJC172A (p <= 0.05); Fig. 5B-D pro-IL-1beta protein, secreted IL-1beta, and IL-1beta mRNA reduced by WT and YopJ-M45 complementation vs YopJC172A (p <= 0.0001).",
+    "section_locator": "Results, Figures 4A-D and 5A-D, pages 8 and 11-12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC8552654",
+      "file_path": "t3epedia/downloads/PMC8552654/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "MEK phosphorylation was inhibited in wild-type Y. pseudotuberculosis-infected THP-1 macrophages",
+      "fields": {
+        "key_claim": {
+          "target_text": "PGE2 was diminished when the cells were treated with the MEK inhibitor PD184161",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "YopJC172A",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 11
+        },
+        "bacterial_species": {
+          "target_text": "Y. enterocolitica or YopJC172A Y. pseudotuberculosis",
+          "normalized": "Yersinia pseudotuberculosis strain 32777 (serotype O3; printed as 32666 in Methods text) and Yersinia enterocolitica strain W22703",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Two-way ANOVA and Tukey’s post hoc test were used to calculate significance for Western blot densitometry (n = 3).",
+          "page_number": 11
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Phosphorylation of MEK at Ser 217/221",
+          "normalized": [
+            "MEK1/2"
+          ],
+          "page_number": 11
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC8552654",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/spectrum.00496-21",
+    "pmid": "34319170",
+    "pmcid": "PMC8552654",
+    "title": "Yersinia pseudotuberculosis YopJ Limits Macrophage Response by Downregulating COX-2-Mediated Biosynthesis of PGE2 in a MAPK/ERK-Dependent Manner.",
+    "authors": [
+      "Austin E F Sheppe",
+      "John Santelices",
+      "Daniel M Czyz",
+      "Mariola J Edelmann"
+    ],
+    "journal": "Microbiology spectrum",
+    "pub_date": "2021-07-28",
+    "pub_year": 2021,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "claim_id": "PMC8552654-C5",
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain 32777 (serotype O3; printed as 32666 in Methods text)",
+    "assay_systems": [
+      "primary BALB/c mouse bone marrow-derived macrophages (BMDMs)",
+      "human PMA-differentiated THP-1 macrophages",
+      "Cytation 5 fluorescence intracellular survival assay (sfGFP-Y. pseudotuberculosis)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Suppression of PGE2 and IL-1beta conserved in primary mouse BMDMs; YopJ promotes intracellular persistence at 24 hpi by limiting EP4-mediated macrophage clearance",
+    "experimental_methods": [
+      "LPS-primed primary BMDM infection",
+      "ELISA (PGE2 and IL-1beta)",
+      "sfGFP fluorescence bacterial survival assay with EP4 agonist L-902688 and JUN inhibitor T-5224"
+    ],
+    "key_claim": "In LPS-primed primary BALB/c mouse BMDMs, heat-killed, ΔyopB, and YopJC172A Y. pseudotuberculosis elicited higher PGE2 and IL-1beta secretion than wild-type bacteria; in THP-1 macrophages, YopJC172A exhibited lower intracellular survival than wild-type at 24 hpi, and EP4 agonist L-902688 reduced wild-type survival at 24 hpi without further reducing YopJC172A.",
+    "quantitative_or_control_evidence": "BMDMs (n = 3, Student's t-test, Fig. 7A=IL-1beta, Fig. 7B=PGE2, legend labels swapped): ΔyopB and YopJC172A vs WT p <= 0.01 for both IL-1beta and PGE2. THP-1 survival (MOI 15:1, n = 4, two-way ANOVA + Tukey, Fig. 8C): at 24 hpi, Yptb+EP4 vs Yptb (p <= 0.0001) and YopJC172A vs Yptb (p <= 0.01); note Fig. 8D host cell counts differed across groups at 24 hpi (WT ~4,600 vs WT+EP4 ~7,750, p <= 0.0001) contrary to prose summary.",
+    "section_locator": "Results, Figures 7A-B and 8A-D, pages 14-17",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC8552654",
+      "file_path": "t3epedia/downloads/PMC8552654/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "target_text": "heat-killed, DyopB, or YopJC172 Y. pseudotuberculosis induced PGE2 and IL-1b secretion from infected BMDMs",
+      "fields": {
+        "key_claim": {
+          "target_text": "decreased bacterial survival at 24 hpi (Fig. 8B and C).",
+          "page_number": 15
+        },
+        "effector_names": {
+          "target_text": "YopJC172A",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 15
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis",
+          "normalized": "Yersinia pseudotuberculosis strain 32777 (serotype O3; printed as 32666 in Methods text)",
+          "page_number": 14
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "two-way ANOVA, followed by multiple testing correction (Tukey’s; n = 4).",
+          "page_number": 16
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,1050 @@
+[
+  {
+    "paper_id": "PMC12071340",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/tpj.70205",
+    "pmid": "40358473",
+    "pmcid": "PMC12071340",
+    "title": "Three ARID proteins involved in chromatin remodeling PEAT complexes are targeted by the Ralstonia solanacearum effector PopP2 and contribute to bacterial wilt disease.",
+    "authors": [
+      "Léa Monge-Waleryszak",
+      "Maxime Girard",
+      "Mélanie Carcagno",
+      "Raphaël Culerrier",
+      "Céline Vicédo",
+      "Yves Martinez",
+      "Claire Vérin",
+      "Yohann Couté",
+      "Valérie Pacquit",
+      "Laurent Deslandes"
+    ],
+    "journal": "The Plant journal : for cell and molecular biology",
+    "pub_date": "2025-May",
+    "pub_year": 2025,
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "claim_id": "PMC12071340-C1",
+    "effector_names": [
+      "PopP2"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression",
+      "split-luciferase complementation assay",
+      "immunoblot analysis"
+    ],
+    "host_targets_or_substrates": [
+      "ARID2",
+      "ARID3",
+      "ARID4"
+    ],
+    "biochemical_activity_or_function": "Physical interaction with Arabidopsis PEAT-complex ARID2, ARID3, and ARID4 proteins in planta (negative for ARID1)",
+    "experimental_methods": [
+      "split-luciferase complementation (SLC)",
+      "Agrobacterium-mediated transient expression",
+      "immunoblot"
+    ],
+    "key_claim": "In Nicotiana benthamiana split-luciferase complementation assays, PopP2 physically interacts with full-length Arabidopsis ARID2, ARID3, and ARID4, but not with the non-ACD subfamily member ARID1.",
+    "quantitative_or_control_evidence": "Three independent replicates (n = 24 leaf disks per replicate); GFP-3HA-Nluc negative controls yielded significantly lower luminescence than PopP2-3HA-Nluc (one-way ANOVA with Tukey's test, P < 0.0001); PopP2-3HA-Nluc + RRS1-RCterm-3Flag-Cluc served as positive control.",
+    "section_locator": "Results, Figure 3, pages 4 and 6",
+    "data_accessions_or_code": [
+      "At2g17410",
+      "At1g20910",
+      "At1g76510",
+      "At2g46040",
+      "CAD14570",
+      "At5g45260"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC12071340",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12071340/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "This SLC assay revealed that PopP2 interacts in planta with full-length ARID2, ARID3, and ARID4, but not with ARID1.",
+      "fields": {
+        "key_claim": {
+          "target_text": "This SLC assay revealed that PopP2 interacts in planta with full-length ARID2, ARID3, and ARID4, but not with ARID1.",
+          "page_number": 4,
+          "box": {
+            "x": 0.5009,
+            "y": 0.6021,
+            "width": 0.3882,
+            "height": 0.0452
+          },
+          "rects": [
+            {
+              "x": 0.719,
+              "y": 0.6021,
+              "width": 0.1702,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5009,
+              "y": 0.6171,
+              "width": 0.3881,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5009,
+              "y": 0.6321,
+              "width": 0.2698,
+              "height": 0.0152
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "PopP2",
+          "normalized": [
+            "PopP2"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.079,
+            "y": 0.6692,
+            "width": 0.1166,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.079,
+              "y": 0.6692,
+              "width": 0.1166,
+              "height": 0.0152
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 13,
+          "box": {
+            "x": 0.468,
+            "y": 0.7358,
+            "width": 0.1773,
+            "height": 0.0131
+          },
+          "rects": [
+            {
+              "x": 0.468,
+              "y": 0.7358,
+              "width": 0.1773,
+              "height": 0.0131
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "led to significantly lower signals (P < 0.0001) than those obtained with PopP2-3HA-Nluc.",
+          "page_number": 4,
+          "box": {
+            "x": 0.5009,
+            "y": 0.6617,
+            "width": 0.3882,
+            "height": 0.0301
+          },
+          "rects": [
+            {
+              "x": 0.6124,
+              "y": 0.6617,
+              "width": 0.2768,
+              "height": 0.0152
+            },
+            {
+              "x": 0.5009,
+              "y": 0.6765,
+              "width": 0.3882,
+              "height": 0.0153
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "full-length ARID2, ARID3, and ARID4",
+          "normalized": [
+            "ARID2",
+            "ARID3",
+            "ARID4"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5009,
+            "y": 0.6171,
+            "width": 0.3881,
+            "height": 0.0303
+          },
+          "rects": [
+            {
+              "x": 0.7628,
+              "y": 0.6171,
+              "width": 0.1262,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5009,
+              "y": 0.6321,
+              "width": 0.1307,
+              "height": 0.0152
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "PopP2 physically interacts with ARID2, ARID3, and ARID4",
+          "page_number": 4,
+          "box": {
+            "x": 0.079,
+            "y": 0.4984,
+            "width": 0.3728,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.079,
+              "y": 0.4984,
+              "width": 0.3728,
+              "height": 0.0152
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC12071340",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/tpj.70205",
+    "pmid": "40358473",
+    "pmcid": "PMC12071340",
+    "title": "Three ARID proteins involved in chromatin remodeling PEAT complexes are targeted by the Ralstonia solanacearum effector PopP2 and contribute to bacterial wilt disease.",
+    "authors": [
+      "Léa Monge-Waleryszak",
+      "Maxime Girard",
+      "Mélanie Carcagno",
+      "Raphaël Culerrier",
+      "Céline Vicédo",
+      "Yves Martinez",
+      "Claire Vérin",
+      "Yohann Couté",
+      "Valérie Pacquit",
+      "Laurent Deslandes"
+    ],
+    "journal": "The Plant journal : for cell and molecular biology",
+    "pub_date": "2025-May",
+    "pub_year": 2025,
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "claim_id": "PMC12071340-C2",
+    "effector_names": [
+      "PopP2"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression",
+      "split-luciferase complementation assay",
+      "immunoblot analysis"
+    ],
+    "host_targets_or_substrates": [
+      "ARID3",
+      "ARID4"
+    ],
+    "biochemical_activity_or_function": "Reduces homo-oligomerization (self-interaction) of ARID3 and ARID4 in planta, more strongly when catalytically active than as the PopP2-C321A mutant",
+    "experimental_methods": [
+      "split-luciferase complementation (SLC)",
+      "site-directed catalytic mutagenesis (C321A)",
+      "immunoblot"
+    ],
+    "key_claim": "Co-expression of wild-type PopP2 significantly reduces ARID3 and ARID4 self-interactions in planta compared with GUS control, and this reduction is significantly attenuated by the catalytically inactive PopP2-C321A mutant.",
+    "quantitative_or_control_evidence": "Three independent replicates (n = 24 leaf disks per replicate), one-way ANOVA with Tukey's test (***P < 0.001, ****P < 0.0001); GUS-3HA and GFP-Nluc/Cluc served as negative controls.",
+    "section_locator": "Results, Figure 4a-c, pages 6-7",
+    "data_accessions_or_code": [
+      "At1g20910",
+      "At1g76510",
+      "CAD14570"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC12071340",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12071340/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "A significant decrease in luminescence was monitored only when PopP2 was present, suggesting that PopP2 interferes with ARID3/ARID3 and ARID4/ARID4 self-interactions",
+      "fields": {
+        "key_claim": {
+          "target_text": "the reduction of homo-oligomerization of ARID3 and ARID4 was significantly less severely affected in the presence of a catalytic mutant of PopP2",
+          "page_number": 6,
+          "box": {
+            "x": 0.5009,
+            "y": 0.6364,
+            "width": 0.3882,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.5942,
+              "y": 0.6364,
+              "width": 0.295,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5009,
+              "y": 0.6514,
+              "width": 0.3882,
+              "height": 0.0152
+            },
+            {
+              "x": 0.5009,
+              "y": 0.6661,
+              "width": 0.3283,
+              "height": 0.0154
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "PopP2",
+          "normalized": [
+            "PopP2"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.079,
+            "y": 0.5178,
+            "width": 0.0475,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.079,
+              "y": 0.5178,
+              "width": 0.0475,
+              "height": 0.0152
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 13,
+          "box": {
+            "x": 0.468,
+            "y": 0.7358,
+            "width": 0.1773,
+            "height": 0.0131
+          },
+          "rects": [
+            {
+              "x": 0.468,
+              "y": 0.7358,
+              "width": 0.1773,
+              "height": 0.0131
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Three independent replicates were performed (for each replicate n = 24).",
+          "page_number": 7,
+          "box": {
+            "x": 0.1279,
+            "y": 0.7906,
+            "width": 0.3545,
+            "height": 0.0129
+          },
+          "rects": [
+            {
+              "x": 0.1279,
+              "y": 0.7906,
+              "width": 0.3545,
+              "height": 0.0129
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "ARID3/ARID3 and ARID4/ARID4 self-interactions",
+          "normalized": [
+            "ARID3",
+            "ARID4"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.6207,
+            "y": 0.8593,
+            "width": 0.2684,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.6207,
+              "y": 0.8593,
+              "width": 0.2684,
+              "height": 0.0152
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "PopP2 negatively affects ARID3 and ARID4 homo-oligomerization in planta.",
+          "page_number": 7,
+          "box": {
+            "x": 0.1613,
+            "y": 0.6904,
+            "width": 0.3829,
+            "height": 0.013
+          },
+          "rects": [
+            {
+              "x": 0.1613,
+              "y": 0.6904,
+              "width": 0.3829,
+              "height": 0.013
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC12071340",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/tpj.70205",
+    "pmid": "40358473",
+    "pmcid": "PMC12071340",
+    "title": "Three ARID proteins involved in chromatin remodeling PEAT complexes are targeted by the Ralstonia solanacearum effector PopP2 and contribute to bacterial wilt disease.",
+    "authors": [
+      "Léa Monge-Waleryszak",
+      "Maxime Girard",
+      "Mélanie Carcagno",
+      "Raphaël Culerrier",
+      "Céline Vicédo",
+      "Yves Martinez",
+      "Claire Vérin",
+      "Yohann Couté",
+      "Valérie Pacquit",
+      "Laurent Deslandes"
+    ],
+    "journal": "The Plant journal : for cell and molecular biology",
+    "pub_date": "2025-May",
+    "pub_year": 2025,
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "claim_id": "PMC12071340-C3",
+    "effector_names": [
+      "PopP2"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression",
+      "split-luciferase complementation assay",
+      "immunoblot analysis"
+    ],
+    "host_targets_or_substrates": [
+      "ARID3",
+      "ARID4",
+      "PWWP1"
+    ],
+    "biochemical_activity_or_function": "Promotes ARID3/PWWP1 association selectively with catalytically active PopP2 (note elevated ARID3 and PWWP1 levels in Fig S5a) and promotes ARID4/PWWP1 association with both wild-type PopP2 and PopP2-C321A",
+    "experimental_methods": [
+      "split-luciferase complementation (SLC)",
+      "site-directed catalytic mutagenesis (C321A)",
+      "immunoblot"
+    ],
+    "key_claim": "In Nicotiana benthamiana SLC assays, wild-type PopP2 (but not PopP2-C321A or GUS) increases ARID3/PWWP1 luminescence, whereas both wild-type PopP2 and catalytically inactive PopP2-C321A increase ARID4/PWWP1 luminescence (neither affecting GFP/PWWP1).",
+    "quantitative_or_control_evidence": "Three independent replicates (n = 24 leaf disks per replicate), one-way ANOVA with Tukey's test (****P < 0.0001); GUS-3HA and GFP-3HA-Nluc + PWWP1-3Flag-Cluc negative controls. Immunoblot caveat: ARID3 and PWWP1 accumulated at higher levels with WT PopP2 (Fig S5a).",
+    "section_locator": "Results, Figure 5, page 8",
+    "data_accessions_or_code": [
+      "At1g20910",
+      "At1g76510",
+      "At3g03140",
+      "CAD14570"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC12071340",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12071340/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "Co-expression of ARID3-3HA-Nluc with PWWP1-3Flag-Cluc led to an increase of luciferase activity only in the presence of wild-type PopP2, but not with PopP2-C321A or GUS",
+      "fields": {
+        "key_claim": {
+          "target_text": "Co-expression of ARID3-3HA-Nluc with PWWP1-3Flag-Cluc led to an increase of luciferase activity only in the presence of wild-type PopP2, but not with PopP2-C321A or GUS",
+          "page_number": 8,
+          "box": {
+            "x": 0.079,
+            "y": 0.5851,
+            "width": 0.3882,
+            "height": 0.06
+          },
+          "rects": [
+            {
+              "x": 0.1866,
+              "y": 0.5851,
+              "width": 0.2806,
+              "height": 0.0155
+            },
+            {
+              "x": 0.079,
+              "y": 0.6,
+              "width": 0.3468,
+              "height": 0.0154
+            },
+            {
+              "x": 0.1008,
+              "y": 0.6148,
+              "width": 0.3664,
+              "height": 0.0154
+            },
+            {
+              "x": 0.079,
+              "y": 0.6297,
+              "width": 0.1523,
+              "height": 0.0154
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "PopP2",
+          "normalized": [
+            "PopP2"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.079,
+            "y": 0.6298,
+            "width": 0.0932,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.079,
+              "y": 0.6298,
+              "width": 0.0932,
+              "height": 0.0153
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 13,
+          "box": {
+            "x": 0.468,
+            "y": 0.7358,
+            "width": 0.1773,
+            "height": 0.0131
+          },
+          "rects": [
+            {
+              "x": 0.468,
+              "y": 0.7358,
+              "width": 0.1773,
+              "height": 0.0131
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Three independent replicates were performed (for each replicate n = 24).",
+          "page_number": 8,
+          "box": {
+            "x": 0.1457,
+            "y": 0.5137,
+            "width": 0.3559,
+            "height": 0.0129
+          },
+          "rects": [
+            {
+              "x": 0.1457,
+              "y": 0.5137,
+              "width": 0.3559,
+              "height": 0.0129
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "PopP2 promotes the association of ARID3 and ARID4 with PWWP1 in planta.",
+          "normalized": [
+            "ARID3",
+            "ARID4",
+            "PWWP1"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.1294,
+            "y": 0.4579,
+            "width": 0.3889,
+            "height": 0.0131
+          },
+          "rects": [
+            {
+              "x": 0.1294,
+              "y": 0.4579,
+              "width": 0.3889,
+              "height": 0.0131
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "PopP2 also facilitates ARID4/PWWP1 association, this occurs independently of its acetyltransferase activity",
+          "page_number": 8,
+          "box": {
+            "x": 0.079,
+            "y": 0.6595,
+            "width": 0.3882,
+            "height": 0.045
+          },
+          "rects": [
+            {
+              "x": 0.4197,
+              "y": 0.6595,
+              "width": 0.0475,
+              "height": 0.0153
+            },
+            {
+              "x": 0.079,
+              "y": 0.6742,
+              "width": 0.3882,
+              "height": 0.0154
+            },
+            {
+              "x": 0.079,
+              "y": 0.6891,
+              "width": 0.3251,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC12071340",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/tpj.70205",
+    "pmid": "40358473",
+    "pmcid": "PMC12071340",
+    "title": "Three ARID proteins involved in chromatin remodeling PEAT complexes are targeted by the Ralstonia solanacearum effector PopP2 and contribute to bacterial wilt disease.",
+    "authors": [
+      "Léa Monge-Waleryszak",
+      "Maxime Girard",
+      "Mélanie Carcagno",
+      "Raphaël Culerrier",
+      "Céline Vicédo",
+      "Yves Martinez",
+      "Claire Vérin",
+      "Yohann Couté",
+      "Valérie Pacquit",
+      "Laurent Deslandes"
+    ],
+    "journal": "The Plant journal : for cell and molecular biology",
+    "pub_date": "2025-May",
+    "pub_year": 2025,
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "claim_id": "PMC12071340-C4",
+    "effector_names": [
+      "PopP2"
+    ],
+    "assay_systems": [
+      "Escherichia coli recombinant co-expression assay",
+      "Nicotiana benthamiana transient expression",
+      "LC-MS/MS proteomics"
+    ],
+    "host_targets_or_substrates": [
+      "ARID3",
+      "ARID2",
+      "ARID4"
+    ],
+    "biochemical_activity_or_function": "Lysine acetyltransferase directly acetylating recombinant ARID3 on 7 lysines (K79, K259, K261, K268, K271, K273, K281) and inducing lysine acetylation of ARID2 (10 sites), ARID3 (11 sites), and ARID4 (7 sites) in planta",
+    "experimental_methods": [
+      "Ni-NTA affinity pull-down",
+      "GFP-trap immunoprecipitation",
+      "anti-acetyl-lysine immunoblot",
+      "LC-MS/MS proteomics"
+    ],
+    "key_claim": "Wild-type PopP2, but not catalytically inactive PopP2-C321A, directly acetylates purified recombinant GST-ARID3-His6 in E. coli on 7 of the 11 lysine residues (K79, K259, K261, K268, K271, K273, K281) found acetylated on ARID3 in planta.",
+    "quantitative_or_control_evidence": "PopP2-C321A catalytic mutant negative control showed no detectable anti-Ac-K signal; MS data from 2 to 3 replicates (class I sites, localization probability >= 0.75, Mascot score > 30, FDR < 1%, SC_WT/SC_C321A ratio >= 0.5 in >= 1 replicate); bacterial assay performed three times.",
+    "section_locator": "Results, Figure 6b and Figure 7, pages 9-10",
+    "data_accessions_or_code": [
+      "PRIDE:PXD055620",
+      "At1g20910",
+      "At2g17410",
+      "At1g76510",
+      "CAD14570"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC12071340",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12071340/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "K79, K259, K261, K268, K271, K273, and K281",
+      "fields": {
+        "key_claim": {
+          "target_text": "7 of the 11 modified lysine residues identified in ARID3-eGFP co-expressed with active PopP2 in N. benthamiana: K79, K259, K261, K268, K271, K273, and K281",
+          "page_number": 10,
+          "box": {
+            "x": 0.5009,
+            "y": 0.3141,
+            "width": 0.3882,
+            "height": 0.06
+          },
+          "rects": [
+            {
+              "x": 0.6695,
+              "y": 0.3141,
+              "width": 0.186,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5401,
+              "y": 0.3291,
+              "width": 0.349,
+              "height": 0.0153
+            },
+            {
+              "x": 0.5009,
+              "y": 0.3439,
+              "width": 0.3882,
+              "height": 0.0153
+            },
+            {
+              "x": 0.5009,
+              "y": 0.3588,
+              "width": 0.1054,
+              "height": 0.0152
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "PopP2",
+          "normalized": [
+            "PopP2"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.39,
+            "y": 0.8726,
+            "width": 0.0384,
+            "height": 0.013
+          },
+          "rects": [
+            {
+              "x": 0.39,
+              "y": 0.8726,
+              "width": 0.0384,
+              "height": 0.013
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 13,
+          "box": {
+            "x": 0.468,
+            "y": 0.7358,
+            "width": 0.1773,
+            "height": 0.0131
+          },
+          "rects": [
+            {
+              "x": 0.468,
+              "y": 0.7358,
+              "width": 0.1773,
+              "height": 0.0131
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data were obtained from 2 to 3 replicates for each protein.",
+          "page_number": 10,
+          "box": {
+            "x": 0.2593,
+            "y": 0.8837,
+            "width": 0.3028,
+            "height": 0.0131
+          },
+          "rects": [
+            {
+              "x": 0.2593,
+              "y": 0.8837,
+              "width": 0.3028,
+              "height": 0.0131
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GST-ARID3-His6",
+          "normalized": [
+            "ARID3"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.1422,
+            "y": 0.8725,
+            "width": 0.088,
+            "height": 0.0131
+          },
+          "rects": [
+            {
+              "x": 0.1422,
+              "y": 0.8725,
+              "width": 0.088,
+              "height": 0.0131
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "ARID3 behaves as a direct substrate of PopP2 acetyltransferase activity.",
+          "page_number": 10,
+          "box": {
+            "x": 0.5009,
+            "y": 0.24,
+            "width": 0.3881,
+            "height": 0.0301
+          },
+          "rects": [
+            {
+              "x": 0.7511,
+              "y": 0.24,
+              "width": 0.1379,
+              "height": 0.0152
+            },
+            {
+              "x": 0.5009,
+              "y": 0.2547,
+              "width": 0.3345,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC12071340",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/tpj.70205",
+    "pmid": "40358473",
+    "pmcid": "PMC12071340",
+    "title": "Three ARID proteins involved in chromatin remodeling PEAT complexes are targeted by the Ralstonia solanacearum effector PopP2 and contribute to bacterial wilt disease.",
+    "authors": [
+      "Léa Monge-Waleryszak",
+      "Maxime Girard",
+      "Mélanie Carcagno",
+      "Raphaël Culerrier",
+      "Céline Vicédo",
+      "Yves Martinez",
+      "Claire Vérin",
+      "Yohann Couté",
+      "Valérie Pacquit",
+      "Laurent Deslandes"
+    ],
+    "journal": "The Plant journal : for cell and molecular biology",
+    "pub_date": "2025-May",
+    "pub_year": 2025,
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "claim_id": "PMC12071340-C5",
+    "effector_names": [
+      "PopP2"
+    ],
+    "assay_systems": [
+      "native host root-inoculation infection assay",
+      "bacterial titer (CFU) quantification"
+    ],
+    "host_targets_or_substrates": [
+      "ARID2",
+      "ARID3",
+      "ARID4"
+    ],
+    "biochemical_activity_or_function": "Virulence effector whose host targets ARID2/3/4 act as susceptibility factors required for full R. solanacearum GMI1000 wilting disease and aerial tissue colonization in Arabidopsis",
+    "experimental_methods": [
+      "soil-drenching root inoculation",
+      "disease index scoring",
+      "Kaplan-Meier survival analysis",
+      "CFU plating",
+      "ΔpopP2 deletion mutant"
+    ],
+    "key_claim": "Compared with wild-type Col-0, the Arabidopsis arid2/3/4 triple mutant exhibits weaker and delayed wilting symptoms, higher survival, and lower aerial bacterial titers upon R. solanacearum GMI1000 root inoculation, with no further virulence attenuation for the ΔpopP2 mutant in arid2/3/4 plants.",
+    "quantitative_or_control_evidence": "Four independent biological replicates (n >= 30 plants per condition per replicate) for DI (pairwise Wilcoxon on AUC, ****P < 0.0001) and survival (****P < 0.0001; ΔpopP2 vs GMI1000 in arid2/3/4 ns; Col-0 + ΔpopP2 vs arid2/3/4 + ΔpopP2 ns); three replicates (n = 6 plants/condition/replicate) for CFU titers at DImean(Col-0) = 1 (Wilcoxon rank test, ****P < 0.0001).",
+    "section_locator": "Results, Figure 8a-d, pages 12-13",
+    "data_accessions_or_code": [
+      "SALK_026835",
+      "SALK_022359",
+      "SALK_007400",
+      "CAD14570"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC12071340",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12071340/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "GMI1000 strain producing wild-type PopP2 caused weaker and delayed disease wilting symptoms in the arid2/3/4 triple mutant compared with wild-type Col-0 plants",
+      "fields": {
+        "key_claim": {
+          "target_text": "GMI1000 strain producing wild-type PopP2 caused weaker and delayed disease wilting symptoms in the arid2/3/4 triple mutant compared with wild-type Col-0 plants",
+          "page_number": 12,
+          "box": {
+            "x": 0.079,
+            "y": 0.5666,
+            "width": 0.3882,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.079,
+              "y": 0.5666,
+              "width": 0.3882,
+              "height": 0.0154
+            },
+            {
+              "x": 0.079,
+              "y": 0.5816,
+              "width": 0.3652,
+              "height": 0.0152
+            },
+            {
+              "x": 0.1139,
+              "y": 0.5962,
+              "width": 0.3533,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "PopP2",
+          "normalized": [
+            "PopP2"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.079,
+            "y": 0.7299,
+            "width": 0.0543,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.079,
+              "y": 0.7299,
+              "width": 0.0543,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 13,
+          "box": {
+            "x": 0.468,
+            "y": 0.7358,
+            "width": 0.1773,
+            "height": 0.0131
+          },
+          "rects": [
+            {
+              "x": 0.468,
+              "y": 0.7358,
+              "width": 0.1773,
+              "height": 0.0131
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "DI (a) and survival curves (b) are a composite of four independent biological replicates (n ≥ 30 per condition per replicate).",
+          "page_number": 13,
+          "box": {
+            "x": 0.1109,
+            "y": 0.7917,
+            "width": 0.81,
+            "height": 0.0241
+          },
+          "rects": [
+            {
+              "x": 0.6853,
+              "y": 0.7917,
+              "width": 0.2356,
+              "height": 0.0129
+            },
+            {
+              "x": 0.1109,
+              "y": 0.8027,
+              "width": 0.3892,
+              "height": 0.0131
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "arid2/3/4 triple mutant",
+          "normalized": [
+            "ARID2",
+            "ARID3",
+            "ARID4"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.1072,
+            "y": 0.3366,
+            "width": 0.1555,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.1072,
+              "y": 0.3366,
+              "width": 0.1555,
+              "height": 0.0152
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "ARID2/3/4 contribute to R. solanacearum infection.",
+          "page_number": 12,
+          "box": {
+            "x": 0.079,
+            "y": 0.7004,
+            "width": 0.347,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.079,
+              "y": 0.7004,
+              "width": 0.347,
+              "height": 0.0152
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,448 @@
+[
+  {
+    "claim_id": "PMC6829252-C1",
+    "paper_id": "PMC6829252",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms20205085",
+    "pmid": "31615004",
+    "pmcid": "PMC6829252",
+    "title": "Crystal Structure-Based Exploration of Arginine-Containing Peptide Binding in the ADP-Ribosyltransferase Domain of the Type III Effector XopAI Protein.",
+    "authors": [
+      "Liu JH",
+      "Yang JY",
+      "Hsu DW",
+      "Lai YH",
+      "Li YP",
+      "Tsai YR",
+      "Hou MH"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2019-10-14",
+    "pub_year": 2019,
+    "effector_names": [
+      "XopAI"
+    ],
+    "bacterial_species": "Xanthomonas axonopodis pv. citri strain XW19",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Citrus spp."
+    ],
+    "assay_systems": [
+      "in_vitro recombinant protein expression in Escherichia coli BL21(DE3)RIL+",
+      "X-ray crystallography (Br-MAD phasing and molecular replacement)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Two-lobe three-dimensional structure with intrinsically disordered N-terminal tail (aa 1-59/58 unmodeled) and central cleft between N- and C-lobes",
+    "experimental_methods": [
+      "X-ray crystallography",
+      "Br-MAD phasing",
+      "molecular replacement"
+    ],
+    "key_claim": "Full-length XopAI from Xanthomonas axonopodis pv. citri crystallizes in two space groups (P43212 at 2.01 Å and P41212 at 1.53 Å) as a two-lobe fold comprising an N-terminal α-helical lobe (residues 74-193) and a C-terminal seven-stranded β-sandwich lobe (residues 194-296), with residues 1-59 (P43212) or 1-58 (P41212) disordered and unmodeled.",
+    "quantitative_or_control_evidence": "PDB:6KLY (P43212, 2.01 Å, Rwork/Rfree 16.6%/19.5%, 99.15% Ramachandran favored), PDB:6K93 (P41212, 1.53 Å, Rwork/Rfree 16.1%/17.1%, 98.73% favored), and PDB:6K94 (XopAI-ΔN70, P21, 2.26 Å, Rwork/Rfree 18.9%/23.2%, 4 copies/ASU); Br-MAD phasing resolved four bromide ions (FOM improved from 0.51 to 0.74).",
+    "section_locator": "Results 2.1, Tables 1-2 and Figure 1A-B, pages 2-4 and 16",
+    "data_accessions_or_code": [
+      "PDB:6KLY",
+      "PDB:6K93",
+      "PDB:6K94",
+      "GenBank:WP_011052119"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6829252",
+      "file_path": "t3epedia/downloads/PMC6829252/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "XopAI resembles a bent right hand (Figure 1A), and it can be dissected as a two-lobe structure with an N-terminal α-helical lobe (residues 74 to 193), and a C-terminal β-sandwich lobe (residues 194 to 296)",
+      "fields": {
+        "key_claim": {
+          "target_text": "XopAI resembles a bent right hand (Figure 1A), and it can be dissected as a two-lobe structure with an N-terminal α-helical lobe (residues 74 to 193), and a C-terminal β-sandwich lobe (residues 194 to 296)",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "full-length XopAI protein",
+          "normalized": [
+            "XopAI"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas axonopodis pv. citri strain XW19",
+          "normalized": "Xanthomonas axonopodis pv. citri strain XW19",
+          "page_number": 15
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the final model was refined to a resolution of 2.01 Å (Table 1).",
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Amino acid residues 1–59 of XopAI in the P43212 crystals were not built in the model as they lacked electron density",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6829252-C2",
+    "paper_id": "PMC6829252",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms20205085",
+    "pmid": "31615004",
+    "pmcid": "PMC6829252",
+    "title": "Crystal Structure-Based Exploration of Arginine-Containing Peptide Binding in the ADP-Ribosyltransferase Domain of the Type III Effector XopAI Protein.",
+    "authors": [
+      "Liu JH",
+      "Yang JY",
+      "Hsu DW",
+      "Lai YH",
+      "Li YP",
+      "Tsai YR",
+      "Hou MH"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2019-10-14",
+    "pub_year": 2019,
+    "effector_names": [
+      "XopAI"
+    ],
+    "bacterial_species": "Xanthomonas axonopodis pv. citri strain XW19",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Citrus spp."
+    ],
+    "assay_systems": [
+      "DALI structural alignment and electrostatic surface analysis",
+      "multiple sequence alignment"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Altered R-S-E class mART-like fold with a negatively charged central cleft unsuitable for canonical NAD+ binding",
+    "experimental_methods": [
+      "DALI structural comparison",
+      "electrostatic surface calculation",
+      "multiple sequence alignment"
+    ],
+    "key_claim": "XopAI adopts an R-S-E class mART-like core fold closely matching Pseudomonas syringae HopU1, yet carries conserved substitutions in the arom-R (FTG), aliph-R (VLE), and STS (AAS) motifs that invert its central cleft to a strongly negatively charged surface.",
+    "quantitative_or_control_evidence": "DALI identified four R-S-E mARTs with Z>15.0 sharing 20-30% sequence similarity: HopU1 (PDB:3U0J, 21% identity, RMSD 2.7 Å over 191 Cα), Tre1 (PDB:6DRH, 2.9 Å/182 Cα), ART2.2 (PDB:1GXY, 2.8 Å/181 Cα), and ExoS (PDB:6GN8, 2.7 Å/174 Cα); the ARTT loop [QE]-X-E motif remains conserved while arom-R=FTG, aliph-R=VLE, and STS=AAS.",
+    "section_locator": "Results 2.2, Figure 2A-B, pages 5-6",
+    "data_accessions_or_code": [
+      "PDB:6KLY",
+      "PDB:3U0J",
+      "PDB:6DRH",
+      "PDB:1GXY",
+      "PDB:6GN8"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6829252",
+      "file_path": "t3epedia/downloads/PMC6829252/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "XopAI possesses a highly negatively charged surface at its central cleft (Figure 2B), whereas a positively charged surface is required for interacting electrostatically with the negatively charged phosphate group of NAD+ in mARTs.",
+      "fields": {
+        "key_claim": {
+          "target_text": "XopAI possesses a highly negatively charged surface at its central cleft (Figure 2B), whereas a positively charged surface is required for interacting electrostatically with the negatively charged phosphate group of NAD+ in mARTs.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "XopAI",
+          "normalized": [
+            "XopAI"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas axonopodis pv. citri strain XW19",
+          "normalized": "Xanthomonas axonopodis pv. citri strain XW19",
+          "page_number": 15
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the sequence of the arom-R motif is FTG, the sequence of aliph-R motif is VLE, and the sequence of STS motif is AAS.",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "This structural comparison result clearly indicates that XopAI folds like an R-S-E class mART.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6829252-C3",
+    "paper_id": "PMC6829252",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms20205085",
+    "pmid": "31615004",
+    "pmcid": "PMC6829252",
+    "title": "Crystal Structure-Based Exploration of Arginine-Containing Peptide Binding in the ADP-Ribosyltransferase Domain of the Type III Effector XopAI Protein.",
+    "authors": [
+      "Liu JH",
+      "Yang JY",
+      "Hsu DW",
+      "Lai YH",
+      "Li YP",
+      "Tsai YR",
+      "Hou MH"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2019-10-14",
+    "pub_year": 2019,
+    "effector_names": [
+      "XopAI"
+    ],
+    "bacterial_species": "Xanthomonas axonopodis pv. citri strain XW19",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Citrus spp."
+    ],
+    "assay_systems": [
+      "X-ray crystallography packing analysis",
+      "in_vitro intrinsic tryptophan fluorescence spectroscopy",
+      "sedimentation-velocity analytical ultracentrifugation (AUC)"
+    ],
+    "host_targets_or_substrates": [
+      "Arg-containing peptide (XopAI residues 60-69 / synthetic ArgP14aa)"
+    ],
+    "biochemical_activity_or_function": "Arginine-containing peptide binding within the negatively charged central cleft mediated by conserved R62*",
+    "experimental_methods": [
+      "X-ray crystallography",
+      "deletion mutagenesis (XopAI-ΔN70)",
+      "tryptophan fluorescence spectroscopy",
+      "analytical ultracentrifugation"
+    ],
+    "key_claim": "In both full-length crystal forms, the central cleft captures an N-terminal Arg-containing peptide from a neighboring XopAI molecule centered on conserved R62* (tandem spiral packing abolished in XopAI-ΔN70 crystals), and binding of the synthetic ArgP14aa peptide (but not free L-arginine) increases XopAI-ΔN70 intrinsic tryptophan fluorescence.",
+    "quantitative_or_control_evidence": "Buried interface area is 673 Å² in P41212 (residues 59-70, W-shaped pose, FoldX -8.3 kcal/mol) and 470 Å² in P43212 (residues 60-66, U-shaped pose, FoldX -7.6 kcal/mol); R62* buries 89% (P41212) and 83% (P43212) of its surface area; AUC confirmed monomeric XopAI in solution; Trp fluorescence (5 μM XopAI-ΔN70, triplicate at 4°C) increased with ArgP14aa (SSSPRPLSPLVELN) but not L-arginine.",
+    "section_locator": "Results 2.3, Table 3 and Figure 3A-C, pages 6-10 and 16",
+    "data_accessions_or_code": [
+      "PDB:6K93",
+      "PDB:6KLY",
+      "PDB:6K94"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6829252",
+      "file_path": "t3epedia/downloads/PMC6829252/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Every cleft binds a segment of the N-terminal sequence (residues 60 to 69) from a neighboring protein.",
+      "fields": {
+        "key_claim": {
+          "target_text": "we did not observe a thread-like and tandem protein packing in XopAI-∆N70 crystals (Figure S7C).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "XopAI",
+          "normalized": [
+            "XopAI"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas axonopodis pv. citri strain XW19",
+          "normalized": "Xanthomonas axonopodis pv. citri strain XW19",
+          "page_number": 15
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the central cleft binds residues 59 to 70 from an adjacent protein, and it has an interface area of 673 Å2",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "a synthetic peptide ArgP14aa (Figure S8A) showed that the presence of ArgP14aa increased Trp fluorescence of XopAI-∆N70",
+          "normalized": [
+            "Arg-containing peptide (XopAI residues 60-69 / synthetic ArgP14aa)"
+          ],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the central cleft of XopAI is an Arg peptide-binding cleft.",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6829252-C4",
+    "paper_id": "PMC6829252",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms20205085",
+    "pmid": "31615004",
+    "pmcid": "PMC6829252",
+    "title": "Crystal Structure-Based Exploration of Arginine-Containing Peptide Binding in the ADP-Ribosyltransferase Domain of the Type III Effector XopAI Protein.",
+    "authors": [
+      "Liu JH",
+      "Yang JY",
+      "Hsu DW",
+      "Lai YH",
+      "Li YP",
+      "Tsai YR",
+      "Hou MH"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2019-10-14",
+    "pub_year": 2019,
+    "effector_names": [
+      "XopAI"
+    ],
+    "bacterial_species": "Xanthomonas axonopodis pv. citri strain XW19",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Citrus spp."
+    ],
+    "assay_systems": [
+      "all-atom molecular dynamics (MD) simulation (GROMACS 4.6.7, OPLS-AA, MM-PBSA)"
+    ],
+    "host_targets_or_substrates": [
+      "Arg-containing peptide (XopAI residues 60-69)"
+    ],
+    "biochemical_activity_or_function": "Energetically stable R62* recognition via backbone-oxygen H-bonds (W154, T155, T156) and E265 salt bridge",
+    "experimental_methods": [
+      "molecular dynamics simulation (50 ns)",
+      "MM-PBSA binding free energy calculation",
+      "RMSF and H-bond timeline analysis"
+    ],
+    "key_claim": "In 50-ns molecular dynamics simulations, both the P41212 and P43212 XopAI-peptide binding modes remain stable in aqueous solution, anchored by R62* via hydrogen bonds to the backbone oxygens of W154, T155, and T156 and a durable salt bridge to the E265 sidechain.",
+    "quantitative_or_control_evidence": "Over the final 25 ns, R62* exhibited the lowest Cα RMSF in the peptide (0.83 Å in P41212; 0.86 Å in P43212). Table 4 MM-PBSA ΔGbinding (in kJ/mol per Table 4 footnote; text p. 11 misprints kcal/mol) was -368.5 ± 40.3 kJ/mol for P41212 (ΔEelec -582.9 ± 42.2) vs -235.1 ± 30.9 kJ/mol for P43212 (ΔEelec -539.2 ± 40.4).",
+    "section_locator": "Results 2.4, Table 4 and Figure 4A-E, pages 10-13",
+    "data_accessions_or_code": [
+      "PDB:6K93",
+      "PDB:6KLY"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6829252",
+      "file_path": "t3epedia/downloads/PMC6829252/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "The R62* guanidinium group has hydrogen bonds with backbone oxygen atoms from residues W154, T155, and T156. It also interacts with the E265 sidechain via a salt bridge.",
+      "fields": {
+        "key_claim": {
+          "target_text": "The R62* guanidinium group has hydrogen bonds with backbone oxygen atoms from residues W154, T155, and T156. It also interacts with the E265 sidechain via a salt bridge.",
+          "page_number": 12
+        },
+        "effector_names": {
+          "target_text": "XopAI",
+          "normalized": [
+            "XopAI"
+          ],
+          "page_number": 12
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas axonopodis pv. citri strain XW19",
+          "normalized": "Xanthomonas axonopodis pv. citri strain XW19",
+          "page_number": 15
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "it has a Cα RMSF value of 0.83 Å in the P41212 mode and that of 0.86 Å in the P43212 mode.",
+          "page_number": 11
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Arg peptide",
+          "normalized": [
+            "Arg-containing peptide (XopAI residues 60-69)"
+          ],
+          "page_number": 12
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the salt bridge between E265 and R62* appears to be durable in the course of the 50-ns simulation.",
+          "page_number": 13
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6829252-C5",
+    "paper_id": "PMC6829252",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms20205085",
+    "pmid": "31615004",
+    "pmcid": "PMC6829252",
+    "title": "Crystal Structure-Based Exploration of Arginine-Containing Peptide Binding in the ADP-Ribosyltransferase Domain of the Type III Effector XopAI Protein.",
+    "authors": [
+      "Liu JH",
+      "Yang JY",
+      "Hsu DW",
+      "Lai YH",
+      "Li YP",
+      "Tsai YR",
+      "Hou MH"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2019-10-14",
+    "pub_year": 2019,
+    "effector_names": [
+      "XopAI"
+    ],
+    "bacterial_species": "Xanthomonas axonopodis pv. citri strain XW19",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Citrus spp."
+    ],
+    "assay_systems": [
+      "X-ray crystal structure comparison",
+      "all-atom molecular dynamics (MD) free energy landscape analysis"
+    ],
+    "host_targets_or_substrates": [
+      "Arg-containing peptide (XopAI residues 60-69)"
+    ],
+    "biochemical_activity_or_function": "Peptide-responsive conformational switching of the PN loop (including W237) and central cleft volume",
+    "experimental_methods": [
+      "per-residue RMSD comparison",
+      "CASTp cleft volume measurement",
+      "MD free energy landscape analysis (g_sham)",
+      "structure morphing"
+    ],
+    "key_claim": "Arg-peptide binding rearranges the protruding phosphate-nicotinamide (PN) loop (including W237) and expands the central cleft volume relative to apo XopAI-ΔN70, converting a connected multi-well apo free-energy landscape into a discontinuous landscape separating the P41212 (well G) and P43212 (well H) states.",
+    "quantitative_or_control_evidence": "Central cleft volume (CASTp) measured 722 Å³ in the P41212 peptide-bound state versus 159 Å³ in apo XopAI-ΔN70 monomer D; apo MD (6 starting conformations × 50 ns) showed connected wells A-E (three ΔN70 monomers near well C, one near well E), whereas peptide-bound MD (2 × 50 ns) showed disconnected wells G and H with no obvious bridging valley.",
+    "section_locator": "Results 2.5, Figure 5A-D, pages 13-15",
+    "data_accessions_or_code": [
+      "PDB:6K93",
+      "PDB:6KLY",
+      "PDB:6K94"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC6829252",
+      "file_path": "t3epedia/downloads/PMC6829252/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "the central cleft in the P41212 peptide-bound state has a volume of 722 Å3 ; however, that in the monomer D of the ∆N70 crystal structure has a volume of 159 Å3",
+      "fields": {
+        "key_claim": {
+          "target_text": "Unlike apo structures, the peptide-bound structures constitute a discontinuous energy landscape. The PN loop structures in the P41212 and P43212 peptide-bound states stay in wells G and H, respectively.",
+          "page_number": 15
+        },
+        "effector_names": {
+          "target_text": "XopAI",
+          "normalized": [
+            "XopAI"
+          ],
+          "page_number": 13
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas axonopodis pv. citri strain XW19",
+          "normalized": "Xanthomonas axonopodis pv. citri strain XW19",
+          "page_number": 15
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the central cleft in the P41212 peptide-bound state has a volume of 722 Å3",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Arg peptide binding",
+          "normalized": [
+            "Arg-containing peptide (XopAI residues 60-69)"
+          ],
+          "page_number": 13
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the PN loop conformation is strongly associated with the volume of the central cleft.",
+          "page_number": 13
+        }
+      }
+    }
+  }
+]

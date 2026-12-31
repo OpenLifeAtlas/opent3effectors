@@ -1,0 +1,439 @@
+[
+  {
+    "claim_id": "PMC6928842-C1",
+    "paper_id": "PMC6928842",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms20235992",
+    "pmid": "31795135",
+    "pmcid": "PMC6928842",
+    "title": "Comprehensive Identification of PTI Suppressors in Type III Effector Repertoire Reveals that Ralstonia solanacearum Activates Jasmonate Signaling at Two Different Steps.",
+    "authors": [
+      "Nakano M",
+      "Mukaihara T"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2019-11-28",
+    "pub_year": 2019,
+    "effector_names": [
+      "RipA5",
+      "RipE1",
+      "RipI",
+      "RipQ",
+      "RipAC",
+      "RipAL",
+      "RipAP",
+      "RipAR",
+      "RipAU",
+      "RipAW",
+      "RipAY"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain RS1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana",
+      "Nicotiana sylvestris"
+    ],
+    "assay_systems": [
+      "Agrobacterium tumefaciens-mediated transient expression (agroinfiltration) in Nicotiana benthamiana"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Suppresses pattern-triggered immunity (flg22-triggered ROS burst)",
+    "experimental_methods": [
+      "agroinfiltration effector screen",
+      "L-012 chemiluminescence ROS assay"
+    ],
+    "key_claim": "Out of 61 Ralstonia solanacearum RS1000 type III effectors screened by transient expression in Nicotiana benthamiana, 11 (RipA5, RipE1, RipI, RipQ, RipAC, RipAL, RipAP, RipAR, RipAU, RipAW, and RipAY) strongly suppress (≤50% of EV control) and five weakly suppress (51-70%) the flg22-triggered ROS burst.",
+    "quantitative_or_control_evidence": "11/61 effectors suppressed ROS burst to ≤50% and 5/61 to 51-70% of empty vector (EV) control (n=4 replicates, 120 min photon counts, Fig 1); AvrPtoB and HopM1 from Pto DC3000 served as positive controls.",
+    "section_locator": "Results 2.1, Figure 1, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6928842",
+      "file_path": "t3epedia/downloads/PMC6928842/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Out of the 61 Rip effectors tested, 11 (RipA5, RipE1, RipI, RipQ, RipAC, RipAL, RipAP, RipAR, RipAU, RipAW, and RipAY) strongly (≤50%) suppressed flg22-triggered ROS burst compared with the EV control (Figure 1).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Out of the 61 Rip effectors tested, 11 (RipA5, RipE1, RipI, RipQ, RipAC, RipAL, RipAP, RipAR, RipAU, RipAW, and RipAY) strongly (≤50%) suppressed flg22-triggered ROS burst compared with the EV control (Figure 1).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "RipA5, RipE1, RipI, RipQ, RipAC, RipAL, RipAP, RipAR, RipAU, RipAW, and RipAY",
+          "normalized": [
+            "RipA5",
+            "RipE1",
+            "RipI",
+            "RipQ",
+            "RipAC",
+            "RipAL",
+            "RipAP",
+            "RipAR",
+            "RipAU",
+            "RipAW",
+            "RipAY"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum strain RS1000",
+          "normalized": "Ralstonia solanacearum strain RS1000",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values are means ±SD of four replicates.",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "identified a total of 16 effectors that affect flg22-triggered ROS burst.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6928842-C2",
+    "paper_id": "PMC6928842",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms20235992",
+    "pmid": "31795135",
+    "pmcid": "PMC6928842",
+    "title": "Comprehensive Identification of PTI Suppressors in Type III Effector Repertoire Reveals that Ralstonia solanacearum Activates Jasmonate Signaling at Two Different Steps.",
+    "authors": [
+      "Nakano M",
+      "Mukaihara T"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2019-11-28",
+    "pub_year": 2019,
+    "effector_names": [
+      "RipE1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain RS1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana",
+      "Nicotiana sylvestris"
+    ],
+    "assay_systems": [
+      "in_vitro fluorescence protease assay (plant-purified HA-RipE1 on fluorescein-labeled casein)",
+      "Agrobacterium tumefaciens-mediated transient expression (agroinfiltration) in Nicotiana benthamiana"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Cysteine protease (conserved triad C172, H203, D222) required to suppress flg22-triggered ROS burst and PTI marker gene induction",
+    "experimental_methods": [
+      "affinity purification (anti-HA resin)",
+      "in_vitro fluorescein-casein protease assay",
+      "site-directed mutagenesis (C172A, H203A)",
+      "agroinfiltration",
+      "L-012 ROS assay",
+      "qRT-PCR",
+      "subcellular fractionation and confocal microscopy"
+    ],
+    "key_claim": "Purified HA-tagged RipE1 possesses cysteine protease activity on fluorescein-labeled casein in vitro, and catalytic-site mutations C172A or H203A abolish both protease activity and RipE1 suppression of the flg22-triggered ROS burst and PTI marker genes in Nicotiana benthamiana (with H203A also losing nuclear localization).",
+    "quantitative_or_control_evidence": "ROS burst monitored 120 min (n=6 replicates, p < 0.01 vs EV control, Student t-test, Fig 2A-B); PTI marker gene qRT-PCR at 60 min post-flg22 (n=3 replicates, p < 0.01 vs EV, Fig 2C); no ion leakage or visible necrosis within 3 days (Fig S2B-C); repeated three times.",
+    "section_locator": "Results 2.2-2.3, Figures 2 and 3, pages 3-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6928842",
+      "file_path": "t3epedia/downloads/PMC6928842/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "The recombinant RipE1C172A and RipE1H203A proteins lost their protease activity in vitro.",
+      "fields": {
+        "key_claim": {
+          "target_text": "The recombinant RipE1C172A and RipE1H203A proteins lost their protease activity in vitro.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "RipE1",
+          "normalized": [
+            "RipE1"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum strain RS1000",
+          "normalized": "Ralstonia solanacearum strain RS1000",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values are means ±SD of six replicates.",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "RipE1 suppresses PTI through its cysteine protease activity.",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6928842-C3",
+    "paper_id": "PMC6928842",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms20235992",
+    "pmid": "31795135",
+    "pmcid": "PMC6928842",
+    "title": "Comprehensive Identification of PTI Suppressors in Type III Effector Repertoire Reveals that Ralstonia solanacearum Activates Jasmonate Signaling at Two Different Steps.",
+    "authors": [
+      "Nakano M",
+      "Mukaihara T"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2019-11-28",
+    "pub_year": 2019,
+    "effector_names": [
+      "RipE1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain RS1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana",
+      "Nicotiana sylvestris"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid screen (Arabidopsis thaliana cDNA library)",
+      "bimolecular fluorescence complementation (BiFC) in Nicotiana benthamiana",
+      "Agrobacterium tumefaciens-mediated transient coexpression in Nicotiana benthamiana"
+    ],
+    "host_targets_or_substrates": [
+      "JAZ4",
+      "JAZ9",
+      "JAZ10"
+    ],
+    "biochemical_activity_or_function": "Interacts with and degrades nuclear JAZ transcriptional repressors (JAZ4, JAZ9, JAZ10) to activate JA signaling (NbAOS, NbPR4) and suppress SA synthesis gene NbICS1",
+    "experimental_methods": [
+      "yeast two-hybrid screening",
+      "BiFC confocal microscopy",
+      "transient coexpression immunoblotting",
+      "qRT-PCR",
+      "site-directed mutagenesis (C172A, H203A)"
+    ],
+    "key_claim": "RipE1 interacts with Arabidopsis JAZ4, JAZ9, and JAZ10 in yeast and plant nuclei (via BiFC with RipE1C172A), degrades JAZ4-GFP, JAZ9-GFP, and JAZ10-GFP in Nicotiana benthamiana in a cysteine-protease-dependent manner, induces JA marker genes NbAOS and NbPR4, and strongly decreases NbICS1 expression.",
+    "quantitative_or_control_evidence": "Y2H screen of ~2 × 10^6 Arabidopsis cDNA transformants identified JAZ4 (Fig 4A-C); coexpression immunoblots and qRT-PCR at 2 days post-agroinfiltration (n=3 replicates, p < 0.01 vs EV control, Student t-test, Fig 5A-B); RipE1C172A and RipE1H203A failed to degrade JAZs or alter NbAOS/NbPR4/NbICS1; repeated three times.",
+    "section_locator": "Results 2.4-2.5, Figures 4 and 5, pages 6-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6928842",
+      "file_path": "t3epedia/downloads/PMC6928842/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "The expression of RipE1 markedly decreased the accumulation of JAZ4-GFP, JAZ9-GFP, and JAZ10-GFP in the infiltrated leaves (Figure 5A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The expression of RipE1 markedly decreased the accumulation of JAZ4-GFP, JAZ9-GFP, and JAZ10-GFP in the infiltrated leaves (Figure 5A).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "RipE1",
+          "normalized": [
+            "RipE1"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum strain RS1000",
+          "normalized": "Ralstonia solanacearum strain RS1000",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "interacts with JAZ4, JAZ9, and JAZ10, mainly in plant nuclei.",
+          "normalized": [
+            "JAZ4",
+            "JAZ9",
+            "JAZ10"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values are means ±SD of three replicates.",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "RipE1 degrades at least three JAZ repressors through its cysteine protease activity in plant cells.",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6928842-C4",
+    "paper_id": "PMC6928842",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms20235992",
+    "pmid": "31795135",
+    "pmcid": "PMC6928842",
+    "title": "Comprehensive Identification of PTI Suppressors in Type III Effector Repertoire Reveals that Ralstonia solanacearum Activates Jasmonate Signaling at Two Different Steps.",
+    "authors": [
+      "Nakano M",
+      "Mukaihara T"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2019-11-28",
+    "pub_year": 2019,
+    "effector_names": [
+      "RipE1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain RS1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana",
+      "Nicotiana sylvestris"
+    ],
+    "assay_systems": [
+      "transgenic Arabidopsis thaliana Col-0 heterologous expression challenged with Pseudomonas syringae pv. tomato DC3000 cor- mutant"
+    ],
+    "host_targets_or_substrates": [
+      "JAZ4",
+      "JAZ9",
+      "JAZ10"
+    ],
+    "biochemical_activity_or_function": "Functionally substitutes for the jasmonate-mimicking toxin coronatine via cysteine protease activity to promote bacterial virulence",
+    "experimental_methods": [
+      "β-estradiol-inducible transgenic expression in Arabidopsis thaliana",
+      "spray inoculation bacterial growth assay",
+      "immunoblotting",
+      "site-directed mutagenesis (C172A, H203A)"
+    ],
+    "key_claim": "Inducible expression of GFP-RipE1 (but not GFP-RipE1C172A or GFP-RipE1H203A) in transgenic Arabidopsis thaliana Col-0 restores the 100-fold growth defect of the coronatine-deficient Pseudomonas syringae pv. tomato DC3000 cor− mutant back to wild-type Pto levels and accelerates disease symptoms.",
+    "quantitative_or_control_evidence": "Pto cor− growth increased 100-fold to WT level at 2 days post-inoculation in GFP-RipE1 plants vs Col-0 (n=3 replicates, p < 0.05, one-way ANOVA with Tukey-Kramer HSD test, Fig 6B); no rescue by C172A or H203A mutants; disease symptoms photographed at 1 week (Fig 6C); repeated three times.",
+    "section_locator": "Results 2.6, Figure 6A-C, pages 8-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6928842",
+      "file_path": "t3epedia/downloads/PMC6928842/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "the growth of the Pto cor− mutant increased 100-fold and reached the wild-type level in the transgenic plants expressing GFP-RipE1",
+      "fields": {
+        "key_claim": {
+          "target_text": "the growth of the Pto cor− mutant increased 100-fold and reached the wild-type level in the transgenic plants expressing GFP-RipE1",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "GFP-RipE1",
+          "normalized": [
+            "RipE1"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum strain RS1000",
+          "normalized": "Ralstonia solanacearum strain RS1000",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values are means ±SD of three replicates. Different letters denote statistically significant differences (p < 0.05",
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "RipE1 can complement the impaired virulence phenotype of Pto cor− through the activation of JA signaling.",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6928842-C5",
+    "paper_id": "PMC6928842",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms20235992",
+    "pmid": "31795135",
+    "pmcid": "PMC6928842",
+    "title": "Comprehensive Identification of PTI Suppressors in Type III Effector Repertoire Reveals that Ralstonia solanacearum Activates Jasmonate Signaling at Two Different Steps.",
+    "authors": [
+      "Nakano M",
+      "Mukaihara T"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2019-11-28",
+    "pub_year": 2019,
+    "effector_names": [
+      "RipA5",
+      "RipE1",
+      "RipI",
+      "RipQ",
+      "RipAC",
+      "RipAL",
+      "RipAP",
+      "RipAR",
+      "RipAU",
+      "RipAW",
+      "RipAY"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain RS1002 (nalidixic acid-resistant derivative of RS1000)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana sylvestris",
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "in_vitro bacterial growth assay (rich BG medium)",
+      "native host leaf infiltration bacterial growth assay in Nicotiana sylvestris and Nicotiana benthamiana"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Collectively promote in planta bacterial multiplication of Ralstonia solanacearum in Nicotiana plants (with functional redundancy)",
+    "experimental_methods": [
+      "marker-exchange allelic deletion mutagenesis (pK18mobsacB)",
+      "in_vitro growth curve",
+      "in planta bacterial population assay"
+    ],
+    "key_claim": "While a single ΔripE1 mutant of Ralstonia solanacearum RS1002 exhibits no virulence defect, an undecuple mutant lacking all 11 strong PTI-suppressing effectors grows normally in rich BG medium but shows significantly reduced bacterial populations in both susceptible Nicotiana sylvestris and resistant Nicotiana benthamiana leaves.",
+    "quantitative_or_control_evidence": "In vitro BG medium growth (OD600 = 0.05, 28°C, n=3 replicates) showed no significant difference (Fig 7A); in planta bacterial growth (n=4 replicates, p < 0.01 vs WT, Student t-test, Fig 7B) was significantly reduced in both N. sylvestris and N. benthamiana; repeated three times.",
+    "section_locator": "Results 2.7, Figure 7A-B, pages 8-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC6928842",
+      "file_path": "t3epedia/downloads/PMC6928842/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "the undecuple mutant showed reduced bacterial growth in susceptible N. sylvestris leaves compared with the wild-type strain (Figure 7B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the undecuple mutant showed reduced bacterial growth in susceptible N. sylvestris leaves compared with the wild-type strain (Figure 7B).",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "∆ripA5 ∆ripE1 ∆ripI ∆ripQ ∆ripAC ∆ripAL ∆ripAP ∆ripAR ∆ripAU ∆ripAW ∆ripAY undecuple mutant",
+          "normalized": [
+            "RipA5",
+            "RipE1",
+            "RipI",
+            "RipQ",
+            "RipAC",
+            "RipAL",
+            "RipAP",
+            "RipAR",
+            "RipAU",
+            "RipAW",
+            "RipAY"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum strain RS1002",
+          "normalized": "Ralstonia solanacearum strain RS1002 (nalidixic acid-resistant derivative of RS1000)",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The bacterial population was determined on the indicated days after inoculation. Values are means ±SD of four replicates.",
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the 11 effectors collectively contribute to the growth of R. solanacearum in Nicotiana plants.",
+          "page_number": 8
+        }
+      }
+    }
+  }
+]

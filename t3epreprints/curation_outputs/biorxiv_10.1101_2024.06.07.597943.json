@@ -1,0 +1,996 @@
+[
+  {
+    "claim_id": "biorxiv_10.1101_2024.06.07.597943-C1",
+    "paper_id": "biorxiv_10.1101_2024.06.07.597943",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2024.06.07.597943",
+    "server": "biorxiv",
+    "v1_date": "2024-06-09",
+    "pub_date": "2024-06-09",
+    "pub_year": 2024,
+    "title": "Activation of three targets by a TAL effector confers susceptibility to bacterial blight of cotton",
+    "authors": [
+      "Mormile B",
+      "Bauer T",
+      "Wang L",
+      "Rivero R",
+      "Carpenter SCD",
+      "Danmaigona-Clement C",
+      "Cox K",
+      "Zhang L",
+      "Ma X",
+      "Wheeler TA",
+      "Dever JK",
+      "He P",
+      "Bogdanove AJ",
+      "Shan L"
+    ],
+    "effector_names": [
+      "Tal7b",
+      "Tal1",
+      "Tal2",
+      "Tal3",
+      "Tal4",
+      "Tal5",
+      "Tal6",
+      "Tal8"
+    ],
+    "bacterial_species": "Xanthomonas citri pv. malvacearum (isolates TX4, TX7, TX9; compared to MSCT1, MS14003, H1005, N1003, AR81009, HD-1)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Gossypium hirsutum"
+    ],
+    "assay_systems": [
+      "PacBio SMRT whole-genome sequencing and HGAP3 de novo assembly",
+      "Gossypium hirsutum cv. Acala 44E (Ac44E) cotyledon syringe inoculation",
+      "\u03b1-TALE immunoblotting and AnnoTALE/FuncTAL/DisTAL comparative TALome analysis"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Comparative TALome genomics associating natural RVD divergence in plasmid-encoded Tal7b with loss of water-soaking virulence in Texas field isolate Xcm TX9",
+    "experimental_methods": [
+      "PacBio SMRT sequencing (>120x coverage) and local TALE read assembly",
+      "progressiveMAUVE genome alignment and D-GENIES/Minimap2 dot plots",
+      "\u03b1-TALE immunoblot analysis",
+      "AnnoTALE, FuncTAL, and DisTAL classification across 80 TALEs"
+    ],
+    "key_claim": "PacBio SMRT de novo genome assemblies of recent Texas X. citri pv. malvacearum field isolates TX4, TX7, and TX9 revealed highly similar ~5 Mb circular chromosomes and three plasmids (15, 52.4, and 52 kb) encoding eight intact TALEs each\u2014divergent from the 1968 Oklahoma isolate H1005. Across 80 TALEs from nine genomes (31 unique RVD sequences, 21 FuncTAL classes), Tal2 and Tal4 variants in weakly virulent TX9 stayed in the same FuncTAL classes as virulent TX4/TX7, whereas only Tal7b from TX9 (two RVD mismatches and a deletion) shifted to a distinct FuncTAL class.",
+    "quantitative_or_control_evidence": "Three field genomes sequenced at >120x coverage (GenBank CP157597-CP157608, BioSamples SAMN41592776-SAMN41592778); ImageJ grayscale lesion quantification across \u22659 independent repeats (*** p < 0.001 for TX4/TX7 vs HM2.2 control, ns for TX9); 80 TALEs analyzed across 9 genomes.",
+    "section_locator": "Results, Figure 1A-D, Figure 2A-E, Supplementary Figures 1-2, pages 7-10, 29, 47-48",
+    "data_accessions_or_code": [
+      "GenBank:CP157605",
+      "GenBank:CP157606",
+      "GenBank:CP157607",
+      "GenBank:CP157608",
+      "GenBank:CP157601",
+      "GenBank:CP157602",
+      "GenBank:CP157603",
+      "GenBank:CP157604",
+      "GenBank:CP157597",
+      "GenBank:CP157598",
+      "GenBank:CP157600",
+      "BioSample:SAMN41592776",
+      "BioSample:SAMN41592777",
+      "BioSample:SAMN41592778"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Generates complete long-read assemblies and TALomes for three recent Xcm field isolates (publicly deposited in GenBank/BioSample) linked directly to natural pathogenicity shifts in cotton; X. citri pv. malvacearum and canonical TALEs are absent from T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.1101_2024.06.07.597943",
+      "license": "preprint_open_access",
+      "download_source": "https://www.researchsquare.com/article/rs-4547074/latest.pdf",
+      "file_path": "t3epreprints/downloads/10.1101_2024.06.07.597943/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "Each Texas Xcm isolate has a total of eight intact TALE genes",
+      "fields": {
+        "key_claim": {
+          "target_text": "Each Texas Xcm isolate has a total of eight intact TALE genes",
+          "page_number": 8,
+          "box": {
+            "x": 0.2958,
+            "y": 0.8238,
+            "width": 0.5028,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2958,
+              "y": 0.8238,
+              "width": 0.5028,
+              "height": 0.0188
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Tal7b from Xcm TX9 belongs to a distinct FuncTAL class compared to",
+          "normalized": [
+            "Tal7b",
+            "Tal1",
+            "Tal2",
+            "Tal3",
+            "Tal4",
+            "Tal5",
+            "Tal6",
+            "Tal8"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.3065,
+            "y": 0.4579,
+            "width": 0.5791,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3065,
+              "y": 0.4579,
+              "width": 0.5791,
+              "height": 0.0188
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xcm TX4, TX7, and TX9",
+          "normalized": "Xanthomonas citri pv. malvacearum (isolates TX4, TX7, TX9; compared to MSCT1, MS14003, H1005, N1003, AR81009, HD-1)",
+          "page_number": 8,
+          "box": {
+            "x": 0.2645,
+            "y": 0.118,
+            "width": 0.2323,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2645,
+              "y": 0.118,
+              "width": 0.2323,
+              "height": 0.0188
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "CP157605",
+          "page_number": 29,
+          "box": {
+            "x": 0.4471,
+            "y": 0.7192,
+            "width": 0.0895,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4471,
+              "y": 0.7192,
+              "width": 0.0895,
+              "height": 0.0188
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "In total, 80 TALEs are present across nine Xcm strains.",
+          "page_number": 9,
+          "box": {
+            "x": 0.2885,
+            "y": 0.8238,
+            "width": 0.4695,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2885,
+              "y": 0.8238,
+              "width": 0.4695,
+              "height": 0.0188
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.1101_2024.06.07.597943-C2",
+    "paper_id": "biorxiv_10.1101_2024.06.07.597943",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2024.06.07.597943",
+    "server": "biorxiv",
+    "v1_date": "2024-06-09",
+    "pub_date": "2024-06-09",
+    "pub_year": 2024,
+    "title": "Activation of three targets by a TAL effector confers susceptibility to bacterial blight of cotton",
+    "authors": [
+      "Mormile B",
+      "Bauer T",
+      "Wang L",
+      "Rivero R",
+      "Carpenter SCD",
+      "Danmaigona-Clement C",
+      "Cox K",
+      "Zhang L",
+      "Ma X",
+      "Wheeler TA",
+      "Dever JK",
+      "He P",
+      "Bogdanove AJ",
+      "Shan L"
+    ],
+    "effector_names": [
+      "Tal7b",
+      "Tal2",
+      "Tal4"
+    ],
+    "bacterial_species": "Xanthomonas citri pv. malvacearum (strains TX4, TX4\u0394tal7b, TX4\u0394tal2, TX4\u0394tal4, HM2.2)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Gossypium hirsutum"
+    ],
+    "assay_systems": [
+      "Gossypium hirsutum cv. Ac44E cotyledon syringe and vacuum inoculations",
+      "Nicotiana benthamiana promoter-luciferase (pGhSWEET14a::LUC, pGhSWEET14b::LUC) reporter assay",
+      "RT-qPCR and 7-day in planta bacterial CFU assay"
+    ],
+    "host_targets_or_substrates": [
+      "GhSWEET14a",
+      "GhSWEET14b"
+    ],
+    "biochemical_activity_or_function": "Transcription activator-like effector (TALE) that activates both GhSWEET14a and GhSWEET14b promoters and induces water-soaked lesions without altering in planta bacterial multiplication",
+    "experimental_methods": [
+      "pKEB1 broad-host-range single-TALE gain-of-function expression in HM2.2",
+      "pTeM5 suicide-vector allelic knockout and Southern blot confirmation",
+      "RT-qPCR normalized to GhUBQ (n = 3)",
+      "vacuum-infiltration lesion counting and leaf-disc CFU plating over 7 days",
+      "Agrobacterium/Xcm co-infiltration LUC reporter assay in N. benthamiana (n = 4)"
+    ],
+    "key_claim": "Expressing Tal7b (but no other TX4 TALE) in the TALE-deficient mutant Xcm HM2.2 induced both GhSWEET14a and GhSWEET14b and restored water-soaked lesions in cotton, while chromosomal deletion of tal7b in TX4 (TX4\u0394tal7b, unlike \u0394tal2 or \u0394tal4) abolished GhSWEET14a/b induction, water-soaking, vacuum-infiltration lesion counts, and full pGhSWEET14a::LUC and pGhSWEET14b::LUC activation in N. benthamiana\u2014all complemented by pKEB1-Tal7b\u2014without significantly altering 7-day bacterial populations in planta.",
+    "quantitative_or_control_evidence": "RT-qPCR and vacuum lesion assays n = 3 independent repeats (two-tailed Student's t-test, * p < 0.05, ** p < 0.01, *** p < 0.001); N. benthamiana LUC assays n = 4 independent repeats repeated 3 times; bacterial population counts n = 3 over days 0, 1, 3, 5, 7 (ns between TX4 and TX4\u0394tal7b).",
+    "section_locator": "Results, Figure 3A-I, Supplementary Figure 3A-D, pages 10-12, 32-33, 49",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Establishes both necessity and sufficiency of Tal7b for dual GhSWEET14a/b induction and symptom induction using full TALome gain-of-function, Southern-verified deletion mutants (\u0394tal2, \u0394tal4, \u0394tal7b), genetic complementation, promoter-LUC assays, and CFU kinetics."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.1101_2024.06.07.597943",
+      "license": "preprint_open_access",
+      "download_source": "https://www.researchsquare.com/article/rs-4547074/latest.pdf",
+      "file_path": "t3epreprints/downloads/10.1101_2024.06.07.597943/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "Xcm HM2.2 carrying Tal7b, but not other TALEs, strongly induced",
+      "fields": {
+        "key_claim": {
+          "target_text": "Xcm HM2.2 carrying Tal7b, but not other TALEs, strongly induced",
+          "page_number": 10,
+          "box": {
+            "x": 0.3282,
+            "y": 0.8498,
+            "width": 0.5575,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3282,
+              "y": 0.8498,
+              "width": 0.5575,
+              "height": 0.0188
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "TX4\u0394tal7b, but not TX4\u0394tal2 or TX4\u0394tal4, induced",
+          "normalized": [
+            "Tal7b",
+            "Tal2",
+            "Tal4"
+          ],
+          "page_number": 11,
+          "box": {
+            "x": 0.4546,
+            "y": 0.1913,
+            "width": 0.4311,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.4546,
+              "y": 0.1913,
+              "width": 0.3624,
+              "height": 0.0254
+            },
+            {
+              "x": 0.5549,
+              "y": 0.1965,
+              "width": 0.0632,
+              "height": 0.0188
+            },
+            {
+              "x": 0.8169,
+              "y": 0.1965,
+              "width": 0.0687,
+              "height": 0.0188
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xcm HM2.2",
+          "normalized": "Xanthomonas citri pv. malvacearum (strains TX4, TX4\u0394tal7b, TX4\u0394tal2, TX4\u0394tal4, HM2.2)",
+          "page_number": 10,
+          "box": {
+            "x": 0.3282,
+            "y": 0.8498,
+            "width": 0.1057,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3282,
+              "y": 0.8498,
+              "width": 0.1057,
+              "height": 0.0188
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GhSWEET14a and GhSWEET14b",
+          "normalized": [
+            "GhSWEET14a",
+            "GhSWEET14b"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.6024,
+            "y": 0.2488,
+            "width": 0.2832,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6024,
+              "y": 0.2488,
+              "width": 0.2832,
+              "height": 0.0188
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "in planta bacterial growth assay showed no significant",
+          "page_number": 11,
+          "box": {
+            "x": 0.4075,
+            "y": 0.4839,
+            "width": 0.4781,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4075,
+              "y": 0.4839,
+              "width": 0.4781,
+              "height": 0.0188
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Tal7b activates pGhSWEET14a::LUC and pGhSWEET14b::LUC promoters in N.",
+          "page_number": 33,
+          "box": {
+            "x": 0.1989,
+            "y": 0.1703,
+            "width": 0.6867,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1989,
+              "y": 0.1703,
+              "width": 0.6867,
+              "height": 0.0188
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.1101_2024.06.07.597943-C3",
+    "paper_id": "biorxiv_10.1101_2024.06.07.597943",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2024.06.07.597943",
+    "server": "biorxiv",
+    "v1_date": "2024-06-09",
+    "pub_date": "2024-06-09",
+    "pub_year": 2024,
+    "title": "Activation of three targets by a TAL effector confers susceptibility to bacterial blight of cotton",
+    "authors": [
+      "Mormile B",
+      "Bauer T",
+      "Wang L",
+      "Rivero R",
+      "Carpenter SCD",
+      "Danmaigona-Clement C",
+      "Cox K",
+      "Zhang L",
+      "Ma X",
+      "Wheeler TA",
+      "Dever JK",
+      "He P",
+      "Bogdanove AJ",
+      "Shan L"
+    ],
+    "effector_names": [
+      "Tal7b"
+    ],
+    "bacterial_species": "Xanthomonas citri pv. malvacearum (strains TX4, HM2.2 carrying Tal7b or dTALEs)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Gossypium hirsutum"
+    ],
+    "assay_systems": [
+      "Gossypium hirsutum TRV-mediated VIGS silencing of GhSWEET14a/b",
+      "designer TALE (dTAL-SWEET14a, dTAL-SWEET14b) delivery via Xcm HM2.2"
+    ],
+    "host_targets_or_substrates": [
+      "GhSWEET14a",
+      "GhSWEET14b"
+    ],
+    "biochemical_activity_or_function": "Partially redundant, incompletely additive susceptibility-gene activation of GhSWEET14a (A/D subgenomes) and GhSWEET14b (D subgenome) driving water-soaked lesion formation",
+    "experimental_methods": [
+      "TRV-VIGS silencing (pYL156-GhSWEET14a/b vs vector control)",
+      "Golden Gate designer TALE construction targeting distinct promoter EBEs",
+      "RT-qPCR target specificity check (n = 3)",
+      "ImageJ FIJI negative grayscale lesion quantification (n = 6)"
+    ],
+    "key_claim": "Simultaneous VIGS silencing of GhSWEET14a (A and D homoeologs) and GhSWEET14b (D subgenome) reduced water-soaked symptoms and vacuum-infiltration lesion counts elicited by Xcm TX4 and HM2.2(Tal7b) in cotton. Delivering gene-specific designer TALEs (dTAL-SWEET14a or dTAL-SWEET14b) from Xcm HM2.2 specifically induced each target and weakly induced water-soaking alone, whereas co-inoculation of both dTALEs produced significantly stronger, yet incompletely additive, water-soaking that remained below that of Tal7b.",
+    "quantitative_or_control_evidence": "Vacuum-infiltration VIGS lesion counts n = 5 (* p < 0.05 for HM2.2(Tal7b), *** p < 0.001 for TX4); dTALE RT-qPCR specificity n = 3 (* p < 0.05); ImageJ grayscale water-soaking n = 6 (* p < 0.05 between treatments, repeated three times).",
+    "section_locator": "Results, Figure 4A-H, Supplementary Figure 4A-B, pages 12-13, 33-34, 50",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Dissects dual homologous S-gene targeting in allotetraploid cotton using both loss-of-function VIGS and orthogonal EBE-shifted designer TALEs (individually and combined) with specificity RT-qPCR and quantitative ImageJ phenotyping."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.1101_2024.06.07.597943",
+      "license": "preprint_open_access",
+      "download_source": "https://www.researchsquare.com/article/rs-4547074/latest.pdf",
+      "file_path": "t3epreprints/downloads/10.1101_2024.06.07.597943/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "induced a significantly stronger water-soaked",
+      "fields": {
+        "key_claim": {
+          "target_text": "induced a significantly stronger water-soaked",
+          "page_number": 13,
+          "box": {
+            "x": 0.5234,
+            "y": 0.1703,
+            "width": 0.3621,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.5234,
+              "y": 0.1703,
+              "width": 0.3621,
+              "height": 0.0188
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "HM2.2 carrying Tal7b",
+          "normalized": [
+            "Tal7b"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2748,
+            "width": 0.771,
+            "height": 0.045
+          },
+          "rects": [
+            {
+              "x": 0.7509,
+              "y": 0.2748,
+              "width": 0.1346,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3011,
+              "width": 0.0522,
+              "height": 0.0188
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xcm TX4",
+          "normalized": "Xanthomonas citri pv. malvacearum (strains TX4, HM2.2 carrying Tal7b or dTALEs)",
+          "page_number": 10,
+          "box": {
+            "x": 0.2313,
+            "y": 0.7715,
+            "width": 0.0949,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2313,
+              "y": 0.7715,
+              "width": 0.0949,
+              "height": 0.0188
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "dTAL-SWEET14a",
+          "normalized": [
+            "GhSWEET14a",
+            "GhSWEET14b"
+          ],
+          "page_number": 13,
+          "box": {
+            "x": 0.2661,
+            "y": 0.092,
+            "width": 0.1558,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2661,
+              "y": 0.092,
+              "width": 0.1558,
+              "height": 0.0188
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "compared to vector controls using a two-tailed",
+          "page_number": 33,
+          "box": {
+            "x": 0.5132,
+            "y": 0.7715,
+            "width": 0.3725,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.5132,
+              "y": 0.7715,
+              "width": 0.3725,
+              "height": 0.0188
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "partially redundant function with respect to susceptibility",
+          "page_number": 13,
+          "box": {
+            "x": 0.399,
+            "y": 0.2226,
+            "width": 0.4868,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.399,
+              "y": 0.2226,
+              "width": 0.4868,
+              "height": 0.0188
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.1101_2024.06.07.597943-C4",
+    "paper_id": "biorxiv_10.1101_2024.06.07.597943",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2024.06.07.597943",
+    "server": "biorxiv",
+    "v1_date": "2024-06-09",
+    "pub_date": "2024-06-09",
+    "pub_year": 2024,
+    "title": "Activation of three targets by a TAL effector confers susceptibility to bacterial blight of cotton",
+    "authors": [
+      "Mormile B",
+      "Bauer T",
+      "Wang L",
+      "Rivero R",
+      "Carpenter SCD",
+      "Danmaigona-Clement C",
+      "Cox K",
+      "Zhang L",
+      "Ma X",
+      "Wheeler TA",
+      "Dever JK",
+      "He P",
+      "Bogdanove AJ",
+      "Shan L"
+    ],
+    "effector_names": [
+      "Tal7b",
+      "Avrb6"
+    ],
+    "bacterial_species": "Xanthomonas citri pv. malvacearum (strains TX4, H1005, HM2.2)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Gossypium hirsutum"
+    ],
+    "assay_systems": [
+      "stable CRISPR-Cas9 gene-edited Gossypium hirsutum cv. Coker 312 (coding-region and promoter-EBE mutants)"
+    ],
+    "host_targets_or_substrates": [
+      "GhSWEET14aA",
+      "GhSWEET14aD",
+      "GhSWEET14bD",
+      "GhSWEET10D"
+    ],
+    "biochemical_activity_or_function": "Loss-of-susceptibility resistance to Xcm TX4 and H1005 via coding-region knockout of GhSWEET14a/b or promoter-EBE disruption of Avrb6-targeted GhSWEET10D",
+    "experimental_methods": [
+      "multiplexed polycistronic tRNA-gRNA CRISPR-Cas9 editing (pRGEB32-GhU6.9) and promoter EBE editing (pTX171)",
+      "targeted PCR amplicon sequencing",
+      "syringe and vacuum cotton inoculation assays",
+      "RT-PCR, RT-qPCR (n = 3), and 7-day bacterial CFU counting"
+    ],
+    "key_claim": "In allotetraploid cotton Coker 312, multiplexed CRISPR-Cas9 frameshift editing of GhSWEET14aA (-2 nt), GhSWEET14aD (-2 nt), and GhSWEET14bD (-1 nt) in line 5-2 markedly reduced Xcm TX4 water-soaked lesions while preventing boll development (flowers persisted >20 days without bolls). By contrast, a 7-nt CRISPR-Cas9 deletion in the Avrb6 EBE within the GhSWEET10D promoter retained basal GhSWEET10D expression and normal boll development while nearly abolishing Xcm H1005-mediated GhSWEET10D induction and significantly reducing water-soaked lesions without altering 7-day bacterial populations.",
+    "quantitative_or_control_evidence": "GFP transgenic Coker 312 served as regeneration control; GhSWEET10D RT-qPCR n = 3 (* p < 0.05); vacuum-infiltration lesion counts n = 6 (* p < 0.05); basal RT-PCR and 7-day bacterial count assays (Supplementary Fig. 5B-C, ns).",
+    "section_locator": "Results, Figure 5A-F, Supplementary Figure 5A-C, pages 13-15, 34-35, 51",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Demonstrates stable multiplexed CRISPR-Cas9 coding-region editing across A/D subgenomes alongside precision promoter-EBE editing in upland cotton, resolving developmental trade-offs between S-gene knockout and EBE disruption for bacterial blight resistance."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.1101_2024.06.07.597943",
+      "license": "preprint_open_access",
+      "download_source": "https://www.researchsquare.com/article/rs-4547074/latest.pdf",
+      "file_path": "t3epreprints/downloads/10.1101_2024.06.07.597943/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "line 5-2 contained a 2-nucleotide (nt) deletion",
+      "fields": {
+        "key_claim": {
+          "target_text": "line 5-2 contained a 2-nucleotide (nt) deletion",
+          "page_number": 13,
+          "box": {
+            "x": 0.2597,
+            "y": 0.693,
+            "width": 0.401,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2597,
+              "y": 0.693,
+              "width": 0.401,
+              "height": 0.0188
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Avrb6",
+          "normalized": [
+            "Tal7b",
+            "Avrb6"
+          ],
+          "page_number": 14,
+          "box": {
+            "x": 0.5475,
+            "y": 0.3536,
+            "width": 0.0599,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.5475,
+              "y": 0.3536,
+              "width": 0.0599,
+              "height": 0.0186
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xcm TX4",
+          "normalized": "Xanthomonas citri pv. malvacearum (strains TX4, H1005, HM2.2)",
+          "page_number": 13,
+          "box": {
+            "x": 0.1131,
+            "y": 0.8498,
+            "width": 0.0835,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1131,
+              "y": 0.8498,
+              "width": 0.0835,
+              "height": 0.0188
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GhSWEET14aA and GhSWEET14aD",
+          "normalized": [
+            "GhSWEET14aA",
+            "GhSWEET14aD",
+            "GhSWEET14bD",
+            "GhSWEET10D"
+          ],
+          "page_number": 13,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7192,
+            "width": 0.3224,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.7192,
+              "width": 0.3224,
+              "height": 0.0188
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "displayed no growth defects, with normal boll development.",
+          "page_number": 15,
+          "box": {
+            "x": 0.2852,
+            "y": 0.2226,
+            "width": 0.4897,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2852,
+              "y": 0.2226,
+              "width": 0.4897,
+              "height": 0.0188
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "CRISPR-GhSWEET14a/b plants did not produce bolls.",
+          "page_number": 14,
+          "box": {
+            "x": 0.4126,
+            "y": 0.092,
+            "width": 0.4405,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4126,
+              "y": 0.092,
+              "width": 0.4405,
+              "height": 0.0188
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.1101_2024.06.07.597943-C5",
+    "paper_id": "biorxiv_10.1101_2024.06.07.597943",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2024.06.07.597943",
+    "server": "biorxiv",
+    "v1_date": "2024-06-09",
+    "pub_date": "2024-06-09",
+    "pub_year": 2024,
+    "title": "Activation of three targets by a TAL effector confers susceptibility to bacterial blight of cotton",
+    "authors": [
+      "Mormile B",
+      "Bauer T",
+      "Wang L",
+      "Rivero R",
+      "Carpenter SCD",
+      "Danmaigona-Clement C",
+      "Cox K",
+      "Zhang L",
+      "Ma X",
+      "Wheeler TA",
+      "Dever JK",
+      "He P",
+      "Bogdanove AJ",
+      "Shan L"
+    ],
+    "effector_names": [
+      "Tal7b"
+    ],
+    "bacterial_species": "Xanthomonas citri pv. malvacearum (strains TX4, HM2.2 carrying Tal7b or dTALEs)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Gossypium hirsutum"
+    ],
+    "assay_systems": [
+      "Gossypium hirsutum cv. FM 2322GL Illumina HiSeq 2000 RNA-seq (24 hpi)",
+      "TALE-NT 2.0 EBE promoter prediction",
+      "TRV-mediated VIGS silencing of GhPL1",
+      "triple designer TALE (dTAL-PL + dTAL-SWEET14a + dTAL-SWEET14b) reconstitution in cotton"
+    ],
+    "host_targets_or_substrates": [
+      "GhPL1 (D02G1231)",
+      "GhSWEET14aA (A04G0861)",
+      "GhSWEET14bD (D02G1767)"
+    ],
+    "biochemical_activity_or_function": "Single-TALE synergistic activation of two functionally distinct host gene families\u2014sucrose transporters (GhSWEET14a/b) and a pectin lyase-like gene (GhPL1)\u2014to fully recapitulate water-soaked lesion formation",
+    "experimental_methods": [
+      "strand-specific paired-end RNA-seq (HISAT2, StringTie, Cuffdiff; n = 3; log2FC > 1, adjusted p < 0.05)",
+      "TALE-NT 2.0 Target Finder (relaxed score ratio cutoff 4.0) + ML promoter-context ranking",
+      "VIGS silencing of GhPL1 (syringe and vacuum inoculations)",
+      "Golden Gate dTAL-PL and triple dTALE co-inoculation with ImageJ FIJI quantification"
+    ],
+    "key_claim": "Integrating RNA-seq of cotton inoculated with Xcm HM2.2(Tal7b) versus HM2.2 (707 induced genes) with relaxed TALE-NT 2.0 EBE prediction (397 genes, score ratio \u2264 4.0) identified 26 candidates including GhSWEET14aA (20-fold), GhSWEET14bD (15-fold), and a pectin lyase-like gene GhPL1 (D02G1231, 106-fold in Fig. 6B). VIGS silencing of GhPL1 reduced water-soaked lesions from TX4 and HM2.2(Tal7b), and co-inoculating dTAL-PL with dTAL-SWEET14a and dTAL-SWEET14b synergistically elevated water-soaking beyond the sum of dTAL-PL and dTAL-SWEET14a+14b to a level matching Tal7b.",
+    "quantitative_or_control_evidence": "Three biological replicates for RNA-seq (log2FC > 1, p < 0.05); GhPL1 RT-qPCR induction by dTAL-PL n = 3 (* p < 0.05); triple dTALE ImageJ FIJI quantification maintained equal total OD600 using empty-vector co-inoculum (two-tailed Student's t-test, * p < 0.05, *** p < 0.001, ns between triple dTALE and Tal7b in Fig. 6H; repeated three times).",
+    "section_locator": "Results, Figure 6A-H, Supplementary Figure 7, pages 15-17, 35-36, 52",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Establishes synergistic co-activation of three susceptibility genes spanning two distinct biochemical families (SWEET transporters and a pectin lyase) by a single TALE, rigorously reconstituted with OD-balanced triple designer TALEs; unrepresented in T3Epedia (which contains only interfering iTALEs)."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.1101_2024.06.07.597943",
+      "license": "preprint_open_access",
+      "download_source": "https://www.researchsquare.com/article/rs-4547074/latest.pdf",
+      "file_path": "t3epreprints/downloads/10.1101_2024.06.07.597943/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "target_text": "GhD02G1231, with an over 100-fold change in expression, encodes",
+      "fields": {
+        "key_claim": {
+          "target_text": "GhD02G1231, with an over 100-fold change in expression, encodes",
+          "page_number": 16,
+          "box": {
+            "x": 0.3428,
+            "y": 0.3533,
+            "width": 0.5426,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3428,
+              "y": 0.3533,
+              "width": 0.5426,
+              "height": 0.0188
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Tal7b",
+          "normalized": [
+            "Tal7b"
+          ],
+          "page_number": 16,
+          "box": {
+            "x": 0.4807,
+            "y": 0.5362,
+            "width": 0.0526,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4807,
+              "y": 0.5362,
+              "width": 0.0526,
+              "height": 0.0188
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xcm TX4 or HM2.2 carrying Tal7b",
+          "normalized": "Xanthomonas citri pv. malvacearum (strains TX4, HM2.2 carrying Tal7b or dTALEs)",
+          "page_number": 16,
+          "box": {
+            "x": 0.2382,
+            "y": 0.5362,
+            "width": 0.2951,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2382,
+              "y": 0.5362,
+              "width": 0.2951,
+              "height": 0.0188
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GhSWEET14aA (A04G0861) and GhSWEET14bD (D02G1767)",
+          "normalized": [
+            "GhPL1 (D02G1231)",
+            "GhSWEET14aA (A04G0861)",
+            "GhSWEET14bD (D02G1767)"
+          ],
+          "page_number": 16,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2488,
+            "width": 0.7713,
+            "height": 0.0449
+          },
+          "rects": [
+            {
+              "x": 0.6503,
+              "y": 0.2488,
+              "width": 0.2354,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2748,
+              "width": 0.2877,
+              "height": 0.0188
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "cross-referencing 707 Tal7b-induced genes with the 397 genes",
+          "page_number": 15,
+          "box": {
+            "x": 0.263,
+            "y": 0.693,
+            "width": 0.5302,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.263,
+              "y": 0.693,
+              "width": 0.5302,
+              "height": 0.0188
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "greater than the sum of the water-soaking caused",
+          "page_number": 17,
+          "box": {
+            "x": 0.4959,
+            "y": 0.092,
+            "width": 0.3895,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4959,
+              "y": 0.092,
+              "width": 0.3895,
+              "height": 0.0188
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,324 @@
+[
+  {
+    "claim_id": "PMC13092808-C1",
+    "paper_id": "PMC13092808",
+    "claim_type": "primary_experimental",
+    "doi": "10.1002/pro.70551",
+    "pmid": "42003191",
+    "pmcid": "PMC13092808",
+    "title": "T3SS effector and regulator discovery by predicting interacting partners of T3SS chaperones in Pseudomonas aeruginosa.",
+    "authors": [
+      "Zhang J"
+    ],
+    "journal": "Protein science : a publication of the Protein Society",
+    "pub_date": "2026-05-01",
+    "pub_year": 2026,
+    "effector_names": [
+      "ExoS",
+      "ExoU"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa (15,305 T3SS-positive pan-genome proteomes)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "computational pan-genome survey",
+      "MMseqs2 sequence clustering",
+      "Fisher's exact test"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Known T3SS effectors exhibiting widespread distribution (>99% for most known effectors/regulators) except mutually exclusive ExoS (72%) and ExoU (28%) in T3SS-positive proteomes.",
+    "experimental_methods": [
+      "comparative genomics",
+      "MMseqs2 clustering",
+      "Fisher's exact test"
+    ],
+    "key_claim": "Across 15,305 T3SS-positive Pseudomonas aeruginosa proteomes, exoS and exoU were detected in 72% and 28% of proteomes respectively and tend to be mutually exclusive, co-occurring in only ~400 proteomes (2.7%).",
+    "quantitative_or_control_evidence": "15,305 of 15,536 proteomes (98.5%) contained SctN and >=9 of 10 conserved T3SS components; exoS in 72% (Fig. 1a: 72.0%), exoU in 28% (Fig. 1a: 28.4%), co-occurrence ~400 proteomes (2.7%), Fisher's exact test odds ratio = 0, p-value = 0.0; T3SS-negative P. paraeruginosa strains lacked known effectors and chaperones.",
+    "section_locator": "Results Section 2.1, Figure 1a, page 3",
+    "data_accessions_or_code": [
+      "http://prodata.swmed.edu/download/pub/T3SS_Pseudomonas_aeruginosa/intermediate_results"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC13092808",
+      "file_path": "t3epedia/downloads/PMC13092808/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Most of the well-known T3SS effectors/regulators are also present in more than 99% of P. aeruginosa proteomes, with the exception of exoS and exoU that were identified in 72% and 28% of proteomes, respectively.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Co-occurrence of exoS and exoU was observed in approximately 400 proteomes, accounting for 2.7% of the total dataset.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "exoS and exoU",
+          "normalized": [
+            "ExoS",
+            "ExoU"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "P. aeruginosa proteomes",
+          "normalized": "Pseudomonas aeruginosa (15,305 T3SS-positive pan-genome proteomes)",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "odd ratio = 0 and p-value = 0.0",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "present in more than 99% of P. aeruginosa proteomes",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13092808-C2",
+    "paper_id": "PMC13092808",
+    "claim_type": "primary_experimental",
+    "doi": "10.1002/pro.70551",
+    "pmid": "42003191",
+    "pmcid": "PMC13092808",
+    "title": "T3SS effector and regulator discovery by predicting interacting partners of T3SS chaperones in Pseudomonas aeruginosa.",
+    "authors": [
+      "Zhang J"
+    ],
+    "journal": "Protein science : a publication of the Protein Society",
+    "pub_date": "2026-05-01",
+    "pub_year": 2026,
+    "effector_names": [
+      "ExoU"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa (15,305 T3SS-positive pan-genome proteomes)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "computational pan-genome survey",
+      "MMseqs2 sequence clustering"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3SS effector paired with cognate chaperone SpcU; asymmetric co-occurrence suggests additional roles or partners for SpcU beyond ExoU.",
+    "experimental_methods": [
+      "comparative genomics",
+      "MMseqs2 clustering"
+    ],
+    "key_claim": "In the Pseudomonas aeruginosa pan-proteome, 108 proteomes harbor the T3SS chaperone SpcU without its cognate effector ExoU, whereas only 5 proteomes encode ExoU without SpcU.",
+    "quantitative_or_control_evidence": "108 proteomes contained SpcU without ExoU versus 5 proteomes containing ExoU without SpcU across 15,305 T3SS-positive proteomes (Fig. 1a: SpcU 29.1%, ExoU 28.4%).",
+    "section_locator": "Results Section 2.1, Figure 1a, page 3",
+    "data_accessions_or_code": [
+      "http://prodata.swmed.edu/download/pub/T3SS_Pseudomonas_aeruginosa/intermediate_results"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC13092808",
+      "file_path": "t3epedia/downloads/PMC13092808/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Notably, 108 proteomes contained the chaperone SpcU but not its cognate effector ExoU, whereas only 5 proteomes have ExoU in the absence of SpcU.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Notably, 108 proteomes contained the chaperone SpcU but not its cognate effector ExoU, whereas only 5 proteomes have ExoU in the absence of SpcU.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "its cognate effector ExoU",
+          "normalized": [
+            "ExoU"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "P. aeruginosa proteomes",
+          "normalized": "Pseudomonas aeruginosa (15,305 T3SS-positive pan-genome proteomes)",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "108 proteomes contained the chaperone SpcU but not its cognate effector ExoU, whereas only 5 proteomes have ExoU in the absence of SpcU.",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "additional effectors and/or other functional roles beyond interacting with their known effectors.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13092808-C3",
+    "paper_id": "PMC13092808",
+    "claim_type": "primary_experimental",
+    "doi": "10.1002/pro.70551",
+    "pmid": "42003191",
+    "pmcid": "PMC13092808",
+    "title": "T3SS effector and regulator discovery by predicting interacting partners of T3SS chaperones in Pseudomonas aeruginosa.",
+    "authors": [
+      "Zhang J"
+    ],
+    "journal": "Protein science : a publication of the Protein Society",
+    "pub_date": "2026-05-01",
+    "pub_year": 2026,
+    "effector_names": [
+      "ExoU",
+      "ExoS",
+      "ExoT",
+      "ExsE",
+      "ExsD",
+      "PopN"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "AlphaFold2 PPI benchmark",
+      "computational pan-proteome screening"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Benchmark of AlphaFold2 distogram-derived interaction probabilities to discriminate cognate T3SS chaperone-effector/regulator pairs from non-interacting essential-gene negative controls.",
+    "experimental_methods": [
+      "AlphaFold2 (ColabFold v1.5.5)",
+      "paired MSA generation",
+      "precision-recall benchmarking"
+    ],
+    "key_claim": "In a 1:500 benchmark of 7 known Pseudomonas aeruginosa T3SS chaperone-effector/regulator pairs against 3,500 negative-control pairs, AlphaFold2 distogram interaction probabilities achieved 40% recall at 100% precision (cutoff 0.98) and 100% recall at 70% precision (cutoff 0.93).",
+    "quantitative_or_control_evidence": "7 positive pairs (SpcU-ExoU, SpcS-ExoS, SpcS-ExoT, ExsC-ExsE, ExsC-ExsD, PscB-PopN, Pcr2-PopN) vs 3,500 essential-gene negative pairs (1:500 ratio); cutoff 0.98: 40% recall, 100% precision; lowest positive score 0.93 with 3/3,500 negatives >0.93 (precision 70%, 7/(7+3), recall 100%); screening 157,376 pairs yielded 180 candidates at >0.95 (132 with known chaperones; only 2/3,500 or 0.06% negatives >=0.95).",
+    "section_locator": "Results Section 2.3, Figure 2a-b, page 5",
+    "data_accessions_or_code": [
+      "http://prodata.swmed.edu/download/pub/T3SS_Pseudomonas_aeruginosa/intermediate_results"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC13092808",
+      "file_path": "t3epedia/downloads/PMC13092808/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "The method can achieve a recall of 40% and a precision of 100% at an interaction probability cutoff of 0.98.",
+      "fields": {
+        "key_claim": {
+          "target_text": "The method can achieve a recall of 40% and a precision of 100% at an interaction probability cutoff of 0.98.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "SpcU–ExoU, SpcS–ExoS, SpcS–ExoT, ExsC–ExsE, ExsC–ExsD, PscB–PopN, and Pcr2–PopN",
+          "normalized": [
+            "ExoU",
+            "ExoS",
+            "ExoT",
+            "ExsE",
+            "ExsD",
+            "PopN"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "T3SS chaperones in P. aeruginosa.",
+          "normalized": "Pseudomonas aeruginosa",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "resulting in a precision of 70% (7/(7 + 3)) at a recall of 100%.",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "predicted interaction probabilities can distinguish the positive controls from the negative ones",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13092808-C4",
+    "paper_id": "PMC13092808",
+    "claim_type": "primary_experimental",
+    "doi": "10.1002/pro.70551",
+    "pmid": "42003191",
+    "pmcid": "PMC13092808",
+    "title": "T3SS effector and regulator discovery by predicting interacting partners of T3SS chaperones in Pseudomonas aeruginosa.",
+    "authors": [
+      "Zhang J"
+    ],
+    "journal": "Protein science : a publication of the Protein Society",
+    "pub_date": "2026-05-01",
+    "pub_year": 2026,
+    "effector_names": [
+      "ExsD",
+      "ExsE",
+      "ExoS",
+      "ExoT",
+      "ExoU",
+      "PopN"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "AlphaFold3 complex modeling",
+      "computational structural interface benchmark"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Class I T3SS chaperone-effector/regulator recognition criterion based on N-terminal beta-strand interface engagement in AlphaFold3 models, prioritizing computationally predicted candidate partners (not yet experimentally validated).",
+    "experimental_methods": [
+      "AlphaFold3 complex modeling",
+      "FoldMason alignment",
+      "interface contact filtering"
+    ],
+    "key_claim": "Combining AlphaFold2 interaction probability (>0.98, or >0.95 with >80% of AlphaFold3 models engaging the chaperone N-terminal beta-strand) selected 44 confident computationally predicted candidate partners of known T3SS chaperones in addition to positive controls, whereas only 4 of 100 randomly sampled negative controls exceeded 80% N-terminal beta-strand engagement.",
+    "quantitative_or_control_evidence": "Positive controls almost always engage the chaperone N-terminal beta-strand vs 4 of 100 negative controls (>80% of models); empirical filter (AF2 >0.98, or AF2 >0.95 and >80% AF3 N-terminal beta-strand models) selected 44 confident predictions involving known T3SS chaperones (plus 11 involving chaperone homologs YjfI, YbjN, and DUF3156).",
+    "section_locator": "Results Section 2.4, Figure 4a, page 7",
+    "data_accessions_or_code": [
+      "http://prodata.swmed.edu/download/pub/T3SS_Pseudomonas_aeruginosa/intermediate_results"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC13092808",
+      "file_path": "t3epedia/downloads/PMC13092808/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "As a result, 44 confident predictions were selected (Table S2), in addition to positive controls.",
+      "fields": {
+        "key_claim": {
+          "target_text": "As a result, 44 confident predictions were selected (Table S2), in addition to positive controls.",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "SpcU–ExoU, SpcS–ExoS, SpcS–ExoT, ExsC–ExsE, ExsC–ExsD, PscB–PopN, and Pcr2–PopN",
+          "normalized": [
+            "ExsD",
+            "ExsE",
+            "ExoS",
+            "ExoT",
+            "ExoU",
+            "PopN"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "T3SS chaperones in P. aeruginosa.",
+          "normalized": "Pseudomonas aeruginosa",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "AlphaFold2 interaction probability above 0.95 and over 80% of the AlphaFold3 complex structures involve the chaperone’s N-terminal β-strand",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "confidently predicted interactions of T3SS chaperones and T3SS effectors/regulators",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

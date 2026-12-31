@@ -1,0 +1,675 @@
+[
+  {
+    "paper_id": "PMC8151275",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/pathogens10050589",
+    "pmid": "34065796",
+    "pmcid": "PMC8151275",
+    "title": "The T3SS Effector Protease NleC Is Active within Citrobacter rodentium .",
+    "authors": [
+      "Hasan MK",
+      "El Qaidi S",
+      "Hardwidge PR"
+    ],
+    "journal": "Pathogens (Basel, Switzerland)",
+    "pub_date": "2021-05-12",
+    "pub_year": 2021,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus"
+    ],
+    "claim_id": "PMC8151275-C1",
+    "effector_names": [
+      "NleC",
+      "NleD"
+    ],
+    "bacterial_species": "Citrobacter rodentium (strain not specified in text)",
+    "assay_systems": [
+      "intra-bacterial recombinant substrate expression (C. rodentium, pET15/pET28, 0.5 mM IPTG)",
+      "dual-color Western blot (anti-FLAG and anti-His)"
+    ],
+    "host_targets_or_substrates": [
+      "NF-kappaB p65 (RelA, residues 19-325)"
+    ],
+    "biochemical_activity_or_function": "Zinc metalloprotease T3SS effector NleC is enzymatically active inside C. rodentium, cleaving recombinant mammalian NF-kappaB p65 into 30 kDa N-terminal and 26 kDa C-terminal fragments independently of NleD",
+    "experimental_methods": [
+      "lambda red recombination gene deletion (ΔnleC, ΔnleD)",
+      "recombinant fusion protein expression (FLAG-GST-p65(19-325)-His)",
+      "Western blot (LI-COR anti-FLAG/anti-His)"
+    ],
+    "key_claim": "Recombinant FLAG-GST-p65(19-325)-His (56 kDa) expressed inside C. rodentium was cleaved into the expected 30 kDa N-terminal FLAG-tagged and 26 kDa C-terminal His-tagged fragments in WT and ΔnleD strains, but remained completely uncleaved in the ΔnleC strain.",
+    "quantitative_or_control_evidence": "Full-length reporter 56 kDa; cleavage products 30 kDa (N-terminal FLAG) and 26 kDa (C-terminal His) observed in WT and ΔnleD control, absent in ΔnleC mutant (Fig. 1A-B; single representative blot, no replicate count reported).",
+    "section_locator": "Results, Figure 1A-B, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC8151275",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC8151275/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "cleaved into the two expected fragments of appropriate molecular weights in the WT strain, but no such cleavage products were seen in the ∆nleC strain.",
+      "fields": {
+        "key_claim": {
+          "target_text": "same cleavage products were also seen in the ∆nleD strain",
+          "page_number": 3,
+          "box": {
+            "x": 0.2776,
+            "y": 0.1415,
+            "width": 0.6659,
+            "height": 0.0342
+          },
+          "rects": [
+            {
+              "x": 0.5526,
+              "y": 0.1415,
+              "width": 0.391,
+              "height": 0.0193
+            },
+            {
+              "x": 0.2776,
+              "y": 0.1591,
+              "width": 0.053,
+              "height": 0.0166
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "T3SS effector NleD",
+          "normalized": [
+            "NleC",
+            "NleD"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.4726,
+            "y": 0.1591,
+            "width": 0.1508,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.4726,
+              "y": 0.1591,
+              "width": 0.1508,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "within C. rodentium",
+          "normalized": "Citrobacter rodentium (strain not specified in text)",
+          "page_number": 2,
+          "box": {
+            "x": 0.4988,
+            "y": 0.0,
+            "width": 0.1254,
+            "height": 0.7932
+          },
+          "rects": [
+            {
+              "x": 0.4988,
+              "y": 0.0,
+              "width": 0.0651,
+              "height": 0.0
+            },
+            {
+              "x": 0.515,
+              "y": 0.7754,
+              "width": 0.1092,
+              "height": 0.0178
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a 30 kDa N-terminal FLAG-tagged fragment and 26 kDa C-terminal His-tagged fragment",
+          "page_number": 2,
+          "box": {
+            "x": 0.2776,
+            "y": 0.3511,
+            "width": 0.6653,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.6769,
+              "y": 0.3511,
+              "width": 0.266,
+              "height": 0.0167
+            },
+            {
+              "x": 0.2776,
+              "y": 0.366,
+              "width": 0.4055,
+              "height": 0.0167
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "p65 (residues 19-325)",
+          "normalized": [
+            "NF-kappaB p65 (RelA, residues 19-325)"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.7477,
+            "y": 0.7754,
+            "width": 0.1756,
+            "height": 0.0178
+          },
+          "rects": [
+            {
+              "x": 0.7477,
+              "y": 0.7754,
+              "width": 0.1756,
+              "height": 0.0178
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC8151275",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/pathogens10050589",
+    "pmid": "34065796",
+    "pmcid": "PMC8151275",
+    "title": "The T3SS Effector Protease NleC Is Active within Citrobacter rodentium .",
+    "authors": [
+      "Hasan MK",
+      "El Qaidi S",
+      "Hardwidge PR"
+    ],
+    "journal": "Pathogens (Basel, Switzerland)",
+    "pub_date": "2021-05-12",
+    "pub_year": 2021,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus"
+    ],
+    "claim_id": "PMC8151275-C2",
+    "effector_names": [
+      "NleC"
+    ],
+    "bacterial_species": "Citrobacter rodentium (strain not specified in text)",
+    "assay_systems": [
+      "intra-bacterial complementation assay (C. rodentium ΔnleC, 0.5 mM IPTG)",
+      "dual-color Western blot (anti-FLAG and anti-His)"
+    ],
+    "host_targets_or_substrates": [
+      "NF-kappaB p65 (RelA, residues 19-325)"
+    ],
+    "biochemical_activity_or_function": "Intra-bacterial p65 proteolysis depends strictly on the catalytic zinc-binding pocket glutamate E184 of NleC (183HEIIH187 motif)",
+    "experimental_methods": [
+      "site-directed mutagenesis (NleC E184A)",
+      "plasmid complementation co-transformation",
+      "Western blot (anti-FLAG/anti-His)"
+    ],
+    "key_claim": "Co-expressing wild-type NleC in ΔnleC C. rodentium restored complete intra-bacterial cleavage of FLAG-GST-p65(19-325)-His into 30 kDa and 26 kDa fragments, whereas complementation with catalytically inactive NleC E184A failed to cleave p65 despite comparable ~40 kDa effector expression.",
+    "quantitative_or_control_evidence": "Dual-tagged ~40 kDa NleC band detected in both ΔnleC/pnleC and ΔnleC/pnleC(E184A) lanes; full-length ~55-56 kDa p65 band depleted only in ΔnleC/pnleC, absent cleavage fragments in ΔnleC and ΔnleC/pnleC(E184A) (Fig. 2).",
+    "section_locator": "Results, Figure 2, page 3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC8151275",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC8151275/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The recombinant p65 was cleaved by WT NleC but not by NleC E184A (Figure 2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The recombinant p65 was cleaved by WT NleC but not by NleC E184A (Figure 2).",
+          "page_number": 3,
+          "box": {
+            "x": 0.273,
+            "y": 0.2191,
+            "width": 0.727,
+            "height": 0.0484
+          },
+          "rects": [
+            {
+              "x": 0.6151,
+              "y": 0.2191,
+              "width": 0.3849,
+              "height": 0.024
+            },
+            {
+              "x": 0.273,
+              "y": 0.2434,
+              "width": 0.2824,
+              "height": 0.0241
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "WT NleC or NleC E184A",
+          "normalized": [
+            "NleC"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.4834,
+            "y": 0.7216,
+            "width": 0.198,
+            "height": 0.0376
+          },
+          "rects": [
+            {
+              "x": 0.4855,
+              "y": 0.7216,
+              "width": 0.0511,
+              "height": 0.0154
+            },
+            {
+              "x": 0.4834,
+              "y": 0.737,
+              "width": 0.198,
+              "height": 0.0221
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "∆nleC C. rodentium",
+          "normalized": "Citrobacter rodentium (strain not specified in text)",
+          "page_number": 3,
+          "box": {
+            "x": 0.2778,
+            "y": 0.231,
+            "width": 0.1481,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.2778,
+              "y": 0.231,
+              "width": 0.1481,
+              "height": 0.0193
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The 40 kDa protein band is the NleC protein produced via plasmid complementation.",
+          "page_number": 3,
+          "box": {
+            "x": 0.3877,
+            "y": 0.7367,
+            "width": 0.5551,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.3877,
+              "y": 0.7367,
+              "width": 0.5551,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "recombinant p65",
+          "normalized": [
+            "NF-kappaB p65 (RelA, residues 19-325)"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.6693,
+            "y": 0.2191,
+            "width": 0.2091,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.6693,
+              "y": 0.2191,
+              "width": 0.2091,
+              "height": 0.024
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC8151275",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/pathogens10050589",
+    "pmid": "34065796",
+    "pmcid": "PMC8151275",
+    "title": "The T3SS Effector Protease NleC Is Active within Citrobacter rodentium .",
+    "authors": [
+      "Hasan MK",
+      "El Qaidi S",
+      "Hardwidge PR"
+    ],
+    "journal": "Pathogens (Basel, Switzerland)",
+    "pub_date": "2021-05-12",
+    "pub_year": 2021,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus"
+    ],
+    "claim_id": "PMC8151275-C3",
+    "effector_names": [
+      "NleC"
+    ],
+    "bacterial_species": "Citrobacter rodentium (strain not specified in text)",
+    "assay_systems": [
+      "intra-bacterial substrate mutagenesis assay (C. rodentium WT and ΔnleC/pnleC)",
+      "dual-color Western blot (anti-FLAG and anti-His)",
+      "in_vitro His-tag purification and Edman degradation sequencing"
+    ],
+    "host_targets_or_substrates": [
+      "NF-kappaB p65 (RelA, C38/E39 motif)"
+    ],
+    "biochemical_activity_or_function": "Intra-bacterial NleC retains exact eukaryotic cleavage-site specificity between p65 residues Cys38 and Glu39",
+    "experimental_methods": [
+      "site-directed mutagenesis (p65 C38A,E39A)",
+      "Western blot",
+      "His-tag protein purification",
+      "Edman degradation N-terminal sequencing"
+    ],
+    "key_claim": "Mutating the p65 C38/E39 cleavage motif to alanine (C38A,E39A) prevented intra-bacterial cleavage in both WT and ΔnleC/pnleC C. rodentium, and Edman degradation of the purified C-terminal His-tagged cleavage fragment yielded the expected N-terminal pentapeptide EGRSA.",
+    "quantitative_or_control_evidence": "p65(C38A,E39A) resistant to cleavage in both WT and ΔnleC/pnleC lanes (Fig. 3); Edman degradation identified 5 N-terminal amino acids matching EGRSA (reported as data not shown in main text; Table S1).",
+    "section_locator": "Results, Figure 3, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC8151275",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC8151275/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "p65 C38A, E39A mutant was no longer cleaved by NleC (Figure 3).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The five N-terminal amino acids we identified corresponded to the expected sequence (EGRSA)",
+          "page_number": 3,
+          "box": {
+            "x": 0.2776,
+            "y": 0.837,
+            "width": 0.6652,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.7404,
+              "y": 0.837,
+              "width": 0.2025,
+              "height": 0.0167
+            },
+            {
+              "x": 0.2776,
+              "y": 0.8519,
+              "width": 0.4958,
+              "height": 0.0167
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NleC",
+          "normalized": [
+            "NleC"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.5285,
+            "y": 0.737,
+            "width": 0.0626,
+            "height": 0.0221
+          },
+          "rects": [
+            {
+              "x": 0.5285,
+              "y": 0.737,
+              "width": 0.0626,
+              "height": 0.0221
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "WT C. rodentium",
+          "normalized": "Citrobacter rodentium (strain not specified in text)",
+          "page_number": 3,
+          "box": {
+            "x": 1.0,
+            "y": 0.8748,
+            "width": 0.0,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 1.0,
+              "y": 0.8748,
+              "width": 0.0,
+              "height": 0.024
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "C38/E39 to alanine residues.",
+          "page_number": 3,
+          "box": {
+            "x": 0.3927,
+            "y": 0.8748,
+            "width": 0.3398,
+            "height": 0.024
+          },
+          "rects": [
+            {
+              "x": 0.3927,
+              "y": 0.8748,
+              "width": 0.3398,
+              "height": 0.024
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "p65 is cleaved by NleC between C38 and E39",
+          "normalized": [
+            "NF-kappaB p65 (RelA, C38/E39 motif)"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.3301,
+            "y": 0.8259,
+            "width": 0.5447,
+            "height": 0.0241
+          },
+          "rects": [
+            {
+              "x": 0.3301,
+              "y": 0.8259,
+              "width": 0.5447,
+              "height": 0.0241
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC8151275",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/pathogens10050589",
+    "pmid": "34065796",
+    "pmcid": "PMC8151275",
+    "title": "The T3SS Effector Protease NleC Is Active within Citrobacter rodentium .",
+    "authors": [
+      "Hasan MK",
+      "El Qaidi S",
+      "Hardwidge PR"
+    ],
+    "journal": "Pathogens (Basel, Switzerland)",
+    "pub_date": "2021-05-12",
+    "pub_year": 2021,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mammalia"
+    ],
+    "claim_id": "PMC8151275-C4",
+    "effector_names": [
+      "GogA",
+      "PipA",
+      "GtgA"
+    ],
+    "bacterial_species": "Salmonella enterica (serovar/strain not specified in text)",
+    "assay_systems": [
+      "intra-bacterial recombinant substrate expression (S. enterica WT)",
+      "dual-color Western blot (anti-FLAG and anti-His)"
+    ],
+    "host_targets_or_substrates": [
+      "NF-kappaB p65 (RelA, C38/E39 motif)"
+    ],
+    "biochemical_activity_or_function": "Intra-bacterial C38/E39-dependent cleavage of recombinant mammalian p65 also occurs within wild-type Salmonella enterica (candidate proteases GogA/PipA/GtgA not individually deleted here)",
+    "experimental_methods": [
+      "recombinant fusion protein expression (WT and C38A/E39A p65)",
+      "Western blot (anti-FLAG/anti-His)"
+    ],
+    "key_claim": "Expression of FLAG-GST-p65(19-325)-His inside wild-type Salmonella enterica yielded ~30 kDa FLAG-tagged and ~26 kDa His-tagged cleavage products, whereas no cleavage products were observed with the C38A/E39A p65 mutant; endogenous effector identity (e.g., GogA, PipA, or GtgA) was not genetically tested.",
+    "quantitative_or_control_evidence": "Side-by-side blot with WT C. rodentium positive control (Fig. 4); WT p65 cleaved in WT S. enterica (lane 3), no cleavage fragments for C38A/E39A p65 (lane 4). Note: in Fig. 4 lane 4, the ~55 kDa band shows anti-His signal without detectable N-terminal anti-FLAG signal.",
+    "section_locator": "Results, Figure 4, page 4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC8151275",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC8151275/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "observed cleavage of only the WT p65 construct, similarly to what was observed for C. rodentium",
+      "fields": {
+        "key_claim": {
+          "target_text": "observed cleavage of only the WT p65 construct, similarly to what was observed for C. rodentium",
+          "page_number": 4,
+          "box": {
+            "x": 0.2764,
+            "y": 0.4504,
+            "width": 0.7236,
+            "height": 0.0348
+          },
+          "rects": [
+            {
+              "x": 0.7926,
+              "y": 0.4504,
+              "width": 0.2074,
+              "height": 0.018
+            },
+            {
+              "x": 0.2764,
+              "y": 0.4672,
+              "width": 0.5717,
+              "height": 0.018
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "GogA, PipA, and GtgA",
+          "normalized": [
+            "GogA",
+            "PipA",
+            "GtgA"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.7674,
+            "y": 0.484,
+            "width": 0.2043,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.7674,
+              "y": 0.484,
+              "width": 0.2043,
+              "height": 0.018
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "WT S. enterica",
+          "normalized": "Salmonella enterica (serovar/strain not specified in text)",
+          "page_number": 4,
+          "box": {
+            "x": 0.3578,
+            "y": 0.4679,
+            "width": 0.3583,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.3578,
+              "y": 0.4679,
+              "width": 0.0337,
+              "height": 0.0168
+            },
+            {
+              "x": 0.6388,
+              "y": 0.4679,
+              "width": 0.0773,
+              "height": 0.0168
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "WT and mutant p65 were expressed in WT S. enterica.",
+          "page_number": 4,
+          "box": {
+            "x": 0.691,
+            "y": 0.4504,
+            "width": 0.2003,
+            "height": 0.4458
+          },
+          "rects": [
+            {
+              "x": 0.6948,
+              "y": 0.4504,
+              "width": 0.1007,
+              "height": 0.018
+            },
+            {
+              "x": 0.691,
+              "y": 0.8787,
+              "width": 0.2003,
+              "height": 0.0176
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "WT and C38A/E39A p65 constructs",
+          "normalized": [
+            "NF-kappaB p65 (RelA, C38/E39 motif)"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.3578,
+            "y": 0.4678,
+            "width": 0.2662,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.3578,
+              "y": 0.4678,
+              "width": 0.2662,
+              "height": 0.0168
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,986 @@
+[
+  {
+    "claim_id": "PMC12494976-C1",
+    "paper_id": "PMC12494976",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s42003-025-08823-0",
+    "pmid": "41044169",
+    "pmcid": "PMC12494976",
+    "title": "T3SS effector EseJ in Edwardsiella piscicida inhibits PANoptosis in macrophages.",
+    "authors": [
+      "He TT",
+      "Tang PY",
+      "Jiang XL",
+      "Sun SS",
+      "Nie P",
+      "Xie HX"
+    ],
+    "journal": "Communications biology",
+    "pub_date": "2025-10-03",
+    "pub_year": 2025,
+    "effector_names": [
+      "EseJ"
+    ],
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Trichopodus trichopterus",
+      "Siniperca chuatsi"
+    ],
+    "assay_systems": [
+      "blue gourami (Trichopodus trichopterus) intramuscular infection survival assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Promotes early-phase in vivo virulence of Edwardsiella piscicida independently of type 1 fimbria major subunit fimA.",
+    "experimental_methods": [
+      "in-frame chromosomal gene deletion",
+      "in vivo fish intramuscular challenge",
+      "7-day survival curve analysis"
+    ],
+    "key_claim": "Edwardsiella piscicida PPD130/91 \u0394eseJ and \u0394eseJ\u0394fimA mutants cause significantly higher early-phase cumulative survival in na\u00efve blue gourami (Trichopodus trichopterus) than wild-type bacteria, with statistically indistinguishable survival between \u0394eseJ and \u0394eseJ\u0394fimA.",
+    "quantitative_or_control_evidence": "Twenty na\u00efve blue gourami per group (~5.25 \u00b1 0.94 g) injected intramuscularly with ~2.48 \u00d7 10^5 CFU/fish across three independent experiments (Fig. 1): \u0394eseJ showed significantly higher survival vs WT at 3 dpi (***P < 0.001), 4 dpi (*P < 0.05), and 5 dpi (**P < 0.01), and \u0394eseJ\u0394fimA vs WT at 3 dpi (*P < 0.05); PBS control showed 100% survival and differences disappeared by 6-7 dpi.",
+    "section_locator": "Results, Figure 1, page 2; Materials and methods, pages 9-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC12494976",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12494976/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "strains induced significantly higher cumulative survival rates than the wild-type (WT) strain.",
+      "fields": {
+        "key_claim": {
+          "target_text": "strains induced significantly higher cumulative survival rates than the wild-type (WT) strain.",
+          "page_number": 2,
+          "box": {
+            "x": 0.5109,
+            "y": 0.4794,
+            "width": 0.4353,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.5447,
+              "y": 0.4794,
+              "width": 0.4014,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.4929,
+              "width": 0.1653,
+              "height": 0.016
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EseJ",
+          "normalized": [
+            "EseJ"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.3822,
+            "y": 0.7628,
+            "width": 0.0751,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.3822,
+              "y": 0.7628,
+              "width": 0.0751,
+              "height": 0.0171
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 1,
+          "box": {
+            "x": 0.0633,
+            "y": 0.6283,
+            "width": 0.207,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.6283,
+              "width": 0.207,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Survival of blue gourami were monitored for 7 days. Means \u00b1 SEM of three independent experiments are shown. *P < 0.05; **P < 0.01; ***P < 0.001.",
+          "page_number": 2,
+          "box": {
+            "x": 0.1236,
+            "y": 0.9087,
+            "width": 0.0766,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.1236,
+              "y": 0.9087,
+              "width": 0.0766,
+              "height": 0.0163
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "These results demonstrate that EseJ significantly increases the virulence of E. piscicida,",
+          "page_number": 2,
+          "box": {
+            "x": 0.5483,
+            "y": 0.5606,
+            "width": 0.3681,
+            "height": 0.0296
+          },
+          "rects": [
+            {
+              "x": 0.8104,
+              "y": 0.5606,
+              "width": 0.0845,
+              "height": 0.016
+            },
+            {
+              "x": 0.5483,
+              "y": 0.5741,
+              "width": 0.3681,
+              "height": 0.016
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12494976-C2",
+    "paper_id": "PMC12494976",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s42003-025-08823-0",
+    "pmid": "41044169",
+    "pmcid": "PMC12494976",
+    "title": "T3SS effector EseJ in Edwardsiella piscicida inhibits PANoptosis in macrophages.",
+    "authors": [
+      "He TT",
+      "Tang PY",
+      "Jiang XL",
+      "Sun SS",
+      "Nie P",
+      "Xie HX"
+    ],
+    "journal": "Communications biology",
+    "pub_date": "2025-10-03",
+    "pub_year": 2025,
+    "effector_names": [
+      "EseJ"
+    ],
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Trichopodus trichopterus",
+      "Siniperca chuatsi"
+    ],
+    "assay_systems": [
+      "murine J774A.1 macrophage infection assay"
+    ],
+    "host_targets_or_substrates": [
+      "caspase-1",
+      "GSDMD"
+    ],
+    "biochemical_activity_or_function": "T3SS-translocated EseJ suppresses macrophage pyroptosis (membrane rupture, LDH release, caspase-1 p20 and GSDMD cleavage) independently of type 1 fimbriae (fimA/fimH).",
+    "experimental_methods": [
+      "confocal propidium iodide (PI) uptake assay",
+      "LDH release cytotoxicity assay",
+      "immunoblotting with densitometry",
+      "isogenic double-mutant and complementation infections"
+    ],
+    "key_claim": "T3SS-translocated EseJ suppresses pyroptosis in murine J774A.1 macrophages by reducing membrane rupture, LDH release, and cleavage of caspase-1 (p20) and GSDMD; this phenotype requires the T3SS ATPase esaN and persists in type 1 fimbria-null (\u0394fimA, \u0394fimH) backgrounds.",
+    "quantitative_or_control_evidence": "At 3 hpi (MOI 10), \u0394eseJ yielded higher PI-positive cells (29.8 \u00b1 6.1%) than WT (15.8 \u00b1 4.0%) or \u0394eseJ[eseJ] (8.9 \u00b1 3.0%; ***P < 0.001, 20 images) and higher LDH release (26.9 \u00b1 2.3% vs WT 14.3 \u00b1 1.6% and \u0394eseJ[eseJ] 21.2 \u00b1 0.6%; ***P < 0.001, 6 repeats); deleting esaN (\u0394eseJ\u0394esaN) reduced cleaved caspase-1 and GSDMD to \u0394esaN baseline (NS), and pACYC-eseJ-HA overexpression in \u0394fimH significantly lowered cleaved caspase-1 (3 independent experiments, **P < 0.01).",
+    "section_locator": "Results, Figure 2a-o, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC12494976",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12494976/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "a significantly higher percentage of PI-positive cells in \u0394eseJ-infected cells (29.8 \u00b1 6.1%) than in the WT strain (15.8 \u00b1 4.0%) or the complemented strain \u0394eseJ[eseJ] (8.9 \u00b1 3.0%)",
+      "fields": {
+        "key_claim": {
+          "target_text": "significantly decreased the cleavage of caspase-1 and GSDMD to the same level as that observed in the \u0394esaN strain (Fig. 2h, k).",
+          "page_number": 3,
+          "box": {
+            "x": 0.0633,
+            "y": 0.7773,
+            "width": 0.4352,
+            "height": 0.0297
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.7773,
+              "width": 0.4352,
+              "height": 0.016
+            },
+            {
+              "x": 0.0633,
+              "y": 0.7899,
+              "width": 0.3254,
+              "height": 0.0171
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EseJ",
+          "normalized": [
+            "EseJ"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.5834,
+            "y": 0.7773,
+            "width": 0.0299,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.5834,
+              "y": 0.7773,
+              "width": 0.0299,
+              "height": 0.016
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 1,
+          "box": {
+            "x": 0.0633,
+            "y": 0.6283,
+            "width": 0.207,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.6283,
+              "width": 0.207,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a significantly higher percentage of PI-positive cells in \u0394eseJ-infected cells (29.8 \u00b1 6.1%) than in the WT strain (15.8 \u00b1 4.0%) or the complemented strain \u0394eseJ[eseJ] (8.9 \u00b1 3.0%)",
+          "page_number": 2,
+          "box": {
+            "x": 0.5109,
+            "y": 0.7357,
+            "width": 0.4353,
+            "height": 0.0442
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.7357,
+              "width": 0.4353,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7502,
+              "width": 0.4353,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7628,
+              "width": 0.1846,
+              "height": 0.0171
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "caspase-1 and GSDMD",
+          "normalized": [
+            "caspase-1",
+            "GSDMD"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.285,
+            "y": 0.7773,
+            "width": 0.1429,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.285,
+              "y": 0.7773,
+              "width": 0.1429,
+              "height": 0.016
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Overexpression of EseJ dramatically and significantly reduced the level of cleaved caspase-1 in the \u0394fimH strain compared to the wild type (Fig. 2n, o).",
+          "page_number": 3,
+          "box": {
+            "x": 0.5109,
+            "y": 0.8315,
+            "width": 0.4353,
+            "height": 0.0433
+          },
+          "rects": [
+            {
+              "x": 0.8452,
+              "y": 0.8315,
+              "width": 0.1009,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.845,
+              "width": 0.4353,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.8577,
+              "width": 0.4059,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12494976-C3",
+    "paper_id": "PMC12494976",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s42003-025-08823-0",
+    "pmid": "41044169",
+    "pmcid": "PMC12494976",
+    "title": "T3SS effector EseJ in Edwardsiella piscicida inhibits PANoptosis in macrophages.",
+    "authors": [
+      "He TT",
+      "Tang PY",
+      "Jiang XL",
+      "Sun SS",
+      "Nie P",
+      "Xie HX"
+    ],
+    "journal": "Communications biology",
+    "pub_date": "2025-10-03",
+    "pub_year": 2025,
+    "effector_names": [
+      "EseJ"
+    ],
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Trichopodus trichopterus",
+      "Siniperca chuatsi"
+    ],
+    "assay_systems": [
+      "murine J774A.1 macrophage pharmacological inhibition and lentiviral RNAi infection assay",
+      "mandarin fish (Siniperca chuatsi) primary head kidney leukocyte LDH assay"
+    ],
+    "host_targets_or_substrates": [
+      "caspase-8",
+      "NLRP3"
+    ],
+    "biochemical_activity_or_function": "Suppresses pyroptosis and pyroptosis-like cell death by deactivating both caspase-8 and the NLRP3 inflammasome in mammalian macrophages and fish leukocytes.",
+    "experimental_methods": [
+      "pharmacological inhibition (Z-IETD-fmk, MCC950)",
+      "lentiviral shRNA/siRNA knockdown",
+      "PI uptake confocal microscopy",
+      "LDH release assay",
+      "immunoblotting"
+    ],
+    "key_claim": "EseJ-mediated suppression of pyroptosis requires deactivation of both caspase-8 and the NLRP3 inflammasome, as pharmacological inhibition (50 uM Z-IETD-fmk or 650 uM MCC950) or lentiviral knockdown of caspase-8 or NLRP3 abrogates caspase-1/GSDMD cleavage and PI uptake in J774A.1 macrophages and reduces LDH release in mandarin fish leukocytes.",
+    "quantitative_or_control_evidence": "In J774A.1 cells (3 hpi), Z-IETD-fmk (50 uM) abolished cleaved caspase-8/1/GSDMD in \u0394eseJ and \u0394eseJ\u0394fimH infections and sharply reduced PI uptake (12 images, ***P < 0.001); MCC950 (650 uM) strongly reduced cleaved caspase-1/8/GSDMD and PI uptake (12 views, ***p < 0.001); lentiviral knockdown of caspase-8 or NLRP3 reduced cleaved caspase-1; in mandarin fish head kidney leukocytes (MOI 2.5, 5, 10; 4 samples/condition), both inhibitors significantly lowered \u0394eseJ\u0394fimH LDH release (*P < 0.05 to ***P < 0.001).",
+    "section_locator": "Results, Figure 3a-j, pages 4, 6; Data availability, page 10",
+    "data_accessions_or_code": [
+      "NCBI:PP098725-PP098733"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC12494976",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12494976/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "cleaved caspase-8, cleaved caspase-1 and cleaved GSDMD were not present in J774A.1 cells that had been pre-treated with a caspase-8 inhibitor and then infected (Fig. 3a).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the activation of caspase-1 triggered by the \u0394eseJ strain was notably reduced by either the knockdown of caspase-8 or NLRP3 (Fig. 3h, i).",
+          "page_number": 4,
+          "box": {
+            "x": 0.5109,
+            "y": 0.3566,
+            "width": 0.4355,
+            "height": 0.0304
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.3566,
+              "width": 0.4355,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5109,
+              "y": 0.371,
+              "width": 0.3401,
+              "height": 0.016
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EseJ",
+          "normalized": [
+            "EseJ"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5109,
+            "y": 0.2108,
+            "width": 0.0441,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.2108,
+              "width": 0.0441,
+              "height": 0.0145
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 1,
+          "box": {
+            "x": 0.0633,
+            "y": 0.6283,
+            "width": 0.207,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.6283,
+              "width": 0.207,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "cleaved caspase-8, cleaved caspase-1 and cleaved GSDMD were not present in J774A.1 cells that had been pre-treated with a caspase-8 inhibitor and then infected (Fig. 3a).",
+          "page_number": 4,
+          "box": {
+            "x": 0.0633,
+            "y": 0.4658,
+            "width": 0.4354,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.4658,
+              "width": 0.4354,
+              "height": 0.016
+            },
+            {
+              "x": 0.0633,
+              "y": 0.4794,
+              "width": 0.4066,
+              "height": 0.016
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "caspase-8 and NLRP3",
+          "normalized": [
+            "caspase-8",
+            "NLRP3"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.6734,
+            "y": 0.4523,
+            "width": 0.2024,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.6734,
+              "y": 0.4523,
+              "width": 0.2024,
+              "height": 0.016
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "EseJ suppresses pyroptosis-like cell death via caspase-8- and NLRP3-dependent pathways in fish leukocytes infected.",
+          "page_number": 4,
+          "box": {
+            "x": 0.5109,
+            "y": 0.4387,
+            "width": 0.4353,
+            "height": 0.0431
+          },
+          "rects": [
+            {
+              "x": 0.8444,
+              "y": 0.4387,
+              "width": 0.1017,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.4523,
+              "width": 0.4353,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.4658,
+              "width": 0.1459,
+              "height": 0.016
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12494976-C4",
+    "paper_id": "PMC12494976",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s42003-025-08823-0",
+    "pmid": "41044169",
+    "pmcid": "PMC12494976",
+    "title": "T3SS effector EseJ in Edwardsiella piscicida inhibits PANoptosis in macrophages.",
+    "authors": [
+      "He TT",
+      "Tang PY",
+      "Jiang XL",
+      "Sun SS",
+      "Nie P",
+      "Xie HX"
+    ],
+    "journal": "Communications biology",
+    "pub_date": "2025-10-03",
+    "pub_year": 2025,
+    "effector_names": [
+      "EseJ"
+    ],
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Trichopodus trichopterus",
+      "Siniperca chuatsi"
+    ],
+    "assay_systems": [
+      "murine J774A.1 macrophage infection and pharmacological inhibition assay"
+    ],
+    "host_targets_or_substrates": [
+      "MLKL",
+      "TAK1",
+      "RIPK3"
+    ],
+    "biochemical_activity_or_function": "Suppresses necroptosis (reducing p-MLKL) and enhances TAK1 phosphorylation (p-TAK1) in macrophages, while RIPK3 kinase activity coordinates \u0394eseJ-induced pyroptosis, necroptosis, and apoptosis.",
+    "experimental_methods": [
+      "phospho-specific immunoblotting with densitometry",
+      "pharmacological inhibition (Nec-1s, GSK'872)"
+    ],
+    "key_claim": "EseJ suppresses MLKL phosphorylation (necroptosis) and promotes TAK1 phosphorylation in J774A.1 macrophages in both WT and fimA/fimH-null backgrounds, and RIPK3 kinase inhibition (GSK'872, unlike RIPK1 kinase inhibitor Nec-1s) reduces cleaved caspase-1, abolishes p-MLKL, and elevates cleaved caspase-3 during \u0394eseJ infection.",
+    "quantitative_or_control_evidence": "Densitometry normalized to actin across three independent experiments (Fig. 4a-l): \u0394eseJ, \u0394eseJ\u0394fimA, and \u0394eseJ\u0394fimH showed significantly higher p-MLKL (*P < 0.05 to **P < 0.01) and lower p-TAK1 (*P < 0.05 to ***P < 0.001) vs respective controls; GSK'872 (100 uM) reduced p20 (**P < 0.01), abolished p-MLKL (***P < 0.001), and raised cleaved caspase-3 (***P < 0.001), while Nec-1s (250 uM) showed NS differences.",
+    "section_locator": "Results, Figure 4a-l, pages 4, 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC12494976",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12494976/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "A dramatically decreased level of p-TAK1 was detected in J774A.1 cells infected with the \u0394eseJ strain compared to theWT strain or the\u0394eseJ[eseJ] strain",
+      "fields": {
+        "key_claim": {
+          "target_text": "A dramatically decreased level of p-TAK1 was detected in J774A.1 cells infected with the \u0394eseJ strain compared to theWT strain or the\u0394eseJ[eseJ] strain",
+          "page_number": 4,
+          "box": {
+            "x": 0.5109,
+            "y": 0.7908,
+            "width": 0.4355,
+            "height": 0.0431
+          },
+          "rects": [
+            {
+              "x": 0.7925,
+              "y": 0.7908,
+              "width": 0.1539,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.8035,
+              "width": 0.4352,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5109,
+              "y": 0.8179,
+              "width": 0.2947,
+              "height": 0.016
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EseJ",
+          "normalized": [
+            "EseJ"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.3371,
+            "y": 0.7095,
+            "width": 0.1318,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.3371,
+              "y": 0.7095,
+              "width": 0.1318,
+              "height": 0.016
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 1,
+          "box": {
+            "x": 0.0633,
+            "y": 0.6283,
+            "width": 0.207,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.6283,
+              "width": 0.207,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "no difference was detected in RIPK1 inhibitor (Nec-1) pre-treatment.",
+          "page_number": 4,
+          "box": {
+            "x": 0.5109,
+            "y": 0.7095,
+            "width": 0.4353,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.8399,
+              "y": 0.7095,
+              "width": 0.1063,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7231,
+              "width": 0.2999,
+              "height": 0.016
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "p-MLKL",
+          "normalized": [
+            "MLKL",
+            "TAK1",
+            "RIPK3"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.6779,
+            "y": 0.6148,
+            "width": 0.058,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.6779,
+              "y": 0.6148,
+              "width": 0.058,
+              "height": 0.016
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "indicating that EseJ enhances TAK1 phosphorylation.",
+          "page_number": 4,
+          "box": {
+            "x": 0.5109,
+            "y": 0.8179,
+            "width": 0.4354,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.8816,
+              "y": 0.8179,
+              "width": 0.0647,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.8315,
+              "width": 0.2561,
+              "height": 0.016
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12494976-C5",
+    "paper_id": "PMC12494976",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s42003-025-08823-0",
+    "pmid": "41044169",
+    "pmcid": "PMC12494976",
+    "title": "T3SS effector EseJ in Edwardsiella piscicida inhibits PANoptosis in macrophages.",
+    "authors": [
+      "He TT",
+      "Tang PY",
+      "Jiang XL",
+      "Sun SS",
+      "Nie P",
+      "Xie HX"
+    ],
+    "journal": "Communications biology",
+    "pub_date": "2025-10-03",
+    "pub_year": 2025,
+    "effector_names": [
+      "EseJ"
+    ],
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Trichopodus trichopterus",
+      "Siniperca chuatsi"
+    ],
+    "assay_systems": [
+      "murine J774A.1 macrophage endogenous immunoprecipitation and IL-1\u03b2 ELISA assay"
+    ],
+    "host_targets_or_substrates": [
+      "NLRP3",
+      "caspase-8",
+      "RIPK1"
+    ],
+    "biochemical_activity_or_function": "Inhibits assembly of the endogenous NLRP3-caspase-8-RIPK1 PANoptosome while promoting IL-1\u03b2 secretion from infected macrophages.",
+    "experimental_methods": [
+      "endogenous NLRP3 co-immunoprecipitation",
+      "immunoblotting with densitometry",
+      "mouse IL-1\u03b2 ELISA"
+    ],
+    "key_claim": "EseJ inhibits assembly of the endogenous NLRP3-caspase-8-RIPK1 PANoptosome in MCC950-pretreated J774A.1 macrophages while promoting secreted IL-1\u03b2 levels in both WT and type 1 fimbria-null (\u0394fimA, \u0394fimH) backgrounds.",
+    "quantitative_or_control_evidence": "Co-IP of endogenous NLRP3 across 3 independent experiments (Fig. 4m, n) showed significantly stronger caspase-8 (**P < 0.01) and RIPK1 (*P < 0.05) association in \u0394eseJ + MCC950 vs WT + MCC950 and uninfected controls; at 5 hpi, IL-1\u03b2 ELISA (Fig. 4o, p; 5 repeats) showed drastically reduced secretion in \u0394eseJ vs WT/\u0394eseJ[eseJ] and \u0394eseJ\u0394fimA/\u0394eseJ\u0394fimH vs \u0394fimA/\u0394fimH (***P < 0.001).",
+    "section_locator": "Results, Figure 4m-p, pages 4-5, 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC12494976",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12494976/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "NLRP3-caspase-8-RIPK1 PANoptosome",
+      "fields": {
+        "key_claim": {
+          "target_text": "This result demonstrates that EseJ inhibits the assembly of the NLRP3-caspase-8-RIPK1 PANoptosome.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0633,
+            "y": 0.7908,
+            "width": 0.4353,
+            "height": 0.0431
+          },
+          "rects": [
+            {
+              "x": 0.465,
+              "y": 0.7908,
+              "width": 0.0335,
+              "height": 0.016
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8044,
+              "width": 0.4353,
+              "height": 0.016
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8179,
+              "width": 0.2078,
+              "height": 0.016
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EseJ",
+          "normalized": [
+            "EseJ"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.2235,
+            "y": 0.8044,
+            "width": 0.032,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.2235,
+              "y": 0.8044,
+              "width": 0.032,
+              "height": 0.016
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 1,
+          "box": {
+            "x": 0.0633,
+            "y": 0.6283,
+            "width": 0.207,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.6283,
+              "width": 0.207,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Means \u00b1 SD from five repeats for a representative experiment are shown. ***P < 0.001.",
+          "page_number": 8,
+          "box": {
+            "x": 0.5109,
+            "y": 0.2738,
+            "width": 0.3456,
+            "height": 0.0271
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.2738,
+              "width": 0.3456,
+              "height": 0.0145
+            },
+            {
+              "x": 0.5109,
+              "y": 0.2847,
+              "width": 0.1169,
+              "height": 0.0163
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NLRP3-caspase-8-RIPK1 PANoptosome",
+          "normalized": [
+            "NLRP3",
+            "caspase-8",
+            "RIPK1"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8044,
+            "width": 0.4353,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.4421,
+              "y": 0.8044,
+              "width": 0.0565,
+              "height": 0.016
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8179,
+              "width": 0.2078,
+              "height": 0.016
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "T3SS-translocated EseJ promotes IL-1\u03b2 secretion.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0633,
+            "y": 0.9127,
+            "width": 0.4302,
+            "height": 0.0297
+          },
+          "rects": [
+            {
+              "x": 0.4569,
+              "y": 0.9127,
+              "width": 0.0366,
+              "height": 0.016
+            },
+            {
+              "x": 0.0633,
+              "y": 0.9253,
+              "width": 0.2575,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  }
+]

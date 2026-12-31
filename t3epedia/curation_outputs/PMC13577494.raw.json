@@ -1,0 +1,480 @@
+[
+  {
+    "paper_id": "PMC13577494",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1014260",
+    "pmid": "42743258",
+    "pmcid": "PMC13577494",
+    "title": "The Edwardsiella T3SS effector EseJ enhances NF-κB signaling by stabilizing p65 and promoting TAK1 phosphorylation.",
+    "authors": [
+      "He TT",
+      "Tang PY",
+      "Zhao QR",
+      "Zhang J",
+      "Nie P",
+      "Yu HB",
+      "Xie HX"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2026-09-15",
+    "pub_year": 2026,
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Pelteobagrus fulvidraco",
+      "Scophthalmus maximus",
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC13577494-C1",
+    "effector_names": [
+      "EseJ"
+    ],
+    "assay_systems": [
+      "murine J774A.1 macrophage infection",
+      "confocal immunofluorescence microscopy",
+      "qRT-PCR",
+      "Luminex multiplex cytokine assay"
+    ],
+    "host_targets_or_substrates": [
+      "NF-κB p65",
+      "IKKα/β",
+      "IκBα"
+    ],
+    "biochemical_activity_or_function": "Activates NF-κB signaling, p65 nuclear translocation, and pro-inflammatory cytokine transcription/secretion without altering p65 transcript levels",
+    "experimental_methods": [
+      "in vitro bacterial infection (MOI 20 / MOI 10)",
+      "fimbriae-deleted background controls (ΔfimA, ΔfimH)",
+      "immunoblot",
+      "confocal immunofluorescence",
+      "qRT-PCR",
+      "Luminex 18-cytokine assay"
+    ],
+    "key_claim": "Compared with ΔfimA or ΔfimH controls, E. piscicida ΔeseJΔfimA and ΔeseJΔfimH induce significantly lower total p65, p-p65 (Ser536), p-IKKα/β, p-IκBα, nuclear p65 translocation, Il-1β/Il-6 transcripts, and secreted pro-inflammatory cytokines in J774A.1 macrophages without changing p65 mRNA levels.",
+    "quantitative_or_control_evidence": "3 independent experiments; densitometry Means ± SEM (***p<0.001, **p<0.01, *p<0.05); p65 qRT-PCR NS at 1 h and 3 h; nuclear p65 quantified over >=12 fields x 3 coverslips; Luminex 18-cytokine assay at MOI 10, 5 h (TNF-α, IL-1β, IL-6 largest increases; IL-3 marked NS in Fig 1H plot vs prose).",
+    "section_locator": "Results, Figure 1A-H, pages 4-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC13577494",
+      "file_path": "t3epedia/downloads/PMC13577494/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "macrophages infected with the ΔeseJΔfimA or ΔeseJΔfimH strain exhibited significantly lower levels of total p65, phosphorylated p65 (p-p65), phosphorylated IKKα/β (p-IKKα/β), and phosphorylated IκBα (p-IκBα)",
+      "fields": {
+        "key_claim": {
+          "target_text": "macrophages infected with the ΔeseJΔfimA or ΔeseJΔfimH strain exhibited significantly lower levels of total p65, phosphorylated p65 (p-p65), phosphorylated IKKα/β (p-IKKα/β), and phosphorylated IκBα (p-IκBα)",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "EseJ",
+          "normalized": [
+            "EseJ"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Graphs show the relative ratios (Means±SEM) of the detected proteins from three independent experiments. ***, p<0.001; **, p<0.01; *, p<0.05.",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "total p65, phosphorylated p65 (p-p65), phosphorylated IKKα/β",
+          "normalized": [
+            "NF-κB p65",
+            "IKKα/β",
+            "IκBα"
+          ],
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "EseJ promotes p65 stability at the protein level but does not alter its transcription.",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC13577494",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1014260",
+    "pmid": "42743258",
+    "pmcid": "PMC13577494",
+    "title": "The Edwardsiella T3SS effector EseJ enhances NF-κB signaling by stabilizing p65 and promoting TAK1 phosphorylation.",
+    "authors": [
+      "He TT",
+      "Tang PY",
+      "Zhao QR",
+      "Zhang J",
+      "Nie P",
+      "Yu HB",
+      "Xie HX"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2026-09-15",
+    "pub_year": 2026,
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Pelteobagrus fulvidraco",
+      "Scophthalmus maximus",
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC13577494-C2",
+    "effector_names": [
+      "EseJ"
+    ],
+    "assay_systems": [
+      "murine J774A.1 macrophage infection",
+      "immunoprecipitation",
+      "immunoblot analysis"
+    ],
+    "host_targets_or_substrates": [
+      "NF-κB p65"
+    ],
+    "biochemical_activity_or_function": "Suppresses K48-linked polyubiquitination and proteasomal degradation of endogenous p65 during macrophage infection",
+    "experimental_methods": [
+      "proteasome inhibition (MG132, 20 µM)",
+      "autophagy inhibition (3-MA, 5 mM)",
+      "carpaine treatment (2.0 µM)",
+      "complementation (ΔeseJΔfimH[eseJ])",
+      "endogenous p65 IP + anti-K48-Ub immunoblot"
+    ],
+    "key_claim": "In J774A.1 macrophages infected with E. piscicida (MOI 20, 3 h), the lower total and phosphorylated p65 levels caused by eseJ deletion are abolished by MG132 (but not 3-MA), restored by eseJ complementation, and accompanied by elevated K48-linked ubiquitination of endogenous p65.",
+    "quantitative_or_control_evidence": "3 independent experiments (Means ± SEM, normalized to actin); Fig 2B ***p<0.001 for untreated and 3-MA, NS for MG132; Fig 2C-D ΔeseJΔfimH[eseJ] rescues p65/p-p65 (note Fig 2D legend says *** vs * symbols plotted on graph); Fig 2E shows higher K48-Ub-p65 in ΔeseJΔfimH vs ΔfimH with MG132.",
+    "section_locator": "Results, Figure 2A-E, pages 4 and 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC13577494",
+      "file_path": "t3epedia/downloads/PMC13577494/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Significantly higher levels of K48-ubiquitinated p65 were detected in J774A.1 macrophages infected with ΔeseJΔfimH strain compared to those infected with ΔfimH strain (Fig 2E)",
+      "fields": {
+        "key_claim": {
+          "target_text": "Significantly higher levels of K48-ubiquitinated p65 were detected in J774A.1 macrophages infected with ΔeseJΔfimH strain compared to those infected with ΔfimH strain (Fig 2E)",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "EseJ",
+          "normalized": [
+            "EseJ"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Graphs show the relative ratios (Means±SEM) of the detected proteins from three independent experiments. ***, p<0.001; NS, not significant.",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Endogenous p65 was immunoprecipitated, and the K48-ubiquitinated form of p65 was analyzed",
+          "normalized": [
+            "NF-κB p65"
+          ],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "linked ubiquitination and proteasomal degradation of p65.",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC13577494",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1014260",
+    "pmid": "42743258",
+    "pmcid": "PMC13577494",
+    "title": "The Edwardsiella T3SS effector EseJ enhances NF-κB signaling by stabilizing p65 and promoting TAK1 phosphorylation.",
+    "authors": [
+      "He TT",
+      "Tang PY",
+      "Zhao QR",
+      "Zhang J",
+      "Nie P",
+      "Yu HB",
+      "Xie HX"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2026-09-15",
+    "pub_year": 2026,
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Pelteobagrus fulvidraco",
+      "Scophthalmus maximus",
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC13577494-C3",
+    "effector_names": [
+      "EseJ"
+    ],
+    "assay_systems": [
+      "murine J774A.1 macrophage infection",
+      "HEK293T cell transfection",
+      "co-immunoprecipitation",
+      "cycloheximide chase assay"
+    ],
+    "host_targets_or_substrates": [
+      "NF-κB p65 (aa 312-551)"
+    ],
+    "biochemical_activity_or_function": "Binds p65 (aa 312-551) via its N-terminal domain (aa 1-242), reduces K48-linked ubiquitination of p65, and extends p65 protein half-life from 8.10 h to 20.43 h",
+    "experimental_methods": [
+      "chromosomal Flag-tag co-IP (EseJ-Flag vs EseG-Flag)",
+      "domain truncation mapping",
+      "cycloheximide (50 µM) chase",
+      "HA-Ubi-K48 co-IP"
+    ],
+    "key_claim": "EseJ interacts with p65 via its N-terminal region (aa 1-242) targeting the C-terminal region of p65 (aa 312-551), markedly reduces K48-linked ubiquitination of p65, and extends HA-p65 half-life in HEK293T cells from 8.10 h (YFP control) to 20.43 h.",
+    "quantitative_or_control_evidence": "3 independent experiments for CHX chase (Fig 4F, Means ± SEM, ***p<0.001; p65 half-life 8.10 h with YFP-3Flag vs 20.43 h with EseJ-3Flag); negative controls EseG-Flag (J774A.1), HA-YFP, EseJ(533-1359), and HA-p65(1-311).",
+    "section_locator": "Results, Figure 4A-G, pages 7-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC13577494",
+      "file_path": "t3epedia/downloads/PMC13577494/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "Densitometric analysis revealed that the p65 half-life was 8.10 h in cells expressing YFP compared to 20.43 h in those expressing EseJ",
+      "fields": {
+        "key_claim": {
+          "target_text": "Densitometric analysis revealed that the p65 half-life was 8.10 h in cells expressing YFP compared to 20.43 h in those expressing EseJ",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "EseJ",
+          "normalized": [
+            "EseJ"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Graphs show the relative ratios (Means±SEM) of the detected proteins from three independent experiments. ***, p<0.001.",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "HA-p65",
+          "normalized": [
+            "NF-κB p65 (aa 312-551)"
+          ],
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "EseJ suppresses p65 degradation by interfering with its K48-linked ubiquitination.",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC13577494",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1014260",
+    "pmid": "42743258",
+    "pmcid": "PMC13577494",
+    "title": "The Edwardsiella T3SS effector EseJ enhances NF-κB signaling by stabilizing p65 and promoting TAK1 phosphorylation.",
+    "authors": [
+      "He TT",
+      "Tang PY",
+      "Zhao QR",
+      "Zhang J",
+      "Nie P",
+      "Yu HB",
+      "Xie HX"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2026-09-15",
+    "pub_year": 2026,
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Pelteobagrus fulvidraco",
+      "Scophthalmus maximus",
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC13577494-C4",
+    "effector_names": [
+      "EseJ"
+    ],
+    "assay_systems": [
+      "murine J774A.1 macrophage infection",
+      "HEK293T cell transfection",
+      "co-immunoprecipitation",
+      "dual-luciferase NF-κB reporter assay"
+    ],
+    "host_targets_or_substrates": [
+      "TAK1",
+      "TRAF6"
+    ],
+    "biochemical_activity_or_function": "Acts as a molecular scaffold via central domain (aa 243-532) to bridge TRAF6 and TAK1, enhancing TRAF6-dependent K27-linked polyubiquitination and phosphorylation of TAK1",
+    "experimental_methods": [
+      "co-IP domain mapping",
+      "ubiquitin linkage mutagenesis (WT, K63, K48, K27)",
+      "dominant-negative TRAF6-DN (aa 289-522)",
+      "TAKinib inhibition (50 µM)",
+      "dual-luciferase NF-κB reporter"
+    ],
+    "key_claim": "Through its central domain (aa 243-532), EseJ binds endogenous TAK1 and TRAF6, strengthens TRAF6-TAK1 association, and selectively enhances TRAF6-dependent K27-linked (not K63- or K48-linked) polyubiquitination of TAK1, promoting TAK1 phosphorylation and NF-κB activation.",
+    "quantitative_or_control_evidence": "Negative controls YFP-3Flag, EseQ-3Flag, p-3Flag, EseJ(1-242), EseJ(533-1359); TAKinib (50 µM) significantly reduces p-TAK1, p-IκBα, p-p65 (Fig 3B, n=3, *p<0.05, **p<0.01); TRAF6-DN (aa 289-522) reduces K27-Ub-TAK1 (Fig 5F) and EseJ-driven NF-κB luciferase activity (Fig 5G, ***p<0.001, **p<0.01).",
+    "section_locator": "Results, Figure 3A-B and Figure 5A-G, pages 7 and 10-12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC13577494",
+      "file_path": "t3epedia/downloads/PMC13577494/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "Immunoprecipitation of endogenous TAK1 revealed a marked increase in K27-linked polyubiquitination of TAK1 in EseJ-transfected cells (Fig 5D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Immunoprecipitation of endogenous TAK1 revealed a marked increase in K27-linked polyubiquitination of TAK1 in EseJ-transfected cells (Fig 5D).",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "EseJ",
+          "normalized": [
+            "EseJ"
+          ],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the levels of K63- and K48-linked ubiquitination remained comparable between EseJ-3Flag and YFP-3Flag transfected cells.",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the EseJ243-532 aa construct retained the ability to bind both endogenous TAK1 and TRAF6 (Fig 5B).",
+          "normalized": [
+            "TAK1",
+            "TRAF6"
+          ],
+          "page_number": 10
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "EseJ promotes the K27-linked polyubiquitination of TAK1 in a TRAF6-dependent manner.",
+          "page_number": 10
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC13577494",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1014260",
+    "pmid": "42743258",
+    "pmcid": "PMC13577494",
+    "title": "The Edwardsiella T3SS effector EseJ enhances NF-κB signaling by stabilizing p65 and promoting TAK1 phosphorylation.",
+    "authors": [
+      "He TT",
+      "Tang PY",
+      "Zhao QR",
+      "Zhang J",
+      "Nie P",
+      "Yu HB",
+      "Xie HX"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2026-09-15",
+    "pub_year": 2026,
+    "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Pelteobagrus fulvidraco",
+      "Scophthalmus maximus",
+      "Homo sapiens"
+    ],
+    "claim_id": "PMC13577494-C5",
+    "effector_names": [
+      "EseJ"
+    ],
+    "assay_systems": [
+      "native fish host ex vivo leukocyte infection (Pelteobagrus fulvidraco)",
+      "zebrafish larval immersion infection (Danio rerio)"
+    ],
+    "host_targets_or_substrates": [
+      "p65",
+      "IL-1β",
+      "IL-6",
+      "TNF-α"
+    ],
+    "biochemical_activity_or_function": "Drives p65 accumulation, IL-1β cleavage, and pro-inflammatory cytokine induction ex vivo in fish leukocytes and in vivo in zebrafish larvae",
+    "experimental_methods": [
+      "head-kidney leukocyte ex vivo infection (MOI 20)",
+      "zebrafish larval immersion challenge (4 dpf, 5x10^8 CFU/mL, n=30/group)",
+      "immunoblot",
+      "qRT-PCR"
+    ],
+    "key_claim": "E. piscicida ΔeseJΔfimH induces markedly lower p65, pro-IL-1β, and cleaved IL-1β levels in primary yellow catfish head-kidney leukocytes and lower Il-1β, Il-6 (12 and 24 hpi; ns at 36 hpi), and Tnf-α transcripts in zebrafish larvae compared with ΔfimH.",
+    "quantitative_or_control_evidence": "Zebrafish immersion (n=30 larvae/group), qRT-PCR normalized to gapdh and actin (Means ± SD, ***p<0.001, **p<0.01, *p<0.05; Il-6 at 36 hpi NS). Note minor paper discrepancies: Fig 6A legend states 3 h vs Results/Methods 5 h; p.19 RNA section states 24/48 h vs Fig 6B-C/p.20 12/24/36 hpi.",
+    "section_locator": "Results, Figure 6A-C, pages 12-13",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC13577494",
+      "file_path": "t3epedia/downloads/PMC13577494/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "the expression levels of Il-1β, Il-6, and Tnf-α were significantly lower in larvae infected with ΔeseJΔfimH at each time point examined except for il-6 at 36 hpi (Fig 6C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the expression levels of Il-1β, Il-6, and Tnf-α were significantly lower in larvae infected with ΔeseJΔfimH at each time point examined except for il-6 at 36 hpi (Fig 6C).",
+          "page_number": 12
+        },
+        "effector_names": {
+          "target_text": "EseJ",
+          "normalized": [
+            "EseJ"
+          ],
+          "page_number": 12
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida PPD130/91",
+          "normalized": "Edwardsiella piscicida strain PPD130/91",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Infected larvae (n=30/group) were transferred to aseptic culture water in petri dishes.",
+          "page_number": 20
+        },
+        "host_targets_or_substrates": {
+          "target_text": "induced much lower levels of total p65, pro-IL-1β, and cleaved IL-1β compared to ΔfimH (Fig 6A).",
+          "normalized": [
+            "p65",
+            "IL-1β",
+            "IL-6",
+            "TNF-α"
+          ],
+          "page_number": 12
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "EseJ is required for E. piscicida-induced NF-κB activation and the subsequent pro-inflammatory responses.",
+          "page_number": 12
+        }
+      }
+    }
+  }
+]

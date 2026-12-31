@@ -1,0 +1,43 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.05.12.724320",
+  "doi": "10.64898/2026.05.12.724320",
+  "title": "Consensus substrate recognition of conserved bacterial virulence peptide-bond recombinase",
+  "server": "biorxiv",
+  "v1_date": "2026-05-13",
+  "bacterial_species": "Shigella spp. (OspB)",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens"
+  ],
+  "assay_systems": [
+    "mass spectrometry cleavage-site mapping (LysC, chymotrypsin, GluC)",
+    "mammalian cell expression immunoblots (pCMV-RFP-peptide-FLAG3 + Myc-OspB)",
+    "Saccharomyces cerevisiae Fas-Gal4/HIS3/URA3 activity-based deep mutational screen",
+    "PSSMSearch motif scanning",
+    "Boltz-2 structural modeling of apo, IP6-bound, and substrate-bound OspB"
+  ],
+  "effector_names": [
+    "OspB"
+  ],
+  "experimental_outputs_summary": "This concise study defines the consensus substrate recognition motif of the conserved Shigella T3SS cysteine protease and peptide-bond recombinase OspB. Mass spectrometry and alanine scanning pinpoint the yeast Tco89p cleavage site at Asp-302 (requiring Leu-297, Asp-302, and Ile-304) and show context-dependent cleavage of a VPS41 16-mer peptide versus a 120-mer polypeptide. An unbiased single-site saturation screen across P6 to the fifth prime-side subsite (P5prime) in Saccharomyces cerevisiae establishes a strong P1 preference for Asp (86.3%; Cys 13.4%) and a P6 preference for uncharged nonpolar hydrophobic residues (Leu, Met, Ile, Phe), validated by cleavage of PSSMSearch-selected human peptides from TLN1 (MS-mapped at Asp-1570), SPTN1, IQGAP1, and weakly RPTOR. Dedicated Boltz-2 structural modeling positions Tco89p, TLN1, tBID, BAX, and BAK peptides within a common binding groove adjacent to OspB active-site residues Cys-184 and His-144.",
+  "strengths": [
+    "Combines direct LC-MS cleavage-site mapping (Tco89p Asp-302 and human TLN1 Asp-1570), systematic alanine scans on Tco89p and VPS41 peptides, and a saturating P6-to-P5prime yeast Fas-Gal4/HIS3/URA3 selection screen with WT vs D302A selectivity controls (Figs. 1-2).",
+    "Cross-validates the derived consensus motif on human candidate peptides (TLN1, SPTN1, IQGAP1, RPTOR, and negative control TFAP2) as well as previously reported BH3-domain cleavage sites (tBID, BAX, BAK), and documents context sensitivity via the VPS41 16-mer vs 120-mer comparison (Fig. 1F, Fig. 2F-H).",
+    "Dedicated Boltz-2 structural modeling compares apo-OspB, IP6-bound OspB, and five substrate-peptide complexes in relation to catalytic residues Cys-184/His-144 and auxiliary residues Leu-59, Gly-63, Gly-246, and His-248 (Fig. 3)."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline, Shigella flexneri OspB is represented by its discovery as an IP6-dependent C184/H144 cysteine protease cleaving yeast Tco89p (PMC9239218). This preprint directly extends that baseline by resolving the exact P6-to-P5prime substrate specificity motif, validating cleavage of candidate human protein peptides in co-transfection assays, and modeling the substrate-binding groove across diverse substrates including tBID/BAX/BAK.",
+  "quality_tier": "Focused / Mechanistic",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": true,
+    "open_data_or_code": false,
+    "data_and_resources_note": "Structural complex models were generated with Boltz-2 (Fig. 3); motif-scan and homolog tables are referenced as Supporting Datasets S1 and S2, and external repository accession IDs or code URLs are unstated in this preprint text."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "extends_existing_effector",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Extends the curated T3Epedia OspB record (PMC9239218) with an unbiased yeast saturation screen defining the P6-to-P5prime specificity motif, MS-verified cleavage of TLN1 Asp-1570 alongside additional human peptides, and Boltz-2 substrate-groove modeling applicable to OspB homologs and bacterial effector proteases."
+  }
+}

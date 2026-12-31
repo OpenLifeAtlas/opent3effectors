@@ -1,0 +1,747 @@
+[
+  {
+    "claim_id": "PMC10232776-C1",
+    "paper_id": "PMC10232776",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2023.1179824",
+    "pmid": "37275133",
+    "pmcid": "PMC10232776",
+    "title": "Ralstonia solanacearum type III effector RipAA targets chloroplastic AtpB to modulate an incompatible interaction on Nicotiana benthamiana",
+    "authors": [
+      "Yangchen Miao",
+      "Leilei Wu",
+      "Qi Xue",
+      "Qiuyan Zhang",
+      "Huasong Zou"
+    ],
+    "journal": "Frontiers in Microbiology",
+    "pub_date": "2023-05-18",
+    "pub_year": 2023,
+    "effector_names": [
+      "RipAA"
+    ],
+    "bacterial_species": "Ralstonia solanacearum GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Agrobacterium tumefaciens GV3101 transient expression in Nicotiana benthamiana",
+      "Arabidopsis thaliana protoplast PEG transfection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Elicits hypersensitive response (HR), H2O2 accumulation, nuclear DNA degradation, SA marker induction, and JA marker suppression",
+    "experimental_methods": [
+      "Agrobacterium-mediated transient expression",
+      "trypan blue staining",
+      "DAB staining",
+      "genomic DNA electrophoresis",
+      "qRT-PCR",
+      "confocal microscopy"
+    ],
+    "key_claim": "Transient expression of Ralstonia solanacearum GMI1000 RipAA in Nicotiana benthamiana triggers a macroscopic hypersensitive response at 48 h post-infiltration accompanied by cell death, H2O2 accumulation, DNA degradation, induction of cell-death and SA marker genes (hsr203J, hin1, PR1a, NPR1), and suppression of JA marker genes (COI1, MYC2, PDF1.2).",
+    "quantitative_or_control_evidence": "Relative to empty vector pHB (set to 1; Student's t-test *P < 0.05, 3 technical replicates, 3 independent repeats at 36 hpi): hsr203J induced 1.9-fold, hin1 2.6-fold, PR1a 1.5-fold, NPR1 1.3-fold; PDF1.2 reduced by 80%.",
+    "section_locator": "Results Section 3.1, Figure 1A-D, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC10232776",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10232776/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "The plants infiltrated with GV3101 that harbored pHB:ripAA exhibited a strong visual phenotype of the HR reaction at 48 h post-infiltration (Figure 1A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The plants infiltrated with GV3101 that harbored pHB:ripAA exhibited a strong visual phenotype of the HR reaction at 48 h post-infiltration (Figure 1A).",
+          "page_number": 5,
+          "box": {
+            "x": 0.0799,
+            "y": 0.2508,
+            "width": 0.4115,
+            "height": 0.044
+          },
+          "rects": [
+            {
+              "x": 0.1035,
+              "y": 0.2508,
+              "width": 0.3879,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0799,
+              "y": 0.2652,
+              "width": 0.4115,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0799,
+              "y": 0.2795,
+              "width": 0.1855,
+              "height": 0.0152
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "pHB:ripAA",
+          "normalized": [
+            "RipAA"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.4156,
+            "y": 0.2508,
+            "width": 0.0758,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.4156,
+              "y": 0.2508,
+              "width": 0.0758,
+              "height": 0.0153
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum GMI1000",
+          "page_number": 1,
+          "box": {
+            "x": 0.6762,
+            "y": 0.395,
+            "width": 0.2438,
+            "height": 0.0146
+          },
+          "rects": [
+            {
+              "x": 0.6762,
+              "y": 0.395,
+              "width": 0.2438,
+              "height": 0.0146
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The transient expression of RipAA additionally induced the degradation of nuclear DNA in N. benthamiana (Figure 1C).",
+          "page_number": 5,
+          "box": {
+            "x": 0.401,
+            "y": 0.0893,
+            "width": 0.5204,
+            "height": 0.2342
+          },
+          "rects": [
+            {
+              "x": 0.5085,
+              "y": 0.0893,
+              "width": 0.4129,
+              "height": 0.0153
+            },
+            {
+              "x": 0.5085,
+              "y": 0.1039,
+              "width": 0.3037,
+              "height": 0.0153
+            },
+            {
+              "x": 0.401,
+              "y": 0.3083,
+              "width": 0.0905,
+              "height": 0.0152
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The transcript level of PDF1.2 was reduced by 80% compared with the control (Figure 1D).",
+          "page_number": 5,
+          "box": {
+            "x": 0.5085,
+            "y": 0.2207,
+            "width": 0.4115,
+            "height": 0.0444
+          },
+          "rects": [
+            {
+              "x": 0.827,
+              "y": 0.2207,
+              "width": 0.093,
+              "height": 0.0152
+            },
+            {
+              "x": 0.5085,
+              "y": 0.2353,
+              "width": 0.4115,
+              "height": 0.0153
+            },
+            {
+              "x": 0.5085,
+              "y": 0.2499,
+              "width": 0.0842,
+              "height": 0.0152
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10232776-C2",
+    "paper_id": "PMC10232776",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2023.1179824",
+    "pmid": "37275133",
+    "pmcid": "PMC10232776",
+    "title": "Ralstonia solanacearum type III effector RipAA targets chloroplastic AtpB to modulate an incompatible interaction on Nicotiana benthamiana",
+    "authors": [
+      "Yangchen Miao",
+      "Leilei Wu",
+      "Qi Xue",
+      "Qiuyan Zhang",
+      "Huasong Zou"
+    ],
+    "journal": "Frontiers in Microbiology",
+    "pub_date": "2023-05-18",
+    "pub_year": 2023,
+    "effector_names": [
+      "RipAA"
+    ],
+    "bacterial_species": "Ralstonia solanacearum GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Agrobacterium tumefaciens GV3101 transient expression in Nicotiana benthamiana"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Requires intact C-terminal 14 amino acids (residues 217\u2013230) to induce HR",
+    "experimental_methods": [
+      "C-terminal truncation mutagenesis",
+      "Agrobacterium-mediated transient expression",
+      "RaptorX structure prediction"
+    ],
+    "key_claim": "Deleting the C-terminal 14 amino acids of RipAA (230 aa full-length) completely abolishes its ability to induce a hypersensitive response in Nicotiana benthamiana.",
+    "quantitative_or_control_evidence": "Five C-terminal truncations (RipAA1-216, RipAA1-196, RipAA1-166, RipAA1-125/126, RipAA1-89) all failed to trigger macroscopic HR at 2 days post-agroinfiltration vs full-length RipAA positive control (triplicate, repeated three times).",
+    "section_locator": "Results Section 3.2, Figure 2B-C, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC10232776",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10232776/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Deletion of the last 14 amino acids at the C-terminus resulted in a complete loss of the ability to induce HR (Figure 2C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Deletion of the last 14 amino acids at the C-terminus resulted in a complete loss of the ability to induce HR (Figure 2C).",
+          "page_number": 6,
+          "box": {
+            "x": 0.508,
+            "y": 0.4592,
+            "width": 0.4115,
+            "height": 0.0437
+          },
+          "rects": [
+            {
+              "x": 0.6739,
+              "y": 0.4592,
+              "width": 0.2456,
+              "height": 0.0152
+            },
+            {
+              "x": 0.508,
+              "y": 0.4734,
+              "width": 0.4115,
+              "height": 0.0153
+            },
+            {
+              "x": 0.508,
+              "y": 0.4877,
+              "width": 0.1073,
+              "height": 0.0152
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipAA",
+          "normalized": [
+            "RipAA"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.5314,
+            "y": 0.4592,
+            "width": 0.049,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.5314,
+              "y": 0.4592,
+              "width": 0.049,
+              "height": 0.0152
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum GMI1000",
+          "page_number": 1,
+          "box": {
+            "x": 0.6762,
+            "y": 0.395,
+            "width": 0.2438,
+            "height": 0.0146
+          },
+          "rects": [
+            {
+              "x": 0.6762,
+              "y": 0.395,
+              "width": 0.2438,
+              "height": 0.0146
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the C-terminus was absolutely required for RipAA to induce HR.",
+          "page_number": 6,
+          "box": {
+            "x": 0.508,
+            "y": 0.445,
+            "width": 0.4115,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.6646,
+              "y": 0.445,
+              "width": 0.2549,
+              "height": 0.0153
+            },
+            {
+              "x": 0.508,
+              "y": 0.4592,
+              "width": 0.167,
+              "height": 0.0152
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The experiments were conducted in triplicate, and repeated three times.",
+          "page_number": 5,
+          "box": {
+            "x": 0.3993,
+            "y": 0.8837,
+            "width": 0.3931,
+            "height": 0.0124
+          },
+          "rects": [
+            {
+              "x": 0.3993,
+              "y": 0.8837,
+              "width": 0.3931,
+              "height": 0.0124
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10232776-C3",
+    "paper_id": "PMC10232776",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2023.1179824",
+    "pmid": "37275133",
+    "pmcid": "PMC10232776",
+    "title": "Ralstonia solanacearum type III effector RipAA targets chloroplastic AtpB to modulate an incompatible interaction on Nicotiana benthamiana",
+    "authors": [
+      "Yangchen Miao",
+      "Leilei Wu",
+      "Qi Xue",
+      "Qiuyan Zhang",
+      "Huasong Zou"
+    ],
+    "journal": "Frontiers in Microbiology",
+    "pub_date": "2023-05-18",
+    "pub_year": 2023,
+    "effector_names": [
+      "RipAA"
+    ],
+    "bacterial_species": "Ralstonia solanacearum GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae AH109 yeast two-hybrid assay",
+      "E. coli BL21(DE3) recombinant GST pull-down assay",
+      "Nicotiana benthamiana GFP-Trap co-IP/MS"
+    ],
+    "host_targets_or_substrates": [
+      "chloroplastic AtpB"
+    ],
+    "biochemical_activity_or_function": "Directly interacts with host chloroplastic ATP synthase \u03b2 subunit (AtpB)",
+    "experimental_methods": [
+      "Y2H library screen and pairwise validation",
+      "GST pull-down",
+      "GFP-Trap co-immunoprecipitation",
+      "mass spectrometry"
+    ],
+    "key_claim": "RipAA interacts with Nicotiana benthamiana chloroplastic AtpB (1494-bp ORF encoding the ATP synthase \u03b2 subunit) in yeast two-hybrid, in vitro GST pull-down, and in vivo GFP-Trap co-immunoprecipitation/mass spectrometry assays.",
+    "quantitative_or_control_evidence": "Duplicate positive clones from Y2H library matched chloroplastic atpB and re-confirmed on SD/-Ade/-Leu/-Trp/-His + 20 \u00b5g/mL X-\u03b1-gal (positive control NbDDX3/SDE1, repeated 3 times); GST-AtpB pulled down MBP-RipAA vs GST control (3 repeats); Co-IP/MS identified chloroplastic AtpB with highest coverage at 67% (>30% threshold across 3 repeats).",
+    "section_locator": "Results Section 3.3, Figure 3A-B, pages 6-7",
+    "data_accessions_or_code": [
+      "NCBI:OQ786162"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC10232776",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10232776/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Compared with the control sample from the GST tag, GST-AtpB successfully pulled down MBP-RipAA (Figure 3B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Compared with the control sample from the GST tag, GST-AtpB successfully pulled down MBP-RipAA (Figure 3B).",
+          "page_number": 6,
+          "box": {
+            "x": 0.508,
+            "y": 0.7504,
+            "width": 0.4115,
+            "height": 0.0437
+          },
+          "rects": [
+            {
+              "x": 0.6929,
+              "y": 0.7504,
+              "width": 0.2266,
+              "height": 0.0152
+            },
+            {
+              "x": 0.508,
+              "y": 0.7646,
+              "width": 0.4115,
+              "height": 0.0153
+            },
+            {
+              "x": 0.508,
+              "y": 0.7789,
+              "width": 0.0823,
+              "height": 0.0152
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipAA",
+          "normalized": [
+            "RipAA"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.3246,
+            "y": 0.3542,
+            "width": 0.0382,
+            "height": 0.0124
+          },
+          "rects": [
+            {
+              "x": 0.3246,
+              "y": 0.3542,
+              "width": 0.0382,
+              "height": 0.0124
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum GMI1000",
+          "page_number": 1,
+          "box": {
+            "x": 0.6762,
+            "y": 0.395,
+            "width": 0.2438,
+            "height": 0.0146
+          },
+          "rects": [
+            {
+              "x": 0.6762,
+              "y": 0.395,
+              "width": 0.2438,
+              "height": 0.0146
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "chloroplastic AtpB",
+          "normalized": [
+            "chloroplastic AtpB"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.3824,
+            "y": 0.3542,
+            "width": 0.1074,
+            "height": 0.0124
+          },
+          "rects": [
+            {
+              "x": 0.3824,
+              "y": 0.3542,
+              "width": 0.1074,
+              "height": 0.0124
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "physical interaction between RipAA and chloroplastic AtpB.",
+          "page_number": 6,
+          "box": {
+            "x": 0.508,
+            "y": 0.7219,
+            "width": 0.4115,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.7357,
+              "y": 0.7219,
+              "width": 0.1838,
+              "height": 0.0152
+            },
+            {
+              "x": 0.508,
+              "y": 0.7362,
+              "width": 0.1958,
+              "height": 0.0152
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The chloroplastic AtpB had the highest coverage at 67%",
+          "page_number": 7,
+          "box": {
+            "x": 0.1384,
+            "y": 0.8756,
+            "width": 0.3531,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.1384,
+              "y": 0.8756,
+              "width": 0.3531,
+              "height": 0.0152
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10232776-C4",
+    "paper_id": "PMC10232776",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2023.1179824",
+    "pmid": "37275133",
+    "pmcid": "PMC10232776",
+    "title": "Ralstonia solanacearum type III effector RipAA targets chloroplastic AtpB to modulate an incompatible interaction on Nicotiana benthamiana",
+    "authors": [
+      "Yangchen Miao",
+      "Leilei Wu",
+      "Qi Xue",
+      "Qiuyan Zhang",
+      "Huasong Zou"
+    ],
+    "journal": "Frontiers in Microbiology",
+    "pub_date": "2023-05-18",
+    "pub_year": 2023,
+    "effector_names": [
+      "RipAA"
+    ],
+    "bacterial_species": "Ralstonia solanacearum GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "TRV-mediated virus-induced gene silencing (VIGS) in Nicotiana benthamiana",
+      "leaf infiltration",
+      "petiole inoculation",
+      "soil-soaking bacterial wilt assay"
+    ],
+    "host_targets_or_substrates": [
+      "chloroplastic AtpB"
+    ],
+    "biochemical_activity_or_function": "Requires host chloroplastic AtpB for HR induction and incompatible interaction with GMI1000",
+    "experimental_methods": [
+      "TRV-VIGS knockdown",
+      "qRT-PCR",
+      "Agrobacterium transient expression",
+      "pathogenicity assays"
+    ],
+    "key_claim": "TRV-mediated silencing of chloroplastic atpB in Nicotiana benthamiana abolishes RipAA-induced HR across OD600 = 0.2, 0.1, and 0.05, converts the incompatible interaction with wild-type GMI1000 into water-soaking and wilt symptoms, and increases bacterial wilt susceptibility to R. solanacearum strain FJ1003.",
+    "quantitative_or_control_evidence": "Relative to TRV2:gfp control (4 repeats, 5 plants/repeat for VIGS HR; 4 repeats \u00d7 40 plants/line for FJ1003 soil drench, Student's t-test *P < 0.05): atpB transcript reported reduced by 74% in text (Fig. 4A bar shows ~63% reduction to ~0.37); FJ1003 disease index significantly elevated from day 10 to 22 dpi (reaching 100 in TRV:atpB vs ~77 in TRV2:gfp).",
+    "section_locator": "Results Section 3.4, Figure 4A-F, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC10232776",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10232776/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "No macroscopic HR reaction was detected from the infiltration areas in TRV:atpB plant leaves.",
+      "fields": {
+        "key_claim": {
+          "target_text": "No macroscopic HR reaction was detected from the infiltration areas in TRV:atpB plant leaves.",
+          "page_number": 8,
+          "box": {
+            "x": 0.0795,
+            "y": 0.5872,
+            "width": 0.4115,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.2661,
+              "y": 0.5872,
+              "width": 0.2249,
+              "height": 0.0152
+            },
+            {
+              "x": 0.0795,
+              "y": 0.6013,
+              "width": 0.4115,
+              "height": 0.0153
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipAA",
+          "normalized": [
+            "RipAA"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.1713,
+            "y": 0.5588,
+            "width": 0.049,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.1713,
+              "y": 0.5588,
+              "width": 0.049,
+              "height": 0.0152
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum GMI1000",
+          "page_number": 1,
+          "box": {
+            "x": 0.6762,
+            "y": 0.395,
+            "width": 0.2438,
+            "height": 0.0146
+          },
+          "rects": [
+            {
+              "x": 0.6762,
+              "y": 0.395,
+              "width": 0.2438,
+              "height": 0.0146
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "chloroplastic atpB",
+          "normalized": [
+            "chloroplastic AtpB"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.7935,
+            "y": 0.7324,
+            "width": 0.081,
+            "height": 0.0124
+          },
+          "rects": [
+            {
+              "x": 0.7935,
+              "y": 0.7324,
+              "width": 0.081,
+              "height": 0.0124
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "infiltration of GMI1000 caused a water soaking-like phenotype in the TRV:atpB plant leaves",
+          "page_number": 8,
+          "box": {
+            "x": 0.0795,
+            "y": 0.644,
+            "width": 0.4115,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.2767,
+              "y": 0.644,
+              "width": 0.2143,
+              "height": 0.0152
+            },
+            {
+              "x": 0.0795,
+              "y": 0.6581,
+              "width": 0.3824,
+              "height": 0.0153
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Each point represents the mean of four independent repeats with 40 plants per line.",
+          "page_number": 7,
+          "box": {
+            "x": 0.1004,
+            "y": 0.743,
+            "width": 0.7934,
+            "height": 0.0231
+          },
+          "rects": [
+            {
+              "x": 0.4638,
+              "y": 0.743,
+              "width": 0.43,
+              "height": 0.0124
+            },
+            {
+              "x": 0.1004,
+              "y": 0.7537,
+              "width": 0.0287,
+              "height": 0.0124
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,905 @@
+[
+  {
+    "claim_id": "biorxiv_10.1101_2025.09.18.677024-C1",
+    "paper_id": "biorxiv_10.1101_2025.09.18.677024",
+    "preprint_id": "biorxiv_10.1101_2025.09.18.677024",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2025.09.18.677024",
+    "server": "biorxiv",
+    "v1_date": "2025-09-18",
+    "title": "Enteropathogenic Escherichia coli manipulates the host exocyst complex to enhance pedestal formation",
+    "authors": [
+      "Herath TU",
+      "Dahanayake P",
+      "Mortuza R",
+      "Gianfelice A",
+      "Rehman A",
+      "Bostina M",
+      "Deng W",
+      "Santos AS",
+      "Finlay BB",
+      "Ireton K"
+    ],
+    "effector_names": [
+      "Tir"
+    ],
+    "bacterial_species": "Enteropathogenic Escherichia coli O127:H6 strains E2348/69 and JPN15",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell infection with exofacial VAMP3-EGFP confocal microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "VAMP3-positive recycling-endosome exocytic vesicles"
+    ],
+    "biochemical_activity_or_function": "T3SS-, intimin-, Tir-, and Tir-Y474-dependent stimulation of polarized host exocytosis at EPEC plasma-membrane pedestals",
+    "experimental_methods": [
+      "exofacial VAMP3-EGFP anti-GFP immunofluorescence without permeabilization",
+      "cytosolic actin-EGFP plasma-membrane integrity control",
+      "isogenic deletion mutagenesis (ΔescN, Δtir, Δeae) and Tir Y474F complementation",
+      "confocal microscopy fold-enrichment (FE) quantification"
+    ],
+    "key_claim": "Enteropathogenic E. coli E2348/69 stimulates polarized exocytosis at HeLa cell pedestals (mean VAMP3-EGFP fold enrichment 1.95 across 59 pedestals), requiring a functional T3SS (escN), intimin (eae), Tir, and Tir tyrosine-474 (Y474F), whereas the BFP virulence plasmid (strain JPN15) is dispensable.",
+    "quantitative_or_control_evidence": "Mean FE = 1.95 across 59 pedestals (Fig. 1C); cytosolic actin-EGFP negative control not detected without detergent permeabilization (Fig. 1B-C). ΔescN, Δtir, and Δeae significantly reduce FE relative to WT SmR or NalR strains (n = 3 experiments, ~40 pedestals per condition per experiment, *, P < 0.05; JPN15 NS vs WT; Fig. 2B). Tir Y474F fails to restore exocytosis (Fig. S1).",
+    "section_locator": "Results, Figures 1-2, Figure S1, pages 6-8 and 25-26",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Establishes T3SS/Tir-Y474-dependent localized exocytosis at EPEC pedestals using permeabilization controls (actin-EGFP), isogenic mutants (ΔescN, Δtir, Δeae), BFP-free JPN15, and Tir Y474F complementation—both EPEC effectors and exocyst-driven exocytosis are absent from T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.1101_2025.09.18.677024",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.1101/2025.09.18.677024",
+      "file_path": "t3epreprints/downloads/10.1101_2025.09.18.677024/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "The mean FE value for ~ 60 pedestals produced by EPEC was 1.95, indicating a nearly two-fold stimulation of exocytosis in these structures (Fig. 1C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The mean FE value for ~ 60 pedestals produced by EPEC was 1.95, indicating a nearly two-fold stimulation of exocytosis in these structures (Fig. 1C).",
+          "page_number": 7,
+          "box": {
+            "x": 0.1479,
+            "y": 0.5124,
+            "width": 0.7045,
+            "height": 0.0833
+          },
+          "rects": [
+            {
+              "x": 0.4426,
+              "y": 0.5124,
+              "width": 0.4098,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.5452,
+              "width": 0.7042,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.578,
+              "width": 0.1692,
+              "height": 0.0177
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "The results indicate that the strain expressing Tyr474F was unable to support induction of exocytosis (Fig. S1).",
+          "normalized": [
+            "Tir"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.1479,
+            "y": 0.6436,
+            "width": 0.7043,
+            "height": 0.0505
+          },
+          "rects": [
+            {
+              "x": 0.5553,
+              "y": 0.6436,
+              "width": 0.2969,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.6764,
+              "width": 0.6466,
+              "height": 0.0177
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "enteropathogenic E. coli strain O127:H6 E2348/69",
+          "normalized": "Enteropathogenic Escherichia coli O127:H6 strains E2348/69 and JPN15",
+          "page_number": 16,
+          "box": {
+            "x": 0.1479,
+            "y": 0.5124,
+            "width": 0.7043,
+            "height": 0.0505
+          },
+          "rects": [
+            {
+              "x": 0.4884,
+              "y": 0.5124,
+              "width": 0.3639,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.5452,
+              "width": 0.0852,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Measurement of FE values in regions with bound bacteria indicated that the ∆escN, ∆tir, and ∆eae strains were each unable to stimulate exocytosis (Fig. 2B).",
+          "page_number": 8,
+          "box": {
+            "x": 0.1479,
+            "y": 0.1847,
+            "width": 0.7042,
+            "height": 0.0505
+          },
+          "rects": [
+            {
+              "x": 0.2127,
+              "y": 0.1847,
+              "width": 0.6394,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.2174,
+              "width": 0.6609,
+              "height": 0.0179
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.1101_2025.09.18.677024-C2",
+    "paper_id": "biorxiv_10.1101_2025.09.18.677024",
+    "preprint_id": "biorxiv_10.1101_2025.09.18.677024",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2025.09.18.677024",
+    "server": "biorxiv",
+    "v1_date": "2025-09-18",
+    "title": "Enteropathogenic Escherichia coli manipulates the host exocyst complex to enhance pedestal formation",
+    "authors": [
+      "Herath TU",
+      "Dahanayake P",
+      "Mortuza R",
+      "Gianfelice A",
+      "Rehman A",
+      "Bostina M",
+      "Deng W",
+      "Santos AS",
+      "Finlay BB",
+      "Ireton K"
+    ],
+    "effector_names": [
+      "Tir"
+    ],
+    "bacterial_species": "Enteropathogenic Escherichia coli O127:H6 strain JPN15",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell RNAi knockdown infection assay (EPEC JPN15)"
+    ],
+    "host_targets_or_substrates": [
+      "Sec3",
+      "Sec6",
+      "Sec8",
+      "Sec10",
+      "Exo70",
+      "VAMP3",
+      "Stx4",
+      "Arp3"
+    ],
+    "biochemical_activity_or_function": "Tir-dependent recruitment of the exocyst complex (Exo70) and SNARE proteins (VAMP3, Stx4) drives pedestal exocytosis and contributes additively with Arp2/3-mediated actin polymerization to pedestal formation",
+    "experimental_methods": [
+      "siRNA knockdown with Western blot verification (Sec3, Sec6, Sec8, Sec10, Exo70, VAMP3, Stx4, Arp3)",
+      "dual exocyst/SNARE + Arp3 co-depletion epistasis",
+      "confocal microscopy quantification of pedestal efficiency, VAMP3-EGFP FE, EGFP-Exo70 FE, and F-actin FE"
+    ],
+    "key_claim": "Depleting exocyst subunits (Sec3, Sec6, Sec8, Sec10, Exo70) or SNAREs (VAMP3, Stx4) in HeLa cells impairs EPEC JPN15 pedestal formation efficiency and pedestal exocytosis while preserving F-actin accumulation, and co-depleting Sec3, Exo70, or VAMP3 with Arp3 lowers the fraction of bacteria forming pedestals beyond Arp3 depletion alone.",
+    "quantitative_or_control_evidence": "Single RNAi: ~20-50% decrease in cell-associated bacteria with pedestals and ~30-80% decrease in cells with >5 pedestals (n = 3-4 experiments, *, P < 0.05 vs control siRNA; Fig. 3B); Western blot confirmation (Fig. S2). EGFP-Exo70 enriched in WT JPN15 pedestals but not Δtir (n = 3, ~30 pedestals/condition; Fig. 4). F-actin FE increased 7-20% under Sec6, Sec8, Sec10, Exo70, VAMP3, or Stx4 siRNA (n = 3, ~120-200 pedestals; Fig. 6). Co-depletion (n = 3; Fig. 7E): Sec3+Arp3, Exo70+Arp3, and VAMP3+Arp3 all reduced bacteria with pedestals (*, P < 0.05 vs Arp3 alone); cells with >5 pedestals significant for Sec3+Arp3 and VAMP3+Arp3 (*), NS for Exo70+Arp3.",
+    "section_locator": "Results, Figures 3-7, Figure S2, pages 8-11 and 26-28",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Uses a seven-gene exocyst/SNARE RNAi panel with Western blot verification, Tir-deletion localization control, F-actin enrichment assay, and Arp3 co-depletion epistasis to separate polarized exocytosis from actin polymerization during pedestal biogenesis."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.1101_2025.09.18.677024",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.1101/2025.09.18.677024",
+      "file_path": "t3epreprints/downloads/10.1101_2025.09.18.677024/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "siRNA-induced depletion of exocyst components, VAMP3, or Stx4 caused a ~ 20-50% decrease in the percentage of cell-associated bacteria that made pedestals (Fig. 3B part i) and a ~ 30-80% reduction in the proportion of host cells with more than 5 pedestals (Fig. 3B part ii).",
+      "fields": {
+        "key_claim": {
+          "target_text": "siRNA-induced depletion of exocyst components, VAMP3, or Stx4 caused a ~ 20-50% decrease in the percentage of cell-associated bacteria that made pedestals (Fig. 3B part i) and a ~ 30-80% reduction in the proportion of host cells with more than 5 pedestals (Fig. 3B part ii).",
+          "page_number": 9,
+          "box": {
+            "x": 0.1479,
+            "y": 0.8075,
+            "width": 0.7043,
+            "height": 0.0833
+          },
+          "rects": [
+            {
+              "x": 0.7189,
+              "y": 0.8075,
+              "width": 0.1333,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.8403,
+              "width": 0.7042,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.8731,
+              "width": 0.7043,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "When HeLa cells were co-depleted for Sec3, Exo70, or VAMP3 along with Arp3, protrusion formation decreased relative to depletion of Arp3 alone (Fig. 7).",
+          "page_number": 11,
+          "box": {
+            "x": 0.1479,
+            "y": 0.1519,
+            "width": 0.7043,
+            "height": 0.0833
+          },
+          "rects": [
+            {
+              "x": 0.4741,
+              "y": 0.1519,
+              "width": 0.3779,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.1847,
+              "width": 0.7043,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.2175,
+              "width": 0.2721,
+              "height": 0.0177
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the exocyst component Exo70 is enriched in pedestals made by WT JPN15, but does not accumulate around ∆tir mutant bacteria",
+          "normalized": [
+            "Sec3",
+            "Sec6",
+            "Sec8",
+            "Sec10",
+            "Exo70",
+            "VAMP3",
+            "Stx4",
+            "Arp3"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.1479,
+            "y": 0.3158,
+            "width": 0.7046,
+            "height": 0.0833
+          },
+          "rects": [
+            {
+              "x": 0.5572,
+              "y": 0.3158,
+              "width": 0.2946,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.3485,
+              "width": 0.7046,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1479,
+              "y": 0.3814,
+              "width": 0.1337,
+              "height": 0.0177
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Strain JPN15, which lacks a BFP, and isogenic strains deleted for espH or tir",
+          "normalized": "Enteropathogenic Escherichia coli O127:H6 strain JPN15",
+          "page_number": 16,
+          "box": {
+            "x": 0.1479,
+            "y": 0.7092,
+            "width": 0.704,
+            "height": 0.0505
+          },
+          "rects": [
+            {
+              "x": 0.6095,
+              "y": 0.7092,
+              "width": 0.2424,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.7419,
+              "width": 0.398,
+              "height": 0.0177
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.1101_2025.09.18.677024-C3",
+    "paper_id": "biorxiv_10.1101_2025.09.18.677024",
+    "preprint_id": "biorxiv_10.1101_2025.09.18.677024",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2025.09.18.677024",
+    "server": "biorxiv",
+    "v1_date": "2025-09-18",
+    "title": "Enteropathogenic Escherichia coli manipulates the host exocyst complex to enhance pedestal formation",
+    "authors": [
+      "Herath TU",
+      "Dahanayake P",
+      "Mortuza R",
+      "Gianfelice A",
+      "Rehman A",
+      "Bostina M",
+      "Deng W",
+      "Santos AS",
+      "Finlay BB",
+      "Ireton K"
+    ],
+    "effector_names": [
+      "EspH",
+      "Map",
+      "NleA",
+      "EspF"
+    ],
+    "bacterial_species": "Enteropathogenic Escherichia coli O127:H6 strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell infection screen of 14 isogenic effector deletion mutants with exofacial VAMP3-EGFP confocal microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "VAMP3-positive recycling-endosome exocytic vesicles"
+    ],
+    "biochemical_activity_or_function": "Differential contribution of four EPEC T3SS effectors (EspH strongest, plus NleA, Map, and EspF) to stimulation of polarized exocytosis in pedestals",
+    "experimental_methods": [
+      "systematic 14-effector in-frame deletion mutant screen",
+      "exofacial VAMP3-EGFP immunofluorescence and confocal FE quantification"
+    ],
+    "key_claim": "Across 14 BFP-positive EPEC E2348/69 T3SS effector deletion mutants screened in HeLa cells, ΔespH, Δmap, ΔnleA, and ΔespF significantly decrease exofacial VAMP3-EGFP enrichment in pedestals relative to WT (with ΔespH showing the largest defect), whereas the remaining 10 mutants (ΔespL, ΔnleB1, ΔnleB2, ΔnleC, ΔnleD, ΔnleE, ΔnleG, ΔnleH1, ΔnleJ, ΔespG) induce WT-like exocytosis.",
+    "quantitative_or_control_evidence": "Mean FE ± SD of 52-83 pedestals per condition compared against isogenic WT SmR or NalR strains (*, P < 0.05; Fig. 8B). ΔespH and ΔnleA reduce mean FE to ~1.1 vs ~2.0 WT SmR; Δmap ~1.5; ΔespF ~1.6 vs ~2.0 WT NalR.",
+    "section_locator": "Results, Figure 8A-B, Figure S3, pages 11 and 28-29",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Screens 14 isogenic effector knockouts (52-83 pedestals per condition) against matched WT antibiotic-marked backgrounds, pinpointing EspH, NleA, Map, and EspF as exocytosis-promoting EPEC effectors absent from T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.1101_2025.09.18.677024",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.1101/2025.09.18.677024",
+      "file_path": "t3epreprints/downloads/10.1101_2025.09.18.677024/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "mutant strains deleted for espH, map, nleA, or espF genes were partly defective in stimulation of exocytosis in pedestals (Figure 8). Of these four mutant strains, the ∆espH strain exhibited the greatest defect in enhancement of exocytosis.",
+      "fields": {
+        "key_claim": {
+          "target_text": "mutant strains deleted for espH, map, nleA, or espF genes were partly defective in stimulation of exocytosis in pedestals (Figure 8). Of these four mutant strains, the ∆espH strain exhibited the greatest defect in enhancement of exocytosis.",
+          "page_number": 11,
+          "box": {
+            "x": 0.1479,
+            "y": 0.5452,
+            "width": 0.7063,
+            "height": 0.0833
+          },
+          "rects": [
+            {
+              "x": 0.3229,
+              "y": 0.5452,
+              "width": 0.5292,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.578,
+              "width": 0.7044,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.6108,
+              "width": 0.7062,
+              "height": 0.0177
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "espH, map, nleA, or espF",
+          "normalized": [
+            "EspH",
+            "Map",
+            "NleA",
+            "EspF"
+          ],
+          "page_number": 11,
+          "box": {
+            "x": 0.5384,
+            "y": 0.5452,
+            "width": 0.2173,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.5384,
+              "y": 0.5452,
+              "width": 0.2173,
+              "height": 0.0177
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "enteropathogenic E. coli strain O127:H6 E2348/69",
+          "normalized": "Enteropathogenic Escherichia coli O127:H6 strain E2348/69",
+          "page_number": 16,
+          "box": {
+            "x": 0.1479,
+            "y": 0.5124,
+            "width": 0.7043,
+            "height": 0.0505
+          },
+          "rects": [
+            {
+              "x": 0.4884,
+              "y": 0.5124,
+              "width": 0.3639,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.5452,
+              "width": 0.0852,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The data are mean FE values for exofacial VAMP3-EGFP +/- SD from 52-83 pedestals, depending on the condition.",
+          "page_number": 28,
+          "box": {
+            "x": 0.1479,
+            "y": 0.8403,
+            "width": 0.7043,
+            "height": 0.0505
+          },
+          "rects": [
+            {
+              "x": 0.1479,
+              "y": 0.8403,
+              "width": 0.7043,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.8731,
+              "width": 0.3193,
+              "height": 0.0177
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.1101_2025.09.18.677024-C4",
+    "paper_id": "biorxiv_10.1101_2025.09.18.677024",
+    "preprint_id": "biorxiv_10.1101_2025.09.18.677024",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2025.09.18.677024",
+    "server": "biorxiv",
+    "v1_date": "2025-09-18",
+    "title": "Enteropathogenic Escherichia coli manipulates the host exocyst complex to enhance pedestal formation",
+    "authors": [
+      "Herath TU",
+      "Dahanayake P",
+      "Mortuza R",
+      "Gianfelice A",
+      "Rehman A",
+      "Bostina M",
+      "Deng W",
+      "Santos AS",
+      "Finlay BB",
+      "Ireton K"
+    ],
+    "effector_names": [
+      "EspH"
+    ],
+    "bacterial_species": "Enteropathogenic Escherichia coli O127:H6 strain JPN15",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell infection assay (EPEC JPN15 WT, ΔespH, and pACYC184-espH complementation)"
+    ],
+    "host_targets_or_substrates": [
+      "Exo70",
+      "exocyst complex"
+    ],
+    "biochemical_activity_or_function": "Recruits exocyst subunit Exo70 (tagged and endogenous) to pedestals, stimulates polarized VAMP3-EGFP exocytosis, and increases pedestal formation efficiency",
+    "experimental_methods": [
+      "isogenic ΔespH deletion and pACYC184-espH plasmid complementation",
+      "exofacial VAMP3-EGFP and EGFP-Exo70/endogenous Exo70 confocal imaging",
+      "pedestal formation efficiency quantification"
+    ],
+    "key_claim": "In the BFP-negative EPEC JPN15 background, deletion of espH significantly reduces pedestal-associated exocytosis, recruitment of both EGFP-tagged and endogenous Exo70, and pedestal formation efficiency in HeLa cells, and all three phenotypes are complemented by plasmid-borne espH (pACYC184-espH).",
+    "quantitative_or_control_evidence": "Three independent experiments (*, P < 0.05) with 25-35 pedestals assessed per condition per experiment for exocytosis FE (Fig. 9A) and EGFP-Exo70 FE (Fig. 9B); % host cells with >5 pedestals drops from ~47% (WT) to ~32% (ΔespH; Fig. 9C); endogenous Exo70 confirmed (Fig. S4) and all three phenotypes complemented by pACYC184-espH (Fig. S5).",
+    "section_locator": "Results, Figure 9A-C, Figures S4-S5, pages 11-12 and 29",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Combines isogenic ΔespH deletion, pACYC184-espH complementation, triplicate quantitative assays, and both EGFP-tagged and endogenous Exo70 immunolabeling to establish EspH-dependent exocyst recruitment and pedestal formation."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.1101_2025.09.18.677024",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.1101/2025.09.18.677024",
+      "file_path": "t3epreprints/downloads/10.1101_2025.09.18.677024/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "The defects of the ∆espH strain in stimulation of exocytosis, recruitment of EGFP-Exo70, and pedestal formation were complemented by expression of a functional espH gene on a plasmid (Figure S5).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The defects of the ∆espH strain in stimulation of exocytosis, recruitment of EGFP-Exo70, and pedestal formation were complemented by expression of a functional espH gene on a plasmid (Figure S5).",
+          "page_number": 12,
+          "box": {
+            "x": 0.1479,
+            "y": 0.0864,
+            "width": 0.7043,
+            "height": 0.1161
+          },
+          "rects": [
+            {
+              "x": 0.6942,
+              "y": 0.0864,
+              "width": 0.1578,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.1191,
+              "width": 0.7043,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.1519,
+              "width": 0.7042,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.1847,
+              "width": 0.1046,
+              "height": 0.0177
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EspH",
+          "normalized": [
+            "EspH"
+          ],
+          "page_number": 11,
+          "box": {
+            "x": 0.5384,
+            "y": 0.5452,
+            "width": 0.0532,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.5384,
+              "y": 0.5452,
+              "width": 0.0532,
+              "height": 0.0177
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Strain JPN15, which lacks a BFP, and isogenic strains deleted for espH or tir",
+          "normalized": "Enteropathogenic Escherichia coli O127:H6 strain JPN15",
+          "page_number": 16,
+          "box": {
+            "x": 0.1479,
+            "y": 0.7092,
+            "width": 0.704,
+            "height": 0.0505
+          },
+          "rects": [
+            {
+              "x": 0.6095,
+              "y": 0.7092,
+              "width": 0.2424,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.7419,
+              "width": 0.398,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data in the graphs are mean FE values +/- SD from three experiments. In each experiment, 25-35 pedestals were assessed for each condition.",
+          "page_number": 29,
+          "box": {
+            "x": 0.1479,
+            "y": 0.3158,
+            "width": 0.7042,
+            "height": 0.0833
+          },
+          "rects": [
+            {
+              "x": 0.4605,
+              "y": 0.3158,
+              "width": 0.3917,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.3486,
+              "width": 0.7042,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.3814,
+              "width": 0.088,
+              "height": 0.0177
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.1101_2025.09.18.677024-C5",
+    "paper_id": "biorxiv_10.1101_2025.09.18.677024",
+    "preprint_id": "biorxiv_10.1101_2025.09.18.677024",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2025.09.18.677024",
+    "server": "biorxiv",
+    "v1_date": "2025-09-18",
+    "title": "Enteropathogenic Escherichia coli manipulates the host exocyst complex to enhance pedestal formation",
+    "authors": [
+      "Herath TU",
+      "Dahanayake P",
+      "Mortuza R",
+      "Gianfelice A",
+      "Rehman A",
+      "Bostina M",
+      "Deng W",
+      "Santos AS",
+      "Finlay BB",
+      "Ireton K"
+    ],
+    "effector_names": [
+      "EspH"
+    ],
+    "bacterial_species": "Enteropathogenic Escherichia coli O127:H6 strains JPN15 and E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell 3D confocal Z-stack reconstruction",
+      "Airyscan 2 super-resolution microscopy with arivis Pro 3D segmentation",
+      "serial block face scanning electron microscopy (SBF-SEM)"
+    ],
+    "host_targets_or_substrates": [
+      "Sec3",
+      "Stx4",
+      "Exo70"
+    ],
+    "biochemical_activity_or_function": "Maintains contiguous spatial distribution of exocytosis and Exo70 around pedestals and promotes physical pedestal volume, length, and area expansion together with Sec3 and Stx4",
+    "experimental_methods": [
+      "3D confocal Z-stack reconstruction (60 sections, 230 nm spacing)",
+      "Airyscan 2 super-resolution microscopy (100 nm spacing) and arivis Pro AI-assisted volume quantification",
+      "SBF-SEM ultrastructural morphometry",
+      "siRNA depletion of Sec3 or Stx4"
+    ],
+    "key_claim": "3D confocal, Airyscan super-resolution, and SBF-SEM imaging demonstrate that deleting espH produces gaps in pedestal-associated exocytosis and Exo70 and shrinks mean pedestal volume by ~30% (and reduces BFP+ pedestal length and area), while siRNA depletion of Sec3 or Stx4 similarly lowers mean JPN15 pedestal volume by 30% or 23%, respectively.",
+    "quantitative_or_control_evidence": "Airyscan pedestal volumes: 163 WT vs 152 ΔespH JPN15 pedestals (~30% smaller, *, P < 0.05; ExoV3:pedestal ratio quantified for 50 WT and 53 ΔespH pedestals; Fig. 10C). Host RNAi pedestal volumes: ~75 pedestals per condition (control, Sec3, Stx4 siRNAs; 30% and 23% reductions, *, P < 0.05; Fig. 11B). SBF-SEM confirms smaller BFP+ ΔespH pedestals (Fig. S7). Internal caption discrepancy noted factually: Fig. 11 caption writes 'Sec3 or VAMP3' and 'WT or ΔespH' whereas panels, Results prose, and Methods depict control, Sec3, and Stx4 siRNAs with WT JPN15.",
+    "section_locator": "Results, Figures 10-11, Figures S6-S7, pages 12-13 and 29-30",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Converges three orthogonal high-resolution imaging modalities (3D confocal, Airyscan super-resolution volumetry, and SBF-SEM) with bacterial (ΔespH) and host (Sec3, Stx4 RNAi) perturbations across 75-163 pedestals per condition, directly linking T3SS-driven exocyst recruitment to physical membrane expansion."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.1101_2025.09.18.677024",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.1101/2025.09.18.677024",
+      "file_path": "t3epreprints/downloads/10.1101_2025.09.18.677024/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "The volumes of ~ 150 pedestals were quantified, revealing that the mean pedestal size of the ∆espH strain was ~ 30% smaller than that of the WT strain (Fig. 10B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The volumes of ~ 150 pedestals were quantified, revealing that the mean pedestal size of the ∆espH strain was ~ 30% smaller than that of the WT strain (Fig. 10B).",
+          "page_number": 13,
+          "box": {
+            "x": 0.1479,
+            "y": 0.0864,
+            "width": 0.706,
+            "height": 0.0505
+          },
+          "rects": [
+            {
+              "x": 0.1479,
+              "y": 0.0864,
+              "width": 0.706,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.119,
+              "width": 0.5174,
+              "height": 0.0179
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the ∆espH mutant strain",
+          "normalized": [
+            "EspH"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.1479,
+            "y": 0.5124,
+            "width": 0.706,
+            "height": 0.0505
+          },
+          "rects": [
+            {
+              "x": 0.7578,
+              "y": 0.5124,
+              "width": 0.0961,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.5452,
+              "width": 0.1134,
+              "height": 0.0177
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Strain JPN15, which lacks a BFP, and isogenic strains deleted for espH or tir",
+          "normalized": "Enteropathogenic Escherichia coli O127:H6 strains JPN15 and E2348/69",
+          "page_number": 16,
+          "box": {
+            "x": 0.1479,
+            "y": 0.7092,
+            "width": 0.704,
+            "height": 0.0505
+          },
+          "rects": [
+            {
+              "x": 0.6095,
+              "y": 0.7092,
+              "width": 0.2424,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.7419,
+              "width": 0.398,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Targeting the exocyst component Sec3 or the SNARE protein Stx4 reduced mean pedestal volumes compared to the control siRNA condition by 30 or 23%, respectively (Fig. 11).",
+          "page_number": 13,
+          "box": {
+            "x": 0.1479,
+            "y": 0.4797,
+            "width": 0.7042,
+            "height": 0.0832
+          },
+          "rects": [
+            {
+              "x": 0.2233,
+              "y": 0.4797,
+              "width": 0.6289,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.5124,
+              "width": 0.7039,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.5452,
+              "width": 0.1882,
+              "height": 0.0177
+            }
+          ]
+        }
+      }
+    }
+  }
+]

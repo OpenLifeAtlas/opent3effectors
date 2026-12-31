@@ -1,0 +1,651 @@
+[
+  {
+    "paper_id": "biorxiv_10.64898_2026.05.12.724320",
+    "preprint_id": "biorxiv_10.64898_2026.05.12.724320",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.12.724320",
+    "pmid": "",
+    "pmcid": "",
+    "epmc_id": "PPR1209853",
+    "server": "biorxiv",
+    "title": "Consensus substrate recognition of conserved bacterial virulence peptide-bond recombinase",
+    "authors": [
+      "Westervelt K",
+      "Wood TE",
+      "Weiskopf EN",
+      "Mortimer TD",
+      "Goldberg MB"
+    ],
+    "journal": "bioRxiv (preprint)",
+    "pub_date": "2026-05-13",
+    "v1_date": "2026-05-13",
+    "pub_year": 2026,
+    "bacterial_species": "Shigella spp. (OspB)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "mass spectrometry cleavage-site mapping (LysC, chymotrypsin, GluC)",
+      "mammalian cell expression immunoblots (pCMV-RFP-peptide-FLAG3 + Myc-OspB)",
+      "Saccharomyces cerevisiae Fas-Gal4/HIS3/URA3 activity-based deep mutational screen",
+      "PSSMSearch motif scanning",
+      "Boltz-2 structural modeling of apo, IP6-bound, and substrate-bound OspB"
+    ],
+    "claim_id": "biorxiv_10.64898_2026.05.12.724320-C1",
+    "effector_names": [
+      "OspB"
+    ],
+    "host_targets_or_substrates": [
+      "Tco89p (Asp-302)",
+      "VPS41 (residues 735-750 peptide)",
+      "GGA1 (residues 184-198 negative control)"
+    ],
+    "biochemical_activity_or_function": "Cleaves yeast Tco89p precisely C-terminal to Asp-302 in a Leu-297 (P6), Asp-302 (P1), and Ile-304 (P2')-dependent manner, and exhibits context-dependent cleavage of a VPS41 16-mer peptide (but not GGA1 or a 120-mer VPS41 polypeptide).",
+    "experimental_methods": [
+      "mass spectrometry (LysC and chymotrypsin digests)",
+      "alanine-scanning mutagenesis",
+      "Myc-OspB co-expression cleavage immunoblots"
+    ],
+    "key_claim": "Shigella OspB cleaves yeast Tco89p at Asp-302 (requiring P6 Leu-297, P1 Asp-302, and P2' Ile-304) and cleaves a motif-matched VPS41 16-mer peptide (residues 735-750, I-X-X-X-X-D) but not GGA1 (184-198, N-X-X-X-X-D) or a 120-mer VPS41 polypeptide (735-854).",
+    "quantitative_or_control_evidence": "Non-LysC/non-chymotryptic MS peptides begin at Asn-303 or Ile-304 with no peptides N-terminal to Asn-303; D302A, L297A, and I304A abolish Tco89p(295-309) cleavage (β-actin loading control, Fig. 1A-B); VPS41 16-mer vs 120-mer assay (Fig. 1C-F).",
+    "section_locator": "Results and Discussion, Figure 1A-F, pages 2-3, 7",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "extends_existing_effector",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Pinpoints the exact Tco89p scissile bond (Asp-302) for OspB already curated in T3Epedia (PMC9239218) and demonstrates sequence-context dependence between a 16-mer peptide and a 120-mer polypeptide."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.05.12.724320",
+      "license": "preprint_open_access",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.05.12.724320v1.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.12.724320/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "that cleavage by OspB requires the P6, P1, and P2’ residues Leu-297, Asp-302, and Ile-304 (Fig. 1B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "that cleavage by OspB requires the P6, P1, and P2’ residues Leu-297, Asp-302, and Ile-304 (Fig. 1B).",
+          "page_number": 3,
+          "id": "prov-1-key_claim",
+          "box": {
+            "x": 0.1144,
+            "y": 0.1954,
+            "width": 0.7432,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.1954,
+              "width": 0.7432,
+              "height": 0.0193
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "substitution of Asp-302 with Ala led to loss of OspB",
+          "page_number": 3,
+          "id": "prov-1-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.5022,
+            "y": 0.1347,
+            "width": 0.3763,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.5022,
+              "y": 0.1347,
+              "width": 0.3763,
+              "height": 0.0193
+            }
+          ]
+        },
+        "context_dependence": {
+          "target_text": "encompasses the cleavable 16-mer was not cleaved by OspB (Fig. 1F), indicating that OspB cleavage",
+          "page_number": 3,
+          "id": "prov-1-context_dependence",
+          "box": {
+            "x": 0.1144,
+            "y": 0.4226,
+            "width": 0.745,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.4226,
+              "width": 0.745,
+              "height": 0.0193
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Shigella OspB, a conserved type 3 effector, is a cysteine protease and peptide recombinase.",
+          "normalized": [
+            "OspB"
+          ],
+          "page_number": 2,
+          "id": "prov-1-effector_names",
+          "box": {
+            "x": 0.1144,
+            "y": 0.1329,
+            "width": 0.676,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.1329,
+              "width": 0.676,
+              "height": 0.0193
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Shigella OspB, a conserved type 3 effector, is a cysteine protease and peptide recombinase.",
+          "normalized": "Shigella spp. (OspB)",
+          "page_number": 2,
+          "id": "prov-1-bacterial_species",
+          "box": {
+            "x": 0.1144,
+            "y": 0.1329,
+            "width": 0.676,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.1329,
+              "width": 0.676,
+              "height": 0.0193
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "biorxiv_10.64898_2026.05.12.724320",
+    "preprint_id": "biorxiv_10.64898_2026.05.12.724320",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.12.724320",
+    "pmid": "",
+    "pmcid": "",
+    "epmc_id": "PPR1209853",
+    "server": "biorxiv",
+    "title": "Consensus substrate recognition of conserved bacterial virulence peptide-bond recombinase",
+    "authors": [
+      "Westervelt K",
+      "Wood TE",
+      "Weiskopf EN",
+      "Mortimer TD",
+      "Goldberg MB"
+    ],
+    "journal": "bioRxiv (preprint)",
+    "pub_date": "2026-05-13",
+    "v1_date": "2026-05-13",
+    "pub_year": 2026,
+    "bacterial_species": "Shigella spp. (OspB)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "mass spectrometry cleavage-site mapping (LysC, chymotrypsin, GluC)",
+      "mammalian cell expression immunoblots (pCMV-RFP-peptide-FLAG3 + Myc-OspB)",
+      "Saccharomyces cerevisiae Fas-Gal4/HIS3/URA3 activity-based deep mutational screen",
+      "PSSMSearch motif scanning",
+      "Boltz-2 structural modeling of apo, IP6-bound, and substrate-bound OspB"
+    ],
+    "claim_id": "biorxiv_10.64898_2026.05.12.724320-C2",
+    "effector_names": [
+      "OspB"
+    ],
+    "host_targets_or_substrates": [
+      "Tco89p P6-P5prime randomized library"
+    ],
+    "biochemical_activity_or_function": "Consensus cleavage specificity of OspB defined by high-throughput yeast protease-activity screening: strong P1 Asp preference (86.3%, Cys 13.4%) and P6 nonpolar hydrophobic preference (Leu, Met, Ile, Phe).",
+    "experimental_methods": [
+      "Saccharomyces cerevisiae Fas-Gal4/HIS3/URA3 activity-based screen",
+      "single-site saturating oligonucleotide libraries (P6-P5prime)",
+      "deep sequencing enrichment logo"
+    ],
+    "key_claim": "An unbiased single-site saturation screen across P6-P5prime of Tco89p in S. cerevisiae defines the OspB consensus recognition motif: P1 strongly favors Asp (86.3%) with Cys tolerated (13.4%), P6 strongly favors uncharged nonpolar hydrophobic residues (Leu, Met, Ile, Phe), P1' favors uncharged residues, and charged residues are deselected at P2 and P1'.",
+    "quantitative_or_control_evidence": "Selectivity control: WT Tco89p(287-347) supports yeast growth on -His/-Ura whereas D302A yields no growth (Fig. 2C); output-vs-input sequencing enrichment across all 20 amino acids at each position P6-P5prime (Fig. 2D-E); P2' Ala deselected.",
+    "section_locator": "Results and Discussion, Figure 2A-E, pages 3-4, 8",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "extends_existing_effector",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Deploys a yeast activity-based saturating screen with WT/D302A controls to quantitatively define OspB's P6-P5prime substrate specificity motif, offering a reusable strategy for effector proteases."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.05.12.724320",
+      "license": "preprint_open_access",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.05.12.724320v1.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.12.724320/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "At P1, Asp was strongly preferred (86.3%); Cys was also tolerated (13.4%). Uncharged nonpolar",
+      "fields": {
+        "key_claim": {
+          "target_text": "At P1, Asp was strongly preferred (86.3%); Cys was also tolerated (13.4%). Uncharged nonpolar",
+          "page_number": 4,
+          "id": "prov-2-key_claim",
+          "box": {
+            "x": 0.4286,
+            "y": 0.1044,
+            "width": 0.39,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.4286,
+              "y": 0.1044,
+              "width": 0.39,
+              "height": 0.0193
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "hydrophobic residues (Leu, Met, Ile, Phe) were strongly preferred at P6 and uncharged residues were",
+          "page_number": 4,
+          "id": "prov-2-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.1144,
+            "y": 0.1347,
+            "width": 0.7405,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.1347,
+              "width": 0.7405,
+              "height": 0.0193
+            }
+          ]
+        },
+        "library_design": {
+          "target_text": "Each oligonucleotide library randomly encoded all 20 amino acids at a single position from P6 to",
+          "page_number": 3,
+          "id": "prov-2-library_design",
+          "box": {
+            "x": 0.1144,
+            "y": 0.756,
+            "width": 0.7005,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.756,
+              "width": 0.7005,
+              "height": 0.0193
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Shigella OspB, a conserved type 3 effector, is a cysteine protease and peptide recombinase.",
+          "normalized": [
+            "OspB"
+          ],
+          "page_number": 2,
+          "id": "prov-2-effector_names",
+          "box": {
+            "x": 0.1144,
+            "y": 0.1329,
+            "width": 0.676,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.1329,
+              "width": 0.676,
+              "height": 0.0193
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "biorxiv_10.64898_2026.05.12.724320",
+    "preprint_id": "biorxiv_10.64898_2026.05.12.724320",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.12.724320",
+    "pmid": "",
+    "pmcid": "",
+    "epmc_id": "PPR1209853",
+    "server": "biorxiv",
+    "title": "Consensus substrate recognition of conserved bacterial virulence peptide-bond recombinase",
+    "authors": [
+      "Westervelt K",
+      "Wood TE",
+      "Weiskopf EN",
+      "Mortimer TD",
+      "Goldberg MB"
+    ],
+    "journal": "bioRxiv (preprint)",
+    "pub_date": "2026-05-13",
+    "v1_date": "2026-05-13",
+    "pub_year": 2026,
+    "bacterial_species": "Shigella spp. (OspB)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "mass spectrometry cleavage-site mapping (LysC, chymotrypsin, GluC)",
+      "mammalian cell expression immunoblots (pCMV-RFP-peptide-FLAG3 + Myc-OspB)",
+      "Saccharomyces cerevisiae Fas-Gal4/HIS3/URA3 activity-based deep mutational screen",
+      "PSSMSearch motif scanning",
+      "Boltz-2 structural modeling of apo, IP6-bound, and substrate-bound OspB"
+    ],
+    "claim_id": "biorxiv_10.64898_2026.05.12.724320-C3",
+    "effector_names": [
+      "OspB"
+    ],
+    "host_targets_or_substrates": [
+      "TLN1 (Asp-1570)",
+      "SPTN1 (2290-2301)",
+      "IQGAP1 (1034-1045, 1531-1542)",
+      "RPTOR (1010-1021)",
+      "TFAP2 (negative control)"
+    ],
+    "biochemical_activity_or_function": "OspB cleaves motif-matched human candidate peptides from cytoskeletal, scaffolding, and mTORC1-associated proteins (TLN1 at Asp-1570, SPTN1, IQGAP1, and weakly RPTOR).",
+    "experimental_methods": [
+      "PSSMSearch proteome motif scanning",
+      "RFP-peptide-FLAG3 cleavage immunoblots",
+      "mass spectrometry cleavage-site mapping (LysC & GluC)"
+    ],
+    "key_claim": "Among human candidate peptides matching the OspB consensus logo via PSSMSearch, OspB cleaves TLN1 (confirmed by MS at Asp-1570), SPTN1, both IQGAP1 peptides, and weakly RPTOR, while leaving TFAP2 peptides uncleaved.",
+    "quantitative_or_control_evidence": "pCMV-RFP-[X]-FLAG3 co-transfection +/- Myc-OspB (Fig. 2F-G) covering VPS41(R740A), TLN1(1565-1576), TFAP2(2-13, 193-204), SPTN1(2290-2301), RPTOR(1010-1021), and IQGAP1(1034-1045, 1531-1542); LysC & GluC MS identifies TLN1 cleavage at D1570 (Fig. 1A).",
+    "section_locator": "Results and Discussion, Figure 1A and Figure 2F-G, pages 4, 7-8",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "extends_existing_effector",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Validates the derived sequence logo experimentally against human protein peptides with MS confirmation of TLN1 Asp-1570 cleavage, connecting OspB proteolysis to its known IQGAP1/TORC1 context."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.05.12.724320",
+      "license": "preprint_open_access",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.05.12.724320v1.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.12.724320/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "All peptides except TFAP2 were cleaved",
+      "fields": {
+        "key_claim": {
+          "target_text": "All peptides except TFAP2 were cleaved",
+          "page_number": 4,
+          "id": "prov-3-key_claim",
+          "box": {
+            "x": 0.5793,
+            "y": 0.3923,
+            "width": 0.3,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.5793,
+              "y": 0.3923,
+              "width": 0.3,
+              "height": 0.0193
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "by OspB, although RPTOR only weakly (Fig. 2F-G). To test whether cleavage by OspB occurred at the",
+          "page_number": 4,
+          "id": "prov-3-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.1144,
+            "y": 0.4226,
+            "width": 0.7486,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.4226,
+              "width": 0.7486,
+              "height": 0.0193
+            }
+          ]
+        },
+        "tln1_ms_site": {
+          "target_text": "Asp-1570 as the OspB cleavage site (Fig. 1A). These findings validate the strong preference for Asp at",
+          "page_number": 4,
+          "id": "prov-3-tln1_ms_site",
+          "box": {
+            "x": 0.1144,
+            "y": 0.4832,
+            "width": 0.7486,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.4832,
+              "width": 0.7486,
+              "height": 0.0193
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "we tested OspB cleavage of peptides of cytoskeletal proteins TLN1 and SPTN1, the transcription factor",
+          "normalized": [
+            "OspB"
+          ],
+          "page_number": 4,
+          "id": "prov-3-effector_names",
+          "box": {
+            "x": 0.1144,
+            "y": 0.3317,
+            "width": 0.7515,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.3317,
+              "width": 0.7515,
+              "height": 0.0193
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "biorxiv_10.64898_2026.05.12.724320",
+    "preprint_id": "biorxiv_10.64898_2026.05.12.724320",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.12.724320",
+    "pmid": "",
+    "pmcid": "",
+    "epmc_id": "PPR1209853",
+    "server": "biorxiv",
+    "title": "Consensus substrate recognition of conserved bacterial virulence peptide-bond recombinase",
+    "authors": [
+      "Westervelt K",
+      "Wood TE",
+      "Weiskopf EN",
+      "Mortimer TD",
+      "Goldberg MB"
+    ],
+    "journal": "bioRxiv (preprint)",
+    "pub_date": "2026-05-13",
+    "v1_date": "2026-05-13",
+    "pub_year": 2026,
+    "bacterial_species": "Shigella spp. (OspB)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "mass spectrometry cleavage-site mapping (LysC, chymotrypsin, GluC)",
+      "mammalian cell expression immunoblots (pCMV-RFP-peptide-FLAG3 + Myc-OspB)",
+      "Saccharomyces cerevisiae Fas-Gal4/HIS3/URA3 activity-based deep mutational screen",
+      "PSSMSearch motif scanning",
+      "Boltz-2 structural modeling of apo, IP6-bound, and substrate-bound OspB"
+    ],
+    "claim_id": "biorxiv_10.64898_2026.05.12.724320-C4",
+    "effector_names": [
+      "OspB"
+    ],
+    "host_targets_or_substrates": [
+      "IP6 (inositol hexakisphosphate)",
+      "Tco89p",
+      "TLN1",
+      "tBID",
+      "BAX",
+      "BAK"
+    ],
+    "biochemical_activity_or_function": "Boltz-2 structural modeling places Tco89p, TLN1, tBID, BAX, and BAK peptides in a shared binding groove adjacent to OspB active-site residues Cys-184/His-144 and auxiliary residues Leu-59, Gly-63, Gly-246, and His-248, alongside wide bacterial homolog distribution.",
+    "experimental_methods": [
+      "Boltz-2 biomolecular structure prediction",
+      "homolog distribution survey"
+    ],
+    "key_claim": "Boltz-2 models of IP6-bound OspB reveal a binding groove accommodating Tco89p, TLN1, tBID, BAX, and BAK peptides in a shared orientation near catalytic residues Cys-184 and His-144 (plus Leu-59, Gly-63, Gly-246, and His-248), while OspB homologs span 18 genera, several bacteriophages, and at least 41 bacterial species.",
+    "quantitative_or_control_evidence": "Apo- vs IP6-bound OspB structural overlay shows minor conformational changes (Fig. 3A); P1 Asp of Tco89p, tBID, and BAK orient toward active site whereas TLN1 and BAX are rotated (Fig. 3B-F); Supporting Dataset S2 spans 18 genera and >= 41 bacterial species.",
+    "section_locator": "Results and Discussion, Figure 3A-F, pages 4-5, 9",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "focused",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "extends_existing_effector",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Dedicated Boltz-2 complex modeling directly visualizes substrate positioning relative to the C184/H144 catalytic dyad curated in T3Epedia (PMC9239218) and contextualizes broad phylogenetic conservation of OspB homologs."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.05.12.724320",
+      "license": "preprint_open_access",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.05.12.724320v1.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.12.724320/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "upon IP6 binding (Fig. 3A), and defines a binding groove that accommodates each substrate peptides in",
+      "fields": {
+        "key_claim": {
+          "target_text": "upon IP6 binding (Fig. 3A), and defines a binding groove that accommodates each substrate peptides in",
+          "page_number": 5,
+          "id": "prov-4-key_claim",
+          "box": {
+            "x": 0.1144,
+            "y": 0.1954,
+            "width": 0.7546,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.1954,
+              "width": 0.7546,
+              "height": 0.0193
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the same orientation and in proximity to active site residues Cys-184 and His-144 and to four additional",
+          "page_number": 5,
+          "id": "prov-4-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.1144,
+            "y": 0.2257,
+            "width": 0.7504,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2257,
+              "width": 0.7504,
+              "height": 0.0193
+            }
+          ]
+        },
+        "homolog_distribution": {
+          "target_text": "OspB homologs are present in 18 genera, several bacteriophages, and at least 41 distinct bacterial",
+          "page_number": 4,
+          "id": "prov-4-homolog_distribution",
+          "box": {
+            "x": 0.1144,
+            "y": 0.8166,
+            "width": 0.7213,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.8166,
+              "width": 0.7213,
+              "height": 0.0193
+            }
+          ]
+        },
+        "substrate_orientation": {
+          "target_text": "Tco89p, tBID, and BAK approximate OspB active site residues, whereas those of TLN1 and BAX are",
+          "page_number": 5,
+          "id": "prov-4-substrate_orientation",
+          "box": {
+            "x": 0.1144,
+            "y": 0.2863,
+            "width": 0.7341,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2863,
+              "width": 0.7341,
+              "height": 0.0193
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Shigella OspB, a conserved type 3 effector, is a cysteine protease and peptide recombinase.",
+          "normalized": [
+            "OspB"
+          ],
+          "page_number": 2,
+          "id": "prov-4-effector_names",
+          "box": {
+            "x": 0.1144,
+            "y": 0.1329,
+            "width": 0.676,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.1329,
+              "width": 0.676,
+              "height": 0.0193
+            }
+          ]
+        }
+      }
+    }
+  }
+]

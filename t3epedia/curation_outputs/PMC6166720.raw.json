@@ -1,0 +1,332 @@
+[
+  {
+    "claim_id": "PMC6166720-C1",
+    "paper_id": "PMC6166720",
+    "claim_type": "primary_experimental",
+    "doi": "10.1074/jbc.ra118.004444",
+    "pmid": "30120198",
+    "pmcid": "PMC6166720",
+    "title": "Biochemical properties and in planta effects of NopM, a rhizobial E3 ubiquitin ligase.",
+    "authors": [
+      "Chang-Chao Xu",
+      "Di Zhang",
+      "Dagmar R. Hann",
+      "Zhi-Ping Xie",
+      "Christian Staehelin"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "pub_date": "2018-08-17",
+    "pub_year": 2018,
+    "effector_names": ["NopM"],
+    "bacterial_species": "Sinorhizobium sp. strain NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Lablab purpureus"],
+    "assay_systems": ["in_vitro biochemical ubiquitination assay (recombinant Arabidopsis thaliana AtUBA2/AtUBC10/UBQ14)"],
+    "host_targets_or_substrates": ["ubiquitin (UBQ14)"],
+    "biochemical_activity_or_function": "Autoinhibited NEL-domain E3 ubiquitin ligase catalyzing unanchored Lys-48-linked polyubiquitin chains and auto-ubiquitination",
+    "experimental_methods": ["E. coli recombinant protein purification", "in vitro ubiquitination assay", "ubiquitin K-to-R mutagenesis", "USP5 deubiquitination assay", "Western blotting"],
+    "key_claim": "Recombinant Sinorhizobium sp. NGR234 NopM catalyzes unanchored Lys-48-dependent polyubiquitin chains and auto-ubiquitination with Arabidopsis E1 (AtUBA2), E2 (AtUBC10), and ubiquitin (UBQ14); the isolated NEL domain shows higher activity than full-length NopM, whereas C338A is inactive and K48R ubiquitin (or USP5) lowers free chains while increasing auto-ubiquitination.",
+    "quantitative_or_control_evidence": "30 uL reactions at 37 C for 1.5 h (0.5 ug His-AtUBA2, 1 ug His-AtUBC10, 2 ug Ub, 2 ug His-NopM/NEL/C338A): K48R reduced polyubiquitin chain formation relative to WT Ub and K6R/K11R/K27R/K29R/K33R/K63R while increasing auto-ubiquitination for both NopM and NEL; human USP5 similarly boosted NopM auto-ubiquitination (Fig. 1A-C, Fig. S3).",
+    "section_locator": "Results, Figure 1A-C, pages 2-3",
+    "data_accessions_or_code": ["RefSeq:NP_443862", "TAIR:At5g06460", "TAIR:At5g53300", "TAIR:At4g02890"],
+    "provenance": {
+      "id": "prov-PMC6166720-C1",
+      "paper_id": "PMC6166720",
+      "file_path": "t3epedia/downloads/PMC6166720/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "Formation of polyubiquitin chains and auto-ubiquitination activity were increased when the NEL protein (truncated NopM containing only the C-terminal NEL domain) was used in the assay (Fig. 1A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Formation of polyubiquitin chains and auto-ubiquitination activity were increased when the NEL protein (truncated NopM containing only the C-terminal NEL domain) was used in the assay (Fig. 1A).",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "NopM",
+          "normalized": ["NopM"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium sp. strain NGR234",
+          "normalized": "Sinorhizobium sp. strain NGR234",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Formation of polyubiquitin chains with the K48R ubiquitin variant was lower than with nonmodified ubiquitin or the other tested ubiquitin forms",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "A. thaliana polyubiquitin precursor gene UBQ14 (At4g02890) encoding ubiquitin",
+          "normalized": ["ubiquitin (UBQ14)"],
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "preferentially produces Lys-48– dependent polyubiquitin chains",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6166720-C2",
+    "paper_id": "PMC6166720",
+    "claim_type": "primary_experimental",
+    "doi": "10.1074/jbc.ra118.004444",
+    "pmid": "30120198",
+    "pmcid": "PMC6166720",
+    "title": "Biochemical properties and in planta effects of NopM, a rhizobial E3 ubiquitin ligase.",
+    "authors": [
+      "Chang-Chao Xu",
+      "Di Zhang",
+      "Dagmar R. Hann",
+      "Zhi-Ping Xie",
+      "Christian Staehelin"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "pub_date": "2018-08-17",
+    "pub_year": 2018,
+    "effector_names": ["NopM"],
+    "bacterial_species": "Sinorhizobium sp. strain NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Lablab purpureus"],
+    "assay_systems": ["in_vitro biochemical ubiquitination assay (recombinant Arabidopsis thaliana proteins)"],
+    "host_targets_or_substrates": ["ubiquitin (UBQ14)", "NopM (intermolecular self-modification)"],
+    "biochemical_activity_or_function": "Noncanonical lysine-independent auto-ubiquitination and intermolecular ubiquitin transfer to catalytically inactive NopM",
+    "experimental_methods": ["site-directed mutagenesis (K502R/K531R/K537R, C338A)", "in vitro ubiquitination assay", "thrombin tag cleavage", "Western blotting"],
+    "key_claim": "A lysine-less NopM variant (His-K3xR: K502R, K531R, K537R) retains ATP- and Ub C-terminal di-glycine-dependent auto-ubiquitination even after thrombin removal of the His tag, and inactive lysine-free His-K3xR-C338A accepts intermolecular ubiquitin transfer from GST-NopM.",
+    "quantitative_or_control_evidence": "2 h in vitro reactions with His-K3xR showed ubiquitination ladder with ATP and GST-Ub/His-Ub, abolished without ATP or with Ub lacking C-terminal di-glycine (His-UbGG); 1 ug GST-NopM + 2 ug His-K3xR-C338A produced a mono-ubiquitinated His-K3xR-C338A band (Fig. 2A-D).",
+    "section_locator": "Results, Figure 2A-D, pages 3-4",
+    "data_accessions_or_code": ["RefSeq:NP_443862"],
+    "provenance": {
+      "id": "prov-PMC6166720-C2",
+      "paper_id": "PMC6166720",
+      "file_path": "t3epedia/downloads/PMC6166720/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "However, Western blot analysis with the anti-NopM antibody indicated auto-ubiquitination of His–K3xR, a His-tagged NopM variant in which all three lysine residues were substituted by arginine.",
+      "fields": {
+        "key_claim": {
+          "target_text": "However, Western blot analysis with the anti-NopM antibody indicated auto-ubiquitination of His–K3xR, a His-tagged NopM variant in which all three lysine residues were substituted by arginine.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "NopM",
+          "normalized": ["NopM"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium sp. strain NGR234",
+          "normalized": "Sinorhizobium sp. strain NGR234",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "In contrast, auto-ubiquitination was not observed when ATP was omitted in the reaction (Fig. 2A).",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "could function as acceptor for intermolecular transfer of ubiquitin.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6166720-C3",
+    "paper_id": "PMC6166720",
+    "claim_type": "primary_experimental",
+    "doi": "10.1074/jbc.ra118.004444",
+    "pmid": "30120198",
+    "pmcid": "PMC6166720",
+    "title": "Biochemical properties and in planta effects of NopM, a rhizobial E3 ubiquitin ligase.",
+    "authors": [
+      "Chang-Chao Xu",
+      "Di Zhang",
+      "Dagmar R. Hann",
+      "Zhi-Ping Xie",
+      "Christian Staehelin"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "pub_date": "2018-08-17",
+    "pub_year": 2018,
+    "effector_names": ["NopM"],
+    "bacterial_species": "Sinorhizobium sp. strain NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Lablab purpureus"],
+    "assay_systems": ["Nicotiana tabacum cv. Xanthi leaf Agrobacterium-mediated transient expression"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "E3 ubiquitin ligase activity triggers necrosis/cell death in tobacco leaves; C338S forms an alkali-labile oxyester ubiquitin conjugate",
+    "experimental_methods": ["Agrobacterium tumefaciens EHA105 agroinfiltration", "ethanol decolorization cell-death assay", "mild alkaline hydrolysis (100 mM NaOH)", "Western blotting"],
+    "key_claim": "Transient expression of NopM (and less strongly the NEL domain) induces cell death in Nicotiana tabacum cv. Xanthi leaves depending on E3 ubiquitin ligase activity, as catalytic mutants C338A and C338S fail to induce cell death; C338S accumulates a 70 kDa upper band abolished by 100 mM NaOH, consistent with a serine oxyester ubiquitin bond.",
+    "quantitative_or_control_evidence": "3 days post-infiltration (A600 0.6, EHA105, CaMV 35S promoter with GFP cassette): necrosis with NopM and weaker necrosis with NEL, none with C338A, C338S, or empty vector; 2 dpi extracts showed weaker NopM (61 kDa) and NEL (35 kDa) signals than C338A, and NaOH (100 mM) eliminated the upper C338S band (Fig. 4A-C).",
+    "section_locator": "Results, Figure 4A-C, pages 4 and 6",
+    "data_accessions_or_code": ["RefSeq:NP_443862"],
+    "provenance": {
+      "id": "prov-PMC6166720-C3",
+      "paper_id": "PMC6166720",
+      "file_path": "t3epedia/downloads/PMC6166720/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "In contrast, enzymatically inactive NopM variants (C338A and C338S) did not cause cell death, suggesting that ubiquitination of an unknown NopM substrate (or auto-ubiquitinated NopM) was required for cell death induction (Fig. 4A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In contrast, enzymatically inactive NopM variants (C338A and C338S) did not cause cell death, suggesting that ubiquitination of an unknown NopM substrate (or auto-ubiquitinated NopM) was required for cell death induction (Fig. 4A).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "NopM",
+          "normalized": ["NopM"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium sp. strain NGR234",
+          "normalized": "Sinorhizobium sp. strain NGR234",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "treatment of extracted C338S with 100 mM NaOH (final concentration) resulted in disappearance of the upper band",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "formation of an oxyester bond between serine and the C-terminal glycine of ubiquitin",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6166720-C4",
+    "paper_id": "PMC6166720",
+    "claim_type": "primary_experimental",
+    "doi": "10.1074/jbc.ra118.004444",
+    "pmid": "30120198",
+    "pmcid": "PMC6166720",
+    "title": "Biochemical properties and in planta effects of NopM, a rhizobial E3 ubiquitin ligase.",
+    "authors": [
+      "Chang-Chao Xu",
+      "Di Zhang",
+      "Dagmar R. Hann",
+      "Zhi-Ping Xie",
+      "Christian Staehelin"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "pub_date": "2018-08-17",
+    "pub_year": 2018,
+    "effector_names": ["NopM"],
+    "bacterial_species": "Sinorhizobium sp. strain NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Lablab purpureus"],
+    "assay_systems": ["heterologous legume transgenic root nodulation assay (Lotus japonicus MG20 inoculated with Mesorhizobium loti MAFF303099)"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "E3-activity-dependent inhibition of root nodulation when expressed in Lotus japonicus",
+    "experimental_methods": ["Agrobacterium rhizogenes LBA9402 hairy-root transformation", "nodulation assay with GFP-tagged M. loti", "fluorescence microscopy", "Kruskal-Wallis test"],
+    "key_claim": "In planta expression of active NopM—but not catalytically inactive C338A—in transgenic Lotus japonicus ecotype MG20 roots reduces the number and dry weight of nodules formed by Mesorhizobium loti MAFF303099 (GFP), while remaining nodules are pink and colonized by bacteria.",
+    "quantitative_or_control_evidence": "n = 10 plants per construct, harvested 25 dpi after inoculation (Kruskal-Wallis test, p <= 0.05): NopM-expressing roots formed significantly fewer nodules (~6.8 vs ~10.7 ev and ~10.6 C338A in Fig. 5C) and lower total nodule dry weight (~4.8 mg vs ~9.3 mg ev and ~8.1 mg C338A in Fig. 5C); Western blot confirmed weaker NopM than C338A protein accumulation (Fig. 5A).",
+    "section_locator": "Results, Figure 5A-C, pages 4-5 and 7",
+    "data_accessions_or_code": ["RefSeq:NP_443862"],
+    "provenance": {
+      "id": "prov-PMC6166720-C4",
+      "paper_id": "PMC6166720",
+      "file_path": "t3epedia/downloads/PMC6166720/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "In contrast, C338A expression in L. japonicus did not show an obvious effect on nodulation, indicating that NopM activity was required to cause a negative effect on symbiosis (Fig. 5C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In contrast, C338A expression in L. japonicus did not show an obvious effect on nodulation, indicating that NopM activity was required to cause a negative effect on symbiosis (Fig. 5C).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "NopM",
+          "normalized": ["NopM"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium sp. strain NGR234",
+          "normalized": "Sinorhizobium sp. strain NGR234",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data indicate mean S.E. (n 10). NopM-expressing roots formed significantly fewer nodules (different letters indicate differences; Kruskal-Wallis test, p 0.05).",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "NopM expression impaired nodulation.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6166720-C5",
+    "paper_id": "PMC6166720",
+    "claim_type": "primary_experimental",
+    "doi": "10.1074/jbc.ra118.004444",
+    "pmid": "30120198",
+    "pmcid": "PMC6166720",
+    "title": "Biochemical properties and in planta effects of NopM, a rhizobial E3 ubiquitin ligase.",
+    "authors": [
+      "Chang-Chao Xu",
+      "Di Zhang",
+      "Dagmar R. Hann",
+      "Zhi-Ping Xie",
+      "Christian Staehelin"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "pub_date": "2018-08-17",
+    "pub_year": 2018,
+    "effector_names": ["NopM"],
+    "bacterial_species": "Sinorhizobium sp. strain NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Lablab purpureus"],
+    "assay_systems": ["Nicotiana tabacum cv. Xanthi leaf transient expression", "Lotus japonicus MG20 transgenic roots", "in_vitro kinase phosphorylation assay"],
+    "host_targets_or_substrates": ["NtSIPK (MAPK substrate relationship)"],
+    "biochemical_activity_or_function": "Phosphorylated in planta at Ser-26 (and in L. japonicus roots) and phosphorylated in vitro by MAPK NtSIPK",
+    "experimental_methods": ["alkaline phosphatase (APase) band-shift assay", "S26A site-directed mutagenesis", "in vitro phosphorylation assay (NtSIPK + NtMEK2DD/LjSIP2)", "Western blotting"],
+    "key_claim": "NopM is phosphorylated at Ser-26 in tobacco leaves (and C338A is phosphorylated in Lotus japonicus roots, blocked by vanadate), remains competent to induce cell death as S26A (with higher protein levels than WT NopM), and is directly phosphorylated in vitro by the tobacco MAPK NtSIPK activated by NtMEK2DD or LjSIP2, but not by either MAPKK alone.",
+    "quantitative_or_control_evidence": "APase treatment (4 units, 37 C, 1 h) shifted NopM, C338A, and C338S bands faster but produced no shift for S26A (Fig. 6A); 30 min 30 C kinase reactions (0.75 ug/uL His-NopM, 0.25 ug/uL GST-kinases, 50 uM ATP) retarded NopM migration only with NtSIPK+NtMEK2DD or NtSIPK+LjSIP2 (Fig. 6D); APase shifted L. japonicus C338A, inhibited by 10 mM vanadate (note minor discrepancy: text/caption print Na3VO4 while Fig. 6E panel labels Na2VO3).",
+    "section_locator": "Results, Figure 6A-E, pages 5-6 and 8",
+    "data_accessions_or_code": ["RefSeq:NP_443862", "GenBank:U94192", "GenBank:AF325168", "GenBank:HQ910409"],
+    "provenance": {
+      "id": "prov-PMC6166720-C5",
+      "paper_id": "PMC6166720",
+      "file_path": "t3epedia/downloads/PMC6166720/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Different from NopM, no band shift could be detected for S26A on a Western blot (Fig. 6A), indicating that Ser-26 is indeed a phosphorylation site of NopM.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Different from NopM, no band shift could be detected for S26A on a Western blot (Fig. 6A), indicating that Ser-26 is indeed a phosphorylation site of NopM.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "NopM",
+          "normalized": ["NopM"],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium sp. strain NGR234",
+          "normalized": "Sinorhizobium sp. strain NGR234",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "In contrast, reactions with NtMEK2DD or LjSIP2 alone showed no effects on the apparent molecular weight of NopM, indicating that NopM was not phosphorylated by these MAPK kinases.",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NtSIPK",
+          "normalized": ["NtSIPK (MAPK substrate relationship)"],
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "NopM was phosphorylated by NtSIPK (Fig. 6D).",
+          "page_number": 6
+        }
+      }
+    }
+  }
+]

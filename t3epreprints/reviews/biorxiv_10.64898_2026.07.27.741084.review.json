@@ -1,0 +1,55 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.07.27.741084",
+  "doi": "10.64898/2026.07.27.741084",
+  "title": "Solanum americanum Bs2 and ZAR1 homologs recognize Xanthomonas euvesicatoria effectors essential for infection",
+  "server": "biorxiv",
+  "v1_date": "2026-07-28",
+  "bacterial_species": "Xanthomonas euvesicatoria strain 85-10",
+  "interaction_mode": "pathogen_plant",
+  "native_hosts": [
+    "Capsicum annuum",
+    "Solanum lycopersicum",
+    "Solanum americanum"
+  ],
+  "assay_systems": [
+    "Solanum americanum SP2273 and CRISPR/Cas9 SP2273-bz leaf infiltration HR and bacterial growth assays",
+    "Solanum lycopersicum cv. Lovely 256 dip-inoculation pathogenicity assay",
+    "Agrobacterium tumefaciens and Rhizobium rhizogenes transient expression and complementation assays",
+    "Xanthomonas euvesicatoria sequential multi-effector knockout (D2E, D6E, D9E) and pBBR1 complementation",
+    "qRT-PCR of ETI marker SaFMO1"
+  ],
+  "effector_names": [
+    "AvrBs2",
+    "XopAP",
+    "XopAU",
+    "XopE1",
+    "XopF2",
+    "XopJ3",
+    "XopM",
+    "XopN",
+    "XopX",
+    "XopZ1",
+    "AvrBsT"
+  ],
+  "experimental_outputs_summary": "This preprint characterizes effector-triggered immunity (ETI) against Xanthomonas euvesicatoria strain Xe 85-10 in the wild solanaceous species Solanum americanum (accession SP2273). While Xe 85-10, Xe 18722, and Xe 18723 cause bacterial spot on commercial tomato cv. Lovely 256, they show restricted proliferation and T3SS-dependent HR-like cell death in SP2273. Transient expression of 37 of 38 known Xe 85-10 effectors identifies 10 HR-inducing candidates, and sequential deletion of nine effectors (D2E, D6E, D9E) progressively attenuates HR cell death and SaFMO1 expression down to levels overlapping ΔsctC, whereas pBBR1 complementation of D9E identifies AvrBs2 and XopJ3 as major ETI elicitors (with XopAP and XopN eliciting moderate responses). Using a homozygous T2 quintuple CRISPR/Cas9 knockout line (SP2273-bz) edited across SaZAR1 and four SaBs2 homologs (SaBs2a-d), the authors show loss of AvrBs2 and XopJ3 recognition (restored by each SaBs2 homolog and SaZAR1, respectively) alongside elevated Xe 85-10 WT multiplication at 6 dpi that depends on both AvrBs2 and XopJ3.",
+  "strengths": [
+    "Combines a 37-effector transient expression screen (with anti-FLAG accumulation blots for the 27 non-HR effectors) with sequential polymutant knockouts (D2E, D6E, D9E) and native T3SS pBBR1 complementation in Xe 85-10, quantified across five biological repeats (n=30-35, Figs. 2-3, Supplementary Figs. S2-S7).",
+    "Uses a fixed T2 homozygous quintuple CRISPR/Cas9 NLR knockout line (SP2273-bz, Sanger-genotyped across SaZAR1 and SaBs2a-d, derived alongside three additional independent T0 lines) paired with Avramr1 and Xcv Bv5-4 (AvrBsT/XopJ2) specificity controls and single-gene receptor complementation (Figs. 4-5, Supplementary Figs. S8-S9).",
+    "Decouples ETI recognition from bacterial virulence functions in planta by comparing Xe 85-10 WT, ΔavrBs2, ΔxopJ3, D2E, and complemented strains in SP2273 versus SP2273-bz at 6 dpi (three biological repeats, n=12, Fig. 6A-B)."
+  ],
+  "scope_and_context": "Within the 45-VoR T3Epedia baseline, Xanthomonas effector coverage includes XopAU, XopN, XopR, XopD, XopJ6, and iTALEs, and multi-effector knockout strategies are represented in Ralstonia solanacearum and Pseudomonas syringae. This preprint introduces a nine-effector sequential knockout and complementation series in X. euvesicatoria Xe 85-10, documents redundant AvrBs2 surveillance by four S. americanum Bs2 homologs plus SaZAR1 recognition of XopJ3, and measures dual virulence/ETI roles in SP2273-bz.",
+  "quality_tier": "Rigorous Multi-Modal",
+  "badges": {
+    "native_host_tested": true,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "The preprint states that all data supporting the findings are included in the article and Supplementary Information, and cites previously established Solanum americanum SP2273 NLR locus identifiers (SP2273_Chr11_NLR96, SP2273_Chr12_NLR01, SP2273_Chr12_NLR40, SP2273_Chr12_NLR41, and SP2273_Chr02_NLR08)."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "bridges_existing_themes",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "High-rigor bacterial and plant genetics (37-effector screen, sequential D2E/D6E/D9E knockouts, D9E complementation, fixed T2 quintuple CRISPR/Cas9 NLR knockout SP2273-bz, receptor complementation, and 6 dpi virulence assays with n=12-35) establish a reusable effector-assisted resistance discovery framework bridging Xanthomonas core-effector, multi-knockout, and ZAR1 themes in the T3Epedia baseline."
+  }
+}

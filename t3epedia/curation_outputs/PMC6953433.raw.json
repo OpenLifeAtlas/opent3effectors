@@ -1,0 +1,540 @@
+[
+  {
+    "claim_id": "PMC6953433-C1",
+    "paper_id": "PMC6953433",
+    "claim_type": "primary_experimental",
+    "doi": "10.1016/j.chom.2019.11.002",
+    "pmid": "31862381",
+    "pmcid": "PMC6953433",
+    "title": "Salmonella Effector SteE Converts the Mammalian Serine/Threonine Kinase GSK3 into a Tyrosine Kinase to Direct Macrophage Polarization.",
+    "authors": [
+      "Panagi I",
+      "Jennings E",
+      "Zeng J",
+      "Günster RA",
+      "Stones CD",
+      "Mak H",
+      "Jin E",
+      "Stapels DAC",
+      "Subari NZ",
+      "Pham THM",
+      "Brewer SM",
+      "Ong SYQ",
+      "Monack DM",
+      "Helaine S",
+      "Thurston TLM"
+    ],
+    "journal": "Cell host & microbe",
+    "pub_date": "2019-12-17",
+    "pub_year": 2019,
+    "effector_names": [
+      "SteE"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 14028s (pBMDMs) and strain SL1344 (mouse infection)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "primary murine bone-marrow-derived macrophage (pBMDM) infection",
+      "native host infection (C57BL/6 Nramp+/+ mouse intraperitoneal inoculation)"
+    ],
+    "host_targets_or_substrates": [
+      "STAT3"
+    ],
+    "biochemical_activity_or_function": "Drives cell-intrinsic M2-like macrophage polarization (IL-4Rα upregulation) through STAT3 Y705 phosphorylation",
+    "experimental_methods": [
+      "flow cytometry",
+      "FACS sorting",
+      "immunoblotting",
+      "siRNA knockdown",
+      "intraperitoneal mouse infection",
+      "plasmid complementation"
+    ],
+    "key_claim": "Salmonella Typhimurium SteE drives cell-intrinsic upregulation of the M2 macrophage marker IL-4Rα in infected pBMDMs and splenic mononuclear phagocytes in mice via STAT3 activation (Y705 phosphorylation, without inducing STAT6 phosphorylation), and STAT3 siRNA abolishes SteE-dependent IL-4Rα induction.",
+    "quantitative_or_control_evidence": "pBMDM flow cytometry (mean/SEM of 4 independent experiments, one-way ANOVA *p < 0.05); splenic mononuclear phagocytes from C57BL/6 Nramp+/+ mice (3 independent experiments, 4-6 mice/group, Mann-Whitney *p < 0.05, **p < 0.01); STAT3 siRNA vs siCon (4 independent experiments, two-way ANOVA *p < 0.05, **p < 0.01, ns for steE mutant); steE complemented with SteE:HA restores pY705-STAT3.",
+    "section_locator": "Results, Figure 1A-E, pages 3-4",
+    "data_accessions_or_code": [
+      "UniProt:Q8ZN17",
+      "UniProt:P40763",
+      "Proteome:UP000002695"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6953433",
+      "file_path": "t3epedia/downloads/PMC6953433/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "We conclude that SteE drives cell-intrinsic M2-like macrophage polarization through the activation of the transcription factor STAT3.",
+      "fields": {
+        "key_claim": {
+          "target_text": "We conclude that SteE drives cell-intrinsic M2-like macrophage polarization through the activation of the transcription factor STAT3.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "SteE",
+          "normalized": [
+            "SteE"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar Typhimurium, strain 14028s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 14028s (pBMDMs) and strain SL1344 (mouse infection)",
+          "page_number": 20
+        },
+        "host_targets_or_substrates": {
+          "target_text": "through the activation of the transcription factor STAT3.",
+          "normalized": [
+            "STAT3"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data represent three independent experiments with four to six mice analyzed per group per experiment.",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SteE-dependent upregulation of the M2 marker IL-4Ra",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6953433-C2",
+    "paper_id": "PMC6953433",
+    "claim_type": "primary_experimental",
+    "doi": "10.1016/j.chom.2019.11.002",
+    "pmid": "31862381",
+    "pmcid": "PMC6953433",
+    "title": "Salmonella Effector SteE Converts the Mammalian Serine/Threonine Kinase GSK3 into a Tyrosine Kinase to Direct Macrophage Polarization.",
+    "authors": [
+      "Panagi I",
+      "Jennings E",
+      "Zeng J",
+      "Günster RA",
+      "Stones CD",
+      "Mak H",
+      "Jin E",
+      "Stapels DAC",
+      "Subari NZ",
+      "Pham THM",
+      "Brewer SM",
+      "Ong SYQ",
+      "Monack DM",
+      "Helaine S",
+      "Thurston TLM"
+    ],
+    "journal": "Cell host & microbe",
+    "pub_date": "2019-12-17",
+    "pub_year": 2019,
+    "effector_names": [
+      "SteE"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "primary murine bone-marrow-derived macrophage (pBMDM) infection",
+      "HEK293ET cell transfection and infection",
+      "HeLa cell infection"
+    ],
+    "host_targets_or_substrates": [
+      "GSK3α",
+      "GSK3β",
+      "STAT3"
+    ],
+    "biochemical_activity_or_function": "Selectively binds catalytically active host kinases GSK3α and GSK3β (via kinase domain aa 56-384 of GSK3β) and STAT3",
+    "experimental_methods": [
+      "GFP/HA immunoprecipitation",
+      "LC-MS/MS proteomics",
+      "immunoblotting",
+      "deletion and point mutagenesis"
+    ],
+    "key_claim": "Translocated SteE:HA (but not control effector SseL:HA) immunoprecipitates endogenous GSK3α, GSK3β, and STAT3 (but not HSPA1L or STAT6) in infected pBMDMs, 293ET, and HeLa cells, and binds catalytically active GSK3α/β but not kinase-dead mutants GSK3αK148A or GSK3βK85A.",
+    "quantitative_or_control_evidence": "AP-MS identified GSK3α (19/15/20 unique peptides, average ion score 4,814 ± 949) and GSK3β (15/14/18 unique peptides, average ion score 4,741 ± 356) exclusively in GFP-SteE vs GFP control across 3 independent experiments (Table 1); co-IPs representative of 3 independent repeats (Fig 2C-D).",
+    "section_locator": "Results, Figure 2C-D and Table 1, pages 4-6",
+    "data_accessions_or_code": [
+      "UniProt:Q8ZN17",
+      "UniProt:P49840",
+      "UniProt:P49841",
+      "UniProt:P40763"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6953433",
+      "file_path": "t3epedia/downloads/PMC6953433/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "This shows that SteE only interacts with the enzymatically active form of GSK3.",
+      "fields": {
+        "key_claim": {
+          "target_text": "This shows that SteE only interacts with the enzymatically active form of GSK3.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "SteE:HA",
+          "normalized": [
+            "SteE"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar Typhimurium, strain 14028s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 14028s",
+          "page_number": 20
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GSK3a, GSK3b, and STAT3 interact with SteE in infected cells.",
+          "normalized": [
+            "GSK3α",
+            "GSK3β",
+            "STAT3"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "19/15/20 4,814 (949)",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "translocated SteE:HA, but not the unrelated effector protein SseL (SseL:HA), immunoprecipitated endogenous GSK3a and GSK3b",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6953433-C3",
+    "paper_id": "PMC6953433",
+    "claim_type": "primary_experimental",
+    "doi": "10.1016/j.chom.2019.11.002",
+    "pmid": "31862381",
+    "pmcid": "PMC6953433",
+    "title": "Salmonella Effector SteE Converts the Mammalian Serine/Threonine Kinase GSK3 into a Tyrosine Kinase to Direct Macrophage Polarization.",
+    "authors": [
+      "Panagi I",
+      "Jennings E",
+      "Zeng J",
+      "Günster RA",
+      "Stones CD",
+      "Mak H",
+      "Jin E",
+      "Stapels DAC",
+      "Subari NZ",
+      "Pham THM",
+      "Brewer SM",
+      "Ong SYQ",
+      "Monack DM",
+      "Helaine S",
+      "Thurston TLM"
+    ],
+    "journal": "Cell host & microbe",
+    "pub_date": "2019-12-17",
+    "pub_year": 2019,
+    "effector_names": [
+      "SteE"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "primary murine bone-marrow-derived macrophage (pBMDM) infection",
+      "HeLa cell infection",
+      "HEK293ET CRISPR/Cas9 knockout cell lines (infection and transfection)"
+    ],
+    "host_targets_or_substrates": [
+      "GSK3α",
+      "GSK3β",
+      "STAT3"
+    ],
+    "biochemical_activity_or_function": "Requires redundantly active GSK3α or GSK3β both to prevent degradation of translocated SteE and to enable SteE-mediated STAT3 Y705 phosphorylation and M2 polarization",
+    "experimental_methods": [
+      "pharmacological inhibition (CHIR99021)",
+      "CRISPR/Cas9 gene knockout",
+      "immunofluorescence microscopy",
+      "flow cytometry",
+      "immunoblotting"
+    ],
+    "key_claim": "Pharmacological inhibition of GSK3 (5 μM CHIR99021) blocks SteE-dependent (but not IL-10- or IL-4-mediated) STAT3 Y705 phosphorylation and reduces IL-4Rα+ infected pBMDMs from 40% to 10%, while CRISPR/Cas9 double knockout of GSK3α/β (but not single GSK3α or GSK3β knockouts) abolishes SteE-mediated STAT3 Y705 phosphorylation and destabilizes translocated SteE:HA.",
+    "quantitative_or_control_evidence": "CHIR99021 lowered infected IL-4Rα+ pBMDMs from 40% (DMSO) to 10% (restricted growth gate, 3 independent experiments, two-way ANOVA ***p < 0.001, ****p < 0.0001, Fig 3C); blind scoring of ≥100 infected HeLa cells/repeat across 3 repeats (****p < 0.0001, Fig 3A); validated across 3 independent GSK3α/β−/− clones and rescued only by WT GSK3α or WT GSK3β (Fig 3D-F).",
+    "section_locator": "Results, Figure 3A-F, pages 4-7",
+    "data_accessions_or_code": [
+      "UniProt:Q8ZN17",
+      "UniProt:P49840",
+      "UniProt:P49841",
+      "UniProt:P40763"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6953433",
+      "file_path": "t3epedia/downloads/PMC6953433/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Salmonella infection caused 40% of infected cells to become IL-4Ra+ in DMSO-treated cells but only 10% of infected cells to become IL-4Ra+ in the CHIR99021-treated cells (Figure 3C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Salmonella infection caused 40% of infected cells to become IL-4Ra+ in DMSO-treated cells but only 10% of infected cells to become IL-4Ra+ in the CHIR99021-treated cells (Figure 3C).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "SteE-mediated STAT3 activation",
+          "normalized": [
+            "SteE"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar Typhimurium, strain 14028s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 14028s",
+          "page_number": 20
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GSK3a and GSK3b are redundant.",
+          "normalized": [
+            "GSK3α",
+            "GSK3β",
+            "STAT3"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "where at least 100 infected cells were blind scored.",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "We conclude that GSK3 prevents degradation of translocated SteE.",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6953433-C4",
+    "paper_id": "PMC6953433",
+    "claim_type": "primary_experimental",
+    "doi": "10.1016/j.chom.2019.11.002",
+    "pmid": "31862381",
+    "pmcid": "PMC6953433",
+    "title": "Salmonella Effector SteE Converts the Mammalian Serine/Threonine Kinase GSK3 into a Tyrosine Kinase to Direct Macrophage Polarization.",
+    "authors": [
+      "Panagi I",
+      "Jennings E",
+      "Zeng J",
+      "Günster RA",
+      "Stones CD",
+      "Mak H",
+      "Jin E",
+      "Stapels DAC",
+      "Subari NZ",
+      "Pham THM",
+      "Brewer SM",
+      "Ong SYQ",
+      "Monack DM",
+      "Helaine S",
+      "Thurston TLM"
+    ],
+    "journal": "Cell host & microbe",
+    "pub_date": "2019-12-17",
+    "pub_year": 2019,
+    "effector_names": [
+      "SteE"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HEK293ET cell transfection and infection",
+      "STAT3 luciferase reporter assay in HEK293ET cells"
+    ],
+    "host_targets_or_substrates": [
+      "GSK3α",
+      "GSK3β",
+      "STAT3"
+    ],
+    "biochemical_activity_or_function": "Undergoes GSK3-dependent phosphorylation (Y17, T91, S141, Y143) that is required to complex with STAT3 and activate STAT3 Y705 phosphorylation",
+    "experimental_methods": [
+      "immunoprecipitation",
+      "LC-MS/MS phosphoproteomics",
+      "site-directed mutagenesis",
+      "immunoblotting",
+      "dual-luciferase reporter assay"
+    ],
+    "key_claim": "GSK3 is required for SteE-STAT3 complex formation and for SteE phosphorylation at Y17, T91, S141, and Y143 (whereas S76 and S106 are also phosphorylated in GSK3α/β−/− cells), and the triple mutant GFP-SteET91A/S141A/Y143F fails to induce STAT3 Y705 phosphorylation or activate the STAT3 luciferase reporter.",
+    "quantitative_or_control_evidence": "Phosphopeptide LC-MS/MS from 3 independent repeats (Fig 4C); luciferase reporter fold change from 4 independent experiments (****p < 0.0001 vs WT GFP-SteE, one-way ANOVA with Dunnett post hoc test, Fig 4E); single mutants (S76A, T91A, S106A, S141A, Y143F) remained active (Fig S5D) while quintuple mutant matched triple mutant inactivity (Fig 4D-E).",
+    "section_locator": "Results, Figure 4A-E, pages 6-9",
+    "data_accessions_or_code": [
+      "UniProt:Q8ZN17",
+      "UniProt:P49840",
+      "UniProt:P49841",
+      "UniProt:P40763"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6953433",
+      "file_path": "t3epedia/downloads/PMC6953433/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "whereas phosphorylation at Y17, T91, S141, and Y143 was detected only in GFP-SteE isolated from WT cells (Figure 4C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "whereas phosphorylation at Y17, T91, S141, and Y143 was detected only in GFP-SteE isolated from WT cells (Figure 4C).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "GFP-SteE",
+          "normalized": [
+            "SteE"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar Typhimurium, strain 14028s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 14028s",
+          "page_number": 20
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GSK3 is critical for the interaction of SteE with STAT3.",
+          "normalized": [
+            "GSK3α",
+            "GSK3β",
+            "STAT3"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "mean and SEM of four independent experiments.",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "GSK3-dependent phosphorylation of SteE is critical for SteE-induced STAT3 activation.",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6953433-C5",
+    "paper_id": "PMC6953433",
+    "claim_type": "primary_experimental",
+    "doi": "10.1016/j.chom.2019.11.002",
+    "pmid": "31862381",
+    "pmcid": "PMC6953433",
+    "title": "Salmonella Effector SteE Converts the Mammalian Serine/Threonine Kinase GSK3 into a Tyrosine Kinase to Direct Macrophage Polarization.",
+    "authors": [
+      "Panagi I",
+      "Jennings E",
+      "Zeng J",
+      "Günster RA",
+      "Stones CD",
+      "Mak H",
+      "Jin E",
+      "Stapels DAC",
+      "Subari NZ",
+      "Pham THM",
+      "Brewer SM",
+      "Ong SYQ",
+      "Monack DM",
+      "Helaine S",
+      "Thurston TLM"
+    ],
+    "journal": "Cell host & microbe",
+    "pub_date": "2019-12-17",
+    "pub_year": 2019,
+    "effector_names": [
+      "SteE"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in_vitro reconstituted kinase assay (recombinant insect-cell His-GSK3β, E. coli His-MBP-SteEΔN20, GST-STAT3)",
+      "in_vitro chemical-genetic analog-sensitive kinase assay (immunoprecipitated HEK293ET GFP-GSK3αL195G with N6-PhEt-ATP and N6-PhEt-ATPγS)"
+    ],
+    "host_targets_or_substrates": [
+      "GSK3α",
+      "GSK3β",
+      "STAT3"
+    ],
+    "biochemical_activity_or_function": "Alters both substrate and amino acid specificity of serine/threonine kinase GSK3, converting it into a tyrosine-directed kinase that directly phosphorylates STAT3 on Y705",
+    "experimental_methods": [
+      "reconstituted in_vitro kinase assay",
+      "Pro-Q Diamond phosphoprotein staining",
+      "LC-MS/MS phosphopeptide quantification",
+      "chemical-genetic gatekeeper mutation (GSK3αL195G)",
+      "bulky ATP analog thiophosphorylation (N6-PhEt-ATPγS)",
+      "immunoblotting"
+    ],
+    "key_claim": "Recombinant His-MBP-SteEΔN20 is directly phosphorylated by purified His-GSK3β and enables His-GSK3β to trans-phosphorylate STAT3 specifically on Y705 (increasing pY705 peptides from 17% to 56% without changing pS727), and analog-sensitive GFP-GSK3αL195G uses bulky N6-PhEt-ATP/N6-PhEt-ATPγS to directly transfer thiophosphate to GST-STAT3 (120 kDa) and His-MBP-SteEΔN20 (63 kDa) in a SteE-dependent manner.",
+    "quantitative_or_control_evidence": "pY705-STAT3 peptides increased from 17% to 56% upon His-GSK3β addition with no change in pS727 (Fig S6F); recombinant kinase assay representative of 3 repeats (Fig 5A), gatekeeper N6-PhEt-ATP assay of 3 repeats (Fig 5B), N6-PhEt-ATPγS thiophosphorylation of 2 repeats (Fig 5C); negative controls His-MBP alone, GFP alone, no ATP, and WT GFP-GSK3α showed no or minimal phosphorylation.",
+    "section_locator": "Results, Figure 5A-C and Figure S6E-F, pages 9-10",
+    "data_accessions_or_code": [
+      "UniProt:Q8ZN17",
+      "UniProt:P49840",
+      "UniProt:P49841",
+      "UniProt:P40763"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC6953433",
+      "file_path": "t3epedia/downloads/PMC6953433/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "it significantly increased the percentage of pY705 peptides from 17% to 56% (Figure S6F).",
+      "fields": {
+        "key_claim": {
+          "target_text": "it significantly increased the percentage of pY705 peptides from 17% to 56% (Figure S6F).",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "His-MBP-SteEDN20",
+          "normalized": [
+            "SteE"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar Typhimurium, strain 14028s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 14028s",
+          "page_number": 20
+        },
+        "host_targets_or_substrates": {
+          "target_text": "STAT3 became phosphorylated on Y705 (Figure S6E).",
+          "normalized": [
+            "GSK3α",
+            "GSK3β",
+            "STAT3"
+          ],
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "increased the percentage of pY705 peptides from 17% to 56%",
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "providing unequivocal evidence that GSK3 is the kinase responsible for ATP hydrolysis and STAT3 phosphorylation (Figure 5C).",
+          "page_number": 9
+        }
+      }
+    }
+  }
+]

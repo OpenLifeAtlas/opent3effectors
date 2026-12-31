@@ -1,0 +1,1055 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.08.23.746126-C1",
+    "preprint_id": "biorxiv_10.64898_2026.08.23.746126",
+    "paper_id": "biorxiv_10.64898_2026.08.23.746126",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.08.23.746126",
+    "server": "biorxiv",
+    "v1_date": "2026-08-24",
+    "title": "Pto evolved from malectin-like RLKs phosphorylates AvrPtoB to promote Prf-mediated immunity in Solanum pimpinellifolium",
+    "authors": [
+      "Liu L",
+      "Zhang X",
+      "Gong Z",
+      "Shi J",
+      "Chen Q",
+      "Wu W",
+      "Ye J",
+      "Wang W",
+      "Liu J",
+      "Xu N"
+    ],
+    "effector_names": [
+      "AvrPtoB"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum pimpinellifolium",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "in vitro kinase assay with anti-pS335 and anti-pSer/Thr immunoblotting",
+      "Nicotiana benthamiana Agrobacterium transient co-expression"
+    ],
+    "host_targets_or_substrates": [
+      "Pto (Solanum pimpinellifolium)",
+      "SlPto (Solanum lycopersicum)",
+      "Fen",
+      "wild and cultivated tomato Pto homologs"
+    ],
+    "biochemical_activity_or_function": "Substrate phosphorylated at Ser335 by Solanum pimpinellifolium Pto, cultivated SlPto, Fen, and 10 wild tomato Pto homologs in vitro, and by Pto in planta.",
+    "experimental_methods": [
+      "in vitro cold-ATP kinase assay",
+      "site-directed mutagenesis (AvrPtoB S335A, T450D; Pto D164N)",
+      "anti-pS335 phosphospecific immunoblotting",
+      "transient agroinfiltration in N. benthamiana"
+    ],
+    "key_claim": "Solanum pimpinellifolium Pto, cultivated tomato SlPto, Fen, and Pto homologs from 1 cultivated and 10 wild tomato species (80.56% to 96.86% sequence identity) phosphorylate Pseudomonas syringae pv. tomato effector AvrPtoB at Ser335 in vitro, and Pto phosphorylates AvrPtoB at Ser335 in Nicotiana benthamiana leaves, whereas kinase-dead mutants (including PtoD164N) and AvrPtoBS335A show no Ser335 phosphorylation signal.",
+    "quantitative_or_control_evidence": "Sequence identity across tomato Pto homologs: 80.56% to 96.86%; negative controls: AvrPtoBS335A and kinase-dead Pto/SlPto/Fen mutants (Fig. 1A-D, Supplementary Fig. S1A-D); positive phosphorylation of AvrPtoBT450D at Ser335; all surveyed tomato Pto homologs phosphorylate Ser335 (Supplementary Fig. S3).",
+    "section_locator": "Results ('Pto phosphorylates serine at 335 of AvrPtoB'), Figure 1A-D, Supplementary Figs. S1-S3, pages 6-7, 31, 37",
+    "data_accessions_or_code": [
+      "NCBI:AAF76306",
+      "NCBI:AAF76307",
+      "NCBI:NP_001307158",
+      "NCBI:WP_011104378"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "In vitro and in planta phosphospecific immunoblotting with AvrPtoBS335A, AvrPtoBT450D, and kinase-dead PtoD164N controls across 11 tomato species demonstrates conserved Ser335 phosphorylation of AvrPtoB, an effector and host-kinase modification paradigm absent from the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.08.23.746126",
+      "license": "preprint_open_access",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.08.23.746126v1.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.08.23.746126/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Kinase assay confirmed that all Pto homologs phosphorylated AvrPtoB at Ser335 (Supplementary Fig. S3).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Kinase assay confirmed that all Pto homologs phosphorylated AvrPtoB at Ser335 (Supplementary Fig. S3).",
+          "page_number": 7,
+          "box": {
+            "x": 0.1479,
+            "y": 0.6204,
+            "width": 0.704,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.2279,
+              "y": 0.6204,
+              "width": 0.624,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.6482,
+              "width": 0.3035,
+              "height": 0.0177
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "phosphorylate Pst effector AvrPtoB at Ser335 site",
+          "normalized": [
+            "AvrPtoB"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.274,
+            "y": 0.6852,
+            "width": 0.2875,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.274,
+              "y": 0.6852,
+              "width": 0.2875,
+              "height": 0.0177
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Bacterial speck, caused by Pseudomonas syringae pv. tomato (Pst)",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 2,
+          "box": {
+            "x": 0.1882,
+            "y": 0.1384,
+            "width": 0.6157,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.1882,
+              "y": 0.1384,
+              "width": 0.6157,
+              "height": 0.0179
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Sequences alignment revealed 80.56% to 96.86% identity among these Pto homologs.",
+          "page_number": 7,
+          "box": {
+            "x": 0.1479,
+            "y": 0.5092,
+            "width": 0.704,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.2085,
+              "y": 0.5092,
+              "width": 0.6433,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.537,
+              "width": 0.0913,
+              "height": 0.0177
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "phosphorylation of AvrPtoB at Ser335 is a conserved function among diverse Pto variants.",
+          "page_number": 7,
+          "box": {
+            "x": 0.1478,
+            "y": 0.676,
+            "width": 0.704,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.1478,
+              "y": 0.676,
+              "width": 0.704,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.7038,
+              "width": 0.0754,
+              "height": 0.0177
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.08.23.746126-C2",
+    "preprint_id": "biorxiv_10.64898_2026.08.23.746126",
+    "paper_id": "biorxiv_10.64898_2026.08.23.746126",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.08.23.746126",
+    "server": "biorxiv",
+    "v1_date": "2026-08-24",
+    "title": "Pto evolved from malectin-like RLKs phosphorylates AvrPtoB to promote Prf-mediated immunity in Solanum pimpinellifolium",
+    "authors": [
+      "Liu L",
+      "Zhang X",
+      "Gong Z",
+      "Shi J",
+      "Chen Q",
+      "Wu W",
+      "Ye J",
+      "Wang W",
+      "Liu J",
+      "Xu N"
+    ],
+    "effector_names": [
+      "AvrPtoB",
+      "AvrPto"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum pimpinellifolium",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "tomato (RG-PtoR, RG-pto11, RG-prf3) Agrobacterium GV2260 leaf infiltration PCD assay",
+      "tomato syringe bacterial growth curve and spray inoculation assay"
+    ],
+    "host_targets_or_substrates": [
+      "Prf"
+    ],
+    "biochemical_activity_or_function": "Phosphomimetic AvrPtoB S335D triggers Prf-dependent programmed cell death and restricts Pst DC3000 growth in RG-pto11 tomato independently of Pto.",
+    "experimental_methods": [
+      "ethanol-decolorized leaf PCD assay (72 hpi, >=3 repeats)",
+      "bacterial growth curve (5x10^4 CFU/mL, 3 dpi, n=7, two-way ANOVA)",
+      "spray inoculation (2x10^8 CFU/mL, 3 dpi)"
+    ],
+    "key_claim": "In tomato leaves, phosphomimetic AvrPtoBS335D (and E3-ligase-defective AvrPtoBF479A) elicits Prf-dependent PCD in both RG-PtoR and pto-mutant RG-pto11 (and none in RG-prf3), and significantly reduces pathogenicity and bacterial growth of Pst DC3000 ΔavrPtoΔavrPtoB in RG-pto11 (p<0.0001) while leaving growth unchanged in RG-PtoR (p=0.1084) and RG-prf3 (p=0.4094).",
+    "quantitative_or_control_evidence": "3 dpi Pst DC3000 ΔavrPtoΔavrPtoB growth curve (n=7, two-way ANOVA, Fig. 2B): RG-PtoR p=0.1084, RG-pto11 p<0.0001, RG-prf3 p=0.4094; AvrPtoBWT, AvrPtoBS335A, AvrPtoBS335D, and AvrPtoBF479A controls in PCD assay with anti-T7 expression and Rubisco CBB loading blots (Fig. 2A).",
+    "section_locator": "Results ('Phosphorylation of AvrPtoB at Ser335 site reduces the pathogenicity of Pst'), Figure 2A-C, pages 7-8, 32, 38",
+    "data_accessions_or_code": [
+      "NCBI:AAF76308",
+      "NCBI:WP_011104378"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Native tomato host genetics (RG-PtoR, RG-pto11, RG-prf3) combined with Pst DC3000 ΔavrPtoΔavrPtoB complementation, bacterial growth curves (n=7), and site-mutant PCD assays establish Prf-dependent, partially Pto-independent immunity activation by AvrPtoB Ser335 phosphomimicry."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.08.23.746126",
+      "license": "preprint_open_access",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.08.23.746126v1.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.08.23.746126/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "In RG-pto11, the pathogenicity of Pst ∆avrPto∆avrPtoB double mutant expressing AvrPtoBS335D was significantly reduced compared to AvrPtoB.",
+      "fields": {
+        "key_claim": {
+          "target_text": "In RG-pto11, the pathogenicity of Pst ∆avrPto∆avrPtoB double mutant expressing AvrPtoBS335D was significantly reduced compared to AvrPtoB.",
+          "page_number": 8,
+          "box": {
+            "x": 0.1479,
+            "y": 0.5092,
+            "width": 0.7046,
+            "height": 0.0733
+          },
+          "rects": [
+            {
+              "x": 0.5357,
+              "y": 0.5092,
+              "width": 0.3168,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.5348,
+              "width": 0.7042,
+              "height": 0.0199
+            },
+            {
+              "x": 0.1479,
+              "y": 0.5648,
+              "width": 0.1969,
+              "height": 0.0177
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "we generated Pst ∆avrPto∆avrPtoB double mutant to complement AvrPtoB and AvrPtoBS335D for pathogenicity assays.",
+          "normalized": [
+            "AvrPtoB",
+            "AvrPto"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.1479,
+            "y": 0.4256,
+            "width": 0.7044,
+            "height": 0.0457
+          },
+          "rects": [
+            {
+              "x": 0.4198,
+              "y": 0.4256,
+              "width": 0.4324,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1479,
+              "y": 0.4514,
+              "width": 0.5438,
+              "height": 0.0199
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pst DC3000 ∆avrPto ∆avrPtoB expressing AvrPtoB and AvrPtoBS335D",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 38,
+          "box": {
+            "x": 0.0319,
+            "y": 0.5793,
+            "width": 0.9317,
+            "height": 0.0301
+          },
+          "rects": [
+            {
+              "x": 0.8252,
+              "y": 0.5793,
+              "width": 0.1384,
+              "height": 0.0151
+            },
+            {
+              "x": 0.0319,
+              "y": 0.5939,
+              "width": 0.3117,
+              "height": 0.0156
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "p=0.1084 p<0.0001 p=0.4094",
+          "page_number": 38,
+          "box": {
+            "x": 0.5521,
+            "y": 0.0957,
+            "width": 0.2666,
+            "height": 0.1272
+          },
+          "rects": [
+            {
+              "x": 0.7514,
+              "y": 0.0957,
+              "width": 0.0673,
+              "height": 0.0151
+            },
+            {
+              "x": 0.6514,
+              "y": 0.1198,
+              "width": 0.0673,
+              "height": 0.0151
+            },
+            {
+              "x": 0.5521,
+              "y": 0.2078,
+              "width": 0.0673,
+              "height": 0.0151
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "indicating that AvrPtoBS335D triggered PCD depends on Prf.",
+          "page_number": 8,
+          "box": {
+            "x": 0.3595,
+            "y": 0.3681,
+            "width": 0.4872,
+            "height": 0.0199
+          },
+          "rects": [
+            {
+              "x": 0.3595,
+              "y": 0.3681,
+              "width": 0.4872,
+              "height": 0.0199
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.08.23.746126-C3",
+    "preprint_id": "biorxiv_10.64898_2026.08.23.746126",
+    "paper_id": "biorxiv_10.64898_2026.08.23.746126",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.08.23.746126",
+    "server": "biorxiv",
+    "v1_date": "2026-08-24",
+    "title": "Pto evolved from malectin-like RLKs phosphorylates AvrPtoB to promote Prf-mediated immunity in Solanum pimpinellifolium",
+    "authors": [
+      "Liu L",
+      "Zhang X",
+      "Gong Z",
+      "Shi J",
+      "Chen Q",
+      "Wu W",
+      "Ye J",
+      "Wang W",
+      "Liu J",
+      "Xu N"
+    ],
+    "effector_names": [
+      "AvrPtoB"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum pimpinellifolium",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana split-luciferase complementation assay (LCA)",
+      "Nicotiana benthamiana co-immunoprecipitation (Co-IP)"
+    ],
+    "host_targets_or_substrates": [
+      "Prf (Nterm homotypic complex)",
+      "Pto"
+    ],
+    "biochemical_activity_or_function": "AvrPtoB S335D enhances dissociation of the oligomeric Prf-Nterm/Pto immune complex relative to wild-type AvrPtoB.",
+    "experimental_methods": [
+      "split-luciferase complementation imaging (0.5 mM luciferin, 36 hpi)",
+      "anti-FLAG Co-IP with ImageJ band quantification (3 repeats)"
+    ],
+    "key_claim": "In Nicotiana benthamiana split-luciferase complementation and Co-IP assays performed at 36 hpi before necrosis, phosphomimetic AvrPtoBS335D promotes stronger dissociation of the Prf N-terminal homotypic complex in the presence of Pto than wild-type AvrPtoB (Co-IP Prf-Nterm-HA relative band intensity: 1.00 control, 0.42 with AvrPtoB, 0.24 with AvrPtoBS335D).",
+    "quantitative_or_control_evidence": "Fig. 3C Co-IP ImageJ intensities: Prf-Nterm-HA 1.00 (no effector), 0.42 (AvrPtoB-T7), 0.24 (AvrPtoBS335D-T7) with IP Prf-Nterm-FLAG loading 1.00, 0.79, 0.82 (3 independent repeats); Fig. 3B LCA includes GUS-T7, cLUC-GST, and MBP-nLUC negative controls.",
+    "section_locator": "Results ('Phosphorylation of AvrPtoB at Ser335 promotes dissociation of Prf/Pto resistance complex'), Figure 3A-C, pages 8-9, 32-33, 39",
+    "data_accessions_or_code": [
+      "NCBI:AAF76306",
+      "NCBI:AAF76308",
+      "NCBI:WP_011104378"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Orthogonal split-luciferase and Co-IP assays with negative controls demonstrate enhanced Prf complex dissociation by phosphomimetic AvrPtoBS335D relative to wild-type AvrPtoB, a signaling step absent from the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.08.23.746126",
+      "license": "preprint_open_access",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.08.23.746126v1.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.08.23.746126/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "AvrPtoBS335D promoted more dissociation of Prf-Prf complex than AvrPtoB (Fig. 3C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "AvrPtoBS335D promoted more dissociation of Prf-Prf complex than AvrPtoB (Fig. 3C).",
+          "page_number": 9,
+          "box": {
+            "x": 0.1479,
+            "y": 0.3959,
+            "width": 0.7043,
+            "height": 0.0477
+          },
+          "rects": [
+            {
+              "x": 0.2649,
+              "y": 0.3959,
+              "width": 0.5873,
+              "height": 0.0199
+            },
+            {
+              "x": 0.1479,
+              "y": 0.4258,
+              "width": 0.16,
+              "height": 0.0177
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "compare the effect of AvrPtoB and AvrPtoBS335D on the dissociation of Pto/Prf complex",
+          "normalized": [
+            "AvrPtoB"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.1479,
+            "y": 0.2291,
+            "width": 0.7067,
+            "height": 0.0477
+          },
+          "rects": [
+            {
+              "x": 0.2152,
+              "y": 0.2291,
+              "width": 0.6394,
+              "height": 0.0199
+            },
+            {
+              "x": 0.1479,
+              "y": 0.259,
+              "width": 0.0811,
+              "height": 0.0177
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Bacterial speck, caused by Pseudomonas syringae pv. tomato (Pst)",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 2,
+          "box": {
+            "x": 0.1882,
+            "y": 0.1384,
+            "width": 0.6157,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.1882,
+              "y": 0.1384,
+              "width": 0.6157,
+              "height": 0.0179
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "The N-term of Prf specifies homotypic interactions independently of Pto",
+          "normalized": [
+            "Prf (Nterm homotypic complex)",
+            "Pto"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.1479,
+            "y": 0.12,
+            "width": 0.7066,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.6896,
+              "y": 0.12,
+              "width": 0.1649,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.1478,
+              "width": 0.447,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "1.00 0.42 0.24",
+          "page_number": 39,
+          "box": {
+            "x": 0.7424,
+            "y": 0.1811,
+            "width": 0.1235,
+            "height": 0.0126
+          },
+          "rects": [
+            {
+              "x": 0.7424,
+              "y": 0.1811,
+              "width": 0.1235,
+              "height": 0.0126
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "had stronger ability to dissociate the interaction between Prf/Pto resistance complex (Fig. 3B).",
+          "page_number": 9,
+          "box": {
+            "x": 0.1479,
+            "y": 0.2868,
+            "width": 0.7044,
+            "height": 0.0456
+          },
+          "rects": [
+            {
+              "x": 0.5787,
+              "y": 0.2868,
+              "width": 0.2735,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.3146,
+              "width": 0.5451,
+              "height": 0.0177
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.08.23.746126-C4",
+    "preprint_id": "biorxiv_10.64898_2026.08.23.746126",
+    "paper_id": "biorxiv_10.64898_2026.08.23.746126",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.08.23.746126",
+    "server": "biorxiv",
+    "v1_date": "2026-08-24",
+    "title": "Pto evolved from malectin-like RLKs phosphorylates AvrPtoB to promote Prf-mediated immunity in Solanum pimpinellifolium",
+    "authors": [
+      "Liu L",
+      "Zhang X",
+      "Gong Z",
+      "Shi J",
+      "Chen Q",
+      "Wu W",
+      "Ye J",
+      "Wang W",
+      "Liu J",
+      "Xu N"
+    ],
+    "effector_names": [
+      "AvrPtoB"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum pimpinellifolium",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression degradation and Co-IP assays",
+      "in vitro kinase autoradiography (32P-ATP)",
+      "in vitro ubiquitination assay",
+      "tomato (RG-pto11) VIGS PCD and bacterial growth assay"
+    ],
+    "host_targets_or_substrates": [
+      "Pth2 (PtoD)",
+      "Prf",
+      "Fen (ubiquitination positive control)"
+    ],
+    "biochemical_activity_or_function": "AvrPtoB S335D dissociates the Prf/Pth2 complex to activate PCD and immunity in RG-pto11 tomato, while Pth2 resists AvrPtoB-mediated ubiquitination and degradation.",
+    "experimental_methods": [
+      "Co-IP with ImageJ quantification",
+      "32P-ATP kinase autoradiography",
+      "in vitro ubiquitination",
+      "TRV VIGS knockdown in RG-pto11 tomato (n=4, Student's t test)"
+    ],
+    "key_claim": "In RG-pto11 tomato, AvrPtoBS335D activates Prf complex dissociation and immunity via Pth2 rather than Fen or Pth3: Pth2 resists AvrPtoB ubiquitination and degradation, exhibits weak autophosphorylation and AvrPtoB kinase activity in vitro, co-immunoprecipitates with Prf-Nterm and AvrPtoB/AvrPtoBS335D, enables AvrPtoBS335D-induced Prf-Nterm dissociation (Co-IP 1.00 vs 0.99 AvrPtoB vs 0.59 AvrPtoBS335D), and VIGS silencing of Pth2 significantly decreases AvrPtoBS335D-induced PCD (***p<0.001, n=4) and bacterial resistance in RG-pto11.",
+    "quantitative_or_control_evidence": "Fig. 4E Co-IP ImageJ intensities (Prf-Nterm-HA: 1.00 GUS-T7, 0.99 AvrPtoB-T7, 0.59 AvrPtoBS335D-T7; IP Prf-Nterm-FLAG: 1.00, 0.96, 0.92); Fig. 4F VIGS PCD area in RG-pto11 (n=4, Student's t test, ***p<0.001, 3 repeats); Fen and Pth3 negative pathway controls (Supplementary Figs. S4E, S5E); Fen degraded as ubiquitination positive control (Fig. 4A, Supplementary Fig. S4B-D).",
+    "section_locator": "Results ('Phosphorylation of AvrPtoB at Ser335 mediates Prf complex dissociation via Pth2 in RG-pto11 plants'), Figure 4A-F, Supplementary Figs. S4-S5, pages 9-10, 33-34, 40-41",
+    "data_accessions_or_code": [
+      "NCBI:AAF76305",
+      "NCBI:AAF76304",
+      "NCBI:AAF76307"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Multi-modal evidence (Co-IP dissociation, autoradiography, ubiquitination/degradation resistance, native-host RG-pto11 VIGS PCD and bacterial growth, plus Fen/Pth3 specificity controls) identifies Pth2 as an alternative Pto-family kinase routing phosphorylated AvrPtoB recognition to Prf immunity, unrepresented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.08.23.746126",
+      "license": "preprint_open_access",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.08.23.746126v1.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.08.23.746126/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "The results showed that AvrPtoBS335D had stronger ability to dissociate the interaction between Prf/Pth2 resistance complex (Fig. 4E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The results showed that AvrPtoBS335D had stronger ability to dissociate the interaction between Prf/Pth2 resistance complex (Fig. 4E).",
+          "page_number": 10,
+          "box": {
+            "x": 0.1479,
+            "y": 0.4792,
+            "width": 0.7043,
+            "height": 0.0477
+          },
+          "rects": [
+            {
+              "x": 0.1992,
+              "y": 0.4792,
+              "width": 0.653,
+              "height": 0.0199
+            },
+            {
+              "x": 0.1479,
+              "y": 0.509,
+              "width": 0.4914,
+              "height": 0.0179
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Pth2 interacted with Prf Nterm, AvrPtoB and AvrPtoBS335D (Fig. 4, C and D).",
+          "normalized": [
+            "AvrPtoB"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.1479,
+            "y": 0.4236,
+            "width": 0.7049,
+            "height": 0.0477
+          },
+          "rects": [
+            {
+              "x": 0.3594,
+              "y": 0.4236,
+              "width": 0.4934,
+              "height": 0.0199
+            },
+            {
+              "x": 0.1479,
+              "y": 0.4534,
+              "width": 0.1503,
+              "height": 0.0179
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Bacterial speck, caused by Pseudomonas syringae pv. tomato (Pst)",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 2,
+          "box": {
+            "x": 0.1882,
+            "y": 0.1384,
+            "width": 0.6157,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.1882,
+              "y": 0.1384,
+              "width": 0.6157,
+              "height": 0.0179
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "AvrPtoBS335D-induced PCD was significantly reduced in Pth2-silenced tomato compared with control tomato (Fig. 4F; Supplementary Fig. S5C).",
+          "normalized": [
+            "Pth2 (PtoD)",
+            "Prf",
+            "Fen (ubiquitination positive control)"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.5946,
+            "y": 0.5926,
+            "width": 0.2148,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.5946,
+              "y": 0.5926,
+              "width": 0.2148,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "1.00 0.99 0.59",
+          "page_number": 40,
+          "box": {
+            "x": 0.3941,
+            "y": 0.6366,
+            "width": 0.0759,
+            "height": 0.0101
+          },
+          "rects": [
+            {
+              "x": 0.3941,
+              "y": 0.6366,
+              "width": 0.0759,
+              "height": 0.0101
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Pth2 could not be degraded and ubiquitinated by AvrPtoB",
+          "page_number": 10,
+          "box": {
+            "x": 0.1479,
+            "y": 0.2589,
+            "width": 0.7043,
+            "height": 0.0457
+          },
+          "rects": [
+            {
+              "x": 0.7001,
+              "y": 0.2589,
+              "width": 0.1521,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1479,
+              "y": 0.2866,
+              "width": 0.3652,
+              "height": 0.0179
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.08.23.746126-C5",
+    "preprint_id": "biorxiv_10.64898_2026.08.23.746126",
+    "paper_id": "biorxiv_10.64898_2026.08.23.746126",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.08.23.746126",
+    "server": "biorxiv",
+    "v1_date": "2026-08-24",
+    "title": "Pto evolved from malectin-like RLKs phosphorylates AvrPtoB to promote Prf-mediated immunity in Solanum pimpinellifolium",
+    "authors": [
+      "Liu L",
+      "Zhang X",
+      "Gong Z",
+      "Shi J",
+      "Chen Q",
+      "Wu W",
+      "Ye J",
+      "Wang W",
+      "Liu J",
+      "Xu N"
+    ],
+    "effector_names": [
+      "AvrPtoB"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum pimpinellifolium",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "141-species maximum-likelihood phylogenomics (MAFFT, FastTree, IQ-TREE)",
+      "tomato VIGS and stable transgenic OE-SpHERK1-2 Pst DC3000 infection assays",
+      "MBP/GST pull-down and N. benthamiana LCA",
+      "E. coli BL21 reconstituted ubiquitination assay",
+      "N. benthamiana MG132 proteasome-inhibition degradation assay",
+      "in vitro kinase assay"
+    ],
+    "host_targets_or_substrates": [
+      "SpHERK1-1 (XP_004251295.1)",
+      "SpHERK1-2 (XP_004239762.1)",
+      "SpHERK1-3 (XP_004240344.1)",
+      "Pto (R158, E258)"
+    ],
+    "biochemical_activity_or_function": "E3 ubiquitin ligase that ubiquitinates and degrades ancestral MLR kinases SpHERK1-1/2/3 via the 26S proteasome, while Pto evades this degradation via Arg158 and Glu258 substitutions replacing conserved HERK lysines.",
+    "experimental_methods": [
+      "phylogenomics (141 species, UFBoot 1,000 replicates)",
+      "tomato VIGS and stable overexpression bacterial growth (n=6, two-way ANOVA, ***p<0.001)",
+      "MBP pull-down",
+      "E. coli BL21 ubiquitination (AtUBA1/AtUBC8)",
+      "100 uM MG132 degradation assay",
+      "site-directed mutagenesis (Pto R158K, E258K, R158KE258K)"
+    ],
+    "key_claim": "Phylogenomics across 141 plant species places Pto-associated proteins inside malectin-like receptor kinases (MLRs, UFBoot = 99%) sister to HERKs after extracellular domain loss; tomato SpHERK1-1/2/3 positively regulate resistance to Pst DC3000 (OE-SpHERK1-2 lines significantly reduce bacterial growth, ***p<0.001, n=6), phosphorylate AvrPtoB at Ser335 via their full cytoplasmic domains, and are ubiquitinated and degraded by AvrPtoB via the 26S proteasome, whereas reverting Pto Arg158 and Glu258 to ancestral HERK-conserved lysines (R158K, E258K, R158KE258K) markedly reduces Pto abundance in the presence of AvrPtoB without impairing Ser335 phosphorylation.",
+    "quantitative_or_control_evidence": "141 plant species phylogeny with UFBoot = 99% (Fig. 5-6); OE-SpHERK1-2-2 and OE-SpHERK1-2-14 Pst DC3000 growth at 3 dpi (n=6, two-way ANOVA, ***p<0.001, Fig. 7A); 100 uM MG132 stabilizes SpHERK1-1/2/3 against AvrPtoB and AvrPtoBS335D degradation (Fig. 7E-G); ubiquitination drop-out controls lacking E1, E2, AvrPtoB, or FLAG-Ub (Fig. 7H-J); 50% clade conservation analysis and Pto R158K/E258K/R158KE258K degradation plus kinase retention assays (Supplementary Fig. S10A-C).",
+    "section_locator": "Results (last four sections), Figures 5-7, Supplementary Figs. S6-S10, pages 10-14, 34-35, 42-45",
+    "data_accessions_or_code": [
+      "NCBI:XP_004251295.1",
+      "NCBI:XP_004239762.1",
+      "NCBI:XP_004240344.1",
+      "NCBI:AAF76306"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Integrates 141-species phylogenomics with native tomato genetics (VIGS and stable overexpression), E. coli ubiquitination assays, MG132 rescue, and reciprocal evolutionary mutagenesis (R158K/E258K), establishing a broadly transferable receptor-loss and ubiquitination-site evasion paradigm not represented in the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.08.23.746126",
+      "license": "preprint_open_access",
+      "download_source": "https://www.biorxiv.org/content/10.64898/2026.08.23.746126v1.full.pdf",
+      "file_path": "t3epreprints/downloads/10.64898_2026.08.23.746126/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "We found that Pto-associated proteins nest within the diversity of MLRs with strong support (ultrafast bootstrap approximation [UFBoot] = 99%).",
+      "fields": {
+        "key_claim": {
+          "target_text": "We found that Pto-associated proteins nest within the diversity of MLRs with strong support (ultrafast bootstrap approximation [UFBoot] = 99%).",
+          "page_number": 11,
+          "box": {
+            "x": 0.1479,
+            "y": 0.1478,
+            "width": 0.7041,
+            "height": 0.0733
+          },
+          "rects": [
+            {
+              "x": 0.3791,
+              "y": 0.1478,
+              "width": 0.4729,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.1756,
+              "width": 0.6869,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.2034,
+              "width": 0.0554,
+              "height": 0.0177
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "In vitro ubiquitination assays showed that AvrPtoB was able to ubiquitinate SpHERK1-1, SpHERK1-2, and SpHERK1-3 cytosolic domain (CD) (Fig. 7, H to J).",
+          "normalized": [
+            "AvrPtoB"
+          ],
+          "page_number": 13,
+          "box": {
+            "x": 0.1479,
+            "y": 0.12,
+            "width": 0.7041,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.2053,
+              "y": 0.12,
+              "width": 0.6467,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.1478,
+              "width": 0.6888,
+              "height": 0.0177
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "SpHERK1s-silenced tomatoes were more susceptible to Pst DC3000 infection (Supplementary Fig. S8D).",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 12,
+          "box": {
+            "x": 0.1479,
+            "y": 0.4814,
+            "width": 0.7042,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.1479,
+              "y": 0.4814,
+              "width": 0.7042,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.5092,
+              "width": 0.2294,
+              "height": 0.0177
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Two SpHERK1-2 overexpressed tomato lines were more resistant to Pst DC3000 infection (Fig. 7A).",
+          "normalized": [
+            "SpHERK1-1 (XP_004251295.1)",
+            "SpHERK1-2 (XP_004239762.1)",
+            "SpHERK1-3 (XP_004240344.1)",
+            "Pto (R158, E258)"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.1479,
+            "y": 0.5926,
+            "width": 0.7044,
+            "height": 0.0455
+          },
+          "rects": [
+            {
+              "x": 0.5716,
+              "y": 0.5926,
+              "width": 0.2807,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1479,
+              "y": 0.6204,
+              "width": 0.5698,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "mutations at these two sites didn’t affect the phosphorylation ability of Pto at AvrPtoB Ser335 (Supplementary Fig. S10C).",
+          "page_number": 14,
+          "box": {
+            "x": 0.1479,
+            "y": 0.2589,
+            "width": 0.7042,
+            "height": 0.0457
+          },
+          "rects": [
+            {
+              "x": 0.297,
+              "y": 0.2589,
+              "width": 0.5551,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1479,
+              "y": 0.2866,
+              "width": 0.4425,
+              "height": 0.0179
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Arg158 and Glu258 of Pto are crucial for avoiding Pto from being degraded by AvrPtoB.",
+          "page_number": 14,
+          "box": {
+            "x": 0.1479,
+            "y": 0.3145,
+            "width": 0.7093,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.1479,
+              "y": 0.3145,
+              "width": 0.7093,
+              "height": 0.0179
+            }
+          ]
+        }
+      }
+    }
+  }
+]

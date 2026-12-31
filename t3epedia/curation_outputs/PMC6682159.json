@@ -1,0 +1,793 @@
+[
+  {
+    "claim_id": "PMC6682159-C1",
+    "paper_id": "PMC6682159",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1007959",
+    "pmid": "31339948",
+    "pmcid": "PMC6682159",
+    "title": "SopF, a phosphoinositide binding effector, promotes the stability of the nascent Salmonella-containing vacuole.",
+    "authors": [
+      "Nicole Lau",
+      "Amanda L. Haeberle",
+      "Brittany J. O'Keeffe",
+      "Eleanor A. Latomanski",
+      "Jean Celli",
+      "Hayley J. Newton",
+      "Leigh A. Knodler"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2019-07-24",
+    "pub_year": 2019,
+    "effector_names": [
+      "SopF",
+      "SL1344_1177"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "J774A.1 mouse macrophage-like cell infection",
+      "CyaA adenylate cyclase translocation assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Translocated into host cells by Salmonella T3SS1 (SPI-1) early during infection (1 h p.i.), independent of T3SS2 (ssaR), and not required for invasion of non-phagocytic epithelial cells.",
+    "experimental_methods": [
+      "SopF(1-199)-CyaA reporter fusion",
+      "cAMP ELISA",
+      "genetic knockout (ΔprgI, ΔssaR)",
+      "gentamicin resistance invasion assay"
+    ],
+    "key_claim": "SopF (SL1344_1177) is translocated into J774A.1 mouse macrophage-like cells by T3SS1 (requiring prgI) at 1 h post-infection, and not by T3SS2 (independent of ssaR) at 8 h post-infection.",
+    "quantitative_or_control_evidence": "ELISA quantification of cAMP (fmol cAMP/well) at 1 h and 8 h p.i. (mean +/- SD, n>=3 experiments; p<0.05 vs WT without CyaA plasmid, ANOVA with Dunnett's post-hoc test). SopB-CyaA (T3SS1) and SseK1-CyaA (T3SS2, ssaR-dependent) served as controls; ΔprgI abolished SopF-CyaA cAMP production.",
+    "section_locator": "Results, Figure 1A, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6682159",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6682159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "cAMP production was dependent on a functional T3SS1 but not T3SS2 (Fig 1A, upper panel).",
+      "fields": {
+        "key_claim": {
+          "target_text": "cAMP production was dependent on a functional T3SS1 but not T3SS2 (Fig 1A, upper panel).",
+          "page_number": 4,
+          "box": {
+            "x": 0.3235,
+            "y": 0.4235,
+            "width": 0.6157,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.5666,
+              "y": 0.4235,
+              "width": 0.3727,
+              "height": 0.0171
+            },
+            {
+              "x": 0.3235,
+              "y": 0.4399,
+              "width": 0.245,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SL1344_1177 was recently renamed SopF",
+          "normalized": [
+            "SopF",
+            "SL1344_1177"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5194,
+            "y": 0.1773,
+            "width": 0.2752,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.5194,
+              "y": 0.1773,
+              "width": 0.2752,
+              "height": 0.0174
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344 was the wild type strain used in this study",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 21,
+          "box": {
+            "x": 0.3235,
+            "y": 0.141,
+            "width": 0.439,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.141,
+              "width": 0.439,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "p<0.05, ANOVA with Dunnett’s post-hoc",
+          "page_number": 5,
+          "box": {
+            "x": 0.7135,
+            "y": 0.7135,
+            "width": 0.2296,
+            "height": 0.0147
+          },
+          "rects": [
+            {
+              "x": 0.7135,
+              "y": 0.7135,
+              "width": 0.2296,
+              "height": 0.0147
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6682159-C2",
+    "paper_id": "PMC6682159",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1007959",
+    "pmid": "31339948",
+    "pmcid": "PMC6682159",
+    "title": "SopF, a phosphoinositide binding effector, promotes the stability of the nascent Salmonella-containing vacuole.",
+    "authors": [
+      "Nicole Lau",
+      "Amanda L. Haeberle",
+      "Brittany J. O'Keeffe",
+      "Eleanor A. Latomanski",
+      "Jean Celli",
+      "Hayley J. Newton",
+      "Leigh A. Knodler"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2019-07-24",
+    "pub_year": 2019,
+    "effector_names": [
+      "SopF"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in vitro protein-lipid overlay assay (PIP Strips and PIP Arrays)",
+      "Escherichia coli Rosetta 2(DE3) recombinant protein expression",
+      "Saccharomyces cerevisiae PI kinase mutant screen"
+    ],
+    "host_targets_or_substrates": [
+      "PI(3)P",
+      "PI(3,5)P2",
+      "PI(3,4,5)P3",
+      "phosphatidic acid"
+    ],
+    "biochemical_activity_or_function": "Directly binds phosphatidic acid and phosphoinositides PI(3)P, PI(3,5)P2, and PI(3,4,5)P3 in vitro (with a preference for PI(3,5)P2 on PIP Arrays), and shows Mss4-dependent subcellular localization in yeast.",
+    "experimental_methods": [
+      "GST affinity purification",
+      "PIP Strips and PIP Arrays protein-lipid overlay assay",
+      "anti-GST immunoblotting",
+      "Saccharomyces cerevisiae PI kinase loss-of-function fluorescence microscopy"
+    ],
+    "key_claim": "Recombinant GST-SopF directly binds phosphatidic acid, PI(3)P, PI(3,5)P2, and PI(3,4,5)P3 in vitro on PIP Strips (with a preference for PI(3,5)P2 on PIP Arrays), whereas GST alone displays no lipid binding.",
+    "quantitative_or_control_evidence": "Purified GST and GST-SopF incubated at 1 μg/ml with PIP Strips (100 pmol lipid per spot) and PIP Arrays (100 pmol to 1.56 pmol lipid per spot); GST negative control showed no binding affinity.",
+    "section_locator": "Results, Figure 3C, S4B Fig, pages 9-10, 27",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6682159",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6682159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "GST-SopF bound to phosphatidic acid and a number of phosphoinositides in vitro, specifically PI(3)P, PI(3,5)P2 and PI(3,4,5)P3 (Fig 3C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "GST-SopF bound to phosphatidic acid and a number of phosphoinositides in vitro, specifically PI(3)P, PI(3,5)P2 and PI(3,4,5)P3 (Fig 3C).",
+          "page_number": 10,
+          "box": {
+            "x": 0.3235,
+            "y": 0.2428,
+            "width": 0.6198,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.2428,
+              "width": 0.6198,
+              "height": 0.0177
+            },
+            {
+              "x": 0.3235,
+              "y": 0.2593,
+              "width": 0.281,
+              "height": 0.0178
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "GST-SopF",
+          "normalized": [
+            "SopF"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.3235,
+            "y": 0.2429,
+            "width": 0.0748,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.2429,
+              "width": 0.0748,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344 was the wild type strain used in this study",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 21,
+          "box": {
+            "x": 0.3235,
+            "y": 0.141,
+            "width": 0.439,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.141,
+              "width": 0.439,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Compared to GST alone, which displayed no binding affinity for phosphoinositides or lipids,",
+          "page_number": 10,
+          "box": {
+            "x": 0.3235,
+            "y": 0.2265,
+            "width": 0.6089,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.2265,
+              "width": 0.6089,
+              "height": 0.0174
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "phosphatidic acid and a number of phosphoinositides in vitro, specifically PI(3)P, PI(3,5)P2 and PI(3,4,5)P3",
+          "normalized": [
+            "PI(3)P",
+            "PI(3,5)P2",
+            "PI(3,4,5)P3",
+            "phosphatidic acid"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.3235,
+            "y": 0.2428,
+            "width": 0.6198,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.4585,
+              "y": 0.2428,
+              "width": 0.4848,
+              "height": 0.0177
+            },
+            {
+              "x": 0.3235,
+              "y": 0.2593,
+              "width": 0.2198,
+              "height": 0.0178
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "A preference for SopF binding to PI(3,5)P2 was indicated by PIP Arrays (S4B Fig).",
+          "page_number": 10,
+          "box": {
+            "x": 0.3236,
+            "y": 0.2593,
+            "width": 0.5904,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.6015,
+              "y": 0.2593,
+              "width": 0.3124,
+              "height": 0.0178
+            },
+            {
+              "x": 0.3236,
+              "y": 0.2758,
+              "width": 0.2289,
+              "height": 0.0174
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6682159-C3",
+    "paper_id": "PMC6682159",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1007959",
+    "pmid": "31339948",
+    "pmcid": "PMC6682159",
+    "title": "SopF, a phosphoinositide binding effector, promotes the stability of the nascent Salmonella-containing vacuole.",
+    "authors": [
+      "Nicole Lau",
+      "Amanda L. Haeberle",
+      "Brittany J. O'Keeffe",
+      "Eleanor A. Latomanski",
+      "Jean Celli",
+      "Hayley J. Newton",
+      "Leigh A. Knodler"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2019-07-24",
+    "pub_year": 2019,
+    "effector_names": [
+      "SopF"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa human epithelial cell infection",
+      "HCT116 human colonic epithelial cell infection",
+      "J774A.1 mouse macrophage-like cell infection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Maintains the membrane integrity of the nascent Salmonella-containing vacuole (SCV), limiting bacterial escape to the cytosol, GAL8 decoration, and autophagic capture (p62/SQSTM1 and LC3 recruitment) at 1–2 h p.i.",
+    "experimental_methods": [
+      "chloroquine (CHQ) resistance assay",
+      "PuhpT-gfpova cytosolic biosensor fluorescence microscopy",
+      "endogenous GAL8, p62, and LC3 immunofluorescence microscopy",
+      "in trans genetic complementation"
+    ],
+    "key_claim": "Deletion of sopF significantly increases nascent SCV lysis and cytosolic exposure of S. Typhimurium at 90 min p.i. in HeLa, HCT116, and J774A.1 cells, as well as GAL8 recruitment at 1, 1.5, and 2 h p.i., and plasmid-borne SopF-3xFLAG restores wild-type vacuole stability.",
+    "quantitative_or_control_evidence": "Wild-type GAL8 recruitment peaked at 90 min p.i. (13.1±1.2%; >450 bacteria per strain from 3 independent experiments, one-way ANOVA with Dunnett's post-hoc test). At 7 h p.i. in HeLa cells, CHQ resistance gave 49 ± 8.2% cytosolic WT vs 46 ± 9.7% ΔsopF (equivalent at late times). In trans pSopF-3xFLAG restored CHQ resistance and GAL8 acquisition to WT levels.",
+    "section_locator": "Results, Figure 4A-D, S5 Fig, pages 10-13",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6682159",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6682159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "there was a significant increase in the proportion of ΔsopF bacteria present in the cytosol of HeLa cells compared to wild type bacteria at 90 min p.i. (Fig 4A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "there was a significant increase in the proportion of ΔsopF bacteria present in the cytosol of HeLa cells compared to wild type bacteria at 90 min p.i. (Fig 4A).",
+          "page_number": 10,
+          "box": {
+            "x": 0.3235,
+            "y": 0.5695,
+            "width": 0.5983,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.5695,
+              "width": 0.5983,
+              "height": 0.0198
+            },
+            {
+              "x": 0.3235,
+              "y": 0.5881,
+              "width": 0.428,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SopF-3xFLAG",
+          "normalized": [
+            "SopF"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.8102,
+            "y": 0.621,
+            "width": 0.1009,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.8102,
+              "y": 0.621,
+              "width": 0.1009,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344 was the wild type strain used in this study",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 21,
+          "box": {
+            "x": 0.3235,
+            "y": 0.141,
+            "width": 0.439,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.141,
+              "width": 0.439,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Complementation of ΔsopF bacteria with plasmid-borne SopF-3xFLAG restored the efficiency of nascent vacuole lysis to wild type levels (Fig 4A).",
+          "page_number": 10,
+          "box": {
+            "x": 0.3235,
+            "y": 0.6188,
+            "width": 0.5876,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.44,
+              "y": 0.6188,
+              "width": 0.4711,
+              "height": 0.0198
+            },
+            {
+              "x": 0.3235,
+              "y": 0.6373,
+              "width": 0.484,
+              "height": 0.0174
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6682159-C4",
+    "paper_id": "PMC6682159",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1007959",
+    "pmid": "31339948",
+    "pmcid": "PMC6682159",
+    "title": "SopF, a phosphoinositide binding effector, promotes the stability of the nascent Salmonella-containing vacuole.",
+    "authors": [
+      "Nicole Lau",
+      "Amanda L. Haeberle",
+      "Brittany J. O'Keeffe",
+      "Eleanor A. Latomanski",
+      "Jean Celli",
+      "Hayley J. Newton",
+      "Leigh A. Knodler"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2019-07-24",
+    "pub_year": 2019,
+    "effector_names": [
+      "SopF"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa human epithelial cell infection",
+      "HeLa transient transfection and detergent fractionation",
+      "Saccharomyces cerevisiae heterologous expression (WT and mss4tet-off)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "The C-terminal seven amino acids of SopF (368-RDCIILY-374) are required for eukaryotic membrane association (including Mss4-dependent plasma membrane redistribution in yeast) and for stabilizing the nascent SCV membrane.",
+    "experimental_methods": [
+      "C-terminal truncation mutagenesis (1-367, 1-345)",
+      "site-directed mutagenesis (C370S, R368A, D369A, I371A, I372A, L373A, Y374A)",
+      "TEM1 beta-lactamase translocation control",
+      "sequential detergent fractionation (saponin, TX-100, SDS)",
+      "CHQ resistance and GAL8 assays",
+      "widefield fluorescence microscopy in yeast"
+    ],
+    "key_claim": "Deleting the C-terminal seven amino acids of SopF (SopF(1-367)) or the C-terminal 29 residues (SopF(1-345)) abolishes membrane association in HeLa cells and Mss4-dependent redistribution in yeast and prevents complementation of nascent SCV lysis in ΔsopF Salmonella, even though both truncations are still translocated.",
+    "quantitative_or_control_evidence": "Single point mutations across 368-RDCIILY-374 (including C370S) had no effect on localization in WT or mss4tet-off yeast (n = 300 cells from three independent transformations). GAL8 recruitment quantified from >600 bacteria per strain (one-way ANOVA with Dunnett's post-hoc test). TEM1 translocation verified for both truncations (S6 Fig).",
+    "section_locator": "Results, Figure 5A-E, S2 Fig, S3D-F Fig, S6 Fig, pages 13-15",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6682159",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6682159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "target_text": "This narrows down the Mss4-dependent localization phenotype to the carboxyl-terminal seven amino acids of SopF (368-RDCIILY-374).",
+      "fields": {
+        "key_claim": {
+          "target_text": "neither truncation was able to restore vacuole lysis efficiency of the sopF mutant to wild type levels, whereas full-length SopF did (Fig 5A).",
+          "page_number": 13,
+          "box": {
+            "x": 0.3235,
+            "y": 0.5388,
+            "width": 0.5898,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.4402,
+              "y": 0.5388,
+              "width": 0.4732,
+              "height": 0.0177
+            },
+            {
+              "x": 0.3235,
+              "y": 0.5553,
+              "width": 0.4281,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SopF(1–367) and SopF(1–345)",
+          "normalized": [
+            "SopF"
+          ],
+          "page_number": 13,
+          "box": {
+            "x": 0.356,
+            "y": 0.5225,
+            "width": 0.1185,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.356,
+              "y": 0.5225,
+              "width": 0.1185,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344 was the wild type strain used in this study",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 21,
+          "box": {
+            "x": 0.3235,
+            "y": 0.141,
+            "width": 0.439,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.141,
+              "width": 0.439,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "(n = 300 cells from three independent transformations).",
+          "page_number": 14,
+          "box": {
+            "x": 0.1618,
+            "y": 0.8988,
+            "width": 0.2952,
+            "height": 0.0141
+          },
+          "rects": [
+            {
+              "x": 0.1618,
+              "y": 0.8988,
+              "width": 0.2952,
+              "height": 0.0141
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6682159-C5",
+    "paper_id": "PMC6682159",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1007959",
+    "pmid": "31339948",
+    "pmcid": "PMC6682159",
+    "title": "SopF, a phosphoinositide binding effector, promotes the stability of the nascent Salmonella-containing vacuole.",
+    "authors": [
+      "Nicole Lau",
+      "Amanda L. Haeberle",
+      "Brittany J. O'Keeffe",
+      "Eleanor A. Latomanski",
+      "Jean Celli",
+      "Hayley J. Newton",
+      "Leigh A. Knodler"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2019-07-24",
+    "pub_year": 2019,
+    "effector_names": [
+      "SopF",
+      "SopB"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa human epithelial cell infection",
+      "mechanical lysis and differential centrifugation fractionation"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "SopF and the T3SS1 inositol phosphatase effector SopB (SigD) act antagonistically on nascent SCV membrane stability (dependent on SopB catalytic residue Cys460), while translocated SopF associates with host cell membranes independently of SopB.",
+    "experimental_methods": [
+      "single and double effector gene deletion (ΔsopF, ΔsopB, ΔsopBΔsopF)",
+      "in trans complementation with WT SopB/SigE or catalytic mutant SopB C460S/SigE",
+      "GAL8 and LC3 immunofluorescence microscopy",
+      "differential centrifugation (6,500 xg, 100,000 xg)",
+      "tyramide signal amplification immunofluorescence"
+    ],
+    "key_claim": "SopF and SopB act antagonistically on early SCV membrane integrity: ΔsopB reduces GAL8 recruitment at 1 h p.i., ΔsopBΔsopF restores GAL8 recruitment to WT levels, and complementation with WT SopB (but not catalytically inactive SopB C460S) reverts ΔsopBΔsopF to the elevated ΔsopF phenotype; however, SopF membrane association is independent of SopB.",
+    "quantitative_or_control_evidence": "Percentage of SopF-positive infected HeLa cells was comparable between ΔsopF (23.0% and 21.6%) and ΔsopBΔsopF (27.7% and 22.9%) across 3 independent experiments (note: Results text states 30 min and 1 h p.i. then parentheses list 1 h and 2 h p.i.). GAL8 and LC3 quantified from n>=3 independent experiments (one-way ANOVA with Dunnett's post-hoc test).",
+    "section_locator": "Results, Figure 6A-C, pages 15-17",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC6682159",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6682159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 17,
+      "target_text": "membranes independently of SopB.",
+      "fields": {
+        "key_claim": {
+          "target_text": "In trans complementation of ΔsopBΔsopF bacteria with SopB, but not SopB C460S, fully restored LC3 accumulation back to ΔsopF levels (Fig 6A, lower panel).",
+          "page_number": 17,
+          "box": {
+            "x": 0.3235,
+            "y": 0.2741,
+            "width": 0.6157,
+            "height": 0.0523
+          },
+          "rects": [
+            {
+              "x": 0.6572,
+              "y": 0.2741,
+              "width": 0.2766,
+              "height": 0.0198
+            },
+            {
+              "x": 0.3235,
+              "y": 0.2905,
+              "width": 0.6157,
+              "height": 0.0198
+            },
+            {
+              "x": 0.3235,
+              "y": 0.3091,
+              "width": 0.1472,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "ΔsopBΔsopF",
+          "normalized": [
+            "SopF",
+            "SopB"
+          ],
+          "page_number": 17,
+          "box": {
+            "x": 0.8472,
+            "y": 0.2741,
+            "width": 0.0866,
+            "height": 0.0198
+          },
+          "rects": [
+            {
+              "x": 0.8472,
+              "y": 0.2741,
+              "width": 0.0866,
+              "height": 0.0198
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344 was the wild type strain used in this study",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 21,
+          "box": {
+            "x": 0.3235,
+            "y": 0.141,
+            "width": 0.439,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.141,
+              "width": 0.439,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "23.0% and 21.6% of infected cells for ΔsopF bacteria at 1 h and 2 h p.i., respectively; 27.7% and 22.9% for",
+          "page_number": 17,
+          "box": {
+            "x": 0.7335,
+            "y": 0.6538,
+            "width": 0.1398,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.7335,
+              "y": 0.6538,
+              "width": 0.1398,
+              "height": 0.0164
+            }
+          ]
+        }
+      }
+    }
+  }
+]

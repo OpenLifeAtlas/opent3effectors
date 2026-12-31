@@ -1,0 +1,46 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.11.07.764371",
+  "doi": "10.64898/2026.11.07.764371",
+  "title": "Citrobacter rodentium infection disrupts colonic mucus barrier function via ablation of intercrypt goblet cells",
+  "server": "biorxiv",
+  "v1_date": "2026-11-07",
+  "bacterial_species": "Citrobacter rodentium strain DBS100 (WT, GFP DBS100, ΔespF, ΔescN)",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Mus musculus"
+  ],
+  "assay_systems": [
+    "murine oral gavage infection (C57BL/6, RedMUC298trTg, Muc2-YFP, Spdef-/-, Tgm3-/-)",
+    "ex vivo colonic inner mucus layer (IML) thickness, penetrability, and growth-rate assays",
+    "ex vivo faecal mucus layer (FML) 3D confocal imaging",
+    "distal colonic whole-mount confocal microscopy and lectin staining (UEA-1, WGA)",
+    "flow cytometry for EpCAM+ mCherry-Muc2+ Atp12a+ and Ki67+ goblet cells",
+    "FACS sorting and bulk RNA-seq of colonic goblet cells and enterocytes",
+    "scRNA-seq cluster mapping using previously published reference dataset (GSE157313)"
+  ],
+  "effector_names": [
+    "EspF"
+  ],
+  "experimental_outputs_summary": "This preprint characterizes spatial and temporal remodeling of the distal colonic inner mucus layer (IML), stool-associated faecal mucus layer (FML), and specialized goblet cell (GC) subpopulations during Citrobacter rodentium DBS100 infection in mice. Ex vivo biophysical imaging and growth measurements track progressive IML thinning, elevated microbead penetrability, and reduced baseline replenishment alongside transient FML expansion and shedding of GFP+ bacterial clusters. Littermate genetic infections establish a protective role for Spdef-dependent intercrypt goblet cells (icGCs) in restricting early tissue burden and crypt invasion, while Tgm3-/- and Tgm3+/- mice display comparable bacterial burdens and weight profiles. Infection with ΔespF and T3SS-ATPase ΔescN mutants lowers stool colonization AUC and preserves higher icGC counts at 7 dpi, and FACS-sorted bulk RNA-seq of Muc2-YFP+ GCs versus neighboring enterocytes resolves goblet-cell-selective EspF-dependent transcriptional shifts in Atoh1, Spdef, MAPK signaling, and mevalonate/steroid biosynthesis genes.",
+  "strengths": [
+    "Pairs ex vivo biophysical mucus barrier assays (1-µm microbead penetrability, IML thickness, live 30-min mucus growth rate, and 3D FML reconstruction) with longitudinal CFU quantification across infection time points in the native murine C. rodentium host (Figs. 1–3).",
+    "Uses co-housed littermate controls for both Spdef-/- and Tgm3-/- mouse lines to distinguish intercrypt goblet cell protection from Tgm3-mediated crypt-plume Muc2 cross-linking (Fig. 6E–M).",
+    "Measures icGC dynamics through two orthogonal modalities—flow cytometry for Atp12a+ GCs and whole-mount confocal imaging in RedMUC298trTg mice—coupled to UEA-1/WGA lectin visualization of intercrypt versus crypt-plume mucus (Figs. 7–8).",
+    "Directly compares WT, ΔespF, and T3SS-null ΔescN strains in vivo for both colonization kinetics and icGC preservation (Fig. 9), and isolates cell-type-specific transcriptional effects via FACS sorting of paired GCs and ECs from Muc2-YFP reporter mice (Fig. 10)."
+  ],
+  "scope_and_context": "Within the T3Epedia Phase 1 baseline (45 peer-reviewed VoRs across 2018–2026), neither attaching-and-effacing pathogens (such as C. rodentium) nor the effector EspF are currently represented, and no existing entry examines colonic mucus sublayer architecture or goblet cell subtype remodeling. These findings introduce a goblet-cell-focused mucosal barrier paradigm that complements T3Epedia entries on intestinal epithelial and macrophage manipulation by enteric bacterial T3SS effectors.",
+  "quality_tier": "Strong Experimental",
+  "badges": {
+    "native_host_tested": true,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "The preprint analyzes the previously published scRNA-seq reference dataset GEO accession GSE157313 (Nyström et al., 2021) for goblet cell cluster mapping and documents software used for acquisition and analysis (ZEN v2.3, Imaris x64 v9.5.0, GraphPad Prism v9.4.1, Loupe Browser v6, ImageJ/Fiji, FlowJo, DESeq2). No newly deposited repository accession ID or code URL is reported in the preprint text."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Combines native-host murine genetic models (Spdef-/-, Tgm3-/-, WT, ΔespF, ΔescN), ex vivo mucus barrier biophysics, flow cytometry, whole-mount confocal imaging, and paired GC/EC sorted bulk RNA-seq. Introduces an effector (EspF), pathogen lineage (C. rodentium), and specialized mucosal cell-type mechanism (icGC depletion and sterol/differentiation transcriptomic remodeling) not represented in the T3Epedia baseline, providing a reusable framework for attaching-and-effacing enteric pathogens."
+  }
+}

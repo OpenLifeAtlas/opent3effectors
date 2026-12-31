@@ -1,0 +1,986 @@
+[
+  {
+    "claim_id": "PMC11298624-C1",
+    "paper_id": "PMC11298624",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/hr/uhae162",
+    "pmid": "39108578",
+    "pmcid": "PMC11298624",
+    "title": "Ralstonia solanacearum type III effector RipAF1 mediates plant resistance signaling by ADP-ribosylation of host FBN1.",
+    "authors": [
+      "Wu W",
+      "Zou H",
+      "Zheng H",
+      "Chen X",
+      "Luo X",
+      "Fan X",
+      "Zhuo T",
+      "Miao W"
+    ],
+    "journal": "Horticulture research",
+    "pub_date": "2024-06-12",
+    "pub_year": 2024,
+    "effector_names": [
+      "RipAF1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain FJ1003",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana",
+      "Solanum lycopersicum",
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana agroinfiltration transient expression",
+      "PDF1.2 promoter luciferase reporter assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Suppresses jasmonic acid (JA) signaling marker genes and induces salicylic acid (SA) signaling marker genes in planta",
+    "experimental_methods": [
+      "Agrobacterium transient expression",
+      "qRT-PCR",
+      "luciferase promoter reporter assay"
+    ],
+    "key_claim": "Transient expression of RipAF1 in Nicotiana benthamiana significantly decreased transcripts of JA marker genes (NbPDF1.2, NbOPR3, NbLOX) and NbPDF1.2 promoter-driven luciferase activity while inducing SA signaling marker genes (NbICS1, NbPR1, NbPR2).",
+    "quantitative_or_control_evidence": "NbPDF1.2 showed over 80% transcript reduction relative to EV control (n = 3, Student's t-test, P < 0.01), and RipAF1-GFP inhibited pro:PDF1.2-LUC luciferase activity by over 62% vs GFP control (n = 6, P < 0.01).",
+    "section_locator": "Results, Figure 1A-C, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC11298624",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11298624/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "The transcript levels of the three JA marker genes were all significantly decreased upon transient expression of RipAF1 (Fig. 1A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The transcript levels of the three JA marker genes were all significantly decreased upon transient expression of RipAF1 (Fig. 1A).",
+          "page_number": 2,
+          "box": {
+            "x": 0.5061,
+            "y": 0.1362,
+            "width": 0.4162,
+            "height": 0.0436
+          },
+          "rects": [
+            {
+              "x": 0.759,
+              "y": 0.1362,
+              "width": 0.1632,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5061,
+              "y": 0.1502,
+              "width": 0.4154,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5061,
+              "y": 0.1642,
+              "width": 0.255,
+              "height": 0.0156
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipAF1",
+          "normalized": [
+            "RipAF1"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.5915,
+            "y": 0.2343,
+            "width": 0.0803,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.5915,
+              "y": 0.2343,
+              "width": 0.0803,
+              "height": 0.0156
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Rso FJ1003 and GMI1000",
+          "normalized": "Ralstonia solanacearum strain FJ1003",
+          "page_number": 12,
+          "box": {
+            "x": 0.0671,
+            "y": 0.2483,
+            "width": 0.4154,
+            "height": 0.0296
+          },
+          "rects": [
+            {
+              "x": 0.4557,
+              "y": 0.2483,
+              "width": 0.0269,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0671,
+              "y": 0.2623,
+              "width": 0.1355,
+              "height": 0.0156
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "PDF1.2 was the gene with the most reduced expression, with an over 80% reduction relative to the control.",
+          "page_number": 2,
+          "box": {
+            "x": 0.5061,
+            "y": 0.1642,
+            "width": 0.4154,
+            "height": 0.0436
+          },
+          "rects": [
+            {
+              "x": 0.7571,
+              "y": 0.1642,
+              "width": 0.1643,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5061,
+              "y": 0.1782,
+              "width": 0.4154,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5061,
+              "y": 0.1922,
+              "width": 0.0983,
+              "height": 0.0156
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "inhibited luciferase activity, by over 62%",
+          "page_number": 2,
+          "box": {
+            "x": 0.5061,
+            "y": 0.2343,
+            "width": 0.4159,
+            "height": 0.0296
+          },
+          "rects": [
+            {
+              "x": 0.743,
+              "y": 0.2343,
+              "width": 0.1789,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5061,
+              "y": 0.2483,
+              "width": 0.0878,
+              "height": 0.0156
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11298624-C2",
+    "paper_id": "PMC11298624",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/hr/uhae162",
+    "pmid": "39108578",
+    "pmcid": "PMC11298624",
+    "title": "Ralstonia solanacearum type III effector RipAF1 mediates plant resistance signaling by ADP-ribosylation of host FBN1.",
+    "authors": [
+      "Wu W",
+      "Zou H",
+      "Zheng H",
+      "Chen X",
+      "Luo X",
+      "Fan X",
+      "Zhuo T",
+      "Miao W"
+    ],
+    "journal": "Horticulture research",
+    "pub_date": "2024-06-12",
+    "pub_year": 2024,
+    "effector_names": [
+      "RipAF1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strains FJ1003 and GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana",
+      "Solanum lycopersicum",
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "stem wound inoculation on Nicotiana benthamiana",
+      "stem wound inoculation on Solanum lycopersicum",
+      "stem wound inoculation on Capsicum annuum"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Acts as a negative virulence factor limiting bacterial wilt severity and in planta bacterial growth across solanaceous hosts",
+    "experimental_methods": [
+      "gene deletion and complementation",
+      "stem wound inoculation disease index assay",
+      "in planta CFU bacterial growth assay"
+    ],
+    "key_claim": "Deletion of ripAF1 in Ralstonia solanacearum FJ1003 resulted in more severe bacterial wilt symptoms, higher disease index, and faster bacterial growth in N. benthamiana, S. lycopersicum, and C. annuum, and ripAF1 deletion in GMI1000 similarly enhanced virulence in S. lycopersicum and C. annuum.",
+    "quantitative_or_control_evidence": "24 inoculated plants per treatment across three independent experiments (two-way ANOVA, P < 0.05 or P < 0.01) for disease index up to 10-15 dpi; bacterial growth measured at 3 dpi (n = 6 biological replicates, Student's t-test).",
+    "section_locator": "Results, Figure 2A-C and Fig. S2, pages 2 and 4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC11298624",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11298624/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "The mutant ΔripAF1 caused more severe wilt symptoms relative to wild-type FJ1003.",
+      "fields": {
+        "key_claim": {
+          "target_text": "The mutant ΔripAF1 caused more severe wilt symptoms relative to wild-type FJ1003.",
+          "page_number": 2,
+          "box": {
+            "x": 0.5061,
+            "y": 0.4024,
+            "width": 0.4154,
+            "height": 0.0436
+          },
+          "rects": [
+            {
+              "x": 0.8403,
+              "y": 0.4024,
+              "width": 0.0812,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5061,
+              "y": 0.4164,
+              "width": 0.4154,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5061,
+              "y": 0.4304,
+              "width": 0.0509,
+              "height": 0.0156
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "ripAF1",
+          "normalized": [
+            "RipAF1"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.0671,
+            "y": 0.5937,
+            "width": 0.0658,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.0671,
+              "y": 0.5937,
+              "width": 0.0658,
+              "height": 0.0185
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Rso FJ1003 and GMI1000",
+          "normalized": "Ralstonia solanacearum strains FJ1003 and GMI1000",
+          "page_number": 12,
+          "box": {
+            "x": 0.0671,
+            "y": 0.2483,
+            "width": 0.4154,
+            "height": 0.0296
+          },
+          "rects": [
+            {
+              "x": 0.4557,
+              "y": 0.2483,
+              "width": 0.0269,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0671,
+              "y": 0.2623,
+              "width": 0.1355,
+              "height": 0.0156
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "ΔripAF1 also showed increased disease severity, disease index, and replication speed in both Solanum lycopersicum and Capsicum annuum",
+          "page_number": 2,
+          "box": {
+            "x": 0.5061,
+            "y": 0.5144,
+            "width": 0.4154,
+            "height": 0.0435
+          },
+          "rects": [
+            {
+              "x": 0.5584,
+              "y": 0.5144,
+              "width": 0.3631,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5061,
+              "y": 0.5284,
+              "width": 0.4154,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5061,
+              "y": 0.5424,
+              "width": 0.1153,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "increased disease indexes, and accelerated growth speeds in both S. lycopersicum and C. annuum plants",
+          "page_number": 2,
+          "box": {
+            "x": 0.5061,
+            "y": 0.5985,
+            "width": 0.4154,
+            "height": 0.0436
+          },
+          "rects": [
+            {
+              "x": 0.7154,
+              "y": 0.5985,
+              "width": 0.2061,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5061,
+              "y": 0.6125,
+              "width": 0.4154,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5061,
+              "y": 0.6265,
+              "width": 0.0463,
+              "height": 0.0156
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11298624-C3",
+    "paper_id": "PMC11298624",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/hr/uhae162",
+    "pmid": "39108578",
+    "pmcid": "PMC11298624",
+    "title": "Ralstonia solanacearum type III effector RipAF1 mediates plant resistance signaling by ADP-ribosylation of host FBN1.",
+    "authors": [
+      "Wu W",
+      "Zou H",
+      "Zheng H",
+      "Chen X",
+      "Luo X",
+      "Fan X",
+      "Zhuo T",
+      "Miao W"
+    ],
+    "journal": "Horticulture research",
+    "pub_date": "2024-06-12",
+    "pub_year": 2024,
+    "effector_names": [
+      "RipAF1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain FJ1003",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana",
+      "Solanum lycopersicum",
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "E. coli BL21 recombinant protein assay",
+      "Nicotiana benthamiana agroinfiltration transient expression",
+      "stem wound inoculation on Nicotiana benthamiana"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Active ADP-ribosyltransferase (ADP-RT) requiring catalytic residues Arg191 and Asp310 to modulate JA/SA signaling and restrict virulence",
+    "experimental_methods": [
+      "anti-panADPR immunoblotting",
+      "site-directed mutagenesis (R191A/D310A)",
+      "GFP-Trap immunoprecipitation",
+      "HPLC-MS/MS phytohormone quantification",
+      "complementation virulence assay"
+    ],
+    "key_claim": "RipAF1 exhibits ADP-ribosyltransferase activity in vitro and in planta that is impaired in E. coli and completely abolished in N. benthamiana by R191A/D310A mutation (RipAF12A); RipAF12A fails to alter JA/SA marker genes or hormone levels and fails to complement ΔripAF1 virulence despite normal secretion and subcellular localization.",
+    "quantitative_or_control_evidence": "Immunoprecipitated RipAF12A-GFP lost detectable anti-panADPR signal in planta (n = 3 replicates); JA, JA-Ile, and SA levels showed no difference from control (n = 3, ANOVA Tukey P < 0.05); complementation with RipAF12A failed to restore WT disease index (n = 24 plants) or bacterial growth at 3 dpi (n = 8).",
+    "section_locator": "Results, Figure 3A-G, pages 2-3 and 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC11298624",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11298624/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "Immunoprecipitation of RipAF12A-GFP from N. benthamiana revealed that its ADP-RT activity was completely lost in planta (Fig. 3C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Immunoprecipitation of RipAF12A-GFP from N. benthamiana revealed that its ADP-RT activity was completely lost in planta (Fig. 3C).",
+          "page_number": 2,
+          "box": {
+            "x": 0.5061,
+            "y": 0.8506,
+            "width": 0.4154,
+            "height": 0.0436
+          },
+          "rects": [
+            {
+              "x": 0.5061,
+              "y": 0.8506,
+              "width": 0.4154,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5061,
+              "y": 0.8646,
+              "width": 0.4154,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5061,
+              "y": 0.8786,
+              "width": 0.0599,
+              "height": 0.0156
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipAF1",
+          "normalized": [
+            "RipAF1"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.1508,
+            "y": 0.7946,
+            "width": 0.0511,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.1508,
+              "y": 0.7946,
+              "width": 0.0511,
+              "height": 0.0156
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Rso FJ1003 and GMI1000",
+          "normalized": "Ralstonia solanacearum strain FJ1003",
+          "page_number": 12,
+          "box": {
+            "x": 0.0671,
+            "y": 0.2483,
+            "width": 0.4154,
+            "height": 0.0296
+          },
+          "rects": [
+            {
+              "x": 0.4557,
+              "y": 0.2483,
+              "width": 0.0269,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0671,
+              "y": 0.2623,
+              "width": 0.1355,
+              "height": 0.0156
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "did not restore the virulence and replication phenotypes to those of wild-type FJ1003 (Fig. 3E–G).",
+          "page_number": 3,
+          "box": {
+            "x": 0.0776,
+            "y": 0.917,
+            "width": 0.4154,
+            "height": 0.0296
+          },
+          "rects": [
+            {
+              "x": 0.2713,
+              "y": 0.917,
+              "width": 0.2217,
+              "height": 0.0156
+            },
+            {
+              "x": 0.0776,
+              "y": 0.931,
+              "width": 0.4004,
+              "height": 0.0156
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "replacing Arg191 and Asp310 with alanine",
+          "page_number": 2,
+          "box": {
+            "x": 0.6492,
+            "y": 0.8086,
+            "width": 0.2728,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.6492,
+              "y": 0.8086,
+              "width": 0.2728,
+              "height": 0.0156
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11298624-C4",
+    "paper_id": "PMC11298624",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/hr/uhae162",
+    "pmid": "39108578",
+    "pmcid": "PMC11298624",
+    "title": "Ralstonia solanacearum type III effector RipAF1 mediates plant resistance signaling by ADP-ribosylation of host FBN1.",
+    "authors": [
+      "Wu W",
+      "Zou H",
+      "Zheng H",
+      "Chen X",
+      "Luo X",
+      "Fan X",
+      "Zhuo T",
+      "Miao W"
+    ],
+    "journal": "Horticulture research",
+    "pub_date": "2024-06-12",
+    "pub_year": 2024,
+    "effector_names": [
+      "RipAF1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain FJ1003",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana",
+      "Solanum lycopersicum",
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid assay (N. benthamiana cDNA library)",
+      "in vitro MBP pull-down assay",
+      "Nicotiana benthamiana split-luciferase and BiFC assays"
+    ],
+    "host_targets_or_substrates": [
+      "NbFBN1a",
+      "NbFBN1b"
+    ],
+    "biochemical_activity_or_function": "Directly binds host fibrillin FBN1 proteins (NbFBN1a/b and tomato/pepper orthologs) at the plant plasma membrane",
+    "experimental_methods": [
+      "yeast two-hybrid screening and validation",
+      "MBP pull-down assay",
+      "split-luciferase complementation",
+      "bimolecular fluorescence complementation (BiFC)",
+      "confocal colocalization with PIP2A-mCherry"
+    ],
+    "key_claim": "RipAF1 directly interacts with Nicotiana benthamiana fibrillin proteins NbFBN1a and NbFBN1b (and orthologs from S. lycopersicum and C. annuum), with the in planta interaction confirmed at the plasma membrane by BiFC and colocalization with PIP2A-mCherry.",
+    "quantitative_or_control_evidence": "Positive Y2H interactions in both bait/prey orientations; MBP-NbFBN1a pulled down GST-RipAF1 while MBP and GST tag controls did not (n = 3 replicates); split-LUC and BiFC confirmed in planta interaction in three biological replicates.",
+    "section_locator": "Results, Figure 4A-D and Fig. S5-S6, pages 3-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC11298624",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11298624/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "the interactions at the plasma membrane were confirmed by BiFC assays (Fig. 4D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the interactions at the plasma membrane were confirmed by BiFC assays (Fig. 4D).",
+          "page_number": 4,
+          "box": {
+            "x": 0.5061,
+            "y": 0.863,
+            "width": 0.4154,
+            "height": 0.0296
+          },
+          "rects": [
+            {
+              "x": 0.5061,
+              "y": 0.863,
+              "width": 0.4154,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5061,
+              "y": 0.877,
+              "width": 0.1062,
+              "height": 0.0156
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipAF1",
+          "normalized": [
+            "RipAF1"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5061,
+            "y": 0.737,
+            "width": 0.112,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.5061,
+              "y": 0.737,
+              "width": 0.112,
+              "height": 0.0156
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Rso FJ1003 and GMI1000",
+          "normalized": "Ralstonia solanacearum strain FJ1003",
+          "page_number": 12,
+          "box": {
+            "x": 0.0671,
+            "y": 0.2483,
+            "width": 0.4154,
+            "height": 0.0296
+          },
+          "rects": [
+            {
+              "x": 0.4557,
+              "y": 0.2483,
+              "width": 0.0269,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0671,
+              "y": 0.2623,
+              "width": 0.1355,
+              "height": 0.0156
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NbFBN1a and NbFBN1b",
+          "normalized": [
+            "NbFBN1a",
+            "NbFBN1b"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.1027,
+            "y": 0.863,
+            "width": 0.1671,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.1027,
+              "y": 0.863,
+              "width": 0.1671,
+              "height": 0.0156
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "MBP-NbFBN1a successfully pulled down GST",
+          "page_number": 4,
+          "box": {
+            "x": 0.1805,
+            "y": 0.737,
+            "width": 0.2986,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.1805,
+              "y": 0.737,
+              "width": 0.2986,
+              "height": 0.0156
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "interactions between RipAF1 and FBN1 from S. lycopersicum and C. annuum were verified by split luciferase assays",
+          "page_number": 5,
+          "box": {
+            "x": 0.0776,
+            "y": 0.8363,
+            "width": 0.6116,
+            "height": 0.1136
+          },
+          "rects": [
+            {
+              "x": 0.5165,
+              "y": 0.8363,
+              "width": 0.1726,
+              "height": 0.0156
+            },
+            {
+              "x": 0.2912,
+              "y": 0.9204,
+              "width": 0.2018,
+              "height": 0.0156
+            },
+            {
+              "x": 0.0776,
+              "y": 0.9344,
+              "width": 0.4154,
+              "height": 0.0156
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11298624-C5",
+    "paper_id": "PMC11298624",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/hr/uhae162",
+    "pmid": "39108578",
+    "pmcid": "PMC11298624",
+    "title": "Ralstonia solanacearum type III effector RipAF1 mediates plant resistance signaling by ADP-ribosylation of host FBN1.",
+    "authors": [
+      "Wu W",
+      "Zou H",
+      "Zheng H",
+      "Chen X",
+      "Luo X",
+      "Fan X",
+      "Zhuo T",
+      "Miao W"
+    ],
+    "journal": "Horticulture research",
+    "pub_date": "2024-06-12",
+    "pub_year": 2024,
+    "effector_names": [
+      "RipAF1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain FJ1003",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana",
+      "Solanum lycopersicum",
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "transgenic NbFBN1a-GFP N. benthamiana",
+      "TRV-VIGS NbFBN1 knock-down N. benthamiana",
+      "in vitro ADP-ribosylation assay",
+      "E. coli co-expression LC-MS/MS"
+    ],
+    "host_targets_or_substrates": [
+      "NbFBN1a"
+    ],
+    "biochemical_activity_or_function": "Directly ADP-ribosylates host NbFBN1a (major sites E175 and K207) to modulate JA and SA signaling in an FBN1-dependent manner",
+    "experimental_methods": [
+      "anti-panADPR immunoblotting",
+      "LC-MS/MS (HCD)",
+      "site-directed mutagenesis (E175A/K207A)",
+      "TRV virus-induced gene silencing",
+      "HPLC-MS/MS phytohormone quantification"
+    ],
+    "key_claim": "RipAF1 directly ADP-ribosylates NbFBN1a in vitro and during infection (impaired by ΔripAF1 or RipAF12A) at 19 LC-MS/MS positions with E175/K207 as major conserved acceptor sites; mutating E175A/K207A (NbFBN1a2A) reduces in vivo ADP-ribosylation and impairs JA/SA modulation, and silencing NbFBN1 eliminates the growth and disease difference between WT FJ1003 and ΔripAF1.",
+    "quantitative_or_control_evidence": "19 ADP-ribosylated sites detected in NbFBN1a vs GST-RipAF12A control (6 Glu: E71, E84, E140, E175, E235, E297; 4 Lys: K50, K148, K207, K313); replication of FJ1003 and ΔripAF1 showed no distinctive difference in pTRV:NbFBN1 plants (n = 6, two-way ANOVA P < 0.05).",
+    "section_locator": "Results, Figures 6E-F, 7A-D, and 8A-D, pages 8-11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC11298624",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11298624/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "RipAF12A in transgenic plants greatly reduced the ADP-ribosylation level of NbFBN1a (Fig. 7B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "RipAF12A in transgenic plants greatly reduced the ADP-ribosylation level of NbFBN1a (Fig. 7B).",
+          "page_number": 8,
+          "box": {
+            "x": 0.0671,
+            "y": 0.5131,
+            "width": 0.4162,
+            "height": 0.0449
+          },
+          "rects": [
+            {
+              "x": 0.4188,
+              "y": 0.5131,
+              "width": 0.0629,
+              "height": 0.0168
+            },
+            {
+              "x": 0.0671,
+              "y": 0.5284,
+              "width": 0.4162,
+              "height": 0.0156
+            },
+            {
+              "x": 0.0671,
+              "y": 0.5424,
+              "width": 0.124,
+              "height": 0.0156
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipAF1",
+          "normalized": [
+            "RipAF1"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.5237,
+            "y": 0.8646,
+            "width": 0.0511,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.5237,
+              "y": 0.8646,
+              "width": 0.0511,
+              "height": 0.0156
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Rso FJ1003 and GMI1000",
+          "normalized": "Ralstonia solanacearum strain FJ1003",
+          "page_number": 12,
+          "box": {
+            "x": 0.0671,
+            "y": 0.2483,
+            "width": 0.4154,
+            "height": 0.0296
+          },
+          "rects": [
+            {
+              "x": 0.4557,
+              "y": 0.2483,
+              "width": 0.0269,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0671,
+              "y": 0.2623,
+              "width": 0.1355,
+              "height": 0.0156
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NbFBN1a",
+          "normalized": [
+            "NbFBN1a"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.0671,
+            "y": 0.5004,
+            "width": 0.0946,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.0671,
+              "y": 0.5004,
+              "width": 0.0946,
+              "height": 0.0156
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "19 positions of NbFBN1a were found to be ADP",
+          "page_number": 8,
+          "box": {
+            "x": 0.1254,
+            "y": 0.8646,
+            "width": 0.352,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.1254,
+              "y": 0.8646,
+              "width": 0.352,
+              "height": 0.0156
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "E175/K207 residues in NbFBN1a are critical for ADP-ribosylation by RipAF1.",
+          "page_number": 8,
+          "box": {
+            "x": 0.5061,
+            "y": 0.1642,
+            "width": 0.4154,
+            "height": 0.0296
+          },
+          "rects": [
+            {
+              "x": 0.8495,
+              "y": 0.1642,
+              "width": 0.072,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5061,
+              "y": 0.1782,
+              "width": 0.4107,
+              "height": 0.0156
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,538 @@
+[
+  {
+    "claim_id": "research_square_10.21203_rs.3.rs-5246079_v1-C1",
+    "paper_id": "research_square_10.21203_rs.3.rs-5246079_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-5246079/v1",
+    "server": "research_square",
+    "v1_date": "2024-10-23",
+    "pub_date": "2024-10-23",
+    "pub_year": 2024,
+    "title": "The discovery and molecular mechanism of the subversion of human E3 ligase RNF213 by the Shigella effector IpaH1.4",
+    "authors": [
+      "Lifeng Pan",
+      "Xindi Zhou",
+      "Huijing Zhang",
+      "Yaru Wang",
+      "DanNi Wang",
+      "Zhiqiao Lin",
+      "Yuchao Zhang",
+      "Yubin Tang",
+      "Jianping Liu",
+      "Yu-Feng Yao",
+      "Yixiao Zhang"
+    ],
+    "effector_names": [
+      "IpaH1.4"
+    ],
+    "bacterial_species": "Shigella flexneri 2a strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293F affinity purification–mass spectrometry",
+      "in vitro GST pull-down",
+      "HEK293T co-immunoprecipitation",
+      "size exclusion chromatography (SEC) with purified proteins",
+      "multi-angle light scattering (MALS)"
+    ],
+    "host_targets_or_substrates": [
+      "RNF213"
+    ],
+    "biochemical_activity_or_function": "Directly binds the giant human E3 ubiquitin ligase RNF213 (full-length and monomeric fragment residues 371-5207) via the IpaH1.4 LRR domain",
+    "experimental_methods": [
+      "affinity purification coupled with mass spectrometry (AP-MS)",
+      "GST pull-down",
+      "co-immunoprecipitation",
+      "size exclusion chromatography",
+      "multi-angle light scattering"
+    ],
+    "key_claim": "Affinity purification–mass spectrometry in HEK293F cells using FLAG-tagged IpaH1.4 C368A or IpaH1.4 LRR identified human RNF213 as a top candidate binding partner, and direct interaction between IpaH1.4 and full-length RNF213 or the monomeric RNF213(371-5207) fragment was confirmed by GST pull-down, co-immunoprecipitation, and SEC.",
+    "quantitative_or_control_evidence": "Both IpaH1.4 C368A and the isolated IpaH1.4 LRR domain pulled down RNF213 among top 10 MS spectral-count hits; GST-IpaH1.4, but not GST tag control, pulled down FLAG-full-length RNF213; SEC with purified proteins confirmed direct binding to monomeric RNF213(371-5207).",
+    "section_locator": "Results, Figure 1a-e, Supplementary Figures 1-2, page 5",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Establishes RNF213 as a direct binding partner of Shigella IpaH1.4 using four orthogonal assays (AP-MS, GST pull-down, Co-IP, and SEC with purified proteins); neither IpaH1.4 nor RNF213 is represented in the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "research_square_10.21203_rs.3.rs-5246079_v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-5246079_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "One of the identified strongest candidates for potentially binding to IpaH1.4 was the giant human E3 ligase RNF213 (Fig. 1b)",
+      "fields": {
+        "key_claim": {
+          "target_text": "One of the identified strongest candidates for potentially binding to IpaH1.4 was the giant human E3 ligase RNF213 (Fig. 1b)",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "IpaH1.4",
+          "normalized": [
+            "IpaH1.4"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "S. flexneri 2a strain M90T was used in this work.",
+          "normalized": "Shigella flexneri 2a strain M90T",
+          "page_number": 19
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the giant human E3 ligase RNF213",
+          "normalized": [
+            "RNF213"
+          ],
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "GST-tagged IpaH1.4 but not the GST tag can interact with the full-length RNF213 (Fig. 1c).",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "using size exclusion chromatography (SEC)-based assays with purified RNF213(371–5207) and the full-length IpaH1.4 proteins, we demonstrated that IpaH1.4 can directly interact with RNF213 (Fig. 1e).",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "research_square_10.21203_rs.3.rs-5246079_v1-C2",
+    "paper_id": "research_square_10.21203_rs.3.rs-5246079_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-5246079/v1",
+    "server": "research_square",
+    "v1_date": "2024-10-23",
+    "pub_date": "2024-10-23",
+    "pub_year": 2024,
+    "title": "The discovery and molecular mechanism of the subversion of human E3 ligase RNF213 by the Shigella effector IpaH1.4",
+    "authors": [
+      "Lifeng Pan",
+      "Xindi Zhou",
+      "Huijing Zhang",
+      "Yaru Wang",
+      "DanNi Wang",
+      "Zhiqiao Lin",
+      "Yuchao Zhang",
+      "Yubin Tang",
+      "Jianping Liu",
+      "Yu-Feng Yao",
+      "Yixiao Zhang"
+    ],
+    "effector_names": [
+      "IpaH1.4",
+      "IpaH2.5"
+    ],
+    "bacterial_species": "Shigella flexneri 2a strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in vitro reconstituted ubiquitination assay",
+      "LC-MS/MS ubiquitination site mapping",
+      "HeLa cell ectopic expression and proteasomal inhibition (MG132/BafA1)",
+      "S. flexneri M90T infection of AcGFP-RNF213 stable RNF213-KO HeLa cells"
+    ],
+    "host_targets_or_substrates": [
+      "RNF213"
+    ],
+    "biochemical_activity_or_function": "Catalyzes K48-linked polyubiquitination of the RNF213 E3 module (including K4335) and induces proteasomal degradation of RNF213 to prevent RNF213- and ubiquitin-coat accumulation on invading S. flexneri",
+    "experimental_methods": [
+      "in vitro ubiquitination assay",
+      "HCD LC-MS/MS",
+      "ubiquitin lysine-mutant linkage profiling",
+      "immunoblotting with MG132/BafA1",
+      "confocal fluorescence microscopy"
+    ],
+    "key_claim": "IpaH1.4 (and paralog IpaH2.5) catalyzes K48-linked ubiquitination of catalytically inactive RNF213(371-5207) C4516A at multiple sites in its E3 module (including K4335) in vitro, promotes proteasomal degradation of ectopic and endogenous RNF213 in HeLa cells in a C368- and LRR-dependent manner, and suppresses RNF213- and ubiquitin-coat formation on cytosolic S. flexneri during infection.",
+    "quantitative_or_control_evidence": "Ubiquitination required ATP, E1 (UBA1), E2, and E3 (IpaH1.4); active RNF213 was unable to ubiquitinate IpaH1.4; WT IpaH1.4, but not C368A or isolated NEL domain, reduced RNF213 protein levels in the absence of MG132; in >30 analyzed cells at 4 hpi, ΔipaH1.4/ΔipaH2.5 infection significantly increased RNF213-coat+ and ubiquitin-coat+ cells compared to WT M90T (P < 0.0001).",
+    "section_locator": "Results, Figure 2a-i, Supplementary Figures 2-5, pages 5-6 and 27-28",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Reconstitutes K48-linked ubiquitination with catalytic controls, maps modification sites by MS/MS (e.g., K4335), demonstrates MG132-sensitive degradation of endogenous RNF213, and shows loss of bacterial RNF213/Ub coats in ΔipaH1.4/ΔipaH2.5-infected HeLa cells; introduces bacterial NEL E3 targeting of LPS-ubiquitinating RNF213 absent from T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "research_square_10.21203_rs.3.rs-5246079_v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-5246079_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "IpaH1.4 mainly catalyzes the K48-linked ubiquitination on RNF213 in vitro (Supplementary Fig. 4d)",
+      "fields": {
+        "key_claim": {
+          "target_text": "IpaH1.4 mainly catalyzes the K48-linked ubiquitination on RNF213 in vitro (Supplementary Fig. 4d)",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "both IpaH1.4 and IpaH2.5 can directly target host RNF213.",
+          "normalized": [
+            "IpaH1.4",
+            "IpaH2.5"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "S. flexneri 2a strain M90T was used in this work.",
+          "normalized": "Shigella flexneri 2a strain M90T",
+          "page_number": 19
+        },
+        "host_targets_or_substrates": {
+          "target_text": "endogenous RNF213",
+          "normalized": [
+            "RNF213"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The statistical results represent the mean ± SEM of >30 analyzed cells.",
+          "page_number": 28
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the wild type IpaH1.4 rather than the E3-dead C368A mutant of IpaH1.4 in HeLa cells can induce the degradation of endogenous RNF213 (Fig. 2e).",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "research_square_10.21203_rs.3.rs-5246079_v1-C3",
+    "paper_id": "research_square_10.21203_rs.3.rs-5246079_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-5246079/v1",
+    "server": "research_square",
+    "v1_date": "2024-10-23",
+    "pub_date": "2024-10-23",
+    "pub_year": 2024,
+    "title": "The discovery and molecular mechanism of the subversion of human E3 ligase RNF213 by the Shigella effector IpaH1.4",
+    "authors": [
+      "Lifeng Pan",
+      "Xindi Zhou",
+      "Huijing Zhang",
+      "Yaru Wang",
+      "DanNi Wang",
+      "Zhiqiao Lin",
+      "Yuchao Zhang",
+      "Yubin Tang",
+      "Jianping Liu",
+      "Yu-Feng Yao",
+      "Yixiao Zhang"
+    ],
+    "effector_names": [
+      "IpaH1.4"
+    ],
+    "bacterial_species": "Shigella flexneri 2a strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "single-particle cryo-EM",
+      "size exclusion chromatography (SEC)",
+      "isothermal titration calorimetry (ITC)",
+      "analytical ultracentrifugation (AUC)"
+    ],
+    "host_targets_or_substrates": [
+      "RNF213 RING domain (residues 3990-4056)"
+    ],
+    "biochemical_activity_or_function": "Forms a high-affinity 1:1 stoichiometric complex engaging the RNF213 RING domain via the concave surface of the IpaH1.4 LRR domain",
+    "experimental_methods": [
+      "cryo-electron microscopy with local refinement",
+      "size exclusion chromatography",
+      "isothermal titration calorimetry",
+      "sedimentation velocity analytical ultracentrifugation"
+    ],
+    "key_claim": "Cryo-EM resolved human RNF213(371-5207) at 3.46 Å overall resolution (EMD-61848, PDB 9JW1), and local refinement of the E3 module (EMD-61852, PDB 9JWG) showed the concave face of IpaH1.4 LRR bound directly to the RNF213 RING domain; SEC, ITC, and AUC confirmed a stable 1:1 complex between RNF213 RING(3990-4056) and IpaH1.4 LRR(38-273).",
+    "quantitative_or_control_evidence": "Cryo-EM consensus map resolution 3.46 Å; ITC KD = 0.18 ± 0.02 μM (Fig. 4b, f); AUC single peak at 34.3 kDa matching theoretical sum of RNF213(3990-4056) (7.7 kDa) and IpaH1.4(38-273) (26.6 kDa); MS ubiquitination sites map adjacent to RNF213 RING within reach of the IpaH1.4 NEL domain.",
+    "section_locator": "Results, Figures 3a-e and 4a-c, Supplementary Figures 6-11, Data availability, pages 7-8, 20, and 31",
+    "data_accessions_or_code": [
+      "EMDB:EMD-61848",
+      "PDB:9JW1",
+      "EMDB:EMD-61852",
+      "PDB:9JWG"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Delivers the human RNF213 cryo-EM structure (3.46 Å) alongside local refinement of the E3 module/IpaH1.4 LRR assembly and orthogonal solution biophysics (SEC, ITC, AUC), defining both a giant mammalian immune-sensor architecture and the effector docking site."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "research_square_10.21203_rs.3.rs-5246079_v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-5246079_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "IpaH1.4 LRR can directly bind to the RING domain of RNF213 through its concave side (Fig. 3d and e).",
+      "fields": {
+        "key_claim": {
+          "target_text": "IpaH1.4 LRR can directly bind to the RING domain of RNF213 through its concave side (Fig. 3d and e).",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "IpaH1.4 LRR",
+          "normalized": [
+            "IpaH1.4"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "S. flexneri 2a strain M90T was used in this work.",
+          "normalized": "Shigella flexneri 2a strain M90T",
+          "page_number": 19
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RNF213 RING (residues 3990–4056)",
+          "normalized": [
+            "RNF213 RING domain (residues 3990-4056)"
+          ],
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "final consensus density map of the RNF213(371–5207)/IpaH1.4 complex to an overall resolution of 3.46 Å",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "RNF213 RING and IpaH1.4 LRR can associate with each other to form a stable 1:1 stoichiometric complex in solution (Fig. 4c).",
+          "page_number": 8
+        },
+        "data_accessions_or_code": {
+          "target_text": "EMDB EMD-61848, PDB 9JW1; J368 (RNF213_E3_module-IpaH1.4_LRR_domain): EMDB EMD-61852, PDB 9JWG.",
+          "normalized": [
+            "EMDB:EMD-61848",
+            "PDB:9JW1",
+            "EMDB:EMD-61852",
+            "PDB:9JWG"
+          ],
+          "page_number": 20
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "research_square_10.21203_rs.3.rs-5246079_v1-C4",
+    "paper_id": "research_square_10.21203_rs.3.rs-5246079_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-5246079/v1",
+    "server": "research_square",
+    "v1_date": "2024-10-23",
+    "pub_date": "2024-10-23",
+    "pub_year": 2024,
+    "title": "The discovery and molecular mechanism of the subversion of human E3 ligase RNF213 by the Shigella effector IpaH1.4",
+    "authors": [
+      "Lifeng Pan",
+      "Xindi Zhou",
+      "Huijing Zhang",
+      "Yaru Wang",
+      "DanNi Wang",
+      "Zhiqiao Lin",
+      "Yuchao Zhang",
+      "Yubin Tang",
+      "Jianping Liu",
+      "Yu-Feng Yao",
+      "Yixiao Zhang"
+    ],
+    "effector_names": [
+      "IpaH1.4"
+    ],
+    "bacterial_species": "Shigella flexneri 2a strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "X-ray crystallography",
+      "isothermal titration calorimetry (ITC) with interface mutants",
+      "in vitro ubiquitination assay",
+      "HeLa cell co-expression immunoblot assay"
+    ],
+    "host_targets_or_substrates": [
+      "RNF213 RING domain (residues 3990-4056)"
+    ],
+    "biochemical_activity_or_function": "Recognizes the dual-Zn2+ RNF213 RING fold across the β4-β9 concave repeats of IpaH1.4 LRR via hydrophobic packing, a K100-D4013 salt bridge, and nine hydrogen bonds required for binding, ubiquitination, and degradation",
+    "experimental_methods": [
+      "X-ray crystallography",
+      "site-directed mutagenesis",
+      "isothermal titration calorimetry",
+      "in vitro ubiquitination assay",
+      "immunoblotting"
+    ],
+    "key_claim": "The 1.70 Å crystal structure of the RNF213 RING/IpaH1.4 LRR complex (PDB 9JTA) reveals a ~693 Å² interface spanning β4-β9 of IpaH1.4 LRR mediated by hydrophobic contacts, a K100-D4013 salt bridge, and hydrogen bonds, and structure-guided mutations (including IpaH1.4 A197R, R157A/R215E, and RNF213 Y4034A, L4036R) disrupt binding, in vitro ubiquitination, and cellular RNF213 degradation.",
+    "quantitative_or_control_evidence": "Resolution 1.70 Å, buried surface area ~693 Å²; ITC KD values shifted from 0.18 ± 0.02 μM (WT) to 0.63 ± 0.06 μM (R157A), 14.60 ± 2.10 μM (R215E), 0.30 ± 0.02 μM (D4013R), 1.20 ± 0.10 μM (Q4029A), and N.D. for A197R, R157A/R215E, Y4034A, and L4036R (Fig. 4f); A197R and L4036R disrupted both in vitro ubiquitination (Fig. 4g-h) and degradation in HeLa cells (Fig. 4i).",
+    "section_locator": "Results, Figure 4d-i, Supplementary Figures 12-15, Data availability, pages 8-9, 20, and 31",
+    "data_accessions_or_code": [
+      "PDB:9JTA"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Atomic-resolution 1.70 Å crystal structure validated quantitatively by reciprocal ITC mutagenesis across eight point/double mutants, in vitro ubiquitination assays, and cellular degradation assays, establishing the molecular recognition determinant for IpaH1.4/2.5 specificity toward RNF213."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "research_square_10.21203_rs.3.rs-5246079_v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-5246079_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "we solved the complex structure of RNF213 RING and IpaH1.4 LRR to 1.70 Å resolution using X-ray crystallographic method (Supplementary Table 2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "we solved the complex structure of RNF213 RING and IpaH1.4 LRR to 1.70 Å resolution using X-ray crystallographic method (Supplementary Table 2).",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "IpaH1.4 LRR",
+          "normalized": [
+            "IpaH1.4"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "S. flexneri 2a strain M90T was used in this work.",
+          "normalized": "Shigella flexneri 2a strain M90T",
+          "page_number": 19
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RNF213 RING",
+          "normalized": [
+            "RNF213 RING domain (residues 3990-4056)"
+          ],
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "burying a total surface area of ∼693 Å2",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the A197R mutation of IpaH1.4 or the L4036R mutation of RNF213(371–5207) can effectively dampen the IpaH1.4-induced degradation of cellular AcGFP-RNF213(371–5207) in co-transfected cells (Fig. 4I).",
+          "page_number": 9
+        },
+        "data_accessions_or_code": {
+          "target_text": "Protein Data Bank under the accession code 9JTA.",
+          "normalized": [
+            "PDB:9JTA"
+          ],
+          "page_number": 20
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "research_square_10.21203_rs.3.rs-5246079_v1-C5",
+    "paper_id": "research_square_10.21203_rs.3.rs-5246079_v1",
+    "claim_type": "primary_experimental",
+    "doi": "10.21203/rs.3.rs-5246079/v1",
+    "server": "research_square",
+    "v1_date": "2024-10-23",
+    "pub_date": "2024-10-23",
+    "pub_year": 2024,
+    "title": "The discovery and molecular mechanism of the subversion of human E3 ligase RNF213 by the Shigella effector IpaH1.4",
+    "authors": [
+      "Lifeng Pan",
+      "Xindi Zhou",
+      "Huijing Zhang",
+      "Yaru Wang",
+      "DanNi Wang",
+      "Zhiqiao Lin",
+      "Yuchao Zhang",
+      "Yubin Tang",
+      "Jianping Liu",
+      "Yu-Feng Yao",
+      "Yixiao Zhang"
+    ],
+    "effector_names": [
+      "IpaH1.4",
+      "IpaH2.5"
+    ],
+    "bacterial_species": "Shigella flexneri 2a strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "oleic acid lipid droplet recruitment assay in AcGFP-RNF213 stable RNF213-KO HeLa cells",
+      "S. flexneri M90T infection of WT and RNF213-KO HeLa cells (gentamicin protection CFU assay)"
+    ],
+    "host_targets_or_substrates": [
+      "RNF213"
+    ],
+    "biochemical_activity_or_function": "Recruits to RNF213-coated lipid droplets and promotes intracellular S. flexneri replication during HeLa cell infection via the specific IpaH1.4 LRR/RNF213 RING interface and E3 ligase activity",
+    "experimental_methods": [
+      "CRISPR-Cas9 gene knockout",
+      "passer transposon stable cell line generation",
+      "confocal fluorescence microscopy",
+      "chromosomal CRISPR-Cas12a-assisted rescue",
+      "gentamicin protection CFU replication assay"
+    ],
+    "key_claim": "The specific IpaH1.4 LRR/RNF213 RING interaction recruits catalytically inactive mCherry-IpaH1.4 C368A to RNF213-coated lipid droplets in oleic-acid-treated HeLa cells and promotes intracellular S. flexneri M90T replication, as ΔipaH1.4/ΔipaH2.5 attenuation in WT HeLa cells is removed in RNF213-KO cells and requires intact interface (R157/R215, A197) and catalytic (C368) residues upon chromosomal rescue.",
+    "quantitative_or_control_evidence": "Lipid droplet recruitment quantified across >30 analyzed cells (**** P < 0.0001 for WT IpaH1.4 C368A vs R157A/R215E/C368A, A197R/C368A, or RNF213 L4036R); fold replication (6 h / 2 h CFU) across three independent repeats showed significant attenuation for ΔipaH1.4/ΔipaH2.5 in WT HeLa (* P < 0.05) and no significant difference in RNF213-KO HeLa (ns P ≥ 0.05), and reduced replication for R157A/R215E, A197R, and C368A rescues versus WT ipaH1.4 rescue (** P < 0.01).",
+    "section_locator": "Results, Figure 5a-h, Supplementary Figure 17, pages 9-10 and 32-33",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Combines reciprocal cellular point mutagenesis on RNF213-coated lipid droplets with CRISPR-Cas9 host knockout epistasis and chromosomal effector-allele rescues during S. flexneri infection, directly linking the structural interface to intracellular bacterial proliferation."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "research_square_10.21203_rs.3.rs-5246079_v1",
+      "file_path": "t3epreprints/downloads/10.21203_rs.3.rs-5246079_v1/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "the specific RNF213 RING/IpaH1.4 LRR interaction is essential for the cellular targeting of IpaH1.4 to the RNF213-coat decorated on lipid droplets.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the specific RNF213 RING/IpaH1.4 LRR interaction is essential for the cellular targeting of IpaH1.4 to the RNF213-coat decorated on lipid droplets.",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "IpaH1.4",
+          "normalized": [
+            "IpaH1.4",
+            "IpaH2.5"
+          ],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "S. flexneri 2a strain M90T was used in this work.",
+          "normalized": "Shigella flexneri 2a strain M90T",
+          "page_number": 19
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RNF213",
+          "normalized": [
+            "RNF213"
+          ],
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Fold replication of the wild-type S. flexneri M90T and the ipaH1.4/ipaH2.5 double-knockout (DipaH1.4/DipaH2.5) S. flexneri in the infected wild type or RNF213- knockout HeLa cells calculated at 6 h time point normalized to 2 h time point after infection.",
+          "page_number": 33
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the proliferation of S. flexneri rescued with ipaH1.4 R157A/R215E, or A197R in the infected cells was largely reduced compared with that of S. flexneri rescued with the wild type ipaH1.4 (Fig. 5h)",
+          "page_number": 10
+        }
+      }
+    }
+  }
+]

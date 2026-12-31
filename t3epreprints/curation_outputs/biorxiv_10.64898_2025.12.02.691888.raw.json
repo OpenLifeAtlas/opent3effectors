@@ -1,0 +1,466 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2025.12.02.691888-C1",
+    "paper_id": "biorxiv_10.64898_2025.12.02.691888",
+    "preprint_id": "biorxiv_10.64898_2025.12.02.691888",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2025.12.02.691888",
+    "server": "biorxiv",
+    "v1_date": "2025-12-02",
+    "title": "Ubiquitylome Rewiring by Bacterial E3 Ligases Reveals Multifaceted Host Subversion",
+    "authors": [
+      "Bullones-Bolaños A",
+      "Serrano-Fujarte I",
+      "Martín-Villanueva S",
+      "Galmozzi CV",
+      "Piubeli FA",
+      "de la Cruz J",
+      "Tomás-Gallardo L",
+      "Ramos-Morales F",
+      "Bernal-Bayard J"
+    ],
+    "effector_names": [
+      "SlrP",
+      "SspH1",
+      "SspH2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293T transient co-transfection",
+      "UBIQAPTURE-Q ubiquitin affinity enrichment and Orbitrap Q-Exactive Plus LC-MS/MS"
+    ],
+    "host_targets_or_substrates": [
+      "214 putative ubiquitylated human host proteins"
+    ],
+    "biochemical_activity_or_function": "Global rewiring of the host ubiquitylome by pooled NEL-family E3 ubiquitin ligases across RNA processing, translation, cytoskeleton, chromatin, and trafficking modules",
+    "experimental_methods": [
+      "transient co-expression in HEK293T cells",
+      "MG132 proteasome inhibition (10 μM, 6 h)",
+      "UBIQAPTURE-Q affinity purification",
+      "label-free DDA LC-MS/MS proteomics",
+      "STRING network and ClueGO GO/KEGG enrichment analysis"
+    ],
+    "key_claim": "Co-expression of Salmonella enterica serovar Typhimurium ATCC 14028 NEL-family E3 ligases SlrP, SspH1, and SspH2 in HEK293T cells followed by UBIQAPTURE-Q enrichment and LC-MS/MS identifies 214 putative ubiquitylated host proteins (110 without MG132 and 104 with MG132) enriched for RNA processing, ribosome biogenesis, and translation pathways.",
+    "quantitative_or_control_evidence": "Selection criteria: log2FoldChange > 2.5 and -log10pValue > 1.3; control (982 total proteins) vs effector-expressing (980 total proteins); biological replicate Pearson correlation up to r = 0.96 (Fig. 1B, 1E, Fig. S2). Deposited as PRIDE PXD060966. Minor manuscript wording differences noted factually: Results lists FDR 0.02 vs Methods 1%; Methods lists 6 +MG132 biological replicates vs Fig. S1B caption n = 4.",
+    "section_locator": "Results, Figures 1-2, Figures S1-S2, pages 4-9 and 30-33",
+    "data_accessions_or_code": [
+      "PRIDE:PXD060966",
+      "10.6019/PXD060966"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Generates an open PRIDE-deposited ubiquitylome resource (PXD060966) for SlrP, SspH1, and SspH2—three Salmonella NEL-family E3 ubiquitin ligases absent from T3Epedia—with biological replicate correlation analysis under both active and MG132-inhibited proteasome conditions."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2025.12.02.691888",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.64898/2025.12.02.691888",
+      "file_path": "t3epreprints/downloads/10.64898_2025.12.02.691888/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "then we built two separate ubiquitylated-substrate networks, containing 110 and 104 proteins, respectively (Figure 1D, 1G, and Table S1).",
+      "fields": {
+        "key_claim": {
+          "target_text": "then we built two separate ubiquitylated-substrate networks, containing 110 and 104 proteins, respectively (Figure 1D, 1G, and Table S1).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "SlrP, SspH1 and SspH2",
+          "normalized": [
+            "SlrP",
+            "SspH1",
+            "SspH2"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium ATCC 14028",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+          "page_number": 21
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "using stringent selection criteria (log2FoldChange >2.5 and -log10pValue >1.3).",
+          "page_number": 5
+        },
+        "data_accessions_or_code": {
+          "target_text": "PXD060966",
+          "normalized": [
+            "PRIDE:PXD060966",
+            "10.6019/PXD060966"
+          ],
+          "page_number": 26
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2025.12.02.691888-C2",
+    "paper_id": "biorxiv_10.64898_2025.12.02.691888",
+    "preprint_id": "biorxiv_10.64898_2025.12.02.691888",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2025.12.02.691888",
+    "server": "biorxiv",
+    "v1_date": "2025-12-02",
+    "title": "Ubiquitylome Rewiring by Bacterial E3 Ligases Reveals Multifaceted Host Subversion",
+    "authors": [
+      "Bullones-Bolaños A",
+      "Serrano-Fujarte I",
+      "Martín-Villanueva S",
+      "Galmozzi CV",
+      "Piubeli FA",
+      "de la Cruz J",
+      "Tomás-Gallardo L",
+      "Ramos-Morales F",
+      "Bernal-Bayard J"
+    ],
+    "effector_names": [
+      "SlrP",
+      "SspH1",
+      "SspH2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "purified in vitro ubiquitylation assay (human E1, UbcH5b E2, HA-ubiquitin, bead-bound GST substrates)"
+    ],
+    "host_targets_or_substrates": [
+      "AURKAIP1",
+      "DCD",
+      "NCLN",
+      "PRC1",
+      "SKP1"
+    ],
+    "biochemical_activity_or_function": "Direct E3 ubiquitin ligase activity exhibiting distinct substrate selectivity and mono- versus polyubiquitylation signatures across five human host substrates",
+    "experimental_methods": [
+      "recombinant GST-substrate and 6xHis-effector purification",
+      "in vitro ubiquitylation reconstitution",
+      "anti-HA immunoblotting"
+    ],
+    "key_claim": "In purified in vitro ubiquitylation assays, SlrP monoubiquitylates DCD, PRC1, and SKP1, SspH1 polyubiquitylates DCD, PRC1, and uniquely NCLN (plus monoubiquitylating SKP1), and SspH2 uniquely polyubiquitylates AURKAIP1 while also modifying DCD and PRC1.",
+    "quantitative_or_control_evidence": "Representative anti-HA immunoblots from three independent experiments using glutathione-agarose-bound GST alone as negative control, showing no signal on GST lanes (Fig. 3A-C); molecular weight shifts match ~10 kDa HA-ubiquitin addition on GST-DCD (~37 kDa), GST-PRC1 (~98 kDa), GST-SKP1 (~44 kDa), GST-NCLN (~87 kDa), and GST-AURKAIP1 (~49 kDa).",
+    "section_locator": "Results, Figure 3A-C, pages 10-11",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Reconstitutes direct E3 ubiquitin ligase activity of three T3Epedia-unrepresented NEL effectors (SlrP, SspH1, SspH2) against five human substrates in triplicate purified assays with GST negative controls, resolving distinct specificity and chain-topology patterns."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2025.12.02.691888",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.64898/2025.12.02.691888",
+      "file_path": "t3epreprints/downloads/10.64898_2025.12.02.691888/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "Importantly, it also allowed us to identify new specific substrates for SspH1 (NCLN) and SspH2 (AURKAIP1).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Importantly, it also allowed us to identify new specific substrates for SspH1 (NCLN) and SspH2 (AURKAIP1).",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "First, SlrP (Figure 3A) was shown to ubiquitylate DCD, PRC1 and SKP1.",
+          "normalized": [
+            "SlrP",
+            "SspH1",
+            "SspH2"
+          ],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium ATCC 14028",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+          "page_number": 21
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The results shown are representative of three independent experiments.",
+          "page_number": 11
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2025.12.02.691888-C3",
+    "paper_id": "biorxiv_10.64898_2025.12.02.691888",
+    "preprint_id": "biorxiv_10.64898_2025.12.02.691888",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2025.12.02.691888",
+    "server": "biorxiv",
+    "v1_date": "2025-12-02",
+    "title": "Ubiquitylome Rewiring by Bacterial E3 Ligases Reveals Multifaceted Host Subversion",
+    "authors": [
+      "Bullones-Bolaños A",
+      "Serrano-Fujarte I",
+      "Martín-Villanueva S",
+      "Galmozzi CV",
+      "Piubeli FA",
+      "de la Cruz J",
+      "Tomás-Gallardo L",
+      "Ramos-Morales F",
+      "Bernal-Bayard J"
+    ],
+    "effector_names": [
+      "SlrP",
+      "SspH1",
+      "SspH2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae galactose-inducible expression growth spot assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "E3 ubiquitin ligase-dependent eukaryotic growth inhibition specific to SspH1 (requiring catalytic Cys492) among the three Salmonella NEL effectors",
+    "experimental_methods": [
+      "pAS24 galactose-inducible yeast expression",
+      "10-fold serial dilution growth spotting assay",
+      "catalytic-dead mutagenesis (SspH1 C492A)",
+      "anti-HA and anti-PGK immunoblotting"
+    ],
+    "key_claim": "Galactose-induced expression of SspH1 strongly inhibits Saccharomyces cerevisiae growth, whereas SlrP, SspH2, empty vector, and the catalytically inactive SspH1C492A mutant permit normal yeast growth despite effector protein accumulation.",
+    "quantitative_or_control_evidence": "10-fold serial dilution spotting on SD-Leu glucose (repressive) versus galactose (inducing) plates at 30 °C for 3 days (Fig. 4A); effector expression confirmed after 16 h galactose induction by anti-HA immunoblot with anti-PGK loading control (Fig. 4B).",
+    "section_locator": "Results, Figure 4A-B, pages 12-14",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "incremental_or_confirmatory",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Confirms catalytic-residue (C492A) dependence of SspH1 yeast toxicity side by side with SlrP and SspH2 and expression controls; authors note consistency with prior SspH1 yeast toxicity work (Keszei et al., 2014)."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2025.12.02.691888",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.64898/2025.12.02.691888",
+      "file_path": "t3epreprints/downloads/10.64898_2025.12.02.691888/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "on galactose-containing media, yeast growth was strongly inhibited by SspH1 expression, while expression of SlrP and SspH2 had no observable effect.",
+      "fields": {
+        "key_claim": {
+          "target_text": "on galactose-containing media, yeast growth was strongly inhibited by SspH1 expression, while expression of SlrP and SspH2 had no observable effect.",
+          "page_number": 12
+        },
+        "effector_names": {
+          "target_text": "encoding galactose-inducible SlrP, SspH1, SspH2 and SspH1",
+          "normalized": [
+            "SlrP",
+            "SspH1",
+            "SspH2"
+          ],
+          "page_number": 14
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium ATCC 14028",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+          "page_number": 21
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the presence of the effectors was detected by immunoblotting with an anti-HA antibody. Anti-PGK antibody was used as loading control.",
+          "page_number": 14
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2025.12.02.691888-C4",
+    "paper_id": "biorxiv_10.64898_2025.12.02.691888",
+    "preprint_id": "biorxiv_10.64898_2025.12.02.691888",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2025.12.02.691888",
+    "server": "biorxiv",
+    "v1_date": "2025-12-02",
+    "title": "Ubiquitylome Rewiring by Bacterial E3 Ligases Reveals Multifaceted Host Subversion",
+    "authors": [
+      "Bullones-Bolaños A",
+      "Serrano-Fujarte I",
+      "Martín-Villanueva S",
+      "Galmozzi CV",
+      "Piubeli FA",
+      "de la Cruz J",
+      "Tomás-Gallardo L",
+      "Ramos-Morales F",
+      "Bernal-Bayard J"
+    ],
+    "effector_names": [
+      "SlrP",
+      "SspH1",
+      "SspH2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae 10-50% sucrose gradient polysome profiling"
+    ],
+    "host_targets_or_substrates": [
+      "eukaryotic translation initiation machinery"
+    ],
+    "biochemical_activity_or_function": "Catalytically dependent collapse of eukaryotic polysome profiles indicative of translation initiation impairment without detectable 40S/60S subunit biogenesis imbalance",
+    "experimental_methods": [
+      "galactose induction in yeast (16 h)",
+      "10-50% sucrose density gradient centrifugation",
+      "continuous A254 polysome fractionation"
+    ],
+    "key_claim": "Expression of SspH1 in Saccharomyces cerevisiae markedly reduces overall polysome content without half-mer polysomes or 40S/60S subunit imbalance, indicative of a translation initiation defect, whereas empty vector, SlrP, SspH2, and catalytically inactive SspH1C492A maintain normal polysome profiles.",
+    "quantitative_or_control_evidence": "10 A260 units of each extract resolved on 10-50% sucrose gradients with continuous A254 monitoring; aligned overlays directly compare control vs SspH1 (Fig. 4C-H) and control/SspH1 vs SlrP, SspH2, and SspH1C492A (Fig. S3A-D).",
+    "section_locator": "Results, Figure 4C-H, Figure S3A-D, pages 13-14 and 34",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Uses gold-standard yeast sucrose-gradient polysome profiling with empty-vector, paralog (SlrP/SspH2), and catalytic-dead (C492A) controls to establish an E3-ligase-dependent translation initiation defect not previously represented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2025.12.02.691888",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.64898/2025.12.02.691888",
+      "file_path": "t3epreprints/downloads/10.64898_2025.12.02.691888/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "In clear contrast, expression of SspH1 revealed a noticeable reduction in the overall polysome content, as revealed by the profiles shown in Figure 4 F.",
+      "fields": {
+        "key_claim": {
+          "target_text": "In clear contrast, expression of SspH1 revealed a noticeable reduction in the overall polysome content, as revealed by the profiles shown in Figure 4 F.",
+          "page_number": 13
+        },
+        "effector_names": {
+          "target_text": "Expression of the catalytically dead SspH1C492A allele generates a normal polysome profile",
+          "normalized": [
+            "SlrP",
+            "SspH1",
+            "SspH2"
+          ],
+          "page_number": 13
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium ATCC 14028",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+          "page_number": 21
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "In all cases, 10 A260 units of each extract were resolved in 10-50% sucrose gradients. The A254 was continuously measured.",
+          "page_number": 14
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2025.12.02.691888-C5",
+    "paper_id": "biorxiv_10.64898_2025.12.02.691888",
+    "preprint_id": "biorxiv_10.64898_2025.12.02.691888",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2025.12.02.691888",
+    "server": "biorxiv",
+    "v1_date": "2025-12-02",
+    "title": "Ubiquitylome Rewiring by Bacterial E3 Ligases Reveals Multifaceted Host Subversion",
+    "authors": [
+      "Bullones-Bolaños A",
+      "Serrano-Fujarte I",
+      "Martín-Villanueva S",
+      "Galmozzi CV",
+      "Piubeli FA",
+      "de la Cruz J",
+      "Tomás-Gallardo L",
+      "Ramos-Morales F",
+      "Bernal-Bayard J"
+    ],
+    "effector_names": [
+      "SspH1"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae null mutant growth spotting assay (gcn2Δ, caf20Δ, eap1Δ, caf20Δ eap1Δ)",
+      "Saccharomyces cerevisiae 10-50% sucrose gradient polysome profiling"
+    ],
+    "host_targets_or_substrates": [
+      "Eap1 (yeast 4E-BP homolog)"
+    ],
+    "biochemical_activity_or_function": "Eap1-dependent (and Gcn2-/Caf20-independent) inhibition of cap-dependent eukaryotic translation initiation requiring SspH1 ubiquitin ligase activity",
+    "experimental_methods": [
+      "yeast deletion-strain epistasis analysis (gcn2Δ, caf20Δ, eap1Δ, caf20Δ eap1Δ)",
+      "galactose-inducible serial-dilution growth assay",
+      "sucrose gradient polysome fractionation and AUC quantification"
+    ],
+    "key_claim": "Deletion of the yeast eIF4E-binding protein EAP1 (eap1Δ and caf20Δ eap1Δ), but not CAF20 or the eIF2α kinase GCN2, alleviates SspH1-induced growth inhibition and rescues the polysome-to-80S monosome ratio in Saccharomyces cerevisiae.",
+    "quantitative_or_control_evidence": "Polysome profiling repeated at least three times; AUC polysome/80S ratio quantified across n = 3 independent experiments using two-tailed unpaired t-test with Welch correction (*p < 0.05; Fig. 5E: WT ~0.62, eap1Δ ~1.53, gcn2Δ ~0.55). Minor manuscript typo noted factually: Results prose writes CAP20/cap20 where Fig. 5A panel labels show caf20Δ.",
+    "section_locator": "Results, Figure 5A-E, pages 15-16",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Establishes genetic requirement for the 4E-BP homolog Eap1—distinguishing it from Caf20 and Gcn2—in SspH1-mediated translation initiation inhibition using a four-mutant panel, catalytic-dead control, and triplicate quantitative polysome/80S AUC ratios."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2025.12.02.691888",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.64898/2025.12.02.691888",
+      "file_path": "t3epreprints/downloads/10.64898_2025.12.02.691888/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "target_text": "These results confirm that Eap1, but not Gcn2, is required for the translational inhibition caused by SspH1, implicating the cap-dependent initiation machinery as a specific target of this effector.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These results confirm that Eap1, but not Gcn2, is required for the translational inhibition caused by SspH1, implicating the cap-dependent initiation machinery as a specific target of this effector.",
+          "page_number": 16
+        },
+        "effector_names": {
+          "target_text": "SspH1",
+          "normalized": [
+            "SspH1"
+          ],
+          "page_number": 16
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium ATCC 14028",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+          "page_number": 21
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Bars represent the mean of 3 independent experiments, and individual data points are shown. Statistical analysis corresponds to two tailed unpaired t-test with Welch correction. *p<0.05.",
+          "page_number": 16
+        }
+      }
+    }
+  }
+]

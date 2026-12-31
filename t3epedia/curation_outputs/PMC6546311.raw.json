@@ -1,0 +1,329 @@
+[
+  {
+    "claim_id": "PMC6546311-C1",
+    "paper_id": "PMC6546311",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2018.1506668",
+    "pmid": "30727836",
+    "pmcid": "PMC6546311",
+    "title": "Caspase-3 cleavage of Salmonella type III secreted effector protein SifA is required for localization of functional domains and bacterial dissemination.",
+    "authors": [
+      "Samir Patel",
+      "Daniel M. Wall",
+      "Antonio Castillo",
+      "Beth A. McCormick"
+    ],
+    "journal": "Gut Microbes",
+    "pub_date": "2019-02-06",
+    "pub_year": 2019,
+    "effector_names": [
+      "SifA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in vitro recombinant caspase-3 cleavage assay",
+      "Escherichia coli BL21(DE3) recombinant protein purification"
+    ],
+    "host_targets_or_substrates": [
+      "caspase-3"
+    ],
+    "biochemical_activity_or_function": "SPI-2 T3SS effector harboring a surface-exposed linker caspase-3 cleavage motif (DRPD) cleaved by active human caspase-3 in vitro; single-residue mutation DRPD-to-DRPA (SifAcsm) blocks cleavage.",
+    "experimental_methods": [
+      "GST affinity purification",
+      "in vitro caspase-3 cleavage assay",
+      "anti-GST Western blot",
+      "Coomassie blue staining",
+      "FIJI densitometry",
+      "site-directed substitution (DRPD to DRPA)"
+    ],
+    "key_claim": "Purified GST-SifA is cleaved in a concentration-dependent manner by active human recombinant caspase-3 (10 U and 20 U) in vitro, whereas the DRPD-to-DRPA caspase-3 cleavage site mutant (SifAcsm) is resistant to cleavage.",
+    "quantitative_or_control_evidence": "5 μg purified SifA or SifAcsm incubated with 10 units or 20 units human recombinant caspase-3 for 1 hr at 37 ºC; anti-GST Western blot and densitometry showed decreasing full-length SifA and increasing cleavage products 1 and 2, while SifAcsm remained uncleaved.",
+    "section_locator": "Results, Figure 2a-b, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6546311",
+      "file_path": "t3epedia/downloads/PMC6546311/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "SifA protein, but not SifAcsm protein, was cleaved by caspase-3 in a concentration dependent manner.",
+      "fields": {
+        "key_claim": {
+          "target_text": "SifA protein, but not SifAcsm protein, was cleaved by caspase-3 in a concentration dependent manner.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "SifA and SifAcsm",
+          "normalized": [
+            "SifA"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Wild type S. Typhimurium SL1344, and isogenic mutants thereof",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Purified fractions of SifA and SifAcsm (5µg) were incubated with 10 units or 20 units of human recombinant caspase-3",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "human recombinant caspase-3",
+          "normalized": [
+            "caspase-3"
+          ],
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6546311-C2",
+    "paper_id": "PMC6546311",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2018.1506668",
+    "pmid": "30727836",
+    "pmcid": "PMC6546311",
+    "title": "Caspase-3 cleavage of Salmonella type III secreted effector protein SifA is required for localization of functional domains and bacterial dissemination.",
+    "authors": [
+      "Samir Patel",
+      "Daniel M. Wall",
+      "Antonio Castillo",
+      "Beth A. McCormick"
+    ],
+    "journal": "Gut Microbes",
+    "pub_date": "2019-02-06",
+    "pub_year": 2019,
+    "effector_names": [
+      "SifA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa human epithelial cell infection",
+      "phiLOV fluorescence live-effector tracking",
+      "MACSQuant flow cytometry"
+    ],
+    "host_targets_or_substrates": [
+      "caspase-3"
+    ],
+    "biochemical_activity_or_function": "T3SS-delivered SifA-phiLOV colocalizes with activated host caspase-3 early during epithelial cell infection (2-4 hpi) without triggering apoptosis.",
+    "experimental_methods": [
+      "SifA-phiLOV fluorescent reporter tagging",
+      "confocal fluorescence microscopy",
+      "Image-iT LIVE Caspase-3 Detection Kit",
+      "Western blot for activated caspase-3",
+      "Annexin V flow cytometry"
+    ],
+    "key_claim": "During HeLa cell infection with Salmonella ΔSifA/pSifA-phiLOV, SifA-phiLOV colocalizes with caspase-3 beginning at 2 hpi through 4 hpi and decreases thereafter through 8 hpi, without inducing a significant increase in Annexin V-positive apoptotic cells compared to uninfected controls.",
+    "quantitative_or_control_evidence": "Performed at least three times with different cell passages; unpaired Student's t-test (NS vs uninfected control for WT-SL1344, ΔSifA, and ΔSifA/pSifA-phiLOV; positive apoptosis control 10 μM staurosporine showed *P < 0.05).",
+    "section_locator": "Results, Figure 3a-d, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6546311",
+      "file_path": "t3epedia/downloads/PMC6546311/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "SifA-phiLOV colocalizes with caspase-3 beginning at 2 hpi (seen by yellow), with colocalization continuing through 4 hpi",
+      "fields": {
+        "key_claim": {
+          "target_text": "SifA-phiLOV colocalizes with caspase-3 beginning at 2 hpi (seen by yellow), with colocalization continuing through 4 hpi",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "SifA-phiLOV",
+          "normalized": [
+            "SifA"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Wild type S. Typhimurium SL1344, and isogenic mutants thereof",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "only showed a significant increase in Annexin V positive cells with the use of 10µM of staurosporine.",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "caspase-3",
+          "normalized": [
+            "caspase-3"
+          ],
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6546311-C3",
+    "paper_id": "PMC6546311",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2018.1506668",
+    "pmid": "30727836",
+    "pmcid": "PMC6546311",
+    "title": "Caspase-3 cleavage of Salmonella type III secreted effector protein SifA is required for localization of functional domains and bacterial dissemination.",
+    "authors": [
+      "Samir Patel",
+      "Daniel M. Wall",
+      "Antonio Castillo",
+      "Beth A. McCormick"
+    ],
+    "journal": "Gut Microbes",
+    "pub_date": "2019-02-06",
+    "pub_year": 2019,
+    "effector_names": [
+      "SifA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "mouse oral gavage infection model (streptomycin-pretreated)",
+      "mouse tail vein systemic infection model"
+    ],
+    "host_targets_or_substrates": [
+      "caspase-3"
+    ],
+    "biochemical_activity_or_function": "Caspase-3 cleavage of SifA at DRPD is required for extraintestinal dissemination from the intestine to the liver during oral infection, while dispensable for intestinal colonization and systemic liver burden following intravenous delivery.",
+    "experimental_methods": [
+      "gene deletion (ΔSifA) and plasmid complementation (pSifA, pSifAcsm)",
+      "oral gavage infection (1 x 10^7 CFU)",
+      "tail vein injection (1 x 10^6 CFU)",
+      "organ homogenization and serial dilution CFU plating"
+    ],
+    "key_claim": "In streptomycin-pretreated mice infected orally, both ΔSifA and the caspase-3 cleavage-site mutant ΔSifA/pSifAcsm exhibit over 1 log decreased bacterial burden in the liver at 48 hpi (rescued by pSifA), without significant defects in proximal colon colonization or in 24 hpi liver burden after tail vein injection.",
+    "quantitative_or_control_evidence": "Oral gavage (1 × 10^7 CFU, 48 hpi) and tail vein injection (1 × 10^6 CFU, 24 hpi); averages of 6 mice per group +/- SD across at least three independent experiments (*P < 0.05, NS = not significant, unpaired Student's t-test).",
+    "section_locator": "Results, Figure 4a-c, pages 4, 7-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6546311",
+      "file_path": "t3epedia/downloads/PMC6546311/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "ΔSifA and ΔSifA/pSifAcsm exhibit over 1 log decrease in bacterial burden in the liver.",
+      "fields": {
+        "key_claim": {
+          "target_text": "ΔSifA and ΔSifA/pSifAcsm exhibit over 1 log decrease in bacterial burden in the liver.",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "ΔSifA and ΔSifA/pSifAcsm",
+          "normalized": [
+            "SifA"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "Wild type S. Typhimurium SL1344, and isogenic mutants thereof",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Results are averages of 6 mice per group ± SD.",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6546311-C4",
+    "paper_id": "PMC6546311",
+    "claim_type": "primary_experimental",
+    "doi": "10.1080/19490976.2018.1506668",
+    "pmid": "30727836",
+    "pmcid": "PMC6546311",
+    "title": "Caspase-3 cleavage of Salmonella type III secreted effector protein SifA is required for localization of functional domains and bacterial dissemination.",
+    "authors": [
+      "Samir Patel",
+      "Daniel M. Wall",
+      "Antonio Castillo",
+      "Beth A. McCormick"
+    ],
+    "journal": "Gut Microbes",
+    "pub_date": "2019-02-06",
+    "pub_year": 2019,
+    "effector_names": [
+      "SifA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "WT HeLa cell lentiviral transduction and S. Typhimurium infection",
+      "CRISPR/Cas9 caspase-3 KO HeLa cell lentiviral transduction and infection"
+    ],
+    "host_targets_or_substrates": [
+      "caspase-3"
+    ],
+    "biochemical_activity_or_function": "Cleavage by host caspase-3 separates the N-terminal domain of SifA (which traffics outward from the perinuclear region) from the C-terminal domain (which remains perinuclear).",
+    "experimental_methods": [
+      "dual-tagged V5-SifA-HA and V5-SifAcsm-HA lentiviral expression",
+      "single-domain V5-SifA and SifA-HA lentiviral expression",
+      "CRISPR/Cas9 knockout of caspase-3 in HeLa cells",
+      "confocal immunofluorescence microscopy",
+      "FIJI Coloc 2 Mander's coefficient and distance-from-nucleus quantification"
+    ],
+    "key_claim": "Upon WT-SL1344 infection, the N-terminal domain of dual-tagged V5-SifA-HA separates from the perinuclear C-terminal HA domain and moves outward by 10 hpi in WT HeLa cells, whereas both domains remain colocalized perinuclearly for V5-SifAcsm-HA or in caspase-3 KO HeLa cells; expressing the isolated N-terminal domain (V5-SifA) restores outward localization in caspase-3 KO cells.",
+    "quantitative_or_control_evidence": "Significant decrease in Mander's colocalization coefficient and significant increase in relative distance from the nucleus (μm) for V5-SifA-HA vs V5-SifAcsm-HA at 10 hpi (**** P < 0.0001, unpaired Student's t-test) and for V5-SifA at 8 hpi vs 1 hpi in caspase-3 KO HeLa cells (**** P < 0.0001; SifA-HA NS). Experiments performed at least three times with different cell passages.",
+    "section_locator": "Results, Figures 5a-d and 6a-b, pages 9-12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6546311",
+      "file_path": "t3epedia/downloads/PMC6546311/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "When the caspase-3 cleavage site is mutated (V5-SifAcsm-HA), both domains (red and green) are observed in the perinuclear region at all time points following infection.",
+      "fields": {
+        "key_claim": {
+          "target_text": "When the caspase-3 cleavage site is mutated (V5-SifAcsm-HA), both domains (red and green) are observed in the perinuclear region at all time points following infection.",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "V5-SifA-HA and V5-SifAcsm-HA",
+          "normalized": [
+            "SifA"
+          ],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "Wild type S. Typhimurium SL1344, and isogenic mutants thereof",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "NS, not significant; **** P < 0.0001.",
+          "page_number": 10
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the N-terminus of SifA begins to branch out following interaction with caspase-3 at 2 hr post-infection",
+          "page_number": 10
+        }
+      }
+    }
+  }
+]

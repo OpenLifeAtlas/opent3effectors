@@ -1,0 +1,422 @@
+[
+  {
+    "claim_id": "PMC7382252-C1",
+    "paper_id": "PMC7382252",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2003857117",
+    "pmid": "32632014",
+    "pmcid": "PMC7382252",
+    "title": "A TAL effector-like protein of an endofungal bacterium increases the stress tolerance and alters the transcriptome of the host.",
+    "authors": [
+      "Morgan E. Carter",
+      "Sara C.D. Carpenter",
+      "Zoë E. Dubrow",
+      "Mark R. Sabol",
+      "Fabio C. Rinaldi",
+      "Olga A. Lastovetsky",
+      "Stephen J. Mondo",
+      "Teresa E. Pawlowska",
+      "Adam J. Bogdanove"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2020-07-06",
+    "pub_year": 2020,
+    "effector_names": [
+      "Btl19-13",
+      "btl19-13"
+    ],
+    "bacterial_species": "Mycetohabitans sp. B13 (endosymbiont of Rhizopus microsporus ATCC 52813)",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Rhizopus microsporus"
+    ],
+    "assay_systems": [
+      "Pseudomonas syringae pv. tomato DC3000 surrogate CyaA translocation assay in Nicotiana benthamiana",
+      "ELISA cAMP quantification"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Burkholderia TAL-like (Btl) endofungal effector protein that transits a heterologous T3SS via a secretion signal contained within its N-terminal 45 amino acids.",
+    "experimental_methods": [
+      "CyaA adenylate cyclase reporter fusion",
+      "Nicotiana benthamiana leaf infiltration",
+      "cAMP ELISA",
+      "anti-Cya Western blot",
+      "N-terminal truncation (Δ1-45 and 1-45)"
+    ],
+    "key_claim": "Btl19-13 is translocated into Nicotiana benthamiana cells by the T3SS of surrogate Pseudomonas syringae pv. tomato DC3000 (not by an hrpQ-U T3SS- mutant), and its N-terminal 45 amino acids are necessary and sufficient for T3S-dependent translocation.",
+    "quantitative_or_control_evidence": "3 biological replicates with 2 technical replicates each, repeated twice; AvrPto:Cya (61 kDa) positive control and Pst hrpQ-U T3SS- negative control; Btl19-13Δ1-45 abolished cAMP accumulation whereas Btl19-13[1:45]:Cya restored cAMP elevation.",
+    "section_locator": "Results, Figure 1C, pages 2-3",
+    "data_accessions_or_code": [
+      "NCBI BioProject:PRJNA303198"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC7382252",
+      "file_path": "t3epedia/downloads/PMC7382252/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "indicating that a sequence within those first 45 amino acids of Btl19-13 is necessary and sufficient for T3S (Fig. 1C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Btl19-13:Cya resulted in increased cAMP when expressed in Pst but not Pst T3SS-, indicating that Btl19-13 is a T3S substrate (Fig. 1C).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "btl19-13",
+          "normalized": [
+            "Btl19-13",
+            "btl19-13"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Mycetohabitans sp. B13 endosymbiont of R. microsporus ATCC 52813",
+          "normalized": "Mycetohabitans sp. B13 (endosymbiont of Rhizopus microsporus ATCC 52813)",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Each bar shows the results from three biological replicates with two technical replicates each.",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7382252-C2",
+    "paper_id": "PMC7382252",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2003857117",
+    "pmid": "32632014",
+    "pmcid": "PMC7382252",
+    "title": "A TAL effector-like protein of an endofungal bacterium increases the stress tolerance and alters the transcriptome of the host.",
+    "authors": [
+      "Morgan E. Carter",
+      "Sara C.D. Carpenter",
+      "Zoë E. Dubrow",
+      "Mark R. Sabol",
+      "Fabio C. Rinaldi",
+      "Olga A. Lastovetsky",
+      "Stephen J. Mondo",
+      "Teresa E. Pawlowska",
+      "Adam J. Bogdanove"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2020-07-06",
+    "pub_year": 2020,
+    "effector_names": [
+      "Btl19-13"
+    ],
+    "bacterial_species": "Mycetohabitans sp. B13 (endosymbiont of Rhizopus microsporus ATCC 52813)",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Rhizopus microsporus"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae galactose-inducible heterologous expression",
+      "confocal fluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Contains a functional C-terminal nuclear localization signal (RIRK, residues 692-695) that directs eukaryotic nuclear import.",
+    "experimental_methods": [
+      "eGFP fusion constructs",
+      "N-terminal truncation (Btl19-13Δ1-598)",
+      "site-directed mutagenesis (RIRK to AAAA)",
+      "NucBlue nuclear staining",
+      "confocal microscopy"
+    ],
+    "key_claim": "Btl19-13 contains a functional nuclear localization signal ('RIRK', residues 692-695): eGFP:Btl19-13Δ1-598 localizes to the Saccharomyces cerevisiae nucleus, whereas substituting RIRK with AAAA abolishes nuclear localization and eliminates apparent yeast cytotoxicity of full-length eGFP:Btl19-13.",
+    "quantitative_or_control_evidence": "Galactose-induced expression imaged at 24 h; controls included free eGFP (diffuse) and Xanthomonas oryzae pv. oryzicola Tal1c (nuclear). Full-length WT eGFP:Btl19-13 yielded no visible fluorescent yeast cells (SI Appendix Fig. S1), whereas full-length AAAA mutant showed diffuse fluorescence without apparent cytotoxicity.",
+    "section_locator": "Results, Figure 1D, SI Appendix Fig. S1, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC7382252",
+      "file_path": "t3epedia/downloads/PMC7382252/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The fusion protein eGFP:Btl19-13Δ1-598 localized to the nuclei of the yeast cells, demonstrating that Btl19-13 contains at least one",
+      "fields": {
+        "key_claim": {
+          "target_text": "The fusion protein eGFP:Btl19-13Δ1-598 localized to the nuclei of the yeast cells, demonstrating that Btl19-13 contains at least one",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "Btl19-13",
+          "normalized": [
+            "Btl19-13"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Mycetohabitans sp. B13 endosymbiont of R. microsporus ATCC 52813",
+          "normalized": "Mycetohabitans sp. B13 (endosymbiont of Rhizopus microsporus ATCC 52813)",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "“AAAA” indicates an alanine substitution of the “RIRK” motif in Btl19-13 (residues 692–695).",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7382252-C3",
+    "paper_id": "PMC7382252",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2003857117",
+    "pmid": "32632014",
+    "pmcid": "PMC7382252",
+    "title": "A TAL effector-like protein of an endofungal bacterium increases the stress tolerance and alters the transcriptome of the host.",
+    "authors": [
+      "Morgan E. Carter",
+      "Sara C.D. Carpenter",
+      "Zoë E. Dubrow",
+      "Mark R. Sabol",
+      "Fabio C. Rinaldi",
+      "Olga A. Lastovetsky",
+      "Stephen J. Mondo",
+      "Teresa E. Pawlowska",
+      "Adam J. Bogdanove"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2020-07-06",
+    "pub_year": 2020,
+    "effector_names": [
+      "Btl19-13"
+    ],
+    "bacterial_species": "Mycetohabitans sp. B13 (endosymbiont of Rhizopus microsporus ATCC 52813)",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Rhizopus microsporus"
+    ],
+    "assay_systems": [
+      "Agrobacterium tumefaciens transient GUS reporter assay in Nicotiana benthamiana",
+      "electrophoretic mobility shift assay (EMSA)"
+    ],
+    "host_targets_or_substrates": [
+      "Btl19-13 predicted DNA binding element (BE)"
+    ],
+    "biochemical_activity_or_function": "Sequence-specific DNA-binding TAL-like effector that lacks detectable transcriptional activation or repression activity in a heterologous plant minimal-promoter GUS reporter assay.",
+    "experimental_methods": [
+      "EMSA",
+      "Agrobacterium coinfiltration in Nicotiana benthamiana",
+      "fluorometric GUS reporter assay",
+      "designer TAL effector (dT19-13) and AvrBs3 competition controls"
+    ],
+    "key_claim": "Although Btl19-13 binds its RVD-predicted DNA binding element (BE) specifically in vitro (EMSA), Btl19-13 neither activates a pepper Bs3 minimal promoter carrying the BE nor represses activation by dT19-13 or AvrBs3 in Nicotiana benthamiana transient GUS assays.",
+    "quantitative_or_control_evidence": "GUS activity assayed 48 hpi relative to Tal1c negative control (average of 3 replicates, repeated twice; paired Student's t-test, P < 0.05). Designer TAL effector dT19-13 activated the BE reporter (not scrambled sBE), whereas Btl19-13 did not alter activity or significantly reduce dT19-13/AvrBs3-driven GUS activity.",
+    "section_locator": "Results, Figure 2A-C, SI Appendix Fig. S2, page 4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC7382252",
+      "file_path": "t3epedia/downloads/PMC7382252/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Btl19-13 did not alter the activity of either reporter (Fig. 2B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Btl19-13 did not alter the activity of either reporter (Fig. 2B).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "Btl19-13",
+          "normalized": [
+            "Btl19-13"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Mycetohabitans sp. B13 endosymbiont of R. microsporus ATCC 52813",
+          "normalized": "Mycetohabitans sp. B13 (endosymbiont of Rhizopus microsporus ATCC 52813)",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Each value is an average of three replicates, and the experiment was repeated twice with similar results.",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "binding element (BE) for Btl19-13",
+          "normalized": [
+            "Btl19-13 predicted DNA binding element (BE)"
+          ],
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7382252-C4",
+    "paper_id": "PMC7382252",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2003857117",
+    "pmid": "32632014",
+    "pmcid": "PMC7382252",
+    "title": "A TAL effector-like protein of an endofungal bacterium increases the stress tolerance and alters the transcriptome of the host.",
+    "authors": [
+      "Morgan E. Carter",
+      "Sara C.D. Carpenter",
+      "Zoë E. Dubrow",
+      "Mark R. Sabol",
+      "Fabio C. Rinaldi",
+      "Olga A. Lastovetsky",
+      "Stephen J. Mondo",
+      "Teresa E. Pawlowska",
+      "Adam J. Bogdanove"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2020-07-06",
+    "pub_year": 2020,
+    "effector_names": [
+      "Btl19-13",
+      "btl19-13",
+      "btl18-14"
+    ],
+    "bacterial_species": "Mycetohabitans sp. B13 (endosymbiont of Rhizopus microsporus ATCC 52813)",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Rhizopus microsporus"
+    ],
+    "assay_systems": [
+      "native fungal host (Rhizopus microsporus ATCC 52813) reinfection and amended-media growth assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Enhances fungal host tolerance to cell membrane stress (0.005% SDS) without being required for fungal infection, sporulation, or osmotic/oxidative stress tolerance; function is not rescued by the B14 ortholog btl18-14.",
+    "experimental_methods": [
+      "gene knockout (B13Δbtl19-13)",
+      "plasmid complementation (pBtl19-13 and pBtl18-14)",
+      "fungal curing and reinfection by cocultivation",
+      "colony diameter measurement on 1/2 PDA with 0.005% SDS, 500 mM NaCl, or 3 mM H2O2"
+    ],
+    "key_claim": "R. microsporus infected with B13Δbtl19-13 shows normal symbiosis establishment, sporulation, and growth on 500 mM NaCl or 3 mM H2O2, but grows more slowly on 0.005% SDS; this cell membrane stress sensitivity is rescued by pBtl19-13 (with its 620 bp native promoter) but not by btl18-14 from Mycetohabitans sp. B14.",
+    "quantitative_or_control_evidence": "Colony diameter measured after 3 d (without SDS) or 6 d (with 0.005% SDS) at 28 °C; 10 biological replicates per genotype, analyzed by ANOVA with post hoc Tukey's test (P < 0.001), repeated twice with similar results.",
+    "section_locator": "Results, Figure 3A-B, Figure 4C-D, SI Appendix Fig. S4, pages 4-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC7382252",
+      "file_path": "t3epedia/downloads/PMC7382252/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "but more slowly on media amended with 0.005% SDS (Fig. 3 A and B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "but more slowly on media amended with 0.005% SDS (Fig. 3 A and B).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "btl19-13",
+          "normalized": [
+            "Btl19-13",
+            "btl19-13",
+            "btl18-14"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Mycetohabitans sp. B13 endosymbiont of R. microsporus ATCC 52813",
+          "normalized": "Mycetohabitans sp. B13 (endosymbiont of Rhizopus microsporus ATCC 52813)",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "10 biological replicates for each bacterial genotype and were analyzed by ANOVA with a post hoc Tukey’s test",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7382252-C5",
+    "paper_id": "PMC7382252",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2003857117",
+    "pmid": "32632014",
+    "pmcid": "PMC7382252",
+    "title": "A TAL effector-like protein of an endofungal bacterium increases the stress tolerance and alters the transcriptome of the host.",
+    "authors": [
+      "Morgan E. Carter",
+      "Sara C.D. Carpenter",
+      "Zoë E. Dubrow",
+      "Mark R. Sabol",
+      "Fabio C. Rinaldi",
+      "Olga A. Lastovetsky",
+      "Stephen J. Mondo",
+      "Teresa E. Pawlowska",
+      "Adam J. Bogdanove"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2020-07-06",
+    "pub_year": 2020,
+    "effector_names": [
+      "Btl19-13",
+      "btl19-13"
+    ],
+    "bacterial_species": "Mycetohabitans sp. B13 (endosymbiont of Rhizopus microsporus ATCC 52813)",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Rhizopus microsporus"
+    ],
+    "assay_systems": [
+      "native fungal host (Rhizopus microsporus ATCC 52813) mycelium RNA-seq"
+    ],
+    "host_targets_or_substrates": [
+      "15 differentially expressed R. microsporus genes (14 with predicted Btl19-13 BEs in promoters)"
+    ],
+    "biochemical_activity_or_function": "Modulates the transcriptome of its native fungal host during endohyphal symbiosis.",
+    "experimental_methods": [
+      "Illumina RNA-seq",
+      "DESeq2 differential expression analysis",
+      "promoter binding element (BE) prediction",
+      "gene knockout and complementation"
+    ],
+    "key_claim": "RNA-seq of R. microsporus mycelia identifies 15 fungal genes consistently differentially expressed (9 up, 6 down) in both WT B13 vs. B13Δbtl19-13 and complemented B13Δbtl19-13(pBtl19-13) vs. B13Δbtl19-13 comparisons, of which 14 harbor predicted Btl19-13 binding elements in their promoters.",
+    "quantitative_or_control_evidence": "3 biological replicates sequenced per genotype (each containing tissue from 3 plates); DESeq2 threshold adjusted P value < 0.05. Shared DEGs: 9 upregulated and 6 downregulated in both comparisons (Fig. 3C; WT vs Mutant also had 14 up/43 down unique; Complement vs Mutant also had 103 up/30 down unique). All but two of the 15 DEGs encode hypothetical proteins or DUFs.",
+    "section_locator": "Results, Figure 3C, SI Appendix Table S3, pages 4-5",
+    "data_accessions_or_code": [
+      "NCBI BioProject:PRJNA629487"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC7382252",
+      "file_path": "t3epedia/downloads/PMC7382252/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Fifteen genes were similarly differentially expressed in the comparison between B13 and B13Δbtl19-13 and",
+      "fields": {
+        "key_claim": {
+          "target_text": "Fifteen genes were similarly differentially expressed in the comparison between B13 and B13Δbtl19-13 and",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "Btl19-13",
+          "normalized": [
+            "Btl19-13",
+            "btl19-13"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Mycetohabitans sp. B13 endosymbiont of R. microsporus ATCC 52813",
+          "normalized": "Mycetohabitans sp. B13 (endosymbiont of Rhizopus microsporus ATCC 52813)",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data were analyzed with DESeq2 (37) using an adjusted P value < 0.05 as the threshold for significance. Three biological replicates were sequenced,",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Fourteen of the fifteen have predicted Btl19-13 BEs within their promoters",
+          "normalized": [
+            "15 differentially expressed R. microsporus genes (14 with predicted Btl19-13 BEs in promoters)"
+          ],
+          "page_number": 4
+        }
+      }
+    }
+  }
+]

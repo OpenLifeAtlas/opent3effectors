@@ -1,0 +1,47 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.05.07.723553",
+  "doi": "10.64898/2026.05.07.723553",
+  "title": "VopU is a novel T3SS effector protein with mono-ADP-ribosyltransferase activity and a non-canonical H-Y-Q catalytic triad",
+  "server": "biorxiv",
+  "v1_date": "2026-05-08",
+  "bacterial_species": "Vibrio parahaemolyticus strain RIMD2210633 (serotype O3:K6)",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens"
+  ],
+  "assay_systems": [
+    "Caco-2 human intestinal epithelial cells",
+    "Caco-2 BBE cells",
+    "HT-29 human colon epithelial cells",
+    "HeLa cells",
+    "HEK293T cells",
+    "AlphaFold3 and Foldseek structural prediction",
+    "Illumina RNA-seq"
+  ],
+  "effector_names": [
+    "VopU",
+    "VopT"
+  ],
+  "experimental_outputs_summary": "This preprint identifies the VpAI-7 ORF VPA1312 (renamed VopU) as a Vibrio parahaemolyticus T3SS2 effector translocated into Caco-2 and HT-29 cells independently of the chaperone VocC. AlphaFold3 modeling of the VopU–NAD+ complex (ipTM = 0.95, pTM = 0.81), superposition with Pseudomonas aeruginosa ExoA (PDB 2ZIT, RMSD = 0.649 Å), and BLASTp/Foldseek searches place VopU in a family of 2,007 homologs spanning diverse bacterial genera (including T6SS-adjacent and pO55-like plasmid loci) with a non-canonical H-Y-Q catalytic triad (H7, Y38, Q141). Ectopic expression of VopU-HA in HeLa cells produces an H7/Y38/Q141-dependent ~18 kDa mono-ADP-ribosylated band (detected by AbD43647), triggers HEK293T cell rounding without reducing viability, and activates a metabolic stress transcriptional profile featuring SLC25A1 and FGF21. During 3-hour HeLa infection, reciprocal ΔvopU and ΔvopT deletions in the Δvscn1 (T3SS2+) background show that VopU specifically drives the ~18 kDa mono-ADPr signal while VopT accounts for at least four additional host mono-ADPr bands.",
+  "strengths": [
+    "CyaA translocation assays in both Caco-2 and HT-29 cells incorporate positive (VopV-CyaA), negative (pCyaA), T3SS-null (Δvscn1 Δvscn2), and chaperone-deletion (ΔvocC) controls (Figure 1B–C).",
+    "Combines AlphaFold3 VopU–NAD+ modeling, structural superposition against ExoA (PDB 2ZIT), Foldseek clustering (A0A1W6Z7P8), and site-directed mutagenesis of all three triad residues (H7A, Y38A, Q141A) with mono-ADPr-selective immunoblotting (AbD43647) in transfected HeLa cells (Figures 2 and 5A–B).",
+    "Reciprocal ΔvopU and ΔvopT infection profiling in HeLa cells alongside uninfected and Δvscn1 Δvscn2 controls distinguishes endogenous VopU- and VopT-dependent mono-ADP-ribosylation profiles during native T3SS2 delivery (Figure 6A).",
+    "Duplicate RNA-seq profiling of transfected HeLa cells contrasts active VopU against both catalytically altered VopU-H7A and AcGFP controls (Figure 5C–D)."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline, Vibrio parahaemolyticus RIMD2210633 is represented by the invasion effector VopC (PMC6918077), and ADP-ribosyltransferase activity is represented by canonical/variant enzymes such as RipAF1 (Ralstonia) and the ADP-riboxanase CopC (Chromobacterium). VopU expands both the V. parahaemolyticus T3SS2 effector catalog and the catalytic motif diversity represented across bacterial effectors by introducing a naturally occurring H-Y-Q mono-ART motif alongside comparative genomic evidence of homologs linked to T3SS2, T6SS, and plasmid loci across multiple bacterial genera.",
+  "quality_tier": "Strong Experimental",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": true,
+    "open_data_or_code": false,
+    "data_and_resources_note": "References UniProt identifiers (Q87GK3, P11439, P00588, K1JNX2, Q5EK40), AlphaFold Database cluster A0A1W6Z7P8, reference ExoA crystal structure PDB 2ZIT, and NCBI RefSeq homolog accessions displayed in Figure 3; supplementary Tables S1 and S2 are cited in the manuscript text."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "broad_cross_system",
+    "rationale": "Multiple controlled cellular, genetic, transcriptomic, and AlphaFold3/Foldseek analyses characterize VopU as a T3SS2 effector with a naturally occurring H-Y-Q mono-ART triad not previously represented in T3Epedia, and homolog mapping places the family across multiple bacterial genera and secretion-system contexts."
+  }
+}

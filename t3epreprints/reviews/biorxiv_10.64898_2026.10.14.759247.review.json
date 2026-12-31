@@ -1,0 +1,48 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.10.14.759247",
+  "doi": "10.64898/2026.10.14.759247",
+  "title": "The Salmonella effector SspH2 disrupts F-actin cytoskeletal organization to inhibit macrophage migration",
+  "server": "biorxiv",
+  "v1_date": "2026-10-16",
+  "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344 (WT, ΔssaV, ΔsspH2)",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Mus musculus",
+    "Homo sapiens"
+  ],
+  "assay_systems": [
+    "Caspase 1/11-/- and WT RAW264.7 murine macrophage-like cell infection (MOI 30:1)",
+    "doxycycline-inducible lentiviral expression in RAW264.7 cells",
+    "in vitro scratch wound-healing assay (24 h and 48 h)",
+    "time-lapse microscopy cell tracking (Fiji TrackMate and CellTK)",
+    "under-agarose CCL5 chemotaxis assay with mCherry internal control",
+    "fixed phalloidin-Alexa Fluor 660 confocal microscopy and live LifeAct-7-mCherry imaging",
+    "ultracentrifugation F-actin/G-actin fractionation (100,000 g) and quantitative western blot",
+    "CRISPR/Cas9 vcl knockdown and pCXN2-mVIN-YFP complementation"
+  ],
+  "effector_names": [
+    "SspH2",
+    "SseI"
+  ],
+  "experimental_outputs_summary": "This preprint demonstrates that the Salmonella enterica serovar Typhimurium SL1344 SPI-2 effector SspH2 inhibits migration of murine macrophage-like RAW264.7 cells by remodeling the actin cytoskeleton in an E3 ubiquitin ligase-dependent manner. Infection assays in Caspase 1/11-/- RAW264.7 cells show that ΔsspH2 and SPI-2-null ΔssaV mutants are attenuated in suppressing 24-hour scratch closure relative to wild-type bacteria despite comparable 24-hour bacterial loads. Inducible SspH2-GFP expression lowers scratch closure, velocity, and turning frequency while preserving CCL5 chemotaxis—contrasting with SseI-GFP—and reduces F-actin abundance, the fraction of F-actin (with unchanged total β-actin), and higher-order rosette/ring-like F-actin structures, all dependent on the catalytic cysteine C580. CRISPR knockdown of vinculin (vcl) lowers vinculin signal to 0.12 of parental levels, mimics SspH2 migration inhibition, and abolishes additional SspH2 suppression until complemented by wild-type vinculin expression.",
+  "strengths": [
+    "Combines native bacterial infection assays (WT, ΔssaV, and ΔsspH2 SL1344 with 24 hpi bacterial load verification in S1 Fig) with tunable doxycycline-inducible expression of SspH2-GFP alongside the comparator effector SseI-GFP (Figs. 1–2).",
+    "Uses three complementary F-actin modalities—fixed phalloidin confocal microscopy with co-seeded internal controls, 13-hour live LifeAct-7-mCherry single-cell tracking, and 100,000 g F/G-actin fractionation with cytochalasin D positive control and GAPDH-normalized total β-actin blotting—all paired with the catalytically inactive SspH2C580A mutant (Figs. 3–5).",
+    "Demonstrates genetic dependence on host vinculin via CRISPR/Cas9 targeting (immunoblot-verified knockdown) and pCXN2-mVIN-YFP complementation rescue across >= 695 tracked cell trajectories per group (Fig. 6)."
+  ],
+  "scope_and_context": "Relative to the T3Epedia Phase 1 baseline (45 peer-reviewed VoRs across 2018–2026), SspH2 represents a newly included Salmonella novel E3 ubiquitin ligase (NEL) effector that bridges two existing T3Epedia themes: Salmonella SPI-2 modulation of macrophage motility (represented by SteC and SrfH/SseI) and bacterial effector targeting of vinculin-associated actin structures (represented by Chlamydia trachomatis TarP).",
+  "quality_tier": "Focused / Mechanistic",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "The preprint lists Addgene plasmid identifiers and oligonucleotide primer sequences in Table 1 for cloning, mutagenesis, and CRISPR targeting (pLenti CMV rtTA3 Blast #26429, pLenti CMVTRE3G Puro Dest #27565, pmCherry-LifeAct-7 #54491, pSpCas9(BB)-2A-Hygro #127763, pCXN2-mVIN #11776, pcDNA3-YFP #13033). Assays are performed in the immortalized murine RAW264.7 macrophage-like cell line in vitro; repository accession IDs or code URLs are not reported in the preprint text."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "bridges_existing_themes",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Provides well-controlled in vitro genetic and cell-biological evidence in RAW264.7 macrophages combining native mutant infections (ΔssaV, ΔsspH2), catalytic mutant SspH2C580A, three orthogonal F-actin readouts, and vinculin CRISPR knockdown with complementation rescue. Adds SspH2 to the T3Epedia repertoire while bridging existing SPI-2 motility and vinculin/F-actin themes."
+  }
+}

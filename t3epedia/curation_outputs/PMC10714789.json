@@ -1,0 +1,925 @@
+[
+  {
+    "claim_id": "PMC10714789-C1",
+    "paper_id": "PMC10714789",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/spectrum.03003-23",
+    "pmid": "37796003",
+    "pmcid": "PMC10714789",
+    "title": "Edwardsiella ictaluri T3SS effector EseN is a phosphothreonine lyase that inactivates ERK1/2, p38, JNK, and PDK1 and modulates cell death in infected macrophages",
+    "authors": [
+      "Ranjan Koirala",
+      "Chanida Fongsaran",
+      "Tanisha Poston",
+      "Matthew Rogge",
+      "Bryan Rogers",
+      "Ronald Thune",
+      "Lidiya Dubytska"
+    ],
+    "journal": "Microbiology Spectrum",
+    "pub_date": "2023-10-05",
+    "pub_year": 2023,
+    "effector_names": [
+      "EseN"
+    ],
+    "bacterial_species": "Edwardsiella ictaluri WT strain 93\u2013146",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Ictalurus punctatus"
+    ],
+    "assay_systems": [
+      "ex vivo channel catfish head-kidney-derived macrophage (HKDM) infection",
+      "PMA stimulation",
+      "anisomycin stimulation",
+      "Western blot"
+    ],
+    "host_targets_or_substrates": [
+      "p38",
+      "JNK"
+    ],
+    "biochemical_activity_or_function": "Reduces phosphorylation of pp38 and pJNK MAPKs during infection (phosphothreonine lyase effector)",
+    "experimental_methods": [
+      "gene deletion and complementation",
+      "ex vivo dephosphorylation assay",
+      "Western blot",
+      "densitometry"
+    ],
+    "key_claim": "Edwardsiella ictaluri EseN significantly reduces phosphorylated p38 (pp38) and JNK (pJNK) levels in PMA- or anisomycin-stimulated channel catfish HKDMs during infection.",
+    "quantitative_or_control_evidence": "One-way ANOVA with Tukey's post hoc test (mean \u00b1 SD, N = 4\u20135); WT and \u0394eseN/eseN complemented strain reduced pp38 and pJNK compared to \u0394eseN (*P < 0.05, **P < 0.01, ***P < 0.001), normalized to \u03b1/\u03b2-tubulin.",
+    "section_locator": "Results, 'EseN dephosphorylates pp38 and pJNK ex vivo', Figure 1A-D, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC10714789",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10714789/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Levels of pp38 and pJNK in PMA or anisomycin-stimulated HKDM were significantly reduced when HKDMs were infected with wild type (WT) and \u0394eseN complement (\u0394eseN/eseN) compared to HKDM infected with \u0394eseN (Fig. 1).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Levels of pp38 and pJNK in PMA or anisomycin-stimulated HKDM were significantly reduced when HKDMs were infected with wild type (WT) and \u0394eseN complement (\u0394eseN/eseN) compared to HKDM infected with \u0394eseN (Fig. 1).",
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.1809,
+            "width": 0.5762,
+            "height": 0.0649
+          },
+          "rects": [
+            {
+              "x": 0.4795,
+              "y": 0.1809,
+              "width": 0.1651,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.1963,
+              "width": 0.5761,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.2116,
+              "width": 0.5761,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.2269,
+              "width": 0.1868,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EseN",
+          "normalized": [
+            "EseN"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.1108,
+            "width": 0.0432,
+            "height": 0.0207
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.1108,
+              "width": 0.0432,
+              "height": 0.0207
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella ictaluri WT strain 93\u2013146",
+          "normalized": "Edwardsiella ictaluri WT strain 93\u2013146",
+          "page_number": 13,
+          "box": {
+            "x": 0.0684,
+            "y": 0.2167,
+            "width": 0.2563,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.2167,
+              "width": 0.2563,
+              "height": 0.0189
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "pp38 and pJNK",
+          "normalized": [
+            "p38",
+            "JNK"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.2465,
+            "y": 0.1108,
+            "width": 0.1189,
+            "height": 0.0207
+          },
+          "rects": [
+            {
+              "x": 0.2465,
+              "y": 0.1108,
+              "width": 0.1189,
+              "height": 0.0207
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "EseN dephosphorylates pp38 and pJNK ex vivo",
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.1108,
+            "width": 0.3498,
+            "height": 0.0207
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.1108,
+              "width": 0.3498,
+              "height": 0.0207
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Mean \u00b1 SD, N = 4\u20135, depending on treatment.",
+          "page_number": 4,
+          "box": {
+            "x": 0.5864,
+            "y": 0.8037,
+            "width": 0.2596,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.5864,
+              "y": 0.8037,
+              "width": 0.2596,
+              "height": 0.0166
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10714789-C2",
+    "paper_id": "PMC10714789",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/spectrum.03003-23",
+    "pmid": "37796003",
+    "pmcid": "PMC10714789",
+    "title": "Edwardsiella ictaluri T3SS effector EseN is a phosphothreonine lyase that inactivates ERK1/2, p38, JNK, and PDK1 and modulates cell death in infected macrophages",
+    "authors": [
+      "Ranjan Koirala",
+      "Chanida Fongsaran",
+      "Tanisha Poston",
+      "Matthew Rogge",
+      "Bryan Rogers",
+      "Ronald Thune",
+      "Lidiya Dubytska"
+    ],
+    "journal": "Microbiology Spectrum",
+    "pub_date": "2023-10-05",
+    "pub_year": 2023,
+    "effector_names": [
+      "EseN"
+    ],
+    "bacterial_species": "Edwardsiella ictaluri WT strain 93\u2013146",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Ictalurus punctatus"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae MaV203 yeast two-hybrid assay",
+      "liquid \u03b2-galactosidase reporter assay (CPRG and ONPG)"
+    ],
+    "host_targets_or_substrates": [
+      "PDK1"
+    ],
+    "biochemical_activity_or_function": "Protein-protein interaction with host kinase PDK1",
+    "experimental_methods": [
+      "yeast two-hybrid cDNA library screen",
+      "3-AT growth selection",
+      "5-FOA sensitivity assay",
+      "quantitative \u03b2-galactosidase assay"
+    ],
+    "key_claim": "EseN interacts with channel catfish PDK1 (95% pdk1 cDNA clone) in a yeast two-hybrid assay in Saccharomyces cerevisiae strain MaV203.",
+    "quantitative_or_control_evidence": "Grew on medium lacking histidine with 10- and 25-mM 3-AT but not 50-mM 3-AT; URA3-positive and sensitive to 0.2% 5-fluoroorotic acid; CPRG (***P < 0.001) and ONPG (**P < 0.01) \u03b2-galactosidase assays vs empty prey (t-test, mean \u00b1 SD of three replicates).",
+    "section_locator": "Results, 'EseN interacts with PDK1 in Y2H assay', Figure 2, pages 3 and 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC10714789",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10714789/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Activation of the reporter genes following transformation and quantitation of beta-galactosidase activity using o-nitrophenyl-\u03b2-D-galactopyranoside and chlorophenol red-\u03b2-D-galactopyranoside once again confirmed the interaction of EseN and PDK1 (Fig. 2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "confirmed the interaction of EseN and PDK1 (Fig. 2).",
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.6075,
+            "width": 0.5767,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.4496,
+              "y": 0.6075,
+              "width": 0.1954,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.6228,
+              "width": 0.1527,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EseN",
+          "normalized": [
+            "EseN"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.6228,
+            "width": 0.0383,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.6228,
+              "width": 0.0383,
+              "height": 0.0189
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella ictaluri WT strain 93\u2013146",
+          "normalized": "Edwardsiella ictaluri WT strain 93\u2013146",
+          "page_number": 13,
+          "box": {
+            "x": 0.0684,
+            "y": 0.2167,
+            "width": 0.2563,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.2167,
+              "width": 0.2563,
+              "height": 0.0189
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "PDK1",
+          "normalized": [
+            "PDK1"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.5615,
+            "width": 0.1038,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.5615,
+              "width": 0.1038,
+              "height": 0.0189
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "indicating a moderate interaction between EseN and the cloned protein.",
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.4849,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.2111,
+              "y": 0.4849,
+              "width": 0.4334,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.5002,
+              "width": 0.0569,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data are mean \u00b1 SD of three replicates. **P < 0.01, ***P < 0.001.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0684,
+            "y": 0.3757,
+            "width": 0.8633,
+            "height": 0.0319
+          },
+          "rects": [
+            {
+              "x": 0.7727,
+              "y": 0.3757,
+              "width": 0.159,
+              "height": 0.0166
+            },
+            {
+              "x": 0.0684,
+              "y": 0.391,
+              "width": 0.1886,
+              "height": 0.0166
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10714789-C3",
+    "paper_id": "PMC10714789",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/spectrum.03003-23",
+    "pmid": "37796003",
+    "pmcid": "PMC10714789",
+    "title": "Edwardsiella ictaluri T3SS effector EseN is a phosphothreonine lyase that inactivates ERK1/2, p38, JNK, and PDK1 and modulates cell death in infected macrophages",
+    "authors": [
+      "Ranjan Koirala",
+      "Chanida Fongsaran",
+      "Tanisha Poston",
+      "Matthew Rogge",
+      "Bryan Rogers",
+      "Ronald Thune",
+      "Lidiya Dubytska"
+    ],
+    "journal": "Microbiology Spectrum",
+    "pub_date": "2023-10-05",
+    "pub_year": 2023,
+    "effector_names": [
+      "EseN"
+    ],
+    "bacterial_species": "Edwardsiella ictaluri WT strain 93\u2013146",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Ictalurus punctatus"
+    ],
+    "assay_systems": [
+      "ex vivo channel catfish head-kidney-derived macrophage (HKDM) infection",
+      "PMA stimulation",
+      "anisomycin negative stimulation control",
+      "Western blot"
+    ],
+    "host_targets_or_substrates": [
+      "PDK1"
+    ],
+    "biochemical_activity_or_function": "Reduces phosphorylation (Ser241) of host PDK1 during infection",
+    "experimental_methods": [
+      "gene deletion and complementation",
+      "ex vivo dephosphorylation assay",
+      "Western blot",
+      "densitometry"
+    ],
+    "key_claim": "EseN is required for reducing phosphorylated PDK1 (pPDK1, Ser241) levels in PMA-stimulated channel catfish HKDMs during Edwardsiella ictaluri infection.",
+    "quantitative_or_control_evidence": "One-way ANOVA with Tukey's post hoc test (mean \u00b1 SD, N = 4\u20135); WT and \u0394eseN/eseN complemented strain reduced pPDK1 compared to \u0394eseN (*P \u2264 0.05, **P \u2264 0.01); pPDK1 detected in PMA-treated but not anisomycin-treated or untreated HKDMs.",
+    "section_locator": "Results, 'EseN dephosphorylates pPDK1 ex vivo', Figure 3A-B, pages 3 and 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC10714789",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10714789/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Importantly, levels of pPDK1 in PMA-stimulated HKDM infected with WT and \u0394eseN/eseN were significantly reduced compared to cells infected with \u0394eseN (Fig. 3A and B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Importantly, levels of pPDK1 in PMA-stimulated HKDM infected with WT and \u0394eseN/eseN were significantly reduced compared to cells infected with \u0394eseN (Fig. 3A and B).",
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.7838,
+            "width": 0.5761,
+            "height": 0.0496
+          },
+          "rects": [
+            {
+              "x": 0.4302,
+              "y": 0.7838,
+              "width": 0.2142,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.7991,
+              "width": 0.5761,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.8144,
+              "width": 0.3538,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EseN",
+          "normalized": [
+            "EseN"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.276,
+            "y": 0.8144,
+            "width": 0.0459,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.276,
+              "y": 0.8144,
+              "width": 0.0459,
+              "height": 0.0189
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella ictaluri WT strain 93\u2013146",
+          "normalized": "Edwardsiella ictaluri WT strain 93\u2013146",
+          "page_number": 13,
+          "box": {
+            "x": 0.0684,
+            "y": 0.2167,
+            "width": 0.2563,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.2167,
+              "width": 0.2563,
+              "height": 0.0189
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "pPDK1",
+          "normalized": [
+            "PDK1"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.1419,
+            "y": 0.8297,
+            "width": 0.0503,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.1419,
+              "y": 0.8297,
+              "width": 0.0503,
+              "height": 0.0189
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "EseN is involved in pPDK1 dephosphorylation during E. ictaluri infection.",
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.8144,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.5924,
+              "y": 0.8144,
+              "width": 0.052,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.8297,
+              "width": 0.4194,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Mean \u00b1 SD, N = 4\u20135, depending on treatment.",
+          "page_number": 6,
+          "box": {
+            "x": 0.2257,
+            "y": 0.5765,
+            "width": 0.2542,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.2257,
+              "y": 0.5765,
+              "width": 0.2542,
+              "height": 0.0166
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10714789-C4",
+    "paper_id": "PMC10714789",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/spectrum.03003-23",
+    "pmid": "37796003",
+    "pmcid": "PMC10714789",
+    "title": "Edwardsiella ictaluri T3SS effector EseN is a phosphothreonine lyase that inactivates ERK1/2, p38, JNK, and PDK1 and modulates cell death in infected macrophages",
+    "authors": [
+      "Ranjan Koirala",
+      "Chanida Fongsaran",
+      "Tanisha Poston",
+      "Matthew Rogge",
+      "Bryan Rogers",
+      "Ronald Thune",
+      "Lidiya Dubytska"
+    ],
+    "journal": "Microbiology Spectrum",
+    "pub_date": "2023-10-05",
+    "pub_year": 2023,
+    "effector_names": [
+      "EseN"
+    ],
+    "bacterial_species": "Edwardsiella ictaluri WT strain 93\u2013146",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Ictalurus punctatus"
+    ],
+    "assay_systems": [
+      "ex vivo channel catfish head-kidney-derived macrophage (HKDM) infection",
+      "caspase activity fluorometric assay",
+      "Annexin V/PI flow cytometry"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Represses early extrinsic caspase-8 and executioner caspase-3/7 activation and early macrophage apoptosis",
+    "experimental_methods": [
+      "caspase-8/9/3-7 fluorometric assays",
+      "Alexa Fluor 647-Annexin V/propidium iodide flow cytometry"
+    ],
+    "key_claim": "EseN inhibits early caspase-8 (1 and 3 h PI) and caspase-3/7 (3 h PI) activation and significantly reduces early apoptotic (AnnV+/PrI\u2212) channel catfish HKDMs at 5 h PI without significantly affecting caspase-9 activity.",
+    "quantitative_or_control_evidence": "At 5 h PI (3 experiments, 50,000 cells each): WT-infected HKDMs showed 37.89% viable, 23.49% early apoptotic, 17.13% late apoptotic (40.63% total) vs \u0394eseN 31.37% viable, 32.27% early apoptotic, 18.19% late apoptotic (50.46% total; *P \u2264 0.05). Caspase-8 elevated in \u0394eseN at 1 and 3 h PI and caspase-3/7 elevated at 3 h PI (4 experiments, one-way ANOVA with Tukey's post hoc).",
+    "section_locator": "Results, 'Relationship between EseN and HKDM apoptosis', Figures 6-7, pages 5-6 and 9-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC10714789",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10714789/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "These data indicate that EseN is involved in inhibition of early apoptotic caspase-8 and suicide caspase-3/7 in infected HKDMs.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These data indicate that EseN is involved in inhibition of early apoptotic caspase-8 and suicide caspase-3/7 in infected HKDMs.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0684,
+            "y": 0.8221,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.8221,
+              "width": 0.5761,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.8374,
+              "width": 0.2564,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EseN",
+          "normalized": [
+            "EseN"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.2307,
+            "y": 0.8221,
+            "width": 0.0383,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.2307,
+              "y": 0.8221,
+              "width": 0.0383,
+              "height": 0.0189
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella ictaluri WT strain 93\u2013146",
+          "normalized": "Edwardsiella ictaluri WT strain 93\u2013146",
+          "page_number": 13,
+          "box": {
+            "x": 0.0684,
+            "y": 0.2167,
+            "width": 0.2563,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.2167,
+              "width": 0.2563,
+              "height": 0.0189
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "inhibition of early apoptotic caspase-8 and suicide caspase-3/7 in infected HKDMs.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0684,
+            "y": 0.8221,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.3576,
+              "y": 0.8221,
+              "width": 0.2869,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.8374,
+              "width": 0.2564,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "infections with \u2206eseN resulted in a significant increase in the level of early apoptotic cells at 32.27%",
+          "page_number": 6,
+          "box": {
+            "x": 0.0684,
+            "y": 0.7055,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.2395,
+              "y": 0.7055,
+              "width": 0.4049,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.7208,
+              "width": 0.2566,
+              "height": 0.0189
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10714789-C5",
+    "paper_id": "PMC10714789",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/spectrum.03003-23",
+    "pmid": "37796003",
+    "pmcid": "PMC10714789",
+    "title": "Edwardsiella ictaluri T3SS effector EseN is a phosphothreonine lyase that inactivates ERK1/2, p38, JNK, and PDK1 and modulates cell death in infected macrophages",
+    "authors": [
+      "Ranjan Koirala",
+      "Chanida Fongsaran",
+      "Tanisha Poston",
+      "Matthew Rogge",
+      "Bryan Rogers",
+      "Ronald Thune",
+      "Lidiya Dubytska"
+    ],
+    "journal": "Microbiology Spectrum",
+    "pub_date": "2023-10-05",
+    "pub_year": 2023,
+    "effector_names": [
+      "EseN"
+    ],
+    "bacterial_species": "Edwardsiella ictaluri WT strain 93\u2013146",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Ictalurus punctatus"
+    ],
+    "assay_systems": [
+      "ex vivo channel catfish head-kidney-derived macrophage (HKDM) infection",
+      "Western blot",
+      "LDH release cytotoxicity assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Does not inhibit pro-IL-1\u03b2 maturation or LDH release (negative specificity control relative to T3SS mutant 65ST)",
+    "experimental_methods": [
+      "Western blot",
+      "densitometry",
+      "CytoTox-ONE LDH cytotoxicity assay"
+    ],
+    "key_claim": "Edwardsiella ictaluri inhibits pro-IL-1\u03b2 maturation in infected HKDMs in a T3SS-dependent but EseN-independent manner, as matured IL-1\u03b2 levels did not differ between WT and \u0394eseN but were significantly elevated in T3SS mutant 65ST-infected HKDMs.",
+    "quantitative_or_control_evidence": "Western blot densitometry (4 independent experiments, one-way ANOVA with Tukey's post hoc, **P < 0.01): matured IL-1\u03b2 in 65ST-infected HKDMs significantly exceeded WT and \u0394eseN, with no difference between WT and \u0394eseN; LDH release also showed no difference between WT and \u0394eseN (N = 3).",
+    "section_locator": "Results, 'IL-1\u03b2 activation during E. ictaluri infection of HKDM' and 'Cellular damage in macrophages caused by invasion of E. ictaluri', Figures 8-9, pages 6-7 and 10-11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC10714789",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10714789/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "However, we did not detect any differences in IL-1\u03b2 maturation between HKDM infected with WT and HKDM infected with \u2206eseN (Fig. 8B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "HKDM infected with 65ST was significantly higher than that in HKDM infected with WT or \u2206eseN",
+          "page_number": 7,
+          "box": {
+            "x": 0.0684,
+            "y": 0.6032,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.6032,
+              "width": 0.5761,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.6185,
+              "width": 0.0476,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EseN",
+          "normalized": [
+            "EseN"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.0681,
+            "y": 0.6072,
+            "width": 0.0394,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.0681,
+              "y": 0.6072,
+              "width": 0.0394,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella ictaluri WT strain 93\u2013146",
+          "normalized": "Edwardsiella ictaluri WT strain 93\u2013146",
+          "page_number": 13,
+          "box": {
+            "x": 0.0684,
+            "y": 0.2167,
+            "width": 0.2563,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.2167,
+              "width": 0.2563,
+              "height": 0.0189
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "other T3SS effectors are involved in inhibition of IL-1\u03b2 maturation.",
+          "page_number": 7,
+          "box": {
+            "x": 0.2164,
+            "y": 0.6185,
+            "width": 0.4266,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.2164,
+              "y": 0.6185,
+              "width": 0.4266,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "we did not detect any differences in IL-1\u03b2 maturation between HKDM infected with WT and HKDM infected with \u2206eseN (Fig. 8B).",
+          "page_number": 6,
+          "box": {
+            "x": 0.0684,
+            "y": 0.897,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.1319,
+              "y": 0.897,
+              "width": 0.5126,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.9124,
+              "width": 0.3397,
+              "height": 0.0189
+            }
+          ]
+        }
+      }
+    }
+  }
+]

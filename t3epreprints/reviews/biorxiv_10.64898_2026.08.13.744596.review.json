@@ -1,0 +1,48 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.08.13.744596",
+  "doi": "10.64898/2026.08.13.744596",
+  "title": "Chaperone structure is not a sufficient determinant for the hierarchy of substrate secretion in bacterial type III secretion systems",
+  "server": "biorxiv",
+  "v1_date": "2026-08-17",
+  "bacterial_species": "Salmonella enterica serovar Typhimurium strain NCTC 12023",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens"
+  ],
+  "assay_systems": [
+    "SPI-2-inducing and SPI-1-inducing culture split-NanoLuc secretion assays",
+    "HeLa-LgBiT split-NanoLuc effector injection and 16 h CFU assays",
+    "chloramphenicol-halt in vivo protein stability chase",
+    "site-specific in vivo pBpa UV photocrosslinking",
+    "SEC-MALS and circular dichroism spectroscopy",
+    "NanoDSF thermal unfolding assay",
+    "AlphaFold2 and AlphaFold2 Multimer structural modeling"
+  ],
+  "effector_names": [
+    "SseF",
+    "SseG",
+    "PipB2",
+    "SipA"
+  ],
+  "experimental_outputs_summary": "This preprint characterizes the Salmonella enterica serovar Typhimurium SPI-2 operon sscB-sseF-sseG encoding the transmembrane effectors SseF and SseG and their chaperone SscB using split-NanoLuc secretion and HeLa-LgBiT injection/CFU assays, stability chases, in vivo pBpa photocrosslinking, SEC-MALS, circular dichroism, NanoDSF, and AlphaFold2 Multimer modeling. Preserving sscB directly upstream of sseF supports SseF/SscB stability, T3SS-2 secretion, injection, and intracellular replication, while in-trans SscB overexpression bypasses gene-order inversion without altering PipB2 secretion; SscB also enables T3SS-2 secretion of SseG. Purified untagged SscB adopts an alpha-helical dimeric fold (31.1 ± 1.2 kDa) homologous to class II translocator chaperones and forms a 1:1 complex with SseF (51 ± 2 kDa) via aromatic pocket residues (Y28, Y32, W35) and translocator-like PXL/IXXP motifs in SseF (PEIPAP, aa 32-37) and SseG (PSLPHP, aa 26-31). Both SseF and SseG remain oversecreted as late substrates in the gatekeeper mutant ssaL, and class II chaperones SscA and SicA do not support T3SS-1/T3SS-2-dependent SseF secretion or stability.",
+  "strengths": [
+    "Multi-modal biophysical, genetic, and cell-infection assays—including chromosomal and plasmid gene-order swaps, split-NanoLuc secretion/injection, 16 h CFU counts, chloramphenicol chase, pBpa photocrosslinking, SEC-MALS, CD, and NanoDSF—converge on the architecture and stability of SscB/SseF and SscB/SseG complexes (Figs. 1-5).",
+    "Comprehensive genetic controls—including T3SS-2-null ssaV, T3SS-1-null invA, gatekeeper ssaL, chromosomal PipB2, SPI-1 SipA, chaperone-swap panel (SscA, SicA, SicP), and -UV photocrosslinking controls—separate genuine T3SS-2 late-effector export from non-specific signals (Figs. 3, 6, S3, S8).",
+    "Quantitative mutagenesis pinpoints key interface residues in both chaperone (SscB Y28A, Y32A, W35A) and effector CBD motifs (SseF P32A/I34A/P37A and SseG P26A/L28A/P31A), validated by both in-bacteria secretion and in vitro NanoDSF melting-temperature shifts (Figs. 4F, 5)."
+  ],
+  "scope_and_context": "Compared with the 45-VoR T3Epedia baseline—which covers Salmonella SPI-1/SPI-2 effectors such as SipA, SopB, SopE2, SopF, SpvC, SteC, and SteE alongside class I chaperone-interactor benchmarking in Pseudomonas aeruginosa—this preprint introduces transmembrane SPI-2 effectors SseF and SseG and documents a class II chaperone fold executing late-effector secretion independently of SsaL.",
+  "quality_tier": "Rigorous Multi-Modal",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": true,
+    "open_data_or_code": false,
+    "data_and_resources_note": "Structural comparisons reference previously published class II chaperone crystal structures (PDB: 4AM9, 2XCB, 3GZ2, 3WXX); supplementary text, figures, and tables accompany the preprint."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "bridges_existing_themes",
+    "utility_scope": "broad_cross_system",
+    "rationale": "Convergent genetics, biophysics (SEC-MALS, CD, NanoDSF), in vivo photocrosslinking, split-NanoLuc translocation, and AlphaFold2 Multimer modeling show a class II chaperone fold and PXL/IXXP motifs mediating late-effector secretion, establishing a secretion-hierarchy principle transferable across Gram-negative T3SSs and unrepresented in the T3Epedia baseline."
+  }
+}

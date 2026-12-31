@@ -1,0 +1,44 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.01.05.696446",
+  "doi": "10.64898/2026.01.05.696446",
+  "title": "Salmonella SPI2 evades detection by NAIP/NLRC4 despite utilization of a detectable needle",
+  "server": "biorxiv",
+  "v1_date": "2026-01-05",
+  "bacterial_species": "Salmonella enterica serovar Typhimurium strain 14028s",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens",
+    "Mus musculus"
+  ],
+  "assay_systems": [
+    "murine iBMM retroviral transduction (WT vs Nlrc4-/-)",
+    "primary murine BMM protein transfection (WT, Naip1-/-, Naip2-/-, Naip5-/-, Naip1-6-/-, Nlrc4-/-)",
+    "primary murine BMM infection with SPI2-induced bacteria (MOI 10)",
+    "in vivo C57BL/6J mouse intraperitoneal co-infection (WT, Nlrc4-/-, Casp1/11-/-, Casp1-/-; 4 dpi)"
+  ],
+  "effector_names": [
+    "SpvC",
+    "SsaG"
+  ],
+  "experimental_outputs_summary": "Guo et al. investigated how the Salmonella enterica serovar Typhimurium 14028s SPI2 T3SS interacts with the murine NAIP/NLRC4 inflammasome, focusing on the needle subunit SsaG and the SPI2 effector SpvC. Retroviral expression in iBMMs and purified protein transfection in primary BMMs showed that cytosolic SsaG activates murine NLRC4 partially through NAIP2 (with residual signaling abolished in Naip1-6-/- cells). Deleting spvC elevated NLRC4-dependent IL-1β secretion during BMM infection with SPI2-preinduced bacteria, while in vivo competitive index assays in C57BL/6J mice showed that both ΔspvC attenuation (in WT vs Nlrc4-/- mice) and SsaG-overexpression clearance (in WT vs Casp1/11-/- and Casp1-/- mice) operated independently of SpvC-mediated NLRC4 suppression.",
+  "strengths": [
+    "Combines orthogonal cytosolic delivery (retroviral pMXs-IG expression and purified His-tagged protein transfection) with an allelic panel of Naip1-/-, Naip2-/-, Naip5-/-, Naip1-6-/-, and Nlrc4-/- murine macrophages (Figs. 1-2).",
+    "Directly compares in vitro SPI2-preinduced macrophage infections against in vivo systemic C57BL/6J mouse co-infections using competitive index readouts in spleen and liver across WT, Nlrc4-/-, Casp1/11-/-, and Casp1-/- genotypes (Figs. 3-4).",
+    "Includes matched positive controls (PrgJ for NAIP2/NLRC4, FliC-ON for SPI2-phase NLRC4 activation) and negative controls (SsaI rod, GFP vector) across assays."
+  ],
+  "scope_and_context": "T3Epedia already documents Salmonella Typhimurium 14028s SpvC in dendritic cell reverse transmigration and systemic dissemination (PMC6901223), alongside inflammasome and pyroptosis modulation by SopF, EseJ, and EthA. This preprint extends SpvC characterization to the NAIP2/NLRC4 axis, contrasting in vitro macrophage suppression with in vivo systemic fitness in mice.",
+  "quality_tier": "Strong Experimental",
+  "badges": {
+    "native_host_tested": true,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "Sequence accession identifiers for PrgJ (NP_461793.1), PrgI (WP_080108695.1), SsaI (NP_460373.1), and SsaG (WP_023216920.1) are displayed in Fig. 2C; external data or code repository URLs are not reported in the preprint."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "extends_existing_effector",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Uses multiple murine knockout lines (Naip1/2/5/1-6, Nlrc4, Casp1/11, Casp1) across in vitro macrophage and in vivo systemic mouse co-infection models to extend T3Epedia's SpvC record to NAIP2/NLRC4 inflammasome detection and in vitro/in vivo context divergence."
+  }
+}

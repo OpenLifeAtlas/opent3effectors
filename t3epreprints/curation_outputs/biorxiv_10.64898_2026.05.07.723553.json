@@ -1,0 +1,932 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.05.07.723553-C1",
+    "preprint_id": "biorxiv_10.64898_2026.05.07.723553",
+    "paper_id": "biorxiv_10.64898_2026.05.07.723553",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.07.723553",
+    "server": "biorxiv",
+    "v1_date": "2026-05-08",
+    "title": "VopU is a novel T3SS effector protein with mono-ADP-ribosyltransferase activity and a non-canonical H-Y-Q catalytic triad",
+    "authors": [
+      "Jerez SA",
+      "Puentes-Maldonado MJ",
+      "Cabrera V",
+      "Amaya FA",
+      "Kenney LJ",
+      "Santiviago CA",
+      "Blondel CJ"
+    ],
+    "effector_names": [
+      "VopU"
+    ],
+    "bacterial_species": "Vibrio parahaemolyticus strain RIMD2210633 (serotype O3:K6)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Caco-2 human intestinal epithelial cells",
+      "HT-29 human colon epithelial cells",
+      "CyaA-cAMP translocation ELISA"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3SS2-translocated effector protein delivered into intestinal epithelial cells independently of the VocC chaperone.",
+    "experimental_methods": [
+      "Bordetella pertussis CyaA reporter fusion translocation assay",
+      "cAMP ELISA (Arbor Assay kit K019-H1)",
+      "isogenic ΔvocC and Δvscn1Δvscn2 genetic controls",
+      "t test"
+    ],
+    "key_claim": "Vibrio parahaemolyticus VPA1312 (renamed VopU) is translocated into Caco-2 and HT-29 intestinal epithelial cells in a T3SS2-dependent manner and independently of the T3SS2 chaperone VocC.",
+    "quantitative_or_control_evidence": "At least two independent biological replicates each with three technical replicates (MOI 50, 1 h infection); pVopV-CyaA served as positive control and pCyaA as negative control; HT-29 Δvscn1 vs Δvscn1 ΔvocC was ns while Δvscn1 vs Δvscn1 Δvscn2 was significant (**, P < 0.01 in Fig. 1C; *, P < 0.05 in Fig. 1B).",
+    "section_locator": "Results, pages 7-8, Figure 1A-C",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Establishes VPA1312 (VopU) as a newly verified T3SS2-translocated effector in V. parahaemolyticus using positive (VopV-CyaA), negative (pCyaA), apparatus (Δvscn1 Δvscn2), and chaperone (ΔvocC) controls in two human epithelial lines; expands the V. parahaemolyticus T3SS2 effector repertoire beyond VopC in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.05.07.723553",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.07.723553/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Translocation experiments performed in both Caco-2 and HT-29 cells showed T3SS2-dependent translocation of VPA1312-CyaA, revealed by an increase in intracellular cyclic adenosine monophosphate (cAMP) levels, measured by enzyme-linked immunosorbent assay (ELISA)",
+      "fields": {
+        "key_claim": {
+          "target_text": "Translocation experiments performed in both Caco-2 and HT-29 cells showed T3SS2-dependent translocation of VPA1312-CyaA, revealed by an increase in intracellular cyclic adenosine monophosphate (cAMP) levels, measured by enzyme-linked immunosorbent assay (ELISA)",
+          "page_number": 7,
+          "box": {
+            "x": 0.1438,
+            "y": 0.5383,
+            "width": 0.7125,
+            "height": 0.1137
+          },
+          "rects": [
+            {
+              "x": 0.4152,
+              "y": 0.5383,
+              "width": 0.4409,
+              "height": 0.018
+            },
+            {
+              "x": 0.1438,
+              "y": 0.5703,
+              "width": 0.7125,
+              "height": 0.018
+            },
+            {
+              "x": 0.1438,
+              "y": 0.6024,
+              "width": 0.7124,
+              "height": 0.018
+            },
+            {
+              "x": 0.1438,
+              "y": 0.634,
+              "width": 0.4075,
+              "height": 0.018
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "we propose to name this effector VopU",
+          "normalized": [
+            "VopU"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.1438,
+            "y": 0.2191,
+            "width": 0.7124,
+            "height": 0.0499
+          },
+          "rects": [
+            {
+              "x": 0.6536,
+              "y": 0.2191,
+              "width": 0.2026,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1438,
+              "y": 0.2512,
+              "width": 0.1239,
+              "height": 0.0179
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "the T3SS2 gene cluster in V. parahaemolyticus RIMD2210633",
+          "page_number": 28,
+          "box": {
+            "x": 0.1438,
+            "y": 0.1871,
+            "width": 0.7125,
+            "height": 0.0499
+          },
+          "rects": [
+            {
+              "x": 0.4059,
+              "y": 0.1871,
+              "width": 0.4504,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1438,
+              "y": 0.2191,
+              "width": 0.1222,
+              "height": 0.0179
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values are means plus standard deviations (error bars) from at least two independent biological replicates each with three technical replicates.",
+          "page_number": 28,
+          "box": {
+            "x": 0.1438,
+            "y": 0.2827,
+            "width": 0.7127,
+            "height": 0.0817
+          },
+          "rects": [
+            {
+              "x": 0.5729,
+              "y": 0.2827,
+              "width": 0.2835,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1438,
+              "y": 0.3149,
+              "width": 0.7121,
+              "height": 0.018
+            },
+            {
+              "x": 0.1438,
+              "y": 0.3466,
+              "width": 0.1666,
+              "height": 0.0179
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the absence of VocC did not affect the ability of V. parahaemolyticus to translocate VPA1312 in a T3SS2-dependent manner",
+          "page_number": 8,
+          "box": {
+            "x": 0.1438,
+            "y": 0.091,
+            "width": 0.7124,
+            "height": 0.0821
+          },
+          "rects": [
+            {
+              "x": 0.6508,
+              "y": 0.091,
+              "width": 0.2053,
+              "height": 0.018
+            },
+            {
+              "x": 0.1438,
+              "y": 0.1231,
+              "width": 0.7124,
+              "height": 0.018
+            },
+            {
+              "x": 0.1438,
+              "y": 0.1552,
+              "width": 0.163,
+              "height": 0.0179
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.05.07.723553-C2",
+    "preprint_id": "biorxiv_10.64898_2026.05.07.723553",
+    "paper_id": "biorxiv_10.64898_2026.05.07.723553",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.07.723553",
+    "server": "biorxiv",
+    "v1_date": "2026-05-08",
+    "title": "VopU is a novel T3SS effector protein with mono-ADP-ribosyltransferase activity and a non-canonical H-Y-Q catalytic triad",
+    "authors": [
+      "Jerez SA",
+      "Puentes-Maldonado MJ",
+      "Cabrera V",
+      "Amaya FA",
+      "Kenney LJ",
+      "Santiviago CA",
+      "Blondel CJ"
+    ],
+    "effector_names": [
+      "VopU"
+    ],
+    "bacterial_species": "Vibrio parahaemolyticus strain RIMD2210633 (serotype O3:K6)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "AlphaFold3 structural prediction",
+      "UCSF ChimeraX superposition against ExoA (PDB 2ZIT)",
+      "Foldseek AFDB Clusters search",
+      "BLASTp phylogenetic and genomic context analysis"
+    ],
+    "host_targets_or_substrates": [
+      "NAD+"
+    ],
+    "biochemical_activity_or_function": "Predicted Diphtheria-toxin-like ADP-ribosyltransferase fold harboring a non-canonical H-Y-Q catalytic triad (H7, Y38, Q141) inside a conserved NAD+-binding pocket.",
+    "experimental_methods": [
+      "T-Coffee Expresso multiple sequence alignment",
+      "AlphaFold3 VopU-NAD+ complex modeling",
+      "structural superposition with ExoA (PDB 2ZIT)",
+      "Foldseek AFDB Clusters and NCBI BLASTp homology search"
+    ],
+    "key_claim": "AlphaFold3 modeling of VopU in complex with NAD+ (ipTM = 0.95, pTM = 0.81) identifies a conserved NAD+-binding pocket with a non-canonical H-Y-Q catalytic triad (H7, Y38, Q141) that superimposes onto the canonical H-Y-E triad of Pseudomonas aeruginosa ExoA (PDB 2ZIT, RMSD = 0.649 Å), while BLASTp and Foldseek classify VopU among 2,007 homologs spanning diverse bacterial genera and genomic contexts.",
+    "quantitative_or_control_evidence": "AlphaFold3 complex scores ipTM = 0.95 and pTM = 0.81 (Fig. 2B); ExoA superposition RMSD = 0.649 Å (Fig. 2D); BLASTp identified 2,007 homologs (92% in V. parahaemolyticus; 1,966 in Vibrio, 27 in Escherichia, 5 in Bordetella, 3 in Shewanella, plus single hits in Photobacterium, Photorhabdus, Cupriavidus, Paraburkholderia, Serratia, and Massilia in Fig. 3B); AFDB cluster A0A1W6Z7P8.",
+    "section_locator": "Results, pages 8-10, Figure 2A-D and Figure 3A-C",
+    "data_accessions_or_code": [
+      "UniProt:Q87GK3",
+      "AFDB:A0A1W6Z7P8",
+      "PDB:2ZIT"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Defines a previously unrepresented non-canonical H-Y-Q ART catalytic triad among bacterial effectors relative to the T3Epedia baseline (which contains canonical ADP-RT/ADP-riboxanase effectors RipAF1 and CopC), and maps homologs across multiple bacterial genera including T3SS2, T6SS-adjacent, and pO55-like plasmid loci."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.05.07.723553",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.07.723553/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "Analysis of the Alphafold3-predicted structure of VopU identified a putative NAD binding pocket and the presence of an H-Y-Q catalytic triad (H7, Y39, and Q141) in complex with NAD+",
+      "fields": {
+        "key_claim": {
+          "target_text": "Analysis of the predicted structure of VopU superimposed on the structure of ExoA further supported the presence of a conserved NAD binding pocket (Figure 2D). In addition, the ExoA catalytic triad H-Y-E overlapped with the non-canonical H-Y-Q triad predicted for VopU",
+          "page_number": 9,
+          "box": {
+            "x": 0.1438,
+            "y": 0.0912,
+            "width": 0.7127,
+            "height": 0.0819
+          },
+          "rects": [
+            {
+              "x": 0.2259,
+              "y": 0.0912,
+              "width": 0.6304,
+              "height": 0.018
+            },
+            {
+              "x": 0.1438,
+              "y": 0.1231,
+              "width": 0.7124,
+              "height": 0.018
+            },
+            {
+              "x": 0.1438,
+              "y": 0.1551,
+              "width": 0.7127,
+              "height": 0.018
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the putative domain, we performed additional sequence- and structure-based analyses of the VopU amino acid sequence",
+          "normalized": [
+            "VopU"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.1438,
+            "y": 0.4427,
+            "width": 0.7124,
+            "height": 0.0499
+          },
+          "rects": [
+            {
+              "x": 0.3791,
+              "y": 0.4427,
+              "width": 0.4771,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1438,
+              "y": 0.4747,
+              "width": 0.4986,
+              "height": 0.018
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Sequence-based BLASTp analyses identified 2007 homologs distributed across 9 bacterial genera, including Vibrio, Escherichia, Bordetella, and Shewanella, among others",
+          "page_number": 9,
+          "box": {
+            "x": 0.1438,
+            "y": 0.6024,
+            "width": 0.7127,
+            "height": 0.0817
+          },
+          "rects": [
+            {
+              "x": 0.5659,
+              "y": 0.6024,
+              "width": 0.2901,
+              "height": 0.018
+            },
+            {
+              "x": 0.1438,
+              "y": 0.6341,
+              "width": 0.7127,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1438,
+              "y": 0.666,
+              "width": 0.4626,
+              "height": 0.018
+            }
+          ]
+        },
+        "data_accessions_or_code": {
+          "target_text": "AFDB Clusters (45), identified VopU as a member of cluster A0A1W6Z7P8",
+          "page_number": 10,
+          "box": {
+            "x": 0.1438,
+            "y": 0.3467,
+            "width": 0.7128,
+            "height": 0.0501
+          },
+          "rects": [
+            {
+              "x": 0.6012,
+              "y": 0.3467,
+              "width": 0.2553,
+              "height": 0.018
+            },
+            {
+              "x": 0.1438,
+              "y": 0.3787,
+              "width": 0.3723,
+              "height": 0.018
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.05.07.723553-C3",
+    "preprint_id": "biorxiv_10.64898_2026.05.07.723553",
+    "paper_id": "biorxiv_10.64898_2026.05.07.723553",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.07.723553",
+    "server": "biorxiv",
+    "v1_date": "2026-05-08",
+    "title": "VopU is a novel T3SS effector protein with mono-ADP-ribosyltransferase activity and a non-canonical H-Y-Q catalytic triad",
+    "authors": [
+      "Jerez SA",
+      "Puentes-Maldonado MJ",
+      "Cabrera V",
+      "Amaya FA",
+      "Kenney LJ",
+      "Santiviago CA",
+      "Blondel CJ"
+    ],
+    "effector_names": [
+      "VopU"
+    ],
+    "bacterial_species": "Vibrio parahaemolyticus strain RIMD2210633 (serotype O3:K6)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Caco-2 BBE cells",
+      "HT-29 human colon epithelial cells",
+      "HeLa cells",
+      "HEK293T cells"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Dispensable for T3SS2-mediated cytotoxicity and intracellular survival during cultured-cell infection; induces catalytic-site-dependent cell rounding upon ectopic expression in HEK293T cells without reducing cell viability.",
+    "experimental_methods": [
+      "CellTox Green cytotoxicity assay",
+      "LDH release assay (CytoTox 96)",
+      "gentamicin protection assay",
+      "spinning-disk confocal microscopy with phalloidin and Hoechst/DAPI staining",
+      "CMV-driven transfection and trypan blue exclusion"
+    ],
+    "key_claim": "Deleting vopU in V. parahaemolyticus Δvscn1 yields cytotoxicity (Caco-2 BBE) and invasion/intracellular survival (HeLa) comparable to the parental Δvscn1 strain, whereas heterologous expression of wild-type VopU—but not the H7A variant or AcGFP control—induces HEK293T cell rounding at 48–72 h post-transfection without altering cell viability.",
+    "quantitative_or_control_evidence": "Cytotoxicity evaluated over 60–360 min in at least two independent biological replicates with three technical replicates (Fig. 4A–B); HeLa gentamicin protection assay normalized to input CFUs over 60–360 min (Fig. 4C); HEK293T trypan blue viability comparisons among pVopU, pVopU-H7A, and pAcGFP were ns at 24, 48, and 72 h (t test, Fig. 4F).",
+    "section_locator": "Results, pages 10-12, Figure 4A-F",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "incremental_or_confirmatory",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "taxon_specific",
+      "rationale": "Characterizes infection-level deletion phenotypes and catalytic-site-dependent ectopic morphological effects for VopU in human epithelial and HEK293T cell lines with Δvscn1 Δvscn2, H7A, and AcGFP controls."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.05.07.723553",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.07.723553/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "infection with the strain lacking vopU did not show significant differences in comparison to the T3SS2+ strain",
+      "fields": {
+        "key_claim": {
+          "target_text": "after 48-72 hours post-transfection, cells that expressed VopU exhibited a round morphology, which was not observed when cells expressed the H7A variant or the AcGFP control",
+          "page_number": 12,
+          "box": {
+            "x": 0.1438,
+            "y": 0.0914,
+            "width": 0.7121,
+            "height": 0.0497
+          },
+          "rects": [
+            {
+              "x": 0.1438,
+              "y": 0.0914,
+              "width": 0.7121,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1438,
+              "y": 0.1232,
+              "width": 0.6448,
+              "height": 0.0179
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "a vopU deletion mutant strain in the Δvscn1 genetic background",
+          "normalized": [
+            "VopU"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.1438,
+            "y": 0.7297,
+            "width": 0.7126,
+            "height": 0.0502
+          },
+          "rects": [
+            {
+              "x": 0.5073,
+              "y": 0.7297,
+              "width": 0.349,
+              "height": 0.0182
+            },
+            {
+              "x": 0.1438,
+              "y": 0.7621,
+              "width": 0.1006,
+              "height": 0.0179
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "No differences in invasion or intracellular survival were observed between the vopU deletion mutant strain and the parental Δvscn1 strain",
+          "page_number": 11,
+          "box": {
+            "x": 0.1438,
+            "y": 0.4107,
+            "width": 0.7127,
+            "height": 0.0817
+          },
+          "rects": [
+            {
+              "x": 0.7061,
+              "y": 0.4107,
+              "width": 0.1504,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1438,
+              "y": 0.4425,
+              "width": 0.7124,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1438,
+              "y": 0.4743,
+              "width": 0.2565,
+              "height": 0.0182
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "no changes in cellular viability were observed by either expressing VopU or the H7A variant in comparison to the AcGFP-transfected control cells",
+          "page_number": 12,
+          "box": {
+            "x": 0.1438,
+            "y": 0.155,
+            "width": 0.7125,
+            "height": 0.0499
+          },
+          "rects": [
+            {
+              "x": 0.2871,
+              "y": 0.155,
+              "width": 0.5693,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1438,
+              "y": 0.1871,
+              "width": 0.645,
+              "height": 0.0179
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.05.07.723553-C4",
+    "preprint_id": "biorxiv_10.64898_2026.05.07.723553",
+    "paper_id": "biorxiv_10.64898_2026.05.07.723553",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.07.723553",
+    "server": "biorxiv",
+    "v1_date": "2026-05-08",
+    "title": "VopU is a novel T3SS effector protein with mono-ADP-ribosyltransferase activity and a non-canonical H-Y-Q catalytic triad",
+    "authors": [
+      "Jerez SA",
+      "Puentes-Maldonado MJ",
+      "Cabrera V",
+      "Amaya FA",
+      "Kenney LJ",
+      "Santiviago CA",
+      "Blondel CJ"
+    ],
+    "effector_names": [
+      "VopU"
+    ],
+    "bacterial_species": "Vibrio parahaemolyticus strain RIMD2210633 (serotype O3:K6)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cells (transient transfection)",
+      "anti-mono-ADPr immunoblotting (AbD43647)",
+      "Illumina RNA-seq"
+    ],
+    "host_targets_or_substrates": [
+      "~18 kDa host protein (unidentified)"
+    ],
+    "biochemical_activity_or_function": "Mono-ADP-ribosyltransferase activity requiring H7, Y38, and Q141 of the non-canonical H-Y-Q triad to modify a ~18 kDa protein and induce a metabolic stress transcriptional response (including SLC25A1 and FGF21).",
+    "experimental_methods": [
+      "anti-mono-ADPr Western blot (AbD43647 with Rabbit IgG-FcSpyCatcher3)",
+      "Q5 site-directed mutagenesis (H7A, Y38A, Q141A)",
+      "anti-HA and anti-GAPDH immunoblotting",
+      "RNA-seq differential expression (n = 2 biological replicates)"
+    ],
+    "key_claim": "Transient expression of wild-type VopU-HA in HeLa cells generates a mono-ADP-ribosylated ~18 kDa band (not detected in AcGFP, 4 mM H2O2, or VopU H7A, Y38A, or Q141A mutants) and induces a distinct transcriptional profile featuring upregulation of metabolic stress genes including SLC25A1 and FGF21 relative to VopU-H7A and AcGFP.",
+    "quantitative_or_control_evidence": "Immunoblots controlled with non-transfected, 4 mM H2O2-treated, and pAcGFP-transfected HeLa lysates plus anti-HA and anti-GAPDH blots (Fig. 5A–B); RNA-seq performed at 48 h post-transfection in duplicate biological replicates with differential cutoff fold change >= 2 and adjusted P <= 0.001 (Fig. 5C–D).",
+    "section_locator": "Results, pages 12-13, Figure 5A-D",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Experimentally supports mono-ART activity dependent on all three residues of the naturally occurring non-canonical H-Y-Q triad (H7, Y38, Q141) using the mono-ADPr-specific antibody AbD43647 and pairs it with a catalytic-site-controlled RNA-seq profile showing metabolic stress genes linked to NAD homeostasis, representing a catalytic triad class not previously represented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.05.07.723553",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.07.723553/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "transfection of VopU led to the identification of an ADP-ribosylated protein of approximately 18 kDa, which was not detected when cells were transfected with the AcGFP control or when exposed to hydrogen peroxide",
+      "fields": {
+        "key_claim": {
+          "target_text": "the ≈18 kDa protein ADP-ribosylated by VopU was not detected when the H7A, Y38A, and Q141A variants were expressed in HeLa cells.",
+          "page_number": 12,
+          "box": {
+            "x": 0.1438,
+            "y": 0.89,
+            "width": 0.7123,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.1438,
+              "y": 0.89,
+              "width": 0.7123,
+              "height": 0.0179
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "generate VopU variants where residues Y38 and Q141 were substituted with alanine (Y38A and Q141A).",
+          "normalized": [
+            "VopU"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.1438,
+            "y": 0.8261,
+            "width": 0.7124,
+            "height": 0.0495
+          },
+          "rects": [
+            {
+              "x": 0.57,
+              "y": 0.8261,
+              "width": 0.2862,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1438,
+              "y": 0.8576,
+              "width": 0.4855,
+              "height": 0.0181
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "These results suggest that VopU is a functional mono-ART with an H-Y-Q catalytic triad.",
+          "page_number": 13,
+          "box": {
+            "x": 0.1438,
+            "y": 0.0914,
+            "width": 0.7124,
+            "height": 0.0499
+          },
+          "rects": [
+            {
+              "x": 0.5382,
+              "y": 0.0914,
+              "width": 0.318,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1438,
+              "y": 0.1233,
+              "width": 0.4079,
+              "height": 0.018
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "cells transfected with the AcGFP control had a transcriptional profile similar to that of cells expressing the inactive VopU-H7A variant, but was significantly distinct from that of cells transfected with a functional VopU",
+          "page_number": 13,
+          "box": {
+            "x": 0.1438,
+            "y": 0.3149,
+            "width": 0.7128,
+            "height": 0.0816
+          },
+          "rects": [
+            {
+              "x": 0.1438,
+              "y": 0.3149,
+              "width": 0.7128,
+              "height": 0.018
+            },
+            {
+              "x": 0.1438,
+              "y": 0.3467,
+              "width": 0.7127,
+              "height": 0.018
+            },
+            {
+              "x": 0.1438,
+              "y": 0.3785,
+              "width": 0.2033,
+              "height": 0.018
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "most genes upregulated in cells expressing VopU were involved in metabolic cellular stress processes, some of which were directly linked to NAD depletion (e.g., SLC25A1 and FGF21)",
+          "page_number": 13,
+          "box": {
+            "x": 0.1438,
+            "y": 0.3787,
+            "width": 0.7126,
+            "height": 0.0818
+          },
+          "rects": [
+            {
+              "x": 0.5729,
+              "y": 0.3787,
+              "width": 0.2834,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1438,
+              "y": 0.4106,
+              "width": 0.7121,
+              "height": 0.018
+            },
+            {
+              "x": 0.1438,
+              "y": 0.4424,
+              "width": 0.5454,
+              "height": 0.018
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.05.07.723553-C5",
+    "preprint_id": "biorxiv_10.64898_2026.05.07.723553",
+    "paper_id": "biorxiv_10.64898_2026.05.07.723553",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.07.723553",
+    "server": "biorxiv",
+    "v1_date": "2026-05-08",
+    "title": "VopU is a novel T3SS effector protein with mono-ADP-ribosyltransferase activity and a non-canonical H-Y-Q catalytic triad",
+    "authors": [
+      "Jerez SA",
+      "Puentes-Maldonado MJ",
+      "Cabrera V",
+      "Amaya FA",
+      "Kenney LJ",
+      "Santiviago CA",
+      "Blondel CJ"
+    ],
+    "effector_names": [
+      "VopU",
+      "VopT"
+    ],
+    "bacterial_species": "Vibrio parahaemolyticus strain RIMD2210633 (serotype O3:K6)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cells (bacterial infection, 3 h)",
+      "anti-mono-ADPr immunoblotting (AbD43647)"
+    ],
+    "host_targets_or_substrates": [
+      "~18 kDa host protein (VopU target, unidentified)",
+      "at least four higher-molecular-weight host proteins (VopT targets, including Ras)"
+    ],
+    "biochemical_activity_or_function": "Mediates orthogonal mono-ADP-ribosylation of a ~18 kDa host protein during native T3SS2 infection, distinct from at least four VopT-dependent mono-ADP-ribosylated bands.",
+    "experimental_methods": [
+      "isogenic ΔvopU and ΔvopT deletions in Δvscn1 (T3SS2+) background",
+      "0.22 um lysate filtration to exclude bacterial proteins",
+      "anti-mono-ADPr (AbD43647) and anti-GAPDH Western blotting"
+    ],
+    "key_claim": "During 3-hour infection of HeLa cells by V. parahaemolyticus Δvscn1 (T3SS2+), native delivery of VopU specifically produces a ~18 kDa mono-ADP-ribosylated host band that disappears in Δvscn1 ΔvopU and persists alone in Δvscn1 ΔvopT, whereas VopT accounts for at least four additional mono-ADP-ribosylated proteins.",
+    "quantitative_or_control_evidence": "Uninfected HeLa cells and T3SS-null Δvscn1 Δvscn2 infection produced zero detectable mono-ADPr bands with AbD43647; GAPDH served as loading control (Fig. 6A).",
+    "section_locator": "Results, pages 13-14, Figure 6A-B",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Demonstrates endogenous T3SS2-delivered mono-ART activity of both VopU and VopT during bacterial infection with clean reciprocal deletion controls (ΔvopU, ΔvopT, Δvscn1 Δvscn2), resolving non-overlapping mono-ADP-ribosylation profiles for two co-delivered effectors from the same pathogenicity island."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.05.07.723553",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.07.723553/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "infection with the parental Δvscn1 (T3SS2+) strain generated a profile composed of at least 5 different mono-ADP-ribosylated proteins, including a protein of approximately 18 kDa.",
+      "fields": {
+        "key_claim": {
+          "target_text": "infection with a Δvscn1 derivative lacking VopT led to the identification of only the 18 kDa protein.",
+          "page_number": 14,
+          "box": {
+            "x": 0.1438,
+            "y": 0.0909,
+            "width": 0.7125,
+            "height": 0.0505
+          },
+          "rects": [
+            {
+              "x": 0.4699,
+              "y": 0.0909,
+              "width": 0.3864,
+              "height": 0.0182
+            },
+            {
+              "x": 0.1438,
+              "y": 0.1233,
+              "width": 0.4045,
+              "height": 0.018
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "VopU and VopT generate a distinct mono-ADP-ribosylation profile during HeLa infection by V. parahaemolyticus.",
+          "normalized": [
+            "VopU",
+            "VopT"
+          ],
+          "page_number": 30,
+          "box": {
+            "x": 0.1438,
+            "y": 0.3787,
+            "width": 0.7122,
+            "height": 0.0497
+          },
+          "rects": [
+            {
+              "x": 0.2241,
+              "y": 0.3787,
+              "width": 0.6319,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1438,
+              "y": 0.4105,
+              "width": 0.3448,
+              "height": 0.0179
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "VopU was responsible for the specific ADP-ribosylation of an approximately 18 kDa protein, while VopT mediates the ADP-ribosylation of at least four other proteins",
+          "page_number": 14,
+          "box": {
+            "x": 0.1438,
+            "y": 0.1551,
+            "width": 0.7121,
+            "height": 0.0501
+          },
+          "rects": [
+            {
+              "x": 0.1794,
+              "y": 0.1551,
+              "width": 0.6765,
+              "height": 0.018
+            },
+            {
+              "x": 0.1438,
+              "y": 0.1872,
+              "width": 0.6831,
+              "height": 0.018
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Uninfected cells and cells infected with a V. parahaemolyticus strain lacking functional T3SSs were included as controls.",
+          "page_number": 30,
+          "box": {
+            "x": 0.1438,
+            "y": 0.4748,
+            "width": 0.7128,
+            "height": 0.0495
+          },
+          "rects": [
+            {
+              "x": 0.5737,
+              "y": 0.4748,
+              "width": 0.2829,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1438,
+              "y": 0.5062,
+              "width": 0.7127,
+              "height": 0.018
+            }
+          ]
+        }
+      }
+    }
+  }
+]

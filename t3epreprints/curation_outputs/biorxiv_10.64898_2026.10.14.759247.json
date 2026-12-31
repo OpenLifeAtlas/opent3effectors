@@ -1,0 +1,838 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.10.14.759247-C1",
+    "paper_id": "biorxiv_10.64898_2026.10.14.759247",
+    "preprint_id": "biorxiv_10.64898_2026.10.14.759247",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.10.14.759247",
+    "server": "biorxiv",
+    "v1_date": "2026-10-16",
+    "title": "The Salmonella effector SspH2 disrupts F-actin cytoskeletal organization to inhibit macrophage migration",
+    "authors": [
+      "Deng U",
+      "Gonzalez M",
+      "Mera R",
+      "Johnson J",
+      "Mancillas A",
+      "Sanchez N",
+      "Angelo J",
+      "Hernandez L",
+      "Hernandez R",
+      "Weber K",
+      "Amieva MR",
+      "Monack DM",
+      "McLaughlin LM"
+    ],
+    "effector_names": [
+      "SspH2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344 (WT, ΔssaV, ΔsspH2)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "RAW264.7 Caspase 1/11-/- murine macrophage-like cell infection (MOI 30:1)",
+      "in vitro scratch wound-healing assay (24 h)",
+      "WT RAW264.7 intracellular GFP bacterial load imaging (24 hpi)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Required during SPI-2-dependent S. Typhimurium infection for full suppression of macrophage-like cell migration in vitro without altering intracellular bacterial load at 24 hpi.",
+    "experimental_methods": [
+      "bacterial mutant infection (ΔssaV, ΔsspH2)",
+      "in vitro scratch assay",
+      "fluorescence microscopy"
+    ],
+    "key_claim": "In Caspase 1/11-/- RAW264.7 macrophage-like cells infected with Salmonella enterica serovar Typhimurium SL1344, wild-type bacteria markedly suppress 24-hour scratch migration whereas both SPI-2-deficient (ΔssaV) and SspH2-deficient (ΔsspH2) mutants are significantly attenuated in migration inhibition, with statistically indistinguishable WT and ΔsspH2 bacterial loads at 24 hpi in WT RAW264.7 cells.",
+    "quantitative_or_control_evidence": "MOI 30:1 in Caspase 1/11-/- RAW264.7 cells; N >= 3 independent experiments, two-sample two-tailed Student's t-test *p < 0.05 for both ΔssaV vs WT and ΔsspH2 vs WT (Fig. 1B); bacterial load fraction of infected WT RAW264.7 cells at 24 hpi was statistically indistinguishable between WT and ΔsspH2 (S1 Fig, N = 3).",
+    "section_locator": "Results, Figure 1A-B and S1 Fig, pages 14-15",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Establishes native bacterial infection requirement for the NEL E3 ubiquitin ligase effector SspH2 (not yet represented in T3Epedia) relative to a SPI-2-null ΔssaV control and equal-load verification in RAW264.7 macrophages."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.10.14.759247",
+      "license": "public-domain",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.10.14.759247/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "target_text": "Wild-type S. Typhimurium infection markedly reduced macrophage migration into the scratch, whereas a SPI-2-deficient mutant (ssaV) did not (Figs 1A and 1B).",
+      "fields": {
+        "effector_names": {
+          "target_text": "an SspH2-deficient strain (sspH2) was also attenuated for inhibition of host cell migration",
+          "normalized": [
+            "SspH2"
+          ],
+          "page_number": 14,
+          "box": {
+            "x": 0.1438,
+            "y": 0.8065,
+            "width": 0.655,
+            "height": 0.0581
+          },
+          "rects": [
+            {
+              "x": 0.4054,
+              "y": 0.8065,
+              "width": 0.3934,
+              "height": 0.022
+            },
+            {
+              "x": 0.1438,
+              "y": 0.8426,
+              "width": 0.3957,
+              "height": 0.022
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "WT (SL1344) or the indicated mutant strain of S. Typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344 (WT, ΔssaV, ΔsspH2)",
+          "page_number": 15,
+          "box": {
+            "x": 0.1438,
+            "y": 0.3002,
+            "width": 0.6364,
+            "height": 0.0568
+          },
+          "rects": [
+            {
+              "x": 0.6015,
+              "y": 0.3002,
+              "width": 0.1787,
+              "height": 0.022
+            },
+            {
+              "x": 0.1438,
+              "y": 0.3351,
+              "width": 0.3683,
+              "height": 0.022
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "statistically indistinguishable bacterial loads 24 hours post-infection (S1 Fig).",
+          "page_number": 15,
+          "box": {
+            "x": 0.1438,
+            "y": 0.1596,
+            "width": 0.6604,
+            "height": 0.0581
+          },
+          "rects": [
+            {
+              "x": 0.7028,
+              "y": 0.1596,
+              "width": 0.1013,
+              "height": 0.022
+            },
+            {
+              "x": 0.1438,
+              "y": 0.1957,
+              "width": 0.5678,
+              "height": 0.022
+            }
+          ]
+        },
+        "assay_systems": {
+          "target_text": "Caspase 1/11 -/- RAW264.7 cells were infected with WT (SL1344)",
+          "page_number": 15,
+          "box": {
+            "x": 0.1438,
+            "y": 0.3002,
+            "width": 0.5808,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1438,
+              "y": 0.3002,
+              "width": 0.5808,
+              "height": 0.022
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.10.14.759247-C2",
+    "paper_id": "biorxiv_10.64898_2026.10.14.759247",
+    "preprint_id": "biorxiv_10.64898_2026.10.14.759247",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.10.14.759247",
+    "server": "biorxiv",
+    "v1_date": "2026-10-16",
+    "title": "The Salmonella effector SspH2 disrupts F-actin cytoskeletal organization to inhibit macrophage migration",
+    "authors": [
+      "Deng U",
+      "Gonzalez M",
+      "Mera R",
+      "Johnson J",
+      "Mancillas A",
+      "Sanchez N",
+      "Angelo J",
+      "Hernandez L",
+      "Hernandez R",
+      "Weber K",
+      "Amieva MR",
+      "Monack DM",
+      "McLaughlin LM"
+    ],
+    "effector_names": [
+      "SspH2",
+      "SseI"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "doxycycline-inducible lentiviral expression in RAW264.7 cells",
+      "in vitro scratch assay (24 h)",
+      "time-lapse microscopy cell tracking (3.5 h, 3-min intervals)",
+      "under-agarose CCL5 chemotaxis assay with mCherry internal control"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Sufficient to suppress basal macrophage migration velocity, wound closure, and directional turning without significantly impairing CCL5 chemotaxis, mechanistically distinct from SseI (SrfH).",
+    "experimental_methods": [
+      "conditional doxycycline-inducible expression",
+      "scratch assay",
+      "live time-lapse microscopy",
+      "under-agarose chemotaxis assay"
+    ],
+    "key_claim": "Conditional expression of SspH2-GFP alone in RAW264.7 cells significantly reduces 24-hour scratch wound closure, mean cell velocity, and directional changes (>90 degrees) without significantly impairing under-agarose chemotaxis toward CCL5, whereas SseI-GFP expression increases both velocity and turning frequency while decreasing CCL5 chemotaxis.",
+    "quantitative_or_control_evidence": "10 ng/mL doxycycline for SspH2-GFP and 100 ng/mL for SseI-GFP; scratch assay N >= 3 independent experiments (*p < 0.05); time-lapse tracking of 113-163 cells per group (*p < 0.05, two-sample two-tailed Student's t-test); under-agarose CCL5 (500 ng/mL) chemotaxis normalized to co-seeded mCherry+ internal control cells, >= 5 replicates (significant reduction for +SseI, non-significant change for +SspH2).",
+    "section_locator": "Results, Figure 2A-F, pages 16-18",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Uses side-by-side comparison against T3Epedia-represented effector SseI (SrfH) across three orthogonal motility assays (scratch, tracking, under-agarose chemotaxis with internal mCherry control) to distinguish basal motility blockade from chemotactic disruption."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.10.14.759247",
+      "license": "public-domain",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.10.14.759247/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "target_text": "Conditional SspH2 expression significantly inhibited wound closure in the scratch assay (Fig 2A, representative images shown in Fig 2B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "SspH2 expression reduced mean cell velocity (Fig 2C) and decreased the number of directional changes per cell track (Fig 2D)",
+          "page_number": 16,
+          "box": {
+            "x": 0.1438,
+            "y": 0.3328,
+            "width": 0.7018,
+            "height": 0.0568
+          },
+          "rects": [
+            {
+              "x": 0.3672,
+              "y": 0.3328,
+              "width": 0.4784,
+              "height": 0.022
+            },
+            {
+              "x": 0.1438,
+              "y": 0.3677,
+              "width": 0.6354,
+              "height": 0.022
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "conditional expression of SseI-GFP increased both cell velocity and turning frequency",
+          "normalized": [
+            "SspH2",
+            "SseI"
+          ],
+          "page_number": 16,
+          "box": {
+            "x": 0.1438,
+            "y": 0.4025,
+            "width": 0.6895,
+            "height": 0.0568
+          },
+          "rects": [
+            {
+              "x": 0.6102,
+              "y": 0.4025,
+              "width": 0.223,
+              "height": 0.022
+            },
+            {
+              "x": 0.1438,
+              "y": 0.4373,
+              "width": 0.5329,
+              "height": 0.022
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Between 113 and 163 cells were tracked for each group",
+          "page_number": 17,
+          "box": {
+            "x": 0.1438,
+            "y": 0.3677,
+            "width": 0.6485,
+            "height": 0.0568
+          },
+          "rects": [
+            {
+              "x": 0.5023,
+              "y": 0.3677,
+              "width": 0.2899,
+              "height": 0.022
+            },
+            {
+              "x": 0.1438,
+              "y": 0.4025,
+              "width": 0.2082,
+              "height": 0.022
+            }
+          ]
+        },
+        "assay_systems": {
+          "target_text": "SspH2 expression did not impair chemotaxis toward the macrophage chemoattractant CCL5 (Fig 2F).",
+          "page_number": 16,
+          "box": {
+            "x": 0.1438,
+            "y": 0.507,
+            "width": 0.6168,
+            "height": 0.0568
+          },
+          "rects": [
+            {
+              "x": 0.2702,
+              "y": 0.507,
+              "width": 0.4904,
+              "height": 0.022
+            },
+            {
+              "x": 0.1438,
+              "y": 0.5419,
+              "width": 0.3967,
+              "height": 0.022
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.10.14.759247-C3",
+    "paper_id": "biorxiv_10.64898_2026.10.14.759247",
+    "preprint_id": "biorxiv_10.64898_2026.10.14.759247",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.10.14.759247",
+    "server": "biorxiv",
+    "v1_date": "2026-10-16",
+    "title": "The Salmonella effector SspH2 disrupts F-actin cytoskeletal organization to inhibit macrophage migration",
+    "authors": [
+      "Deng U",
+      "Gonzalez M",
+      "Mera R",
+      "Johnson J",
+      "Mancillas A",
+      "Sanchez N",
+      "Angelo J",
+      "Hernandez L",
+      "Hernandez R",
+      "Weber K",
+      "Amieva MR",
+      "Monack DM",
+      "McLaughlin LM"
+    ],
+    "effector_names": [
+      "SspH2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "fixed RAW264.7 confocal microscopy with phalloidin-Alexa Fluor 660",
+      "live RAW264.7 time-lapse microscopy with LifeAct-7-mCherry"
+    ],
+    "host_targets_or_substrates": [
+      "F-actin"
+    ],
+    "biochemical_activity_or_function": "Plasma-membrane localization overlapping F-actin and reduction of F-actin abundance in both fixed and living macrophage-like cells.",
+    "experimental_methods": [
+      "confocal microscopy",
+      "phalloidin staining",
+      "live-cell LifeAct-7-mCherry imaging",
+      "single-cell tracking (CellTK)"
+    ],
+    "key_claim": "In RAW264.7 cells, inducible SspH2-GFP localizes predominantly to the plasma membrane co-localizing with phalloidin-stained F-actin and significantly lowers F-actin fluorescence intensity in both fixed cells and live LifeAct-7-mCherry time-lapse imaging at all time points beyond 6 hours of induction.",
+    "quantitative_or_control_evidence": "Fixed phalloidin quantification (Volocity): >= 55 cells per group, *p < 0.05 (two-sample two-tailed Student's t-test, Fig. 3D); live LifeAct-mCherry tracking (CellTK, 20-min intervals over 13 h, 50 ng/mL doxycycline): 37-139 cells per time point, control vs +doxycycline significantly different for all times > 6 h (p < 0.05, Fig. 4A).",
+    "section_locator": "Results, Figures 3-4, pages 18-20",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Orthogonally validates SspH2-induced F-actin reduction via fixed phalloidin confocal microscopy with co-seeded internal controls and 13-hour live single-cell LifeAct-mCherry time-lapse quantification."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.10.14.759247",
+      "license": "public-domain",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.10.14.759247/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "target_text": "SspH2-GFP localizes predominantly to the plasma membrane of RAW264.7 cells and co-localizes with phalloidin-stained F-actin (Figs 3A and 3B) whereas mCherry alone does not (Fig 3C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "total phalloidin signal intensity was reduced in cells expressing SspH2 (Fig 3D)",
+          "page_number": 18,
+          "box": {
+            "x": 0.1438,
+            "y": 0.5767,
+            "width": 0.6899,
+            "height": 0.0568
+          },
+          "rects": [
+            {
+              "x": 0.2212,
+              "y": 0.5767,
+              "width": 0.6125,
+              "height": 0.022
+            },
+            {
+              "x": 0.1438,
+              "y": 0.6116,
+              "width": 0.0828,
+              "height": 0.022
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Control F-actin intensities were significantly different from that of cells treated with doxycycline for all times > 6 h (p < 0.05)",
+          "page_number": 20,
+          "box": {
+            "x": 0.1438,
+            "y": 0.298,
+            "width": 0.6811,
+            "height": 0.0568
+          },
+          "rects": [
+            {
+              "x": 0.3661,
+              "y": 0.298,
+              "width": 0.4588,
+              "height": 0.022
+            },
+            {
+              "x": 0.1438,
+              "y": 0.3328,
+              "width": 0.6092,
+              "height": 0.022
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "a significant decrease in F-actin upon SspH2 induction",
+          "normalized": [
+            "F-actin"
+          ],
+          "page_number": 19,
+          "box": {
+            "x": 0.2245,
+            "y": 0.4722,
+            "width": 0.4796,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.2245,
+              "y": 0.4722,
+              "width": 0.4796,
+              "height": 0.022
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.10.14.759247-C4",
+    "paper_id": "biorxiv_10.64898_2026.10.14.759247",
+    "preprint_id": "biorxiv_10.64898_2026.10.14.759247",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.10.14.759247",
+    "server": "biorxiv",
+    "v1_date": "2026-10-16",
+    "title": "The Salmonella effector SspH2 disrupts F-actin cytoskeletal organization to inhibit macrophage migration",
+    "authors": [
+      "Deng U",
+      "Gonzalez M",
+      "Mera R",
+      "Johnson J",
+      "Mancillas A",
+      "Sanchez N",
+      "Angelo J",
+      "Hernandez L",
+      "Hernandez R",
+      "Weber K",
+      "Amieva MR",
+      "Monack DM",
+      "McLaughlin LM"
+    ],
+    "effector_names": [
+      "SspH2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "RAW264.7 inducible SspH2-GFP vs catalytic mutant SspH2C580A-GFP",
+      "live LifeAct-7-mCherry microscopy and rosette/ring quantification",
+      "F-actin/G-actin ultracentrifugation fractionation (100,000 g) and western blot"
+    ],
+    "host_targets_or_substrates": [
+      "F-actin",
+      "podosome-like F-actin rosette/ring structures"
+    ],
+    "biochemical_activity_or_function": "E3 ubiquitin ligase activity (requiring conserved catalytic cysteine C580) is required to lower the F-actin fraction, disrupt higher-order rosette/ring-like F-actin structures, and reduce macrophage migration velocity without altering total beta-actin abundance.",
+    "experimental_methods": [
+      "site-directed mutagenesis (C580A)",
+      "live-cell fluorescence microscopy",
+      "ultracentrifugation F/G-actin fractionation",
+      "quantitative western blotting"
+    ],
+    "key_claim": "SspH2 requires its conserved E3 ubiquitin ligase catalytic cysteine C580 to disrupt F-actin organization and inhibit migration: unlike wild-type SspH2, the catalytically inactive SspH2C580A mutant preserves live LifeAct-mCherry intensity (all times except 8.67 h), cell velocity, F-actin fraction, and higher-order rosette/ring-like F-actin structures, while total beta-actin levels remain unchanged in both lines.",
+    "quantitative_or_control_evidence": "LifeAct tracking: 45-78 cells/time point (p > 0.05 excluding t = 8.67 h); velocity after 12 h induction: 41-69 cells/group (*p < 0.05 for WT SspH2, non-significant for C580A); total beta-actin western blot normalized to GAPDH (Fig. 5C: p = 0.54); F-actin fractionation with 10 uM cytochalasin D positive control (*p < 0.05, paired two-tailed t-test, Fig. 5D); rosette/ring frequency >= 4 replicates (*p < 0.05, Fig. 5E).",
+    "section_locator": "Results, Figure 5A-G, pages 21-23",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Multiple orthogonal assays (live LifeAct dynamics, cell velocity, F/G-actin ultracentrifugation fractionation with cytochalasin D positive control, total beta-actin blot, and rosette/ring quantification) paired with the catalytic C580A E3 ligase mutant establish enzymatic requirement."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.10.14.759247",
+      "license": "public-domain",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.10.14.759247/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "target_text": "induction of SspH2C580A failed to reduce F-actin signal intensity (Fig 5A) as well as decrease cell migration velocity (Fig 5B)",
+      "fields": {
+        "effector_names": {
+          "target_text": "catalytic mutant SspH2C580A",
+          "normalized": [
+            "SspH2"
+          ],
+          "page_number": 21,
+          "box": {
+            "x": 0.1438,
+            "y": 0.3677,
+            "width": 0.6747,
+            "height": 0.0568
+          },
+          "rects": [
+            {
+              "x": 0.7411,
+              "y": 0.3677,
+              "width": 0.0774,
+              "height": 0.022
+            },
+            {
+              "x": 0.1438,
+              "y": 0.4025,
+              "width": 0.1962,
+              "height": 0.022
+            }
+          ]
+        },
+        "key_claim": {
+          "target_text": "Only catalytically active SspH2 significantly lowered the F-actin fraction",
+          "page_number": 23,
+          "box": {
+            "x": 0.1438,
+            "y": 0.2641,
+            "width": 0.6559,
+            "height": 0.0581
+          },
+          "rects": [
+            {
+              "x": 0.5262,
+              "y": 0.2641,
+              "width": 0.2735,
+              "height": 0.022
+            },
+            {
+              "x": 0.1438,
+              "y": 0.3002,
+              "width": 0.3553,
+              "height": 0.022
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "total amounts of -actin did not change (Fig 5C)",
+          "page_number": 23,
+          "box": {
+            "x": 0.1438,
+            "y": 0.2283,
+            "width": 0.6888,
+            "height": 0.058
+          },
+          "rects": [
+            {
+              "x": 0.7889,
+              "y": 0.2283,
+              "width": 0.0436,
+              "height": 0.022
+            },
+            {
+              "x": 0.1438,
+              "y": 0.2626,
+              "width": 0.3835,
+              "height": 0.0236
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "significantly fewer cells with these higher-order F-actin structures (Figs 5E and 5Fii)",
+          "normalized": [
+            "F-actin",
+            "podosome-like F-actin rosette/ring structures"
+          ],
+          "page_number": 23,
+          "box": {
+            "x": 0.1438,
+            "y": 0.8113,
+            "width": 0.7116,
+            "height": 0.0568
+          },
+          "rects": [
+            {
+              "x": 0.6495,
+              "y": 0.8113,
+              "width": 0.2059,
+              "height": 0.022
+            },
+            {
+              "x": 0.1438,
+              "y": 0.8462,
+              "width": 0.5296,
+              "height": 0.022
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.10.14.759247-C5",
+    "paper_id": "biorxiv_10.64898_2026.10.14.759247",
+    "preprint_id": "biorxiv_10.64898_2026.10.14.759247",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.10.14.759247",
+    "server": "biorxiv",
+    "v1_date": "2026-10-16",
+    "title": "The Salmonella effector SspH2 disrupts F-actin cytoskeletal organization to inhibit macrophage migration",
+    "authors": [
+      "Deng U",
+      "Gonzalez M",
+      "Mera R",
+      "Johnson J",
+      "Mancillas A",
+      "Sanchez N",
+      "Angelo J",
+      "Hernandez L",
+      "Hernandez R",
+      "Weber K",
+      "Amieva MR",
+      "Monack DM",
+      "McLaughlin LM"
+    ],
+    "effector_names": [
+      "SspH2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "CRISPR/Cas9 vcl knockdown in SspH2-GFP RAW264.7 cells",
+      "pCXN2-mVIN-YFP (pVcl) genetic complementation",
+      "48 h scratch assay and 12 h TrackMate live-cell tracking"
+    ],
+    "host_targets_or_substrates": [
+      "vinculin (Vcl)"
+    ],
+    "biochemical_activity_or_function": "Genetic requirement for the podosome and focal adhesion protein vinculin in SspH2-mediated inhibition of macrophage motility.",
+    "experimental_methods": [
+      "CRISPR/Cas9 gene targeting",
+      "immunoblotting",
+      "genetic complementation",
+      "scratch assay",
+      "time-lapse microscopy and TrackMate tracking"
+    ],
+    "key_claim": "CRISPR-mediated knockdown of vinculin (vcl) in SspH2-inducible RAW264.7 cells reduces vinculin protein levels (0.12 versus 1.0 normalized to GAPDH), mimics SspH2-induced migration inhibition, and renders cells insensitive to further migration suppression by SspH2, while re-expression of wild-type vinculin (pVcl) increases baseline speed and restores SspH2-mediated inhibition.",
+    "quantitative_or_control_evidence": "48 h scratch assay >= 6 replicates/group (Fig. 6A: wild-type +/- SspH2 *p < 0.05; vcl +/- SspH2 p = 0.13); western blot normalized to GAPDH showed 0.12 vs 1.0 vinculin signal (Fig. 6B); 12 h TrackMate tracking >= 695 cell tracks/group, Tukey-Kramer multiple comparisons test (Fig. 6C: Parental +/- Dox *p < 0.05, vcl +/- Dox p = 0.31, vcl(pVcl) +/- Dox *p < 0.05).",
+    "section_locator": "Results, Figure 6A-C, pages 24-26",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Establishes genetic epistasis between SspH2 and vinculin with both CRISPR knockdown (confirmed by western blot) and pVcl complementation rescue across >= 695 tracked cells per group, bridging T3Epedia's Chlamydia TarP-vinculin and Salmonella macrophage-migration themes."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.10.14.759247",
+      "license": "public-domain",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.10.14.759247/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 24,
+      "target_text": "SspH2 expression did not further inhibit cell migration when vinculin expression was reduced (Fig 6A), indicating that removal of this host factor has rendered these cells insensitive to SspH2’s effect on cell migration.",
+      "fields": {
+        "host_targets_or_substrates": {
+          "target_text": "CRISPR-targeting of the vinculin gene inhibited cell migration similarly to SspH2 expression (Fig 6A) and markedly reduced vinculin protein expression (Fig 6B).",
+          "normalized": [
+            "vinculin (Vcl)"
+          ],
+          "page_number": 24,
+          "box": {
+            "x": 0.1438,
+            "y": 0.5767,
+            "width": 0.6942,
+            "height": 0.0917
+          },
+          "rects": [
+            {
+              "x": 0.2026,
+              "y": 0.5767,
+              "width": 0.6354,
+              "height": 0.022
+            },
+            {
+              "x": 0.1438,
+              "y": 0.6116,
+              "width": 0.6768,
+              "height": 0.022
+            },
+            {
+              "x": 0.1438,
+              "y": 0.6464,
+              "width": 0.0817,
+              "height": 0.022
+            }
+          ]
+        },
+        "key_claim": {
+          "target_text": "Re-expression of wild-type vinculin in the knockdown line increased baseline migration speed and restored the ability of SspH2 to inhibit migration (Fig 6C)",
+          "page_number": 24,
+          "box": {
+            "x": 0.1438,
+            "y": 0.7161,
+            "width": 0.6823,
+            "height": 0.0917
+          },
+          "rects": [
+            {
+              "x": 0.7301,
+              "y": 0.7161,
+              "width": 0.0316,
+              "height": 0.022
+            },
+            {
+              "x": 0.1438,
+              "y": 0.751,
+              "width": 0.6387,
+              "height": 0.022
+            },
+            {
+              "x": 0.1438,
+              "y": 0.7858,
+              "width": 0.6823,
+              "height": 0.022
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "finding at least 695 cell tracks per group",
+          "page_number": 25,
+          "box": {
+            "x": 0.4238,
+            "y": 0.8206,
+            "width": 0.3662,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.4238,
+              "y": 0.8206,
+              "width": 0.3662,
+              "height": 0.022
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SspH2-GFP-expressing RAW264.7 cells",
+          "normalized": [
+            "SspH2"
+          ],
+          "page_number": 25,
+          "box": {
+            "x": 0.2527,
+            "y": 0.2631,
+            "width": 0.3585,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.2527,
+              "y": 0.2631,
+              "width": 0.3585,
+              "height": 0.022
+            }
+          ]
+        }
+      }
+    }
+  }
+]

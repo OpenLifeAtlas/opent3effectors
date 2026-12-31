@@ -1,0 +1,561 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.10.02.755967-C1",
+    "paper_id": "biorxiv_10.64898_2026.10.02.755967",
+    "preprint_id": "biorxiv_10.64898_2026.10.02.755967",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.10.02.755967",
+    "server": "biorxiv",
+    "v1_date": "2026-10-05",
+    "title": "A quantitative interactome map reveals affinity tailored hijacking of human cellular functions by resident and pathogenic bacteria",
+    "authors": [
+      "Fernandez-Macgregor J",
+      "Ilari L",
+      "Durbesson F",
+      "Audebert S",
+      "Camoin L",
+      "Morlet B",
+      "Millet V",
+      "Dela Vedova-Costa JM",
+      "Gaedke C",
+      "Kourilsky V",
+      "Bergogne L",
+      "Martinez E",
+      "Broggi A",
+      "Borg JP",
+      "Østergaard S",
+      "Travé G",
+      "Monsellier E",
+      "Brun C",
+      "Zanzoni A",
+      "Vincentelli R"
+    ],
+    "effector_names": [
+      "T3SS and T4SS effectors with C-terminal PBMs"
+    ],
+    "bacterial_species": "72 bacterial strains (38 resident gut microbiota and 34 pathogenic strains including pathogenic E. coli, Shigella flexneri, Citrobacter rodentium, Vibrio parahaemolyticus, Salmonella, Yersinia, Legionella pneumophila)",
+    "interaction_mode": "multi_kingdom_or_general",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "high-throughput fragmentomic Holdup assay (253/266 purified human PDZ domains x ~200 biotinylated 10-aa bacterial PBMs)",
+      "Profaff quantitative benchmark comparison",
+      "IntAct interface-annotated PPI recall check"
+    ],
+    "host_targets_or_substrates": [
+      "human PDZome (253 tested PDZ domains; hubs including MAST2)"
+    ],
+    "biochemical_activity_or_function": "Large-scale quantitative measurement of equilibrium dissociation constants (Kd ~0.25-330 uM) between human PDZ domains and C-terminal PDZ-binding motifs (PBMs) of T3SS and T4SS effectors across resident and pathogenic bacteria.",
+    "experimental_methods": [
+      "high-throughput fragmentomic Holdup assay",
+      "solid-phase peptide array synthesis and UPLC-MS QC",
+      "affinity purification of His-MBP-PDZ library",
+      "benchmarking against Profaff and IntAct"
+    ],
+    "key_claim": "High-throughput fragmentomic Holdup screening of 253 of 266 human PDZ domains against ~200 10-amino-acid C-terminal PBMs from T3SS and T4SS effectors across 38 resident gut microbiota and 34 pathogenic strains (~50,000 tested pairs) quantified ~9,000 binding affinities (~18%, Kd ~0.25-330 uM).",
+    "quantitative_or_control_evidence": "849/4,183 (~20%) T3SS/T4SS effectors contained ELM-matching C-terminal PBMs; ~9,000/~50,000 (18%) pairs yielded Kd ~0.25-330 uM (8,831 binary interactions measured 23,037 times); 24 Profaff positive controls (~3,300 shared measurements) correlated at Pearson R = 0.88 (sensitivity/specificity/precision ~70% to ~95%); 13/15 (~87%) IntAct PDZ/PBM interface-annotated PPIs were recovered in fragmentomic Holdup (14/15 with native Holdup).",
+    "section_locator": "Results, Figure 1b-c, pages 4-5; Methods, page 27",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Generates an unprecedented ~50,000-pair quantitative affinity matrix (~9,000 measured Kds) validated against ~3,300 Profaff benchmark interactions (R = 0.88) and IntAct structural interfaces (13/15 fragmentomic, 14/15 combined), introducing a quantitative host-domain interactome resource class not represented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.10.02.755967",
+      "file_path": "t3epreprints/downloads/10.64898_2026.10.02.755967/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Out of ~50,000 binary PDZ-PBM interactions tested, we report binding affinities above our sensitivity threshold for ~9000 of them (18% of all tested pairs) with dissociation constants (Kd) in the ~0.25-330µM range (Fig. 1,b).",
+      "fields": {
+        "bacterial_species": {
+          "target_text": "38 and 34 strains of resident microbiota and pathogenic bacteria, respectively",
+          "normalized": "72 bacterial strains (38 resident gut microbiota and 34 pathogenic strains including pathogenic E. coli, Shigella flexneri, Citrobacter rodentium, Vibrio parahaemolyticus, Salmonella, Yersinia, Legionella pneumophila)",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "We measured ~3,300 interactions that are reported there, showing a good correlation (Pearson’s R=0.88)",
+          "page_number": 4
+        },
+        "assay_systems": {
+          "target_text": "We produced and purified 253/266 human PDZ domains and quantified binding against our library of bacterial peptides using the high-throughput fragmentomic Holdup assay",
+          "page_number": 4
+        },
+        "key_claim": {
+          "target_text": "13 (~87%) for which we quantified the corresponding PDZ-PBM interaction",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.10.02.755967-C2",
+    "paper_id": "biorxiv_10.64898_2026.10.02.755967",
+    "preprint_id": "biorxiv_10.64898_2026.10.02.755967",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.10.02.755967",
+    "server": "biorxiv",
+    "v1_date": "2026-10-05",
+    "title": "A quantitative interactome map reveals affinity tailored hijacking of human cellular functions by resident and pathogenic bacteria",
+    "authors": [
+      "Fernandez-Macgregor J",
+      "Ilari L",
+      "Durbesson F",
+      "Audebert S",
+      "Camoin L",
+      "Morlet B",
+      "Millet V",
+      "Dela Vedova-Costa JM",
+      "Gaedke C",
+      "Kourilsky V",
+      "Bergogne L",
+      "Martinez E",
+      "Broggi A",
+      "Borg JP",
+      "Østergaard S",
+      "Travé G",
+      "Monsellier E",
+      "Brun C",
+      "Zanzoni A",
+      "Vincentelli R"
+    ],
+    "effector_names": [
+      "NleA",
+      "Map",
+      "EspX2"
+    ],
+    "bacterial_species": "Pathogenic E. coli (EPEC, EHEC), Citrobacter rodentium, Shigella flexneri, Yersinia enterocolitica subsp. palearctica Y11, Legionella pneumophila, and resident gut strains (e.g., Providencia stuartii ATCC 25827, E. coli MS 198-1/69-1/115-1, E. fergusonii)",
+    "interaction_mode": "multi_kingdom_or_general",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "K-means interaction-similarity clustering (pKd > 4)",
+      "GSEApy prerank domain enrichment and gProfiler GO:BP enrichment",
+      "binding free-energy difference (ΔΔG) comparison versus strongest human PBMs"
+    ],
+    "host_targets_or_substrates": [
+      "DLG1",
+      "SCRIB",
+      "PARD3",
+      "PATJ",
+      "NHERF2",
+      "SNX27",
+      "SHANK1"
+    ],
+    "biochemical_activity_or_function": "Affinity-tailored mimicry by bacterial effector PBMs matching or exceeding top human PBM binders across cell-polarity and epithelial ion-transport PDZ complexes.",
+    "experimental_methods": [
+      "quantitative Holdup affinity profiling",
+      "interaction-similarity clustering",
+      "ΔΔG thermodynamic comparison",
+      "GSEA and GO functional enrichment"
+    ],
+    "key_claim": "Interaction-similarity clustering (five clusters) and ΔΔG comparisons reveal that bacterial effector PBMs from both pathogenic and resident gut strains bind human cell-polarity (DLG1, SCRIB, PARD3, PATJ) and ion-transport (NHERF2, SNX27, SHANK1) PDZ domains with affinities similar to or exceeding the strongest human PBM binders—including EPEC NleA homologs (DLG1 PDZ3 Kd ~2-5 uM; 33 SCRIB interactions Kd < 18 uM) and EPEC/C. rodentium Map PBMs outcompeting CFTR for NHERF2 PDZ2.",
+    "quantitative_or_control_evidence": "All EPEC NleA PBMs bind DLG1 PDZ3 at Kd ~2-5 uM (matching CYSLTR2); nine NleA homologs plus resident Providencia stuartii/E. coli and Y. enterocolitica PBMs yield 33 interactions with SCRIB PDZ1-4 at Kd < 18 uM; bacterial PBMs in clusters 0 and 2 form 38 interactions with ion-transport-associated PDZ domains at Kd < 3 uM (vs 33 human interactions); 40/128 shared PDZ domains show statistically significant affinity distribution differences across groups (Kruskal-Wallis with Dunn's correction, p <= 0.05).",
+    "section_locator": "Results, Figure 2b-d, pages 7-9; Methods, pages 36-37",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Quantitatively compares ΔΔG binding energies of resident and pathogenic bacterial PBMs directly against the human proteome's highest-affinity endogenous ligands across polarity and ion-transport modules, revealing affinity-tailored competition principles absent from T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.10.02.755967",
+      "file_path": "t3epreprints/downloads/10.64898_2026.10.02.755967/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Of note, all EPEC NleA PBMs have affinities in the ~2-5µM range for the 3rd PDZ of Disks large homolog 1 (DLG1), similar to their strongest human PBM binder from Cysteinyl leukotriene receptor 2 (CYSLTR2)",
+      "fields": {
+        "effector_names": {
+          "target_text": "PBMs of Map from EPEC (IADNVQDTRL) and from Citrobacter rodentium (IADCVQDTRL) could compete with CFTR (TEEEVQDTRL)",
+          "normalized": [
+            "NleA",
+            "Map",
+            "EspX2"
+          ],
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Targeting of SCRIB, DLG1, PARD3 and PATJ by resident and pathogen effectors alike",
+          "normalized": [
+            "DLG1",
+            "SCRIB",
+            "PARD3",
+            "PATJ",
+            "NHERF2",
+            "SNX27",
+            "SHANK1"
+          ],
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a total of 33 interactions with Kd<18 µM with SCRIB domains 1, 2, 3 and 4",
+          "page_number": 8
+        },
+        "key_claim": {
+          "target_text": "binding the first of these with higher affinity than CFTR, its strongest human PBM binder.",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.10.02.755967-C3",
+    "paper_id": "biorxiv_10.64898_2026.10.02.755967",
+    "preprint_id": "biorxiv_10.64898_2026.10.02.755967",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.10.02.755967",
+    "server": "biorxiv",
+    "v1_date": "2026-10-05",
+    "title": "A quantitative interactome map reveals affinity tailored hijacking of human cellular functions by resident and pathogenic bacteria",
+    "authors": [
+      "Fernandez-Macgregor J",
+      "Ilari L",
+      "Durbesson F",
+      "Audebert S",
+      "Camoin L",
+      "Morlet B",
+      "Millet V",
+      "Dela Vedova-Costa JM",
+      "Gaedke C",
+      "Kourilsky V",
+      "Bergogne L",
+      "Martinez E",
+      "Broggi A",
+      "Borg JP",
+      "Østergaard S",
+      "Travé G",
+      "Monsellier E",
+      "Brun C",
+      "Zanzoni A",
+      "Vincentelli R"
+    ],
+    "effector_names": [
+      "Map",
+      "EspX2",
+      "IpgD"
+    ],
+    "bacterial_species": "13 bacterial strains including EPEC, Shigella flexneri, Escherichia fergusonii, Providencia rettgeri, Cedecea davisae, and Legionella pneumophila",
+    "interaction_mode": "multi_kingdom_or_general",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "native Holdup equilibrium depletion assay in HEK293 cell extracts (Orbitrap Exploris 480, ~4,500 proteins)",
+      "native Holdup assay in HEK293 and polarized Caco-2 cell extracts (Orbitrap Astral DIA, ~10,000 proteins)"
+    ],
+    "host_targets_or_substrates": [
+      "NHERF1",
+      "NHERF2",
+      "SNX27",
+      "PARD3",
+      "PDLIM5",
+      "PDLIM7",
+      "AP1M1",
+      "AP2M1",
+      "MPP7",
+      "DLG1",
+      "LIN7C",
+      "TJP1",
+      "TJP2",
+      "PATJ",
+      "MPDZ"
+    ],
+    "biochemical_activity_or_function": "Validation of fragmentomic PDZ-PBM affinities against endogenous full-length human proteins in native cell extracts and detection of dual-motif recruitment of non-PDZ trafficking adaptors (AP-1/AP-2 via LIG_deltaCOPI_diTrp_1).",
+    "experimental_methods": [
+      "native Holdup assay",
+      "LC-MS/MS proteomics (Orbitrap Exploris 480 and Orbitrap Astral DIA)",
+      "DIA-NN quantification and hyperbolic threshold filtering"
+    ],
+    "key_claim": "Native Holdup proteomics of 20 bacterial effector PBMs in HEK293 extracts validated 62 of 265 expressed fragmentomic PDZ-PBM pairs (recall rising from ~23% to 100% with fragmentomic pKd; PCC = 0.55) with only 9 newly detected interactions; deeper polarized Caco-2 Astral profiling identified EspX2 PBM binding to SNX27, PDLIM5/7, and AP-1/AP-2 subunits (via overlapping LIG_deltaCOPI_diTrp_1) and IpgD PBM binding to MPP7-DLG1-LIN7C, TJP1/2, PATJ, and MPDZ.",
+    "quantitative_or_control_evidence": "62/265 fragmentomic PDZ pairs significantly depleted in HEK293 native Holdup (only 9 not seen in fragmentomic Holdup; PCC = 0.55, forced linear R^2 = 0.27); 6/7 tested class 2 PBMs bound full-length PARD3; EspX2 bound PDLIM1/2/4/5/7 at mean Kds of 71, 12, 8, 6, and 46 uM (higher than endogenous SNX17 on PDLIM2/4/5); Caco-2 Astral increased coverage >2-fold to ~10,000 proteins.",
+    "section_locator": "Results, Figure 3b-f, pages 11-13",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Orthogonally validates fragmentomic affinities against full-length endogenous proteins in both HEK293 and intestinal polarized Caco-2 lysates using Orbitrap Exploris 480 and Astral DIA-MS, uncovering both PARD3/retromer/tight-junction targets and non-PDZ AP-1/AP-2 recruitment."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.10.02.755967",
+      "file_path": "t3epreprints/downloads/10.64898_2026.10.02.755967/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "Of these, 62 are significantly depleted in native Holdup experiments with the corresponding full-length proteins, with recall by native Holdup increasing from ~23 to 100% for increasing fragmentomic Holdup pKD thresholds (Figure 3e).",
+      "fields": {
+        "quantitative_or_control_evidence": {
+          "target_text": "Only 9 interactions detected via native Holdup were not observed for the corresponding PDZ-PBM pairs by fragmentomic Holdup",
+          "page_number": 11
+        },
+        "effector_names": {
+          "target_text": "we tested PBMs of effectors EspX2 and IpgD, from EPEC and Shigella flexneri, respectively",
+          "normalized": [
+            "Map",
+            "EspX2",
+            "IpgD"
+          ],
+          "page_number": 12
+        },
+        "host_targets_or_substrates": {
+          "target_text": "all three members of the stardust protein complex (MPP7-DLG1-LIN7C) were depleted for both HEK293 and polarized Caco2 cells.",
+          "normalized": [
+            "NHERF1",
+            "NHERF2",
+            "SNX27",
+            "PARD3",
+            "PDLIM5",
+            "PDLIM7",
+            "AP1M1",
+            "AP2M1",
+            "MPP7",
+            "DLG1",
+            "LIN7C",
+            "TJP1",
+            "TJP2",
+            "PATJ",
+            "MPDZ"
+          ],
+          "page_number": 12
+        },
+        "key_claim": {
+          "target_text": "EspX2 C-terminal harbors an additional motif (LIG_deltaCOPI_diTrp_1) known to bind with mid-micromolar affinities to the adaptor complexes medium subunit",
+          "page_number": 12
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.10.02.755967-C4",
+    "paper_id": "biorxiv_10.64898_2026.10.02.755967",
+    "preprint_id": "biorxiv_10.64898_2026.10.02.755967",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.10.02.755967",
+    "server": "biorxiv",
+    "v1_date": "2026-10-05",
+    "title": "A quantitative interactome map reveals affinity tailored hijacking of human cellular functions by resident and pathogenic bacteria",
+    "authors": [
+      "Fernandez-Macgregor J",
+      "Ilari L",
+      "Durbesson F",
+      "Audebert S",
+      "Camoin L",
+      "Morlet B",
+      "Millet V",
+      "Dela Vedova-Costa JM",
+      "Gaedke C",
+      "Kourilsky V",
+      "Bergogne L",
+      "Martinez E",
+      "Broggi A",
+      "Borg JP",
+      "Østergaard S",
+      "Travé G",
+      "Monsellier E",
+      "Brun C",
+      "Zanzoni A",
+      "Vincentelli R"
+    ],
+    "effector_names": [
+      "NleA"
+    ],
+    "bacterial_species": "Enteropathogenic Escherichia coli (EPEC)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "native Holdup proteomics of full-length NleA vs NleAΔPBM and NleA PBM in HEK293, Caco-2, and polarized Caco-2 extracts",
+      "U2OS co-transfection immunofluorescence colocalization (Opera Phenix confocal, Harmony v5.3)"
+    ],
+    "host_targets_or_substrates": [
+      "PDZK1",
+      "SNX27",
+      "DLG1",
+      "PDZD11",
+      "SNTA1",
+      "SNTB1",
+      "SNTB2",
+      "SEC24A-C",
+      "SEC23A-B",
+      "TRAPPC9",
+      "TRAPPC10",
+      "TRAPPC14",
+      "ATP4A",
+      "TGFBR3"
+    ],
+    "biochemical_activity_or_function": "C-terminal 10-aa PBM (TVDIIQETRV) of full-length EPEC NleA mediates interactions with 10 PDZ-containing proteins (strongest with PDZK1), vesicle-trafficking subunits (COPII SEC23/24 and TRAPPII TRAPPC9/10/14), and dystrophin-associated complex proteins, and drives PDZK1 colocalization in human cells.",
+    "experimental_methods": [
+      "recombinant full-length effector purification and BirA biotinylation",
+      "native Holdup LC-MS/MS proteomics",
+      "immunofluorescence colocalization microscopy",
+      "one-way ANOVA with Dunnett's multiple comparison test"
+    ],
+    "key_claim": "Full-length EPEC effector NleA requires its 10-amino-acid C-terminal PBM (TVDIIQETRV) across HEK293, Caco-2, and polarized Caco-2 extracts to deplete 10 of 19 NleA-PBM PDZ partners—strongest with PDZK1—alongside non-PDZ trafficking proteins (SEC24A-C, SEC23A-B, TRAPPC9, TRAPPC10, TRAPPC14), and GFP-NleA (but not GFP-NleAΔPBM) significantly increases colocalization with PDZK1-HA in U2OS cells.",
+    "quantitative_or_control_evidence": "NleA PBM depleted 17 PDZ proteins in polarized Caco-2 extracts (16 shared across HEK293 and Caco-2; 11 newly identified PDZ interactors); full-length NleA vs NleAΔPBM (Log2FC < -0.2, p < 0.05) recovered 10/19 PDZ partners plus non-PDZ COPII/TRAPPII proteins; U2OS co-transfection (N = 4, one-way ANOVA Dunnett's test) showed ***p < 0.001 increased Green/Red overlap for GFP-NleA + PDZK1-HA versus GFP control, and non-significant difference for GFP-NleAΔPBM.",
+    "section_locator": "Results, Figure 4a-f, pages 15-20",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Progresses from peptide fragmentomics to full-length NleA vs ΔPBM across three human cell-line extracts and in-cellula U2OS colocalization with statistical control, introducing EPEC NleA plus TRAPPII and PDZK1/MUC17 glycocalyx-linked targeting absent from T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.10.02.755967",
+      "file_path": "t3epreprints/downloads/10.64898_2026.10.02.755967/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "target_text": "Of 19 interactions detected for NleAPBM via native Holdup with PDZ containing human proteins, 10 of them were also depleted for full length NleA vs. NleAΔPBM.",
+      "fields": {
+        "effector_names": {
+          "target_text": "EPEC effector NleA and NleAΔPBM (deletion of last 10AA from C-terminal)",
+          "normalized": [
+            "NleA"
+          ],
+          "page_number": 15
+        },
+        "host_targets_or_substrates": {
+          "target_text": "new interactions with trafficking protein particle complex II subunits 9 (TRAPPC9),10 (TRAPPC10) and 14 (TRAPPC14)",
+          "normalized": [
+            "PDZK1",
+            "SNX27",
+            "DLG1",
+            "PDZD11",
+            "SNTA1",
+            "SNTB1",
+            "SNTB2",
+            "SEC24A-C",
+            "SEC23A-B",
+            "TRAPPC9",
+            "TRAPPC10",
+            "TRAPPC14",
+            "ATP4A",
+            "TGFBR3"
+          ],
+          "page_number": 16
+        },
+        "key_claim": {
+          "target_text": "The strongest identified interaction both for the PBM and for full length NleA, are with PDZK1",
+          "page_number": 17
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "confirming that the interaction between PDZK1 and NleA takes place inside the cell in a PBM-dependent manner.",
+          "page_number": 18
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.10.02.755967-C5",
+    "paper_id": "biorxiv_10.64898_2026.10.02.755967",
+    "preprint_id": "biorxiv_10.64898_2026.10.02.755967",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.10.02.755967",
+    "server": "biorxiv",
+    "v1_date": "2026-10-05",
+    "title": "A quantitative interactome map reveals affinity tailored hijacking of human cellular functions by resident and pathogenic bacteria",
+    "authors": [
+      "Fernandez-Macgregor J",
+      "Ilari L",
+      "Durbesson F",
+      "Audebert S",
+      "Camoin L",
+      "Morlet B",
+      "Millet V",
+      "Dela Vedova-Costa JM",
+      "Gaedke C",
+      "Kourilsky V",
+      "Bergogne L",
+      "Martinez E",
+      "Broggi A",
+      "Borg JP",
+      "Østergaard S",
+      "Travé G",
+      "Monsellier E",
+      "Brun C",
+      "Zanzoni A",
+      "Vincentelli R"
+    ],
+    "effector_names": [
+      "bacterial effectors with overlapping LIG_14-3-3_CterR_2 / PBM motifs"
+    ],
+    "bacterial_species": "Pathogenic and resident gut bacteria (201 PBM-bearing effector peptides tested in Holdup)",
+    "interaction_mode": "multi_kingdom_or_general",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "ELM motif overlap scanning across 201 tested effector PBMs",
+      "fragmentomic Holdup assay with 6/7 human 14-3-3 proteins vs PBM/pPBM peptides",
+      "native Holdup proteomics comparing unphosphorylated ERTIRITTF vs phosphorylated ERTIRITpTF"
+    ],
+    "host_targets_or_substrates": [
+      "14-3-3 proteins (beta, epsilon, eta, sigma, tau, zeta)",
+      "NHERF1",
+      "NHERF2",
+      "DLG1"
+    ],
+    "biochemical_activity_or_function": "Phosphorylation-gated molecular switch inside overlapping C-terminal effector SLiMs that toggles specificity from human PDZ domains to 14-3-3 proteins.",
+    "experimental_methods": [
+      "ELM motif scanning",
+      "fragmentomic Holdup with phosphopeptides",
+      "native Holdup LC-MS/MS proteomics"
+    ],
+    "key_claim": "Overlapping ELM motifs occur within the C-terminal PBMs of 172 of 201 tested bacterial effectors; phosphorylation of PBMs matching LIG_14-3-3_CterR_2 enables binding to all 6 tested human 14-3-3 proteins (undetectable for unphosphorylated PBMs), and native Holdup comparison of ERTIRITTF versus ERTIRITpTF switches depletion from NHERF1, NHERF2, and DLG1 exclusively to 14-3-3 proteins.",
+    "quantitative_or_control_evidence": "172/201 effector C-terminal PBMs harbor overlapping ELM targeting, docking, ligand, modification, degradation, or cleavage motifs (Fig. 5a); 6/7 human 14-3-3 isoforms (283-tau, 290-eta, 289-zeta, 288-epsilon, 286-sigma, 285-beta) bound phosphorylated pPBMs in fragmentomic Holdup (Fig. 5b) and were significantly depleted by ERTIRITpTF in native Holdup while PDZ interactions were undetectable (Fig. 5c).",
+    "section_locator": "Results, Figure 5a-c, pages 20-21",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Demonstrates across both fragmentomic and native-proteome Holdup assays that phosphorylation of overlapping bacterial C-terminal SLiMs executes a binary PDZ-to-14-3-3 partner switch, establishing a post-translational motif-switching mechanism not represented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.10.02.755967",
+      "file_path": "t3epreprints/downloads/10.64898_2026.10.02.755967/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "target_text": "overlapping motifs occur on the C-terminal of most effectors (172/201) for which we measured PDZ-PBM interactions",
+      "fields": {
+        "quantitative_or_control_evidence": {
+          "target_text": "quantified the interactions of 6/7 14-3-3 proteins against the regular PBM and the phosphorylated (pPBM) version",
+          "page_number": 20
+        },
+        "host_targets_or_substrates": {
+          "target_text": "For the regular PBM, interactions with NHERFs 1 and 2 and DLG1 were detected (Figure 5c top)",
+          "normalized": [
+            "14-3-3 proteins (beta, epsilon, eta, sigma, tau, zeta)",
+            "NHERF1",
+            "NHERF2",
+            "DLG1"
+          ],
+          "page_number": 20
+        },
+        "key_claim": {
+          "target_text": "all interactions detected with 14-3-3 proteins by Holdup were also significantly depleted by native Holdup (Figure 5c, bottom), while the interactions with PDZ domain-containing proteins were not detectable.",
+          "page_number": 21
+        }
+      }
+    }
+  }
+]

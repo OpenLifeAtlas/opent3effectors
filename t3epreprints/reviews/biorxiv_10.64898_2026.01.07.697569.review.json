@@ -1,0 +1,52 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.01.07.697569",
+  "doi": "10.64898/2026.01.07.697569",
+  "title": "Host CD59 Potentiates the Type III Secretion System in Yersinia pseudotuberculosis",
+  "server": "biorxiv",
+  "v1_date": "2026-01-07",
+  "bacterial_species": "Yersinia pseudotuberculosis strain YPIII",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens"
+  ],
+  "assay_systems": [
+    "HEK 293T cells (CRISPR CD59 KO, KOpCD59-WT/OE clones, siRNA knockdown)",
+    "HeLa cells (siRNA knockdown)",
+    "FITC LIVE/DEAD pore formation flow cytometry assay",
+    "YopE-TEM CCF4-AM β-lactamase translocation assay",
+    "ILYPP competitive blockade and PI-PLC GPI-anchor cleavage assays",
+    "anti-phosphotyrosine focal adhesion immunofluorescence and ImageJ quantification",
+    "CtxB-AF594 GM1 lipid raft imaging and flow cytometry",
+    "high-resolution LC-MS/MS untargeted lipidomics (LipidSearch, MetaboAnalyst 5.0, BioPAN)"
+  ],
+  "effector_names": [
+    "YopE",
+    "YopH",
+    "YopB",
+    "YopD",
+    "YopM",
+    "YopO",
+    "YopJ"
+  ],
+  "experimental_outputs_summary": "This preprint investigates how the host GPI-anchored membrane protein CD59 supports Type III secretion system (T3SS) pore formation and effector delivery by Yersinia pseudotuberculosis strain YPIII in human HEK 293T and HeLa cells. Both CRISPR-Cas9 CD59 knockout and stable CD59-overexpressing clones reduce YPIIIΔyopHMOJE pore formation relative to wild-type cells, and transient CD59 siRNA knockdown reduces cytosolic YopE-TEM translocation (CCF4-AM assay) from approximately 65% to 45% of gated cells (~50% lower 450/515 nm MFI ratio) as well as WT Yptb-induced focal adhesion disassembly. Competitive blockade with prepore-locked intermedilysin (ILYPP) and enzymatic removal of GPI-linked surface proteins via phospholipase C (PLC) leave T3SS pore formation unchanged, pointing to an indirect mechanism. Immunofluorescence tracking of GM1 (CtxB-AF594) and untargeted LC-MS/MS lipidomics link CD59 loss to dispersed GM1 localization upon WT Yptb contact, shifted phosphatidylcholine and phosphatidylethanolamine acyl-chain distributions, elevated SM(36:2), and reproducible lipid pathway flux shifts.",
+  "strengths": [
+    "Combines orthogonal T3SS functional readouts across HEK 293T and HeLa cells—FITC LIVE/DEAD pore formation (YPIIIΔ5 vs YPIIIΔB), ratiometric CCF4-AM YopE-TEM translocation (10,000 events per sample), and quantitative ImageJ anti-pTyr focal adhesion area analysis—with consistent directional effects of CD59 perturbation.",
+    "Includes two independent positive-controlled receptor-exclusion assays: recombinant ILYPP blockade confirmed to abolish 30 nM ILYWT pore formation and PI-PLC GPI-anchor cleavage verified by FLAER Alexa488 flow cytometry.",
+    "Pairs T3SS-controlled GM1 trafficking microscopy (WT vs YPIIIΔB and surface GM1 flow cytometry in Fig. S2) with untargeted LC-MS/MS lipidomics across two independent triplicate experiments analyzed by PCA, FDR-controlled SM comparisons, and BioPAN pathway flux mapping."
+  ],
+  "scope_and_context": "Relative to the T3Epedia baseline of 45 curated peer-reviewed studies (2018-2026), which focuses on bacterial effectors from genera including Salmonella, Shigella, Chlamydia, Vibrio, Edwardsiella, Chromobacterium, Lawsonia, Pseudomonas, Xanthomonas, Ralstonia, Acidovorax, Bradyrhizobium, Sinorhizobium, and Mesorhizobium, this preprint introduces Yersinia pseudotuberculosis and characterizes a host plasma-membrane protein (CD59) and lipidome state that potentiate T3SS translocon activity and effector delivery (YopE-TEM translocation and focal adhesion disruption).",
+  "quality_tier": "Strong Experimental",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "The methods reference Addgene plasmid #52961 (LentiCRISPRv2) and the analysis tools FlowJo, ImageJ, LipidSearch, MetaboAnalyst 5.0, and LIPIDMAPS BioPAN; newly generated lipidomics deposition identifiers or custom ImageJ macro URLs are absent from the preprint text."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Solid multi-assay cell-biology and lipidomics evidence in HEK 293T and HeLa models links CD59 expression homeostasis, GM1 microdomain trafficking, and phospholipid/sphingomyelin composition to efficient Y. pseudotuberculosis T3SS pore formation and effector delivery, extending the T3Epedia baseline into Yersinia and host plasma-membrane lipid dynamics."
+  }
+}

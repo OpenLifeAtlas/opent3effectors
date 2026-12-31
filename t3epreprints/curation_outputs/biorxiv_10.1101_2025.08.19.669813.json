@@ -1,0 +1,819 @@
+[
+  {
+    "paper_id": "biorxiv_10.1101_2025.08.19.669813",
+    "preprint_id": "biorxiv_10.1101_2025.08.19.669813",
+    "claim_id": "biorxiv_10.1101_2025.08.19.669813-C1",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2025.08.19.669813",
+    "server": "biorxiv",
+    "v1_date": "2025-08-19",
+    "pub_date": "2025-08-19",
+    "pub_year": 2025,
+    "title": "Virotrap Reveals Salmonella SopB as A Ubiquitinated Cargo for Host ESCRT-0",
+    "authors": [
+      "De Meyer M",
+      "Verhee A",
+      "Grzesik H",
+      "De Sutter D",
+      "Huyghe J",
+      "Delhaye L",
+      "Van de Steene T",
+      "Fijalkowski I",
+      "Jonckheere V",
+      "Meuris L",
+      "Bertrand MJ",
+      "Van Damme P",
+      "Stévenin V",
+      "Eyckerman S"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293T Virotrap virus-like particle (VLP) LFQ-MS interactomics"
+    ],
+    "effector_names": [
+      "SopB"
+    ],
+    "host_targets_or_substrates": [
+      "HGS",
+      "STAM",
+      "STAM2",
+      "HD-PTP (PTPN23)",
+      "Endofin (ZFYVE16)",
+      "VPS26A",
+      "VPS29",
+      "VPS35",
+      "SNX2",
+      "SNX3",
+      "SNX9",
+      "SNX18",
+      "SNX27",
+      "EXOC1",
+      "EXOC2",
+      "EXOC3",
+      "EXOC4",
+      "CLTA",
+      "CLTB",
+      "CLTC"
+    ],
+    "biochemical_activity_or_function": "Associates with the ESCRT-0 core complex (HGS, STAM, STAM2) independently of phosphoinositide phosphatase activity, while selectively enriching ESCRT-0 accessory proteins (HD-PTP, Endofin), retromer, sorting nexins, exocyst, and clathrin complexes in a catalytic-activity-dependent manner",
+    "experimental_methods": [
+      "Virotrap VLP trapping",
+      "anti-FLAG immunoprecipitation",
+      "LFQ-LC-MS/MS proteomics",
+      "site-directed mutagenesis (C460S, K527A)",
+      "immunoblotting",
+      "STRING Gene Ontology enrichment"
+    ],
+    "key_claim": "In HEK293T Virotrap LFQ-MS profiling, Gag-SopB WT differentially enriches 478 human proteins relative to Gag-eDHFR control, including 47 endosomal proteins and the entire ESCRT-0 complex (HGS, STAM, STAM2) plus accessory proteins HD-PTP and Endofin; whereas HD-PTP, Endofin, sorting nexins (SNX2/3/9/18/27), retromer (VPS26A/29/35), exocyst (EXOC1-4), and clathrin chains (CLTA/B/C) are selectively enriched with WT relative to catalytically inactive SopB-C460S and reduced-activity SopB-K527A, core ESCRT-0 subunits HGS, STAM, and STAM2 are enriched independently of SopB catalytic activity.",
+    "quantitative_or_control_evidence": "478 differentially abundant human proteins vs Gag-eDHFR (limma, p < 0.05; 4 replicates per condition; 1% FDR), 47 endosomal proteins (GO:0005768), and 86 proteins significantly enriched in WT vs C460S; WT, C460S, and K527A profiles share 131 hits in Results text (133 in Fig. 1i Venn) with 333 WT-specific hits in Results text (331 in Fig. 1i Venn).",
+    "section_locator": "Results, Figure 1a-j, Supplementary Figure 1, pages 4-5, 27-28, 34",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "extends_existing_effector",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Comparative Virotrap LFQ-MS with Gag-eDHFR control and two catalytic mutants (C460S, K527A) extends T3Epedia's genetic coverage of SopB (PMC5862521) to a lysis-free endosomal interactome distinguishing catalytic-independent ESCRT-0 association from catalytic-dependent accessory and trafficking complexes."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.1101_2025.08.19.669813",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.1101_2025.08.19.669813/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "In total, 478 human proteins showed differential abundance in VLPs containing SopB versus control (Fig. 1b).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In contrast, HGS, STAM and STAM2 were enriched independently of SopB catalytic activity, suggesting a two-step interaction of SopB with the ESCRT",
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.5276,
+            "width": 0.7715,
+            "height": 0.0422
+          },
+          "rects": [
+            {
+              "x": 0.4288,
+              "y": 0.5276,
+              "width": 0.4572,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5519,
+              "width": 0.7661,
+              "height": 0.018
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Gag-SopB VLPs demonstrated significant enrichment of 47 endosomal proteins (Fig. 1b, c)",
+          "page_number": 4,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6593,
+            "width": 0.7717,
+            "height": 0.0428
+          },
+          "rects": [
+            {
+              "x": 0.7543,
+              "y": 0.6593,
+              "width": 0.1318,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.684,
+              "width": 0.6183,
+              "height": 0.0181
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella Typhimurium SL1344 genomic DNA was extracted as described in [32] and served as a template for sopB coding sequence amplification.",
+          "page_number": 12,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2203,
+            "width": 0.7713,
+            "height": 0.0422
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2203,
+              "width": 0.7713,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2445,
+              "width": 0.374,
+              "height": 0.0179
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "This comparison revealed 86 significantly enriched hits for the WT effector form, including multiple sorting nexins (SNX2, SNX3, SNX9, SNX18, and SNX27)",
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1639,
+            "width": 0.7715,
+            "height": 0.0661
+          },
+          "rects": [
+            {
+              "x": 0.65,
+              "y": 0.1639,
+              "width": 0.236,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1882,
+              "width": 0.7712,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2121,
+              "width": 0.2292,
+              "height": 0.0179
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "all three subunits of the ESCRT-0 complex, namely HGS, STAM and STAM2, as well as the accessory ESCRT proteins HD",
+          "page_number": 4,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7087,
+            "width": 0.7715,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.4886,
+              "y": 0.7087,
+              "width": 0.3974,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7328,
+              "width": 0.5975,
+              "height": 0.018
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "biorxiv_10.1101_2025.08.19.669813",
+    "preprint_id": "biorxiv_10.1101_2025.08.19.669813",
+    "claim_id": "biorxiv_10.1101_2025.08.19.669813-C2",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2025.08.19.669813",
+    "server": "biorxiv",
+    "v1_date": "2025-08-19",
+    "pub_date": "2025-08-19",
+    "pub_year": 2025,
+    "title": "Virotrap Reveals Salmonella SopB as A Ubiquitinated Cargo for Host ESCRT-0",
+    "authors": [
+      "De Meyer M",
+      "Verhee A",
+      "Grzesik H",
+      "De Sutter D",
+      "Huyghe J",
+      "Delhaye L",
+      "Van de Steene T",
+      "Fijalkowski I",
+      "Jonckheere V",
+      "Meuris L",
+      "Bertrand MJ",
+      "Van Damme P",
+      "Stévenin V",
+      "Eyckerman S"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293T NanoBiT split-luciferase assay",
+      "inducible HeLa-HGS-mScarlet live Airyscan confocal microscopy"
+    ],
+    "effector_names": [
+      "SopB",
+      "SopE2"
+    ],
+    "host_targets_or_substrates": [
+      "HGS",
+      "STAM",
+      "STAM2"
+    ],
+    "biochemical_activity_or_function": "Directly associates with ESCRT-0 subunits HGS, STAM, and STAM2 in living mammalian cells and co-localizes exclusively with HGS-positive vesicles and macropinosome membrane microdomains",
+    "experimental_methods": [
+      "NanoBiT split-luciferase complementation",
+      "lentiviral inducible cell line generation",
+      "live-cell Airyscan confocal microscopy",
+      "fluorescence intensity profile co-localization analysis"
+    ],
+    "key_claim": "In HEK293T NanoBiT split-luciferase assays, LgBiT-tagged SopB produces significantly higher luminescence with both N- and C-terminally SmBiT-tagged HGS, STAM, and STAM2 than with SmBiT-HaloTag control; in doxycycline-inducible HeLa-HGS-mScarlet cells, EGFP-SopB co-localizes exclusively with HGS-positive vesicles and macropinosome membrane microdomains, whereas dispersed cytosolic SopE2-EGFP induces macropinosomes that recruit HGS independently of SopB.",
+    "quantitative_or_control_evidence": "NanoBiT: 3 technical replicates representing 3 independent repeats, one-way ANOVA (***p < 0.001, ****p < 0.0001) vs SmBiT-HaloTag control; confocal co-localization: 26 cells across 3 independent experiments, unpaired t-test (****p < 0.0001) comparing SopB vs SopE2.",
+    "section_locator": "Results, Figure 2a-f, pages 5-6, 29-30",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "extends_existing_effector",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Orthogonal NanoBiT complementation across all fusion orientations and quantitative Airyscan live imaging with HaloTag and SopE2 controls corroborate SopB-ESCRT-0 association and microdomain co-localization in human cells."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.1101_2025.08.19.669813",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.1101_2025.08.19.669813/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "We observed high relative luminescence for all ESCRT-0 proteins with SopB demonstrating direct interaction between these host and Salmonella proteins (Fig. 2c).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Strikingly, SopB was exclusively observed in HGS-positive areas. Especially, macropinosome membrane microdomains with high SopB fluorescent intensity co-localized with microdomains with high HGS fluorescent intensity (Fig. 2f).",
+          "page_number": 6,
+          "box": {
+            "x": 0.1144,
+            "y": 0.5043,
+            "width": 0.7715,
+            "height": 0.0666
+          },
+          "rects": [
+            {
+              "x": 0.558,
+              "y": 0.5043,
+              "width": 0.3279,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5284,
+              "width": 0.7714,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5529,
+              "width": 0.7715,
+              "height": 0.0179
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Similar to SopB, SopE2 induced the formation of macropinosomes where HGS is recruited, showing that HGS recruitment at macropinosomes, per se, does not require SopB.",
+          "page_number": 6,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4315,
+            "width": 0.7716,
+            "height": 0.0421
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.4315,
+              "width": 0.7716,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.4556,
+              "width": 0.5638,
+              "height": 0.018
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella Typhimurium SL1344 genomic DNA was extracted as described in [32] and served as a template for sopB coding sequence amplification.",
+          "page_number": 12,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2203,
+            "width": 0.7713,
+            "height": 0.0422
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2203,
+              "width": 0.7713,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2445,
+              "width": 0.374,
+              "height": 0.0179
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data were collected from 26 cells from three independent experiments. Statistical significance was determined using an unpaired t-test (****p-value < 0.0001).",
+          "page_number": 30,
+          "box": {
+            "x": 0.1732,
+            "y": 0.4522,
+            "width": 0.7125,
+            "height": 0.0549
+          },
+          "rects": [
+            {
+              "x": 0.6583,
+              "y": 0.4522,
+              "width": 0.2274,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1732,
+              "y": 0.4706,
+              "width": 0.7122,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1732,
+              "y": 0.4891,
+              "width": 0.3078,
+              "height": 0.0179
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "HGS, STAM and STAM2 were genetically fused in both orientations to the NanoLuc C-terminal small fragment (SmBiT), whereas SopB was fused to the larger N-terminal fragment (LgBiT) (Fig. 2b).",
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.8254,
+            "width": 0.7716,
+            "height": 0.067
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.8254,
+              "width": 0.7715,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.8499,
+              "width": 0.7716,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.8745,
+              "width": 0.0359,
+              "height": 0.0179
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "biorxiv_10.1101_2025.08.19.669813",
+    "preprint_id": "biorxiv_10.1101_2025.08.19.669813",
+    "claim_id": "biorxiv_10.1101_2025.08.19.669813-C3",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2025.08.19.669813",
+    "server": "biorxiv",
+    "v1_date": "2025-08-19",
+    "pub_date": "2025-08-19",
+    "pub_year": 2025,
+    "title": "Virotrap Reveals Salmonella SopB as A Ubiquitinated Cargo for Host ESCRT-0",
+    "authors": [
+      "De Meyer M",
+      "Verhee A",
+      "Grzesik H",
+      "De Sutter D",
+      "Huyghe J",
+      "Delhaye L",
+      "Van de Steene T",
+      "Fijalkowski I",
+      "Jonckheere V",
+      "Meuris L",
+      "Bertrand MJ",
+      "Van Damme P",
+      "Stévenin V",
+      "Eyckerman S"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "inducible HeLa-HGS-mScarlet human epithelial cell infection with live S. Typhimurium SL1344",
+      "siRNA knockdown of HGS in HeLa cells"
+    ],
+    "effector_names": [
+      "SopB"
+    ],
+    "host_targets_or_substrates": [
+      "HGS"
+    ],
+    "biochemical_activity_or_function": "Promotes recruitment of host ESCRT-0 subunit HGS to the Salmonella-containing vacuole (SCV) during epithelial infection without being required for HGS recruitment to infection-associated macropinosomes (IAMs)",
+    "experimental_methods": [
+      "live-cell bacterial infection (MOI 20)",
+      "spinning-disk time-lapse confocal microscopy",
+      "fluorescent dextran IAM labeling",
+      "siRNA gene silencing",
+      "anti-FLAG immunofluorescence microscopy"
+    ],
+    "key_claim": "During infection of inducible HeLa-HGS-mScarlet cells with S. Typhimurium SL1344, HGS is recruited to nearly all SCVs and approximately 75% of dextran-positive IAMs; deleting sopB reduces HGS recruitment to SCVs by approximately one fourth without significantly changing IAM recruitment, whereas siRNA depletion of HGS leaves SCV/IAM formation and SopB-Flag localization at the SCV unaltered.",
+    "quantitative_or_control_evidence": "Over 180 SCVs and over 180 IAMs scored across 3 independent experiments (mean ± SEM; Fig. 3c shows ~94% WT vs ~65% ΔsopB HGS-positive SCVs, unpaired t-test ***p < 0.001; Fig. 3d IAMs ~70-75%, ns); siRNA depletion for 72 h evaluated with PI(3)P biosensor 2xFYVE and SL1344(SopB-Flag)-dsRed fixed at 30 min p.i.",
+    "section_locator": "Results, Figure 3a-e, Supplementary Figure 2, pages 6-7, 31-32, 34",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "extends_existing_effector",
+      "utility_scope": "taxon_specific",
+      "rationale": "Direct live-cell infection of human HeLa epithelial cells with SL1344 WT and ΔsopB (scoring >180 SCVs and >180 IAMs across three repeats) paired with reciprocal HGS siRNA silencing establishes unidirectional SopB-promoted HGS recruitment specifically at SCVs."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.1101_2025.08.19.669813",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.1101_2025.08.19.669813/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "resulted in approximately a fourth reduction in HGS recruitment to SCVs (Fig. 3c), but did not significantly impacted HGS recruitment at IAMs (Fig. 3d).",
+      "fields": {
+        "key_claim": {
+          "target_text": "We did not observe any alterations of SopB localization to the SCV upon HGS depletion (Fig. 3e).",
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3355,
+            "width": 0.7715,
+            "height": 0.0423
+          },
+          "rects": [
+            {
+              "x": 0.2658,
+              "y": 0.3355,
+              "width": 0.6202,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3599,
+              "width": 0.1541,
+              "height": 0.0179
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "cells infected with fluorescent WT Salmonella (SL1344-WT) or Salmonella lacking SopB (SL1344-",
+          "page_number": 6,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7799,
+            "width": 0.7715,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.7799,
+              "width": 0.7715,
+              "height": 0.0179
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "cells infected with fluorescent WT Salmonella (SL1344-WT) or Salmonella lacking SopB (SL1344-",
+          "page_number": 6,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7799,
+            "width": 0.7715,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.7799,
+              "width": 0.7715,
+              "height": 0.0179
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Over 180 SCVs were scored across three independent experiments (mean ± SEM). Statistical significance was determined using an unpaired t-test ***p < 0.001).",
+          "page_number": 32,
+          "box": {
+            "x": 0.1732,
+            "y": 0.3509,
+            "width": 0.7127,
+            "height": 0.0365
+          },
+          "rects": [
+            {
+              "x": 0.2189,
+              "y": 0.3509,
+              "width": 0.667,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1732,
+              "y": 0.3694,
+              "width": 0.595,
+              "height": 0.018
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Overall, HGS accumulation was observed on almost all SCVs",
+          "page_number": 6,
+          "box": {
+            "x": 0.3917,
+            "y": 0.8539,
+            "width": 0.4944,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.3917,
+              "y": 0.8539,
+              "width": 0.4944,
+              "height": 0.0179
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "biorxiv_10.1101_2025.08.19.669813",
+    "preprint_id": "biorxiv_10.1101_2025.08.19.669813",
+    "claim_id": "biorxiv_10.1101_2025.08.19.669813-C4",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2025.08.19.669813",
+    "server": "biorxiv",
+    "v1_date": "2025-08-19",
+    "pub_date": "2025-08-19",
+    "pub_year": 2025,
+    "title": "Virotrap Reveals Salmonella SopB as A Ubiquitinated Cargo for Host ESCRT-0",
+    "authors": [
+      "De Meyer M",
+      "Verhee A",
+      "Grzesik H",
+      "De Sutter D",
+      "Huyghe J",
+      "Delhaye L",
+      "Van de Steene T",
+      "Fijalkowski I",
+      "Jonckheere V",
+      "Meuris L",
+      "Bertrand MJ",
+      "Van Damme P",
+      "Stévenin V",
+      "Eyckerman S"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293T Virotrap diGly-remnant proteomics",
+      "HEK293T NanoBiT split-luciferase assay with HGS domain deletion mutants"
+    ],
+    "effector_names": [
+      "SopB"
+    ],
+    "host_targets_or_substrates": [
+      "HGS (UIM and VHS ubiquitin-binding domains)",
+      "ubiquitin"
+    ],
+    "biochemical_activity_or_function": "Undergoes catalytic-activity-independent lysine ubiquitination (including K19, K41, K93, and K541) and engages host ESCRT-0 primarily via the HGS UIM domain with additive contribution from the VHS ubiquitin-binding domain",
+    "experimental_methods": [
+      "diGly (K-ε-GG) remnant LC-MS/MS proteomics",
+      "HGS domain deletion mutagenesis (ΔVHS, ΔUIM, ΔVHSΔUIM, ΔPR)",
+      "immunoblotting",
+      "NanoBiT split-luciferase complementation"
+    ],
+    "key_claim": "DiGly-remnant analysis of Virotrap MS datasets detects ubiquitination of SopB at K19, K41, K93, and K541 (alongside subset detection at K200 and K257 in Fig. 4a) independently of SopB catalytic activity; in HEK293T NanoBiT assays with immunoblotted HGS domain-deletion mutants, deletion of UIM markedly reduces—and combined deletion of VHS and UIM drastically reduces—SopB–HGS luminescence, whereas individual VHS or PR deletions preserve interaction signal.",
+    "quantitative_or_control_evidence": "Fig. 4a heatmap across 4 replicates each of WT, C460S, and K527A; Fig. 4c anti-V5 immunoblot verifying expression of HGS WT (91 kDa), ΔVHS (89 kDa), ΔUIM (86 kDa), ΔVHSΔUIM (74 kDa), and ΔPR (72 kDa) with tubulin loading control; Fig. 4d one-way ANOVA (p < 0.0001) with HaloTag and mock controls.",
+    "section_locator": "Results, Figure 4a-d, pages 7-8, 33",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Combining catalytic-independent diGly ubiquitination site mapping with an immunoblotted HGS domain-deletion NanoBiT panel reveals bacterial effector engagement of host ESCRT-0 ubiquitin-binding motifs (UIM/VHS), a host-cargo mimicry paradigm not represented in the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.1101_2025.08.19.669813",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.1101_2025.08.19.669813/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "confirmed previously reported ubiquitination of SopB at multiple lysines: K19, K41, K93 and K541 [24, 44, 45]",
+      "fields": {
+        "key_claim": {
+          "target_text": "VHS deletion alone did not lead to a noticeable effect on the luminescent readout, whereas ∆UIM markedly reduced the signal, indicating that the HGS-UIM is the primary determinant for SopB binding.",
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.849,
+            "width": 0.7714,
+            "height": 0.0422
+          },
+          "rects": [
+            {
+              "x": 0.3243,
+              "y": 0.849,
+              "width": 0.5615,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.8731,
+              "width": 0.7714,
+              "height": 0.0182
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Notably, these ubiquitinations appeared independent of SopB catalytic activity in our Virotrap assay.",
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6064,
+            "width": 0.7716,
+            "height": 0.0421
+          },
+          "rects": [
+            {
+              "x": 0.1977,
+              "y": 0.6064,
+              "width": 0.6882,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6305,
+              "width": 0.12,
+              "height": 0.018
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella Typhimurium SL1344 genomic DNA was extracted as described in [32] and served as a template for sopB coding sequence amplification.",
+          "page_number": 12,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2203,
+            "width": 0.7713,
+            "height": 0.0422
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2203,
+              "width": 0.7713,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2445,
+              "width": 0.374,
+              "height": 0.0179
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Immunoblot analysis of SmBiT-V5-tagged HGS constructs expressed in HEK293T cells. Tubulin was used as a loading control.",
+          "page_number": 33,
+          "box": {
+            "x": 0.1732,
+            "y": 0.641,
+            "width": 0.7125,
+            "height": 0.0362
+          },
+          "rects": [
+            {
+              "x": 0.1732,
+              "y": 0.641,
+              "width": 0.7125,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1732,
+              "y": 0.6593,
+              "width": 0.2997,
+              "height": 0.0179
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "four HGS domain deletion mutants were constructed including removal of the VHS (Vps-27, Hrs and STAM) ubiquitin-binding domain, ubiquitin-interacting motif (UIM) domain, and a proline-rich region (PR)",
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.727,
+            "width": 0.7715,
+            "height": 0.0666
+          },
+          "rects": [
+            {
+              "x": 0.2813,
+              "y": 0.727,
+              "width": 0.6046,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7511,
+              "width": 0.7713,
+              "height": 0.0179
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7757,
+              "width": 0.237,
+              "height": 0.018
+            }
+          ]
+        }
+      }
+    }
+  }
+]

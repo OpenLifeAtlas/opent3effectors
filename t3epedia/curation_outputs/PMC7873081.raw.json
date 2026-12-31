@@ -1,0 +1,402 @@
+[
+  {
+    "claim_id": "PMC7873081-C1",
+    "paper_id": "PMC7873081",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-021-21186-4",
+    "pmid": "33563986",
+    "pmcid": "PMC7873081",
+    "title": "Salmonella Typhimurium reprograms macrophage metabolism via T3SS effector SopE2 to promote intracellular replication and virulence.",
+    "authors": [
+      "Jiang L",
+      "Wang P",
+      "Song X",
+      "Zhang H",
+      "Ma S",
+      "Wang J",
+      "Li W",
+      "Lv R",
+      "Liu X",
+      "Ma S",
+      "Yan J",
+      "Zhou H",
+      "Huang D",
+      "Cheng Z",
+      "Yang C",
+      "Feng L",
+      "Wang L"
+    ],
+    "journal": "Nature communications",
+    "pub_date": "2021-02-09",
+    "pub_year": 2021,
+    "effector_names": ["SopE2"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": ["mouse peritoneal macrophage (PM) infection"],
+    "host_targets_or_substrates": ["Phgdh"],
+    "biochemical_activity_or_function": "Repression of host macrophage serine synthesis enzyme phgdh transcription and protein expression without affecting glycolytic genes pfkfb3 or slc2a1",
+    "experimental_methods": ["gene deletion", "genetic complementation", "RT-qPCR", "immunoblotting"],
+    "key_claim": "The SPI-1 T3SS effector SopE2 is required to repress phgdh transcription and Phgdh protein expression in S. Typhimurium-infected mouse peritoneal macrophages, whereas other tested SPI-1 effector mutants and the SPI-2 mutant still repressed phgdh.",
+    "quantitative_or_control_evidence": "Compared with wt STM and sopE2-complemented strains, the sopE2 mutant failed to repress phgdh while leaving pfkfb3 and slc2a1 transcription unaffected (Fig. 4a-c, Supplementary Fig. 4a; n = 3 independent experiments).",
+    "section_locator": "Results, Fig. 4a-c, Supplementary Fig. 4a, page 7",
+    "data_accessions_or_code": ["SRA:PRJNA561041", "MetaboLights:MTBLS2347"],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC7873081",
+      "file_path": "t3epedia/downloads/PMC7873081/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "The sopE2 mutant did not repress phgdh transcription in PMs, but other SPI-1 effector gene mutants did (Fig. 4b), and complementing the sopE2 mutant with sopE2 repressed phgdh transcription and expression in PMs to a level comparable to that in wt STM-infected PMs (Fig. 4b, c).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The sopE2 mutant did not repress phgdh transcription in PMs, but other SPI-1 effector gene mutants did (Fig. 4b), and complementing the sopE2 mutant with sopE2 repressed phgdh transcription and expression in PMs to a level comparable to that in wt STM-infected PMs (Fig. 4b, c).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "SPI-1 effector SopE2",
+          "normalized": ["SopE2"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "STM strain ATCC 14028 s was used as the wild-type (wt) strain throughout this study",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+          "page_number": 14
+        },
+        "host_targets_or_substrates": {
+          "target_text": "repressed phgdh transcription and expression in PMs",
+          "normalized": ["Phgdh"],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "repress macrophage serine synthesis",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "transcription of the two key glycolytic genes, pfkfb3 and slc2a1, was unaffected by the mutation of sopE2 (Supplementary Fig. 4a).",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7873081-C2",
+    "paper_id": "PMC7873081",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-021-21186-4",
+    "pmid": "33563986",
+    "pmcid": "PMC7873081",
+    "title": "Salmonella Typhimurium reprograms macrophage metabolism via T3SS effector SopE2 to promote intracellular replication and virulence.",
+    "authors": [
+      "Jiang L",
+      "Wang P",
+      "Song X",
+      "Zhang H",
+      "Ma S",
+      "Wang J",
+      "Li W",
+      "Lv R",
+      "Liu X",
+      "Ma S",
+      "Yan J",
+      "Zhou H",
+      "Huang D",
+      "Cheng Z",
+      "Yang C",
+      "Feng L",
+      "Wang L"
+    ],
+    "journal": "Nature communications",
+    "pub_date": "2021-02-09",
+    "pub_year": 2021,
+    "effector_names": ["SopE2"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": ["RAW264.7 macrophage cell line ectopic expression", "mouse peritoneal macrophage (PM) infection"],
+    "host_targets_or_substrates": ["Phgdh", "3-phosphoglycerate (3PG)", "serine"],
+    "biochemical_activity_or_function": "Suppression of macrophage serine synthesis leading to intracellular 3-phosphoglycerate (3PG) accumulation",
+    "experimental_methods": ["ectopic overexpression", "gene deletion", "RT-qPCR", "immunoblotting", "metabolite quantification"],
+    "key_claim": "Overexpression of sopE2 in RAW264.7 cells reduces phgdh transcription and protein expression, and infection of mouse peritoneal macrophages with the sopE2 mutant lowers intracellular 3PG and raises serine levels relative to wild-type infection.",
+    "quantitative_or_control_evidence": "sopE2-overexpressing RAW264.7 cells versus control and sopE2 mutant-infected versus wt STM-infected PMs at 8 hpi (Fig. 4d-f; n = 3 independent experiments).",
+    "section_locator": "Results, Fig. 4d-f, page 7",
+    "data_accessions_or_code": ["SRA:PRJNA561041", "MetaboLights:MTBLS2347"],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC7873081",
+      "file_path": "t3epedia/downloads/PMC7873081/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "sopE2 overexpression in RAW264.7 cells decreased phgdh transcription and expression (Fig. 4d, e), whereas PMs infected with the sopE2 mutant exhibited decreased intracellular 3PG levels and increased intracellular serine levels compared with PMs infected with wt STM (Fig. 4f).",
+      "fields": {
+        "key_claim": {
+          "target_text": "sopE2 overexpression in RAW264.7 cells decreased phgdh transcription and expression (Fig. 4d, e), whereas PMs infected with the sopE2 mutant exhibited decreased intracellular 3PG levels and increased intracellular serine levels compared with PMs infected with wt STM (Fig. 4f).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "sopE2 overexpression",
+          "normalized": ["SopE2"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "STM strain ATCC 14028 s was used as the wild-type (wt) strain throughout this study",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+          "page_number": 14
+        },
+        "host_targets_or_substrates": {
+          "target_text": "decreased intracellular 3PG levels and increased intracellular serine levels",
+          "normalized": ["Phgdh", "3-phosphoglycerate (3PG)", "serine"],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "suppression of macrophage serine synthesis",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "compared with PMs infected with wt STM (Fig. 4f).",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7873081-C3",
+    "paper_id": "PMC7873081",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-021-21186-4",
+    "pmid": "33563986",
+    "pmcid": "PMC7873081",
+    "title": "Salmonella Typhimurium reprograms macrophage metabolism via T3SS effector SopE2 to promote intracellular replication and virulence.",
+    "authors": [
+      "Jiang L",
+      "Wang P",
+      "Song X",
+      "Zhang H",
+      "Ma S",
+      "Wang J",
+      "Li W",
+      "Lv R",
+      "Liu X",
+      "Ma S",
+      "Yan J",
+      "Zhou H",
+      "Huang D",
+      "Cheng Z",
+      "Yang C",
+      "Feng L",
+      "Wang L"
+    ],
+    "journal": "Nature communications",
+    "pub_date": "2021-02-09",
+    "pub_year": 2021,
+    "effector_names": ["SopE2"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": ["mouse peritoneal macrophage (PM) infection"],
+    "host_targets_or_substrates": ["3-phosphoglycerate (3PG)"],
+    "biochemical_activity_or_function": "Promotion of intracellular bacterial replication in macrophages via host 3PG accumulation",
+    "experimental_methods": ["gene deletion", "genetic complementation", "gentamicin protection replication assay", "metabolite supplementation"],
+    "key_claim": "Deletion of sopE2 significantly reduces S. Typhimurium intracellular replication in mouse peritoneal macrophages compared with wild-type bacteria, and exogenous 3PG supplementation increases replication of the sopE2 mutant.",
+    "quantitative_or_control_evidence": "Replication of wt, sopE2 mutant, and sopE2-complemented strains in PMs in the presence or absence of 1 mM 3PG (Fig. 4g, h; n = 3 independent experiments).",
+    "section_locator": "Results, Fig. 4g-h, pages 7 and 9",
+    "data_accessions_or_code": ["SRA:PRJNA561041", "MetaboLights:MTBLS2347"],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC7873081",
+      "file_path": "t3epedia/downloads/PMC7873081/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Finally, sopE2 mutant replication in PMs was significantly reduced compared with wt STM replication in PMs (Fig. 4g), but was increased by exogenous 3PG addition (Fig. 4h).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Finally, sopE2 mutant replication in PMs was significantly reduced compared with wt STM replication in PMs (Fig. 4g), but was increased by exogenous 3PG addition (Fig. 4h).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "sopE2 mutant",
+          "normalized": ["SopE2"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "STM strain ATCC 14028 s was used as the wild-type (wt) strain throughout this study",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+          "page_number": 14
+        },
+        "host_targets_or_substrates": {
+          "target_text": "exogenous 3PG addition (Fig. 4h)",
+          "normalized": ["3-phosphoglycerate (3PG)"],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SopE2 is the factor responsible for suppression of macrophage serine synthesis.",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "in the presence or absence of 1 mM 3PG",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7873081-C4",
+    "paper_id": "PMC7873081",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-021-21186-4",
+    "pmid": "33563986",
+    "pmcid": "PMC7873081",
+    "title": "Salmonella Typhimurium reprograms macrophage metabolism via T3SS effector SopE2 to promote intracellular replication and virulence.",
+    "authors": [
+      "Jiang L",
+      "Wang P",
+      "Song X",
+      "Zhang H",
+      "Ma S",
+      "Wang J",
+      "Li W",
+      "Lv R",
+      "Liu X",
+      "Ma S",
+      "Yan J",
+      "Zhou H",
+      "Huang D",
+      "Cheng Z",
+      "Yang C",
+      "Feng L",
+      "Wang L"
+    ],
+    "journal": "Nature communications",
+    "pub_date": "2021-02-09",
+    "pub_year": 2021,
+    "effector_names": ["SopE2"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": ["HeLa cell infection", "siRNA knockdown"],
+    "host_targets_or_substrates": ["Cdc42", "Phgdh", "3-phosphoglycerate (3PG)"],
+    "biochemical_activity_or_function": "Cdc42-dependent repression of phgdh transcription, promoting intracellular 3PG accumulation and bacterial replication",
+    "experimental_methods": ["siRNA knockdown", "immunoblotting", "RT-qPCR", "metabolite quantification", "gentamicin protection replication assay", "metabolite supplementation"],
+    "key_claim": "Cdc42 knockdown in HeLa cells significantly increases phgdh transcription while reducing intracellular 3PG levels and S. Typhimurium replication, which is rescued by exogenous 3PG addition, supporting a SopE2-Cdc42 mechanism for serine synthesis repression.",
+    "quantitative_or_control_evidence": "siRNA knockdown of Cdc42 achieved a 70% reduction compared with control siRNA (Fig. 4i-m; n = 3 independent experiments).",
+    "section_locator": "Results, Fig. 4i-m, page 7",
+    "data_accessions_or_code": ["SRA:PRJNA561041", "MetaboLights:MTBLS2347"],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC7873081",
+      "file_path": "t3epedia/downloads/PMC7873081/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "siRNA knockdown of Cdc42 (70% reduction; Fig. 4i) significantly increased phgdh gene transcription in HeLa cells (Fig. 4j), whereas both the intracellular 3PG level and intracellular bacterial replication were significantly reduced in Cdc42 siRNA-treated cells (Fig. 4k, l).",
+      "fields": {
+        "key_claim": {
+          "target_text": "siRNA knockdown of Cdc42 (70% reduction; Fig. 4i) significantly increased phgdh gene transcription in HeLa cells (Fig. 4j), whereas both the intracellular 3PG level and intracellular bacterial replication were significantly reduced in Cdc42 siRNA-treated cells (Fig. 4k, l).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "SopE2-mediated Cdc42 mechanism",
+          "normalized": ["SopE2"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "STM strain ATCC 14028 s was used as the wild-type (wt) strain throughout this study",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+          "page_number": 14
+        },
+        "host_targets_or_substrates": {
+          "target_text": "host Rho GTPase Cdc42",
+          "normalized": ["Cdc42", "Phgdh", "3-phosphoglycerate (3PG)"],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "represses the macrophage serine synthesis pathway through a SopE2-mediated Cdc42 mechanism",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "70% reduction",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7873081-C5",
+    "paper_id": "PMC7873081",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-021-21186-4",
+    "pmid": "33563986",
+    "pmcid": "PMC7873081",
+    "title": "Salmonella Typhimurium reprograms macrophage metabolism via T3SS effector SopE2 to promote intracellular replication and virulence.",
+    "authors": [
+      "Jiang L",
+      "Wang P",
+      "Song X",
+      "Zhang H",
+      "Ma S",
+      "Wang J",
+      "Li W",
+      "Lv R",
+      "Liu X",
+      "Ma S",
+      "Yan J",
+      "Zhou H",
+      "Huang D",
+      "Cheng Z",
+      "Yang C",
+      "Feng L",
+      "Wang L"
+    ],
+    "journal": "Nature communications",
+    "pub_date": "2021-02-09",
+    "pub_year": 2021,
+    "effector_names": ["SopE2"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": ["BALB/c mouse intraperitoneal infection", "mouse peritoneal macrophage (PM) infection"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "PgtP-dependent promotion of systemic virulence during intraperitoneal infection",
+    "experimental_methods": ["gene deletion", "in vivo mouse survival assay", "organ CFU burden assay", "in vivo competition assay"],
+    "key_claim": "In intraperitoneally infected mice, the sopE2 mutant exhibits significantly increased survival and reduced liver and spleen bacterial burdens compared with wild-type S. Typhimurium, and its systemic virulence contribution depends on the 3PG transporter PgtP.",
+    "quantitative_or_control_evidence": "In vivo competition showed the pgtP mutant was significantly outcompeted by the sopE2 mutant but competed equally with the sopE2 pgtP double mutant in liver and spleen (Supplementary Fig. 4b-e).",
+    "section_locator": "Results, Supplementary Fig. 4b-e, page 7",
+    "data_accessions_or_code": ["SRA:PRJNA561041", "MetaboLights:MTBLS2347"],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC7873081",
+      "file_path": "t3epedia/downloads/PMC7873081/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Compared with mice infected with wt STM, mice infected with the sopE2 mutant exhibited a significantly increased survival rate and reduced bacterial burdens in the liver and spleen (Supplementary Fig. 4b, c), indicating that SopE2 contributes to STM systemic infection.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Compared with mice infected with wt STM, mice infected with the sopE2 mutant exhibited a significantly increased survival rate and reduced bacterial burdens in the liver and spleen (Supplementary Fig. 4b, c), indicating that SopE2 contributes to STM systemic infection.",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "sopE2 mutant",
+          "normalized": ["SopE2"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "STM strain ATCC 14028 s was used as the wild-type (wt) strain throughout this study",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028s",
+          "page_number": 14
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the contribution of SopE2 to STM systemic virulence is entirely dependent on PgtP",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the pgtP mutant was significantly outcompeted by the sopE2 mutant, whereas competed equally with the sopE2 pgtP double mutant in liver and spleen of the infected mice (Supplementary Fig. 4e).",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

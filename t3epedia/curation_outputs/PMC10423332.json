@@ -1,0 +1,1050 @@
+[
+  {
+    "claim_id": "PMC10423332-C1",
+    "paper_id": "PMC10423332",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.13360",
+    "pmid": "37278116",
+    "pmcid": "PMC10423332",
+    "title": "A bacterial type III effector targets plant vesicle-associated membrane proteins.",
+    "authors": [
+      "Wang K",
+      "Yu W",
+      "Yu G",
+      "Zhang L",
+      "Xian L",
+      "Wei Y",
+      "Perez-Sancho J",
+      "Xue H",
+      "Rufian JS",
+      "Zhuang H",
+      "Kwon C",
+      "Macho AP"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2023-06-05",
+    "pub_year": 2023,
+    "effector_names": [
+      "RipD"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 soil-drenching inoculation"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Required for full bacterial wilt virulence of R. solanacearum GMI1000 in Arabidopsis thaliana without affecting bacterial growth in rich medium.",
+    "experimental_methods": [
+      "homologous recombination gene knockout",
+      "genetic complementation",
+      "soil-drenching virulence assay",
+      "log-rank survival analysis"
+    ],
+    "key_claim": "Deleting RipD (RSp0304) in R. solanacearum GMI1000 significantly attenuates virulence in soil-drenched Arabidopsis thaliana Col-0, and genetic complementation partially but significantly rescues virulence.",
+    "quantitative_or_control_evidence": "Three independent biological replicates pooled (mean +/- SEM, n = 45, 10^8 cfu/mL); log-rank Mantel-Cox test ΔripD vs GMI1000 p < 0.0001 and ΔripD/ripD p = 0.0352 (Fig. 1a-b); growth in rich BG medium indistinguishable (Fig. S1c).",
+    "section_locator": "Results Section 2.1, Figure 1a-b, pages 2-3",
+    "data_accessions_or_code": [
+      "RSp0304"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC10423332",
+      "license": "CC BY-NC",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10423332/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "the ΔripD mutant strain showed a significant virulence attenuation compared to GMI1000 (Figures 1a,b and S1d)",
+      "fields": {
+        "key_claim": {
+          "target_text": "the ΔripD mutant strain showed a significant virulence attenuation compared to GMI1000 (Figures 1a,b and S1d)",
+          "page_number": 2,
+          "box": {
+            "x": 0.5121,
+            "y": 0.5271,
+            "width": 0.4146,
+            "height": 0.0521
+          },
+          "rects": [
+            {
+              "x": 0.8585,
+              "y": 0.5271,
+              "width": 0.0682,
+              "height": 0.0211
+            },
+            {
+              "x": 0.5121,
+              "y": 0.5437,
+              "width": 0.4145,
+              "height": 0.0189
+            },
+            {
+              "x": 0.5121,
+              "y": 0.5603,
+              "width": 0.2336,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipD (RSp0304)",
+          "normalized": [
+            "RipD"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.3178,
+            "y": 0.4108,
+            "width": 0.1016,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.3178,
+              "y": 0.4108,
+              "width": 0.1016,
+              "height": 0.0189
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 2,
+          "box": {
+            "x": 0.5121,
+            "y": 0.4772,
+            "width": 0.1673,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.5121,
+              "y": 0.4772,
+              "width": 0.1673,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values from three independent biological replicates (mean ± SEM, n = 45) were pooled together.",
+          "page_number": 3,
+          "box": {
+            "x": 0.0733,
+            "y": 0.2571,
+            "width": 0.8434,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.7221,
+              "y": 0.2571,
+              "width": 0.1946,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0733,
+              "y": 0.2712,
+              "width": 0.3862,
+              "height": 0.0211
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The growth of the ΔripD mutant strain was indistinguishable from that of the GMI1000 wild-type strain in rich medium",
+          "page_number": 2,
+          "box": {
+            "x": 0.5121,
+            "y": 0.4772,
+            "width": 0.4146,
+            "height": 0.0521
+          },
+          "rects": [
+            {
+              "x": 0.8478,
+              "y": 0.4772,
+              "width": 0.0789,
+              "height": 0.0189
+            },
+            {
+              "x": 0.5121,
+              "y": 0.4938,
+              "width": 0.4145,
+              "height": 0.0211
+            },
+            {
+              "x": 0.5121,
+              "y": 0.5105,
+              "width": 0.2691,
+              "height": 0.0189
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10423332-C2",
+    "paper_id": "PMC10423332",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.13360",
+    "pmid": "37278116",
+    "pmcid": "PMC10423332",
+    "title": "A bacterial type III effector targets plant vesicle-associated membrane proteins.",
+    "authors": [
+      "Wang K",
+      "Yu W",
+      "Yu G",
+      "Zhang L",
+      "Xian L",
+      "Wei Y",
+      "Perez-Sancho J",
+      "Xue H",
+      "Rufian JS",
+      "Zhuang H",
+      "Kwon C",
+      "Macho AP"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2023-06-05",
+    "pub_year": 2023,
+    "effector_names": [
+      "RipD",
+      "RipE1"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "transgenic Arabidopsis thaliana Col-0",
+      "Nicotiana benthamiana Agrobacterium-mediated transient expression"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Selectively suppresses PAMP-triggered ROS burst (elf18Rsol, flg22Pto, elf18Pto) without altering MAPK activation or seedling growth inhibition, and suppresses RipE1-triggered ETI cell death and ion leakage.",
+    "experimental_methods": [
+      "luminol-based ROS burst assay",
+      "ion leakage conductivity assay",
+      "Agrobacterium transient expression",
+      "stable floral-dip transgenesis"
+    ],
+    "key_claim": "RipD suppresses the ROS burst triggered by elf18Rsol, flg22Pto, and elf18Pto in transgenic Arabidopsis and suppresses both flg22Pto-induced ROS burst and RipE1-triggered cell death/ion leakage when transiently expressed in N. benthamiana.",
+    "quantitative_or_control_evidence": "100 nM PAMP elicitation: significant ROS reduction in RipD#1 and RipD#2 transgenic lines and GFP-RipD leaves (***p < 0.001, two-tailed t test; repeated 2-6 times); RipE1-NLuc ion leakage reduced by RipD vs GFP control (n = 3, p = 0.03682 at 46 hpi, repeated 3 times, Fig. 2c-l).",
+    "section_locator": "Results Section 2.2, Figure 2a-l, pages 2-3, 5",
+    "data_accessions_or_code": [
+      "RSp0304"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC10423332",
+      "license": "CC BY-NC",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10423332/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "RipD expression suppressed the strong cell death triggered by the subsequent expression of RipE1 (Figures 2k,l and S3c)",
+      "fields": {
+        "key_claim": {
+          "target_text": "RipD expression suppressed the strong cell death triggered by the subsequent expression of RipE1 (Figures 2k,l and S3c)",
+          "page_number": 3,
+          "box": {
+            "x": 0.0732,
+            "y": 0.6434,
+            "width": 0.4146,
+            "height": 0.0521
+          },
+          "rects": [
+            {
+              "x": 0.451,
+              "y": 0.6434,
+              "width": 0.0368,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0732,
+              "y": 0.66,
+              "width": 0.3715,
+              "height": 0.0189
+            },
+            {
+              "x": 0.1118,
+              "y": 0.6766,
+              "width": 0.2603,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipD expression suppressed the strong cell death triggered by the subsequent expression of RipE1",
+          "normalized": [
+            "RipD",
+            "RipE1"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.0732,
+            "y": 0.6434,
+            "width": 0.4146,
+            "height": 0.0521
+          },
+          "rects": [
+            {
+              "x": 0.451,
+              "y": 0.6434,
+              "width": 0.0368,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0732,
+              "y": 0.66,
+              "width": 0.3715,
+              "height": 0.0189
+            },
+            {
+              "x": 0.1118,
+              "y": 0.6766,
+              "width": 0.1262,
+              "height": 0.0189
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 2,
+          "box": {
+            "x": 0.5121,
+            "y": 0.4772,
+            "width": 0.1673,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.5121,
+              "y": 0.4772,
+              "width": 0.1673,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values indicate mean ±SEM (n= 3, two-tailed t test), and the corresponding p value is shown in the graph.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0733,
+            "y": 0.3487,
+            "width": 0.8478,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.4086,
+              "y": 0.3487,
+              "width": 0.5124,
+              "height": 0.0211
+            },
+            {
+              "x": 0.0733,
+              "y": 0.3628,
+              "width": 0.1247,
+              "height": 0.0189
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "reduced ROS burst upon treatment with the R. solanacearum PAMP elf18",
+          "page_number": 3,
+          "box": {
+            "x": 0.0733,
+            "y": 0.3609,
+            "width": 0.4146,
+            "height": 0.0355
+          },
+          "rects": [
+            {
+              "x": 0.0733,
+              "y": 0.3609,
+              "width": 0.4146,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0733,
+              "y": 0.3775,
+              "width": 0.0376,
+              "height": 0.0189
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10423332-C3",
+    "paper_id": "PMC10423332",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.13360",
+    "pmid": "37278116",
+    "pmcid": "PMC10423332",
+    "title": "A bacterial type III effector targets plant vesicle-associated membrane proteins.",
+    "authors": [
+      "Wang K",
+      "Yu W",
+      "Yu G",
+      "Zhang L",
+      "Xian L",
+      "Wei Y",
+      "Perez-Sancho J",
+      "Xue H",
+      "Rufian JS",
+      "Zhuang H",
+      "Kwon C",
+      "Macho AP"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2023-06-05",
+    "pub_year": 2023,
+    "effector_names": [
+      "RipD"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain Y45",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana Agrobacterium-mediated transient expression",
+      "R. solanacearum Y45 leaf infection"
+    ],
+    "host_targets_or_substrates": [
+      "VAMP721",
+      "CLC2"
+    ],
+    "biochemical_activity_or_function": "Localizes to the cytosol, cell periphery, and intracellular vesicle aggregates marked by exocytic VAMP721 and endocytic CLC2, with aggregate localization enriched during active R. solanacearum Y45 infection.",
+    "experimental_methods": [
+      "confocal fluorescence microscopy",
+      "colocalization fluorescence intensity profiling",
+      "ImageJ foci quantification"
+    ],
+    "key_claim": "GFP-RipD forms intracellular aggregates in N. benthamiana epidermal cells that are enriched upon R. solanacearum Y45 infection and colocalize with both the exocytic vesicle marker VAMP721 and the endocytic vesicle marker CLC2.",
+    "quantitative_or_control_evidence": "R. solanacearum Y45 (10^7 cfu/mL) infiltrated 1 day after Agrobacterium (OD600 = 0.1) and imaged 1 day later; foci quantified across 3 independent replicates (mean +/- SEM, n = 3, 3 plants and 2 leaves/plant per replicate); no overlap with ER marker RFP-HDEL (Fig. 3b-d, Fig. S4).",
+    "section_locator": "Results Section 2.3, Figure 3a-d, pages 3, 7",
+    "data_accessions_or_code": [
+      "RSp0304",
+      "AT1G04750.1",
+      "AT2G40060.1"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC10423332",
+      "license": "CC BY-NC",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10423332/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "GFP-RipD localization in aggregates showed a clear enrichment in tissues inoculated with R. solanacearum Y45 (Figure 3b,c)",
+      "fields": {
+        "key_claim": {
+          "target_text": "GFP-RipD localization in aggregates showed a clear enrichment in tissues inoculated with R. solanacearum Y45 (Figure 3b,c)",
+          "page_number": 3,
+          "box": {
+            "x": 0.5121,
+            "y": 0.5437,
+            "width": 0.4146,
+            "height": 0.0521
+          },
+          "rects": [
+            {
+              "x": 0.8581,
+              "y": 0.5437,
+              "width": 0.0686,
+              "height": 0.0189
+            },
+            {
+              "x": 0.5121,
+              "y": 0.5603,
+              "width": 0.4146,
+              "height": 0.0189
+            },
+            {
+              "x": 0.5121,
+              "y": 0.5769,
+              "width": 0.3154,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "GFP-RipD",
+          "normalized": [
+            "RipD"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.413,
+            "y": 0.5603,
+            "width": 0.0749,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.413,
+              "y": 0.5603,
+              "width": 0.0749,
+              "height": 0.0189
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum Y45",
+          "normalized": "Ralstonia solanacearum strain Y45",
+          "page_number": 3,
+          "box": {
+            "x": 0.6121,
+            "y": 0.5769,
+            "width": 0.1314,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.6121,
+              "y": 0.5769,
+              "width": 0.1314,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The experiments were repeated three independent times with similar results.",
+          "page_number": 7,
+          "box": {
+            "x": 0.0733,
+            "y": 0.1378,
+            "width": 0.8346,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.7661,
+              "y": 0.1378,
+              "width": 0.1418,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0733,
+              "y": 0.1519,
+              "width": 0.3326,
+              "height": 0.0189
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "exocytic vesicle marker VAMP721",
+          "normalized": [
+            "VAMP721",
+            "CLC2"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.5121,
+            "y": 0.6434,
+            "width": 0.4146,
+            "height": 0.0355
+          },
+          "rects": [
+            {
+              "x": 0.8209,
+              "y": 0.6434,
+              "width": 0.1058,
+              "height": 0.0189
+            },
+            {
+              "x": 0.5121,
+              "y": 0.66,
+              "width": 0.1153,
+              "height": 0.0189
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "RipD signals overlapped with both vesicle markers (Figure 3d), suggesting that RipD is localized in vesicles during R. solanacearum infection.",
+          "page_number": 3,
+          "box": {
+            "x": 0.512,
+            "y": 0.6932,
+            "width": 0.4146,
+            "height": 0.0521
+          },
+          "rects": [
+            {
+              "x": 0.7072,
+              "y": 0.6932,
+              "width": 0.2195,
+              "height": 0.0189
+            },
+            {
+              "x": 0.5121,
+              "y": 0.7099,
+              "width": 0.4146,
+              "height": 0.0189
+            },
+            {
+              "x": 0.512,
+              "y": 0.7265,
+              "width": 0.259,
+              "height": 0.0189
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10423332-C4",
+    "paper_id": "PMC10423332",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.13360",
+    "pmid": "37278116",
+    "pmcid": "PMC10423332",
+    "title": "A bacterial type III effector targets plant vesicle-associated membrane proteins.",
+    "authors": [
+      "Wang K",
+      "Yu W",
+      "Yu G",
+      "Zhang L",
+      "Xian L",
+      "Wei Y",
+      "Perez-Sancho J",
+      "Xue H",
+      "Rufian JS",
+      "Zhuang H",
+      "Kwon C",
+      "Macho AP"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2023-06-05",
+    "pub_year": 2023,
+    "effector_names": [
+      "RipD"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana Agrobacterium-mediated transient expression",
+      "GFP-trap affinity purification LC-MS/MS"
+    ],
+    "host_targets_or_substrates": [
+      "AtVAMP721",
+      "AtVAMP722"
+    ],
+    "biochemical_activity_or_function": "Interacts with plant secretory SNARE vesicle-associated membrane proteins AtVAMP721 and AtVAMP722 (and their N. benthamiana orthologue).",
+    "experimental_methods": [
+      "GFP-trap IP-LC-MS/MS proteomics",
+      "co-immunoprecipitation",
+      "split-luciferase complementation assay"
+    ],
+    "key_claim": "Affinity purification–MS identified the N. benthamiana orthologue of AtVAMP721/AtVAMP722 among 65 RipD-associated proteins, and targeted co-IP and split-luciferase complementation assays confirmed interaction between RipD and both AtVAMP721 and AtVAMP722.",
+    "quantitative_or_control_evidence": "LC-MS/MS filtered for >=1 exclusive unique peptide in both N- and C-terminal GFP-RipD constructs and absence in GFP control (65 candidates); co-IP (GFP-VAMP721/722 + RipD-NLuc vs GFP control) and split-LUC (n = 3 vs RipD-RAR1 and AtSgt1b-VAMP negative controls), repeated 3 times (Fig. 4a-b).",
+    "section_locator": "Results Section 2.4, Figure 4a-b, Methods Section 4.12, pages 3-4, 7, 12",
+    "data_accessions_or_code": [
+      "RSp0304",
+      "AT1G04750.1",
+      "AT2G33120.1"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC10423332",
+      "license": "CC BY-NC",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10423332/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "The interaction of RipD with AtVAMP721 and AtVAMP722 was also confirmed by targeted coimmunoprecipitation (Figure 4a)",
+      "fields": {
+        "key_claim": {
+          "target_text": "The interaction of RipD with AtVAMP721 and AtVAMP722 was also confirmed by targeted coimmunoprecipitation (Figure 4a)",
+          "page_number": 4,
+          "box": {
+            "x": 0.5121,
+            "y": 0.8594,
+            "width": 0.4146,
+            "height": 0.0355
+          },
+          "rects": [
+            {
+              "x": 0.5121,
+              "y": 0.8594,
+              "width": 0.4146,
+              "height": 0.0189
+            },
+            {
+              "x": 0.5121,
+              "y": 0.876,
+              "width": 0.4146,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipD",
+          "normalized": [
+            "RipD"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.6325,
+            "y": 0.8594,
+            "width": 0.0374,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.6325,
+              "y": 0.8594,
+              "width": 0.0374,
+              "height": 0.0189
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 2,
+          "box": {
+            "x": 0.5121,
+            "y": 0.4772,
+            "width": 0.1673,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.5121,
+              "y": 0.4772,
+              "width": 0.1673,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "65 N. benthamiana proteins were identified as RipD candidate interactors (Table S1).",
+          "page_number": 12,
+          "box": {
+            "x": 0.0733,
+            "y": 0.1117,
+            "width": 0.4146,
+            "height": 0.0355
+          },
+          "rects": [
+            {
+              "x": 0.1775,
+              "y": 0.1117,
+              "width": 0.3104,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0733,
+              "y": 0.1283,
+              "width": 0.1995,
+              "height": 0.0189
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "AtVAMP721 and AtVAMP722",
+          "normalized": [
+            "AtVAMP721",
+            "AtVAMP722"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.7015,
+            "y": 0.8594,
+            "width": 0.1959,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.7015,
+              "y": 0.8594,
+              "width": 0.1959,
+              "height": 0.0189
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "luciferase complementation assays suggested that the interaction between RipD and AtVAMP721/AtVAMP722 is probably a direct interaction",
+          "page_number": 4,
+          "box": {
+            "x": 0.5121,
+            "y": 0.8926,
+            "width": 0.4146,
+            "height": 0.0521
+          },
+          "rects": [
+            {
+              "x": 0.5939,
+              "y": 0.8926,
+              "width": 0.3327,
+              "height": 0.0189
+            },
+            {
+              "x": 0.5121,
+              "y": 0.9093,
+              "width": 0.4146,
+              "height": 0.0189
+            },
+            {
+              "x": 0.5121,
+              "y": 0.9259,
+              "width": 0.1837,
+              "height": 0.0189
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10423332-C5",
+    "paper_id": "PMC10423332",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.13360",
+    "pmid": "37278116",
+    "pmcid": "PMC10423332",
+    "title": "A bacterial type III effector targets plant vesicle-associated membrane proteins.",
+    "authors": [
+      "Wang K",
+      "Yu W",
+      "Yu G",
+      "Zhang L",
+      "Xian L",
+      "Wei Y",
+      "Perez-Sancho J",
+      "Xue H",
+      "Rufian JS",
+      "Zhuang H",
+      "Kwon C",
+      "Macho AP"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2023-06-05",
+    "pub_year": 2023,
+    "effector_names": [
+      "RipD"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain Y45",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression with R. solanacearum Y45 leaf infection",
+      "Arabidopsis thaliana ccoaomt1-1 mutant inoculation"
+    ],
+    "host_targets_or_substrates": [
+      "AtVAMP721",
+      "AtVAMP722",
+      "CCOAOMT1"
+    ],
+    "biochemical_activity_or_function": "Counteracts VAMP721/722-mediated antibacterial resistance without altering VAMP721/722 protein accumulation; VAMP-vesicle cargo CCOAOMT1 also contributes to plant resistance against R. solanacearum.",
+    "experimental_methods": [
+      "Agrobacterium-mediated co-expression",
+      "in planta bacterial growth quantification",
+      "soil-drenching and root-surface seedling inoculation"
+    ],
+    "key_claim": "Overexpression of AtVAMP721 or AtVAMP722 in N. benthamiana enhances resistance to the RipD-lacking R. solanacearum strain Y45, and co-expression of RipD abolishes this resistance without reducing VAMP721/722 accumulation.",
+    "quantitative_or_control_evidence": "Y45 infiltrated at 10^5 cfu/mL, quantified 2 dpi (n = 4 per repeat): VAMP721 (**p < 0.01) and VAMP722 (****p < 0.0001) reduced growth across 3 repeats; RipD rescued Y45 growth (VAMP721 *p < 0.05, VAMP722 ****p < 0.0001, 2 repeats, Fig. 5a-b). In Arabidopsis ccoaomt1-1, GMI1000 seedling colonization increased (**p < 0.01, n = 10/repeat, 4 repeats; soil-drench survival p = 0.0530, n = 52, Fig. 6a-c).",
+    "section_locator": "Results Sections 2.5-2.6, Figures 5a-b and 6a-c, pages 5, 8-9",
+    "data_accessions_or_code": [
+      "RSp0304",
+      "AT1G04750.1",
+      "AT2G33120.1"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC10423332",
+      "license": "CC BY-NC",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10423332/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "coexpression with RipD did not alter the protein accumulation of AtVAMP721/722 but rescued the virulence of Y45 in N. benthamiana (Figures 5b and S6).",
+      "fields": {
+        "key_claim": {
+          "target_text": "coexpression with RipD did not alter the protein accumulation of AtVAMP721/722 but rescued the virulence of Y45 in N. benthamiana (Figures 5b and S6).",
+          "page_number": 5,
+          "box": {
+            "x": 0.0733,
+            "y": 0.6932,
+            "width": 0.4146,
+            "height": 0.0521
+          },
+          "rects": [
+            {
+              "x": 0.3118,
+              "y": 0.6932,
+              "width": 0.176,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0733,
+              "y": 0.7099,
+              "width": 0.4146,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0733,
+              "y": 0.7265,
+              "width": 0.3561,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipD",
+          "normalized": [
+            "RipD"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.4274,
+            "y": 0.6932,
+            "width": 0.0364,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.4274,
+              "y": 0.6932,
+              "width": 0.0364,
+              "height": 0.0189
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum strain Y45",
+          "normalized": "Ralstonia solanacearum strain Y45",
+          "page_number": 8,
+          "box": {
+            "x": 0.0733,
+            "y": 0.3834,
+            "width": 0.8124,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.8675,
+              "y": 0.3834,
+              "width": 0.0182,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0733,
+              "y": 0.3975,
+              "width": 0.1508,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the ccoaomt1-1 mutant showed slightly but significantly enhanced susceptibility to R. solanacearum colonization",
+          "page_number": 5,
+          "box": {
+            "x": 0.5743,
+            "y": 0.7099,
+            "width": 0.3523,
+            "height": 0.0355
+          },
+          "rects": [
+            {
+              "x": 0.622,
+              "y": 0.7099,
+              "width": 0.2779,
+              "height": 0.0189
+            },
+            {
+              "x": 0.5743,
+              "y": 0.7265,
+              "width": 0.3523,
+              "height": 0.0189
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "AtVAMP721/722",
+          "normalized": [
+            "AtVAMP721",
+            "AtVAMP722",
+            "CCOAOMT1"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.3007,
+            "y": 0.7099,
+            "width": 0.1112,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.3007,
+              "y": 0.7099,
+              "width": 0.1112,
+              "height": 0.0189
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Agrobacterium-mediated overexpression of either AtVAMP721 or AtVAMP722 significantly enhanced N. benthamiana resistance to Y45",
+          "page_number": 5,
+          "box": {
+            "x": 0.0732,
+            "y": 0.66,
+            "width": 0.4146,
+            "height": 0.0521
+          },
+          "rects": [
+            {
+              "x": 0.1129,
+              "y": 0.66,
+              "width": 0.3749,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0732,
+              "y": 0.6766,
+              "width": 0.4146,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0732,
+              "y": 0.6932,
+              "width": 0.0296,
+              "height": 0.0189
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,496 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.06.04.729515-C1",
+    "paper_id": "biorxiv_10.64898_2026.06.04.729515",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.06.04.729515",
+    "server": "biorxiv",
+    "v1_date": "2026-06-05",
+    "title": "Flagellar system translocates T3SS effectors critical for Salmonella infection",
+    "authors": [
+      "Dreus A",
+      "Matheova P",
+      "Spejzlova M",
+      "Grabe G",
+      "Schmidtova J",
+      "Pospíšilová M",
+      "Brabec T",
+      "Cerny O"
+    ],
+    "effector_names": [
+      "SopA",
+      "PipB2",
+      "SteC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell flow-cytometry invasion assay",
+      "intracellular CFU replication assay",
+      "bacterial culture anti-HiBiT Western blotting"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Flagellar T3SS export gate (flhA) requirement for efficient epithelial cell invasion independent of surface adhesion, intracellular replication rate, or effector protein expression (SopA, PipB2, SteC).",
+    "experimental_methods": [
+      "lambda-red allelic replacement and pflhA complementation",
+      "GFP/anti-Salmonella CSA-1 Alexa647 differential flow cytometry",
+      "gentamicin protection CFU replication assay",
+      "anti-HiBiT immunoblotting with DnaK loading control"
+    ],
+    "key_claim": "In HeLa cell infections, Salmonella Typhimurium ΔflhA exhibits total cell association (0.5 h p.i.), intracellular replication (18 h/2 h p.i.), and intracellular SopA, PipB2, and SteC protein levels comparable to wild type, yet ~90% of ΔflhA bacteria remain extracellular at 0.5 h p.i. and ~50% at 2 h p.i. (versus ~40% and ~10% for WT and ΔflhA + pflhA).",
+    "quantitative_or_control_evidence": "Three independent experiments in technical duplicates analyzed by two-way ANOVA with Tukey HSD (**** p < 0.0001 for extracellular fraction; *** p < 0.001 for 2 h p.i. counts) and one-sample Wilcoxon test (replication rate ns), with ΔinvA SPI-1 null and DnaK loading controls.",
+    "section_locator": "Results, Figure 1A-E, pages 5-6, 23-24, and 40",
+    "data_accessions_or_code": [
+      "https://doi.org/10.5281/zenodo.20524674"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Separates adhesion, invasion, intracellular replication, and effector abundance via flow cytometry, CFU assays, ΔflhA complementation, and immunoblotting, connecting SopA and SteC in T3Epedia to flagellar-assisted invasion."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.06.04.729515",
+      "file_path": "t3epreprints/downloads/10.64898_2026.06.04.729515/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "approximately 90% of the HeLa cell-associated Salmonella ΔflhA mutant population remained extracellular, compared with only 40% of Salmonella WT and complemented Salmonella ΔflhA + pflhA bacterial populations",
+      "fields": {
+        "key_claim": {
+          "target_text": "approximately 90% of the HeLa cell-associated Salmonella ΔflhA mutant population remained extracellular, compared with only 40% of Salmonella WT and complemented Salmonella ΔflhA + pflhA bacterial populations",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "mean values from three independent experiments performed in technical duplicates (right) are shown. **** p < 0.0001 (Two-way ANOVA with Tukey HSD test).",
+          "page_number": 24
+        },
+        "effector_names": {
+          "target_text": "Western blot analysis revealed no differences in effector protein production among Salmonella WT, ΔflhA, and ΔflhA + pflhA complemented strains (Fig. 1E).",
+          "page_number": 6,
+          "normalized": [
+            "SopA",
+            "PipB2",
+            "SteC"
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Map of Salmonella Typhimurium ATCC 14028 chromosome",
+          "page_number": 26,
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028"
+        },
+        "assay_systems": {
+          "target_text": "we infected HeLa cells with Salmonella stably expressing GFP, and labelled extracellular bacteria with Salmonella-specific antibody",
+          "page_number": 5,
+          "normalized": [
+            "HeLa epithelial cell flow-cytometry invasion assay",
+            "intracellular CFU replication assay",
+            "bacterial culture anti-HiBiT Western blotting"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.06.04.729515-C2",
+    "paper_id": "biorxiv_10.64898_2026.06.04.729515",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.06.04.729515",
+    "server": "biorxiv",
+    "v1_date": "2026-06-05",
+    "title": "Flagellar system translocates T3SS effectors critical for Salmonella infection",
+    "authors": [
+      "Dreus A",
+      "Matheova P",
+      "Spejzlova M",
+      "Grabe G",
+      "Schmidtova J",
+      "Pospíšilová M",
+      "Brabec T",
+      "Cerny O"
+    ],
+    "effector_names": [
+      "SopA",
+      "PipB2",
+      "SteA",
+      "SteE",
+      "SseJ",
+      "SteC",
+      "SteD"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa-LgBiT and RAW264.7-LgBiT split-NanoLuc live-cell translocation assay",
+      "HeLa cytosolic anti-HiBiT immunoblotting",
+      "intracellular bacterial RT-qPCR time course"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Cell-type-specific effector translocation onset hierarchy spanning the interval between SPI-1 downregulation and SPI-2 induction.",
+    "experimental_methods": [
+      "split-NanoLuc HiBiT/LgBiT luminescence kinetics (Nano-Glo and Endurazine)",
+      "asymmetric Gompertz onset-time modeling (custom Python script)",
+      "cytosolic post-nuclear supernatant anti-HiBiT Western blotting",
+      "RT-qPCR normalized to gapA, tufA, and ssaG"
+    ],
+    "key_claim": "Real-time split-NanoLuc tracking of seven HiBiT-tagged effectors in HeLa-LgBiT and RAW264.7-LgBiT cells reveals host-type-specific translocation hierarchies beyond canonical SPI-1/SPI-2 division: PipB2, SteA, and SteE initiate early in infection, SseJ and SteC initiate as early as ~3 h p.i. in HeLa (delayed in RAW264.7), and SteD initiates after 5 h p.i. alongside ssaG induction; cytosolic immunoblots detect PipB2 from 4 h p.i. and SteC from 8 h p.i.",
+    "quantitative_or_control_evidence": "Three independent experiments in technical duplicates for luminescence and RT-qPCR; anti-DnaK bacterial-lysis control and anti-Actin loading control in host cytosolic Western blots (Figure 2F); full raw/normalized traces in Extended Data Figure 2.",
+    "section_locator": "Results, Figure 2A-G and Extended Data Figure 2, pages 6-9, 24-25, 28, and 41",
+    "data_accessions_or_code": [
+      "https://doi.org/10.5281/zenodo.20524674",
+      "Addgene:199715"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Pairs real-time split-NanoLuc kinetics in two host cell types with cytosolic immunoblotting, DnaK lysis controls, and intracellular RT-qPCR to resolve pre-SPI-2 translocation timing for effectors including SopA, SteC, and SteE from T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.06.04.729515",
+      "file_path": "t3epreprints/downloads/10.64898_2026.06.04.729515/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "translocation of SseJ-HiBiT and SteC-HiBiT was detected as early as 3 h p.i.",
+      "fields": {
+        "key_claim": {
+          "target_text": "translocation of SseJ-HiBiT and SteC-HiBiT was detected as early as 3 h p.i.",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data from three independent experiments performed in duplicates are shown as floating bars with line at mean.",
+          "page_number": 24
+        },
+        "effector_names": {
+          "target_text": "We observed detectable translocation of PipB2-HiBiT into HeLa cells already at 4 h p.i., while SteC-HiBiT translocation was observable earliest at 8 h p.i. (Fig. 2F)",
+          "page_number": 8,
+          "normalized": [
+            "SopA",
+            "PipB2",
+            "SteA",
+            "SteE",
+            "SseJ",
+            "SteC",
+            "SteD"
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Map of Salmonella Typhimurium ATCC 14028 chromosome",
+          "page_number": 26,
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028"
+        },
+        "assay_systems": {
+          "target_text": "Translocation start time was determined by fitting an asymmetric Gompertz model to the luminescence raw data",
+          "page_number": 24,
+          "normalized": [
+            "HeLa-LgBiT and RAW264.7-LgBiT split-NanoLuc live-cell translocation assay",
+            "HeLa cytosolic anti-HiBiT immunoblotting",
+            "intracellular bacterial RT-qPCR time course"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.06.04.729515-C3",
+    "paper_id": "biorxiv_10.64898_2026.06.04.729515",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.06.04.729515",
+    "server": "biorxiv",
+    "v1_date": "2026-06-05",
+    "title": "Flagellar system translocates T3SS effectors critical for Salmonella infection",
+    "authors": [
+      "Dreus A",
+      "Matheova P",
+      "Spejzlova M",
+      "Grabe G",
+      "Schmidtova J",
+      "Pospíšilová M",
+      "Brabec T",
+      "Cerny O"
+    ],
+    "effector_names": [
+      "PipB2",
+      "SteC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "RAW264.7-LgBiT and HeLa-LgBiT split-NanoLuc translocation assay with SctV gate mutants"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "FlhA-dependent flagellar T3SS translocation of canonical injectisome effectors PipB2 and SteC into epithelial host cells, distinct from macrophage SPI-1/SPI-2 dependence.",
+    "experimental_methods": [
+      "combinatorial SctV gate deletions (flhA, invA, ssaV, ssaV/flhA, invA/flhA)",
+      "pflhA genetic complementation",
+      "split-NanoLuc translocation quantification",
+      "0.5% LB-agar swimming motility assay"
+    ],
+    "key_claim": "Deleting the flagellar export gate flhA produces near-complete loss of PipB2-HiBiT translocation and marked reduction of SteC-HiBiT translocation into HeLa-LgBiT epithelial cells (rescued fully for PipB2 and partially for SteC by pflhA, which also restores full swimming motility), whereas in RAW264.7-LgBiT macrophages ΔinvA delays both effectors and lowers PipB2, ΔssaV lowers SteC, and ΔflhA produces no significant defect.",
+    "quantitative_or_control_evidence": "Three independent experiments in technical duplicates analyzed by one-way ANOVA with Tukey HSD (Figure 3B-I); full kinetic curves in Extended Data Figure 3; motility rescue confirmed in Extended Data Figure 4 (n = 3, ** p < 0.01).",
+    "section_locator": "Results, Figure 3A-I and Extended Data Figures 3-4, pages 9-10, 25, 28-29, and 42",
+    "data_accessions_or_code": [
+      "https://doi.org/10.5281/zenodo.20524674"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Uses reciprocal single and double export-gate knockouts across all three Salmonella T3SSs plus complementation to establish the flagellar T3SS as a bona fide translocation route for canonical injectisome effectors including SteC (represented in T3Epedia)."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.06.04.729515",
+      "file_path": "t3epreprints/downloads/10.64898_2026.06.04.729515/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "Salmonella ΔflhA mutant exhibited a near-complete loss of PipB2-HiBiT translocation and a marked reduction in SteC-HiBiT translocation in HeLa cells",
+      "fields": {
+        "key_claim": {
+          "target_text": "Salmonella ΔflhA mutant exhibited a near-complete loss of PipB2-HiBiT translocation and a marked reduction in SteC-HiBiT translocation in HeLa cells",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Complementation of flhA deletion restored PipB2 translocation into HeLa-LgBiT, confirming the involvement of the flagellar T3SS in effector translocation",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "PipB2-HiBiT translocation and a marked reduction in SteC-HiBiT translocation in HeLa cells",
+          "page_number": 9,
+          "normalized": [
+            "PipB2",
+            "SteC"
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Map of Salmonella Typhimurium ATCC 14028 chromosome",
+          "page_number": 26,
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028"
+        },
+        "assay_systems": {
+          "target_text": "The ΔflhA mutation did not significantly influence effector translocation into RAW264.7 macrophages (Fig. 3B to E).",
+          "page_number": 9,
+          "normalized": [
+            "RAW264.7-LgBiT and HeLa-LgBiT split-NanoLuc translocation assay with SctV gate mutants"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.06.04.729515-C4",
+    "paper_id": "biorxiv_10.64898_2026.06.04.729515",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.06.04.729515",
+    "server": "biorxiv",
+    "v1_date": "2026-06-05",
+    "title": "Flagellar system translocates T3SS effectors critical for Salmonella infection",
+    "authors": [
+      "Dreus A",
+      "Matheova P",
+      "Spejzlova M",
+      "Grabe G",
+      "Schmidtova J",
+      "Pospíšilová M",
+      "Brabec T",
+      "Cerny O"
+    ],
+    "effector_names": [
+      "PipB2",
+      "SteC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa-LgBiT split-NanoLuc translocation assay across flagellar structural mutants",
+      "comparative PDB structural alignment (FATCAT, ChimeraX, SWISS-MODEL)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Strict requirement for a complete motor-powered, FliC-composed (not FljB-composed) flagellar filament for efficient PipB2 and SteC translocation into epithelial cells.",
+    "experimental_methods": [
+      "independent-operon flagellar deletions (motA, fliG, flgB, flgG, flgE, fliC, fljB)",
+      "promoter-matched pPfliC-fljB cross-complementation",
+      "split-NanoLuc translocation assay (one-way ANOVA + Tukey HSD)",
+      "FATCAT and ChimeraX structural comparisons of existing PDB coordinates"
+    ],
+    "key_claim": "Flagellar structural deletions spanning independent operons—ΔmotA (stator), ΔfliG (rotor), ΔflgB/ΔflgG (rod), ΔflgE (hook), and ΔfliC (flagellin)—each reduce PipB2 and SteC translocation into HeLa-LgBiT cells ~10-fold (**** p < 0.0001), whereas ΔfljB shows no significant reduction, and substituting fljB under the fliC promoter (ΔfliC + pPfliC-fljB) does not restore PipB2 translocation despite comparable lumen diameter (~26 Å) and surface charge.",
+    "quantitative_or_control_evidence": "Three independent experiments in technical duplicates (one-way ANOVA with Tukey HSD, **** p < 0.0001 vs WT for six deletions; ΔfljB and ΔfliC + pPfliC-fljB ns); channel lumen comparison uses PDB 6K3I (FlgE), 9GNZ (FliC), 6JY0 (FljB), 6DWB (PrgI), and SWISS-MODEL SsaG.",
+    "section_locator": "Results, Figures 4A-D, 5A-G, and Extended Data Figure 7, pages 10-11, 25-26, 29, and 43-44",
+    "data_accessions_or_code": [
+      "PDB:2X49",
+      "PDB:6CH1",
+      "PDB:7AWA",
+      "PDB:6RAE",
+      "PDB:2DPY",
+      "PDB:4NPH",
+      "PDB:6K3I",
+      "PDB:9GNZ",
+      "PDB:6JY0",
+      "PDB:6DWB"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Dissects flagellar effector delivery across seven independent chromosomal operons plus a FliC-to-FljB promoter swap, uncovering a specific FliC filament requirement not captured in the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.06.04.729515",
+      "file_path": "t3epreprints/downloads/10.64898_2026.06.04.729515/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "deletion of any of the genes except fljB resulted in approximately 10-fold reduction in effector translocation into HeLa-LgBiT cells",
+      "fields": {
+        "key_claim": {
+          "target_text": "deletion of any of the genes except fljB resulted in approximately 10-fold reduction in effector translocation into HeLa-LgBiT cells",
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "complementation of fliC deletion with fljB under the control of fliC promoter did not restore PipB2-HiBiT translocation (Fig. 5G)",
+          "page_number": 11
+        },
+        "effector_names": {
+          "target_text": "Amounts of PipB2 (B) and SteC (C) effector translocated by intracellular bacteria from three independent experiments performed in duplicates are shown.",
+          "page_number": 26,
+          "normalized": [
+            "PipB2",
+            "SteC"
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Map of Salmonella Typhimurium ATCC 14028 chromosome",
+          "page_number": 26,
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028"
+        },
+        "assay_systems": {
+          "target_text": "The internal surface charge (Fig. 5C) of flagellar hook (FliC or FljB) is also in the range of the SPI-1 and SPI-2 injectisome needles",
+          "page_number": 11,
+          "normalized": [
+            "HeLa-LgBiT split-NanoLuc translocation assay across flagellar structural mutants",
+            "comparative PDB structural alignment (FATCAT, ChimeraX, SWISS-MODEL)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.06.04.729515-C5",
+    "paper_id": "biorxiv_10.64898_2026.06.04.729515",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.06.04.729515",
+    "server": "biorxiv",
+    "v1_date": "2026-06-05",
+    "title": "Flagellar system translocates T3SS effectors critical for Salmonella infection",
+    "authors": [
+      "Dreus A",
+      "Matheova P",
+      "Spejzlova M",
+      "Grabe G",
+      "Schmidtova J",
+      "Pospíšilová M",
+      "Brabec T",
+      "Cerny O"
+    ],
+    "effector_names": [
+      "SopA",
+      "PipB2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "extracellular split-NanoLuc secretion assay in DMEM and MgMES pH 5.0",
+      "confocal laser-scanning microscopy of LAMP-1+ SCVs in HeLa cells"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "FlhA-dependent effector secretion under both extracellular infection (DMEM) and SCV-mimicking (MgMES pH 5.0) conditions paired with physical retention of flagella inside nascent LAMP-1+ SCVs.",
+    "experimental_methods": [
+      "extracellular Nano-Glo HiBiT secretion assay (DMEM and MgMES pH 5.0)",
+      "triple export-gate knockout (ΔinvAΔssaVΔflhA)",
+      "confocal microscopy with anti-FliC antibody and LAMP-1-mTurquoise2"
+    ],
+    "key_claim": "Deleting flhA significantly reduces extracellular secretion of SopA-HiBiT in DMEM (** p < 0.01) and PipB2-HiBiT in SCV-mimicking MgMES pH 5.0 (** p < 0.01), while triple deletion ΔinvAΔssaVΔflhA abolishes both signals; confocal microscopy detects intact FliC-stained flagella on intracellular S. Typhimurium inside LAMP-1+ SCVs at 0.5 and 2 h p.i. (no longer detected at 16 h p.i.).",
+    "quantitative_or_control_evidence": "Three to four independent experiments normalized to maximum luminescence (one-way ANOVA with Tukey HSD: ** p < 0.01, *** p < 0.001, **** p < 0.0001) comparing WT, ΔflhA, and triple-null ΔinvAΔssaVΔflhA; WGA, DAPI, and LAMP-1-mTurquoise2 orthogonal confocal sections (Figure 6D-E).",
+    "section_locator": "Results, Figure 6A-E, pages 11-12, 27, and 45",
+    "data_accessions_or_code": [
+      "https://doi.org/10.5281/zenodo.20524674",
+      "Addgene:98828"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Combines media-switched secretion assays (with triple T3SS-null controls) and intracellular LAMP-1+/FliC confocal imaging to support continuous flagellar delivery from extracellular contact into the nascent vacuole prior to SPI-2 induction."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.06.04.729515",
+      "file_path": "t3epreprints/downloads/10.64898_2026.06.04.729515/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "Deletion of flhA leads to a significant decrease of SopA secretion into DMEM in the SPI-1-inducing conditions used for HeLa cell invasion (Fig. 6B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Deletion of flhA leads to a significant decrease of SopA secretion into DMEM in the SPI-1-inducing conditions used for HeLa cell invasion (Fig. 6B).",
+          "page_number": 12
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data from four or three independent experiments are shown. ** p < 0.01, *** p < 0.001, **** p < 0.0001 (One-way ANOVA with Tukey HSD test).",
+          "page_number": 27
+        },
+        "effector_names": {
+          "target_text": "Similarly, PipB2 secretion into the SCV-mimicking minimal medium MgMES pH 5.0 was reduced in the absence of flhA (Fig. 6C)",
+          "page_number": 12,
+          "normalized": [
+            "SopA",
+            "PipB2"
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Map of Salmonella Typhimurium ATCC 14028 chromosome",
+          "page_number": 26,
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028"
+        },
+        "assay_systems": {
+          "target_text": "we observed flagella structure on intracellular bacteria surrounded with Lamp1+ endosomal membrane at 0.5 and 2 h p.i. (Fig. 6D and E, respectively) but not at 16 h p.i.",
+          "page_number": 12,
+          "normalized": [
+            "extracellular split-NanoLuc secretion assay in DMEM and MgMES pH 5.0",
+            "confocal laser-scanning microscopy of LAMP-1+ SCVs in HeLa cells"
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,354 @@
+[
+  {
+    "paper_id": "biorxiv_10.1101_2025.01.08.631959",
+    "preprint_id": "biorxiv_10.1101_2025.01.08.631959",
+    "claim_id": "biorxiv_10.1101_2025.01.08.631959-C1",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2025.01.08.631959",
+    "server": "biorxiv",
+    "v1_date": "2025-01-08",
+    "pub_date": "2025-01-08",
+    "pub_year": 2025,
+    "title": "SifA-mediated Remodeling of the Salmonella -Containing Vacuole Prevents Bacterial Dormancy by Promoting Nutrient Accessibility",
+    "authors": [
+      "Valenzuela C",
+      "Rodriguez FJG",
+      "Mazza T",
+      "Gil M",
+      "Dotsenko K",
+      "Luk CH",
+      "Enninga J"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "human HeLa epithelial cell infection with SINA1.1 flow cytometry reporter"
+    ],
+    "effector_names": [
+      "SifA",
+      "SifB",
+      "SipA",
+      "SopB",
+      "SopF",
+      "SptP",
+      "SopA",
+      "SopD",
+      "SseJ",
+      "SteC",
+      "SopE",
+      "SopE2"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Regulates the balance among vacuolar, cytosolic, and dormant intracellular Salmonella subpopulations in epithelial cells; loss of SifA or SifB increases dormancy at 24 hpi whereas loss of SipA, SopB, SopF, SptP, SseJ, or SteC decreases dormancy",
+    "experimental_methods": [
+      "lambda-red chromosomal deletion and P22 transduction",
+      "HeLa epithelial cell infection (MOI 100)",
+      "SINA1.1 dual-reporter flow cytometry (>=10,000 cells/sample)"
+    ],
+    "key_claim": "In a SINA1.1 flow-cytometry screen of 11 Salmonella Typhimurium SL1344 effector deletion mutants in HeLa cells, ΔsifA and ΔsopF elevate cytosolic bacteria at 6 hpi without significant dormancy shifts, whereas at 24 hpi ΔsifA (up to ~40-42%, **p < 0.01) and ΔsifB (~30%, *p < 0.05) significantly increase dormant subpopulations while ΔsipA, ΔsopB, ΔsopF, ΔsptP, ΔsseJ, and ΔsteC decrease dormant cells relative to WT (~21-22%).",
+    "quantitative_or_control_evidence": "N = 3 biological replicates, >=10,000 cells analyzed per sample; one-way ANOVA with Dunnett's multiple comparison test (*p < 0.05, **p < 0.01; Fig. 1F representative plots show dormant population 40.1% for ΔsifA vs 25.9% for WT at 24 hpi).",
+    "section_locator": "Results, Figure 1A-F, Figure S1A-E, pages 4, 9, 21",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Screens 11 effector mutants under live epithelial infection to identify SifA and SifB—two effectors absent from the T3Epedia baseline—as regulators of intracellular bacterial dormancy, a host-niche fate not previously represented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.1101_2025.01.08.631959",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.1101_2025.01.08.631959/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "where up to 40% of the infected cells harbor dormant Salmonella.",
+      "fields": {
+        "key_claim": {
+          "target_text": "dormancy phenotypes was observed in cells invaded with the DsifA mutant at 24 hpi",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "at 6 hpi, with DsifA and DsopF mutants showing an increase in this subpopulation",
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Typhimurium SL1344 and are listed in Table S1.",
+          "page_number": 18
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Bars show the average of 3 biological replicates (N=3).",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "biorxiv_10.1101_2025.01.08.631959",
+    "preprint_id": "biorxiv_10.1101_2025.01.08.631959",
+    "claim_id": "biorxiv_10.1101_2025.01.08.631959-C2",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2025.01.08.631959",
+    "server": "biorxiv",
+    "v1_date": "2025-01-08",
+    "pub_date": "2025-01-08",
+    "pub_year": 2025,
+    "title": "SifA-mediated Remodeling of the Salmonella -Containing Vacuole Prevents Bacterial Dormancy by Promoting Nutrient Accessibility",
+    "authors": [
+      "Valenzuela C",
+      "Rodriguez FJG",
+      "Mazza T",
+      "Gil M",
+      "Dotsenko K",
+      "Luk CH",
+      "Enninga J"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa and HeLa LAMP1-GFP high-content time-lapse spinning-disk confocal microscopy (SINA1.1/SINA1.7)",
+      "HeLa RAB7 immunofluorescence confocal microscopy"
+    ],
+    "effector_names": [
+      "SifA"
+    ],
+    "host_targets_or_substrates": [
+      "RAB7",
+      "LAMP1",
+      "Salmonella-induced filaments (SIFs)"
+    ],
+    "biochemical_activity_or_function": "Generates LAMP1-positive Salmonella-induced filaments (SIFs) on the SCV that correlate with active intravacuolar replication and suppress entry into the dormant RAB7-positive, SIF-devoid state",
+    "experimental_methods": [
+      "live-cell confocal microscopy (Opera Phenix HCA, 30-min intervals over 9 h)",
+      "Harmony v4.9 PhenoLOGIC texture-based SIF segmentation",
+      "microtubule disruption with 1 uM nocodazole",
+      "anti-RAB7 immunofluorescence microscopy",
+      "single-bacterium Timer510/580 growth-rate tracking"
+    ],
+    "key_claim": "Dormant S. Typhimurium reside in RAB7-positive compartments devoid of LAMP1-positive SIFs; automated time-lapse imaging shows only WT (and not ΔsifA) generates SIFs, while inhibiting SIF formation with 1 uM nocodazole lowers single-bacterium Timer510/580 growth efficiency and elevates dormant bacteria, with ΔsifA displaying faster dormancy-onset kinetics than WT.",
+    "quantitative_or_control_evidence": "RAB7 IF: N = 4 biological replicates, 115 cells, 354 vacuolar and 152 dormant bacterial clusters (unpaired t-test with Welch's correction, Fig. S2B); Opera Phenix HCA: 4 technical replicates, >=3 biological replicates, 1 uM nocodazole vs DMSO control (Fig. 2C-E shows WT SIFs reaching ~27% vs ~5% with nocodazole and ~0% for ΔsifA; Fig. 2E WT vs ΔsifA+nocodazole **).",
+    "section_locator": "Results, Figure 2A-E, Figures S2-S4, pages 4-5, 10, 22-24",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Combines single-bacterium SINA1.7/LAMP1-GFP high-content live imaging, PhenoLOGIC SIF segmentation, RAB7 immunofluorescence (115 cells), and pharmacological nocodazole disruption to connect SifA-driven SIF biogenesis directly to dormancy suppression."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.1101_2025.01.08.631959",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.1101_2025.01.08.631959/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "inhibiting SIF formation using nocodazole, increased the number of dormant bacteria",
+      "fields": {
+        "key_claim": {
+          "target_text": "Moreover, the DsifA mutant exhibited faster kinetics in terms of the",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "only the WT strain generated SIFs, and the formation of them is inhibited using",
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Typhimurium SL1344 and are listed in Table S1.",
+          "page_number": 18
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "A total of 115 cells were analyzed with a total number of",
+          "page_number": 22
+        },
+        "host_targets_or_substrates": {
+          "target_text": "compartment, the dormant ones reside in compartments devoid of SIFs",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "biorxiv_10.1101_2025.01.08.631959",
+    "preprint_id": "biorxiv_10.1101_2025.01.08.631959",
+    "claim_id": "biorxiv_10.1101_2025.01.08.631959-C3",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2025.01.08.631959",
+    "server": "biorxiv",
+    "v1_date": "2025-01-08",
+    "pub_date": "2025-01-08",
+    "pub_year": 2025,
+    "title": "SifA-mediated Remodeling of the Salmonella -Containing Vacuole Prevents Bacterial Dormancy by Promoting Nutrient Accessibility",
+    "authors": [
+      "Valenzuela C",
+      "Rodriguez FJG",
+      "Mazza T",
+      "Gil M",
+      "Dotsenko K",
+      "Luk CH",
+      "Enninga J"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "human HeLa epithelial cell infection with glucose/galactose/2DG metabolic perturbation and SINA1.1 flow cytometry"
+    ],
+    "effector_names": [
+      "SifA"
+    ],
+    "host_targets_or_substrates": [
+      "host glycolysis",
+      "glucose"
+    ],
+    "biochemical_activity_or_function": "Mediates intravacuolar nutrient access that interacts with extracellular glucose availability and host epithelial glycolysis to restrict Salmonella entry into dormancy",
+    "experimental_methods": [
+      "media glucose titration (25 mM vs 2.8 mM)",
+      "galactose substitution (10 mM)",
+      "host-selective 2-deoxy-D-glucose (1 mM) inhibition in ΔmanZ background",
+      "SINA1.1 flow cytometry"
+    ],
+    "key_claim": "Low extracellular glucose (2.8 mM vs 25 mM) increases HeLa cells containing dormant WT and ΔsifA S. Typhimurium at 6 and 24 hpi, and replacing glucose with galactose (10 mM) increases dormant populations for both WT and ΔsifA at 6 hpi; decoupled host glycolysis inhibition with 1 mM 2DG in a 2DG-import-defective ΔmanZ background significantly raises dormancy at 6 hpi for both ΔmanZ (~4% to ~13%, **p < 0.01) and ΔmanZ ΔsifA (~3% to ~11%, *p < 0.05), while deleting sifA adds no further 2DG effect at 24 hpi.",
+    "quantitative_or_control_evidence": "N = 3 biological replicates per experiment; one-way ANOVA with Tukey's multiple comparison test (*p < 0.05, **p < 0.01); Fig. 3B/D (25 mM vs 2.8 mM glucose), Fig. 4B (glucose vs 10 mM galactose), Fig. 4D/F (1 mM 2DG in ΔmanZ and ΔmanZ ΔsifA).",
+    "section_locator": "Results, Figures 3A-D, 4A-F, pages 5-6, 11-13",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Three orthogonal metabolic perturbations—including genetic decoupling of host vs bacterial 2DG uptake via ΔmanZ—bridge T3Epedia's Salmonella host-metabolism theme (SopE2, PMC7873081) with SifA-dependent vacuolar remodeling and epithelial dormancy."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.1101_2025.01.08.631959",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.1101_2025.01.08.631959/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "At 24 hpi, low glucose conditions increased the level of cells containing",
+      "fields": {
+        "key_claim": {
+          "target_text": "that in cells growing in galactose, the number of cells containing dormant Salmonella",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "Deleting sifA had no additional effect in dormancy formation compared",
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Typhimurium SL1344 and are listed in Table S1.",
+          "page_number": 18
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "high (25 mM) or low (2.8",
+          "page_number": 11
+        },
+        "host_targets_or_substrates": {
+          "target_text": "We confirmed these results using 2-Deoxy-D-glucose (2DG), a glycolysis inhibitor that",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "biorxiv_10.1101_2025.01.08.631959",
+    "preprint_id": "biorxiv_10.1101_2025.01.08.631959",
+    "claim_id": "biorxiv_10.1101_2025.01.08.631959-C4",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2025.01.08.631959",
+    "server": "biorxiv",
+    "v1_date": "2025-01-08",
+    "pub_date": "2025-01-08",
+    "pub_year": 2025,
+    "title": "SifA-mediated Remodeling of the Salmonella -Containing Vacuole Prevents Bacterial Dormancy by Promoting Nutrient Accessibility",
+    "authors": [
+      "Valenzuela C",
+      "Rodriguez FJG",
+      "Mazza T",
+      "Gil M",
+      "Dotsenko K",
+      "Luk CH",
+      "Enninga J"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "human HeLa epithelial cell infection under high glucose (25 mM) with SINA1.1 flow cytometry"
+    ],
+    "effector_names": [
+      "SifA"
+    ],
+    "host_targets_or_substrates": [
+      "glucose"
+    ],
+    "biochemical_activity_or_function": "Demonstrates that bacterial glycolysis (phosphofructokinase PfkA/PfkB) is required alongside host glucose supply to prevent Salmonella entry into epithelial dormancy",
+    "experimental_methods": [
+      "lambda-red double gene deletion (ΔpfkA, ΔpfkB, ΔpfkAB)",
+      "HeLa infection in high-glucose (25 mM) DMEM",
+      "SINA1.1 flow cytometry"
+    ],
+    "key_claim": "In high-glucose (25 mM) HeLa infections, abolishing bacterial glycolysis via double deletion of both Salmonella phosphofructokinase isoforms (ΔpfkAB) significantly increases the fraction of infected cells harboring dormant bacteria at both 6 hpi (~15% vs ~5.7% WT, ****p < 0.0001) and 24 hpi (~38% vs ~29% WT, ****p < 0.0001), compared with modest changes in single ΔpfkA and ΔpfkB mutants.",
+    "quantitative_or_control_evidence": "N = 3 biological replicates; one-way ANOVA with Dunnett's multiple comparison test (*p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001); Fig. 4H (6 hpi: ΔpfkA *, ΔpfkB ***, ΔpfkAB ****) and Fig. 4J (24 hpi: ΔpfkA ***, ΔpfkB **, ΔpfkAB ****).",
+    "section_locator": "Results, Figure 4G-J, pages 6, 12-13",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "incremental_or_confirmatory",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "taxon_specific",
+      "rationale": "Single-cell SINA1.1 quantification of ΔpfkA, ΔpfkB, and ΔpfkAB deletions confirms the contribution of bacterial glycolysis to avoiding dormancy within epithelial vacuoles, complementing the SifA/SIF nutrient-scavenging axis."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.1101_2025.01.08.631959",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.1101_2025.01.08.631959/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "present a significant increase in the level of intracellular dormant",
+      "fields": {
+        "key_claim": {
+          "target_text": "abolishing bacterial glycolysis leads to Salmonella dormancy in epithelial cells",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "encoding the two phosphofructokinase isoforms in Salmonella, DpfkA and DpfkB",
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Typhimurium SL1344 and are listed in Table S1.",
+          "page_number": 18
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Plots show the average of 3 biological replicates (N=3).",
+          "page_number": 13
+        }
+      }
+    }
+  }
+]

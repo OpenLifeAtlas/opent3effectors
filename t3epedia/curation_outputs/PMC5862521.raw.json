@@ -1,0 +1,439 @@
+[
+  {
+    "paper_id": "PMC5862521",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1006925",
+    "pmid": "29522566",
+    "pmcid": "PMC5862521",
+    "title": "Minimal SPI1-T3SS effector requirement for Salmonella enterocyte invasion and intracellular proliferation in vivo",
+    "authors": [
+      "Zhang K",
+      "Riba A",
+      "Nietschke M",
+      "Torow N",
+      "Repnik U",
+      "Pütz A",
+      "Fulde M",
+      "Dupont A",
+      "Hensel M",
+      "Hornef M"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2018-03-09",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "native host neonatal mouse oral infection model (C57BL/6J)"
+    ],
+    "claim_id": "PMC5862521-C1",
+    "effector_names": [
+      "SipA",
+      "SopE2",
+      "SopA",
+      "SopB"
+    ],
+    "bacterial_species": "Salmonella enterica subsp. enterica serovar Typhimurium strain ATCC14028",
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Redundant sufficiency of SipA or SopE2 (unlike SopA or SopB) for in vivo enterocyte invasion, epithelial Cxcl2/Cxcl5 induction, and mucosal translocation, but insufficiency for LAMP1 recruitment, SPI2 activation, or microcolony formation",
+    "experimental_methods": [
+      "Red-mediated chromosomal deletion",
+      "neonatal mouse oral infection",
+      "gentamicin protection CFU plating",
+      "RT-qPCR",
+      "immunofluorescence microscopy",
+      "ssaG::gfp SPI2 reporter"
+    ],
+    "key_claim": "In 1-day-old C57BL/6 mice orally infected with 100 CFU, triple mutants expressing only SipA (ΔsopABE2) or SopE2 (ΔsopABsipA) invade enterocytes, induce Cxcl2 and Cxcl5 mRNA, and spread to liver, MLN, and spleen like WT, whereas SopA- or SopB-only mutants fail to invade or spread; neither ΔsopABE2 nor ΔsopABsipA recruits LAMP1, activates the SPI2 reporter, or forms microcolonies.",
+    "quantitative_or_control_evidence": "100 CFU oral infection at 4 days p.i., n = 4-6 animals/group for CFU and RT-qPCR, n = 3 neonates for LAMP1 and SPI2 reporter; ΔsopABE2sipA quadruple mutant failed to invade.",
+    "section_locator": "Results, Figure 1A-H, pages 3-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC5862521",
+      "file_path": "t3epedia/downloads/PMC5862521/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "In contrast, sopBE2sipA and sopAE2sipA mutant bacteria expressing sopA or sopB alone failed to significantly invade and penetrate the epithelium, stimulate a transcriptional response and spread to systemic organs (Fig 1A–1C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In contrast, sopBE2sipA and sopAE2sipA mutant bacteria expressing sopA or sopB alone failed to significantly invade and penetrate the epithelium, stimulate a transcriptional response and spread to systemic organs (Fig 1A–1C).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "SPI1-T3SS effector molecules SopA, SopB, SipA, and SopE2",
+          "normalized": [
+            "SipA",
+            "SopE2",
+            "SopA",
+            "SopB"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica subsp. enterica serovar Typhimurium ATCC14028",
+          "normalized": "Salmonella enterica subsp. enterica serovar Typhimurium strain ATCC14028",
+          "page_number": 17
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Individual values and the mean from at least two independent experiments are shown (n = 4–6 animals per group).",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "LAMP1 recruitment to intraepithelial bacteria was observed following infection with wild type but not ΔsopABE2 or ΔsopABsipA Salmonella (Fig 1E and 1F).",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC5862521",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1006925",
+    "pmid": "29522566",
+    "pmcid": "PMC5862521",
+    "title": "Minimal SPI1-T3SS effector requirement for Salmonella enterocyte invasion and intracellular proliferation in vivo",
+    "authors": [
+      "Zhang K",
+      "Riba A",
+      "Nietschke M",
+      "Torow N",
+      "Repnik U",
+      "Pütz A",
+      "Fulde M",
+      "Dupont A",
+      "Hensel M",
+      "Hornef M"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2018-03-09",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "native host neonatal mouse oral infection model (C57BL/6J)"
+    ],
+    "claim_id": "PMC5862521-C2",
+    "effector_names": [
+      "SipA",
+      "SopE2"
+    ],
+    "bacterial_species": "Salmonella enterica subsp. enterica serovar Typhimurium strain ATCC14028",
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Redundant role of SipA and SopE2 in enterocyte invasion and non-redundant requirement of SipA for LAMP1-positive intraepithelial microcolony formation (but not SPI2 reporter expression)",
+    "experimental_methods": [
+      "chromosomal deletion and plasmid complementation",
+      "neonatal mouse oral infection",
+      "gentamicin protection CFU plating",
+      "RT-qPCR",
+      "immunofluorescence microscopy",
+      "ssaG::gfp SPI2 reporter"
+    ],
+    "key_claim": "In neonatal mice, ΔsopE2sipA Salmonella are severely impaired in enterocyte invasion, transcriptional stimulation, and organ spread, whereas both ΔsipA and ΔsopE2 invade and express the SPI2 reporter; however, ΔsopE2 generates LAMP1-positive intraepithelial microcolonies while ΔsipA fails to do so.",
+    "quantitative_or_control_evidence": "100 CFU oral infection at 4 days p.i., n = 3-5 animals/group (CFU/RT-qPCR), n = 5 (LAMP1), n = 3 (SPI2 reporter); complemented ΔsipA psipA and ΔsopE2 psopE2 controls included.",
+    "section_locator": "Results, Figure 3A-K, pages 7-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC5862521",
+      "file_path": "t3epedia/downloads/PMC5862521/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "whereas ΔsipA Salmonella failed to do so (Fig 3G, 3H and 3I).",
+      "fields": {
+        "key_claim": {
+          "target_text": "whereas ΔsipA Salmonella failed to do so (Fig 3G, 3H and 3I).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "SipA and SopE2",
+          "normalized": [
+            "SipA",
+            "SopE2"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica subsp. enterica serovar Typhimurium ATCC14028",
+          "normalized": "Salmonella enterica subsp. enterica serovar Typhimurium strain ATCC14028",
+          "page_number": 17
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "All microcolonies from three tissue sections per infected neonate were analyzed (n = 5) at day 4 p.i..",
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "In contrast, both ΔsopE2 and ΔsipA Salmonella exhibited detectable intraepithelial SPI2 reporter activity (Fig 3J and 3K).",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC5862521",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1006925",
+    "pmid": "29522566",
+    "pmcid": "PMC5862521",
+    "title": "Minimal SPI1-T3SS effector requirement for Salmonella enterocyte invasion and intracellular proliferation in vivo",
+    "authors": [
+      "Zhang K",
+      "Riba A",
+      "Nietschke M",
+      "Torow N",
+      "Repnik U",
+      "Pütz A",
+      "Fulde M",
+      "Dupont A",
+      "Hensel M",
+      "Hornef M"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2018-03-09",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "native host neonatal mouse oral infection model (C57BL/6J)"
+    ],
+    "claim_id": "PMC5862521-C3",
+    "effector_names": [
+      "SopA",
+      "SopB",
+      "SopE2"
+    ],
+    "bacterial_species": "Salmonella enterica subsp. enterica serovar Typhimurium strain ATCC14028",
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Redundant requirement of SopB and SopE2 (with SopA dispensable) for LAMP1 recruitment, SPI2 reporter upregulation, and intraepithelial microcolony formation in vivo",
+    "experimental_methods": [
+      "double-mutant genetics",
+      "neonatal mouse oral infection",
+      "gentamicin protection CFU plating",
+      "RT-qPCR",
+      "immunofluorescence microscopy",
+      "ssaG::gfp SPI2 reporter"
+    ],
+    "key_claim": "Both ΔsopAE2 and ΔsopBE2 mutants invade enterocytes, spread systemically, and stimulate Cxcl2 in neonatal mice, but ΔsopAE2 forms LAMP1-positive, SPI2-active intraepithelial microcolonies whereas ΔsopBE2 fails to do so; since ΔsopB and ΔsopE2 single mutants still grow intraepithelially, SopB and SopE2 act redundantly for microcolony formation.",
+    "quantitative_or_control_evidence": "100 CFU oral dose at 4 days p.i. (3 days p.i. for ΔsopB); 30 Salmonella-positive epithelial cells per neonate (n = 8-13) scored for microcolonies (Fig. 4E); n = 3-4 neonates for LAMP1 and SPI2 reporter (Fig. 4G, I).",
+    "section_locator": "Results, Figures 4A-I and 5G-K, pages 7-12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC5862521",
+      "file_path": "t3epedia/downloads/PMC5862521/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "suggests that SopE2 and SopB exert a critical but redundant role during intraepithelial proliferation and microcolony formation.",
+      "fields": {
+        "key_claim": {
+          "target_text": "suggests that SopE2 and SopB exert a critical but redundant role during intraepithelial proliferation and microcolony formation.",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "SopA and/or SopB",
+          "normalized": [
+            "SopA",
+            "SopB",
+            "SopE2"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica subsp. enterica serovar Typhimurium ATCC14028",
+          "normalized": "Salmonella enterica subsp. enterica serovar Typhimurium strain ATCC14028",
+          "page_number": 17
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "30 Salmonella-positive epithelial cells per infected neonate (n = 8–13) were analyzed.",
+          "page_number": 10
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Also, sopAE2 mutant but not sopBE2 mutant Salmonella recruited LAMP1 (Fig 4F and 4G)",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC5862521",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1006925",
+    "pmid": "29522566",
+    "pmcid": "PMC5862521",
+    "title": "Minimal SPI1-T3SS effector requirement for Salmonella enterocyte invasion and intracellular proliferation in vivo",
+    "authors": [
+      "Zhang K",
+      "Riba A",
+      "Nietschke M",
+      "Torow N",
+      "Repnik U",
+      "Pütz A",
+      "Fulde M",
+      "Dupont A",
+      "Hensel M",
+      "Hornef M"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2018-03-09",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "native host neonatal mouse oral infection model (C57BL/6J)"
+    ],
+    "claim_id": "PMC5862521-C4",
+    "effector_names": [
+      "SopB",
+      "SopE2"
+    ],
+    "bacterial_species": "Salmonella enterica subsp. enterica serovar Typhimurium strain ATCC14028",
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Suppression of SopE2-dependent epithelial apoptosis (cleaved caspase-3 and caspase-8), early chemokine induction, and accelerated MLN spread",
+    "experimental_methods": [
+      "chromosomal deletion and plasmid complementation",
+      "neonatal mouse oral infection",
+      "gentamicin protection CFU plating",
+      "RT-qPCR",
+      "cleaved caspase-3/8 immunofluorescence"
+    ],
+    "key_claim": "Single ΔsopB mutant infection accelerates disease in neonatal mice (analyzed at days 2-3 p.i.), significantly increasing enterocyte Cxcl2 and Cxcl5 mRNA, MLN bacterial counts, and cleaved caspase-3- and caspase-8-positive enterocytes; absence of this phenotype in ΔsopBE2 indicates SopB counteracts SopE2-driven proapoptotic activity.",
+    "quantitative_or_control_evidence": "100 CFU oral infection, days 2-3 p.i., n = 3-5 animals/group (CFU/RT-qPCR); cleaved caspase-3/8 counted in 20 image fields per section per neonate (n = 3-6); rescued by psopB complementation.",
+    "section_locator": "Results, Figure 5A-K, pages 9 and 12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC5862521",
+      "file_path": "t3epedia/downloads/PMC5862521/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "counteracts the proapoptotic activity induced by SopE2 [62, 63].",
+      "fields": {
+        "key_claim": {
+          "target_text": "associated with a significantly accelerated bacterial spread to the MLN (Fig 5B) and enhanced numbers of caspase 3- and caspase 8-positive enterocytes (Fig 5E and 5F, S7C Fig).",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "counteracts the proapoptotic activity induced by SopE2",
+          "normalized": [
+            "SopB",
+            "SopE2"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica subsp. enterica serovar Typhimurium ATCC14028",
+          "normalized": "Salmonella enterica subsp. enterica serovar Typhimurium strain ATCC14028",
+          "page_number": 17
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Positive cells from 20 image fields from one section were analyzed per infected neonate (n = 3–6) at day 3 p.i..",
+          "page_number": 12
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "counteracts the proapoptotic activity induced by SopE2",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC5862521",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1006925",
+    "pmid": "29522566",
+    "pmcid": "PMC5862521",
+    "title": "Minimal SPI1-T3SS effector requirement for Salmonella enterocyte invasion and intracellular proliferation in vivo",
+    "authors": [
+      "Zhang K",
+      "Riba A",
+      "Nietschke M",
+      "Torow N",
+      "Repnik U",
+      "Pütz A",
+      "Fulde M",
+      "Dupont A",
+      "Hensel M",
+      "Hornef M"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2018-03-09",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "native host neonatal mouse oral infection model (C57BL/6J)"
+    ],
+    "claim_id": "PMC5862521-C5",
+    "effector_names": [
+      "SipA"
+    ],
+    "bacterial_species": "Salmonella enterica subsp. enterica serovar Typhimurium strain ATCC14028",
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Cell-autonomous requirement for intraepithelial proliferation independent of its actin-stabilizing (K635A E637W) and caspase-3 cleavage (D434A) motifs when SopE2 is present; promotes mucosal inflammation and epithelial barrier impairment in ΔsopABE2",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "1:1 co-infection assay",
+      "FITC-4kDa dextran barrier assay",
+      "flow cytometry",
+      "immunofluorescence microscopy"
+    ],
+    "key_claim": "WT co-infection fails to rescue intraepithelial proliferation of invasive ΔsopABsipA bacteria, and complementing ΔsipA (in the presence of SopE2) with SipA(K635A E637W), SipA(D434A), or SipA(D434A K635A E637W) fully restores LAMP1-positive intraepithelial microcolony formation; ΔsopABE2 also induces enhanced FITC-dextran barrier permeability and monocyte/PMN recruitment.",
+    "quantitative_or_control_evidence": "1:1 WT + ΔsopABsipA co-infection (100 CFU, day 4 p.i.); ΔsipA complementation mutants n = 4-7 animals/group (CFU/RT-qPCR), n = 3 neonates (LAMP1); flow cytometry of monocytes and PMNs at day 3 p.i., n = 4-6/group.",
+    "section_locator": "Results, Figure 6A-J, pages 9-14",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC5862521",
+      "file_path": "t3epedia/downloads/PMC5862521/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "target_text": "behaved indistinguishably from wild type Salmonella and readily formed LAMP1-positive intraepithelial microcolonies (Fig 6I and 6J).",
+      "fields": {
+        "key_claim": {
+          "target_text": "behaved indistinguishably from wild type Salmonella and readily formed LAMP1-positive intraepithelial microcolonies (Fig 6I and 6J).",
+          "page_number": 14
+        },
+        "effector_names": {
+          "target_text": "SipA",
+          "normalized": [
+            "SipA"
+          ],
+          "page_number": 14
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica subsp. enterica serovar Typhimurium ATCC14028",
+          "normalized": "Salmonella enterica subsp. enterica serovar Typhimurium strain ATCC14028",
+          "page_number": 17
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "All microcolonies from three tissue sections per infected neonate were analyzed (n = 3) at day 4 p.i..",
+          "page_number": 14
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "was not sufficient to induce a replicative endosomal environment in distant enterocytes and rescue the intraepithelial proliferation defect",
+          "page_number": 11
+        }
+      }
+    }
+  }
+]

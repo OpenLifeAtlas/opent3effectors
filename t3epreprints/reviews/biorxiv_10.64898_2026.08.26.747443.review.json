@@ -1,0 +1,47 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.08.26.747443",
+  "doi": "10.64898/2026.08.26.747443",
+  "title": "Pseudomonas effector AvrC is a rhamnosyltransferase with broad substrate specificity",
+  "server": "biorxiv",
+  "v1_date": "2026-08-27",
+  "bacterial_species": "Pseudomonas syringae",
+  "interaction_mode": "pathogen_plant",
+  "native_hosts": [
+    "Arabidopsis thaliana"
+  ],
+  "assay_systems": [
+    "E. coli BL21 (DE3) recombinant protein expression and co-expression",
+    "LC-MS/MS PTM mapping and intact mass spectrometry",
+    "384-well differential scanning fluorimetry (thermal shift assay)",
+    "in vitro rhamnosylation assay with RIN4T166-Rha immunoblotting",
+    "Arabidopsis thaliana leaf lysate pull-down with mass spectrometry",
+    "in vitro GST pull-down assay",
+    "AlphaFold 3 complex prediction",
+    "Nicotiana benthamiana Agrobacterium transient leaf infiltration"
+  ],
+  "effector_names": [
+    "AvrC",
+    "AvrB"
+  ],
+  "experimental_outputs_summary": "This preprint characterizes the Pseudomonas syringae Fido-domain effector AvrC as a glycosyltransferase with rhamnosyltransferase activity using biochemistry, intact mass and LC-MS/MS PTM mass spectrometry, differential scanning fluorimetry, and AlphaFold 3 complex predictions. Recombinant AvrC undergoes auto-rhamnosylation (+146 Da) predominantly at N-terminal residue S14 when expressed in E. coli BL21 (DE3), and its core Fido domain (AvrCΔ1-51) preferentially uses UDP-rhamnose over dTDP-rhamnose to rhamnosylate Arabidopsis thaliana RIN4 at T166 and recombinant Nicotiana benthamiana Nb-RIN4 in vitro in an R297-dependent manner. Distinct from AvrB, AvrCΔ1-51 also modifies plant COPI coatomer subunits A. thaliana COPE1 (at S258) and COPZ1 as well as a truncated GST fragment (GSTΔ1-99, L100M) in vitro, while binding both A. thaliana COPZ1 and human COPZ2 without modifying human COPZ2. Comparative Agrobacterium infiltration assays in N. benthamiana further examine AvrB and AvrC N-terminal truncation and chimera constructs.",
+  "strengths": [
+    "Convergent biochemical and mass-spectrometry site mapping pinpoints AvrC auto-rhamnosylation to S14 (multi-protease AspN/chymotrypsin/trypsin LC-MS/MS, intact mass MS, Δ1-51 truncation, S11A/S14A/S18A panel, and full-length S14A control in Figs. 1-2 and S4).",
+    "Orthogonal specificity controls define RIN4 T166 rhamnosylation using fragment mapping (1-148 vs 149-211), substrate mutagenesis (T166A), catalytic-site mutagenesis (R297A), the RIN4T166-Rha antibody, and nucleotide co-substrate comparisons (UDP-rhamnose vs dTDP-rhamnose) in Figs. 3 and S2-S3.",
+    "Integration of A. thaliana leaf lysate pull-down MS with AlphaFold 3 complex prediction and in vitro validation identifies plant COPI subunits COPE1 (S258 confirmed via S256A/S257A/S258A panel) and COPZ1 alongside comparative AvrB and human COPZ2 specificity assays (Figs. 4, S5, S10, S14-S15)."
+  ],
+  "scope_and_context": "Within the 45-VoR T3Epedia baseline, enzymatic activities include ADP-ribosylation, ADP-riboxanation, NAD+ hydrolysis, acetylation, phosphorylation, and proteolysis, whereas Fido-domain rhamnosyltransferases and COPI coatomer modifications are unrepresented. This preprint brings recombinant enzymatic, mass-spectrometric, and AlphaFold 3 analyses of AvrC alongside comparative AvrB assays and N. benthamiana transient expression experiments.",
+  "quality_tier": "Strong Experimental",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": true,
+    "open_data_or_code": false,
+    "data_and_resources_note": "The preprint uses the previously published AvrB-RIN4-UDP-rhamnose crystal structure (PDB: 8TWS) and the AlphaFold Server (https://alphafoldserver.com/) for structural comparisons and complex predictions, and states that supporting information accompanies the article."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Controlled in vitro enzymology, intact mass and LC-MS/MS PTM mapping, mutagenesis panels (R297A, S14A, T166A, S258A), and AlphaFold 3 modeling establish rhamnosyltransferase chemistry and COPI subunit substrates for AvrC; Fido-domain rhamnosyltransferases are unrepresented in the T3Epedia baseline."
+  }
+}

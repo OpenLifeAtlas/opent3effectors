@@ -1,0 +1,304 @@
+[
+  {
+    "claim_id": "PMC5809446-C1",
+    "paper_id": "PMC5809446",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2018.00146",
+    "pmid": "29472907",
+    "pmcid": "PMC5809446",
+    "title": "Regulation of Effector Delivery by Type III Secretion Chaperone Proteins in Erwinia amylovora.",
+    "authors": [
+      "Luisa F. Castiblanco",
+      "Lindsay R. Triplett",
+      "George W. Sundin"
+    ],
+    "journal": "Frontiers in microbiology",
+    "pub_date": "2018-02-08",
+    "pub_year": 2018,
+    "effector_names": ["DspE", "Eop1", "Eop3", "Eop4"],
+    "bacterial_species": "Erwinia amylovora Ea1189",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["apple", "pear"],
+    "assay_systems": ["yeast two-hybrid (Saccharomyces cerevisiae EGY48)"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Multi-cargo class IB TTS chaperone-effector interactions across distinct binding domains (DspF, Esc1, Esc3 binding DspE, Eop1, and Eop3 but not Eop4)",
+    "experimental_methods": ["yeast two-hybrid assay", "domain truncation mapping", "in silico secondary structure prediction (3D-Jury, Phyre)"],
+    "key_claim": "Erwinia amylovora TTS chaperones DspF, Esc1, and Esc3 each interact in yeast two-hybrid with DspE (1-800 and 738-1838), Eop1, and Eop3, but not Eop4, via non-overlapping domains (only DspF binds DspE 1-150; only Esc1 binds Eop1 1-200; DspF and Esc3 bind Eop1 135-402).",
+    "quantitative_or_control_evidence": "EGY48 (pLacZ) LexA/B42AD X-gal (80 mg/L) screen on SD-galactose/raffinose -Ura/-His/-Trp/-Leu (positive control p53 + SV40 large T): DspF/Esc1/Esc3 all positive with DspE(1-800), DspE(738-1838), Eop1(1-402), and Eop3, negative with Eop4 and Eop1(100-200); DspE(1-150) positive only with DspF; Eop1(1-200) positive only with Esc1 (weak signal seen for Esc3 visually in Fig. 1B vs text 'no interaction'); Eop1(135-402) positive with DspF and Esc3 only.",
+    "section_locator": "Results, Figure 1A-B, pages 4-5",
+    "data_accessions_or_code": ["RefSeq:NC_013971.1"],
+    "provenance": {
+      "id": "prov-PMC5809446-C1",
+      "paper_id": "PMC5809446",
+      "file_path": "t3epedia/downloads/PMC5809446/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "All of the evaluated chaperone proteins fused with a B42-hemagglutinin (HA) tag interacted with fusions of the N-terminal portion of DspE with the LexA binding domain [DspE(1−800)-LexA], the C-terminal portion of DspE (DspE(738−1838)-LexA), Eop1-LexA, and Eop3-LexA, but did not interact with Eop4-LexA (Figure 1B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "All of the evaluated chaperone proteins fused with a B42-hemagglutinin (HA) tag interacted with fusions of the N-terminal portion of DspE with the LexA binding domain [DspE(1−800)-LexA], the C-terminal portion of DspE (DspE(738−1838)-LexA), Eop1-LexA, and Eop3-LexA, but did not interact with Eop4-LexA (Figure 1B).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "DspE(738−1838)-LexA), Eop1-LexA, and Eop3-LexA, but did not interact with Eop4-LexA",
+          "normalized": ["DspE", "Eop1", "Eop3", "Eop4"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "E. amylovora wild-type (WT) strain Ea1189",
+          "normalized": "Erwinia amylovora Ea1189",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "While the N-terminal 200 residues of Eop1 interacted strongly with its partner chaperone B42-HA-Esc1, no interaction with B42-HA-DspF and B42-HA-Esc3 was observed.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5809446-C2",
+    "paper_id": "PMC5809446",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2018.00146",
+    "pmid": "29472907",
+    "pmcid": "PMC5809446",
+    "title": "Regulation of Effector Delivery by Type III Secretion Chaperone Proteins in Erwinia amylovora.",
+    "authors": [
+      "Luisa F. Castiblanco",
+      "Lindsay R. Triplett",
+      "George W. Sundin"
+    ],
+    "journal": "Frontiers in microbiology",
+    "pub_date": "2018-02-08",
+    "pub_year": 2018,
+    "effector_names": ["DspE"],
+    "bacterial_species": "Erwinia amylovora Ea1189",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["apple", "pear"],
+    "assay_systems": ["in_vitro HrpMM bacterial secretome profiling (SDS-PAGE, silver stain)"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Additive cooperative secretion of full-length 198 kDa DspE via TTS chaperones DspF, Esc1, and Esc3",
+    "experimental_methods": ["lambda-red combinatorial mutagenesis", "Hrp-inducing minimal medium secretion assay", "300x centrifugal concentration", "SDS-PAGE silver staining"],
+    "key_claim": "Full-length DspE (198 kDa) remains detectable in supernatants of single dspF, esc1, and esc3 mutants under hrpL-inducing conditions, with single esc1 and esc3 deletions matching WT Ea1189, whereas DspE secretion is visibly reduced in double (dspF/esc1, dspF/esc3) and triple (dspF/esc1/esc3) chaperone mutants compared with single dspF deletion.",
+    "quantitative_or_control_evidence": "48 h induction in HrpMM (pH 5.7, 24 C); 300x concentrated supernatants (10 ug protein loaded/lane, 30 kDa cutoff); assay repeated twice with similar results (Fig. 2A).",
+    "section_locator": "Results, Figure 2A, page 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC5809446-C2",
+      "paper_id": "PMC5809446",
+      "file_path": "t3epedia/downloads/PMC5809446/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "secretion of this effector was apparently reduced in the double mutants Ea11891dspF/esc1 and Ea11891dspF/esc3, and in the triple chaperone gene mutant Ea11891dspF/esc1/esc3, when compared with the single Ea11891dspF mutant (Figure 2A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "secretion of this effector was apparently reduced in the double mutants Ea11891dspF/esc1 and Ea11891dspF/esc3, and in the triple chaperone gene mutant Ea11891dspF/esc1/esc3, when compared with the single Ea11891dspF mutant (Figure 2A).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "DspE",
+          "normalized": ["DspE"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "E. amylovora wild-type (WT) strain Ea1189",
+          "normalized": "Erwinia amylovora Ea1189",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "equal amounts of protein (10 micrograms) were analyzed by SDS-PAGE. The assay was repeated twice with similar results.",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "unique 198 kDa band",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5809446-C3",
+    "paper_id": "PMC5809446",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2018.00146",
+    "pmid": "29472907",
+    "pmcid": "PMC5809446",
+    "title": "Regulation of Effector Delivery by Type III Secretion Chaperone Proteins in Erwinia amylovora.",
+    "authors": [
+      "Luisa F. Castiblanco",
+      "Lindsay R. Triplett",
+      "George W. Sundin"
+    ],
+    "journal": "Frontiers in microbiology",
+    "pub_date": "2018-02-08",
+    "pub_year": 2018,
+    "effector_names": ["DspE"],
+    "bacterial_species": "Erwinia amylovora Ea1189",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["apple", "pear"],
+    "assay_systems": ["non-host plant CyaA translocation assay (Nicotiana tabacum cv. Samsun)"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Additive requirement of DspF, Esc1, and Esc3 for DspE(1-737) translocation into plant cells",
+    "experimental_methods": ["adenylate cyclase (CyaA) translocation reporter assay", "cAMP EIA", "Tukey-Kramer HSD test"],
+    "key_claim": "Simultaneous loss of dspF, esc1, and esc3 abolishes detectable translocation of DspE(1-737)-CyaA into Nicotiana tabacum cv. Samsun leaves (indistinguishable from non-translocated DspE(1-15)-CyaA), whereas single esc1 or esc3 mutants match WT and single dspF or double mutants show intermediate reduction.",
+    "quantitative_or_control_evidence": "cAMP measured at 9 hpi (~5 x 10^8 CFU/mL; Tukey-Kramer HSD, P < 0.05; repeated twice): group a = Ea1189 (~192 pg cAMP/ug protein), delta-esc1 (~162), delta-esc3 (~162); group b = delta-dspF (~89), delta-dspF/esc1 (~81), delta-dspF/esc3 (~77); group c = delta-dspF/esc1/esc3 (~4) and negative control DspE(1-15)-CyaA (~2) (Fig. 2B).",
+    "section_locator": "Results, Figure 2B, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC5809446-C3",
+      "paper_id": "PMC5809446",
+      "file_path": "t3epedia/downloads/PMC5809446/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Overall, these results indicate that TTS chaperones in E. amylovora act additively in order to effectively secrete DspE to the extracellular milieu and to translocate this effector protein into the host cytoplasm through the TTSS.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Overall, these results indicate that TTS chaperones in E. amylovora act additively in order to effectively secrete DspE to the extracellular milieu and to translocate this effector protein into the host cytoplasm through the TTSS.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "DspE(1−737)-CyaA",
+          "normalized": ["DspE"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "E. amylovora wild-type (WT) strain Ea1189",
+          "normalized": "Erwinia amylovora Ea1189",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Different letters above bars denote statistically significant differences (Tukey–Kramer HDS test, P < 0.05). The assay was done twice with similar results.",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "TTS chaperones in E. amylovora act additively in order to effectively secrete DspE to the extracellular milieu and to translocate this effector protein into the host cytoplasm",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5809446-C4",
+    "paper_id": "PMC5809446",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2018.00146",
+    "pmid": "29472907",
+    "pmcid": "PMC5809446",
+    "title": "Regulation of Effector Delivery by Type III Secretion Chaperone Proteins in Erwinia amylovora.",
+    "authors": [
+      "Luisa F. Castiblanco",
+      "Lindsay R. Triplett",
+      "George W. Sundin"
+    ],
+    "journal": "Frontiers in microbiology",
+    "pub_date": "2018-02-08",
+    "pub_year": 2018,
+    "effector_names": ["DspE"],
+    "bacterial_species": "Erwinia amylovora Ea1189",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["apple", "pear"],
+    "assay_systems": ["native host pathogenicity assay (immature pear fruit)", "non-host hypersensitive-like cell death assay (Nicotiana tabacum cv. Samsun)"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "DspF—but not Esc1 or Esc3—is required for full virulence on immature pear and tobacco HR-like collapse",
+    "experimental_methods": ["immature pear stab-wound inoculation", "ImageJ lesion quantification", "tobacco leaf infiltration HR assay", "Tukey-Kramer HSD test"],
+    "key_claim": "Unlike dspF deletion, deleting esc1 or esc3 alone does not impair tobacco leaf collapse (24 hpi) or immature pear lesion size (4 dpi), and combining esc1 and/or esc3 deletions with dspF deletion does not further reduce virulence relative to the single dspF mutant (all retaining low residual disease above the TTSS mutant).",
+    "quantitative_or_control_evidence": "Immature pears (3 uL of ~1 x 10^4 CFU/mL, 4 dpi, triplicate, repeated 3 times; Tukey-Kramer HSD P < 0.05): group a = Ea1189 (~299 mm^2), delta-esc1 (~278), delta-esc3 (~310); group b = delta-dspF, delta-dspF/esc1, delta-dspF/esc3, delta-dspF/esc1/esc3 (~20-26 mm^2); group c = delta-TTSS and PBS (0 mm^2) (Fig. 3B-C). Tobacco HR (~1 x 10^7 CFU/mL, 24 hpi): collapse only for WT, delta-esc1, delta-esc3 (Fig. 3A).",
+    "section_locator": "Results, Figure 3A-C, page 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC5809446-C4",
+      "paper_id": "PMC5809446",
+      "file_path": "t3epedia/downloads/PMC5809446/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "single deletions of esc1 and esc3 did not have a significant effect on pathogenicity on immature pears, whereas double deletion mutants Ea11891dspF/esc1 and Ea11891dspF/esc3 showed a reduction of aggressiveness that was statistically equivalent with the reduction in aggressiveness in the dspF mutant background (Figures 3B,C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "single deletions of esc1 and esc3 did not have a significant effect on pathogenicity on immature pears, whereas double deletion mutants Ea11891dspF/esc1 and Ea11891dspF/esc3 showed a reduction of aggressiveness that was statistically equivalent with the reduction in aggressiveness in the dspF mutant background (Figures 3B,C).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "DspE",
+          "normalized": ["DspE"],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "E. amylovora wild-type (WT) strain Ea1189",
+          "normalized": "Erwinia amylovora Ea1189",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The experiment was repeated three times with similar results. Results are the means and error bars represent the SED. Different letters above bars denote statistically significant differences (Tukey–Kramer HDS test, P < 0.05).",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5809446-C5",
+    "paper_id": "PMC5809446",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2018.00146",
+    "pmid": "29472907",
+    "pmcid": "PMC5809446",
+    "title": "Regulation of Effector Delivery by Type III Secretion Chaperone Proteins in Erwinia amylovora.",
+    "authors": [
+      "Luisa F. Castiblanco",
+      "Lindsay R. Triplett",
+      "George W. Sundin"
+    ],
+    "journal": "Frontiers in microbiology",
+    "pub_date": "2018-02-08",
+    "pub_year": 2018,
+    "effector_names": ["Eop1", "Eop3", "Eop4"],
+    "bacterial_species": "Erwinia amylovora Ea1189",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["apple", "pear"],
+    "assay_systems": ["non-host plant CyaA translocation assay (Nicotiana tabacum cv. Samsun)"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "DspF negatively regulates host translocation of Eop1 and Eop3 (but not Eop4), consistent with effector export hierarchy",
+    "experimental_methods": ["adenylate cyclase (CyaA) translocation reporter assay", "genetic complementation", "cAMP EIA", "Tukey-Kramer HSD test"],
+    "key_claim": "Deletion of dspF significantly increases translocation of Eop1-CyaA and Eop3-CyaA into Nicotiana tabacum cv. Samsun leaves at 9 hpi relative to WT Ea1189 and the dspF-complemented strain, whereas Eop4-CyaA translocation is unaffected by loss of dspF.",
+    "quantitative_or_control_evidence": "cAMP accumulation at 9 hpi (Tukey-Kramer HSD, P < 0.05; repeated twice; negative control DspE(1-15)-CyaA near zero): Fig. 4A Eop1-CyaA Ea1189 ~410 (b) vs delta-dspF ~1285 (a) vs comp ~480 (b) pg cAMP/ug protein; Fig. 4B Eop3-CyaA ~1145 (b) vs ~2015 (a) vs ~1215 (b); Fig. 4C Eop4-CyaA ~1250 (a) vs ~1060 (a) vs ~1160 (a).",
+    "section_locator": "Results, Figure 4A-C, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC5809446-C5",
+      "paper_id": "PMC5809446",
+      "file_path": "t3epedia/downloads/PMC5809446/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Surprisingly, translocation of Eop1-CyaA and Eop3-CyaA was significantly increased from Ea11891dspF compared to the WT Ea1189 or to the Ea11891dspF/dspF complemented strain (Figures 4A,B). On the other hand, cAMP accumulation due to Eop4-CyaA translocation was not affected by the deletion of dspF (Figure 4C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Surprisingly, translocation of Eop1-CyaA and Eop3-CyaA was significantly increased from Ea11891dspF compared to the WT Ea1189 or to the Ea11891dspF/dspF complemented strain (Figures 4A,B). On the other hand, cAMP accumulation due to Eop4-CyaA translocation was not affected by the deletion of dspF (Figure 4C).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "Eop1, Eop3 and Eop4",
+          "normalized": ["Eop1", "Eop3", "Eop4"],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "E. amylovora wild-type (WT) strain Ea1189",
+          "normalized": "Erwinia amylovora Ea1189",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Different letters above bars denote statistically significant differences (Tukey–Kramer HDS test, P < 0.05). The experiment was done twice with similar results.",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "DspF might play a regulatory role in the translocation of Eop1 and Eop3.",
+          "page_number": 6
+        }
+      }
+    }
+  }
+]

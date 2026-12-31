@@ -1,0 +1,504 @@
+[
+  {
+    "claim_id": "PMC9407544-C1",
+    "paper_id": "PMC9407544",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2204332119",
+    "pmid": "35976880",
+    "pmcid": "PMC9407544",
+    "title": "Targeting of microvillus protein Eps8 by the NleH effector kinases from enteropathogenic E. coli",
+    "authors": [
+      "Georgina L. Pollock",
+      "Andrey M. Grishin",
+      "Cristina Giogha",
+      "Jiyao Gan",
+      "Clare V. Oates",
+      "Paul J. McMillan",
+      "Isabella Gaeta",
+      "Matthew J. Tyska",
+      "Jaclyn S. Pearson",
+      "Nichollas E. Scott",
+      "Miroslaw Cygler",
+      "Elizabeth L. Hartland"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2022-08-17",
+    "pub_year": 2022,
+    "effector_names": [
+      "NleH1",
+      "NleH2"
+    ],
+    "bacterial_species": "Escherichia coli O127:H6 strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HT-29 human intestinal epithelial cell infection",
+      "TiO2 label-free quantitative phosphoproteomics"
+    ],
+    "host_targets_or_substrates": [
+      "Eps8",
+      "Eps8L1",
+      "Eps8L2"
+    ],
+    "biochemical_activity_or_function": "NleH1/NleH2-dependent phosphorylation of conserved serine residues in Eps8 family proteins during EPEC infection",
+    "experimental_methods": [
+      "TiO2 phosphopeptide enrichment",
+      "LC-MS/MS label-free quantitative phosphoproteomics",
+      "genetic deletion and complementation"
+    ],
+    "key_claim": "Quantitative phosphoproteomics of EPEC E2348/69-infected HT-29 cells identifies conserved serine phosphorylation on Eps8 (Ser775), Eps8L1 (Ser621), and Eps8L2 (Ser679) that requires NleH1 or NleH2 and occurs without substantial changes in total protein abundance.",
+    "quantitative_or_control_evidence": "Identified 11,292 phosphorylation sites (6,865 class I, localization probability >0.75); Eps8 S775, Eps8L1 S621, and Eps8L2 S679 showed >16-fold (4 log2) increase in E2348/69 vs double mutant (P < 0.001, Student's t test in text; Figure 1A legend notes P < 0.01 threshold for red dots), absent in uninfected and delta-nleH1 delta-nleH2 cells and restored by pNleH1 or pNleH2 at 3 h.",
+    "section_locator": "Results, Figure 1A-D, pages 2-3",
+    "data_accessions_or_code": [
+      "PRIDE:PXD008480",
+      "PRIDE:PXD031090",
+      "PRIDE:PXD008481",
+      "PRIDE:PXD031117"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC9407544",
+      "file_path": "t3epedia/downloads/PMC9407544/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "Within the most differentially phosphorylated targets, members of the Eps8 protein family including Eps8 (Ser775), Eps8L1 (Ser621), and Eps8L2",
+      "fields": {
+        "key_claim": {
+          "target_text": "Phosphorylation of this serine was not observed within uninfected samples or cells infected with ΔnleH1ΔnleH2 yet was restored upon complementation with nleH1 or nleH2",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "NleH1 and NleH2",
+          "normalized": [
+            "NleH1",
+            "NleH2"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "E. coli O127:H6 strain E2348/69",
+          "normalized": "Escherichia coli O127:H6 strain E2348/69",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Eps8 (Ser775), Eps8L1 (Ser621), and Eps8L2",
+          "normalized": [
+            "Eps8",
+            "Eps8L1",
+            "Eps8L2"
+          ],
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "identification of 11,292 phosphorylation sites, of which 6,865 corresponded to class I phosphorylation sites (sites with a localization probability of >0.75)",
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Minimal changes to protein abundance were observed within Eps8 protein family members during infections",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9407544-C2",
+    "paper_id": "PMC9407544",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2204332119",
+    "pmid": "35976880",
+    "pmcid": "PMC9407544",
+    "title": "Targeting of microvillus protein Eps8 by the NleH effector kinases from enteropathogenic E. coli",
+    "authors": [
+      "Georgina L. Pollock",
+      "Andrey M. Grishin",
+      "Cristina Giogha",
+      "Jiyao Gan",
+      "Clare V. Oates",
+      "Paul J. McMillan",
+      "Isabella Gaeta",
+      "Matthew J. Tyska",
+      "Jaclyn S. Pearson",
+      "Nichollas E. Scott",
+      "Miroslaw Cygler",
+      "Elizabeth L. Hartland"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2022-08-17",
+    "pub_year": 2022,
+    "effector_names": [
+      "NleH1",
+      "NleH2"
+    ],
+    "bacterial_species": "Escherichia coli O127:H6 strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in vitro kinase assay with LC-MS/MS",
+      "in vitro ATP-gammaS thiophosphate kinase assay"
+    ],
+    "host_targets_or_substrates": [
+      "Eps8"
+    ],
+    "biochemical_activity_or_function": "Direct serine protein kinase specifically phosphorylating Ser775 in the Eps8 C-terminal effector region",
+    "experimental_methods": [
+      "recombinant protein expression",
+      "in vitro kinase assay",
+      "in-gel tryptic digest LC-MS/MS",
+      "ATP-gammaS thiophosphate immunoblotting",
+      "site-directed mutagenesis"
+    ],
+    "key_claim": "Purified kinase domains of NleH1 (residues 128-293) and NleH2 (residues 140-303) directly phosphorylate the Eps8 effector region (residues 648-822) specifically at Ser775 in vitro, whereas active-site KED mutants and Eps8 S775A are not phosphorylated.",
+    "quantitative_or_control_evidence": "3 h incubation of 5 ug GST-Eps8(648-822) with 0.5 ug His-NleH1KD or His-NleH2KD yielded Ser775 phosphorylation on peptide VYSQITVQK (abolished with His-NleH1KDKED and His-NleH2KDKED; Figure 1E); ATP-gammaS assay showed Eps8(S775A) lost phosphorylation while S685A, S703A, and 659SSSSDS664-659AAAADA664 remained phosphorylated.",
+    "section_locator": "Results, Figure 1E, SI Appendix Figure S2B, page 3",
+    "data_accessions_or_code": [
+      "PRIDE:PXD010925",
+      "UniProt:Q12929"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC9407544",
+      "file_path": "t3epedia/downloads/PMC9407544/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Consistent with previous results, we observed NleH1 and NleH2 phosphorylated Eps8 at Ser775 (Fig. 1E, PRIDE accession PXD010925).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Consistent with previous results, we observed NleH1 and NleH2 phosphorylated Eps8 at Ser775 (Fig. 1E, PRIDE accession PXD010925).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "NleH1 and NleH2",
+          "normalized": [
+            "NleH1",
+            "NleH2"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "E. coli O127:H6 strain E2348/69",
+          "normalized": "Escherichia coli O127:H6 strain E2348/69",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Eps8 at Ser775",
+          "normalized": [
+            "Eps8"
+          ],
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "However, Eps8(S775A) was not phosphorylated by NleH1KD (SI Appendix, Fig. S2B).",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "NleH catalyzes the addition of a single phosphate moiety to the Eps8 effector region, specifically to Ser775.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9407544-C3",
+    "paper_id": "PMC9407544",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2204332119",
+    "pmid": "35976880",
+    "pmcid": "PMC9407544",
+    "title": "Targeting of microvillus protein Eps8 by the NleH effector kinases from enteropathogenic E. coli",
+    "authors": [
+      "Georgina L. Pollock",
+      "Andrey M. Grishin",
+      "Cristina Giogha",
+      "Jiyao Gan",
+      "Clare V. Oates",
+      "Paul J. McMillan",
+      "Isabella Gaeta",
+      "Matthew J. Tyska",
+      "Jaclyn S. Pearson",
+      "Nichollas E. Scott",
+      "Miroslaw Cygler",
+      "Elizabeth L. Hartland"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2022-08-17",
+    "pub_year": 2022,
+    "effector_names": [
+      "NleH1",
+      "NleH2"
+    ],
+    "bacterial_species": "Escherichia coli O127:H6 strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae PJ69-4A yeast two-hybrid assay",
+      "HEK293T cell co-immunoprecipitation",
+      "in vitro size exclusion chromatography",
+      "in vitro isothermal titration calorimetry (ITC)"
+    ],
+    "host_targets_or_substrates": [
+      "Eps8"
+    ],
+    "biochemical_activity_or_function": "SH3-domain binding via two noncanonical LPxxDY proline-rich motifs (aa 114-119 and 124-129), with NleH2 second motif occluded by its 10-aa insertion (aa 130-139)",
+    "experimental_methods": [
+      "yeast two-hybrid",
+      "co-immunoprecipitation",
+      "size exclusion chromatography",
+      "isothermal titration calorimetry",
+      "site-directed mutagenesis"
+    ],
+    "key_claim": "NleH1 and NleH2 bind the SH3 domain of Eps8 through noncanonical LPxxDY motifs (residues 114-119 and 124-129) with micromolar affinity (Kd 8.6 uM and 7.7 uM, respectively); either motif suffices in NleH1, whereas NleH2 relies solely on 114LPxxDY119 because residues 130-139 occlude 124LPxxDY129.",
+    "quantitative_or_control_evidence": "ITC measured Kd = 8.6 uM for Eps8(531-822) with NleH1(96-293), Kd = 7.7 uM with NleH2(96-303), and Kd = 11.6 uM for Eps8(531-591) SH3 alone with NleH1(111-293); mutating both LPxxDY motifs to LAxxAA abolished NleH1 co-IP, whereas mutating 114LPxxDY119 alone abolished NleH2 co-IP unless residues 130-139 were deleted.",
+    "section_locator": "Results, Figure 2B-F, SI Appendix Figures S2-S4, pages 3-4",
+    "data_accessions_or_code": [
+      "UniProt:Q12929"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC9407544",
+      "file_path": "t3epedia/downloads/PMC9407544/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "we used isothermal titration calorimetry and measured the Kd for Eps8(531–822) binding to NleH1(96–293) and NleH2(96–303) to be 8.6 μM and 7.7 μM, respectively",
+      "fields": {
+        "key_claim": {
+          "target_text": "we used isothermal titration calorimetry and measured the Kd for Eps8(531–822) binding to NleH1(96–293) and NleH2(96–303) to be 8.6 μM and 7.7 μM, respectively",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "NleH1(96–293) and NleH2(96–303)",
+          "normalized": [
+            "NleH1",
+            "NleH2"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "E. coli O127:H6 strain E2348/69",
+          "normalized": "Escherichia coli O127:H6 strain E2348/69",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Eps8(531–822)",
+          "normalized": [
+            "Eps8"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The measured Kd of 11.6 μM was similar to the Kd of 8.6 μM for NleH1(96–293) and Eps8(531–822)",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the binding of Eps8 and NleH1 was mediated by an SH3–LPxxDY interaction, where either one of the NleH1 LPxxDY motifs could participate.",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9407544-C4",
+    "paper_id": "PMC9407544",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2204332119",
+    "pmid": "35976880",
+    "pmcid": "PMC9407544",
+    "title": "Targeting of microvillus protein Eps8 by the NleH effector kinases from enteropathogenic E. coli",
+    "authors": [
+      "Georgina L. Pollock",
+      "Andrey M. Grishin",
+      "Cristina Giogha",
+      "Jiyao Gan",
+      "Clare V. Oates",
+      "Paul J. McMillan",
+      "Isabella Gaeta",
+      "Matthew J. Tyska",
+      "Jaclyn S. Pearson",
+      "Nichollas E. Scott",
+      "Miroslaw Cygler",
+      "Elizabeth L. Hartland"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2022-08-17",
+    "pub_year": 2022,
+    "effector_names": [
+      "NleH1"
+    ],
+    "bacterial_species": "Escherichia coli O127:H6 strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in vitro X-ray crystallography",
+      "in vitro multiangle light scattering (MALS)"
+    ],
+    "host_targets_or_substrates": [
+      "Eps8"
+    ],
+    "biochemical_activity_or_function": "Structural recognition of NleH1 PxxDY motif (PPELPSVDYNSL) by the monomeric human Eps8 SH3 domain",
+    "experimental_methods": [
+      "multiangle light scattering",
+      "X-ray crystallography",
+      "molecular replacement"
+    ],
+    "key_claim": "The 1.43 A crystal structure of the monomeric human Eps8 SH3 domain bound to the NleH1 peptide 121PPELPSVDYNSL reveals eight interacting residues (PELPSVDY) spanning a 560 A^2 interface, with N-terminal PPELP forming a type II polyproline helix and Pro125, Asp128, and Tyr129 making critical contacts with SH3.",
+    "quantitative_or_control_evidence": "Resolution 1.43 A (Methods, page 10); MALS molecular weight 7,700 Da vs 7,361 Da predicted for monomer; backbone RMSD 0.6 A (C-alpha atoms) vs apo-SH3; interface area 560 A^2; Asp128 sidechain H-bonds to Gln566/Trp567 and Tyr129 OH H-bonds to Asn546/Glu549 (Lys565 at 5.7 A from Asp128).",
+    "section_locator": "Results and Methods, Figure 3A-D, SI Appendix Figure S5 and Table S1, pages 4-5, 10",
+    "data_accessions_or_code": [
+      "PDB:1I0C",
+      "PDB:2ROL",
+      "PDB:5QU2",
+      "PDB:2JBX"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC9407544",
+      "file_path": "t3epedia/downloads/PMC9407544/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Of the peptide, eight residues (PELPSVDY) make direct contacts with the SH3 domain over a large, 560 Å2 interface.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Of the peptide, eight residues (PELPSVDY) make direct contacts with the SH3 domain over a large, 560 Å2 interface.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "NleH1",
+          "normalized": [
+            "NleH1"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "E. coli O127:H6 strain E2348/69",
+          "normalized": "Escherichia coli O127:H6 strain E2348/69",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Eps8 SH3 domain",
+          "normalized": [
+            "Eps8"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "to a resolution of 1.43 Å",
+          "page_number": 10
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The N-terminal peptide residues PPELP, preceding the DY motif, form a polyproline helix, type II, characteristic of a class II SH3 ligand",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9407544-C5",
+    "paper_id": "PMC9407544",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2204332119",
+    "pmid": "35976880",
+    "pmcid": "PMC9407544",
+    "title": "Targeting of microvillus protein Eps8 by the NleH effector kinases from enteropathogenic E. coli",
+    "authors": [
+      "Georgina L. Pollock",
+      "Andrey M. Grishin",
+      "Cristina Giogha",
+      "Jiyao Gan",
+      "Clare V. Oates",
+      "Paul J. McMillan",
+      "Isabella Gaeta",
+      "Matthew J. Tyska",
+      "Jaclyn S. Pearson",
+      "Nichollas E. Scott",
+      "Miroslaw Cygler",
+      "Elizabeth L. Hartland"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2022-08-17",
+    "pub_year": 2022,
+    "effector_names": [
+      "NleH1",
+      "NleH2"
+    ],
+    "bacterial_species": "Escherichia coli O127:H6 strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293T cell cotransfection confocal microscopy",
+      "polarized LS174T-W4 human colonic epithelial cell EPEC infection"
+    ],
+    "host_targets_or_substrates": [
+      "Eps8"
+    ],
+    "biochemical_activity_or_function": "Inhibition of Eps8 actin-bundling activity via Ser775 phosphorylation and dispersal of Eps8 from EPEC attaching-and-effacing (AE) lesion pedestals",
+    "experimental_methods": [
+      "confocal microscopy",
+      "super-resolution AiryScan microscopy",
+      "site-directed mutagenesis",
+      "genetic deletion and complementation",
+      "blinded quantitative image analysis"
+    ],
+    "key_claim": "NleH1 and NleH2 disrupt GFP-Eps8 actin bundling in HEK293T cells (mimicked by Eps8 S775D) and drive dispersal of endogenous Eps8 from AE lesion pedestals during EPEC infection of polarized LS174T-W4 cells in a manner requiring both the KED catalytic triad and both PxxDY motifs.",
+    "quantitative_or_control_evidence": "HEK293T bundling assay: 3 independent experiments, >=40 cells/condition (cotransfection, *P < 0.0001) and >=100 cells/condition (Eps8 mutants, *P = 0.0006, **P < 0.0001, one-way ANOVA with Tukey's test); LS174T-W4 infection: 3 independent experiments, >=30 cells/condition (3 h/3.5 h, *P <= 0.0001 vs E2348/69, one-way ANOVA with Tukey's test), showing Eps8 retained at pedestals in delta-nleH1 delta-nleH2 and KED/P1P2 mutants but dispersed by WT pNleH1 and pNleH2.",
+    "section_locator": "Results, Figures 4A-E and 5A-B, SI Appendix Figures S6-S7, pages 6-7",
+    "data_accessions_or_code": [
+      "PDB:2E8M"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC9407544",
+      "file_path": "t3epedia/downloads/PMC9407544/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Complementation of the double ΔnleH1ΔnleH2 mutant with either NleH1 or NleH2 restored Eps8 dispersal from the site of bacterial attachment (Fig. 5B and SI Appendix, Fig. S7A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Complementation of the double ΔnleH1ΔnleH2 mutant with either NleH1 or NleH2 restored Eps8 dispersal from the site of bacterial attachment (Fig. 5B and SI Appendix, Fig. S7A).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "NleH1 or NleH2",
+          "normalized": [
+            "NleH1",
+            "NleH2"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "E. coli O127:H6 strain E2348/69",
+          "normalized": "Escherichia coli O127:H6 strain E2348/69",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Eps8 dispersal from the site of bacterial attachment",
+          "normalized": [
+            "Eps8"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "coexpression of GFP-Eps8 with mCherry-NleH1 or -NleH2 disrupted Eps8 bundle formation (Fig. 4 A and B).",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "derivatives of NleH1 and NleH2 carrying mutations in both the catalytic site (KED) and PxxDY motifs were unable to complement the ΔnleH1ΔnleH2 mutant",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

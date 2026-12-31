@@ -1,0 +1,840 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.01.01.696821-C1",
+    "paper_id": "biorxiv_10.64898_2026.01.01.696821",
+    "preprint_id": "biorxiv_10.64898_2026.01.01.696821",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.01.01.696821",
+    "server": "biorxiv",
+    "v1_date": "2026-01-05",
+    "title": "Salmonella exploits USP32 to coordinate Rab14 and Rab11 recycling pathways for intracellular survival",
+    "authors": [
+      "Sapmaz A",
+      "van der Zanden SY",
+      "Akkermans JJ",
+      "Menager L",
+      "Janssen L",
+      "François E",
+      "Hagoort N",
+      "Berlin I",
+      "Neefjes J",
+      "Stévenin V"
+    ],
+    "effector_names": [
+      "SopE",
+      "SopE2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell live-cell confocal time-lapse microscopy",
+      "mRFP-Lact-C2 phosphatidylserine biosensor imaging"
+    ],
+    "host_targets_or_substrates": [
+      "phosphatidylserine (PS)"
+    ],
+    "biochemical_activity_or_function": "Trigger local phosphatidylserine enrichment at Salmonella infection sites via membrane remodeling, creating a membrane platform associated with USP32 recruitment",
+    "experimental_methods": [
+      "live-cell spinning-disk confocal microscopy",
+      "double effector deletion mutagenesis (ΔsopE/E2)",
+      "phosphatidylserine biosensor imaging (RFP-LactC2)"
+    ],
+    "key_claim": "In HeLa cells expressing the phosphatidylserine biosensor RFP-LactC2, wild-type Salmonella enterica serovar Typhimurium SL1344 drives localized phosphatidylserine accumulation at infection sites, whereas infection with the ΔsopE/E2 double effector mutant abolishes this PS enrichment.",
+    "quantitative_or_control_evidence": "Qualitative live-cell imaging comparison of WT versus ΔsopE/E2 SL1344 infection in RFP-LactC2-expressing HeLa cells (Fig. 6C, Video S10; scale bar 10 µm).",
+    "section_locator": "Results, Figure 6C, pages 6 and 22",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "focused",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "extends_existing_effector",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Extends T3Epedia coverage of SopE2 beyond invasion and macrophage metabolic reprogramming by linking SopE/SopE2 double-mutant genetics directly to localized phosphatidylserine enrichment at infection sites using live-cell biosensor imaging."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.01.01.696821",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.01.01.696821/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "We observed that infection with a Salmonella ΔsopE/E2 double mutant abolished PS accumulation at the infection site, demonstrating that SopE/E2-dependent membrane remodeling is essential for this process.",
+      "fields": {
+        "key_claim": {
+          "target_text": "We observed that infection with a Salmonella ΔsopE/E2 double mutant abolished PS accumulation at the infection site, demonstrating that SopE/E2-dependent membrane remodeling is essential for this process.",
+          "page_number": 6,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2523,
+            "width": 0.7648,
+            "height": 0.0629
+          },
+          "rects": [
+            {
+              "x": 0.8509,
+              "y": 0.2523,
+              "width": 0.0315,
+              "height": 0.0158
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2678,
+              "width": 0.7644,
+              "height": 0.016
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2835,
+              "width": 0.7641,
+              "height": 0.016
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2993,
+              "width": 0.0702,
+              "height": 0.0158
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "ΔsopE/E2",
+          "normalized": [
+            "SopE",
+            "SopE2"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.4313,
+            "y": 0.2679,
+            "width": 0.0814,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.4313,
+              "y": 0.2679,
+              "width": 0.0814,
+              "height": 0.0159
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar Typhimurium strains SL1344 (wild-type and ΔsopE/E2)",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 10,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2794,
+            "width": 0.6335,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.2794,
+              "width": 0.6335,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Live cell imaging of RFP-LactC2 expressing cells (PS biosensor, Inferno LUT), infected by WT (top panel) or ΔsopE/E2 (bottom panel) Salmonella (cyan).",
+          "page_number": 22,
+          "box": {
+            "x": 0.1176,
+            "y": 0.6536,
+            "width": 0.7544,
+            "height": 0.0272
+          },
+          "rects": [
+            {
+              "x": 0.1428,
+              "y": 0.6536,
+              "width": 0.7292,
+              "height": 0.0149
+            },
+            {
+              "x": 0.1176,
+              "y": 0.6658,
+              "width": 0.3052,
+              "height": 0.0149
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.01.01.696821-C2",
+    "paper_id": "biorxiv_10.64898_2026.01.01.696821",
+    "preprint_id": "biorxiv_10.64898_2026.01.01.696821",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.01.01.696821",
+    "server": "biorxiv",
+    "v1_date": "2026-01-05",
+    "title": "Salmonella exploits USP32 to coordinate Rab14 and Rab11 recycling pathways for intracellular survival",
+    "authors": [
+      "Sapmaz A",
+      "van der Zanden SY",
+      "Akkermans JJ",
+      "Menager L",
+      "Janssen L",
+      "François E",
+      "Hagoort N",
+      "Berlin I",
+      "Neefjes J",
+      "Stévenin V"
+    ],
+    "effector_names": [
+      "SopE",
+      "SopE2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in vitro PIP strip phospholipid binding assay (Sf9-purified recombinant USP32)",
+      "HeLa cell immunofluorescence confocal microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "USP32",
+      "phosphatidylserine (PS)",
+      "phosphatidic acid (PA)"
+    ],
+    "biochemical_activity_or_function": "Host deubiquitinase USP32 (downstream of SopE/SopE2-driven PS enrichment) preferentially binds phosphatidylserine and phosphatidic acid in vitro and colocalizes with the PS biosensor LactC2 at subcortical regions in HeLa cells",
+    "experimental_methods": [
+      "recombinant protein purification in Sf9 insect cells",
+      "PIP strip phospholipid binding assay",
+      "immunofluorescence confocal microscopy"
+    ],
+    "key_claim": "Recombinant full-length host USP32 (aa 1-1604) preferentially binds phosphatidylserine (PS) and phosphatidic acid (PA) in PIP strip assays, and co-expressed GFP-USP32 colocalizes with the PS biosensor RFP-LactC2 in subcortical regions of HeLa cells.",
+    "quantitative_or_control_evidence": "PIP strip assay representative of three biological replicates (Fig. 6A) with anti-USP32 chemiluminescent detection; blank spot showed no signal; GFP-USP32 colocalization enhanced by anti-GFP immunostaining alongside RFP-LactC2 (Fig. 6B).",
+    "section_locator": "Results, Figure 6A-B, pages 5-6 and 22",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Identifies phospholipid binding (PS and PA) of host deubiquitinase USP32 using purified protein PIP strips (n=3) and subcortical LactC2 colocalization, introducing a host lipid-recruitment mechanism not represented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.01.01.696821",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.01.01.696821/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "USP32 preferentially bound phosphatidylserine (PS) and phosphatidic acid (PA) (Fig. 6A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "USP32 preferentially bound phosphatidylserine (PS) and phosphatidic acid (PA) (Fig. 6A).",
+          "page_number": 5,
+          "box": {
+            "x": 0.1176,
+            "y": 0.8728,
+            "width": 0.7641,
+            "height": 0.0318
+          },
+          "rects": [
+            {
+              "x": 0.4268,
+              "y": 0.8728,
+              "width": 0.4549,
+              "height": 0.016
+            },
+            {
+              "x": 0.1176,
+              "y": 0.8887,
+              "width": 0.2575,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Pip strip assay of recombinant USP32, representative of three biological replicates.",
+          "page_number": 22,
+          "box": {
+            "x": 0.142,
+            "y": 0.6024,
+            "width": 0.5615,
+            "height": 0.0149
+          },
+          "rects": [
+            {
+              "x": 0.142,
+              "y": 0.6024,
+              "width": 0.5615,
+              "height": 0.0149
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "We observed colocalization of USP32 and LactC2 in subcortical regions, in line with the in vitro lipid-binding specificity of USP32 for PS.",
+          "page_number": 6,
+          "box": {
+            "x": 0.1176,
+            "y": 0.1327,
+            "width": 0.7642,
+            "height": 0.0317
+          },
+          "rects": [
+            {
+              "x": 0.3902,
+              "y": 0.1327,
+              "width": 0.4917,
+              "height": 0.016
+            },
+            {
+              "x": 0.1176,
+              "y": 0.1484,
+              "width": 0.5357,
+              "height": 0.016
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar Typhimurium strains SL1344 (wild-type and ΔsopE/E2)",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 10,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2794,
+            "width": 0.6335,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.2794,
+              "width": 0.6335,
+              "height": 0.016
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.01.01.696821-C3",
+    "paper_id": "biorxiv_10.64898_2026.01.01.696821",
+    "preprint_id": "biorxiv_10.64898_2026.01.01.696821",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.01.01.696821",
+    "server": "biorxiv",
+    "v1_date": "2026-01-05",
+    "title": "Salmonella exploits USP32 to coordinate Rab14 and Rab11 recycling pathways for intracellular survival",
+    "authors": [
+      "Sapmaz A",
+      "van der Zanden SY",
+      "Akkermans JJ",
+      "Menager L",
+      "Janssen L",
+      "François E",
+      "Hagoort N",
+      "Berlin I",
+      "Neefjes J",
+      "Stévenin V"
+    ],
+    "effector_names": [
+      "SopE",
+      "SopE2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "CRISPR-Cas9 endogenously GFP-tagged HeLa cell lines (eRab14, eRab11)",
+      "live-cell spinning-disk confocal time-lapse microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "Rab14",
+      "Rab11",
+      "SNX1"
+    ],
+    "biochemical_activity_or_function": "Endogenous Rab14 and Rab11 exhibit distinct, sequential membrane recruitment during early Salmonella infection, with Rab14 coating SCVs and IAMs prior to GTP-dependent Rab11 tubulo-vesicular cloud formation",
+    "experimental_methods": [
+      "CRISPR-Cas9 endogenous GFP tagging and Sanger sequencing",
+      "live-cell spinning-disk confocal time-lapse microscopy",
+      "fluorescent dextran macropinosome labeling",
+      "dominant-negative (S25N) and constitutively active (Q70L) Rab11 mutagenesis"
+    ],
+    "key_claim": "In CRISPR-Cas9 endogenously GFP-tagged HeLa cells infected with S. Typhimurium SL1344, eRab14 coats >90% of SCVs (median retention 30 min) and >40% of dextran-labeled IAMs at 30 min p.i. prior to clearing within 1 h, whereas eRab11 subsequently forms GTP-dependent tubulo-vesicular clouds near >60% of infection sites (retained by Rab11-QL, absent for Rab11-SN).",
+    "quantitative_or_control_evidence": "Data from three biological replicates (three fields per replicate) for eRab14+ SCVs (>90%, median retention 30 min), eRab14+ IAMs (>40% at W+0), and eRab11+ infection sites (>60%); reciprocal 670-Rab14/eRab11 and 670-Rab11/eRab14 imaging confirmed recruitment order (Fig. 2A-K, Fig. S2).",
+    "section_locator": "Results, Figure 2A-K, Figures S1-S2, pages 3-4 and 14-15",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Establishes endogenous single-cell temporal dynamics of Rab14 and Rab11 using CRISPR-tagged HeLa lines, reciprocal dual-color imaging, and nucleotide-state mutants (S25N/Q70L), providing a host recycling framework complementary to T3Epedia Salmonella SCV studies."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.01.01.696821",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.01.01.696821/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The vast majority of SCVs were Rab14-positive (>90 %, Fig. 2C), with a median retention time of 30 min at the SCV membrane (Fig. 2D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The vast majority of SCVs were Rab14-positive (>90 %, Fig. 2C), with a median retention time of 30 min at the SCV membrane (Fig. 2D).",
+          "page_number": 3,
+          "box": {
+            "x": 0.1176,
+            "y": 0.4834,
+            "width": 0.7392,
+            "height": 0.0317
+          },
+          "rects": [
+            {
+              "x": 0.4513,
+              "y": 0.4834,
+              "width": 0.4056,
+              "height": 0.016
+            },
+            {
+              "x": 0.1176,
+              "y": 0.4991,
+              "width": 0.6281,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Rab11-SN showed no recruitment to Salmonella infection sites, whereas Rab11-QL was enriched in close proximity to SCVs and IAMs, similarly to Rab11 WT (Fig. 2I-J)",
+          "page_number": 3,
+          "box": {
+            "x": 0.1176,
+            "y": 0.6972,
+            "width": 0.7648,
+            "height": 0.0472
+          },
+          "rects": [
+            {
+              "x": 0.7973,
+              "y": 0.6972,
+              "width": 0.0851,
+              "height": 0.0158
+            },
+            {
+              "x": 0.1176,
+              "y": 0.7127,
+              "width": 0.7647,
+              "height": 0.016
+            },
+            {
+              "x": 0.1176,
+              "y": 0.7285,
+              "width": 0.4809,
+              "height": 0.016
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "This enrichment was observed at most infection sites (>60%, Fig. 2H).",
+          "page_number": 3,
+          "box": {
+            "x": 0.1176,
+            "y": 0.6187,
+            "width": 0.7648,
+            "height": 0.0315
+          },
+          "rects": [
+            {
+              "x": 0.8441,
+              "y": 0.6187,
+              "width": 0.0384,
+              "height": 0.0158
+            },
+            {
+              "x": 0.1176,
+              "y": 0.6342,
+              "width": 0.4958,
+              "height": 0.016
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar Typhimurium strains SL1344 (wild-type and ΔsopE/E2)",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 10,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2794,
+            "width": 0.6335,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.2794,
+              "width": 0.6335,
+              "height": 0.016
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.01.01.696821-C4",
+    "paper_id": "biorxiv_10.64898_2026.01.01.696821",
+    "preprint_id": "biorxiv_10.64898_2026.01.01.696821",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.01.01.696821",
+    "server": "biorxiv",
+    "v1_date": "2026-01-05",
+    "title": "Salmonella exploits USP32 to coordinate Rab14 and Rab11 recycling pathways for intracellular survival",
+    "authors": [
+      "Sapmaz A",
+      "van der Zanden SY",
+      "Akkermans JJ",
+      "Menager L",
+      "Janssen L",
+      "François E",
+      "Hagoort N",
+      "Berlin I",
+      "Neefjes J",
+      "Stévenin V"
+    ],
+    "effector_names": [
+      "SopE",
+      "SopE2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293T cellular ubiquitination immunoprecipitation assay",
+      "HeLa gentamicin protection assay",
+      "GFP-eLAMP1 HeLa single-cell live-cell microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "USP32",
+      "Rab14",
+      "Rab11",
+      "LAMP1"
+    ],
+    "biochemical_activity_or_function": "Host deubiquitinase USP32 catalytically deubiquitinates Rab14 and Rab11 (requiring C743) and is required for intracellular Salmonella replication inside LAMP1-positive SCVs",
+    "experimental_methods": [
+      "GFP-Trap immunoprecipitation and anti-HA ubiquitin immunoblotting",
+      "catalytic-dead mutagenesis (USP32 C743A)",
+      "siRNA silencing (siUSP32)",
+      "gentamicin protection CFU assay",
+      "single-cell confocal time-lapse microscopy"
+    ],
+    "key_claim": "Wild-type myc-USP32, but not the catalytically inactive C743A mutant, significantly reduces ubiquitination of both GFP-Rab14 and GFP-Rab11 in HEK293T cells, and siRNA depletion of USP32 in HeLa cells significantly decreases intracellular S. Typhimurium SL1344 CFU at 18 hpi and shifts infected cells from replicating to predominantly non-replicating bacteria.",
+    "quantitative_or_control_evidence": "Ubiquitination assays: n=3 biological replicates, ordinary one-way ANOVA (Fig. 3B, **; Fig. 3D, ***). Gentamicin protection at 18 hpi: n=5 biological replicates in technical triplicate, t-test (Fig. 3E, ****). Single-cell GFP-eLAMP1 time-lapse over 12 h: n=4 biological replicates, 5 fields per condition and replicate (Fig. 3H, **** for replicating and non-replicating, *** for hyper-replicating).",
+    "section_locator": "Results, Figure 3A-H, Figure S3, pages 4, 16-17, and 26",
+    "data_accessions_or_code": [
+      "PRIDE:PXD011899"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Combines catalytic-dead USP32 C743A specificity controls (n=3), bulk gentamicin protection (n=5), and single-cell live-cell SCV replication tracking (n=4) to establish a host deubiquitinase node governing Rab14/Rab11 and intracellular vacuolar bacterial replication."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.01.01.696821",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.01.01.696821/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Expression of USP32 WT, but not the C743A mutant, significantly reduced ubiquitination of both Rab14 (Fig. 3A-B) and Rab11 (Fig. 3C-D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Expression of USP32 WT, but not the C743A mutant, significantly reduced ubiquitination of both Rab14 (Fig. 3A-B) and Rab11 (Fig. 3C-D).",
+          "page_number": 4,
+          "box": {
+            "x": 0.1176,
+            "y": 0.382,
+            "width": 0.7655,
+            "height": 0.0475
+          },
+          "rects": [
+            {
+              "x": 0.7734,
+              "y": 0.382,
+              "width": 0.1097,
+              "height": 0.016
+            },
+            {
+              "x": 0.1176,
+              "y": 0.3979,
+              "width": 0.7649,
+              "height": 0.016
+            },
+            {
+              "x": 0.1176,
+              "y": 0.4135,
+              "width": 0.1874,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Quantification of intracellular Salmonella at 18 hpi by gentamicin protection assay in siCtrl versus siUSP32 conditions (n=5 biological replicates, each performed in technical triplicate).",
+          "page_number": 16,
+          "box": {
+            "x": 0.1176,
+            "y": 0.8261,
+            "width": 0.7644,
+            "height": 0.0272
+          },
+          "rects": [
+            {
+              "x": 0.1436,
+              "y": 0.8261,
+              "width": 0.7384,
+              "height": 0.0149
+            },
+            {
+              "x": 0.1176,
+              "y": 0.8383,
+              "width": 0.5317,
+              "height": 0.0149
+            }
+          ]
+        },
+        "data_accessions_or_code": {
+          "target_text": "accessed via the PRIDE repository PXD011899",
+          "normalized": [
+            "PRIDE:PXD011899"
+          ],
+          "page_number": 26,
+          "box": {
+            "x": 0.3426,
+            "y": 0.403,
+            "width": 0.3688,
+            "height": 0.0158
+          },
+          "rects": [
+            {
+              "x": 0.3426,
+              "y": 0.403,
+              "width": 0.3688,
+              "height": 0.0158
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar Typhimurium strains SL1344 (wild-type and ΔsopE/E2)",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 10,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2794,
+            "width": 0.6335,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.2794,
+              "width": 0.6335,
+              "height": 0.016
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.01.01.696821-C5",
+    "paper_id": "biorxiv_10.64898_2026.01.01.696821",
+    "preprint_id": "biorxiv_10.64898_2026.01.01.696821",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.01.01.696821",
+    "server": "biorxiv",
+    "v1_date": "2026-01-05",
+    "title": "Salmonella exploits USP32 to coordinate Rab14 and Rab11 recycling pathways for intracellular survival",
+    "authors": [
+      "Sapmaz A",
+      "van der Zanden SY",
+      "Akkermans JJ",
+      "Menager L",
+      "Janssen L",
+      "François E",
+      "Hagoort N",
+      "Berlin I",
+      "Neefjes J",
+      "Stévenin V"
+    ],
+    "effector_names": [
+      "SopE",
+      "SopE2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293T co-immunoprecipitation assay",
+      "HeLa live-cell spinning-disk confocal time-lapse microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "Rab14",
+      "Rufy1",
+      "AS160",
+      "Nischarin",
+      "Rab11",
+      "FIP3"
+    ],
+    "biochemical_activity_or_function": "USP32 shifts Rab14 and Rab11 effector-binding preferences toward Rufy1 and FIP3 respectively, suppresses Rab14-AS160 interaction, and modulates Rab11 recruitment amplitude at Salmonella infection sites",
+    "experimental_methods": [
+      "co-immunoprecipitation and immunoblotting",
+      "siRNA silencing (siUSP32, siNischarin, siRab14)",
+      "live-cell confocal time-lapse microscopy",
+      "RT-qPCR knockdown validation"
+    ],
+    "key_claim": "In HEK293T co-immunoprecipitation assays, siUSP32 significantly decreases Rab14-Rufy1 and Rab11-FIP3 binding while increasing Rab14-AS160 association (similar to siNischarin), and in HeLa cells siUSP32 significantly elevates the maximal amplitude of endogenous GFP-eRab11 recruitment at Salmonella infection sites.",
+    "quantitative_or_control_evidence": "CoIP quantifications from n=3 biological replicates (Fig. 4D, ordinary one-way ANOVA, *; Fig. 4F and 5E, unpaired t-test, *); GFP-eRab11 amplitude quantified per infection site by t-test (Fig. 5B, ****). Internal manuscript discrepancy noted factually: Results text states siUSP32 decreased Rab14-Nischarin binding whereas Fig. 4B plots an increase (~1.5-fold, ****), and Results text cites siRab14 for Fig. 4H-I (matching panel labels) whereas the Fig. 4H-I caption writes siUSP32.",
+    "section_locator": "Results, Figures 4A-I and 5A-E, Figures S4-S8, pages 4-5, 18-21, and 27-31",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Defines USP32-dependent rewiring of Rab14 (Rufy1/AS160) and Rab11 (FIP3) binding partners via triplicate CoIPs and live-cell recruitment quantification in infected HeLa cells."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.01.01.696821",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.01.01.696821/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Co-immunoprecipitation experiments revealed a significant decrease in Rufy1-Rab14 interaction upon USP32 silencing (Fig. 4E-F).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Co-immunoprecipitation experiments revealed a significant decrease in Rufy1-Rab14 interaction upon USP32 silencing (Fig. 4E-F).",
+          "page_number": 5,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2522,
+            "width": 0.7648,
+            "height": 0.0317
+          },
+          "rects": [
+            {
+              "x": 0.2059,
+              "y": 0.2522,
+              "width": 0.6765,
+              "height": 0.016
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2678,
+              "width": 0.3646,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Co-immunoprecipitation experiments revealed that USP32 silencing significantly decreased FIP3-Rab11 binding, demonstrating that USP32 promotes this interaction (Fig. 5D-E).",
+          "page_number": 5,
+          "box": {
+            "x": 0.1176,
+            "y": 0.6335,
+            "width": 0.7649,
+            "height": 0.0473
+          },
+          "rects": [
+            {
+              "x": 0.6984,
+              "y": 0.6335,
+              "width": 0.1841,
+              "height": 0.016
+            },
+            {
+              "x": 0.1176,
+              "y": 0.6493,
+              "width": 0.7649,
+              "height": 0.0159
+            },
+            {
+              "x": 0.1176,
+              "y": 0.6648,
+              "width": 0.3866,
+              "height": 0.016
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "USP32 silencing significantly increased the maximal amplitude of Rab11 recruitment to the infection site (Fig. 5A-B).",
+          "page_number": 5,
+          "box": {
+            "x": 0.1176,
+            "y": 0.467,
+            "width": 0.7648,
+            "height": 0.0315
+          },
+          "rects": [
+            {
+              "x": 0.7531,
+              "y": 0.467,
+              "width": 0.1288,
+              "height": 0.0159
+            },
+            {
+              "x": 0.1176,
+              "y": 0.4825,
+              "width": 0.7648,
+              "height": 0.016
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar Typhimurium strains SL1344 (wild-type and ΔsopE/E2)",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 10,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2794,
+            "width": 0.6335,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.2794,
+              "width": 0.6335,
+              "height": 0.016
+            }
+          ]
+        }
+      }
+    }
+  }
+]

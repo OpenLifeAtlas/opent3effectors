@@ -1,0 +1,48 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.05.26.727984",
+  "doi": "10.64898/2026.05.26.727984",
+  "title": "Vibrio campbellii encodes a distinct set of type III secretion system effectors that mediate cytotoxicity in eukaryotic host models",
+  "server": "biorxiv",
+  "v1_date": "2026-05-27",
+  "bacterial_species": "Vibrio campbellii strain BB120 (ATCC BAA-1116)",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Crustacea (e.g., shrimp / Artemia brine shrimp)",
+    "Teleostei (marine fish)"
+  ],
+  "assay_systems": [
+    "comparative genomics across 287 complete Vibrio genome assemblies (cd-hit, HMMER, BLASTP, PSI-BLAST)",
+    "RNA-seq (GEO:GSE256368) and RT-qPCR",
+    "VopD and FLAG-tagged effector secretion immunoblots",
+    "label-free quantitative LC-MS/MS secretome proteomics (PRIDE:PXD074406)",
+    "Saccharomyces cerevisiae YHP499 GAL1 expression and transformation assays",
+    "murine C57BL/6 bone marrow-derived macrophages (BMDMs) Incucyte PI cytotoxicity and morphology imaging"
+  ],
+  "effector_names": [
+    "VopS (VIBHAR_01713)",
+    "CopA (VIBHAR_01711)",
+    "VIBHAR_06684",
+    "VIBHAR_05674"
+  ],
+  "experimental_outputs_summary": "This preprint combines comparative genomics across 287 complete Vibrio assemblies, transcriptomics, secretome proteomics, yeast assays, and murine macrophage infections to define the T3SS1 effector repertoire of Vibrio campbellii BB120. RNA-seq and RT-qPCR map ExsA-activated and LuxR-repressed expression across 40 island genes and orphan operons on chromosomes I and II, while label-free LC-MS/MS secretomics and FLAG immunoblots (ΔluxR vs ΔluxR ΔvscC) confirm T3SS-dependent secretion of VopS, CopA, VIBHAR_06684, and VIBHAR_05674. In Saccharomyces cerevisiae, VIBHAR_06684 inhibits growth upon induction and wild-type VopS and CopA prevent colony recovery unless predicted catalytic residues (H347A; E836D/E838D) are mutated. In murine BMDMs, T3SS+ V. campbellii causes ~15% cell death and cell rounding, whereas ΔvopS raises cytotoxicity to ~30% and ΔcopA alters macrophage morphology without changing VopD secretion.",
+  "strengths": [
+    "Integrates four orthogonal discovery and validation layers—287-genome comparative genomics (cd-hit, HMMER, BLASTP, PSI-BLAST), RNA-seq with RT-qPCR corroboration, label-free LC-MS/MS secretomics, and plasmid-FLAG secretion blots with RpoB loading controls (Figs. 1-4, Figs. S1-S5).",
+    "Catalytic-site mutagenesis in yeast (vopS H347A, copA E836D/E838D) directly connects transformation lethality to predicted active-site motifs (Fig. 5B), and real-time Incucyte PI kinetics in BMDMs pair ΔluxR ΔvscC and single-effector deletions with VopD secretion controls (Fig. 6, Fig. S6).",
+    "Openly deposits both transcriptomics (GEO:GSE256368) and mass spectrometry proteomics (PRIDE:PXD074406) raw datasets."
+  ],
+  "scope_and_context": "Relative to the T3Epedia baseline, which includes Vibrio parahaemolyticus T3SS2 effector VopC (PMC6918077) and Vibrio cholerae VopX (PMC11898728), this preprint expands Vibrionaceae coverage to the Harveyi-clade aquaculture pathogen V. campbellii and its T3SS1 effector suite (VopS, CopA, VIBHAR_06684, VIBHAR_05674), including quorum-sensing regulation and homolog links to fish pathogens such as Edwardsiella ictaluri (PMC9323599). Experiments in this version focus on yeast and murine BMDM eukaryotic models rather than marine crustacean or fish hosts.",
+  "quality_tier": "Strong Experimental",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": false,
+    "open_data_or_code": true,
+    "data_and_resources_note": "RNA-seq data deposited in GEO (GSE256368) and LC-MS/MS proteomics deposited in ProteomeXchange/PRIDE (PXD074406; https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/03/PXD074406/); reference genomes cited as GenBank CP000789.1, CP000790.1, CP000791.1."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Multi-omics identification, secretion verification, yeast catalytic-mutant assays, and macrophage cytotoxicity profiling substantially extend T3Epedia coverage of Vibrio T3SS effectors and establish a framework for Harveyi-clade effector discovery."
+  }
+}

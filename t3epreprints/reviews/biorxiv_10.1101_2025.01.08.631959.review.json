@@ -1,0 +1,53 @@
+{
+  "preprint_id": "biorxiv_10.1101_2025.01.08.631959",
+  "doi": "10.1101/2025.01.08.631959",
+  "title": "SifA-mediated Remodeling of the Salmonella -Containing Vacuole Prevents Bacterial Dormancy by Promoting Nutrient Accessibility",
+  "server": "biorxiv",
+  "v1_date": "2025-01-08",
+  "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens"
+  ],
+  "assay_systems": [
+    "human HeLa epithelial cell infection with SINA1.1 flow cytometry reporter",
+    "HeLa LAMP1-GFP automated Opera Phenix high-content live confocal microscopy (SINA1.7)",
+    "HeLa anti-RAB7 immunofluorescence spinning-disk confocal microscopy"
+  ],
+  "effector_names": [
+    "SifA",
+    "SifB",
+    "SipA",
+    "SopB",
+    "SopF",
+    "SptP",
+    "SopA",
+    "SopD",
+    "SseJ",
+    "SteC",
+    "SopE",
+    "SopE2"
+  ],
+  "experimental_outputs_summary": "Using the single-cell SINA1.1 flow-cytometry reporter across 11 Salmonella enterica serovar Typhimurium SL1344 effector deletion mutants in human HeLa epithelial cells, this preprint maps effector contributions to vacuolar, cytosolic, and dormant intracellular subpopulations at 6 and 24 hpi. Deleting the T3SS-2 effector SifA markedly elevates the dormant subpopulation at 24 hpi (up to ~40-42% of infected cells, with ΔsifB at ~30%), whereas ΔsipA, ΔsopB, ΔsopF, ΔsptP, ΔsseJ, and ΔsteC decrease dormant fractions relative to WT. High-content live confocal microscopy with texture-based SIF segmentation and RAB7 immunofluorescence shows that dormant bacteria reside in RAB7-positive compartments devoid of Salmonella-induced filaments (SIFs), and disrupting SIFs with 1 uM nocodazole increases dormancy and slows single-bacterium Timer510/580 growth rates. Low extracellular glucose (2.8 mM), galactose substitution (10 mM), host-selective glycolysis inhibition with 2-deoxy-D-glucose in a ΔmanZ background, and bacterial glycolysis ablation (ΔpfkAB) each elevate dormant bacterial populations, coupling SifA-driven SCV remodeling and glycolytic carbon access to avoidance of epithelial dormancy.",
+  "strengths": [
+    "Systematically profiles 11 targeted S. Typhimurium SL1344 T3SS effector deletion mutants (including double ΔsopE/E2) at 6 and 24 hpi by SINA1.1 flow cytometry (>=10,000 cells/sample, N = 3 biological replicates, one-way ANOVA with Dunnett's test, Fig. 1B-F, Fig. S1).",
+    "Develops an automated Opera Phenix high-content live imaging and PhenoLOGIC texture-analysis pipeline to track SIF formation, subpopulation trajectories, and single-bacterium Timer510/580 growth efficiency over 9 hours alongside RAB7 immunofluorescence (115 cells, 354 vacuolar and 152 dormant clusters, N = 4, Figs. 2, S2-S4).",
+    "Uses the 2DG-import-defective ΔmanZ mutant background to decouple host-cell from bacterial glycolysis inhibition alongside low-glucose titration and galactose substitution (Figs. 3, 4A-F).",
+    "Complements host metabolic perturbations with single and double bacterial phosphofructokinase deletions (ΔpfkA, ΔpfkB, ΔpfkAB) under high-glucose infection (N = 3, ****p < 0.0001, Fig. 4G-J)."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline, S. Typhimurium effectors SipA, SopA, SopB, SopE2, SopF, and SteC are documented for epithelial invasion, microcolony formation, PANoptosis, macrophage migration, and serine/3PG metabolism (PMC5862521, PMC7873081, PMC9980482, PMC10877990, PMC11021425). This preprint brings SifA and SifB into scope and introduces T3SS-effector-regulated bacterial dormancy in human epithelial cells, linking SifA-dependent endomembrane tubule (SIF) formation directly to intravacuolar nutrient access and host/bacterial glycolysis.",
+  "quality_tier": "Strong Experimental",
+  "badges": {
+    "native_host_tested": true,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "Standard software tools (FlowJo v10.10.0, Harmony v4.9 with PhenoLOGIC, FIJI, Amira, Inkscape v1.0.2) and custom-built image-analysis scripts are described in Materials and Methods; external repository accession IDs and code URLs are not listed in the preprint PDF."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "An 11-effector live-infection screen, automated high-content SIF/dormancy imaging, RAB7 microscopy, and orthogonal host/bacterial glycolysis perturbations (including ΔmanZ 2DG decoupling and ΔpfkAB) identify SifA as a T3SS effector regulator of epithelial Salmonella dormancy—a new effector and persistence phenotype relative to T3Epedia."
+  }
+}

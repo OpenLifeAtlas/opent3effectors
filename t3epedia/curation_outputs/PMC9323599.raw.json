@@ -1,0 +1,463 @@
+[
+  {
+    "claim_id": "PMC9323599-C1",
+    "paper_id": "PMC9323599",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/microorganisms10071334",
+    "pmid": "35889053",
+    "pmcid": "PMC9323599",
+    "title": "Edwardsiella ictaluri T3SS Effector EseN Modulates Expression of Host Genes Involved in the Immune Response.",
+    "authors": [
+      "Dubytska LP",
+      "Koirala R",
+      "Sanchez A",
+      "Thune R"
+    ],
+    "journal": "Microorganisms",
+    "pub_date": "2022-07-01",
+    "pub_year": 2022,
+    "effector_names": [
+      "EseN"
+    ],
+    "bacterial_species": "Edwardsiella ictaluri strain 93-146",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Ictalurus punctatus"
+    ],
+    "assay_systems": [
+      "native host primary macrophage infection (channel catfish HKDM, MOI 10)",
+      "RNA-seq transcriptomics"
+    ],
+    "host_targets_or_substrates": [
+      "ccnd3",
+      "arf4",
+      "h2B-like",
+      "ehd1b",
+      "vamp5",
+      "IL-12a"
+    ],
+    "biochemical_activity_or_function": "SPI-2-like T3SS effector modulating global host macrophage transcription during infection (753 significant DEGs)",
+    "experimental_methods": [
+      "Ion Proton RNA-seq (3 independent biological replicates)",
+      "STAR alignment to Ictalurus punctatus genome",
+      "Partek Flow GSA differential expression (p <= 0.05, q <= 0.05)"
+    ],
+    "key_claim": "Comparative RNA-seq of channel catfish head-kidney-derived macrophages (HKDM) infected with wild-type Edwardsiella ictaluri versus a deltaEseN mutant identifies 753 significantly differentially expressed genes (p and q <= 0.05), including 7 upregulated and 746 downregulated in HKDM-deltaEseN relative to HKDM-WT.",
+    "quantitative_or_control_evidence": "753 DEGs (p and q <= 0.05) across 3 independent RNA-seq experiments; 7 upregulated (ccnd3, arf4, h2B-like, leucine-rich repeat-containing protein 15-like, ehd1b, vamp5, IL-12a) and 746 downregulated in HKDM-deltaEseN vs HKDM-WT; 492 of 753 were upregulated in HKDM-WT vs uninfected and downregulated in HKDM-deltaEseN vs HKDM-WT.",
+    "section_locator": "Results Section 3.1, Figure 1A-B, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC9323599",
+      "file_path": "t3epedia/downloads/PMC9323599/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Comparative transcriptomic analysis showed a total of 753 significant differentially expressed genes (DEG) with p and q-values of 0.05 or less (Figure 1).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Comparative transcriptomic analysis showed a total of 753 significant differentially expressed genes (DEG) with p and q-values of 0.05 or less (Figure 1).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "EseN",
+          "normalized": [
+            "EseN"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "E. ictaluri WT strain 93–146",
+          "normalized": "Edwardsiella ictaluri strain 93-146",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Only 7 of 753 genes were upregulated in HKDM infected with ∆EseN (HKDM-∆EseN) compared to HKDM infected with WT (HKDM-WT).",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "ccnd3, arf4, h2B-like, leucine-rich repeat-containing protein 15-like, ehd1b, vamp5, and IL-12a.",
+          "normalized": [
+            "ccnd3",
+            "arf4",
+            "h2B-like",
+            "ehd1b",
+            "vamp5",
+            "IL-12a"
+          ],
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The rest of the 746 genes were downregulated in HKDM-∆EseN compared to HKDM-WT.",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9323599-C2",
+    "paper_id": "PMC9323599",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/microorganisms10071334",
+    "pmid": "35889053",
+    "pmcid": "PMC9323599",
+    "title": "Edwardsiella ictaluri T3SS Effector EseN Modulates Expression of Host Genes Involved in the Immune Response.",
+    "authors": [
+      "Dubytska LP",
+      "Koirala R",
+      "Sanchez A",
+      "Thune R"
+    ],
+    "journal": "Microorganisms",
+    "pub_date": "2022-07-01",
+    "pub_year": 2022,
+    "effector_names": [
+      "EseN"
+    ],
+    "bacterial_species": "Edwardsiella ictaluri strain 93-146",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Ictalurus punctatus"
+    ],
+    "assay_systems": [
+      "native host primary macrophage infection (channel catfish HKDM, MOI 10)",
+      "RNA-seq pathway enrichment (DAVID/KEGG)"
+    ],
+    "host_targets_or_substrates": [
+      "myd88",
+      "caspase 8",
+      "chuk",
+      "irak4",
+      "tollip"
+    ],
+    "biochemical_activity_or_function": "Modulates innate immune and cellular signaling pathways including Toll-like receptor, NOD-like receptor, peroxisome, ribosome biogenesis, and nucleocytoplasmic transport",
+    "experimental_methods": [
+      "RNA-seq",
+      "DAVID GO and KEGG pathway enrichment (Benjamini-Hochberg adjusted p < 0.05)"
+    ],
+    "key_claim": "KEGG enrichment analysis of the 753 EseN-dependent DEGs in E. ictaluri-infected catfish macrophages identifies 13 statistically significant pathways (p < 0.05), including ribosome biogenesis, nucleocytoplasmic transport, Toll-like receptor signaling (9 genes), NOD-like receptor signaling (11 genes), and peroxisome (8 genes).",
+    "quantitative_or_control_evidence": "Table 2 lists 13 significant KEGG pathways including Ribosome biogenesis in eukaryotes (11 genes, p = 8.21 x 10^-5), Nucleocytoplasmic transport (13 genes, p = 1.05 x 10^-4), Toll-like receptor signaling (9 genes, p = 0.022977), Peroxisome (8 genes, p = 0.026114), and NOD-like receptor signaling (11 genes, p = 0.029469).",
+    "section_locator": "Results Section 3.1, Table 2 and Figure 3, pages 5-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC9323599",
+      "file_path": "t3epedia/downloads/PMC9323599/main.pdf",
+      "source_type": "pdf_table",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Toll-like receptor signaling pathway 9 1.345291 0.022977",
+      "fields": {
+        "key_claim": {
+          "target_text": "The 13 statistically significant pathways (p < 0.05) that were identified are listed in Table 2.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "EseN",
+          "normalized": [
+            "EseN"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "E. ictaluri WT strain 93–146",
+          "normalized": "Edwardsiella ictaluri strain 93-146",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "NOD-like receptor signaling pathway 11 1.644245 0.029469",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "MYD88 innate immune signal transduction adaptor (myd88), caspase 8",
+          "normalized": [
+            "myd88",
+            "caspase 8",
+            "chuk",
+            "irak4",
+            "tollip"
+          ],
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Toll and Nod receptors signaling pathways, peroxisome pathway, and nucleocytoplasmic transport.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9323599-C3",
+    "paper_id": "PMC9323599",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/microorganisms10071334",
+    "pmid": "35889053",
+    "pmcid": "PMC9323599",
+    "title": "Edwardsiella ictaluri T3SS Effector EseN Modulates Expression of Host Genes Involved in the Immune Response.",
+    "authors": [
+      "Dubytska LP",
+      "Koirala R",
+      "Sanchez A",
+      "Thune R"
+    ],
+    "journal": "Microorganisms",
+    "pub_date": "2022-07-01",
+    "pub_year": 2022,
+    "effector_names": [
+      "EseN"
+    ],
+    "bacterial_species": "Edwardsiella ictaluri strain 93-146",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Ictalurus punctatus"
+    ],
+    "assay_systems": [
+      "native host primary macrophage infection (channel catfish HKDM, MOI 10)",
+      "RNA-seq transcriptomics"
+    ],
+    "host_targets_or_substrates": [
+      "socs6",
+      "foxo3a",
+      "creb3l4",
+      "tif1a",
+      "rel",
+      "relb"
+    ],
+    "biochemical_activity_or_function": "Sustains transcription factor expression (socs6, foxo3a, creb3l4, tif1a) and NF-kappaB subunits (rel, relb) in infected macrophages",
+    "experimental_methods": [
+      "RNA-seq (3 independent biological replicates)"
+    ],
+    "key_claim": "In channel catfish HKDM infected with E. ictaluri, EseN sustains higher transcript levels of transcription factors socs6, foxo3a, creb3l4, and tif1a as well as NF-kappaB subunits rel and relb, all of which are significantly downregulated in HKDM-deltaEseN compared with HKDM-WT.",
+    "quantitative_or_control_evidence": "Figure 4 reports 3 independent RNA-seq replicates comparing HKDM-deltaEseN vs HKDM-WT: socs6 (p=0.000005, q=0.000991), foxo3a (p=0.000005, q=0.00476), creb3l4 (p=0.0005, q=0.01978), rel (p=0.00135, q=0.0337), and relb (p=0.0017, q=0.037277) were significantly reduced; nfkb1 (p=0.00355, q=0.056681) and tif1a (p=0.0375, q=0.0587) showed borderline q-values.",
+    "section_locator": "Results Section 3.2, Figure 4A-B, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC9323599",
+      "file_path": "t3epedia/downloads/PMC9323599/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "They include socs6, foxo3a, creb3l4, and tif1a. As indicated in Figure 4, all of them were downregulated in HKDM-∆EseN compared to HKDM-WT.",
+      "fields": {
+        "key_claim": {
+          "target_text": "all of them were downregulated in HKDM-∆EseN compared to HKDM-WT.",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "EseN",
+          "normalized": [
+            "EseN"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "E. ictaluri WT strain 93–146",
+          "normalized": "Edwardsiella ictaluri strain 93-146",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Two NF-κβ subunits (rel1 and relb) were significantly downregulated in HKDM-∆EseN compared to HKDM-WT.",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "socs6, foxo3a, creb3l4, and tif1a",
+          "normalized": [
+            "socs6",
+            "foxo3a",
+            "creb3l4",
+            "tif1a",
+            "rel",
+            "relb"
+          ],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Modulates Transcription Factor Expression in HKDM",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9323599-C4",
+    "paper_id": "PMC9323599",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/microorganisms10071334",
+    "pmid": "35889053",
+    "pmcid": "PMC9323599",
+    "title": "Edwardsiella ictaluri T3SS Effector EseN Modulates Expression of Host Genes Involved in the Immune Response.",
+    "authors": [
+      "Dubytska LP",
+      "Koirala R",
+      "Sanchez A",
+      "Thune R"
+    ],
+    "journal": "Microorganisms",
+    "pub_date": "2022-07-01",
+    "pub_year": 2022,
+    "effector_names": [
+      "EseN"
+    ],
+    "bacterial_species": "Edwardsiella ictaluri strain 93-146",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Ictalurus punctatus"
+    ],
+    "assay_systems": [
+      "native host primary macrophage infection (channel catfish HKDM, MOI 10)",
+      "RNA-seq transcriptomics",
+      "RT-qPCR"
+    ],
+    "host_targets_or_substrates": [
+      "IL-8",
+      "IL-15",
+      "IL-12a",
+      "IL-6"
+    ],
+    "biochemical_activity_or_function": "Differentially regulates pro-inflammatory cytokine gene expression (promoting IL-8 and IL-15; suppressing IL-12a and early IL-6)",
+    "experimental_methods": [
+      "RNA-seq",
+      "RT-qPCR (CanX and SDHA reference genes, 3-4 independent experiments)",
+      "one-way ANOVA with Bonferroni post-hoc test and t-test"
+    ],
+    "key_claim": "During catfish HKDM infection, EseN increases IL-8 (3 h and 5 h) and IL-15 (3 h, 5 h, and 7 h) transcript levels while suppressing IL-12a (1 h, 3 h, and 5 h RNA-seq) and IL-6 (1 h) transcript levels.",
+    "quantitative_or_control_evidence": "RNA-seq (5 h): IL-16 downregulated (p = 5.00 x 10^-5, q = 0.00476143) and IL-12a upregulated (log = 2.15, p = 0.0006249, q = 0.0219) in HKDM-deltaEseN vs HKDM-WT; RT-qPCR (3-4 independent experiments): IL-8 lower in deltaEseN at 3 h/5 h, IL-15 lower at 3 h/5 h/7 h, IL-12a higher at 1 h/3 h, and IL-6 higher at 1 h.",
+    "section_locator": "Results Section 3.3, Figure 5, pages 7-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC9323599",
+      "file_path": "t3epedia/downloads/PMC9323599/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "This data confirms RNAseq data that demonstrated significant upregulation of IL-12a in HKDM-∆EseN compared to HKDM-WT (log = 2.15, p = 0.0006249, q = 0.0219) during 5 h of post-infection.",
+      "fields": {
+        "key_claim": {
+          "target_text": "cells infected with the ∆EseN mutant strain showed significantly less IL-8 production compared with the WT infected cells at 3 h and 5 h of post-infection testing.",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "EseN",
+          "normalized": [
+            "EseN"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "E. ictaluri WT strain 93–146",
+          "normalized": "Edwardsiella ictaluri strain 93-146",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "significant upregulation of IL-12a in HKDM-∆EseN compared to HKDM-WT (log = 2.15, p = 0.0006249, q = 0.0219)",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "IL-15 significantly increased compared to uninfected HKDM, and significantly decreased in HKDM-∆EseN compared to HKDM-WT.",
+          "normalized": [
+            "IL-8",
+            "IL-15",
+            "IL-12a",
+            "IL-6"
+          ],
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "cells infected with the ∆EseN mutant showed significantly higher IL-6 production compared with HKDM-WT only at 1 h of post-infection.",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9323599-C5",
+    "paper_id": "PMC9323599",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/microorganisms10071334",
+    "pmid": "35889053",
+    "pmcid": "PMC9323599",
+    "title": "Edwardsiella ictaluri T3SS Effector EseN Modulates Expression of Host Genes Involved in the Immune Response.",
+    "authors": [
+      "Dubytska LP",
+      "Koirala R",
+      "Sanchez A",
+      "Thune R"
+    ],
+    "journal": "Microorganisms",
+    "pub_date": "2022-07-01",
+    "pub_year": 2022,
+    "effector_names": [
+      "EseN"
+    ],
+    "bacterial_species": "Edwardsiella ictaluri strain 93-146",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Ictalurus punctatus"
+    ],
+    "assay_systems": [
+      "native host primary macrophage infection (channel catfish HKDM, MOI 10)",
+      "RT-qPCR",
+      "PGE2 ELISA"
+    ],
+    "host_targets_or_substrates": [
+      "COX-2",
+      "PGE2"
+    ],
+    "biochemical_activity_or_function": "Inhibits macrophage COX-2 transcript induction and intracellular prostaglandin E2 (PGE2) synthesis",
+    "experimental_methods": [
+      "RNA-seq",
+      "RT-qPCR (CanX and SDHA reference genes, 3-4 independent experiments)",
+      "high-sensitivity PGE2 ELISA (3 independent experiments)",
+      "one-way ANOVA with Bonferroni post-hoc test and t-test"
+    ],
+    "key_claim": "EseN dampens induction of COX-2 mRNA and prostaglandin E2 (PGE2) production in E. ictaluri-infected channel catfish HKDM, with significantly higher COX-2 transcript and cell-lysate PGE2 levels in deltaEseN-infected macrophages than in WT-infected macrophages at 1 h, 3 h, and 5 h post-infection.",
+    "quantitative_or_control_evidence": "RNA-seq COX-2 increased in HKDM-WT vs uninfected (log = 2.248, p = 0.012, q = 0.012) and higher in HKDM-deltaEseN vs WT (log = 1.6, p = 0.0255, q = 0.17); RT-qPCR COX-2 and ELISA whole-cell lysate PGE2 were significantly higher in HKDM-deltaEseN vs HKDM-WT at 1 h, 3 h, and 5 h post-infection (3-4 independent experiments for qPCR; representative of 3 experiments for PGE2).",
+    "section_locator": "Results Section 3.4, Figures 6 and 7, pages 9-10 and 12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC9323599",
+      "file_path": "t3epedia/downloads/PMC9323599/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "COX-2 mRNA expression was upregulated in HKDM-WT compared to uninfected HKDM and in HKDM-∆EseN mutant compare to HKDM-WT during all times of post-infection, but significantly only at 1 h, 3 h, and 5 h of post-infection.",
+      "fields": {
+        "key_claim": {
+          "target_text": "significantly higher synthesis of PGE2 was observed in the HKDM lysates from HKDM infected with ∆EseN mutant compared to cells infected with WT at 1 h, 3 h, and 5 h post-infection.",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "EseN",
+          "normalized": [
+            "EseN"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "E. ictaluri WT strain 93–146",
+          "normalized": "Edwardsiella ictaluri strain 93-146",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "COX-2 mRNA was significantly increased in HKDM-WT compared to uninfected HKDM (log = 2.248, p = 0.012, q = 0.012).",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "COX-2 mRNA expression",
+          "normalized": [
+            "COX-2",
+            "PGE2"
+          ],
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "significantly higher synthesis of PGE2 was observed in the HKDM lysates from HKDM infected with ∆EseN mutant",
+          "page_number": 10
+        }
+      }
+    }
+  }
+]

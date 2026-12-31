@@ -1,0 +1,474 @@
+[
+  {
+    "claim_id": "PMC13647096-C1",
+    "paper_id": "PMC13647096",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/tpj.71111",
+    "pmid": "42845117",
+    "pmcid": "PMC13647096",
+    "title": "A Ralstonia solanacearum effector RipAD perturbs aquaporin NbPIP oligomeric status to suppress plant immunity.",
+    "authors": [
+      "Nian B",
+      "Yuan S",
+      "Liu Y",
+      "Zhang Y",
+      "Li P",
+      "Lin Y",
+      "Xie J",
+      "Cheng J",
+      "Fu Y",
+      "Yu X",
+      "Jiang D",
+      "Li B"
+    ],
+    "journal": "The Plant journal : for cell and molecular biology",
+    "pub_date": "2026-10-01",
+    "pub_year": 2026,
+    "effector_names": [
+      "RipAD"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain NB-1",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana tabacum",
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "soil-drenching root infection of Nicotiana tabacum cv. SR1 and Nicotiana benthamiana",
+      "stem bacterial population CFU plating",
+      "in vitro growth, TTC morphology, biofilm, EPS, and cellulase assays"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Type III effector required for full bacterial wilt virulence, disease progression, host mortality, and stem colonization without affecting basal bacterial growth or extracellular virulence traits.",
+    "experimental_methods": [
+      "homologous recombination gene deletion",
+      "native-promoter HA complementation",
+      "soil-drenching pathogenicity assay",
+      "AUDPC one-way ANOVA and CFU counting"
+    ],
+    "key_claim": "Deletion of RipAD in Ralstonia solanacearum NB-1 reduces bacterial wilt virulence and stem colonization in both Nicotiana tabacum cv. SR1 and Nicotiana benthamiana without affecting basal growth, biofilm, EPS, or cellulase production, and native-promoter RipAD-HA complementation restores full virulence.",
+    "quantitative_or_control_evidence": "In N. tabacum (n=8), Δripad showed a 1.5-log reduction in stem CFU/g at 5 dpi vs WT NB-1 (P < 0.01) with higher survival and lower disease index, restored in ComRipAD; in N. benthamiana (n=8), Δripad disease index was ~60% lower than WT with significantly reduced stem bacterial titer at 5 dpi (P < 0.01) and full rescue by ComRipAD. Note: Results/Fig. 1 report 5 dpi for stem counts while Methods p. 12 prints 7 dpi.",
+    "section_locator": "Results, Figure 1A-H, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC13647096",
+      "file_path": "t3epedia/downloads/PMC13647096/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "The bacterial titer of the Dripad mutant had a 1.5-log reduction in colony-forming units (CFU) per gram of stem tissue compared to the WT",
+      "fields": {
+        "key_claim": {
+          "target_text": "the effector RipAD is dispensable for growth and basic biological traits in R. solanacearum strain NB-1.",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "the effector RipAD",
+          "normalized": [
+            "RipAD"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum NB-1",
+          "normalized": "Ralstonia solanacearum strain NB-1",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "60% lower than that of WT-inoculated plants",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13647096-C2",
+    "paper_id": "PMC13647096",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/tpj.71111",
+    "pmid": "42845117",
+    "pmcid": "PMC13647096",
+    "title": "A Ralstonia solanacearum effector RipAD perturbs aquaporin NbPIP oligomeric status to suppress plant immunity.",
+    "authors": [
+      "Nian B",
+      "Yuan S",
+      "Liu Y",
+      "Zhang Y",
+      "Li P",
+      "Lin Y",
+      "Xie J",
+      "Cheng J",
+      "Fu Y",
+      "Yu X",
+      "Jiang D",
+      "Li B"
+    ],
+    "journal": "The Plant journal : for cell and molecular biology",
+    "pub_date": "2026-10-01",
+    "pub_year": 2026,
+    "effector_names": [
+      "RipAD"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain NB-1",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana tabacum",
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Agrobacterium-mediated transient expression in Nicotiana benthamiana leaves",
+      "confocal laser scanning microscopy with HIR4-mCherry and H2B-mCherry markers",
+      "luminol L-012 ROS burst assay (100 nM csp22 or flg22)",
+      "anti-pERK MAPK immunoblot and RT-qPCR"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Suppresses PAMP-triggered (csp22 and flg22) apoplastic ROS burst, MAPK phosphorylation (pSIPK/pWIPK), and PTI marker gene induction; requires dual localization to the plasma membrane (C80 palmitoylation site) and nucleus (NLS).",
+    "experimental_methods": [
+      "site-directed mutagenesis (C80A, NLS)",
+      "agroinfiltration transient expression",
+      "confocal microscopy co-localization",
+      "ROS burst chemiluminescence assay",
+      "MAPK phosphorylation immunoblot",
+      "RT-qPCR (NbEF1a control)"
+    ],
+    "key_claim": "RipAD localizes to both the plasma membrane and nucleus in N. benthamiana, and this dual localization (requiring C80 and the NLS) is necessary to suppress csp22- and flg22-triggered ROS bursts, MAPK activation, and PTI marker gene expression (NbPti5, NbAcre31, NbCYP71D20).",
+    "quantitative_or_control_evidence": "RipAD-GFP reduced total csp22- and flg22-induced (100 nM) ROS accumulation by ~50% vs GFP control (n=10, **P < 0.01) and reduced NbPti5, NbAcre31, and NbCYP71D20 transcript induction threefold to fivefold at 1 and 3 h (n=3, one-way ANOVA P < 0.05); localization-deficient mutants RipADC80A-GFP and RipADnls-GFP abolished suppression of ROS bursts (n=10), MAPK activation, and NbPti5/NbAcre31 expression (n=3).",
+    "section_locator": "Results, Figures 2A-K and 3A-I, pages 3-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC13647096",
+      "file_path": "t3epedia/downloads/PMC13647096/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "exhibiting an approximately 50% reduction in total ROS accumulation compared to the GFP control",
+      "fields": {
+        "key_claim": {
+          "target_text": "neither C80A-GFP nor nls-GFP could inhibit the activation of MAPKs induced by csp22 or flg22",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "RipAD-GFP",
+          "normalized": [
+            "RipAD"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum NB-1",
+          "normalized": "Ralstonia solanacearum strain NB-1",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "threefold to fivefold reduction in transcript levels compared to the GFP control",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "both PM and nuclear localization are indispensable for the",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13647096-C3",
+    "paper_id": "PMC13647096",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/tpj.71111",
+    "pmid": "42845117",
+    "pmcid": "PMC13647096",
+    "title": "A Ralstonia solanacearum effector RipAD perturbs aquaporin NbPIP oligomeric status to suppress plant immunity.",
+    "authors": [
+      "Nian B",
+      "Yuan S",
+      "Liu Y",
+      "Zhang Y",
+      "Li P",
+      "Lin Y",
+      "Xie J",
+      "Cheng J",
+      "Fu Y",
+      "Yu X",
+      "Jiang D",
+      "Li B"
+    ],
+    "journal": "The Plant journal : for cell and molecular biology",
+    "pub_date": "2026-10-01",
+    "pub_year": 2026,
+    "effector_names": [
+      "RipAD"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain NB-1",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana tabacum",
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "TurboID proximity labeling and GFP-Trap Co-IP with LC-MS/MS in Nicotiana benthamiana",
+      "confocal co-localization in Nicotiana benthamiana",
+      "firefly split-luciferase complementation (split-LUC) in Nicotiana benthamiana",
+      "in planta Co-IP (anti-MYC beads)"
+    ],
+    "host_targets_or_substrates": [
+      "NbPIP2;3",
+      "NbPIP2;4",
+      "NbPIP2;9",
+      "NbPIP1;3"
+    ],
+    "biochemical_activity_or_function": "Physically associates with host plasma membrane intrinsic protein (PIP) aquaporins, binding predominantly to the N-terminal cytosolic domains of NbPIP2;3 and NbPIP2;4.",
+    "experimental_methods": [
+      "TurboID proximity labeling",
+      "Co-IP LC-MS/MS proteomics",
+      "confocal microscopy",
+      "split-luciferase complementation",
+      "Co-IP immunoblot",
+      "domain truncation mapping"
+    ],
+    "key_claim": "RipAD physically interacts in planta with Nicotiana benthamiana plasma membrane intrinsic proteins NbPIP2;3, NbPIP2;4, NbPIP2;9, and NbPIP1;3 (confirmed by LC-MS/MS, split-LUC, and Co-IP), predominantly via the N-terminal domains of NbPIP2;3 and NbPIP2;4.",
+    "quantitative_or_control_evidence": "Selected PM/nuclear candidates showed log2FoldChange >2 vs empty vector control across >500 proteins from TurboID and Co-IP LC-MS/MS; all four PIP-nLUC constructs produced significantly higher luminescence with RipAD-cLUC than EV (n=3, Tukey's test P < 0.05) and RipAD-HA co-precipitated with all four PIP-MYC constructs (not EV-MYC); split-LUC NT fragments of NbPIP2;3 and NbPIP2;4 showed markedly stronger binding than CT fragments (n=3, P < 0.05). Note: Fig. 4G rightmost x-axis label misprints NbPIP2;3CT instead of NbPIP2;4CT.",
+    "section_locator": "Results, Figure 4A-G, pages 5-7",
+    "data_accessions_or_code": [
+      "Gramene:Nbe14g05380",
+      "Gramene:Nbe04g03590",
+      "Gramene:Nbe06g29240"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC13647096",
+      "file_path": "t3epedia/downloads/PMC13647096/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "specifically co-precipitated with all four MYC-tagged PIPs",
+      "fields": {
+        "key_claim": {
+          "target_text": "physically interacts with host PIPs, and this association is predominantly mediated by the N-terminal domains",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "RipAD-HA",
+          "normalized": [
+            "RipAD"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum",
+          "normalized": "Ralstonia solanacearum strain NB-1",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NbPIP2;3, NbPIP2;4, NbPIP2;9, and NbPIP1;3",
+          "normalized": [
+            "NbPIP2;3",
+            "NbPIP2;4",
+            "NbPIP2;9",
+            "NbPIP1;3"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "exhibited log2FoldChange >2 compared to the empty vector (EV) control.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13647096-C4",
+    "paper_id": "PMC13647096",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/tpj.71111",
+    "pmid": "42845117",
+    "pmcid": "PMC13647096",
+    "title": "A Ralstonia solanacearum effector RipAD perturbs aquaporin NbPIP oligomeric status to suppress plant immunity.",
+    "authors": [
+      "Nian B",
+      "Yuan S",
+      "Liu Y",
+      "Zhang Y",
+      "Li P",
+      "Lin Y",
+      "Xie J",
+      "Cheng J",
+      "Fu Y",
+      "Yu X",
+      "Jiang D",
+      "Li B"
+    ],
+    "journal": "The Plant journal : for cell and molecular biology",
+    "pub_date": "2026-10-01",
+    "pub_year": 2026,
+    "effector_names": [
+      "RipAD"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain NB-1",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana tabacum",
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "dose-dependent split-luciferase complementation in Nicotiana benthamiana",
+      "in planta immunoblot quantification of NbPIP monomer/dimer bands"
+    ],
+    "host_targets_or_substrates": [
+      "NbPIP2;3",
+      "NbPIP2;4",
+      "NbPIP2;9"
+    ],
+    "biochemical_activity_or_function": "Dose-dependently perturbs homo- and hetero-oligomerization of NbPIP2;3 and NbPIP2;4 (and NbPIP2;4-NbPIP2;9 heterodimerization) and reduces NbPIP2;3 and NbPIP2;4 dimer and total protein abundance.",
+    "experimental_methods": [
+      "split-luciferase complementation dose-response (OD600 0, 0.1, 0.5, 1.0)",
+      "SDS-PAGE immunoblot densitometry"
+    ],
+    "key_claim": "RipAD dose-dependently disrupts NbPIP2;3 and NbPIP2;4 homodimerization and NbPIP2;3-NbPIP2;4 and NbPIP2;4-NbPIP2;9 heterodimerization in N. benthamiana, and reduces NbPIP2;3 and NbPIP2;4 dimer and total protein levels while leaving NbPIP2;9 homodimers and NbPIP2;3-NbPIP2;9 heterodimers unaffected.",
+    "quantitative_or_control_evidence": "Co-expression with RipAD-HA (OD600 0-1.0, n=4, Tukey's test P < 0.05) reduced NbPIP2;3 and NbPIP2;4 homodimerization luminescence by nearly 60% at OD600 1.0; immunoblot quantification (n=3, Student's t-test **P < 0.01) showed 47% and 63% decreases in NbPIP2;3 and NbPIP2;4 dimer abundance, respectively, plus significantly reduced total protein levels, whereas NbPIP2;9 total/dimer bands were not significant (ns).",
+    "section_locator": "Results, Figure 5A-F, pages 7-8",
+    "data_accessions_or_code": [
+      "Gramene:Nbe14g05380",
+      "Gramene:Nbe04g03590"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC13647096",
+      "file_path": "t3epedia/downloads/PMC13647096/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "dropping by nearly 60% at the highest effector concentration",
+      "fields": {
+        "key_claim": {
+          "target_text": "did not disrupt the interaction between NbPIP2;3 and NbPIP2;9",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "RipAD-HA",
+          "normalized": [
+            "RipAD"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum",
+          "normalized": "Ralstonia solanacearum strain NB-1",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NbPIP2;3 and NbPIP2;4",
+          "normalized": [
+            "NbPIP2;3",
+            "NbPIP2;4",
+            "NbPIP2;9"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a 47 and 63% decrease in dimer",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13647096-C5",
+    "paper_id": "PMC13647096",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/tpj.71111",
+    "pmid": "42845117",
+    "pmcid": "PMC13647096",
+    "title": "A Ralstonia solanacearum effector RipAD perturbs aquaporin NbPIP oligomeric status to suppress plant immunity.",
+    "authors": [
+      "Nian B",
+      "Yuan S",
+      "Liu Y",
+      "Zhang Y",
+      "Li P",
+      "Lin Y",
+      "Xie J",
+      "Cheng J",
+      "Fu Y",
+      "Yu X",
+      "Jiang D",
+      "Li B"
+    ],
+    "journal": "The Plant journal : for cell and molecular biology",
+    "pub_date": "2026-10-01",
+    "pub_year": 2026,
+    "effector_names": [
+      "RipAD"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain NB-1",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana tabacum",
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "TRV-based VIGS co-silencing in Nicotiana benthamiana with R. solanacearum soil-drenching infection",
+      "DAB H2O2 staining in wild-type and 35S:RipAD-HA transgenic Nicotiana tabacum cv. SR1 roots",
+      "Saccharomyces cerevisiae BY4741 H2DCF-DA fluorescence and 5 mM H2O2 growth-inhibition assays"
+    ],
+    "host_targets_or_substrates": [
+      "NbPIP2;3",
+      "NbPIP2;4"
+    ],
+    "biochemical_activity_or_function": "Blocks NbPIP2;3/NbPIP2;4-mediated transmembrane H2O2 transport and suppresses host H2O2 accumulation to promote bacterial wilt; silencing NbPIP2;3/2;4 rescues Δripad virulence.",
+    "experimental_methods": [
+      "TRV virus-induced gene silencing (VIGS)",
+      "soil-drenching virulence rescue assay",
+      "root DAB staining and ImageJ quantification",
+      "yeast heterologous H2DCF-DA uptake assay",
+      "yeast H2O2 spot-dilution growth assay"
+    ],
+    "key_claim": "Co-silencing NbPIP2;3 and NbPIP2;4 in N. benthamiana impairs PTI responses and rescues the virulence defect of the R. solanacearum Δripad mutant; RipAD suppresses root H2O2 accumulation during tobacco infection and inhibits NbPIP2;3- and NbPIP2;4-mediated H2O2 transport and sensitivity in yeast.",
+    "quantitative_or_control_evidence": "In VIGS plants infected with WT NB-1, disease index reached nearly 4.0 by 8 dpi vs ~2.5 in TRV:GFP controls (n=8, AUDPC one-way ANOVA P < 0.05), and Δripad achieved wilting comparable to WT in TRV:NbPIP2;3/2;4 plants; in tobacco roots (n=6 root sections, Student's t-test), Δripad (ko-1, ko-2) showed higher DAB area (***P < 0.001) while OERipAD-HA lines (L2, L12) showed lower DAB area (*P < 0.05) vs NB-1 in WT SR1; in yeast BY4741, RipAD reduced 300 μM H2O2 H2DCF-DA fluorescence and rescued growth on 5 mM H2O2.",
+    "section_locator": "Results, Figures 6A-G and 7A-D, pages 7-10",
+    "data_accessions_or_code": [
+      "Gramene:Nbe14g05380",
+      "Gramene:Nbe04g03590"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC13647096",
+      "file_path": "t3epedia/downloads/PMC13647096/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "disease indices reaching nearly 4.0 (complete wilt) by 8 dpi",
+      "fields": {
+        "key_claim": {
+          "target_text": "alleviated the growth inhibition caused by H2O2 in yeast expressing NbPIP2;3 or NbPIP2;4",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "RipAD",
+          "normalized": [
+            "RipAD"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum",
+          "normalized": "Ralstonia solanacearum strain NB-1",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NbPIP2;3 and NbPIP2;4",
+          "normalized": [
+            "NbPIP2;3",
+            "NbPIP2;4"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "impaired growth on medium containing 5 mM H2O2",
+          "page_number": 9
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,941 @@
+[
+  {
+    "claim_id": "PMC10239501-C1",
+    "paper_id": "PMC10239501",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-023-36057-9",
+    "pmid": "37270573",
+    "pmcid": "PMC10239501",
+    "title": "Salmonella T3SS effector SseK1 arginine-glycosylates the two-component response regulator OmpR to alter bile salt resistance",
+    "authors": [
+      "Md Kamrul Hasan",
+      "Nichollas E. Scott",
+      "Michael P. Hays",
+      "Philip R. Hardwidge",
+      "Samir El Qaidi"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2023-06-03",
+    "pub_year": 2023,
+    "effector_names": [
+      "SseK1"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "intra-bacterial expression in S. Typhimurium sseK mutant panel",
+      "in vitro glycosyltransferase assay",
+      "anti-R-GlcNAc Western blot"
+    ],
+    "host_targets_or_substrates": [
+      "OmpR"
+    ],
+    "biochemical_activity_or_function": "Arginine N-GlcNAc glycosyltransferase modifying endogenous bacterial two-component response regulator OmpR (intra-bacterial substrate, paralog-specific to SseK1)",
+    "experimental_methods": [
+      "single/double/triple gene deletion panel",
+      "in vitro enzymatic assay",
+      "catalytic-dead mutagenesis (HEN)",
+      "Western blot"
+    ],
+    "key_claim": "Among the three Salmonella enterica serovar Typhimurium SseK paralogs (SseK1, SseK2, SseK3), only SseK1 arginine-glycosylates the endogenous bacterial response regulator OmpR in bacterial lysates and in vitro, whereas the catalytically inactive SseK1 HEN mutant (H244A E255A N256A) fails to modify OmpR and control response regulator QseF is not glycosylated.",
+    "quantitative_or_control_evidence": "In vitro assay: 200 nM SseK1 or SseK1 HEN (H244A E255A N256A), 1 mM UDP-GlcNAc, 10 mM MnCl2, 1 mM DTT, 1 mM OmpR for 2 h at RT; negative controls: \u0394sseK1/2/3 mutant panel and QseF two-component regulator (Figure 1A-C).",
+    "section_locator": "Results, 'SseK1 glycosylates OmpR', Figure 1A-C, pages 2 and 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC10239501",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10239501/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "Only SseK1 glycosylated OmpR (Fig. 1A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Only SseK1 glycosylated OmpR (Fig. 1A).",
+          "page_number": 2,
+          "box": {
+            "x": 0.2585,
+            "y": 0.381,
+            "width": 0.6758,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.8562,
+              "y": 0.381,
+              "width": 0.0781,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2585,
+              "y": 0.3938,
+              "width": 0.1892,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SseK1",
+          "normalized": [
+            "SseK1"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.7533,
+            "y": 0.4194,
+            "width": 0.0434,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.7533,
+              "y": 0.4194,
+              "width": 0.0434,
+              "height": 0.0206
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella typhimurium ATCC 14028",
+          "normalized": "Salmonella enterica serovar Typhimurium ATCC 14028",
+          "page_number": 7,
+          "box": {
+            "x": 0.2638,
+            "y": 0.7892,
+            "width": 0.184,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2638,
+              "y": 0.7892,
+              "width": 0.184,
+              "height": 0.0173
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OmpR",
+          "normalized": [
+            "OmpR"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.6764,
+            "y": 0.4321,
+            "width": 0.0476,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6764,
+              "y": 0.4321,
+              "width": 0.0476,
+              "height": 0.0206
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SseK1 Arg-glycosylates OmpR.",
+          "page_number": 2,
+          "box": {
+            "x": 0.323,
+            "y": 0.8896,
+            "width": 0.1921,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.323,
+              "y": 0.8896,
+              "width": 0.1921,
+              "height": 0.0206
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "OmpR is glycosylated by wild-type SseK1 whereas SseK1 HEN failed to glycosylate OmpR with GlcNAc (Fig. 1C).",
+          "page_number": 2,
+          "box": {
+            "x": 0.2585,
+            "y": 0.4321,
+            "width": 0.6758,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.6764,
+              "y": 0.4321,
+              "width": 0.2579,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2585,
+              "y": 0.4449,
+              "width": 0.439,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10239501-C2",
+    "paper_id": "PMC10239501",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-023-36057-9",
+    "pmid": "37270573",
+    "pmcid": "PMC10239501",
+    "title": "Salmonella T3SS effector SseK1 arginine-glycosylates the two-component response regulator OmpR to alter bile salt resistance",
+    "authors": [
+      "Md Kamrul Hasan",
+      "Nichollas E. Scott",
+      "Michael P. Hays",
+      "Philip R. Hardwidge",
+      "Samir El Qaidi"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2023-06-03",
+    "pub_year": 2023,
+    "effector_names": [
+      "SseK1"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "LC-MS/MS HCD glycopeptide proteomics",
+      "intra-bacterial expression of OmpR point mutants in WT S. Typhimurium",
+      "anti-R-GlcNAc Western blot"
+    ],
+    "host_targets_or_substrates": [
+      "OmpR"
+    ],
+    "biochemical_activity_or_function": "Arg-GlcNAcylates endogenous bacterial OmpR at R15 and R122, with R122 as the primary modification site",
+    "experimental_methods": [
+      "LC-MS/MS (Orbitrap Eclipse, MaxQuant v1.6.17.0)",
+      "site-directed mutagenesis (R15A, R122A, R15A/R122A)",
+      "Western blot"
+    ],
+    "key_claim": "Mass spectrometry identifies R15 and R122 as arginine-GlcNAcylation sites on OmpR, and Western blotting of point mutants expressed in wild-type Salmonella confirms that R122 is the primary SseK1 target residue (R122A and R15A,R122A abolish glycosylation whereas R15A retains reduced glycosylation).",
+    "quantitative_or_control_evidence": "HCD spectra (FDR 1.0%): R15 peptide ILVVDDDMRLR (precursor m/z 516.6081, charge +3, 9/10 fragmented bonds) and R122 peptide RQANELPGAPSQEEAVIAFGK (m/z 805.7432, +3, 19/20 bonds); Figure 2C anti-R-GlcNAc blot confirms R15A retained reduced signal while R122A and R15A,R122A were unglycosylated.",
+    "section_locator": "Results, Figure 2A-C, page 3; Data availability, page 9",
+    "data_accessions_or_code": [
+      "PRIDE:PXD039412"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC10239501",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10239501/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The R122A and R15,R122A point mutants were not glycosylated, indicating that R122 is the primary SseK1 target residue (Fig. 2C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The R122A and R15,R122A point mutants were not glycosylated, indicating that R122 is the primary SseK1 target residue (Fig. 2C).",
+          "page_number": 3,
+          "box": {
+            "x": 0.2585,
+            "y": 0.1219,
+            "width": 0.6758,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.2921,
+              "y": 0.1219,
+              "width": 0.6422,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2585,
+              "y": 0.1347,
+              "width": 0.1504,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SseK1",
+          "normalized": [
+            "SseK1"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.5353,
+            "y": 0.058,
+            "width": 0.0437,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5353,
+              "y": 0.058,
+              "width": 0.0437,
+              "height": 0.0206
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella typhimurium ATCC 14028",
+          "normalized": "Salmonella enterica serovar Typhimurium ATCC 14028",
+          "page_number": 7,
+          "box": {
+            "x": 0.2638,
+            "y": 0.7892,
+            "width": 0.184,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2638,
+              "y": 0.7892,
+              "width": 0.184,
+              "height": 0.0173
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OmpR",
+          "normalized": [
+            "OmpR"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.4121,
+            "y": 0.058,
+            "width": 0.0478,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.4121,
+              "y": 0.058,
+              "width": 0.0478,
+              "height": 0.0206
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "two potential OmpR arginine residues, R15 and R122",
+          "page_number": 3,
+          "box": {
+            "x": 0.2585,
+            "y": 0.0708,
+            "width": 0.6756,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.6579,
+              "y": 0.0708,
+              "width": 0.2762,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2585,
+              "y": 0.0836,
+              "width": 0.0647,
+              "height": 0.0206
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "with the dataset identifier PXD039412.",
+          "page_number": 9,
+          "box": {
+            "x": 0.4294,
+            "y": 0.1484,
+            "width": 0.2426,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.4294,
+              "y": 0.1484,
+              "width": 0.2426,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10239501-C3",
+    "paper_id": "PMC10239501",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-023-36057-9",
+    "pmid": "37270573",
+    "pmcid": "PMC10239501",
+    "title": "Salmonella T3SS effector SseK1 arginine-glycosylates the two-component response regulator OmpR to alter bile salt resistance",
+    "authors": [
+      "Md Kamrul Hasan",
+      "Nichollas E. Scott",
+      "Michael P. Hays",
+      "Philip R. Hardwidge",
+      "Samir El Qaidi"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2023-06-03",
+    "pub_year": 2023,
+    "effector_names": [
+      "SseK1"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Salmonella ompF::mrfp plasmid transcriptional reporter assay in LB medium"
+    ],
+    "host_targets_or_substrates": [
+      "OmpR"
+    ],
+    "biochemical_activity_or_function": "Represses OmpR-dependent transcription of outer membrane porin gene ompF via glycosyltransferase catalytic activity",
+    "experimental_methods": [
+      "transcriptional mRFP fusion reporter assay",
+      "gene deletion and complementation",
+      "OD600 growth monitoring"
+    ],
+    "key_claim": "SseK1 reduces OmpR-dependent ompF promoter activity in Salmonella enterica serovar Typhimurium in a catalytically dependent manner, as \u0394sseK1 elevates ompF::mrfp signal relative to WT and active sseK1 complementation reduces signal relative to inactive sseK1 HEN without altering growth.",
+    "quantitative_or_control_evidence": "RFU/OD600 reporter assays (Figures 3A-B and 4A-B): WT lower than \u0394sseK1; sseK1-complemented \u0394sseK1 significantly lower than SseK1 HEN-complemented \u0394sseK1; \u0394ompR and \u0394sseK1/ompR double mutant showed near-baseline signal; no growth defect observed across strains.",
+    "section_locator": "Results, 'Glycosylation of OmpR results in altered expression of ompF', Figures 3-4, pages 3-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC10239501",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10239501/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Our assay showed a significant reduction of ompF promoter activity in the SseK1-complemented strain, as compared to the SseK1 HEN (inactive)-complemented strain (Fig. 4A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "significant reduction of ompF promoter activity in the SseK1-complemented strain, as compared to the SseK1 HEN (inactive)-complemented strain (Fig. 4A).",
+          "page_number": 3,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3033,
+            "width": 0.676,
+            "height": 0.0463
+          },
+          "rects": [
+            {
+              "x": 0.688,
+              "y": 0.3033,
+              "width": 0.2463,
+              "height": 0.0208
+            },
+            {
+              "x": 0.2585,
+              "y": 0.3162,
+              "width": 0.676,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2585,
+              "y": 0.329,
+              "width": 0.0631,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SseK1",
+          "normalized": [
+            "SseK1"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.6536,
+            "y": 0.3162,
+            "width": 0.0441,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6536,
+              "y": 0.3162,
+              "width": 0.0441,
+              "height": 0.0206
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella typhimurium ATCC 14028",
+          "normalized": "Salmonella enterica serovar Typhimurium ATCC 14028",
+          "page_number": 7,
+          "box": {
+            "x": 0.2638,
+            "y": 0.7892,
+            "width": 0.184,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2638,
+              "y": 0.7892,
+              "width": 0.184,
+              "height": 0.0173
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OmpR",
+          "normalized": [
+            "OmpR"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.3776,
+            "y": 0.1621,
+            "width": 0.0532,
+            "height": 0.0203
+          },
+          "rects": [
+            {
+              "x": 0.3776,
+              "y": 0.1621,
+              "width": 0.0532,
+              "height": 0.0203
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Glycosylation of OmpR results in altered expression of ompF.",
+          "page_number": 3,
+          "box": {
+            "x": 0.2585,
+            "y": 0.1621,
+            "width": 0.4429,
+            "height": 0.0203
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.1621,
+              "width": 0.4429,
+              "height": 0.0203
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "showed a decreased mRFP signal for ompF promoter fusions in WT Salmonella as compared to the \u0394sseK1 strain (Fig. 3A).",
+          "page_number": 3,
+          "box": {
+            "x": 0.2585,
+            "y": 0.2394,
+            "width": 0.6758,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.4451,
+              "y": 0.2394,
+              "width": 0.4892,
+              "height": 0.0208
+            },
+            {
+              "x": 0.2585,
+              "y": 0.2522,
+              "width": 0.269,
+              "height": 0.0208
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10239501-C4",
+    "paper_id": "PMC10239501",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-023-36057-9",
+    "pmid": "37270573",
+    "pmcid": "PMC10239501",
+    "title": "Salmonella T3SS effector SseK1 arginine-glycosylates the two-component response regulator OmpR to alter bile salt resistance",
+    "authors": [
+      "Md Kamrul Hasan",
+      "Nichollas E. Scott",
+      "Michael P. Hays",
+      "Philip R. Hardwidge",
+      "Samir El Qaidi"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2023-06-03",
+    "pub_year": 2023,
+    "effector_names": [
+      "SseK1"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in vitro electrophoretic mobility shift assay (EMSA) with purified native vs OmpR-GlcNAc"
+    ],
+    "host_targets_or_substrates": [
+      "OmpR"
+    ],
+    "biochemical_activity_or_function": "Arg-GlcNAcylation diminishes DNA-binding affinity of endogenous bacterial OmpR for the ompF promoter",
+    "experimental_methods": [
+      "co-expression affinity purification",
+      "anti-R-GlcNAc Western blot",
+      "Alexa-fluor DNA EMSA"
+    ],
+    "key_claim": "Arg-glycosylated OmpR (OmpR-GlcNAc) exhibits reduced DNA-binding affinity to the Salmonella ompF promoter DNA compared to unglycosylated OmpR in electrophoretic mobility shift assays.",
+    "quantitative_or_control_evidence": "Titration of 650 nM down to 20 nM purified native OmpR vs OmpR-GlcNAc with 2 nmol 5' Alexa-fluor-labelled ompF promoter PCR DNA in 0.5% agarose/0.5\u00d7 TBE gel (Figure 5A-B); glycosylation state verified by anti-R-GlcNAc blot.",
+    "section_locator": "Results, Figure 5A-B, pages 3, 5, and 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC10239501",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10239501/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "We observed reduced affinity of glycosylated OmpR to its target DNA as compared to unglycosylated OmpR (Fig. 5B), consistent with the ompF promoter activity assay data.",
+      "fields": {
+        "key_claim": {
+          "target_text": "We observed reduced affinity of glycosylated OmpR to its target DNA as compared to unglycosylated OmpR (Fig. 5B)",
+          "page_number": 3,
+          "box": {
+            "x": 0.2586,
+            "y": 0.3801,
+            "width": 0.6757,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.6605,
+              "y": 0.3801,
+              "width": 0.2738,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2586,
+              "y": 0.3929,
+              "width": 0.456,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SseK1",
+          "normalized": [
+            "SseK1"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.3418,
+            "y": 0.433,
+            "width": 0.0586,
+            "height": 0.0203
+          },
+          "rects": [
+            {
+              "x": 0.3418,
+              "y": 0.433,
+              "width": 0.0586,
+              "height": 0.0203
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella typhimurium ATCC 14028",
+          "normalized": "Salmonella enterica serovar Typhimurium ATCC 14028",
+          "page_number": 7,
+          "box": {
+            "x": 0.2638,
+            "y": 0.7892,
+            "width": 0.184,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2638,
+              "y": 0.7892,
+              "width": 0.184,
+              "height": 0.0173
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OmpR",
+          "normalized": [
+            "OmpR"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.7461,
+            "y": 0.3673,
+            "width": 0.0475,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.7461,
+              "y": 0.3673,
+              "width": 0.0475,
+              "height": 0.0206
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Glycosylation reduces OmpR DNA binding affinity.",
+          "page_number": 5,
+          "box": {
+            "x": 0.323,
+            "y": 0.7709,
+            "width": 0.3138,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.323,
+              "y": 0.7709,
+              "width": 0.3138,
+              "height": 0.0206
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Two nmoles of purified PCR product were incubated for 10 min at room temperature",
+          "page_number": 8,
+          "box": {
+            "x": 0.3875,
+            "y": 0.8029,
+            "width": 0.5303,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3875,
+              "y": 0.8029,
+              "width": 0.5303,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10239501-C5",
+    "paper_id": "PMC10239501",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-023-36057-9",
+    "pmid": "37270573",
+    "pmcid": "PMC10239501",
+    "title": "Salmonella T3SS effector SseK1 arginine-glycosylates the two-component response regulator OmpR to alter bile salt resistance",
+    "authors": [
+      "Md Kamrul Hasan",
+      "Nichollas E. Scott",
+      "Michael P. Hays",
+      "Philip R. Hardwidge",
+      "Samir El Qaidi"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2023-06-03",
+    "pub_year": 2023,
+    "effector_names": [
+      "SseK1"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Salmonella broth growth assay in 0.3%/0.6% sodium deoxycholate",
+      "crystal violet biofilm assay (30 \u00b0C, salt-free LB)"
+    ],
+    "host_targets_or_substrates": [
+      "OmpR"
+    ],
+    "biochemical_activity_or_function": "Negatively regulates bile salt tolerance and biofilm formation via OmpR epistasis",
+    "experimental_methods": [
+      "gene deletion and complementation",
+      "OD600 growth curves and CFU plating",
+      "crystal violet biofilm quantification (OD570)"
+    ],
+    "key_claim": "Deletion of sseK1 increases Salmonella bile salt tolerance (0.6% sodium deoxycholate) and biofilm formation compared to wild-type, and both phenotypes are epistatically abolished in the \u0394sseK1/ompR double mutant (matching \u0394ompR), with sseK1 complementation failing to rescue the double-mutant biofilm defect.",
+    "quantitative_or_control_evidence": "Figure 6B (16 h in 0.6% sodium deoxycholate): \u0394sseK1 (~6.5\u00d710^7 CFU/mL) vs WT (~1.3\u00d710^7 CFU/mL, ****), \u0394ompR and \u0394sseK1/\u0394ompR (~3\u20135\u00d710^6 CFU/mL); no growth difference in 0% bile salt (Fig. 6A). Figure 6C biofilm OD570: \u0394sseK1 (~0.68, +++) > WT (~0.43, ++, ***); \u0394sseK1+psseK1 (~0.51) < \u0394sseK1+pHEN (~0.71, *); \u0394ompR (~0.15, +, **** vs WT) vs \u0394sseK1/\u0394ompR (~0.20, ns) and +psseK1 (~0.15, ns).",
+    "section_locator": "Results, 'Salmonella \u0394sseK1 strain has increased bile tolerance and biofilm formation capacity', Figure 6A-C, pages 3-4 and 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC10239501",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10239501/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Our data shows that in the presence of 0.6% sodium deoxycholate, \u0394sseK1 Salmonella strains grew faster than WT Salmonella (Fig. 6A,B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Our data shows that in the presence of 0.6% sodium deoxycholate, \u0394sseK1 Salmonella strains grew faster than WT Salmonella (Fig. 6A,B).",
+          "page_number": 3,
+          "box": {
+            "x": 0.2585,
+            "y": 0.4977,
+            "width": 0.6758,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.6611,
+              "y": 0.4977,
+              "width": 0.2732,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2585,
+              "y": 0.5104,
+              "width": 0.5654,
+              "height": 0.0208
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SseK1",
+          "normalized": [
+            "SseK1"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.6542,
+            "y": 0.6254,
+            "width": 0.0933,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.6542,
+              "y": 0.6254,
+              "width": 0.0933,
+              "height": 0.0208
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella typhimurium ATCC 14028",
+          "normalized": "Salmonella enterica serovar Typhimurium ATCC 14028",
+          "page_number": 7,
+          "box": {
+            "x": 0.2638,
+            "y": 0.7892,
+            "width": 0.184,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2638,
+              "y": 0.7892,
+              "width": 0.184,
+              "height": 0.0173
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OmpR",
+          "normalized": [
+            "OmpR"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.695,
+            "y": 0.6382,
+            "width": 0.0512,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.695,
+              "y": 0.6382,
+              "width": 0.0512,
+              "height": 0.0208
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "\u0394sseK1 produced significantly more biofilm as compared to WT Salmonella (Fig. 6C).",
+          "page_number": 3,
+          "box": {
+            "x": 0.2586,
+            "y": 0.6254,
+            "width": 0.6761,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.7447,
+              "y": 0.6254,
+              "width": 0.1899,
+              "height": 0.0208
+            },
+            {
+              "x": 0.2586,
+              "y": 0.6382,
+              "width": 0.3378,
+              "height": 0.0208
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "we observed no statistically significant difference in biofilm production between \u0394ompR and the \u0394ompR/sseK1 double mutant",
+          "page_number": 3,
+          "box": {
+            "x": 0.2586,
+            "y": 0.6511,
+            "width": 0.6758,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.6319,
+              "y": 0.6511,
+              "width": 0.3025,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2586,
+              "y": 0.6637,
+              "width": 0.4673,
+              "height": 0.0208
+            }
+          ]
+        }
+      }
+    }
+  }
+]

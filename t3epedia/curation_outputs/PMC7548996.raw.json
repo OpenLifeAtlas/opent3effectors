@@ -1,0 +1,422 @@
+[
+  {
+    "claim_id": "PMC7548996-C1",
+    "paper_id": "PMC7548996",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.12989",
+    "pmid": "32969167",
+    "pmcid": "PMC7548996",
+    "title": "AvrE1 and HopR1 from Pseudomonas syringae pv. actinidiae are additively required for full virulence on kiwifruit.",
+    "authors": [
+      "Jayaraman J",
+      "Yoon M",
+      "Applegate ER",
+      "Stroud EA",
+      "Templeton MD"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2020-09-23",
+    "pub_year": 2020,
+    "effector_names": [
+      "HopN1",
+      "HopAA1-1",
+      "HopM1",
+      "AvrE1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. actinidiae ICMP 18884 biovar 3",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Actinidia chinensis"
+    ],
+    "assay_systems": [
+      "Actinidia chinensis var. chinensis 'Hort16A' flood-inoculation growth and symptom assay",
+      "comparative sequence identity analysis against Pto DC3000"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Conserved effector locus (CEL) collectively required for full in planta bacterial growth, leaf lesion formation, and plant death during kiwifruit infection",
+    "experimental_methods": [
+      "allelic-exchange knockout",
+      "flood-inoculation in planta bacterial growth assay",
+      "disease symptom assessment",
+      "sequence alignment"
+    ],
+    "key_claim": "Deleting the 14.2 kb conserved effector locus (CEL) in Pseudomonas syringae pv. actinidiae ICMP 18884 biovar 3 (Psa3 V13) significantly reduced in planta growth in Hort16A kiwifruit at 6 and 12 dpi (though less than ΔhrcC) as well as leaf lesion development and plant death at 50 dpi.",
+    "quantitative_or_control_evidence": "14.2 kb ΔCEL deletion; four pseudobiological replicates per time point; two-tailed Student's t test vs WT Psa3 V13, ***p < .001 at 6 and 12 dpi; ΔhrcC T3S-deficient control; experiment conducted four times with similar results; Table 1 AA/Nt identity vs Pto DC3000: hopN1 100.0%/98.6%, hopAA1-1 8.2%/93.6% (14-bp indel), hopM1 66.9%/69.2%, avrE1 94.1%/93.2%.",
+    "section_locator": "Results 2.1, Figure 1a-c, Table 1, pages 2-3",
+    "data_accessions_or_code": [
+      "GenBank:CP011972.2",
+      "GenBank:CP011973.1"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC7548996",
+      "file_path": "t3epedia/downloads/PMC7548996/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "as assessed by in planta growth at both 6 and 12 days postinoculation (dpi) (Figure 1b), but not to the extent of that observed for the type III secretion system ΔhrcC mutant.",
+      "fields": {
+        "key_claim": {
+          "target_text": "as assessed by in planta growth at both 6 and 12 days postinoculation (dpi) (Figure 1b), but not to the extent of that observed for the type III secretion system ΔhrcC mutant.",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "comprises T3E genes hopN1 (with its chaperone shcN), hopAA1-1, the T3S helper gene hrpW1, hopM1 (with its chaperone shcM), and avrE1 (with its chaperone shcE)",
+          "normalized": [
+            "HopN1",
+            "HopAA1-1",
+            "HopM1",
+            "AvrE1"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. actinidiae ICMP 18884 biovar 3",
+          "normalized": "Pseudomonas syringae pv. actinidiae ICMP 18884 biovar 3",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Error bars represent standard error of the mean from four pseudobiological replicates. Asterisks indicate results of a two-tailed Student’s t test between the selected sample and wild-type Psa3 V13; ***p < .001. The experiment was conducted four times with similar results.",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the CEL is required for full virulence of Psa3 on Hort16A kiwifruit plants.",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7548996-C2",
+    "paper_id": "PMC7548996",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.12989",
+    "pmid": "32969167",
+    "pmcid": "PMC7548996",
+    "title": "AvrE1 and HopR1 from Pseudomonas syringae pv. actinidiae are additively required for full virulence on kiwifruit.",
+    "authors": [
+      "Jayaraman J",
+      "Yoon M",
+      "Applegate ER",
+      "Stroud EA",
+      "Templeton MD"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2020-09-23",
+    "pub_year": 2020,
+    "effector_names": [
+      "AvrE1",
+      "HopM1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. actinidiae ICMP 18884 biovar 3",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Actinidia chinensis"
+    ],
+    "assay_systems": [
+      "Actinidia chinensis var. chinensis 'Hort16A' flood-inoculation growth and symptom assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "AvrE1 together with its chaperone ShcE confers the CEL-associated in planta growth and disease symptom virulence of Psa3 V13, whereas native shcM:hopM1 does not complement ΔCEL",
+    "experimental_methods": [
+      "plasmid complementation",
+      "genomic knockin complementation",
+      "flood-inoculation in planta bacterial growth assay",
+      "disease symptom assessment"
+    ],
+    "key_claim": "Genomic knockin of shcE:avrE1 under its native HrpL box promoter restored higher in planta growth at 6 and 12 dpi than plasmid-borne avrE1 without shcE and fully restored leaf lesions and plant death at 50 dpi in Psa3 V13 ΔCEL, whereas genomic knockin of shcM:hopM1 did not restore growth or virulence.",
+    "quantitative_or_control_evidence": "Four pseudobiological replicates; two-tailed Student's t test vs WT Psa3 V13 (*p < .05, **p < .01, ***p < .001); conducted three times with similar results; ΔCEL, p.avrE1, hrpW1, and shcM:hopM1 comparison controls; plasmid retention checked in Figure S1; symptom assessment at 50 dpi.",
+    "section_locator": "Results 2.2, Figure 2b-c, Figure 3a-c, pages 2-5",
+    "data_accessions_or_code": [
+      "GenBank:CP011972.2",
+      "GenBank:CP011973.1"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC7548996",
+      "file_path": "t3epedia/downloads/PMC7548996/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "inclusion of shcE restored higher growth at both 6 and 12 dpi (Figure 3b).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In contrast, genomic knockin of hopM1 with chaperone shcM (shcM:hopM1) did not restore in planta growth or virulence to the Psa3 ΔCEL mutant.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "avrE1 genomic knockin with shcE fully restores virulence to Pseudomonas syringae pv. actinidiae ICMP 18884 biovar 3 (Psa3) ΔCEL.",
+          "normalized": [
+            "AvrE1",
+            "HopM1"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. actinidiae ICMP 18884 biovar 3",
+          "normalized": "Pseudomonas syringae pv. actinidiae ICMP 18884 biovar 3",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Asterisks indicate results of a two-tailed Student’s t test between the selected sample and wild type (Psa3 V13); *p < .05, **p < .01, ***p < .001. The experiment was conducted three times with similar results.",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "inclusion of shcE restored higher growth at both 6 and 12 dpi (Figure 3b).",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7548996-C3",
+    "paper_id": "PMC7548996",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.12989",
+    "pmid": "32969167",
+    "pmcid": "PMC7548996",
+    "title": "AvrE1 and HopR1 from Pseudomonas syringae pv. actinidiae are additively required for full virulence on kiwifruit.",
+    "authors": [
+      "Jayaraman J",
+      "Yoon M",
+      "Applegate ER",
+      "Stroud EA",
+      "Templeton MD"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2020-09-23",
+    "pub_year": 2020,
+    "effector_names": [
+      "HopM1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. actinidiae ICMP 18884 biovar 3",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Actinidia chinensis"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana leaf infiltration with Pseudomonas fluorescens Pf0-1(T3S)",
+      "in planta effector secretion immunoblot assay",
+      "comparative sequence alignment across P. syringae phylogroup 1"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Native truncation of chaperone ShcM in Psa3 impairs T3S-dependent secretion and cell death triggering by HopM1; cis-complementation with full-length shcMPto restores robust secretion and cell death in N. benthamiana",
+    "experimental_methods": [
+      "sequence alignment",
+      "heterologous T3SS delivery via Pseudomonas fluorescens Pf0-1(T3S)",
+      "in planta secretion assay",
+      "α-HA immunoblot",
+      "hypersensitive cell death assay"
+    ],
+    "key_claim": "Because Psa1-6 carry a frameshift mutation truncating chaperone shcM (c.283delA; Psa3 additionally carries c.365delT), HopM1Psa expressed with native ShcMPsa showed poor secretion and weak/sporadic cell death in Nicotiana benthamiana, whereas cis-complementation with full-length shcMPto from Pto DC3000 in Pfo Pf0-1(T3S) conferred robust HopM1-triggered cell death even at reduced bacterial loads and increased T3S-dependent secretion.",
+    "quantitative_or_control_evidence": "shcM truncation alleles: Pmp c.70G > T, Psa1–6 c.283delA, Psa3 c.365delT, Pfm hopM1 c.1297_1316delAACCAGAAAAAAGTTCAGG; in planta secretion assay infiltrated at OD600 = 1.5 and harvested at 6 hr postinfiltration with T3S+ vs wild-type T3S− Pfo Pf0-1 controls, EV, shcN:hopN1:6xHA, and avrE1:6xHA controls, CBB RuBisCO loading control.",
+    "section_locator": "Results 2.3, Figure 4a, Figure 5, pages 3-4, 6-7",
+    "data_accessions_or_code": [
+      "GenBank:CP011972.2",
+      "GenBank:CP011973.1"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC7548996",
+      "file_path": "t3epedia/downloads/PMC7548996/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "cis-complementation with full-length shcMPto along with hopM1 in Pf0-1(T3S) was able to confer robust HopM1-triggered cell death even at reduced bacterial loads (Figure S3b,c)",
+      "fields": {
+        "key_claim": {
+          "target_text": "cis-complementation with full-length shcMPto along with hopM1 in Pf0-1(T3S) was able to confer robust HopM1-triggered cell death even at reduced bacterial loads (Figure S3b,c)",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "shows increased in planta secretion of HopM1 in a type III secretion system (T3S)-dependent manner.",
+          "normalized": [
+            "HopM1"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. actinidiae ICMP 18884 biovar 3",
+          "normalized": "Pseudomonas syringae pv. actinidiae ICMP 18884 biovar 3",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Psa1–6, c.283delA; Pfm, c.1297_1316delAACCAGAAAAAAGTTCAGG; Psa3, c.365delT.",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Pfo strains were infiltrated at OD600 = 1.5 into Nicotiana benthamiana plants and leaf samples harvested at 6 hr postinfiltration",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7548996-C4",
+    "paper_id": "PMC7548996",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.12989",
+    "pmid": "32969167",
+    "pmcid": "PMC7548996",
+    "title": "AvrE1 and HopR1 from Pseudomonas syringae pv. actinidiae are additively required for full virulence on kiwifruit.",
+    "authors": [
+      "Jayaraman J",
+      "Yoon M",
+      "Applegate ER",
+      "Stroud EA",
+      "Templeton MD"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2020-09-23",
+    "pub_year": 2020,
+    "effector_names": [
+      "HopM1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. actinidiae ICMP 18884 biovar 3",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Actinidia chinensis"
+    ],
+    "assay_systems": [
+      "Actinidia chinensis var. chinensis 'Hort16A' flood-inoculation growth and symptom assay",
+      "quantitative PCR (RT-qPCR) defence gene expression assay",
+      "in vitro effector secretion assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Restoring HopM1 secretion via full-length shcMPto triggers immunity-associated restriction of Psa3 in planta colonization and induction of AcWRKY70a defence gene expression in kiwifruit Hort16A",
+    "experimental_methods": [
+      "cis- and trans-chaperone complementation",
+      "flood-inoculation in planta bacterial growth assay",
+      "RT-qPCR",
+      "disease symptom assessment",
+      "in vitro secretion assay"
+    ],
+    "key_claim": "Complementing Psa3 V13 with full-length shcMPto (both in trans and in cis with hopM1) consistently reduced in planta bacterial growth in Hort16A in a HopM1-dependent manner (without reducing disease symptoms at 50 dpi) and elevated AcWRKY70a defence gene expression at 24 hr postinoculation.",
+    "quantitative_or_control_evidence": "In planta growth: four pseudobiological replicates, two-tailed Student's t test (*p < .05, **p < .01, ***p < .001), conducted three times; ΔCEL control lacking hopM1 showed no shcMPto-mediated growth reduction; RT-qPCR: AcWRKY70a (Acc03057.1) normalized to EF1α at 24 hr postinoculation after flooding at c.10^7 cfu/ml, three pseudobiological replicates, Student's t test *p < .05.",
+    "section_locator": "Results 2.4, Figure 6a-c, pages 4-5, 8",
+    "data_accessions_or_code": [
+      "GenBank:CP011972.2",
+      "GenBank:CP011973.1",
+      "Acc03057.1"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC7548996",
+      "file_path": "t3epedia/downloads/PMC7548996/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "restoration of HopM1 delivery by Psa3 reduces in planta growth in a HopM1-dependent manner (Figure 6a).",
+      "fields": {
+        "key_claim": {
+          "target_text": "restoration of HopM1 delivery by Psa3 reduces in planta growth in a HopM1-dependent manner (Figure 6a).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "reduced in host colonization but not virulence in a hopM1-dependent manner.",
+          "normalized": [
+            "HopM1"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. actinidiae ICMP 18884 biovar 3",
+          "normalized": "Pseudomonas syringae pv. actinidiae ICMP 18884 biovar 3",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Error bars indicate standard error from three pseudobiological replicates.",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "AcWRKY70a defence gene expression in Hort16A plants at 24 hr postinoculation (Figure 6c).",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7548996-C5",
+    "paper_id": "PMC7548996",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.12989",
+    "pmid": "32969167",
+    "pmcid": "PMC7548996",
+    "title": "AvrE1 and HopR1 from Pseudomonas syringae pv. actinidiae are additively required for full virulence on kiwifruit.",
+    "authors": [
+      "Jayaraman J",
+      "Yoon M",
+      "Applegate ER",
+      "Stroud EA",
+      "Templeton MD"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2020-09-23",
+    "pub_year": 2020,
+    "effector_names": [
+      "HopR1",
+      "AvrE1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. actinidiae ICMP 18884 biovar 3",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Actinidia chinensis"
+    ],
+    "assay_systems": [
+      "Actinidia chinensis var. chinensis 'Hort16A' flood-inoculation growth and symptom assay",
+      "comparative sequence identity analysis against Pto DC3000"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Non-CEL effector HopR1 and CEL effector AvrE1 act additively and nonredundantly to promote in planta bacterial growth and disease symptom formation in kiwifruit",
+    "experimental_methods": [
+      "allelic-exchange knockout",
+      "double mutant construction",
+      "plasmid complementation",
+      "flood-inoculation in planta bacterial growth assay",
+      "disease symptom assessment"
+    ],
+    "key_claim": "Deleting the non-CEL effector hopR1 in Psa3 V13 reduced in planta growth at 6 and 12 dpi and leaf lesions/plant death at 50 dpi in Hort16A, and the ΔCEL/ΔhopR1 double mutant was more severely attenuated in both growth and symptom development than ΔCEL alone, demonstrating additive, nonredundant virulence contributions of AvrE1 and HopR1.",
+    "quantitative_or_control_evidence": "Psa3 hopR1 shares 94.2% Nt and 95.9% AA identity with Pto DC3000 hopR1; four pseudobiological replicates per time point; one-way ANOVA followed by Tukey's HSD post hoc test (p < .05); ΔhrcC and ΔhopR1+p.hopR1 complementation controls; conducted three times with similar results; symptom assessment at 50 dpi.",
+    "section_locator": "Results 2.5, Figure 7a-d, pages 6, 9",
+    "data_accessions_or_code": [
+      "GenBank:CP011972.2",
+      "GenBank:CP011973.1"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC7548996",
+      "file_path": "t3epedia/downloads/PMC7548996/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "This demonstrates additive contributions to Psa3 virulence from both AvrE1 and HopR1, in a nonredundant manner.",
+      "fields": {
+        "key_claim": {
+          "target_text": "This demonstrates additive contributions to Psa3 virulence from both AvrE1 and HopR1, in a nonredundant manner.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "AvrE1 and HopR1, in a nonredundant manner.",
+          "normalized": [
+            "HopR1",
+            "AvrE1"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. actinidiae ICMP 18884 biovar 3",
+          "normalized": "Pseudomonas syringae pv. actinidiae ICMP 18884 biovar 3",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "highly homologous (94.2% and 95.9% nucleotide and amino acid identities, respectively) to hopR1 from Pto DC3000",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "a double CEL and hopR1 knockout strain (ΔCEL/ΔhopR1) was more severely impacted than ΔCEL alone",
+          "page_number": 6
+        }
+      }
+    }
+  }
+]

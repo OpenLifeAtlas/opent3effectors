@@ -1,0 +1,988 @@
+[
+  {
+    "claim_id": "PMC6715614-C1",
+    "paper_id": "PMC6715614",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.12824",
+    "pmid": "31218811",
+    "pmcid": "PMC6715614",
+    "title": "The type III effector RipB from Ralstonia solanacearum RS1000 acts as a major avirulence factor in Nicotiana benthamiana and other Nicotiana species.",
+    "authors": [
+      "Nakano M",
+      "Mukaihara T"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2019-06-20",
+    "pub_year": 2019,
+    "effector_names": [
+      "RipB"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain RS1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana",
+      "Nicotiana tabacum",
+      "Nicotiana otophora"
+    ],
+    "assay_systems": [
+      "Agrobacterium tumefaciens-mediated transient expression (agroinfiltration) in Nicotiana benthamiana"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Induces effector-triggered immunity (ETI) responses including strong ROS burst, SA/HR marker gene expression (NbPR1, NbHsr203J, NbHIN1), and delayed leaf chlorosis",
+    "experimental_methods": [
+      "agroinfiltration effector screen",
+      "L-012 chemiluminescence ROS assay",
+      "real-time qRT-PCR"
+    ],
+    "key_claim": "In a transient expression screen of 68 Ralstonia solanacearum RS1000 effectors in Nicotiana benthamiana, RipB uniquely induces a ROS burst approximately two-fold higher than the known avirulence effector RipP1 and activates NbPR1, NbHsr203J, and NbHIN1 expression (inducing chlorosis at 7 days rather than HR cell death).",
+    "quantitative_or_control_evidence": "ROS production ~2-fold higher than RipP1 at 18 h (n=6 replicates, P < 0.01 vs GFP control, Student t-test, Fig 1a-b); defence gene qRT-PCR at 1 day (n=3 replicates, P < 0.01 vs GFP, Fig 1c); repeated three times with similar results.",
+    "section_locator": "Results, Figure 1a-c, pages 2-3",
+    "data_accessions_or_code": [
+      "DDBJ/EMBL/GenBank:LC459954"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6715614",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6715614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "The level of ROS production induced by RipB was approximately two-fold higher than that by RipP1",
+      "fields": {
+        "key_claim": {
+          "target_text": "The level of ROS production induced by RipB was approximately two-fold higher than that by RipP1",
+          "page_number": 2,
+          "box": {
+            "x": 0.5181,
+            "y": 0.1584,
+            "width": 0.39,
+            "height": 0.035
+          },
+          "rects": [
+            {
+              "x": 0.6125,
+              "y": 0.1584,
+              "width": 0.2956,
+              "height": 0.0191
+            },
+            {
+              "x": 0.5181,
+              "y": 0.1743,
+              "width": 0.3159,
+              "height": 0.0191
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipB induces ETI in N. benthamiana",
+          "normalized": [
+            "RipB"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.0919,
+            "y": 0.7819,
+            "width": 0.2507,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.0919,
+              "y": 0.7819,
+              "width": 0.2507,
+              "height": 0.0193
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum strain RS1000",
+          "normalized": "Ralstonia solanacearum strain RS1000",
+          "page_number": 2,
+          "box": {
+            "x": 0.1519,
+            "y": 0.8211,
+            "width": 0.2065,
+            "height": 0.0191
+          },
+          "rects": [
+            {
+              "x": 0.1519,
+              "y": 0.8211,
+              "width": 0.2065,
+              "height": 0.0191
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values are means ± SD of six replicates.",
+          "page_number": 3,
+          "box": {
+            "x": 0.0919,
+            "y": 0.5686,
+            "width": 0.7698,
+            "height": 0.0298
+          },
+          "rects": [
+            {
+              "x": 0.8035,
+              "y": 0.5686,
+              "width": 0.0582,
+              "height": 0.017
+            },
+            {
+              "x": 0.0919,
+              "y": 0.5814,
+              "width": 0.1503,
+              "height": 0.017
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "induced the expressions of the salicylic acid (SA) signalling marker gene NbPR1",
+          "page_number": 2,
+          "box": {
+            "x": 0.5181,
+            "y": 0.3661,
+            "width": 0.3901,
+            "height": 0.035
+          },
+          "rects": [
+            {
+              "x": 0.6631,
+              "y": 0.3661,
+              "width": 0.245,
+              "height": 0.0191
+            },
+            {
+              "x": 0.5181,
+              "y": 0.382,
+              "width": 0.2641,
+              "height": 0.0191
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6715614-C2",
+    "paper_id": "PMC6715614",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.12824",
+    "pmid": "31218811",
+    "pmcid": "PMC6715614",
+    "title": "The type III effector RipB from Ralstonia solanacearum RS1000 acts as a major avirulence factor in Nicotiana benthamiana and other Nicotiana species.",
+    "authors": [
+      "Nakano M",
+      "Mukaihara T"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2019-06-20",
+    "pub_year": 2019,
+    "effector_names": [
+      "RipB"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain RS1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "TRV-mediated virus-induced gene silencing (VIGS) in Nicotiana benthamiana",
+      "Agrobacterium tumefaciens-mediated transient expression (agroinfiltration) in Nicotiana benthamiana"
+    ],
+    "host_targets_or_substrates": [
+      "NbSGT1",
+      "NbRbohB",
+      "NbICS1"
+    ],
+    "biochemical_activity_or_function": "Triggers NLR/SGT1- and SA-pathway-dependent (NbICS1) ETI responses independent of JA (NbCOI1) and ET (NbEIN2) signaling",
+    "experimental_methods": [
+      "virus-induced gene silencing (VIGS)",
+      "agroinfiltration",
+      "L-012 chemiluminescence ROS assay",
+      "real-time qRT-PCR"
+    ],
+    "key_claim": "RipB-induced ROS burst is completely abolished in NbSGT1- and NbRbohB-silenced Nicotiana benthamiana, and both ROS burst and defence gene expression are significantly reduced in NbSGT1- and partially reduced in NbICS1-silenced plants, but unaffected by silencing NbCOI1 or NbEIN2.",
+    "quantitative_or_control_evidence": "ROS measured 18 h post-agroinfiltration (n=6 replicates, P < 0.01 vs TRV:EV, Student t-test, Fig 2a-b); defence genes measured at 1 day (n=3 replicates, P < 0.01 vs TRV:EV, Fig 2c); repeated three times with similar results.",
+    "section_locator": "Results, Figure 2a-c, pages 2-4",
+    "data_accessions_or_code": [
+      "DDBJ/EMBL/GenBank:LC459954"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6715614",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6715614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "The RipB-induced ROS burst completely disappeared in the NbSGT1-silenced plants as well as the plants with silenced NbRbohB (Fig. 2a,b)",
+      "fields": {
+        "key_claim": {
+          "target_text": "The RipB-induced ROS burst completely disappeared in the NbSGT1-silenced plants as well as the plants with silenced NbRbohB (Fig. 2a,b)",
+          "page_number": 2,
+          "box": {
+            "x": 0.5181,
+            "y": 0.5974,
+            "width": 0.3901,
+            "height": 0.051
+          },
+          "rects": [
+            {
+              "x": 0.7274,
+              "y": 0.5974,
+              "width": 0.1807,
+              "height": 0.0191
+            },
+            {
+              "x": 0.5181,
+              "y": 0.6134,
+              "width": 0.3901,
+              "height": 0.0191
+            },
+            {
+              "x": 0.5181,
+              "y": 0.6294,
+              "width": 0.2751,
+              "height": 0.0191
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipB-induced ETI is dependent on SGT1 and ICS1",
+          "normalized": [
+            "RipB"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.5181,
+            "y": 0.4943,
+            "width": 0.3489,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.5181,
+              "y": 0.4943,
+              "width": 0.3489,
+              "height": 0.0193
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum strain RS1000",
+          "normalized": "Ralstonia solanacearum strain RS1000",
+          "page_number": 2,
+          "box": {
+            "x": 0.2081,
+            "y": 0.6537,
+            "width": 0.2,
+            "height": 0.0191
+          },
+          "rects": [
+            {
+              "x": 0.2081,
+              "y": 0.6537,
+              "width": 0.2,
+              "height": 0.0191
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "reduced in the NbICS1-silenced plants, but not in the NbCOI1- and NbEIN2-silenced plants",
+          "normalized": [
+            "NbSGT1",
+            "NbRbohB",
+            "NbICS1"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.0919,
+            "y": 0.6525,
+            "width": 0.3901,
+            "height": 0.035
+          },
+          "rects": [
+            {
+              "x": 0.0919,
+              "y": 0.6525,
+              "width": 0.3901,
+              "height": 0.0191
+            },
+            {
+              "x": 0.0919,
+              "y": 0.6685,
+              "width": 0.1807,
+              "height": 0.0191
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Asterisks denote statistically significant differences compared with the TRV:EV control",
+          "page_number": 4,
+          "box": {
+            "x": 0.0919,
+            "y": 0.7516,
+            "width": 0.3705,
+            "height": 0.0298
+          },
+          "rects": [
+            {
+              "x": 0.3729,
+              "y": 0.7516,
+              "width": 0.0895,
+              "height": 0.017
+            },
+            {
+              "x": 0.0919,
+              "y": 0.7644,
+              "width": 0.3489,
+              "height": 0.017
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SA signalling, but not JA and ET signalling, is involved in the ETI responses induced by RipB.",
+          "page_number": 3,
+          "box": {
+            "x": 0.0919,
+            "y": 0.6844,
+            "width": 0.3901,
+            "height": 0.051
+          },
+          "rects": [
+            {
+              "x": 0.3219,
+              "y": 0.6844,
+              "width": 0.1601,
+              "height": 0.0191
+            },
+            {
+              "x": 0.0919,
+              "y": 0.7004,
+              "width": 0.3901,
+              "height": 0.0191
+            },
+            {
+              "x": 0.0919,
+              "y": 0.7164,
+              "width": 0.0389,
+              "height": 0.0191
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6715614-C3",
+    "paper_id": "PMC6715614",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.12824",
+    "pmid": "31218811",
+    "pmcid": "PMC6715614",
+    "title": "The type III effector RipB from Ralstonia solanacearum RS1000 acts as a major avirulence factor in Nicotiana benthamiana and other Nicotiana species.",
+    "authors": [
+      "Nakano M",
+      "Mukaihara T"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2019-06-20",
+    "pub_year": 2019,
+    "effector_names": [
+      "RipB",
+      "RipP1",
+      "RipAA"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain RS1002 (nalidixic acid-resistant derivative of RS1000)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana",
+      "Nicotiana tabacum",
+      "Nicotiana otophora"
+    ],
+    "assay_systems": [
+      "native host leaf infiltration and stem inoculation virulence assays in Nicotiana benthamiana, Nicotiana tabacum, and Nicotiana otophora"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Acts as a major avirulence (Avr) effector restricting host range in Nicotiana spp., with RipP1 and RipAA serving as minor Avr effectors",
+    "experimental_methods": [
+      "marker-exchange allelic deletion mutagenesis",
+      "chromosomal native-locus complementation (pARO191)",
+      "electrolyte leakage HR assay",
+      "real-time qRT-PCR",
+      "in planta bacterial growth assay",
+      "disease index wilting assay"
+    ],
+    "key_claim": "Deleting ripB in Ralstonia solanacearum RS1002 increases bacterial growth in Nicotiana benthamiana leaves by 100-fold and enables wilting in N. benthamiana, N. tabacum, and N. otophora (rescued by ripB+ complementation), whereas ΔripP1 ripAA::Gmr causes no wilting alone but accelerates wilting when combined with ΔripB to near-BK1002 severity.",
+    "quantitative_or_control_evidence": "ΔripB bacterial growth 100-fold higher than WT at 4 and 6 days post-inoculation (n=4 replicates, P < 0.01, Student t-test, Fig 3d); HR ion leakage (n=6 replicates, Fig 3a); defence genes at 12 h (n=3 replicates, one-way ANOVA Tukey-Kramer P < 0.05, Fig 3c); triple mutant ΔripB ΔripP1 ripAA::Gmr caused severe wilting nearly equal to virulent BK1002 (Fig 4a-b, 7b-e); all repeated three times.",
+    "section_locator": "Results, Figures 3, 4, and 7, pages 3-6, 8",
+    "data_accessions_or_code": [
+      "DDBJ/EMBL/GenBank:LC459954"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6715614",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6715614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "the bacterial growth of the ΔripB mutant was 100-fold higher than that of the WT strain",
+      "fields": {
+        "key_claim": {
+          "target_text": "the bacterial growth of the ΔripB mutant was 100-fold higher than that of the WT strain",
+          "page_number": 4,
+          "box": {
+            "x": 0.5181,
+            "y": 0.3022,
+            "width": 0.3901,
+            "height": 0.0378
+          },
+          "rects": [
+            {
+              "x": 0.7843,
+              "y": 0.3022,
+              "width": 0.1238,
+              "height": 0.0191
+            },
+            {
+              "x": 0.5181,
+              "y": 0.317,
+              "width": 0.39,
+              "height": 0.023
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipB, but neither RipP1 nor RipAA, acts as a major Avr effector",
+          "normalized": [
+            "RipB",
+            "RipP1",
+            "RipAA"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5181,
+            "y": 0.4619,
+            "width": 0.39,
+            "height": 0.035
+          },
+          "rects": [
+            {
+              "x": 0.672,
+              "y": 0.4619,
+              "width": 0.2361,
+              "height": 0.0191
+            },
+            {
+              "x": 0.5181,
+              "y": 0.4779,
+              "width": 0.1421,
+              "height": 0.0191
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum strain RS1002",
+          "normalized": "Ralstonia solanacearum strain RS1002 (nalidixic acid-resistant derivative of RS1000)",
+          "page_number": 3,
+          "box": {
+            "x": 0.1464,
+            "y": 0.7969,
+            "width": 0.2878,
+            "height": 0.051
+          },
+          "rects": [
+            {
+              "x": 0.3022,
+              "y": 0.7969,
+              "width": 0.132,
+              "height": 0.0191
+            },
+            {
+              "x": 0.1464,
+              "y": 0.8289,
+              "width": 0.0916,
+              "height": 0.0191
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "100-fold higher than that of the WT strain",
+          "page_number": 4,
+          "box": {
+            "x": 0.6612,
+            "y": 0.3181,
+            "width": 0.2469,
+            "height": 0.0191
+          },
+          "rects": [
+            {
+              "x": 0.6612,
+              "y": 0.3181,
+              "width": 0.2469,
+              "height": 0.0191
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "RipP1 and RipAA act as minor Avr effectors that reduce bacterial virulence in N. benthamiana.",
+          "page_number": 4,
+          "box": {
+            "x": 0.5181,
+            "y": 0.8518,
+            "width": 0.3901,
+            "height": 0.035
+          },
+          "rects": [
+            {
+              "x": 0.5481,
+              "y": 0.8518,
+              "width": 0.36,
+              "height": 0.0191
+            },
+            {
+              "x": 0.5181,
+              "y": 0.8677,
+              "width": 0.2424,
+              "height": 0.0191
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6715614-C4",
+    "paper_id": "PMC6715614",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.12824",
+    "pmid": "31218811",
+    "pmcid": "PMC6715614",
+    "title": "The type III effector RipB from Ralstonia solanacearum RS1000 acts as a major avirulence factor in Nicotiana benthamiana and other Nicotiana species.",
+    "authors": [
+      "Nakano M",
+      "Mukaihara T"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2019-06-20",
+    "pub_year": 2019,
+    "effector_names": [
+      "RipB",
+      "RipBBK"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain BK1002 and strain RS1002",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Agrobacterium tumefaciens-mediated transient expression (agroinfiltration) in Nicotiana benthamiana",
+      "confocal laser scanning microscopy in Nicotiana benthamiana",
+      "native host leaf infiltration virulence assay in Nicotiana benthamiana"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Requires its 73 C-terminal amino acids (residues 383-455) for nucleocytoplasmic localization and ETI/avirulence activity in Nicotiana benthamiana",
+    "experimental_methods": [
+      "whole-genome sequencing comparison",
+      "truncation mutagenesis (RipBΔCter)",
+      "agroinfiltration and L-012 ROS assay",
+      "real-time qRT-PCR",
+      "confocal microscopy with DAPI staining",
+      "complementation virulence assays"
+    ],
+    "key_claim": "The RipB allele from tobacco-virulent strain BK1002 (RipBBK) carries a nonsense mutation at W383 deleting the 73 C-terminal amino acids (383-455); both RipBBK and RS1000 RipBΔCter lose nucleocytoplasmic localization (forming cytoplasmic puncta of 1-10 μm), fail to elicit ROS bursts or defence gene expression, and fail to restore avirulence to RS1002 ΔripB.",
+    "quantitative_or_control_evidence": "Deletion of 73 C-terminal residues (383-455) completely abolished ROS bursts (n=6, P < 0.01 for RipB-GFP vs GFP, Fig 5b-c), defence gene induction (n=3, P < 0.01, Fig 5d), and complementation of ΔripB HR (n=6), gene expression (n=3), bacterial growth (n=4), and wilting (Fig 6a-f); punctate structures 1-10 μm excluded DAPI (Fig 5e); repeated three times.",
+    "section_locator": "Results, Figures 5a-e and 6a-f, pages 6-9",
+    "data_accessions_or_code": [
+      "DDBJ/EMBL/GenBank:LC459954",
+      "DDBJ/EMBL/GenBank:LC459955"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6715614",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6715614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "causes a deletion of 73 C-terminal amino acids corresponding to positions 383 to 455 of full-length RipB (Fig. 5a).",
+      "fields": {
+        "key_claim": {
+          "target_text": "causes a deletion of 73 C-terminal amino acids corresponding to positions 383 to 455 of full-length RipB (Fig. 5a).",
+          "page_number": 6,
+          "box": {
+            "x": 0.0919,
+            "y": 0.7014,
+            "width": 0.39,
+            "height": 0.051
+          },
+          "rects": [
+            {
+              "x": 0.4004,
+              "y": 0.7014,
+              "width": 0.058,
+              "height": 0.0191
+            },
+            {
+              "x": 0.131,
+              "y": 0.7174,
+              "width": 0.3509,
+              "height": 0.0191
+            },
+            {
+              "x": 0.0919,
+              "y": 0.7334,
+              "width": 0.2494,
+              "height": 0.0191
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipBΔCter-GFP and RipBBK-GFP",
+          "normalized": [
+            "RipB",
+            "RipBBK"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.1713,
+            "y": 0.1424,
+            "width": 0.1799,
+            "height": 0.1819
+          },
+          "rects": [
+            {
+              "x": 0.2356,
+              "y": 0.1424,
+              "width": 0.1156,
+              "height": 0.0191
+            },
+            {
+              "x": 0.1713,
+              "y": 0.3022,
+              "width": 0.0442,
+              "height": 0.0221
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum BK1002",
+          "normalized": "Ralstonia solanacearum strain BK1002 and strain RS1002",
+          "page_number": 6,
+          "box": {
+            "x": 0.1072,
+            "y": 0.6216,
+            "width": 0.162,
+            "height": 0.0191
+          },
+          "rects": [
+            {
+              "x": 0.1072,
+              "y": 0.6216,
+              "width": 0.162,
+              "height": 0.0191
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "deletion of the 73 C-terminal amino acids completely abolished the ability of RipB to induce ROS bursts.",
+          "page_number": 6,
+          "box": {
+            "x": 0.5181,
+            "y": 0.7149,
+            "width": 0.3901,
+            "height": 0.051
+          },
+          "rects": [
+            {
+              "x": 0.715,
+              "y": 0.7149,
+              "width": 0.1932,
+              "height": 0.0191
+            },
+            {
+              "x": 0.5181,
+              "y": 0.7308,
+              "width": 0.3901,
+              "height": 0.0191
+            },
+            {
+              "x": 0.5181,
+              "y": 0.7468,
+              "width": 0.0769,
+              "height": 0.0191
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the deletion of the 73 C-terminal amino acids affects the nucleocytoplasmic localization of RipB in plant cells.",
+          "page_number": 8,
+          "box": {
+            "x": 0.0919,
+            "y": 0.2223,
+            "width": 0.3901,
+            "height": 0.051
+          },
+          "rects": [
+            {
+              "x": 0.3381,
+              "y": 0.2223,
+              "width": 0.1439,
+              "height": 0.0191
+            },
+            {
+              "x": 0.0919,
+              "y": 0.2382,
+              "width": 0.3346,
+              "height": 0.0191
+            },
+            {
+              "x": 0.1189,
+              "y": 0.2542,
+              "width": 0.132,
+              "height": 0.0191
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6715614-C5",
+    "paper_id": "PMC6715614",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.12824",
+    "pmid": "31218811",
+    "pmcid": "PMC6715614",
+    "title": "The type III effector RipB from Ralstonia solanacearum RS1000 acts as a major avirulence factor in Nicotiana benthamiana and other Nicotiana species.",
+    "authors": [
+      "Nakano M",
+      "Mukaihara T"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2019-06-20",
+    "pub_year": 2019,
+    "effector_names": [
+      "RipB"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain RS1002",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "TRV-mediated virus-induced gene silencing (VIGS) in Nicotiana benthamiana",
+      "native host leaf infiltration virulence assay in Nicotiana benthamiana"
+    ],
+    "host_targets_or_substrates": [
+      "Roq1"
+    ],
+    "biochemical_activity_or_function": "Recognized by the Nicotiana benthamiana NLR immune receptor Roq1 to trigger bacterial wilt resistance",
+    "experimental_methods": [
+      "virus-induced gene silencing (VIGS)",
+      "in planta bacterial growth assay",
+      "disease index wilting assay"
+    ],
+    "key_claim": "Silencing the NLR gene Roq1 in Nicotiana benthamiana abolishes resistance to the RS1002 ΔripP1 ripAA::Gmr mutant (which retains RipB as its major Avr effector), increasing bacterial growth 100-fold at 6 days post-inoculation and permitting wilting symptoms.",
+    "quantitative_or_control_evidence": "Bacterial growth increased 100-fold in TRV:Roq1 vs TRV:EV control plants at 6 days post-inoculation (n=4 replicates, P < 0.01, Student t-test, Fig 8a); wilting observed in TRV:Roq1 but not TRV:EV (Fig 8b-c); repeated three times with similar results.",
+    "section_locator": "Results, Figure 8a-c, pages 8, 11",
+    "data_accessions_or_code": [
+      "DDBJ/EMBL/GenBank:LC459954"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC6715614",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6715614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "The bacterial growth of the ΔripP1 ripAA::Gmr mutant increased 100-fold in the Roq1-silenced plants compared with the control plants 6 days after inoculation (Fig. 8a).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The bacterial growth of the ΔripP1 ripAA::Gmr mutant increased 100-fold in the Roq1-silenced plants compared with the control plants 6 days after inoculation (Fig. 8a).",
+          "page_number": 8,
+          "box": {
+            "x": 0.5181,
+            "y": 0.1264,
+            "width": 0.3901,
+            "height": 0.067
+          },
+          "rects": [
+            {
+              "x": 0.7773,
+              "y": 0.1264,
+              "width": 0.1308,
+              "height": 0.0191
+            },
+            {
+              "x": 0.5181,
+              "y": 0.1404,
+              "width": 0.3901,
+              "height": 0.0239
+            },
+            {
+              "x": 0.5181,
+              "y": 0.1584,
+              "width": 0.3854,
+              "height": 0.0191
+            },
+            {
+              "x": 0.5758,
+              "y": 0.1743,
+              "width": 0.0579,
+              "height": 0.0191
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "RipB is recognized by Roq1",
+          "normalized": [
+            "RipB"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.0919,
+            "y": 0.7697,
+            "width": 0.1973,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.0919,
+              "y": 0.7697,
+              "width": 0.1973,
+              "height": 0.0193
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum strain RS1002",
+          "normalized": "Ralstonia solanacearum strain RS1002",
+          "page_number": 3,
+          "box": {
+            "x": 0.1464,
+            "y": 0.7969,
+            "width": 0.2878,
+            "height": 0.051
+          },
+          "rects": [
+            {
+              "x": 0.3022,
+              "y": 0.7969,
+              "width": 0.132,
+              "height": 0.0191
+            },
+            {
+              "x": 0.1464,
+              "y": 0.8289,
+              "width": 0.0916,
+              "height": 0.0191
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Roq1 is involved in the recognition of RipB in N. benthamiana.",
+          "normalized": [
+            "Roq1"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.0919,
+            "y": 0.0945,
+            "width": 0.7302,
+            "height": 0.8134
+          },
+          "rects": [
+            {
+              "x": 0.6559,
+              "y": 0.0945,
+              "width": 0.1662,
+              "height": 0.0191
+            },
+            {
+              "x": 0.4318,
+              "y": 0.8729,
+              "width": 0.0501,
+              "height": 0.0191
+            },
+            {
+              "x": 0.0919,
+              "y": 0.8888,
+              "width": 0.2165,
+              "height": 0.0191
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The bacterial population was determined 6 days after inoculation. Values are means ± SD of four replicates.",
+          "page_number": 11,
+          "box": {
+            "x": 0.0919,
+            "y": 0.4403,
+            "width": 0.7961,
+            "height": 0.0298
+          },
+          "rects": [
+            {
+              "x": 0.8632,
+              "y": 0.4403,
+              "width": 0.0248,
+              "height": 0.017
+            },
+            {
+              "x": 0.0919,
+              "y": 0.453,
+              "width": 0.5221,
+              "height": 0.017
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "caused wilting symptoms in the Roq1-silenced plants, but not in the control plants (Fig. 8b,c).",
+          "page_number": 8,
+          "box": {
+            "x": 0.5181,
+            "y": 0.1743,
+            "width": 0.3901,
+            "height": 0.051
+          },
+          "rects": [
+            {
+              "x": 0.861,
+              "y": 0.1743,
+              "width": 0.0471,
+              "height": 0.0191
+            },
+            {
+              "x": 0.5181,
+              "y": 0.1903,
+              "width": 0.39,
+              "height": 0.0191
+            },
+            {
+              "x": 0.5181,
+              "y": 0.2063,
+              "width": 0.1077,
+              "height": 0.0191
+            }
+          ]
+        }
+      }
+    }
+  }
+]

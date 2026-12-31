@@ -1,0 +1,843 @@
+[
+  {
+    "claim_id": "PMC11633230-C1",
+    "paper_id": "PMC11633230",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.01925-24",
+    "pmid": "39570047",
+    "pmcid": "PMC11633230",
+    "title": "The Bordetella effector protein BteA induces host cell death by disruption of calcium homeostasis",
+    "authors": [
+      "Martin Zmuda",
+      "Eliska Sedlackova",
+      "Barbora Pravdova",
+      "Monika Cizkova",
+      "Marketa Dalecka",
+      "Ondrej Cerny",
+      "Tania Romero Allsop",
+      "Tomas Grousl",
+      "Ivana Malcova",
+      "Jana Kamanova"
+    ],
+    "journal": "mBio",
+    "pub_date": "2024-11-21",
+    "pub_year": 2024,
+    "effector_names": [
+      "BteA"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica strain RB50; Bordetella pertussis strain B1917",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Canis lupus familiaris",
+      "Sus scrofa"
+    ],
+    "assay_systems": [
+      "HeLa cell infection",
+      "live-cell time-lapse fluorescence microscopy",
+      "CellTox Green membrane permeabilization assay",
+      "fixed-cell ER/mitochondria fluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Induces rapid fragmentation of ER and mitochondrial networks followed by necrotic plasma membrane blebbing and colloid osmotic permeabilization, modulated by A503 insertion",
+    "experimental_methods": [
+      "time-lapse microscopy with propidium iodide",
+      "CellTox Green cytotoxicity kinetics assay",
+      "organelle fluorescent reporter imaging (export&KDEL-mScarlet, 4xmts-mNeonGreen)",
+      "glycine osmoprotection assay"
+    ],
+    "key_claim": "T3SS effector BteA from both Bordetella bronchiseptica RB50 and Bordetella pertussis B1917 induces ER and mitochondrial network fragmentation preceding necrotic plasma membrane blebbing and permeabilization in HeLa cells, with faster onset in B. bronchiseptica and B. pertussis delta-A503 than in wild-type B. pertussis.",
+    "quantitative_or_control_evidence": "At MOI 50:1, CellTox Green plasma membrane permeabilization occurred at 2 h with BbWT (absent in Bb-delta-bteA) and 6 h with BpWT (accelerated to ~2 h comparable to BbWT in Bp-delta-A503); ER and mitochondrial fragmentation was significant at 1 h for BbWT and Bp-delta-A503 and at 5 h for BpWT (n >= 100 cells per condition and experiment, P < 0.05); 5 mM glycine delayed BbWT permeabilization.",
+    "section_locator": "Results, BteA-induced cell death is characterized by rapid fragmentation of the endoplasmatic reticulum and mitochondrial networks, Figure 1A-D, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC11633230",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11633230/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "significant fragmentation and vesiculation of the ER and mitochondrial networks was observed in BbWT-infected cells",
+      "fields": {
+        "key_claim": {
+          "target_text": "significant fragmentation and vesiculation of the ER and mitochondrial networks was observed in BbWT-infected cells",
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.5794,
+            "width": 0.5767,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.3444,
+              "y": 0.5794,
+              "width": 0.3007,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.5947,
+              "width": 0.4739,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "due to the action of the BteA effector (Fig. 1B).",
+          "normalized": [
+            "BteA"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.3189,
+            "width": 0.306,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.3189,
+              "width": 0.306,
+              "height": 0.0189
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "B. bronchiseptica RB50 and B. pertussis B1917 strains",
+          "normalized": "Bordetella bronchiseptica strain RB50; Bordetella pertussis strain B1917",
+          "page_number": 13,
+          "box": {
+            "x": 0.1187,
+            "y": 0.4849,
+            "width": 0.3402,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.1187,
+              "y": 0.4849,
+              "width": 0.3402,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "permeabilization of HeLa cells, but this occurred 6 h post-infection compared with 2 h",
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.3955,
+            "width": 0.5761,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.3955,
+              "width": 0.5761,
+              "height": 0.0189
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "removing A503 from the BteA effector of B. pertussis B1917 (BpΔA503) resulted in a loss of plasma membrane integrity",
+          "page_number": 3,
+          "box": {
+            "x": 0.0684,
+            "y": 0.4262,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.4445,
+              "y": 0.4262,
+              "width": 0.2,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.4415,
+              "width": 0.5761,
+              "height": 0.0189
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11633230-C2",
+    "paper_id": "PMC11633230",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.01925-24",
+    "pmid": "39570047",
+    "pmcid": "PMC11633230",
+    "title": "The Bordetella effector protein BteA induces host cell death by disruption of calcium homeostasis",
+    "authors": [
+      "Martin Zmuda",
+      "Eliska Sedlackova",
+      "Barbora Pravdova",
+      "Monika Cizkova",
+      "Marketa Dalecka",
+      "Ondrej Cerny",
+      "Tania Romero Allsop",
+      "Tomas Grousl",
+      "Ivana Malcova",
+      "Jana Kamanova"
+    ],
+    "journal": "mBio",
+    "pub_date": "2024-11-21",
+    "pub_year": 2024,
+    "effector_names": [
+      "BteA"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica strain RB50",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Canis lupus familiaris",
+      "Sus scrofa",
+      "Mus musculus",
+      "Rattus norvegicus"
+    ],
+    "assay_systems": [
+      "HEK-Cas9 genome-wide GeCKO v2 CRISPR-Cas9 knockout screen",
+      "B. bronchiseptica infection selection",
+      "LDH release cytotoxicity assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Cytotoxicity does not depend on any single non-essential human host gene targeted in the GeCKO v2 screen, suggesting essential or redundant host targets/pathways",
+    "experimental_methods": [
+      "lentiviral GeCKO v2 sgRNA library transduction (MOI 0.3)",
+      "Illumina NextSeq 2000 sgRNA sequencing",
+      "iterative bacterial selection (5 rounds)",
+      "CytoTox 96 LDH release assay"
+    ],
+    "key_claim": "A genome-wide GeCKO v2 CRISPR-Cas9 knockout screen in HEK-Cas9 cells subjected to five rounds of B. bronchiseptica RB50 selection failed to yield any resistant cell pool or non-essential host gene required for BteA cytotoxicity.",
+    "quantitative_or_control_evidence": "Combined GeCKO v2 sublibraries A and B covered ~19,000 human genes (only 10 genes not targeted: PLN, 8 miRNAs, 1 non-targeting control); 5 selection rounds at MOI 100:1 for 5 h (~95% cell death per round); selected pools showed no significant difference in LDH release at 6 h vs parental HEK-Cas9 (P > 0.05, unpaired two-tailed t-test, technical triplicate).",
+    "section_locator": "Results, BteA targets essential components of the host cell or genes with redundant functions, Figure 2A-D, pages 3-6",
+    "data_accessions_or_code": [
+      "https://zenodo.org/records/14055612",
+      "Addgene:1000000049"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC11633230",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11633230/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "CRISPR-Cas9 knockout screen failed to identify host genes essential for BteA function.",
+      "fields": {
+        "key_claim": {
+          "target_text": "CRISPR-Cas9 knockout screen failed to identify host genes essential for BteA function.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0684,
+            "y": 0.3955,
+            "width": 0.5761,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.3955,
+              "width": 0.5761,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "identify host genes essential for BteA function.",
+          "normalized": [
+            "BteA"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.3274,
+            "y": 0.3955,
+            "width": 0.3171,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.3274,
+              "y": 0.3955,
+              "width": 0.3171,
+              "height": 0.0189
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "B. bronchiseptica RB50",
+          "normalized": "Bordetella bronchiseptica strain RB50",
+          "page_number": 13,
+          "box": {
+            "x": 0.2072,
+            "y": 0.4236,
+            "width": 0.1494,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.2072,
+              "y": 0.4236,
+              "width": 0.1494,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "only 10 genes were not targeted in the combined sublibraries A and B,",
+          "page_number": 5,
+          "box": {
+            "x": 0.1875,
+            "y": 0.1503,
+            "width": 0.457,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.1875,
+              "y": 0.1503,
+              "width": 0.457,
+              "height": 0.0189
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "no acquired resistance was detected.",
+          "page_number": 5,
+          "box": {
+            "x": 0.3379,
+            "y": 0.3802,
+            "width": 0.2438,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.3379,
+              "y": 0.3802,
+              "width": 0.2438,
+              "height": 0.0189
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11633230-C3",
+    "paper_id": "PMC11633230",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.01925-24",
+    "pmid": "39570047",
+    "pmcid": "PMC11633230",
+    "title": "The Bordetella effector protein BteA induces host cell death by disruption of calcium homeostasis",
+    "authors": [
+      "Martin Zmuda",
+      "Eliska Sedlackova",
+      "Barbora Pravdova",
+      "Monika Cizkova",
+      "Marketa Dalecka",
+      "Ondrej Cerny",
+      "Tania Romero Allsop",
+      "Tomas Grousl",
+      "Ivana Malcova",
+      "Jana Kamanova"
+    ],
+    "journal": "mBio",
+    "pub_date": "2024-11-21",
+    "pub_year": 2024,
+    "effector_names": [
+      "BteA"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica strain RB50",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Canis lupus familiaris",
+      "Sus scrofa",
+      "Mus musculus",
+      "Rattus norvegicus"
+    ],
+    "assay_systems": [
+      "HeLa cell infection",
+      "Fluo-4/AM cytosolic calcium microplate kinetics assay",
+      "live-cell Fluo-4/AM time-lapse microscopy",
+      "CellTox Green assay with 2-APB or glycine pretreatment"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Triggers rapid, sustained cytosolic Ca2+ influx upstream of plasma membrane blebbing and permeabilization",
+    "experimental_methods": [
+      "Fluo-4/AM fluorimetry (494ex/516em)",
+      "time-lapse fluorescence microscopy",
+      "CellTox Green cytotoxicity kinetics assay",
+      "pharmacological inhibition (2-APB, glycine)"
+    ],
+    "key_claim": "BteA triggers a rapid, MOI-dependent sustained cytosolic Ca2+ influx in HeLa cells that precedes plasma membrane blebbing and permeabilization, and pharmacological pretreatment with 2-APB significantly delays both Ca2+ influx and membrane failure.",
+    "quantitative_or_control_evidence": "Fluo-4/AM peak at ~1 h (MOIs 50:1 and 25:1) or ~2 h (MOI 5:1) and onset as early as 30 min (MOI 10:1) in BbWT, with no influx in Bb-delta-bteA; 100 uM 2-APB pretreatment (30 min, MOI 25:1) significantly reduced/delayed Fluo-4/AM at 1 h 30 min and CellTox Green at 4 h (P < 0.05, unpaired two-tailed t-test, representative of 3 experiments in technical duplicate); 5 mM glycine prolonged Fluo-4/AM signal without altering onset.",
+    "section_locator": "Results, BteA disrupts cytosolic calcium homeostasis, leading to permeabilization of cell plasma membrane, Figure 3A-E, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC11633230",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11633230/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Overall, our data demonstrate that BteA induces sustained cytosolic Ca2+ influx, which triggers cytoplasmic plasma membrane blebbing and permeabilization, ultimately leading to host cell death.",
+      "fields": {
+        "key_claim": {
+          "target_text": "our data demonstrate that BteA induces sustained cytosolic Ca2+ influx, which",
+          "page_number": 6,
+          "box": {
+            "x": 0.1408,
+            "y": 0.7222,
+            "width": 0.5034,
+            "height": 0.0191
+          },
+          "rects": [
+            {
+              "x": 0.1408,
+              "y": 0.7222,
+              "width": 0.5034,
+              "height": 0.0191
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "confirming the essential role of BteA in this process.",
+          "normalized": [
+            "BteA"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.1447,
+            "y": 0.37,
+            "width": 0.3359,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.1447,
+              "y": 0.37,
+              "width": 0.3359,
+              "height": 0.0189
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "B. bronchiseptica RB50",
+          "normalized": "Bordetella bronchiseptica strain RB50",
+          "page_number": 13,
+          "box": {
+            "x": 0.2072,
+            "y": 0.4236,
+            "width": 0.1494,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.2072,
+              "y": 0.4236,
+              "width": 0.1494,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "pretreatment with 100 µM 2-APB for 30 min significantly delayed the cytosolic Ca2+ influx mediated by BteA",
+          "page_number": 6,
+          "box": {
+            "x": 0.0684,
+            "y": 0.6458,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.446,
+              "y": 0.6458,
+              "width": 0.1985,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.6609,
+              "width": 0.5127,
+              "height": 0.0191
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "At each MOI, the peak of Ca2+ influx induced by BbWT infection preceded the permeabilization",
+          "page_number": 6,
+          "box": {
+            "x": 0.0684,
+            "y": 0.3084,
+            "width": 0.5761,
+            "height": 0.0345
+          },
+          "rects": [
+            {
+              "x": 0.3493,
+              "y": 0.3084,
+              "width": 0.2951,
+              "height": 0.0191
+            },
+            {
+              "x": 0.0684,
+              "y": 0.324,
+              "width": 0.3272,
+              "height": 0.0189
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11633230-C4",
+    "paper_id": "PMC11633230",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.01925-24",
+    "pmid": "39570047",
+    "pmcid": "PMC11633230",
+    "title": "The Bordetella effector protein BteA induces host cell death by disruption of calcium homeostasis",
+    "authors": [
+      "Martin Zmuda",
+      "Eliska Sedlackova",
+      "Barbora Pravdova",
+      "Monika Cizkova",
+      "Marketa Dalecka",
+      "Ondrej Cerny",
+      "Tania Romero Allsop",
+      "Tomas Grousl",
+      "Ivana Malcova",
+      "Jana Kamanova"
+    ],
+    "journal": "mBio",
+    "pub_date": "2024-11-21",
+    "pub_year": 2024,
+    "effector_names": [
+      "BteA"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica strain RB50",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Canis lupus familiaris",
+      "Sus scrofa",
+      "Mus musculus",
+      "Rattus norvegicus"
+    ],
+    "assay_systems": [
+      "HeLa cell transfection with ER-LAR-Geco or mito-LAR-Geco",
+      "B. bronchiseptica infection",
+      "dual-channel live-cell Ca2+ time-lapse microscopy"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Causes pronounced elevation of mitochondrial Ca2+ levels (and slight ER Ca2+ elevation) coinciding with cytosolic Ca2+ influx and preceding organelle fragmentation",
+    "experimental_methods": [
+      "genetically encoded organelle Ca2+ sensors (ER-LAR-Geco, mito-LAR-Geco)",
+      "Fluo-4/AM co-staining",
+      "MitoTracker staining",
+      "ROI relative fluorescence intensity quantification"
+    ],
+    "key_claim": "During B. bronchiseptica RB50 infection of HeLa cells, BteA-induced cytosolic Ca2+ influx drives a pronounced increase in mitochondrial Ca2+ preceding mitochondrial fragmentation and blebbing, alongside a modest 6% rise in ER Ca2+.",
+    "quantitative_or_control_evidence": "Single-cell RFI quantification (n = 30 cells per sensor, MOI 10:1, two independent experiments): mito-LAR-Geco showed pronounced significant increase (P < 0.05, unpaired two-tailed t-test, t-3 vs t0), while ER-LAR-Geco showed no change before influx (P > 0.05 vs uninfected) and a modest 6% increase during cytosolic Ca2+ elevation (P < 0.05, t-3 vs t0).",
+    "section_locator": "Results, BteA-induced calcium influx is associated with ER and mitochondria fragmentation and yields a pronounced elevation of mitochondrial calcium levels, Figure 4A-B, pages 6-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC11633230",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11633230/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Thus, BteA-induced Ca2+ influx is associated with the fragmentation of the ER and mitochondria and leads to pronounced elevation of mitochondrial Ca2+ levels.",
+      "fields": {
+        "key_claim": {
+          "target_text": "fragmentation of the ER and mitochondria and leads to pronounced elevation of",
+          "page_number": 7,
+          "box": {
+            "x": 0.0684,
+            "y": 0.8987,
+            "width": 0.5767,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.8987,
+              "width": 0.5767,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "BteA-induced Ca2+ influx is associated with the",
+          "normalized": [
+            "BteA"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.3215,
+            "y": 0.8832,
+            "width": 0.3229,
+            "height": 0.0191
+          },
+          "rects": [
+            {
+              "x": 0.3215,
+              "y": 0.8832,
+              "width": 0.3229,
+              "height": 0.0191
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "B. bronchiseptica RB50",
+          "normalized": "Bordetella bronchiseptica strain RB50",
+          "page_number": 13,
+          "box": {
+            "x": 0.2072,
+            "y": 0.4236,
+            "width": 0.1494,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.2072,
+              "y": 0.4236,
+              "width": 0.1494,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "modest but statistically significant 6% increase in ER-LAR-Geco RFI was observed",
+          "page_number": 7,
+          "box": {
+            "x": 0.0684,
+            "y": 0.7761,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.3793,
+              "y": 0.7761,
+              "width": 0.2651,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.7914,
+              "width": 0.2758,
+              "height": 0.0189
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "showed a pronounced and statistically significant increase in mitochondrial Ca2+ levels",
+          "page_number": 7,
+          "box": {
+            "x": 0.0684,
+            "y": 0.8067,
+            "width": 0.5761,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.4893,
+              "y": 0.8067,
+              "width": 0.1551,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0684,
+              "y": 0.8219,
+              "width": 0.4337,
+              "height": 0.0191
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11633230-C5",
+    "paper_id": "PMC11633230",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.01925-24",
+    "pmid": "39570047",
+    "pmcid": "PMC11633230",
+    "title": "The Bordetella effector protein BteA induces host cell death by disruption of calcium homeostasis",
+    "authors": [
+      "Martin Zmuda",
+      "Eliska Sedlackova",
+      "Barbora Pravdova",
+      "Monika Cizkova",
+      "Marketa Dalecka",
+      "Ondrej Cerny",
+      "Tania Romero Allsop",
+      "Tomas Grousl",
+      "Ivana Malcova",
+      "Jana Kamanova"
+    ],
+    "journal": "mBio",
+    "pub_date": "2024-11-21",
+    "pub_year": 2024,
+    "effector_names": [
+      "BteA"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica strain RB50",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Canis lupus familiaris",
+      "Sus scrofa",
+      "Mus musculus",
+      "Rattus norvegicus"
+    ],
+    "assay_systems": [
+      "HeLa cell infection",
+      "TMRM/Fluo-4/AM live-cell time-lapse microscopy",
+      "correlative 3D fluorescence/FIB-SEM electron microscopy",
+      "pharmacological inhibition with ruthenium 360 and cyclosporine A"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Induces loss of mitochondrial membrane potential, mitochondrial swelling, and cristolysis associated with Ca2+ overload",
+    "experimental_methods": [
+      "TMRM membrane potential imaging",
+      "transmission electron microscopy",
+      "correlative 3D light and FIB-SEM microscopy",
+      "pharmacological inhibition (ruthenium 360, cyclosporine A)"
+    ],
+    "key_claim": "BteA-induced cytosolic Ca2+ influx leads to loss of mitochondrial membrane potential, mitochondrial swelling, and loss of cristae (cristolysis) in HeLa cells, though inhibiting MCU (ruthenium 360) or mPTP (cyclosporine A) does not block plasma membrane permeabilization.",
+    "quantitative_or_control_evidence": "TMRM RFI significantly declined at Ca2+ influx (n = 30 cells, MOI 10:1, P < 0.05, unpaired two-tailed t-test, t-3 vs t0; two independent experiments); FIB-SEM at 0.5 h post-infection (MOI 10:1) revealed mitochondrial swelling and cristae loss vs uninfected controls; neither 10 uM ruthenium 360 nor 1 uM cyclosporine A blocked CellTox Green permeabilization, and ruthenium 360 did not prevent TMRM loss.",
+    "section_locator": "Results, BteA induces loss of mitochondrial membrane potential that is accompanied by mitochondrial swelling and cristolysis, Figure 5A-B, pages 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC11633230",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11633230/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "BbWT-infected cells displayed clear signs of mitochondrial swelling and the loss of mitochondrial cristae.",
+      "fields": {
+        "key_claim": {
+          "target_text": "displayed clear signs of mitochondrial swelling and the loss of mitochondrial cristae.",
+          "page_number": 9,
+          "box": {
+            "x": 0.0684,
+            "y": 0.1043,
+            "width": 0.5761,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.0684,
+              "y": 0.1043,
+              "width": 0.5761,
+              "height": 0.0189
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "nor cyclosporine A, an inhibitor of mPTP, was able to block BteA-induced plasma",
+          "normalized": [
+            "BteA"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.1259,
+            "y": 0.135,
+            "width": 0.5183,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.1259,
+              "y": 0.135,
+              "width": 0.5183,
+              "height": 0.0189
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "B. bronchiseptica RB50",
+          "normalized": "Bordetella bronchiseptica strain RB50",
+          "page_number": 13,
+          "box": {
+            "x": 0.2072,
+            "y": 0.4236,
+            "width": 0.1494,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.2072,
+              "y": 0.4236,
+              "width": 0.1494,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "neither ruthenium 360, an inhibitor of the mitochondrial calcium uniporter",
+          "page_number": 9,
+          "box": {
+            "x": 0.1341,
+            "y": 0.1196,
+            "width": 0.5103,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.1341,
+              "y": 0.1196,
+              "width": 0.5103,
+              "height": 0.0189
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "loss of mitochondrial membrane potential.",
+          "page_number": 8,
+          "box": {
+            "x": 0.1696,
+            "y": 0.6858,
+            "width": 0.3206,
+            "height": 0.0207
+          },
+          "rects": [
+            {
+              "x": 0.1696,
+              "y": 0.6858,
+              "width": 0.3206,
+              "height": 0.0207
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "preprint_id": "biorxiv_10.1101_2024.06.07.597943",
+  "doi": "10.1101/2024.06.07.597943",
+  "title": "Activation of three targets by a TAL effector confers susceptibility to bacterial blight of cotton",
+  "server": "biorxiv",
+  "v1_date": "2024-06-09",
+  "bacterial_species": "Xanthomonas citri pv. malvacearum (isolates TX4, TX7, TX9, H1005, HM2.2)",
+  "interaction_mode": "pathogen_plant",
+  "native_hosts": [
+    "Gossypium hirsutum"
+  ],
+  "assay_systems": [
+    "PacBio SMRT whole-genome sequencing and HGAP3 de novo assembly",
+    "Gossypium hirsutum (Ac44E, FM 2322GL, Coker 312) syringe and vacuum inoculations",
+    "Nicotiana benthamiana promoter-luciferase (LUC) reporter assays",
+    "TRV-mediated VIGS silencing of GhSWEET14a/b and GhPL1",
+    "Golden Gate designer TALEs (dTAL-SWEET14a, dTAL-SWEET14b, dTAL-PL)",
+    "stable CRISPR-Cas9 edited cotton lines (coding-region and promoter-EBE deletions)",
+    "Illumina HiSeq 2000 strand-specific RNA-seq and TALE-NT 2.0 EBE prediction"
+  ],
+  "effector_names": [
+    "Tal7b",
+    "Avrb6",
+    "Tal1",
+    "Tal2",
+    "Tal3",
+    "Tal4",
+    "Tal5",
+    "Tal6",
+    "Tal8"
+  ],
+  "experimental_outputs_summary": "This preprint combines PacBio SMRT genome assemblies of three reemerging Texas Xanthomonas citri pv. malvacearum (Xcm) isolates (TX4, TX7, TX9) with functional genetics, transcriptomics, designer TALEs, and CRISPR-Cas9 cotton editing to explain a pathogenicity shift in bacterial blight of cotton. Comparative TALome analysis across nine genomes (80 TALEs) pinpoints natural RVD divergence in Tal7b between virulent TX4/TX7 and weakly virulent TX9. Gain- and loss-of-function genetics, complementation, promoter-luciferase assays, VIGS silencing, and multiplexed CRISPR-Cas9 editing demonstrate that Tal7b drives water-soaked lesion formation—without changing 7-day in planta bacterial populations—by activating GhSWEET14a (A/D subgenomes) and GhSWEET14b (D subgenome), whereas precision editing of the Avrb6 EBE in GhSWEET10D confers resistance to Xcm H1005 with normal boll development. Integrating RNA-seq with relaxed EBE prediction (score ratio ≤ 4.0) identifies a pectin lyase-like gene, GhPL1 (D02G1231), as a third Tal7b target; VIGS and OD-balanced triple designer TALE co-inoculations show that GhPL1 acts synergistically with GhSWEET14a/b to reproduce Tal7b-level water-soaking.",
+  "strengths": [
+    "Tests effector function directly in the natural allotetraploid crop host Gossypium hirsutum across three genetic backgrounds (Ac44E, FM 2322GL, and stable transgenic Coker 312) using syringe and vacuum inoculation assays, ImageJ grayscale quantification, lesion counts, and 7-day bacterial population curves.",
+    "Pairs PacBio SMRT long-read assemblies (>120x coverage, deposited in GenBank CP157597-CP157608 and NCBI BioSamples SAMN41592776-SAMN41592778) with full-TALome single-effector expression in HM2.2, Southern-blot-confirmed knockout mutants (Δtal2, Δtal4, Δtal7b), genetic complementation, and N. benthamiana promoter-LUC assays.",
+    "Dissects multi-target synergy rigorously using VIGS silencing, RNA-seq coupled with relaxed TALE-NT 2.0 EBE prediction (707 DEGs intersected with 397 EBE-bearing promoters), OD-balanced single/double/triple designer TALEs, and multiplexed CRISPR-Cas9 coding-region plus promoter-EBE gene editing."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline of 45 curated peer-reviewed studies (2018-2026), Xanthomonas is represented by X. euvesicatoria (XopAU), X. campestris (XopR, XopJ6), and X. oryzae (XopN and interfering non-transcriptional iTALEs iTal3a/iTal3b). This preprint expands that baseline to Xanthomonas citri pv. malvacearum, canonical transcription-activating TALEs (Tal7b, Avrb6), host SWEET sucrose transporters, and synergistic co-activation of a host pectin lyase (GhPL1) in cotton.",
+  "quality_tier": "Rigorous Multi-Modal",
+  "badges": {
+    "native_host_tested": true,
+    "structural_data": false,
+    "open_data_or_code": true,
+    "data_and_resources_note": "Reports newly generated PacBio genome assemblies and NCBI BioSamples for Xcm TX4 (GenBank CP157605-CP157608; SAMN41592776), TX7 (CP157601-CP157604; SAMN41592777), and TX9 (CP157597-CP157600, noting typo 'CP1575599' printed for pXCM52.4_1; SAMN41592778), alongside six previously published Xcm reference genomes (CP013004-CP046021)."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "High-rigor integration of long-read pathogen genomics, gain/loss-of-function genetics, RNA-seq/EBE prediction, VIGS, triple designer TALEs, and subgenome-resolved CRISPR-Cas9 editing directly in cotton establishes synergistic triple-target activation (GhSWEET14a/b plus GhPL1) by a single TALE, expanding T3Epedia beyond interfering iTALEs into canonical S-gene-activating TALEs."
+  }
+}

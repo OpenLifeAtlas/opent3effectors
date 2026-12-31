@@ -1,0 +1,427 @@
+[
+  {
+    "claim_id": "PMC7242080-C1",
+    "paper_id": "PMC7242080",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/jxb/erz571",
+    "pmid": "32050020",
+    "pmcid": "PMC7242080",
+    "title": "Estradiol-inducible AvrRps4 expression reveals distinct properties of TIR-NLR-mediated effector-triggered immunity.",
+    "authors": [
+      "Bruno Pok Man Ngou",
+      "Hee Kyung Ahn",
+      "Pingtao Ding",
+      "Amey Redkar",
+      "Hannah Brown",
+      "Yan Ma",
+      "Mark Youles",
+      "Laurence Tomlinson",
+      "Jonathan D.G. Jones"
+    ],
+    "journal": "Journal of Experimental Botany",
+    "pub_date": "2020-03-01",
+    "pub_year": 2020,
+    "effector_names": [
+      "PopP2"
+    ],
+    "bacterial_species": "Ralstonia solanacearum",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Pseudomonas fluorescens Pf0-1 EtHAn T3SS surrogate delivery in Arabidopsis thaliana leaves"
+    ],
+    "host_targets_or_substrates": [
+      "RRS1-R",
+      "RPS4"
+    ],
+    "biochemical_activity_or_function": "T3SS effector recognized by paired TIR-NLRs RRS1-R/RPS4; balanced co-overexpression of RRS1-R (Ws-2) and RPS4 (Col-0) is required to reconstitute PopP2-triggered HR in the susceptible Col-0 (RRS1-S) background.",
+    "experimental_methods": [
+      "surrogate effector delivery (Pf0-1 EtHAn, OD600=0.2)",
+      "Arabidopsis leaf infiltration HR phenotyping (24 hpi)",
+      "genetic crossing (OE-RPS4-HS/OE-RRS1-R-HF)"
+    ],
+    "key_claim": "Simultaneously overexpressing RRS1-R (from Ws-2) and RPS4 in Arabidopsis thaliana Col-0, but not overexpressing RRS1-R alone, reconstitutes hypersensitive cell death recognition of wild-type Ralstonia solanacearum effector PopP2 (and not catalytic mutant PopP2C321A).",
+    "quantitative_or_control_evidence": "5-week-old leaves infiltrated with Pf0-1 EtHAn at OD600=0.2 (10^8 CFU/ml), imaged 1 dpi. Empty vector (EV) and PopP2C321A served as negative controls (no HR); AvrRpt2 (recognized by RPS2) served as positive HR control in all lines.",
+    "section_locator": "Results, Figure 1, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC7242080",
+      "file_path": "t3epedia/downloads/PMC7242080/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "We found that only simultaneously overexpressing RRS1-R and RPS4 can lead to the gain of recognition of PopP2 in the susceptible ecotype Col-0 (Fig. 1).",
+      "fields": {
+        "key_claim": {
+          "target_text": "We found that only simultaneously overexpressing RRS1-R and RPS4 can lead to the gain of recognition of PopP2 in the susceptible ecotype Col-0 (Fig. 1).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "PopP2",
+          "normalized": [
+            "PopP2"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum",
+          "normalized": "Ralstonia solanacearum",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Infiltration of EV and AvrRpt2 serves as a negative and positive control of HR, respectively.",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RRS1-R and RPS4",
+          "normalized": [
+            "RRS1-R",
+            "RPS4"
+          ],
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7242080-C2",
+    "paper_id": "PMC7242080",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/jxb/erz571",
+    "pmid": "32050020",
+    "pmcid": "PMC7242080",
+    "title": "Estradiol-inducible AvrRps4 expression reveals distinct properties of TIR-NLR-mediated effector-triggered immunity.",
+    "authors": [
+      "Bruno Pok Man Ngou",
+      "Hee Kyung Ahn",
+      "Pingtao Ding",
+      "Amey Redkar",
+      "Hannah Brown",
+      "Yan Ma",
+      "Mark Youles",
+      "Laurence Tomlinson",
+      "Jonathan D.G. Jones"
+    ],
+    "journal": "Journal of Experimental Botany",
+    "pub_date": "2020-03-01",
+    "pub_year": 2020,
+    "effector_names": [
+      "AvrRps4"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. pisi",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Pisum sativum"
+    ],
+    "assay_systems": [
+      "transgenic Arabidopsis thaliana SETI lines (E2-inducible expression)",
+      "in vivo co-immunoprecipitation (co-IP)"
+    ],
+    "host_targets_or_substrates": [
+      "RRS1-R",
+      "RPS4"
+    ],
+    "biochemical_activity_or_function": "Recognized by the constitutive pre-activation RRS1-R/RPS4 TIR-NLR receptor complex in Arabidopsis without disrupting RRS1-R/RPS4 co-association upon induction.",
+    "experimental_methods": [
+      "Golden Gate modular cloning (Super-ETI T-DNA)",
+      "β-estradiol (50 μM E2) inducible expression",
+      "anti-HA co-immunoprecipitation",
+      "anti-FLAG and anti-HA immunoblotting"
+    ],
+    "key_claim": "In transgenic Arabidopsis SETI seedlings, epitope-tagged RRS1-R-HF and RPS4-HA interact in a pre-activation complex in vivo both before and 3 h after 50 μM β-estradiol induction of wild-type AvrRps4 or non-recognized mutant AvrRps4E187A, with no significant change in association.",
+    "quantitative_or_control_evidence": "7 DAG seedlings treated with 0.1% DMSO (mock) or 50 μM E2 for 3 h; Col-0 WT served as untagged negative control; Ponceau staining verified equal input loading. SETI_WT seedlings displayed severe growth arrest at 14 DAG on 50 μM E2 medium.",
+    "section_locator": "Results, Figures 2B-D and 3, pages 5-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC7242080",
+      "file_path": "t3epedia/downloads/PMC7242080/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "we found that RRS1-R and RPS4 stay in association with each other both before and 3 h after the induction of AvrRps4 expression (Fig. 3).",
+      "fields": {
+        "key_claim": {
+          "target_text": "we found that RRS1-R and RPS4 stay in association with each other both before and 3 h after the induction of AvrRps4 expression (Fig. 3).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "AvrRps4",
+          "normalized": [
+            "AvrRps4"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "an effector protein from Pseudomonas syringae pv. pisi, causing bacterial blight in Pisum sativum (pea)",
+          "normalized": "Pseudomonas syringae pv. pisi",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Induction of AvrRps4 E187A also had no effect on RRS1-R and RPS4 association.",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RRS1-R and RPS4",
+          "normalized": [
+            "RRS1-R",
+            "RPS4"
+          ],
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7242080-C3",
+    "paper_id": "PMC7242080",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/jxb/erz571",
+    "pmid": "32050020",
+    "pmcid": "PMC7242080",
+    "title": "Estradiol-inducible AvrRps4 expression reveals distinct properties of TIR-NLR-mediated effector-triggered immunity.",
+    "authors": [
+      "Bruno Pok Man Ngou",
+      "Hee Kyung Ahn",
+      "Pingtao Ding",
+      "Amey Redkar",
+      "Hannah Brown",
+      "Yan Ma",
+      "Mark Youles",
+      "Laurence Tomlinson",
+      "Jonathan D.G. Jones"
+    ],
+    "journal": "Journal of Experimental Botany",
+    "pub_date": "2020-03-01",
+    "pub_year": 2020,
+    "effector_names": [
+      "AvrRps4"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. pisi",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Pisum sativum"
+    ],
+    "assay_systems": [
+      "transgenic Arabidopsis thaliana SETI leaves (pathogen-free E2 induction)"
+    ],
+    "host_targets_or_substrates": [
+      "RRS1-R",
+      "RPS4",
+      "EDS1"
+    ],
+    "biochemical_activity_or_function": "Inducible expression of AvrRps4 in the absence of pathogens triggers electrolyte leakage and weak microscopic cell death (trypan blue staining) without macroscopic hypersensitive response (HR), requiring the KRVY135-138 motif and EDS1.",
+    "experimental_methods": [
+      "macroscopic HR phenotyping",
+      "trypan blue staining and stereomicroscopy",
+      "electrolyte leakage conductivity assay"
+    ],
+    "key_claim": "Inducing AvrRps4 expression with 50 μM β-estradiol in pathogen-free Arabidopsis SETI_WT leaves does not trigger macroscopic HR, yet causes electrolyte leakage and slightly stronger trypan blue staining; this response requires the AvrRps4 KRVY motif and host EDS1.",
+    "quantitative_or_control_evidence": "18 leaves infiltrated per genotype and treatment for HR assay at 1 dpi. Electrolyte leakage measured from 15 leaf discs per sample (3 technical replicates/treatment/genotype) at 1, 5, 20, and 24 hpi, repeated 3 times independently (t-test vs mock; *P<0.05, **P<0.01, ***P<0.001). SETI_KRVYmut and SETI_eds1 served as negative controls.",
+    "section_locator": "Results, Figure 4A-C, pages 6, 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC7242080",
+      "file_path": "t3epedia/downloads/PMC7242080/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "only the expression of AvrRps4 but not that of AvrRps4_KRVYmut leads to electrolyte leakage (Fig. 4C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "only the expression of AvrRps4 but not that of AvrRps4_KRVYmut leads to electrolyte leakage (Fig. 4C).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "AvrRps4",
+          "normalized": [
+            "AvrRps4"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "an effector protein from Pseudomonas syringae pv. pisi, causing bacterial blight in Pisum sativum (pea)",
+          "normalized": "Pseudomonas syringae pv. pisi",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "This experiment was repeated three times independently with similar results (Supplementary Fig. S2).",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "EDS1 is a downstream genetic component of TIR-NLR-mediated ETI",
+          "normalized": [
+            "RRS1-R",
+            "RPS4",
+            "EDS1"
+          ],
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7242080-C4",
+    "paper_id": "PMC7242080",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/jxb/erz571",
+    "pmid": "32050020",
+    "pmcid": "PMC7242080",
+    "title": "Estradiol-inducible AvrRps4 expression reveals distinct properties of TIR-NLR-mediated effector-triggered immunity.",
+    "authors": [
+      "Bruno Pok Man Ngou",
+      "Hee Kyung Ahn",
+      "Pingtao Ding",
+      "Amey Redkar",
+      "Hannah Brown",
+      "Yan Ma",
+      "Mark Youles",
+      "Laurence Tomlinson",
+      "Jonathan D.G. Jones"
+    ],
+    "journal": "Journal of Experimental Botany",
+    "pub_date": "2020-03-01",
+    "pub_year": 2020,
+    "effector_names": [
+      "AvrRps4"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. pisi",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Pisum sativum"
+    ],
+    "assay_systems": [
+      "transgenic Arabidopsis thaliana SETI leaves (RT-qPCR)",
+      "transgenic Arabidopsis thaliana SETI liquid-cultured seedlings (MAPK immunoblot)"
+    ],
+    "host_targets_or_substrates": [
+      "RRS1-R",
+      "RPS4",
+      "EDS1"
+    ],
+    "biochemical_activity_or_function": "Induces salicylic acid biosynthesis/defense gene transcription (ICS1 at 4 h, PR1 at 8 h) in a KRVY- and EDS1-dependent manner without activating MAPK phosphorylation cascades.",
+    "experimental_methods": [
+      "RT-qPCR (ICS1, PR1 normalized to EF1α)",
+      "anti-phospho-p44/42 MAPK immunoblotting (pMPK6, pMPK3, pMPK4/11)",
+      "100 nM flg22 positive control"
+    ],
+    "key_claim": "Pathogen-free β-estradiol induction of AvrRps4 activates ICS1 expression at 4 hpi and PR1 expression at 8 hpi in SETI_WT (but not in SETI_KRVYmut or SETI_eds1), yet fails to induce MAPK phosphorylation over 0-8 h (unlike 10 min flg22 treatment).",
+    "quantitative_or_control_evidence": "ICS1 and PR1 RT-qPCR collected at 0, 2, 4, and 8 hpi after 50 μM E2 infiltration, repeated three times independently (t-test vs untreated; *P<0.05, **P<0.01, ***P<0.001). MAPK assay used 7 DAG seedlings treated with 50 μM E2 for 0-8 h; 100 nM flg22 for 10 min served as positive control.",
+    "section_locator": "Results, Figure 5A-C, pages 6, 9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC7242080",
+      "file_path": "t3epedia/downloads/PMC7242080/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "ICS1 was highly induced 4 h after the induction of AvrRps4 by E2 but not in the negative controls of SETI_KRVYmut or SETI_eds1",
+      "fields": {
+        "key_claim": {
+          "target_text": "induced expression of AvrRps4 does not activate MAPKs (Fig. 5C).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "AvrRps4",
+          "normalized": [
+            "AvrRps4"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "an effector protein from Pseudomonas syringae pv. pisi, causing bacterial blight in Pisum sativum (pea)",
+          "normalized": "Pseudomonas syringae pv. pisi",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "treated with 100 nM flg22 for 10 min (10 min*) were used as positive control.",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7242080-C5",
+    "paper_id": "PMC7242080",
+    "claim_type": "primary_experimental",
+    "doi": "10.1093/jxb/erz571",
+    "pmid": "32050020",
+    "pmcid": "PMC7242080",
+    "title": "Estradiol-inducible AvrRps4 expression reveals distinct properties of TIR-NLR-mediated effector-triggered immunity.",
+    "authors": [
+      "Bruno Pok Man Ngou",
+      "Hee Kyung Ahn",
+      "Pingtao Ding",
+      "Amey Redkar",
+      "Hannah Brown",
+      "Yan Ma",
+      "Mark Youles",
+      "Laurence Tomlinson",
+      "Jonathan D.G. Jones"
+    ],
+    "journal": "Journal of Experimental Botany",
+    "pub_date": "2020-03-01",
+    "pub_year": 2020,
+    "effector_names": [
+      "AvrRps4"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. pisi",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Pisum sativum"
+    ],
+    "assay_systems": [
+      "transgenic Arabidopsis thaliana SETI leaf bacterial growth assay (challenge with Pst DC3000)"
+    ],
+    "host_targets_or_substrates": [
+      "RRS1-R",
+      "RPS4"
+    ],
+    "biochemical_activity_or_function": "TIR-NLR (RRS1-R/RPS4) activation solely by inducible AvrRps4 expression primes resistance against subsequent bacterial pathogen challenge.",
+    "experimental_methods": [
+      "β-estradiol (50 μM E2) pre-infiltration",
+      "Pseudomonas syringae pv. tomato DC3000 leaf inoculation (OD600=0.001)",
+      "in planta CFU cm^-2 quantification at 0 and 3 dpi"
+    ],
+    "key_claim": "Pre-treating Arabidopsis SETI_WT leaves with 50 μM β-estradiol 1 day before challenge significantly enhances resistance against Pseudomonas syringae pv. tomato DC3000 at 3 dpi compared to mock pre-treatment, whereas E2 pre-treatment has no significant effect in Col-0.",
+    "quantitative_or_control_evidence": "Pst DC3000 carrying pVSP61 empty vector infiltrated at OD600=0.001 (~5x10^5 CFU/ml); 4 plants sampled at 0 dpi and 6 plants sampled at 3 dpi; repeated three times independently (one-way ANOVA with post-hoc Tukey HSD, P<0.05).",
+    "section_locator": "Results, Figure 6, pages 2, 6, 10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC7242080",
+      "file_path": "t3epedia/downloads/PMC7242080/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "SETI_WT plants pre-treated with E2 are more resistant to the bacteria than those mock pre-treated, while there was no significant difference between E2 and mock pre-treatment in Col-0 (Fig. 6).",
+      "fields": {
+        "key_claim": {
+          "target_text": "SETI_WT plants pre-treated with E2 are more resistant to the bacteria than those mock pre-treated, while there was no significant difference between E2 and mock pre-treatment in Col-0 (Fig. 6).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "AvrRps4",
+          "normalized": [
+            "AvrRps4"
+          ],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "an effector protein from Pseudomonas syringae pv. pisi, causing bacterial blight in Pisum sativum (pea)",
+          "normalized": "Pseudomonas syringae pv. pisi",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Biological significance of the values was determined by one-way ANOVA followed by post-hoc Tukey HSD analysis. Letters above the data points indicate significant differences (P<0.05).",
+          "page_number": 10
+        }
+      }
+    }
+  }
+]

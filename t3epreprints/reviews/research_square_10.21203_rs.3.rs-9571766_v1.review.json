@@ -1,0 +1,55 @@
+{
+  "preprint_id": "research_square_10.21203_rs.3.rs-9571766_v1",
+  "doi": "10.21203/rs.3.rs-9571766/v1",
+  "title": "Host-Derived Localized Acidification Triggers Chaperone-Primed Effector Unfolding at the T3SS Gate",
+  "server": "research_square",
+  "v1_date": "2026-06-02",
+  "bacterial_species": "Salmonella enterica serovar Typhimurium strain LT2 (SGSC1412 / ATCC 700720)",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens",
+    "Mus musculus"
+  ],
+  "assay_systems": [
+    "HeLa epithelial cell culture (ATCC CCL-2)",
+    "live-cell confocal pHluorin imaging",
+    "differential scanning fluorimetry (SYPRO Orange)",
+    "isothermal titration calorimetry (ITC)",
+    "solution-state 1H-15N HSQC NMR",
+    "cryo-EM single-particle reconstruction",
+    "all-atom molecular dynamics simulations",
+    "analytical size-exclusion chromatography",
+    "subtilisin proteolysis and A340 turbidity assays",
+    "malachite green phosphatase assay",
+    "Salmonella secretion immunoblots, immunofluorescence, and adhesion/invasion CFU assays"
+  ],
+  "effector_names": [
+    "SopB",
+    "SptP",
+    "SopA",
+    "SipA",
+    "SipC (translocator)",
+    "SipB (translocator)"
+  ],
+  "experimental_outputs_summary": "This preprint reports a two-step 'prime-and-trigger' biophysical mechanism governing type III effector unfolding at the Salmonella Typhimurium export apparatus upon host-cell contact. Live-cell InvA-pHluorin imaging measures localized, FCCP-sensitive acidification (pH 5.64 ± 0.17) at the cytoplasmic face of the export gate, while DSF, ITC, and solution-state NMR across four chaperone-effector complexes (SigE-SopB, SicP-SptP, InvB-SopA, InvB-SipA) show acid-induced destabilization below 37°C and selective SpaSc binding without chaperone dissociation. Seven deposited cryo-EM reconstructions spanning apo SopB, SigE-SopB across pH 8.0-6.0, and interface mutants (F370G, I555G/L558G) define how SigE dismantles the SopB hexamer into a trimer of heterodimers and liberates the interdomain hinge, exposing a histidine-based pH-sensing network. Constitutively primed SopB interface mutants bypass SigE for secretion, translocation into HeLa cells, and invasion rescue in a ΔsopBΔsopE2 background, and N- vs C-terminal pHluorin fusions indicate N-to-C translocation orientation.",
+  "strengths": [
+    "Live-cell ratiometric InvA-pHluorin imaging includes broth, bulk cytosolic SEP, and 20 μM FCCP protonophore controls (Fig. 1b-d) establishing spatial confinement and PMF dependence of the pH 5.64 ± 0.17 export-gate signal.",
+    "Multi-modal biophysical integration spans DSF across four distinct chaperone-effector pairs (plus translocator complex SicA-SipC versus pH-stable SipB, SipD, InvAc, and SpaSc), ITC binding controls at pH 6.0 and 8.0, solution-state 1H-15N HSQC NMR with SpaSc, and seven deposited cryo-EM maps/models (Figs. 1-4, Data Availability).",
+    "Structure-guided mutagenesis pairs oligomeric-interface (I309G, F370G, L535G) and intradomain CBD-PD (L76G/L79G, V526G/M527G, I555G/L558G) variants with histidine protonation mimics (H->R vs H->D/E), phosphatase activity preservation checks, and chaperone-free ΔsopBΔsigE secretion, immunofluorescence, and HeLa invasion assays (Fig. 5a-g)."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline, Salmonella enterica serovar Typhimurium effectors SopB, SopA, and SipA are represented primarily through host-cell infection and cell-biology studies (PMC5862521, PMC10877990), and SptP is not yet represented. This preprint expands the T3Epedia knowledge base by introducing a biophysical and structural framework for localized acidification, chaperone-driven effector priming, and unfolded-segment recognition by SpaS across multiple substrate families. Native-host organism testing is outside the experimental scope reported here, which centers on purified-protein biophysics, cryo-EM, NMR, MD simulations, and cultured HeLa cell infection.",
+  "quality_tier": "Rigorous Multi-Modal",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": true,
+    "open_data_or_code": true,
+    "data_and_resources_note": "Cryo-EM maps deposited in EMDB (EMD-36746, EMD-67333, EMD-67332, EMD-67342, EMD-67334, EMD-67350, EMD-67351) and atomic coordinates in PDB (8JZL, 9XWE, 9XWB, 9XWS, 9XWF, 9XX6, 9XX7); initial models referenced UniProt O30916/O30917 (AF-O30916-F1, AF-O30917-F1)."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "broad_cross_system",
+    "rationale": "Convergent evidence from live-cell ratiometric imaging, DSF, ITC, NMR, seven deposited cryo-EM reconstructions, MD simulations, and chaperone-bypass genetics in Salmonella establishes a previously unrepresented prime-and-trigger mechanism for T3SS effector unfolding and gatekeeper recognition."
+  }
+}

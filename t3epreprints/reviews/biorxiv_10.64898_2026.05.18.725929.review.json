@@ -1,0 +1,49 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.05.18.725929",
+  "doi": "10.64898/2026.05.18.725929",
+  "title": "GeoEPred: A Multimodal Structure-Aware Geometric Deep Learning Framework for Gram-Negative Bacterial Secreted Effector Prediction with Sequence Semantics",
+  "server": "biorxiv",
+  "v1_date": "2026-05-20",
+  "bacterial_species": "Multi-species Gram-negative bacteria (case studies: Pseudomonas aeruginosa PAO1, Salmonella enterica subsp. enterica serovar Typhimurium str. LT2, Legionella pneumophila subsp. pneumophila str. Philadelphia 1)",
+  "interaction_mode": "multi_kingdom_or_general",
+  "native_hosts": [],
+  "assay_systems": [
+    "multiclass effector benchmark datasets (CD-HIT 60% deduplicated S1/S2; independent S3-S6)",
+    "5-fold cross-validation and held-out independent test evaluation",
+    "107-protein remote-homology structural benchmark (sequence identity < 0.3, TM-score > 0.5)",
+    "ESM-2 (t36, 650M) and ESMFold + Geometric Vector Perceptron (GVP) deep learning pipeline",
+    "SHAP interpretability and PyMOL residue/structure weight mapping",
+    "MacSyFinder + GeoEPred genome-wide screening"
+  ],
+  "effector_names": [
+    "T1SE",
+    "T2SE",
+    "T3SE",
+    "T4SE",
+    "T6SE",
+    "SlrP",
+    "SidJ",
+    "Tse5"
+  ],
+  "experimental_outputs_summary": "This computational methodology preprint introduces GeoEPred, an end-to-end multimodal deep learning framework that integrates frozen ESM-2 (t36, 650M) sequence embeddings with ESMFold-predicted 3D residue graphs processed by Geometric Vector Perceptrons (GVPs), aligned via NT-Xent contrastive learning and feature-tokenized Transformer self-attention. Evaluated on CD-HIT 60%-filtered multiclass datasets (S1/S2), GeoEPred achieves 88.43% 5-fold cross-validation accuracy and 93.85% independent test accuracy (MCC 90.61%), outperforming unimodal, alternative-fusion, and 11 baseline models, and reaches 90.65% accuracy on a 107-protein remote-homology benchmark (<0.3 sequence identity, >0.5 TM-score). Across public independent test sets (S3-S6), GeoEPred performs competitively on T1SE, T3SE (ACC 98.1%, F1 91.8%), T4SE (ACC 96.2%, F1 92.3%), and T6SE (ACC/F1/MCC 1.000), and paired with MacSyFinder recovers 28/30 P. aeruginosa T6SEs, 36/38 Salmonella LT2 T3SEs, and 280/307 L. pneumophila T4SEs while highlighting known functional domains in SlrP, SidJ, and Tse5.",
+  "strengths": [
+    "Controlled ablations decouple sequence, structure, refined ESM-2 semantics, and fusion design (Cross-Attention, Concatenation, Feature Tokenization), quantifying +8.27% MCC gain from adding ESMFold/GVP geometry and +5.38-6.26% MCC gain from feature tokenization (Tables 1-2, Fig. 3).",
+    "Multi-tiered benchmarking spans 11 uniform-input ML/DL baselines, three multiclass tools and six binary predictors across independent sets S3-S6, a 107-protein remote-homology dataset (<0.3 sequence identity, >0.5 TM-score), and whole-genome recall tests on P. aeruginosa PAO1, S. Typhimurium LT2, and L. pneumophila Philadelphia 1 (Table 3, Figs. 4, 6-7).",
+    "Provides SHAP feature attribution, residue/structure saliency maps for SlrP (aa 751-765), SidJ (aa 859-873), and Tse5 (aa 1-35 / Rhs aa 828-1152), and publicly releases code, data, and trained models on GitHub."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline, computational effector discovery is represented by the AlphaFold2/AlphaFold3 chaperone-partner interaction benchmark in Pseudomonas aeruginosa (PMC13092808). GeoEPred contributes a complementary multimodal classification framework that generalizes across T1SE, T2SE, T3SE, T4SE, and T6SE classes and remote-homology structural regimes, with open-source code ready for genome-scale candidate triage ahead of wet-lab characterization.",
+  "quality_tier": "Resource / Methodological",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": true,
+    "open_data_or_code": true,
+    "data_and_resources_note": "Code, datasets, and trained models are publicly released on GitHub (https://github.com/shouzhensong/GeoEPred); genome case studies cite NCBI accessions NC_002516.2, NC_003197.2, and NC_002942.5."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "moderate",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "broad_cross_system",
+    "rationale": "First multimodal ESM-2 + ESMFold/GVP geometric deep learning effector predictor in T3Epedia, supported by controlled ablations, remote-homology testing, S3-S6 SOTA benchmarking, three-genome validation recall, interpretability analyses, and open GitHub code."
+  }
+}

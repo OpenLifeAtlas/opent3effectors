@@ -1,0 +1,979 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.06.15.732069-C1",
+    "paper_id": "biorxiv_10.64898_2026.06.15.732069",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.06.15.732069",
+    "server": "biorxiv",
+    "v1_date": "2026-06-16",
+    "title": "Plant pathogens cleave 2′cADPR to suppress TIR immune signaling",
+    "authors": [
+      "Roth O",
+      "Lawson AW",
+      "Locci F",
+      "Barak T",
+      "Perin S",
+      "Logemann E",
+      "Amitai G",
+      "Parker JE",
+      "Schulze-Lefert P",
+      "Sorek R"
+    ],
+    "effector_names": [
+      "XopQ",
+      "HopQ1"
+    ],
+    "bacterial_species": "Xanthomonas oryzae, Xanthomonas euvesicatoria, Pseudomonas syringae pv. tomato DC3000, Ralstonia solanacearum, Acidovorax sp. SUPP3334, and Erwinia mallotivora",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Capsicum annuum",
+      "Solanum lycopersicum",
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "AlphaFold3 protein-ligand co-folding structural modeling",
+      "Escherichia coli MG1655 BdTIR co-expression LC-PDA and LC-MS assay"
+    ],
+    "host_targets_or_substrates": [
+      "2'cADPR (1''-2' glycocyclic ADP-ribose)"
+    ],
+    "biochemical_activity_or_function": "Conserved binding and intracellular depletion of TIR-derived 2'cADPR across divergent XopQ/HopQ1 homologs from five plant pathogen genera.",
+    "experimental_methods": [
+      "AlphaFold3 co-folding (5 models per complex, ligand ipTM and pLDDT)",
+      "MAFFT multiple sequence alignment",
+      "E. coli Tn7-integrated BdTIR co-expression",
+      "HPLC-PDA (A260) and LC-MS (SIR m/z 540.05)"
+    ],
+    "key_claim": "AlphaFold3 consistently predicts high-confidence 2'cADPR binding in the active site across six divergent XopQ homologs (ipTM = 0.93-0.96; X. oryzae average ligand pLDDT = 0.91) matching the bent ADPR geometry in PDB 4P5F, and co-expression in BdTIR-producing E. coli eliminates 2'cADPR for X. oryzae, X. euvesicatoria, P. syringae, Acidovorax sp., and R. solanacearum homologs (with partial reduction by E. mallotivora XopQ).",
+    "quantitative_or_control_evidence": "Five AlphaFold3 models averaged per complex; compared against related ligands pRib-AMP, pRib-ADP, di-ADPR, and ADPR-ATP; E. coli LC-MS representative of >=3 replicates with GFP, RFP, and 2'cADPR spike controls.",
+    "section_locator": "Results, Figures 1A-E, S1-S3, pages 3-5 and 28-30",
+    "data_accessions_or_code": [
+      "PDB:4P5F",
+      "AAW77720.1",
+      "WP_218502434.1",
+      "AAO54411.1",
+      "WP_284415567.1",
+      "WP_379890586.1"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Establishes cross-genus 2'cADPR targeting across five plant pathogen lineages using conserved-homolog AlphaFold3 co-folding benchmarked against PDB 4P5F and validated by LC-MS in E. coli, bridging HopQ1 in T3Epedia with the cADPR/TIR signaling theme."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.06.15.732069",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.06.15.732069/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "AlphaFold3 modeled 2ʹcADPR within the XopQ acLve site with high confidence (ipTM=0.96; average pLDDT of ligand atoms=0.91)",
+      "fields": {
+        "key_claim": {
+          "target_text": "AlphaFold3 modeled 2ʹcADPR within the XopQ acLve site with high confidence (ipTM=0.96; average pLDDT of ligand atoms=0.91)",
+          "page_number": 3,
+          "box": {
+            "x": 0.5249,
+            "y": 0.5469,
+            "width": 0.3611,
+            "height": 0.0236
+          },
+          "rects": [
+            {
+              "x": 0.5249,
+              "y": 0.5469,
+              "width": 0.3611,
+              "height": 0.0236
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Presented ligand ipTM and pLDDT values were calculated as the average of 5 AlphaFold3 models.",
+          "page_number": 4,
+          "box": {
+            "x": 0.2458,
+            "y": 0.5819,
+            "width": 0.6403,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2458,
+              "y": 0.5819,
+              "width": 0.6403,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "when BdTIR was expressed with XopQ, 2ʹcADPR could not be detected in the cell lysates (Figure 1D, 1E).",
+          "page_number": 5,
+          "normalized": [
+            "XopQ",
+            "HopQ1"
+          ],
+          "box": {
+            "x": 0.1148,
+            "y": 0.1081,
+            "width": 0.7712,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.8351,
+              "y": 0.1081,
+              "width": 0.0509,
+              "height": 0.0236
+            },
+            {
+              "x": 0.1148,
+              "y": 0.1266,
+              "width": 0.7712,
+              "height": 0.0236
+            }
+          ]
+        },
+        "assay_systems": {
+          "target_text": "HPLC-MS chromatograms of filtered lysates from E. coli expressing the indicated proteins.",
+          "page_number": 4,
+          "normalized": [
+            "AlphaFold3 protein-ligand co-folding structural modeling",
+            "Escherichia coli MG1655 BdTIR co-expression LC-PDA and LC-MS assay"
+          ],
+          "box": {
+            "x": 0.1148,
+            "y": 0.6898,
+            "width": 0.7713,
+            "height": 0.036
+          },
+          "rects": [
+            {
+              "x": 0.4178,
+              "y": 0.6898,
+              "width": 0.4683,
+              "height": 0.0206
+            },
+            {
+              "x": 0.1148,
+              "y": 0.7053,
+              "width": 0.1309,
+              "height": 0.0206
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "a crystal structure of XopQ from Xanthomonas oryzae, published in 2014 by Yu et al28, revealed a linear ADPR molecule",
+          "page_number": 3,
+          "normalized": [
+            "2'cADPR (1''-2' glycocyclic ADP-ribose)"
+          ],
+          "box": {
+            "x": 0.1148,
+            "y": 0.4075,
+            "width": 0.7716,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.6603,
+              "y": 0.4075,
+              "width": 0.226,
+              "height": 0.0236
+            },
+            {
+              "x": 0.1148,
+              "y": 0.426,
+              "width": 0.7713,
+              "height": 0.0236
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.06.15.732069-C2",
+    "paper_id": "biorxiv_10.64898_2026.06.15.732069",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.06.15.732069",
+    "server": "biorxiv",
+    "v1_date": "2026-06-16",
+    "title": "Plant pathogens cleave 2′cADPR to suppress TIR immune signaling",
+    "authors": [
+      "Roth O",
+      "Lawson AW",
+      "Locci F",
+      "Barak T",
+      "Perin S",
+      "Logemann E",
+      "Amitai G",
+      "Parker JE",
+      "Schulze-Lefert P",
+      "Sorek R"
+    ],
+    "effector_names": [
+      "XopQ",
+      "HopQ1"
+    ],
+    "bacterial_species": "Xanthomonas euvesicatoria, Xanthomonas oryzae, and Pseudomonas syringae pv. tomato DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Capsicum annuum",
+      "Solanum lycopersicum",
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "in vitro purified enzyme UPLC-PDA-QDa mass spectrometry and steady-state kinetics"
+    ],
+    "host_targets_or_substrates": [
+      "2'cADPR (1''-2' glycocyclic ADP-ribose)"
+    ],
+    "biochemical_activity_or_function": "Near diffusion-limited, calcium-active-site-dependent O-glycosyl hydrolase cleaving the 1''-2' ribose-ribose O-glycosidic bond of 2'cADPR into linear ADPR.",
+    "experimental_methods": [
+      "His14-bdSUMO/bdSENP1 recombinant protein purification",
+      "in vitro enzymatic cleavage and competition assays",
+      "UPLC-PDA-QDa MS (m/z 540.05 and 558.05/558.06)",
+      "Michaelis-Menten weighted nonlinear least-squares regression (n = 3)",
+      "BRENDA PF01156 enzyme family kinetic benchmark"
+    ],
+    "key_claim": "Purified XopQ homologs from X. euvesicatoria, X. oryzae, and P. syringae (HopQ1) specifically cleave the 1''-2' O-glycosidic bond of 2'cADPR to linear ADPR (abolished by D120N, D399N active-site mutations) with near diffusion-limited efficiency (X. euvesicatoria XopQ: kcat = 4.805 s^-1, Km = 336 nM, kcat/Km = 1.429 x 10^7 M^-1 s^-1), while displaying no detectable activity on 3'cADPR (even at 1,000-fold excess), pRib-AMP, 2'3'cAMP, 2'3'cGMP, or canonical cADPR.",
+    "quantitative_or_control_evidence": "Steady-state kinetics measured across 75-1250 nM 2'cADPR (Methods p. 19; Figure 2E) with ~0.05 nM XopQ (n = 3 independent replicates): kcat = 4.805 s^-1 (95% CI 4.1-5.4), Km = 336 nM (95% CI 231-441 nM), kcat/Km = 1.429 x 10^7 M^-1 s^-1 (95% CI 1.046 x 10^7-1.813 x 10^7); catalytically inactive D120N/D399N control; 100- and 1,000-fold 3'cADPR competition assays.",
+    "section_locator": "Results, Figures 2A-H, S4-S5, pages 5-8, 19-20, and 31-32",
+    "data_accessions_or_code": [
+      "PDB:3B9X"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Defines a first-in-class O-glycosyl hydrolase reaction mechanism repurposed from PF01156 N-glycosyl nucleoside hydrolases, verified with purified homologs from three genera, catalytic double mutants, extensive isomer/nucleotide specificity panels, and steady-state kinetics."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.06.15.732069",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.06.15.732069/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Our data show that XopQ converts 2ʹcADPR into a single product with mass and retenLon Lme matching that of ADPR",
+      "fields": {
+        "key_claim": {
+          "target_text": "Our data show that XopQ converts 2ʹcADPR into a single product with mass and retenLon Lme matching that of ADPR",
+          "page_number": 5,
+          "box": {
+            "x": 0.1148,
+            "y": 0.416,
+            "width": 0.7712,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.2875,
+              "y": 0.416,
+              "width": 0.5986,
+              "height": 0.0236
+            },
+            {
+              "x": 0.1148,
+              "y": 0.4345,
+              "width": 0.3513,
+              "height": 0.0236
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Km = 336 nM, 95% confidence interval 231-441 nM",
+          "page_number": 6,
+          "box": {
+            "x": 0.2663,
+            "y": 0.1636,
+            "width": 0.4137,
+            "height": 0.0236
+          },
+          "rects": [
+            {
+              "x": 0.2663,
+              "y": 0.1636,
+              "width": 0.4137,
+              "height": 0.0236
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "XopQ catalysis cleaves the O-glycosidic bond of 2ʹcADPR, separaLng the ribose-ribose bond and linearizing the molecule into ADPR",
+          "page_number": 6,
+          "box": {
+            "x": 0.1148,
+            "y": 0.3402,
+            "width": 0.7712,
+            "height": 0.0605
+          },
+          "rects": [
+            {
+              "x": 0.7618,
+              "y": 0.3402,
+              "width": 0.1242,
+              "height": 0.0236
+            },
+            {
+              "x": 0.1148,
+              "y": 0.3587,
+              "width": 0.7712,
+              "height": 0.0236
+            },
+            {
+              "x": 0.1148,
+              "y": 0.3772,
+              "width": 0.1759,
+              "height": 0.0236
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "We found that none of the three tested XopQ homologs could hydrolyze 3ʹcADPR (Figure 2C)",
+          "page_number": 5,
+          "normalized": [
+            "XopQ",
+            "HopQ1"
+          ],
+          "box": {
+            "x": 0.1148,
+            "y": 0.5739,
+            "width": 0.7716,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.4921,
+              "y": 0.5739,
+              "width": 0.3943,
+              "height": 0.0236
+            },
+            {
+              "x": 0.1148,
+              "y": 0.5924,
+              "width": 0.3821,
+              "height": 0.0236
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "none of the XopQ homologs we tested cleaved pRib-AMP (Figure 2D).",
+          "page_number": 5,
+          "normalized": [
+            "2'cADPR (1''-2' glycocyclic ADP-ribose)"
+          ],
+          "box": {
+            "x": 0.1148,
+            "y": 0.769,
+            "width": 0.7713,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.6274,
+              "y": 0.769,
+              "width": 0.2586,
+              "height": 0.0236
+            },
+            {
+              "x": 0.1148,
+              "y": 0.7875,
+              "width": 0.3004,
+              "height": 0.0236
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.06.15.732069-C3",
+    "paper_id": "biorxiv_10.64898_2026.06.15.732069",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.06.15.732069",
+    "server": "biorxiv",
+    "v1_date": "2026-06-16",
+    "title": "Plant pathogens cleave 2′cADPR to suppress TIR immune signaling",
+    "authors": [
+      "Roth O",
+      "Lawson AW",
+      "Locci F",
+      "Barak T",
+      "Perin S",
+      "Logemann E",
+      "Amitai G",
+      "Parker JE",
+      "Schulze-Lefert P",
+      "Sorek R"
+    ],
+    "effector_names": [
+      "XopQ"
+    ],
+    "bacterial_species": "Xanthomonas euvesicatoria (expressed in Escherichia coli MG1655) and 1,076 XopQ-encoding Pseudomonadota genomes",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Escherichia coli MG1655 type VI Thoeris phage SECphi18 plaque and liquid-infection assays",
+      "exogenous 2'cADPR bacterial growth-arrest assay",
+      "comparative genomics across Pseudomonadota genomes"
+    ],
+    "host_targets_or_substrates": [
+      "2'cADPR (1''-2' glycocyclic ADP-ribose)",
+      "type VI Thoeris defense system (ThsG pathway)"
+    ],
+    "biochemical_activity_or_function": "Catalytic inactivation of bacterial 2'cADPR-dependent type VI Thoeris anti-phage immunity, mirroring genomic mutual exclusion across Pseudomonadota.",
+    "experimental_methods": [
+      "small-drop phage plaque assay (n = 3)",
+      "liquid-culture infection growth curves (MOI 0.3, n = 3)",
+      "exogenous 1 mM 2'cADPR toxicity assay (n = 3)",
+      "DefenseFinder and BLAST genome survey with Fisher's exact test"
+    ],
+    "key_claim": "Wild-type XopQ—but not catalytically inactive XopQD120N—abolishes type VI Thoeris defense against coliphage SECphi18 in E. coli (eliminating 100- to 1,000-fold plaque reduction, enabling phage lysis in liquid culture at MOI 0.3, and suppressing 1 mM exogenous 2'cADPR toxicity), and none of 1,076 XopQ-encoding Pseudomonadota genomes co-encode type VI Thoeris (Fisher's exact P = 0.03), unlike Thoeris systems using other ADPR signals.",
+    "quantitative_or_control_evidence": "Three independent replicates each for plaque assays, liquid-culture infections (MOI 0.3), and 1 mM 2'cADPR toxicity curves with catalytic XopQD120N and GFP/RFP controls; 1,076 XopQ-encoding genomes analyzed with DefenseFinder + BLAST (Fisher's exact test, P = 0.03).",
+    "section_locator": "Results, Figures 3A-E and S6, pages 8-11, 20-21, and 33",
+    "data_accessions_or_code": [
+      "GenBank:LT960609.1"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Demonstrates functional cross-kingdom suppression of a bacterial 2'cADPR-dependent anti-phage immune system (type VI Thoeris) using catalytic-mutant controls and corroborates the incompatibility across 1,076 bacterial genomes."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.06.15.732069",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.06.15.732069/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "phage SECphi18 formed 100-1000 fold fewer plaques on cells expressing the Thoeris system",
+      "fields": {
+        "key_claim": {
+          "target_text": "phage SECphi18 formed 100-1000 fold fewer plaques on cells expressing the Thoeris system",
+          "page_number": 8,
+          "box": {
+            "x": 0.1148,
+            "y": 0.5493,
+            "width": 0.7713,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.8307,
+              "y": 0.5493,
+              "width": 0.0554,
+              "height": 0.0236
+            },
+            {
+              "x": 0.1148,
+              "y": 0.5678,
+              "width": 0.6817,
+              "height": 0.0236
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "none of the Pseudomonadota genomes in which we found a XopQ homolog (n = 1,076) also encoded a type VI Thoeris (Figure 3E, Table S3).",
+          "page_number": 9,
+          "box": {
+            "x": 0.1148,
+            "y": 0.2478,
+            "width": 0.7713,
+            "height": 0.0605
+          },
+          "rects": [
+            {
+              "x": 0.6416,
+              "y": 0.2478,
+              "width": 0.2444,
+              "height": 0.0236
+            },
+            {
+              "x": 0.1148,
+              "y": 0.2663,
+              "width": 0.7713,
+              "height": 0.0236
+            },
+            {
+              "x": 0.1148,
+              "y": 0.2848,
+              "width": 0.1131,
+              "height": 0.0236
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Fisher's exact test was used to assess whether Type VI Thoeris systems are significantly underrepresented in XopQ-encoding genomes (P = 0.03).",
+          "page_number": 11,
+          "box": {
+            "x": 0.1148,
+            "y": 0.1356,
+            "width": 0.7713,
+            "height": 0.036
+          },
+          "rects": [
+            {
+              "x": 0.183,
+              "y": 0.1356,
+              "width": 0.7031,
+              "height": 0.0206
+            },
+            {
+              "x": 0.1148,
+              "y": 0.151,
+              "width": 0.2595,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the catalyLcally inacLve mutant XopQD120N failed to curb 2ʹcADPR-mediated toxicity (Figure 3D).",
+          "page_number": 9,
+          "normalized": [
+            "XopQ"
+          ],
+          "box": {
+            "x": 0.1148,
+            "y": 0.1264,
+            "width": 0.7713,
+            "height": 0.0423
+          },
+          "rects": [
+            {
+              "x": 0.2233,
+              "y": 0.1264,
+              "width": 0.6627,
+              "height": 0.0238
+            },
+            {
+              "x": 0.1148,
+              "y": 0.1451,
+              "width": 0.0989,
+              "height": 0.0236
+            }
+          ]
+        },
+        "assay_systems": {
+          "target_text": "Mean of three independent experiments",
+          "page_number": 10,
+          "normalized": [
+            "Escherichia coli MG1655 type VI Thoeris phage SECphi18 plaque and liquid-infection assays",
+            "exogenous 2'cADPR bacterial growth-arrest assay",
+            "comparative genomics across Pseudomonadota genomes"
+          ],
+          "box": {
+            "x": 0.4361,
+            "y": 0.8665,
+            "width": 0.279,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.4361,
+              "y": 0.8665,
+              "width": 0.279,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.06.15.732069-C4",
+    "paper_id": "biorxiv_10.64898_2026.06.15.732069",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.06.15.732069",
+    "server": "biorxiv",
+    "v1_date": "2026-06-16",
+    "title": "Plant pathogens cleave 2′cADPR to suppress TIR immune signaling",
+    "authors": [
+      "Roth O",
+      "Lawson AW",
+      "Locci F",
+      "Barak T",
+      "Perin S",
+      "Logemann E",
+      "Amitai G",
+      "Parker JE",
+      "Schulze-Lefert P",
+      "Sorek R"
+    ],
+    "effector_names": [
+      "XopQ"
+    ],
+    "bacterial_species": "Xanthomonas euvesicatoria (delivered by Agrobacterium tumefaciens GV3101 into Nicotiana benthamiana epss)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana epss (eds1 pad4 sag101a sag101b) Agrobacterium co-infiltration and IC-MS metabolomics"
+    ],
+    "host_targets_or_substrates": [
+      "2'cADPR (1''-2' glycocyclic ADP-ribose)",
+      "pRib-AMP (downstream EDS1-PAD4 activator)"
+    ],
+    "biochemical_activity_or_function": "In planta enzymatic depletion of BdTIR-derived 2'cADPR preventing accumulation of free downstream immune signal pRib-AMP.",
+    "experimental_methods": [
+      "Agrobacterium-mediated transient co-expression (OD600 = 0.5 each)",
+      "anti-HA Western blot expression verification",
+      "Dionex Integrion IC-MS with Q Exactive PRM (m/z 540.0538 and 558.0644)"
+    ],
+    "key_claim": "In quadruple-mutant N. benthamiana epss leaves co-expressing BdTIR (48 hpi, n = 4), wild-type XopQ eliminates both 2'cADPR (m/z 540.05) and free pRib-AMP (m/z 558.06, chromatographically separated from ADPR) relative to catalytically inactive XopQD120N, D399N, linking in planta 2'cADPR cleavage directly to loss of downstream pRib-AMP.",
+    "quantitative_or_control_evidence": "Four independent pooled plant replicates per condition (Figure 4B-C); controls include catalytically inactive BdTIR and double active-site mutant XopQD120N, D399N with verified 3xHA expression by anti-HA immunoblot (Figure S7) and ADPR/pRib-AMP standards (Figure S8).",
+    "section_locator": "Results, Figures 4A-C and S7-S8, pages 11-12, 21-22, and 34-35",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Uses a dedicated IC-MS protocol resolving pRib-AMP from ADPR to demonstrate in planta elimination of both 2'cADPR and downstream pRib-AMP by active XopQ with catalytic-mutant controls and protein expression checks."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.06.15.732069",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.06.15.732069/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "when WT XopQ was co-expressed with BdTIR, no 2ʹcADPR was detected in leaf extracts (Figure 4B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "when WT XopQ was co-expressed with BdTIR, no 2ʹcADPR was detected in leaf extracts (Figure 4B).",
+          "page_number": 11,
+          "box": {
+            "x": 0.1148,
+            "y": 0.5054,
+            "width": 0.7712,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.4812,
+              "y": 0.5054,
+              "width": 0.4048,
+              "height": 0.0236
+            },
+            {
+              "x": 0.1148,
+              "y": 0.5239,
+              "width": 0.4509,
+              "height": 0.0236
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "pRib-AMP could not be detected in leaf extracts when BdTIR was co-expressed with WT XopQ (Figure 4C).",
+          "page_number": 11,
+          "normalized": [
+            "2'cADPR (1''-2' glycocyclic ADP-ribose)",
+            "pRib-AMP (downstream EDS1-PAD4 activator)"
+          ],
+          "box": {
+            "x": 0.1148,
+            "y": 0.7002,
+            "width": 0.7652,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.3378,
+              "y": 0.7002,
+              "width": 0.5422,
+              "height": 0.0236
+            },
+            {
+              "x": 0.1148,
+              "y": 0.7187,
+              "width": 0.3025,
+              "height": 0.0236
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data are presented as the mean of four independent replicates, with individual data points overlaid; nd, not detected.",
+          "page_number": 12,
+          "box": {
+            "x": 0.6498,
+            "y": 0.4277,
+            "width": 0.1209,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6498,
+              "y": 0.4277,
+              "width": 0.1209,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopQDD refers to the catalyGcally inacGve XopQD120N, D399N.",
+          "page_number": 12,
+          "normalized": [
+            "XopQ"
+          ],
+          "box": {
+            "x": 0.3679,
+            "y": 0.412,
+            "width": 0.387,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.3679,
+              "y": 0.412,
+              "width": 0.387,
+              "height": 0.0208
+            }
+          ]
+        },
+        "assay_systems": {
+          "target_text": "leaves of N. benthamiana deficient in EDS1, PAD4, SAG101A, and SAG101B",
+          "page_number": 12,
+          "normalized": [
+            "Nicotiana benthamiana epss (eds1 pad4 sag101a sag101b) Agrobacterium co-infiltration and IC-MS metabolomics"
+          ],
+          "box": {
+            "x": 0.3712,
+            "y": 0.3507,
+            "width": 0.4987,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3712,
+              "y": 0.3507,
+              "width": 0.4987,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.06.15.732069-C5",
+    "paper_id": "biorxiv_10.64898_2026.06.15.732069",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.06.15.732069",
+    "server": "biorxiv",
+    "v1_date": "2026-06-16",
+    "title": "Plant pathogens cleave 2′cADPR to suppress TIR immune signaling",
+    "authors": [
+      "Roth O",
+      "Lawson AW",
+      "Locci F",
+      "Barak T",
+      "Perin S",
+      "Logemann E",
+      "Amitai G",
+      "Parker JE",
+      "Schulze-Lefert P",
+      "Sorek R"
+    ],
+    "effector_names": [
+      "HopQ1",
+      "AvrRps4"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato DC3000 ΔhopQ1",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0, sag101-3, and pad4-1 spray-inoculation bacterial growth assay"
+    ],
+    "host_targets_or_substrates": [
+      "2'cADPR (1''-2' glycocyclic ADP-ribose)",
+      "EDS1-PAD4 immune signaling node"
+    ],
+    "biochemical_activity_or_function": "Native T3SS-delivered catalytic suppression of AvrRps4-triggered, RRS1-RPS4/TIR-dependent EDS1-PAD4 plant immunity.",
+    "experimental_methods": [
+      "native-promoter hopQ1-avrRps4 operon delivery (pCK013)",
+      "spray inoculation of Arabidopsis thaliana WT and immune mutants",
+      "leaf-disc CFU quantification (0 and 4 dpi, n = 12)",
+      "two-sided Mann-Whitney U test with Benjamini-Hochberg correction"
+    ],
+    "key_claim": "Delivered via native-promoter operons in P. syringae pv. tomato DC3000 ΔhopQ1, wild-type HopQ1 confers ~300-fold higher proliferation than catalytically inactive HopQD105N, D384N during AvrRps4-triggered immunity on Arabidopsis thaliana sag101-3 leaves (4 dpi, P = 0.01), whereas wild-type and mutant HopQ1 grow comparably on WT Col-0 and pad4-1 leaves, demonstrating specific suppression of the TIR-activated EDS1-PAD4 branch.",
+    "quantitative_or_control_evidence": "Three independent experiments x 4 replicates at 4 dpi (n = 12; n = 9 at 0 dpi); RFP control operons; active-site mutant HopQD105N, D384N; pairwise two-sided Mann-Whitney U tests with Benjamini-Hochberg correction (sag101-3 AvrRps4 HopQ1 vs HopQ1DD: P = 0.01; Col-0 and pad4-1: ns).",
+    "section_locator": "Results, Figures 5A-E and S9A-C, pages 12-14, 22-23, and 36",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Demonstrates natural-host physiological virulence rescue during RRS1-RPS4 ETI specifically when the parallel EDS1-SAG101 node is removed, connecting effector HopQ1 in T3Epedia directly to selective disarmament of EDS1-PAD4 signaling."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.06.15.732069",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.64898_2026.06.15.732069/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "when bacterial strains expressing AvrRps4 were spray-inoculated onto plants lacking SAG101, the WT HopQ1 conferred ~300-fold increase in bacterial proliferaLon compared to the catalyLcally inacLve HopQ1 variant",
+      "fields": {
+        "key_claim": {
+          "target_text": "when bacterial strains expressing AvrRps4 were spray-inoculated onto plants lacking SAG101, the WT HopQ1 conferred ~300-fold increase in bacterial proliferaLon compared to the catalyLcally inacLve HopQ1 variant",
+          "page_number": 13,
+          "box": {
+            "x": 0.1148,
+            "y": 0.3402,
+            "width": 0.7712,
+            "height": 0.0605
+          },
+          "rects": [
+            {
+              "x": 0.7001,
+              "y": 0.3402,
+              "width": 0.1859,
+              "height": 0.0236
+            },
+            {
+              "x": 0.1148,
+              "y": 0.3587,
+              "width": 0.7712,
+              "height": 0.0236
+            },
+            {
+              "x": 0.1148,
+              "y": 0.3772,
+              "width": 0.7712,
+              "height": 0.0236
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "four days post inoculaGon from three independent experiments with four replicates each (n = 12 in total).",
+          "page_number": 14,
+          "box": {
+            "x": 0.1148,
+            "y": 0.618,
+            "width": 0.7713,
+            "height": 0.036
+          },
+          "rects": [
+            {
+              "x": 0.4281,
+              "y": 0.618,
+              "width": 0.458,
+              "height": 0.0206
+            },
+            {
+              "x": 0.1148,
+              "y": 0.6335,
+              "width": 0.2466,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "HopQDD denotes the catalyGcally inacGve HopQD105N, D384N.",
+          "page_number": 14,
+          "normalized": [
+            "HopQ1",
+            "AvrRps4"
+          ],
+          "box": {
+            "x": 0.4285,
+            "y": 0.6023,
+            "width": 0.3848,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.4285,
+              "y": 0.6023,
+              "width": 0.3848,
+              "height": 0.0208
+            }
+          ]
+        },
+        "native_hosts": {
+          "target_text": "proliferaLon of P. syringae pv. tomato DC3000 ΔhopQ1 strains carrying operons expressing the indicated proteins in leaves of WT A. thaliana Col-0",
+          "page_number": 14,
+          "normalized": [
+            "Arabidopsis thaliana"
+          ],
+          "box": {
+            "x": 0.1148,
+            "y": 0.5719,
+            "width": 0.7713,
+            "height": 0.036
+          },
+          "rects": [
+            {
+              "x": 0.7641,
+              "y": 0.5719,
+              "width": 0.1219,
+              "height": 0.0206
+            },
+            {
+              "x": 0.1148,
+              "y": 0.5874,
+              "width": 0.7713,
+              "height": 0.0206
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "we used the plant pathogen P. syringae, which encodes the XopQ homolog HopQ1",
+          "page_number": 12,
+          "normalized": "Pseudomonas syringae pv. tomato DC3000 ΔhopQ1",
+          "box": {
+            "x": 0.1148,
+            "y": 0.529,
+            "width": 0.7712,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.503,
+              "y": 0.529,
+              "width": 0.3831,
+              "height": 0.0236
+            },
+            {
+              "x": 0.1148,
+              "y": 0.5475,
+              "width": 0.2946,
+              "height": 0.0236
+            }
+          ]
+        }
+      }
+    }
+  }
+]

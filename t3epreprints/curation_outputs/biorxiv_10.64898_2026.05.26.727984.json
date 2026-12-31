@@ -1,0 +1,901 @@
+[
+  {
+    "paper_id": "biorxiv_10.64898_2026.05.26.727984",
+    "preprint_id": "biorxiv_10.64898_2026.05.26.727984",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.26.727984",
+    "pmid": "42244778",
+    "pmcid": "PMC13232531",
+    "epmc_id": "PPR1241202",
+    "server": "biorxiv",
+    "title": "Vibrio campbellii encodes a distinct set of type III secretion system effectors that mediate cytotoxicity in eukaryotic host models",
+    "authors": [
+      "Paul P",
+      "Mass S",
+      "Cohen H",
+      "Bochman ML",
+      "Podicheti R",
+      "Rusch DB",
+      "Gerlic M",
+      "Salomon D",
+      "van Kessel JC"
+    ],
+    "journal": "bioRxiv (preprint)",
+    "pub_date": "2026-05-27",
+    "v1_date": "2026-05-27",
+    "pub_year": 2026,
+    "bacterial_species": "Vibrio campbellii strain BB120 (ATCC BAA-1116)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Crustacea (e.g., shrimp / Artemia brine shrimp)",
+      "Teleostei (marine fish)"
+    ],
+    "assay_systems": [
+      "comparative genomics across 287 complete Vibrio genome assemblies (cd-hit, HMMER, BLASTP, PSI-BLAST)",
+      "RNA-seq (GEO:GSE256368) and RT-qPCR",
+      "VopD and FLAG-tagged effector secretion immunoblots",
+      "label-free quantitative LC-MS/MS secretome proteomics (PRIDE:PXD074406)",
+      "Saccharomyces cerevisiae YHP499 GAL1 expression and transformation assays",
+      "murine C57BL/6 bone marrow-derived macrophages (BMDMs) Incucyte PI cytotoxicity and morphology imaging"
+    ],
+    "claim_id": "biorxiv_10.64898_2026.05.26.727984-C1",
+    "effector_names": [
+      "VopS",
+      "CopA (VIBHAR_01711)",
+      "VIBHAR_05674",
+      "VIBHAR_06684"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Transcriptional co-regulation of canonical chromosome-I T3SS island genes and orphan chromosome-I/II loci (including VIBHAR_05674 and VIBHAR_06684) by ExsA activation and LuxR quorum-sensing repression.",
+    "experimental_methods": [
+      "RNA-seq (DESeq2)",
+      "RT-qPCR normalized to hfq"
+    ],
+    "key_claim": "In Vibrio campbellii BB120 at high cell density (OD600 = ~1.0), ExsA activates and LuxR represses 40 of 49 genes in the chromosome-I T3SS pathogenicity island (excluding 9 transposase-associated genes VIBHAR_01714-01722) as well as additional operons on chromosomes I (VIBHAR_02831-02833, VIBHAR_02153-02154) and II (VIBHAR_05673-05674, VIBHAR_06684-06685).",
+    "quantitative_or_control_evidence": "WT, ΔluxR, ΔexsA, and ΔluxR ΔexsA RNA-seq (GEO:GSE256368) corroborated by RT-qPCR of exsA, exsB, exsD, vopS, yopT, and vcrG normalized to hfq (one-way ANOVA + Tukey, p < 0.0001, n = 3 biological replicates).",
+    "section_locator": "Results, Figure 2A-H, Data Availability, pages 6-7, 21, 31",
+    "data_accessions_or_code": [
+      "GEO:GSE256368",
+      "GenBank:CP000789.1",
+      "GenBank:CP000790.1",
+      "GenBank:CP000791.1"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Combines RNA-seq and RT-qPCR across double-mutant genetic controls to map quorum-sensing-linked ExsA/LuxR regulation of orphan T3SS effector loci in an unrepresented Vibrio species."
+    },
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "biorxiv_10.64898_2026.05.26.727984",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.64898/2026.05.26.727984",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.26.727984/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "ExsA and LuxR co-regulate additional operons in",
+      "fields": {
+        "key_claim": {
+          "target_text": "ExsA and LuxR co-regulate additional operons in",
+          "page_number": 6,
+          "id": "prov-1-key_claim",
+          "box": {
+            "x": 0.485,
+            "y": 0.6696,
+            "width": 0.3965,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.485,
+              "y": 0.6696,
+              "width": 0.3965,
+              "height": 0.0179
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "is indeed necessary for the transcriptional activation of 40 of the 49 genes previously reported to",
+          "page_number": 6,
+          "id": "prov-1-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.1144,
+            "y": 0.5256,
+            "width": 0.7706,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.5256,
+              "width": 0.7706,
+              "height": 0.018
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "VIBHAR_05673-05674 and VIBHAR_06684-",
+          "normalized": [
+            "VopS",
+            "CopA (VIBHAR_01711)",
+            "VIBHAR_05674",
+            "VIBHAR_06684"
+          ],
+          "page_number": 9,
+          "id": "prov-1-effector_names",
+          "box": {
+            "x": 0.395,
+            "y": 0.0914,
+            "width": 0.1744,
+            "height": 0.7845
+          },
+          "rects": [
+            {
+              "x": 0.395,
+              "y": 0.0914,
+              "width": 0.1335,
+              "height": 0.0179
+            },
+            {
+              "x": 0.3962,
+              "y": 0.858,
+              "width": 0.1732,
+              "height": 0.0179
+            }
+          ]
+        },
+        "rtqpcr_validation": {
+          "target_text": "RNA-seq data were validated through RT-qPCR, corroborating the",
+          "page_number": 6,
+          "id": "prov-1-rtqpcr_validation",
+          "box": {
+            "x": 0.2876,
+            "y": 0.8371,
+            "width": 0.5345,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.2876,
+              "y": 0.8371,
+              "width": 0.5345,
+              "height": 0.0179
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "V. campbellii BB120",
+          "normalized": "Vibrio campbellii strain BB120 (ATCC BAA-1116)",
+          "page_number": 9,
+          "id": "prov-1-bacterial_species",
+          "box": {
+            "x": 0.2765,
+            "y": 0.4985,
+            "width": 0.1887,
+            "height": 0.3532
+          },
+          "rects": [
+            {
+              "x": 0.42,
+              "y": 0.4985,
+              "width": 0.0452,
+              "height": 0.018
+            },
+            {
+              "x": 0.2765,
+              "y": 0.8339,
+              "width": 0.1453,
+              "height": 0.0179
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "biorxiv_10.64898_2026.05.26.727984",
+    "preprint_id": "biorxiv_10.64898_2026.05.26.727984",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.26.727984",
+    "pmid": "42244778",
+    "pmcid": "PMC13232531",
+    "epmc_id": "PPR1241202",
+    "server": "biorxiv",
+    "title": "Vibrio campbellii encodes a distinct set of type III secretion system effectors that mediate cytotoxicity in eukaryotic host models",
+    "authors": [
+      "Paul P",
+      "Mass S",
+      "Cohen H",
+      "Bochman ML",
+      "Podicheti R",
+      "Rusch DB",
+      "Gerlic M",
+      "Salomon D",
+      "van Kessel JC"
+    ],
+    "journal": "bioRxiv (preprint)",
+    "pub_date": "2026-05-27",
+    "v1_date": "2026-05-27",
+    "pub_year": 2026,
+    "bacterial_species": "Vibrio campbellii strain BB120 (ATCC BAA-1116)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Crustacea (e.g., shrimp / Artemia brine shrimp)",
+      "Teleostei (marine fish)"
+    ],
+    "assay_systems": [
+      "comparative genomics across 287 complete Vibrio genome assemblies (cd-hit, HMMER, BLASTP, PSI-BLAST)",
+      "RNA-seq (GEO:GSE256368) and RT-qPCR",
+      "VopD and FLAG-tagged effector secretion immunoblots",
+      "label-free quantitative LC-MS/MS secretome proteomics (PRIDE:PXD074406)",
+      "Saccharomyces cerevisiae YHP499 GAL1 expression and transformation assays",
+      "murine C57BL/6 bone marrow-derived macrophages (BMDMs) Incucyte PI cytotoxicity and morphology imaging"
+    ],
+    "claim_id": "biorxiv_10.64898_2026.05.26.727984-C2",
+    "effector_names": [
+      "VopS (VIBHAR_01713)",
+      "CopA (VIBHAR_01711)",
+      "VIBHAR_06684",
+      "VIBHAR_05674"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3SS-dependent secretion of four proteins—island-encoded VopS and CopA, and chromosome-II orphan effectors VIBHAR_06684 (predicted C-terminal α/β hydrolase) and VIBHAR_05674—enhanced by MgSO4.",
+    "experimental_methods": [
+      "VopD secretion immunoblot",
+      "label-free quantitative LC-MS/MS secretome proteomics",
+      "FLAG-tagged effector secretion immunoblot"
+    ],
+    "key_claim": "Comparative secretome proteomics of T3SS+ (ΔluxR) versus T3SS- (ΔluxR ΔvscC) V. campbellii BB120 identifies 10 significantly enriched proteins (LFQ difference > 2, p < 0.05), including four effectors confirmed as T3SS-secreted by anti-FLAG immunoblots: VopS (VIBHAR_01713), CopA (VIBHAR_01711), VIBHAR_06684, and VIBHAR_05674.",
+    "quantitative_or_control_evidence": "LFQ proteomics (PRIDE:PXD074406, n = 3 biological replicates, FDR 1%, Student's t-test p < 0.05, difference > 2); 6 structural/regulatory substrates (ExsE, VopN, VscF, VcrV, VopB, VopD) plus 4 effectors; RpoB cytosolic loading control; LM + 15 mM MgSO4 elevated VopD expression and secretion.",
+    "section_locator": "Results, Figures 3-4A-C, Data Availability, pages 7-9, 21, 32-33",
+    "data_accessions_or_code": [
+      "PRIDE:PXD074406",
+      "WP_012127534.1",
+      "WP_012127533.1",
+      "WP_012130081.1",
+      "WP_041853546.1"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Paired label-free secretome proteomics (with deposited PRIDE data) and orthogonal plasmid-FLAG Western blots in ΔluxR vs ΔluxR ΔvscC define four secreted V. campbellii effectors."
+    },
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "biorxiv_10.64898_2026.05.26.727984",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.64898/2026.05.26.727984",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.26.727984/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "the 10 proteins that were enriched (> 2-fold label-free quantification",
+      "fields": {
+        "key_claim": {
+          "target_text": "the 10 proteins that were enriched (> 2-fold label-free quantification",
+          "page_number": 8,
+          "id": "prov-2-key_claim",
+          "box": {
+            "x": 0.34,
+            "y": 0.3086,
+            "width": 0.5406,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.34,
+              "y": 0.3086,
+              "width": 0.5406,
+              "height": 0.0179
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "intensity and p < 0.05) in the ΔluxR compared to ΔluxR ΔvscC supernatant are encoded within",
+          "page_number": 8,
+          "id": "prov-2-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.1144,
+            "y": 0.3294,
+            "width": 0.7533,
+            "height": 0.0222
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.3294,
+              "width": 0.7533,
+              "height": 0.0222
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "VopS, CopA,",
+          "normalized": [
+            "VopS (VIBHAR_01713)",
+            "CopA (VIBHAR_01711)",
+            "VIBHAR_06684",
+            "VIBHAR_05674"
+          ],
+          "page_number": 4,
+          "id": "prov-2-effector_names",
+          "box": {
+            "x": 0.6441,
+            "y": 0.6419,
+            "width": 0.1102,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.6441,
+              "y": 0.6419,
+              "width": 0.1102,
+              "height": 0.018
+            }
+          ]
+        },
+        "immunoblot_confirmation": {
+          "target_text": "confirmed T3SS-mediated secretion using immunoblot",
+          "page_number": 8,
+          "id": "prov-2-immunoblot_confirmation",
+          "box": {
+            "x": 0.413,
+            "y": 0.4539,
+            "width": 0.4394,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.413,
+              "y": 0.4539,
+              "width": 0.4394,
+              "height": 0.0179
+            }
+          ]
+        },
+        "mgso4_induction": {
+          "target_text": "addition of magnesium (MgSO4)",
+          "page_number": 7,
+          "id": "prov-2-mgso4_induction",
+          "box": {
+            "x": 0.5927,
+            "y": 0.7172,
+            "width": 0.2618,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.5927,
+              "y": 0.7172,
+              "width": 0.2618,
+              "height": 0.018
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "biorxiv_10.64898_2026.05.26.727984",
+    "preprint_id": "biorxiv_10.64898_2026.05.26.727984",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.26.727984",
+    "pmid": "42244778",
+    "pmcid": "PMC13232531",
+    "epmc_id": "PPR1241202",
+    "server": "biorxiv",
+    "title": "Vibrio campbellii encodes a distinct set of type III secretion system effectors that mediate cytotoxicity in eukaryotic host models",
+    "authors": [
+      "Paul P",
+      "Mass S",
+      "Cohen H",
+      "Bochman ML",
+      "Podicheti R",
+      "Rusch DB",
+      "Gerlic M",
+      "Salomon D",
+      "van Kessel JC"
+    ],
+    "journal": "bioRxiv (preprint)",
+    "pub_date": "2026-05-27",
+    "v1_date": "2026-05-27",
+    "pub_year": 2026,
+    "bacterial_species": "Vibrio campbellii strain BB120 (ATCC BAA-1116)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Crustacea (e.g., shrimp / Artemia brine shrimp)",
+      "Teleostei (marine fish)"
+    ],
+    "assay_systems": [
+      "comparative genomics across 287 complete Vibrio genome assemblies (cd-hit, HMMER, BLASTP, PSI-BLAST)",
+      "RNA-seq (GEO:GSE256368) and RT-qPCR",
+      "VopD and FLAG-tagged effector secretion immunoblots",
+      "label-free quantitative LC-MS/MS secretome proteomics (PRIDE:PXD074406)",
+      "Saccharomyces cerevisiae YHP499 GAL1 expression and transformation assays",
+      "murine C57BL/6 bone marrow-derived macrophages (BMDMs) Incucyte PI cytotoxicity and morphology imaging"
+    ],
+    "claim_id": "biorxiv_10.64898_2026.05.26.727984-C3",
+    "effector_names": [
+      "VopS",
+      "CopA",
+      "VIBHAR_06684",
+      "VIBHAR_05674"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Eukaryotic cytotoxicity in S. cerevisiae requiring predicted catalytic residues of VopS (H347) and CopA (E836/E838), alongside galactose-induced growth inhibition by VIBHAR_06684.",
+    "experimental_methods": [
+      "Saccharomyces cerevisiae YHP499 transformation viability assay",
+      "GAL1-inducible spot dilution assay"
+    ],
+    "key_claim": "In Saccharomyces cerevisiae YHP499, galactose-induced VIBHAR_06684 reduces growth (while VIBHAR_05674 causes no toxicity), and wild-type VopS and CopA yield zero transformants in triplicate assays whereas predicted catalytic-site mutants vopS H347A and copA E836D/E838D restore transformation efficiency to empty-vector levels.",
+    "quantitative_or_control_evidence": "Triplicate LiAc transformations (100 ng plasmid DNA): zero colonies for WT VopS and CopA vs empty-vector-comparable colony counts for VopS-H347A and CopA-E836D/E838D (Fig. 5B); 10-fold serial dilutions on 2% glucose vs 2% galactose (n = 3 biological replicates, Fig. 5A).",
+    "section_locator": "Results, Figure 5A-B, pages 9, 34",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Point-mutant catalytic rescues (H347A and E836D/E838D) directly link VopS and CopA lethality in yeast to their predicted enzymatic motifs and identify VIBHAR_06684 as an additional cytotoxic effector."
+    },
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "biorxiv_10.64898_2026.05.26.727984",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.64898/2026.05.26.727984",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.26.727984/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "galactose induction of VIBHAR_06684 led to reduced fitness of yeast cells compared to the",
+      "fields": {
+        "key_claim": {
+          "target_text": "galactose induction of VIBHAR_06684 led to reduced fitness of yeast cells compared to the",
+          "page_number": 9,
+          "id": "prov-3-key_claim",
+          "box": {
+            "x": 0.1144,
+            "y": 0.5465,
+            "width": 0.7318,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.5465,
+              "width": 0.7318,
+              "height": 0.018
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "vopS H347A and copA E836D/E838D. Yeast transformants were obtained with the active site",
+          "page_number": 9,
+          "id": "prov-3-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.1144,
+            "y": 0.7617,
+            "width": 0.7491,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.7617,
+              "width": 0.7491,
+              "height": 0.018
+            }
+          ]
+        },
+        "vibhar_05674_negative": {
+          "target_text": "VIBHAR_05674 did not show any toxicity in yeast (Fig. 5A).",
+          "page_number": 9,
+          "id": "prov-3-vibhar_05674_negative",
+          "box": {
+            "x": 0.2285,
+            "y": 0.5224,
+            "width": 0.4785,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.2285,
+              "y": 0.5224,
+              "width": 0.4785,
+              "height": 0.018
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "CopA, VopS, and VIBHAR_06684.",
+          "normalized": [
+            "VopS",
+            "CopA",
+            "VIBHAR_06684",
+            "VIBHAR_05674"
+          ],
+          "page_number": 9,
+          "id": "prov-3-effector_names",
+          "box": {
+            "x": 0.2871,
+            "y": 0.8578,
+            "width": 0.2822,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.2871,
+              "y": 0.8578,
+              "width": 0.2822,
+              "height": 0.018
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "biorxiv_10.64898_2026.05.26.727984",
+    "preprint_id": "biorxiv_10.64898_2026.05.26.727984",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.26.727984",
+    "pmid": "42244778",
+    "pmcid": "PMC13232531",
+    "epmc_id": "PPR1241202",
+    "server": "biorxiv",
+    "title": "Vibrio campbellii encodes a distinct set of type III secretion system effectors that mediate cytotoxicity in eukaryotic host models",
+    "authors": [
+      "Paul P",
+      "Mass S",
+      "Cohen H",
+      "Bochman ML",
+      "Podicheti R",
+      "Rusch DB",
+      "Gerlic M",
+      "Salomon D",
+      "van Kessel JC"
+    ],
+    "journal": "bioRxiv (preprint)",
+    "pub_date": "2026-05-27",
+    "v1_date": "2026-05-27",
+    "pub_year": 2026,
+    "bacterial_species": "Vibrio campbellii strain BB120 (ATCC BAA-1116)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Crustacea (e.g., shrimp / Artemia brine shrimp)",
+      "Teleostei (marine fish)"
+    ],
+    "assay_systems": [
+      "comparative genomics across 287 complete Vibrio genome assemblies (cd-hit, HMMER, BLASTP, PSI-BLAST)",
+      "RNA-seq (GEO:GSE256368) and RT-qPCR",
+      "VopD and FLAG-tagged effector secretion immunoblots",
+      "label-free quantitative LC-MS/MS secretome proteomics (PRIDE:PXD074406)",
+      "Saccharomyces cerevisiae YHP499 GAL1 expression and transformation assays",
+      "murine C57BL/6 bone marrow-derived macrophages (BMDMs) Incucyte PI cytotoxicity and morphology imaging"
+    ],
+    "claim_id": "biorxiv_10.64898_2026.05.26.727984-C4",
+    "effector_names": [
+      "VopS",
+      "CopA",
+      "VIBHAR_06684",
+      "VIBHAR_05674"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3SS-dependent macrophage cytotoxicity and morphological remodeling, with VopS suppressing rapid macrophage cell death and CopA/VopS contributing differentially to rounding and cellular extensions.",
+    "experimental_methods": [
+      "murine BMDM Incucyte real-time PI uptake cytotoxicity assay",
+      "phase-contrast cell morphology imaging",
+      "VopD secretion control blot"
+    ],
+    "key_claim": "T3SS+ V. campbellii BB120 (ΔluxR) kills ~15% of murine BMDMs within 160 min (abolished in ΔluxR ΔvscC) and induces cell rounding at 1 h, whereas deleting vopS elevates cytotoxicity to ~30% and preserves flat cells, and deleting copA preserves cells with extensions; VopD secretion remains unchanged in ΔvopS and ΔcopA.",
+    "quantitative_or_control_evidence": "Incucyte SX5 PI uptake (MOI 5, 20-min intervals for 160 min, AUC across 3 independent experiments, one-way ANOVA + Tukey; ΔluxR ΔvscC p = 0.0069 and ΔluxR ΔvopS p < 0.0001 vs ΔluxR); VopD secretion unaffected in ΔvopS and ΔcopA (Fig. S6).",
+    "section_locator": "Results, Figure 6A-C, Figure S6, pages 10, 35",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Real-time Incucyte cytotoxicity kinetics and morphology across a full panel of single-effector deletions with T3SS-null and VopD secretion controls delineate distinct functional roles for VopS and CopA in mammalian macrophages."
+    },
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "biorxiv_10.64898_2026.05.26.727984",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.64898/2026.05.26.727984",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.26.727984/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "the deletion of vopS led to enhanced",
+      "fields": {
+        "key_claim": {
+          "target_text": "the deletion of vopS led to enhanced",
+          "page_number": 10,
+          "id": "prov-4-key_claim",
+          "box": {
+            "x": 0.5594,
+            "y": 0.3097,
+            "width": 0.2983,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.5594,
+              "y": 0.3097,
+              "width": 0.2983,
+              "height": 0.018
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "cytotoxicity, reaching ~30% within 160 minutes of infection (Fig. 6A, 6B).",
+          "page_number": 10,
+          "id": "prov-4-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.1144,
+            "y": 0.334,
+            "width": 0.5814,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.334,
+              "width": 0.5814,
+              "height": 0.018
+            }
+          ]
+        },
+        "parental_cytotoxicity": {
+          "target_text": "induced cytotoxicity in ~15% of the cells within 160 minutes (Fig. 6A, 6B).",
+          "page_number": 10,
+          "id": "prov-4-parental_cytotoxicity",
+          "box": {
+            "x": 0.1144,
+            "y": 0.1887,
+            "width": 0.5884,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.1887,
+              "width": 0.5884,
+              "height": 0.018
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Infection with the copA mutant",
+          "normalized": [
+            "VopS",
+            "CopA",
+            "VIBHAR_06684",
+            "VIBHAR_05674"
+          ],
+          "page_number": 10,
+          "id": "prov-4-effector_names",
+          "box": {
+            "x": 0.6061,
+            "y": 0.5734,
+            "width": 0.2472,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.6061,
+              "y": 0.5734,
+              "width": 0.2472,
+              "height": 0.0179
+            }
+          ]
+        },
+        "vopd_control": {
+          "target_text": "Indeed, we observed no change in VopD secretion,",
+          "page_number": 10,
+          "id": "prov-4-vopd_control",
+          "box": {
+            "x": 0.3943,
+            "y": 0.7414,
+            "width": 0.4142,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.3943,
+              "y": 0.7414,
+              "width": 0.4142,
+              "height": 0.0179
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "biorxiv_10.64898_2026.05.26.727984",
+    "preprint_id": "biorxiv_10.64898_2026.05.26.727984",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.05.26.727984",
+    "pmid": "42244778",
+    "pmcid": "PMC13232531",
+    "epmc_id": "PPR1241202",
+    "server": "biorxiv",
+    "title": "Vibrio campbellii encodes a distinct set of type III secretion system effectors that mediate cytotoxicity in eukaryotic host models",
+    "authors": [
+      "Paul P",
+      "Mass S",
+      "Cohen H",
+      "Bochman ML",
+      "Podicheti R",
+      "Rusch DB",
+      "Gerlic M",
+      "Salomon D",
+      "van Kessel JC"
+    ],
+    "journal": "bioRxiv (preprint)",
+    "pub_date": "2026-05-27",
+    "v1_date": "2026-05-27",
+    "pub_year": 2026,
+    "bacterial_species": "Vibrio campbellii strain BB120 (ATCC BAA-1116)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Crustacea (e.g., shrimp / Artemia brine shrimp)",
+      "Teleostei (marine fish)"
+    ],
+    "assay_systems": [
+      "comparative genomics across 287 complete Vibrio genome assemblies (cd-hit, HMMER, BLASTP, PSI-BLAST)",
+      "RNA-seq (GEO:GSE256368) and RT-qPCR",
+      "VopD and FLAG-tagged effector secretion immunoblots",
+      "label-free quantitative LC-MS/MS secretome proteomics (PRIDE:PXD074406)",
+      "Saccharomyces cerevisiae YHP499 GAL1 expression and transformation assays",
+      "murine C57BL/6 bone marrow-derived macrophages (BMDMs) Incucyte PI cytotoxicity and morphology imaging"
+    ],
+    "claim_id": "biorxiv_10.64898_2026.05.26.727984-C5",
+    "effector_names": [
+      "VopS",
+      "CopA",
+      "VIBHAR_06684",
+      "VIBHAR_05674"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Differential evolutionary conservation across Vibrionaceae: VopS and CopA are conserved in Harveyi-clade T3SS+ strains whereas VIBHAR_05674 and VIBHAR_06684 show patchy distribution and homologs in distant fish/marine bacteria.",
+    "experimental_methods": [
+      "cd-hit clustering",
+      "MUSCLE/HMMER profile HMM scanning",
+      "BLASTP and PSI-BLAST homology searches",
+      "iTOL phylogenetic mapping"
+    ],
+    "key_claim": "Across 287 complete Vibrio genome assemblies, Harveyi-clade species conserve the T3SS1-like apparatus (absent in V. natriegens, V. cholerae, V. vulnificus, and V. coralliilyticus); VopS is encoded by nearly all T3SS+ strains (only 3 lacking VopS), CopA is conserved in V. campbellii and relatives (V. owensii, V. harveyi, V. jasicida), and VIBHAR_05674/VIBHAR_06684 are non-conserved within V. campbellii.",
+    "quantitative_or_control_evidence": "287 complete Vibrio assemblies (T3SS+ threshold >= 37/49 homologs; table sums to 102 T3SS+ assemblies, Results text states 100, with 3 lacking VopS); PSI-BLAST (>= 70% coverage, >= 30% identity, E <= 1e-5) finds VIBHAR_06684 homologs in Aeromonas schubertii and Edwardsiella ictaluri and VIBHAR_05674 in V. caribbeanicus and Algicola sagamiensis.",
+    "section_locator": "Results, Figures 1 and 7, Methods, pages 5-6, 10-11, 17-20, 30, 36-37",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Genus-wide comparative genomics across 287 complete genomes distinguishes core conserved effectors (VopS, CopA) from accessory marine-pathogen effectors (VIBHAR_06684, shared with fish pathogen E. ictaluri already in T3Epedia)."
+    },
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "biorxiv_10.64898_2026.05.26.727984",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.64898/2026.05.26.727984",
+      "file_path": "t3epreprints/downloads/10.64898_2026.05.26.727984/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "We observed that VIBHAR_05674 and VIBHAR_06684 are not",
+      "fields": {
+        "key_claim": {
+          "target_text": "We observed that VIBHAR_05674 and VIBHAR_06684 are not",
+          "page_number": 10,
+          "id": "prov-5-key_claim",
+          "box": {
+            "x": 0.3739,
+            "y": 0.8609,
+            "width": 0.5073,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.3739,
+              "y": 0.8609,
+              "width": 0.5073,
+              "height": 0.0179
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Among the strains that were predicted to encode a T3SS structure (100), only",
+          "page_number": 11,
+          "id": "prov-5-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.2553,
+            "y": 0.2828,
+            "width": 0.6228,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.2553,
+              "y": 0.2828,
+              "width": 0.6228,
+              "height": 0.018
+            }
+          ]
+        },
+        "vops_conservation": {
+          "target_text": "3 did not encode a VopS homolog.",
+          "page_number": 11,
+          "id": "prov-5-vops_conservation",
+          "box": {
+            "x": 0.1144,
+            "y": 0.3067,
+            "width": 0.2826,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.3067,
+              "width": 0.2826,
+              "height": 0.018
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "VopS and CopA",
+          "normalized": [
+            "VopS",
+            "CopA",
+            "VIBHAR_06684",
+            "VIBHAR_05674"
+          ],
+          "page_number": 11,
+          "id": "prov-5-effector_names",
+          "box": {
+            "x": 0.7289,
+            "y": 0.211,
+            "width": 0.1355,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.7289,
+              "y": 0.211,
+              "width": 0.1355,
+              "height": 0.018
+            }
+          ]
+        },
+        "dataset_size": {
+          "target_text": "287 publicly available complete Vibrio genome assemblies,",
+          "page_number": 17,
+          "id": "prov-5-dataset_size",
+          "box": {
+            "x": 0.382,
+            "y": 0.7141,
+            "width": 0.5036,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.382,
+              "y": 0.7141,
+              "width": 0.5036,
+              "height": 0.0179
+            }
+          ]
+        }
+      }
+    }
+  }
+]

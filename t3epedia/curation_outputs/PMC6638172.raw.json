@@ -1,0 +1,425 @@
+[
+  {
+    "paper_id": "PMC6638172",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.12724",
+    "pmid": "30073750",
+    "pmcid": "PMC6638172",
+    "title": "The eggplant AG91-25 recognizes the Type III-secreted effector RipAX2 to trigger resistance to bacterial wilt (Ralstonia solanacearum species complex)",
+    "authors": [
+      "Arry Morel",
+      "Jérémy Guinard",
+      "Fabien Lonjon",
+      "Lakshmi Sujeeun",
+      "Patrick Barberis",
+      "Stéphane Genin",
+      "Fabienne Vailleau",
+      "Marie-Christine Daunay",
+      "Jacques Dintinger",
+      "Stéphane Poussier",
+      "Nemo Peeters",
+      "Emmanuel Wicker"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2018-10-16",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum melongena"
+    ],
+    "claim_id": "PMC6638172-C1",
+    "effector_names": [
+      "RipAX2"
+    ],
+    "bacterial_species": "Ralstonia pseudosolanacearum strain GMI1000",
+    "assay_systems": [
+      "native host soil-drenching root inoculation (Solanum melongena AG91-25 and MM738)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Elicits specific resistance (avirulence) to bacterial wilt in eggplant accession AG91-25",
+    "experimental_methods": [
+      "single-effector mutant screen (41 mutants)",
+      "genetic complementation",
+      "soil-drenching root inoculation",
+      "Kaplan-Meier survival analysis"
+    ],
+    "key_claim": "Among 41 single type III effector mutants of R. pseudosolanacearum GMI1000 screened on resistant eggplant AG91-25, only the ripAX2 mutant (GMI1000 ripAX2::pCZ367) causes wilt; wild-type GMI1000 and the complemented strain remain avirulent on AG91-25 while all three wilt susceptible MM738.",
+    "quantitative_or_control_evidence": "41 single effector mutants screened (10^8 CFU/mL, 10 mL per plant; 18 plants per strain in Fig. 1B); ripAX2 mutant caused disease 4 days after inoculation (log-rank P < 0.0001 vs GMI1000 on AG91-25); similar wilting rates on MM738.",
+    "section_locator": "Results, Figure 1A-D, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6638172",
+      "file_path": "t3epedia/downloads/PMC6638172/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "From this screen, only the ripAX2 mutant GMI1000 ripAX2::pCZ367 was found to cause disease on AG91-25 plants.",
+      "fields": {
+        "key_claim": {
+          "target_text": "From this screen, only the ripAX2 mutant GMI1000 ripAX2::pCZ367 was found to cause disease on AG91-25 plants.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "RipAX2",
+          "normalized": [
+            "RipAX2"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "R. pseudosolanacearum GMI1000",
+          "normalized": "Ralstonia pseudosolanacearum strain GMI1000",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "41 single mutants of effectors",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "whereas the ripAX2 mutant caused disease 4 days after inoculation (Fig. 1).",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC6638172",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.12724",
+    "pmid": "30073750",
+    "pmcid": "PMC6638172",
+    "title": "The eggplant AG91-25 recognizes the Type III-secreted effector RipAX2 to trigger resistance to bacterial wilt (Ralstonia solanacearum species complex)",
+    "authors": [
+      "Arry Morel",
+      "Jérémy Guinard",
+      "Fabien Lonjon",
+      "Lakshmi Sujeeun",
+      "Patrick Barberis",
+      "Stéphane Genin",
+      "Fabienne Vailleau",
+      "Marie-Christine Daunay",
+      "Jacques Dintinger",
+      "Stéphane Poussier",
+      "Nemo Peeters",
+      "Emmanuel Wicker"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2018-10-16",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum melongena"
+    ],
+    "claim_id": "PMC6638172-C2",
+    "effector_names": [
+      "RipAX2"
+    ],
+    "bacterial_species": "Ralstonia pseudosolanacearum strain PSS4",
+    "assay_systems": [
+      "native host soil-drenching root inoculation (Solanum melongena AG91-25 and MM738)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Sufficient to convert the AG91-25-virulent strain PSS4 into an avirulent strain triggering AG91-25 resistance",
+    "experimental_methods": [
+      "chromosomal trans-complementation",
+      "soil-drenching root inoculation",
+      "Kaplan-Meier survival analysis"
+    ],
+    "key_claim": "Expressing ripAX2GMI1000 in the naturally ripAX2-lacking, AG91-25-virulent strain PSS4 suppresses wilt on resistant eggplant AG91-25 while preserving virulence on susceptible eggplant MM738.",
+    "quantitative_or_control_evidence": "Soil drenching 10^8 CFU/mL, 10 mL per plant; PSS4::ripAX2 triggered no wilt on AG91-25 (log-rank P = 0.0055 vs PSS4 in Fig. 2B) and still wilted MM738.",
+    "section_locator": "Results, Figure 2A-D, pages 3 and 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6638172",
+      "file_path": "t3epedia/downloads/PMC6638172/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Thus, we established that the expression of ripAX2GMI1000 in an AG91-25 pathogenic strain is sufficient to trigger AG91-25 resistance.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Thus, we established that the expression of ripAX2GMI1000 in an AG91-25 pathogenic strain is sufficient to trigger AG91-25 resistance.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "ripAX2GMI1000",
+          "normalized": [
+            "RipAX2"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "PSS4 strain",
+          "normalized": "Ralstonia pseudosolanacearum strain PSS4",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "This strain was not able to cause disease on AG91-25, but still able to wilt the MM738 susceptible control (Fig. 2).",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The trans-complementation of the AG91-25 pathogenic strain PSS4 by RipAX2 permits AG91-25 resistance.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC6638172",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.12724",
+    "pmid": "30073750",
+    "pmcid": "PMC6638172",
+    "title": "The eggplant AG91-25 recognizes the Type III-secreted effector RipAX2 to trigger resistance to bacterial wilt (Ralstonia solanacearum species complex)",
+    "authors": [
+      "Arry Morel",
+      "Jérémy Guinard",
+      "Fabien Lonjon",
+      "Lakshmi Sujeeun",
+      "Patrick Barberis",
+      "Stéphane Genin",
+      "Fabienne Vailleau",
+      "Marie-Christine Daunay",
+      "Jacques Dintinger",
+      "Stéphane Poussier",
+      "Nemo Peeters",
+      "Emmanuel Wicker"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2018-10-16",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum melongena"
+    ],
+    "claim_id": "PMC6638172-C3",
+    "effector_names": [
+      "RipAX2"
+    ],
+    "bacterial_species": "Ralstonia pseudosolanacearum strain GMI1000",
+    "assay_systems": [
+      "native host soil-drenching root inoculation (Solanum melongena AG91-25)",
+      "native host stem injection (Solanum melongena AG91-25 and MM738)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Restricts stem colonization prior to xylem multiplication following root infection, but fails to prevent multiplication when injected directly into stems",
+    "experimental_methods": [
+      "soil-drenching root inoculation",
+      "direct stem injection",
+      "CFU bacterial load quantification",
+      "Kruskal-Wallis test"
+    ],
+    "key_claim": "After root inoculation of AG91-25, PSS4 and GMI1000 ripAX2::pCZ367 reach high stem loads by 5 dpi while ripAX2-expressing strains are undetectable at 5 and 10 dpi; conversely, direct stem injection bypasses resistance and yields comparable high bacterial loads and wilting across GMI1000, mutant, and complemented strains.",
+    "quantitative_or_control_evidence": "Root inoculation (5 dpi): mean 10.3 (PSS4) and 9.7 (GMI1000 ripAX2::pCZ367) log10 CFU/g FW vs no bacteria detected for PSS4::ripAX2 and complemented GMI1000 at 5 or 10 dpi. Stem injection (10^6 CFU/mL, 10 µL, 3 dpi): no significant difference between strains; wilt in 33% (GMI1000), 53% (mutant), and 40% (complemented) of AG91-25 plants.",
+    "section_locator": "Results, Figures 3A-B and 4A-B, pages 3 and 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6638172",
+      "file_path": "t3epedia/downloads/PMC6638172/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "No bacteria were detected in the stems of plants inoculated with PSS4 expressing ripAX2 and with GMI1000 ripAX2::pCZ367::ripAX2 at 5 or 10 days post-inoculation.",
+      "fields": {
+        "key_claim": {
+          "target_text": "No bacteria were detected in the stems of plants inoculated with PSS4 expressing ripAX2 and with GMI1000 ripAX2::pCZ367::ripAX2 at 5 or 10 days post-inoculation.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "RipAX2",
+          "normalized": [
+            "RipAX2"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia pseudosolanacearum strains GMI1000",
+          "normalized": "Ralstonia pseudosolanacearum strain GMI1000",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "(means of 10.3 and 9.7, respectively; Fig. 3).",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The levels of bacteria were not significantly different between plants injected with GMI1000 and GMI1000 ripAX2::pCZ367",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC6638172",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.12724",
+    "pmid": "30073750",
+    "pmcid": "PMC6638172",
+    "title": "The eggplant AG91-25 recognizes the Type III-secreted effector RipAX2 to trigger resistance to bacterial wilt (Ralstonia solanacearum species complex)",
+    "authors": [
+      "Arry Morel",
+      "Jérémy Guinard",
+      "Fabien Lonjon",
+      "Lakshmi Sujeeun",
+      "Patrick Barberis",
+      "Stéphane Genin",
+      "Fabienne Vailleau",
+      "Marie-Christine Daunay",
+      "Jacques Dintinger",
+      "Stéphane Poussier",
+      "Nemo Peeters",
+      "Emmanuel Wicker"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2018-10-16",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum melongena"
+    ],
+    "claim_id": "PMC6638172-C4",
+    "effector_names": [
+      "RipAX2"
+    ],
+    "bacterial_species": "Ralstonia pseudosolanacearum strain GMI1000",
+    "assay_systems": [
+      "native host soil-drenching root inoculation (Solanum melongena AG91-25 and MM738)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Triggers AG91-25 resistance independently of the E149 residue in its putative zinc-binding (HEXXH/HELIH) motif",
+    "experimental_methods": [
+      "site-directed mutagenesis (E149A)",
+      "chromosomal complementation",
+      "soil-drenching root inoculation",
+      "Kaplan-Meier survival analysis"
+    ],
+    "key_claim": "The RipAX2-E149A point mutation in the conserved putative zinc-binding motif still restores avirulence on AG91-25 eggplant when integrated into both GMI1000 ripAX2::pCZ367 and PSS4 backgrounds, unlike prior findings in Solanum torvum.",
+    "quantitative_or_control_evidence": "Three replicates of 9 plants per strain (~10^8 CFU/mL, 10 mL/plant); log-rank (Mantel-Cox) test: GMI1000 ripAX2::pCZ367 vs RipAX2 P = 0.004 and vs RipAX2-E149A P = 0.009; PSS4 vs PSS4::ripAX2 P < 0.0001 and vs PSS4::ripAX2-E149A P = 0.0003.",
+    "section_locator": "Results, Figure 5A-B, pages 6 and 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6638172",
+      "file_path": "t3epedia/downloads/PMC6638172/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "restored the avirulence phenotype on AG91-25 eggplant (Fig. 5A,B)",
+      "fields": {
+        "key_claim": {
+          "target_text": "restored the avirulence phenotype on AG91-25 eggplant (Fig. 5A,B)",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "RipAX2-E149A",
+          "normalized": [
+            "RipAX2"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "GMI1000 ripAX2::pCZ367",
+          "normalized": "Ralstonia pseudosolanacearum strain GMI1000",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "(P values of 0.004 and 0.009, respectively).",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Strains complemented with RipAX2 mutated in the putative zinc-finger domain (point mutation E149A) were not able to trigger disease on AG91-25 eggplants.",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC6638172",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.12724",
+    "pmid": "30073750",
+    "pmcid": "PMC6638172",
+    "title": "The eggplant AG91-25 recognizes the Type III-secreted effector RipAX2 to trigger resistance to bacterial wilt (Ralstonia solanacearum species complex)",
+    "authors": [
+      "Arry Morel",
+      "Jérémy Guinard",
+      "Fabien Lonjon",
+      "Lakshmi Sujeeun",
+      "Patrick Barberis",
+      "Stéphane Genin",
+      "Fabienne Vailleau",
+      "Marie-Christine Daunay",
+      "Jacques Dintinger",
+      "Stéphane Poussier",
+      "Nemo Peeters",
+      "Emmanuel Wicker"
+    ],
+    "journal": "Molecular plant pathology",
+    "pub_date": "2018-10-16",
+    "pub_year": 2018,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum melongena"
+    ],
+    "claim_id": "PMC6638172-C5",
+    "effector_names": [
+      "RipAX2"
+    ],
+    "bacterial_species": "Ralstonia solanacearum species complex (R. pseudosolanacearum, R. solanacearum, R. syzygii)",
+    "assay_systems": [
+      "PCR amplicon sequencing and comparative genomics (RSSC world collection and RalstoT3E genomes)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Population prevalence and allelic diversity across RSSC phylotypes",
+    "experimental_methods": [
+      "PCR screening",
+      "Sanger sequencing",
+      "comparative genomics (RalstoT3E)",
+      "chi-square test",
+      "MUSCLE/FastTree alignment"
+    ],
+    "key_claim": "ripAX2 is present in 68.1% (62/91) of the screened RSSC world collection and 31.1% (23/74) of RalstoT3E genomes, preferentially associated with R. pseudosolanacearum phylotype I and absent in R. syzygii phylotype IV; among 19 alleles (11 non-functional, 8 likely functional), RipAX2GMI1000 (HapAA22) is the most prevalent.",
+    "quantitative_or_control_evidence": "Collection (n = 91): phylotype I 54/66 (81.8%, P = 0.017), IIA 4/9 (44.4%), IIB 0/10 (0%, P < 0.0001), III 4/6 (66.7%). Genomes (n = 74): phylotype I 14/27 (51.9%, P = 0.019), IV 0/15 (0%, P = 0.009). RipAX2GMI1000 present in phylotype I (n = 40) and IIA (n = 1).",
+    "section_locator": "Results, Table 1 and Figure 6, pages 6-7 and 9-10",
+    "data_accessions_or_code": [
+      "GenBank:MF055715-MF055746"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC6638172",
+      "file_path": "t3epedia/downloads/PMC6638172/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "The ripAX2 gene was successfully amplified and sequenced in 68.1% of the world RSSC collection considered (n = 91).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The ripAX2 gene was successfully amplified and sequenced in 68.1% of the world RSSC collection considered (n = 91).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "RipAX2",
+          "normalized": [
+            "RipAX2"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Ralstonia solanacearum species complex (RSSC)",
+          "normalized": "Ralstonia solanacearum species complex (R. pseudosolanacearum, R. solanacearum, R. syzygii)",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "I 12 (18.2) 54 (81.8) 66 (72.5) 0.017*",
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Amongst the eight probably functional alleles, RipAX2GMI1000 (coded HapAA22; Table S5, see Supporting Information) was the most prevalent",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

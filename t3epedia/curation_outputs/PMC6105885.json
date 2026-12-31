@@ -1,0 +1,1046 @@
+[
+  {
+    "claim_id": "PMC6105885-C1",
+    "paper_id": "PMC6105885",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/iai.00233-18",
+    "pmid": "29986890",
+    "pmcid": "PMC6105885",
+    "title": "Edwardsiella piscicida Type III Secretion System Effector EseK Inhibits Mitogen-Activated Protein Kinase Phosphorylation and Promotes Bacterial Colonization in Zebrafish Larvae.",
+    "authors": [
+      "Huifang Cao",
+      "Fajun Han",
+      "Jinchao Tan",
+      "Mingyu Hou",
+      "Yuanxing Zhang",
+      "Dahai Yang",
+      "Qin Liu"
+    ],
+    "journal": "Infection and immunity",
+    "pub_date": "2018-08-22",
+    "pub_year": 2018,
+    "effector_names": [
+      "EseK"
+    ],
+    "bacterial_species": "Edwardsiella piscicida EIB202",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "fish (including farmed turbot)",
+      "Danio rerio"
+    ],
+    "assay_systems": [
+      "mammalian epithelial cell infection (HeLa, MOI 100)"
+    ],
+    "host_targets_or_substrates": [
+      "p38",
+      "JNK",
+      "ERK1/2"
+    ],
+    "biochemical_activity_or_function": "Inhibits host MAPK (p38, JNK, ERK1/2) phosphorylation during infection",
+    "experimental_methods": [
+      "in-frame deletion mutagenesis",
+      "genetic complementation",
+      "HeLa infection assay",
+      "Western blotting with densitometry"
+    ],
+    "key_claim": "During HeLa cell infection (3 hpi, MOI 100), Edwardsiella piscicida EIB202 EseK suppresses phosphorylation of p38, JNK, and ERK1/2; deleting eseK increases phospho-MAPK levels and complementation with pUEseK reverses this activation.",
+    "quantitative_or_control_evidence": "Relative immunoblot band intensities normalized to delta-eseK = 100 (Fig. 1A, representative of 3 independent experiments): p-p38alpha EIB202=40.7 vs delta-eseK=100 vs delta-eseK/pUEseK=47.6 (Blank=5.5); p-JNK 57.7 vs 100 vs 57.6 (Blank=47.5); p-ERK1/2 29.7 vs 100 vs 43.7 (Blank=6.70).",
+    "section_locator": "Results, Figure 1A, pages 2-3",
+    "data_accessions_or_code": [
+      "CCTCC:M208068"
+    ],
+    "provenance": {
+      "id": "prov-PMC6105885-C1",
+      "paper_id": "PMC6105885",
+      "oa_status": "bronze",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC6105885/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "Simultaneously, complementation with pUEseK counteracted the activation of MAPKs in \u0394eseK mutant-infected cells (Fig. 1A and S2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Simultaneously, complementation with pUEseK counteracted the activation of MAPKs in \u0394eseK mutant-infected cells (Fig. 1A and S2).",
+          "page_number": 2,
+          "id": "prov-1-key_claim",
+          "box": {
+            "x": 0.088,
+            "y": 0.8597,
+            "width": 0.5643,
+            "height": 0.031
+          },
+          "rects": [
+            {
+              "x": 0.1512,
+              "y": 0.8597,
+              "width": 0.5011,
+              "height": 0.0156
+            },
+            {
+              "x": 0.088,
+              "y": 0.875,
+              "width": 0.3513,
+              "height": 0.0157
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EseK",
+          "normalized": [
+            "EseK"
+          ],
+          "page_number": 2,
+          "id": "prov-1-effector_names",
+          "box": {
+            "x": 0.1034,
+            "y": 0.6294,
+            "width": 0.0471,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.1034,
+              "y": 0.6294,
+              "width": 0.0471,
+              "height": 0.0313
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida",
+          "normalized": "Edwardsiella piscicida EIB202",
+          "page_number": 1,
+          "id": "prov-1-bacterial_species",
+          "box": {
+            "x": 0.0829,
+            "y": 0.156,
+            "width": 0.2936,
+            "height": 0.0255
+          },
+          "rects": [
+            {
+              "x": 0.0829,
+              "y": 0.156,
+              "width": 0.2936,
+              "height": 0.0255
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data are representative of those from three independent experiments.",
+          "page_number": 3,
+          "id": "prov-1-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.114,
+            "y": 0.8919,
+            "width": 0.5799,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.114,
+              "y": 0.8922,
+              "width": 0.5799,
+              "height": 0.0251
+            },
+            {
+              "x": 0.5542,
+              "y": 0.8919,
+              "width": 0.0975,
+              "height": 0.0139
+            },
+            {
+              "x": 0.1275,
+              "y": 0.9035,
+              "width": 0.0801,
+              "height": 0.0138
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "phosphorylation levels of p38, JNK, and ERK1/2",
+          "normalized": [
+            "p38",
+            "JNK",
+            "ERK1/2"
+          ],
+          "page_number": 2,
+          "id": "prov-1-host_targets_or_substrates",
+          "box": {
+            "x": 0.1071,
+            "y": 0.5074,
+            "width": 0.528,
+            "height": 0.0306
+          },
+          "rects": [
+            {
+              "x": 0.5026,
+              "y": 0.5074,
+              "width": 0.1324,
+              "height": 0.0153
+            },
+            {
+              "x": 0.1071,
+              "y": 0.5228,
+              "width": 0.0147,
+              "height": 0.0153
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "EseK inhibited the phosphorylation of MAPKs in mammalian cells.",
+          "page_number": 2,
+          "id": "prov-1-biochemical_activity_or_function",
+          "box": {
+            "x": 0.1034,
+            "y": 0.6294,
+            "width": 0.469,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.1034,
+              "y": 0.6294,
+              "width": 0.0471,
+              "height": 0.0313
+            },
+            {
+              "x": 0.1183,
+              "y": 0.6451,
+              "width": 0.4541,
+              "height": 0.0156
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6105885-C2",
+    "paper_id": "PMC6105885",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/iai.00233-18",
+    "pmid": "29986890",
+    "pmcid": "PMC6105885",
+    "title": "Edwardsiella piscicida Type III Secretion System Effector EseK Inhibits Mitogen-Activated Protein Kinase Phosphorylation and Promotes Bacterial Colonization in Zebrafish Larvae.",
+    "authors": [
+      "Huifang Cao",
+      "Fajun Han",
+      "Jinchao Tan",
+      "Mingyu Hou",
+      "Yuanxing Zhang",
+      "Dahai Yang",
+      "Qin Liu"
+    ],
+    "journal": "Infection and immunity",
+    "pub_date": "2018-08-22",
+    "pub_year": 2018,
+    "effector_names": [
+      "EseK"
+    ],
+    "bacterial_species": "Edwardsiella piscicida EIB202",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "fish (including farmed turbot)",
+      "Danio rerio"
+    ],
+    "assay_systems": [
+      "HEK293T cell transfection with TNF-alpha stimulation"
+    ],
+    "host_targets_or_substrates": [
+      "p38",
+      "JNK",
+      "ERK1/2"
+    ],
+    "biochemical_activity_or_function": "Directly inhibits TNF-alpha-induced phosphorylation of MAPKs without affecting upstream MAP2Ks (MEK1/2, MKK3/6, MKK4, MKK7)",
+    "experimental_methods": [
+      "calcium phosphate transfection",
+      "serum starvation",
+      "TNF-alpha stimulation",
+      "Western blotting with densitometry"
+    ],
+    "key_claim": "Ectopic expression of EseK-HA alone in HEK293T cells inhibits TNF-alpha-induced phosphorylation of p38, JNK, and ERK1/2 without affecting phosphorylation of upstream MAP2Ks (MEK1/2, MKK3/6, MKK4, and MKK7).",
+    "quantitative_or_control_evidence": "Relative intensities vs TNF-alpha-stimulated Blank = 100 (representative of 3 independent experiments): Fig. 1B (24h+16h) p-p38alpha pCDH=124.3 vs pCEseK=47.0, p-JNK 91.9 vs 15.0, p-ERK1/2 83.3 vs 14.6; (36h+16h) p-p38alpha 114.1 vs 64.1, p-JNK 89.7 vs 30.7, p-ERK1/2 155.1 vs 51.8; Fig. 1C p-p38alpha 108.8 vs 56.5, p-JNK 103 vs 69.4, p-ERK1/2 101.5 vs 31.1; upstream pMKK3/6, pMKK4, pMKK7, pMEK1/2 unchanged.",
+    "section_locator": "Results, Figure 1B-C, pages 2-4",
+    "data_accessions_or_code": [
+      "CCTCC:M208068"
+    ],
+    "provenance": {
+      "id": "prov-PMC6105885-C2",
+      "paper_id": "PMC6105885",
+      "oa_status": "bronze",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC6105885/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "EseK did not affect the activation of MEK1/2, MKK3/6, MKK4, or MKK7 (Fig. 1C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "EseK did not affect the activation of MEK1/2, MKK3/6, MKK4, or MKK7 (Fig. 1C).",
+          "page_number": 4,
+          "id": "prov-2-key_claim",
+          "box": {
+            "x": 0.1124,
+            "y": 0.1714,
+            "width": 0.5317,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.1124,
+              "y": 0.1714,
+              "width": 0.5317,
+              "height": 0.0157
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EseK",
+          "normalized": [
+            "EseK"
+          ],
+          "page_number": 4,
+          "id": "prov-2-effector_names",
+          "box": {
+            "x": 0.1888,
+            "y": 0.1563,
+            "width": 0.0145,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.1888,
+              "y": 0.1563,
+              "width": 0.0145,
+              "height": 0.0153
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida",
+          "normalized": "Edwardsiella piscicida EIB202",
+          "page_number": 1,
+          "id": "prov-2-bacterial_species",
+          "box": {
+            "x": 0.0829,
+            "y": 0.156,
+            "width": 0.2936,
+            "height": 0.0255
+          },
+          "rects": [
+            {
+              "x": 0.0829,
+              "y": 0.156,
+              "width": 0.2936,
+              "height": 0.0255
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "decreased phosphorylation levels of the MAPKs",
+          "page_number": 2,
+          "id": "prov-2-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.1124,
+            "y": 0.9056,
+            "width": 0.5318,
+            "height": 0.0309
+          },
+          "rects": [
+            {
+              "x": 0.1124,
+              "y": 0.9056,
+              "width": 0.5318,
+              "height": 0.0309
+            },
+            {
+              "x": 0.1282,
+              "y": 0.9208,
+              "width": 0.2482,
+              "height": 0.0157
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "targets MAPKs and directly inhibits their phosphorylation in mammalian cells.",
+          "normalized": [
+            "p38",
+            "JNK",
+            "ERK1/2"
+          ],
+          "page_number": 4,
+          "id": "prov-2-host_targets_or_substrates",
+          "box": {
+            "x": 0.1103,
+            "y": 0.2027,
+            "width": 0.505,
+            "height": 0.0158
+          },
+          "rects": [
+            {
+              "x": 0.1103,
+              "y": 0.2027,
+              "width": 0.505,
+              "height": 0.0158
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "did not affect the activation of MEK1/2, MKK3/6, MKK4, or MKK7",
+          "page_number": 4,
+          "id": "prov-2-biochemical_activity_or_function",
+          "box": {
+            "x": 0.1421,
+            "y": 0.1714,
+            "width": 0.4312,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.1421,
+              "y": 0.1714,
+              "width": 0.4312,
+              "height": 0.0157
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6105885-C3",
+    "paper_id": "PMC6105885",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/iai.00233-18",
+    "pmid": "29986890",
+    "pmcid": "PMC6105885",
+    "title": "Edwardsiella piscicida Type III Secretion System Effector EseK Inhibits Mitogen-Activated Protein Kinase Phosphorylation and Promotes Bacterial Colonization in Zebrafish Larvae.",
+    "authors": [
+      "Huifang Cao",
+      "Fajun Han",
+      "Jinchao Tan",
+      "Mingyu Hou",
+      "Yuanxing Zhang",
+      "Dahai Yang",
+      "Qin Liu"
+    ],
+    "journal": "Infection and immunity",
+    "pub_date": "2018-08-22",
+    "pub_year": 2018,
+    "effector_names": [
+      "EseK"
+    ],
+    "bacterial_species": "Edwardsiella piscicida EIB202",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "fish (including farmed turbot)",
+      "Danio rerio"
+    ],
+    "assay_systems": [
+      "zebrafish fibroblast cell infection (ZF4, MOI 100)",
+      "native-class fish host in vivo infection (Danio rerio larvae yolk-sac microinjection)"
+    ],
+    "host_targets_or_substrates": [
+      "p38",
+      "JNK",
+      "ERK1/2"
+    ],
+    "biochemical_activity_or_function": "Inhibits phosphorylation of p38, JNK, and ERK1/2 (not MAP2Ks) in fish cells and zebrafish larvae in vivo",
+    "experimental_methods": [
+      "ZF4 infection assay",
+      "zebrafish larva microinjection",
+      "pharmacological MAPK inhibition",
+      "Western blotting with densitometry"
+    ],
+    "key_claim": "EseK suppresses phosphorylation of p38, JNK, and ERK1/2\u2014without altering upstream MAP2Ks\u2014in zebrafish ZF4 fibroblasts (3 hpi) and zebrafish larvae (50 CFU yolk-sac microinjection, 18 hpi), and specific inhibitors (SB202190, SP600125, U0126-EtOH) block the respective delta-eseK-induced MAPK phosphorylations.",
+    "quantitative_or_control_evidence": "Densitometry normalized to delta-eseK = 100 (n=5 larvae sampled/group, representative of 3 independent experiments): Fig. 2A (ZF4) p-p38alpha EIB202=56.4 vs 100 vs comp=28.3; p-JNK 36.3 vs 100 vs 26.5; p-ERK1/2 53.5 vs 100 vs 48.6. Fig. 2B (larvae, 50 CFU, 18 hpi) p-p38alpha 52.8 vs 100 vs 45.9; p-JNK 7.00 vs 100 vs 51.8; p-ERK1/2 54.0 vs 100 vs 58.9. Fig. 2C (inhibitors vs DMSO) p-p38 27.5 vs 104.6; p-JNK 62.5 vs 107.2; p-ERK1/2 54.5 vs 91.4.",
+    "section_locator": "Results, Figure 2A-C, pages 4-5",
+    "data_accessions_or_code": [
+      "CCTCC:M208068"
+    ],
+    "provenance": {
+      "id": "prov-PMC6105885-C3",
+      "paper_id": "PMC6105885",
+      "oa_status": "bronze",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC6105885/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Together, these findings suggest that the T3SS effector EseK inhibits the phosphorylation of MAPKs but not that of the MAP2Ks in both ZF4 cells and zebrafish larvae in vivo.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Together, these findings suggest that the T3SS effector EseK inhibits the phosphorylation of MAPKs but not that of the MAP2Ks in both ZF4 cells and zebrafish larvae in vivo.",
+          "page_number": 4,
+          "id": "prov-3-key_claim",
+          "box": {
+            "x": 0.088,
+            "y": 0.5618,
+            "width": 0.5592,
+            "height": 0.0469
+          },
+          "rects": [
+            {
+              "x": 0.3641,
+              "y": 0.5618,
+              "width": 0.2831,
+              "height": 0.0158
+            },
+            {
+              "x": 0.088,
+              "y": 0.5773,
+              "width": 0.5106,
+              "height": 0.0159
+            },
+            {
+              "x": 0.0953,
+              "y": 0.5931,
+              "width": 0.3076,
+              "height": 0.0156
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EseK",
+          "normalized": [
+            "EseK"
+          ],
+          "page_number": 4,
+          "id": "prov-3-effector_names",
+          "box": {
+            "x": 0.166,
+            "y": 0.5777,
+            "width": 0.035,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.166,
+              "y": 0.5777,
+              "width": 0.035,
+              "height": 0.0153
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida",
+          "normalized": "Edwardsiella piscicida EIB202",
+          "page_number": 1,
+          "id": "prov-3-bacterial_species",
+          "box": {
+            "x": 0.0829,
+            "y": 0.156,
+            "width": 0.2936,
+            "height": 0.0255
+          },
+          "rects": [
+            {
+              "x": 0.0829,
+              "y": 0.156,
+              "width": 0.2936,
+              "height": 0.0255
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "injected into the yolk sac of zebrafish larvae at 50 CFU per fish. At 18 h after infection, 5 zebrafish larvae were sampled from each group",
+          "page_number": 4,
+          "id": "prov-3-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.0829,
+            "y": 0.4063,
+            "width": 0.5694,
+            "height": 0.0465
+          },
+          "rects": [
+            {
+              "x": 0.0829,
+              "y": 0.4063,
+              "width": 0.5694,
+              "height": 0.0311
+            },
+            {
+              "x": 0.0829,
+              "y": 0.4215,
+              "width": 0.5694,
+              "height": 0.0313
+            },
+            {
+              "x": 0.1019,
+              "y": 0.4371,
+              "width": 0.17,
+              "height": 0.0157
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "SB202190, SP600125, and U0126-EtOH inhibited the p38, JNK, and ERK1/2 phosphorylation",
+          "normalized": [
+            "p38",
+            "JNK",
+            "ERK1/2"
+          ],
+          "page_number": 4,
+          "id": "prov-3-host_targets_or_substrates",
+          "box": {
+            "x": 0.1165,
+            "y": 0.531,
+            "width": 0.5186,
+            "height": 0.0311
+          },
+          "rects": [
+            {
+              "x": 0.1165,
+              "y": 0.531,
+              "width": 0.5186,
+              "height": 0.0309
+            },
+            {
+              "x": 0.1292,
+              "y": 0.5455,
+              "width": 0.3637,
+              "height": 0.0166
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "inhibits the phosphorylation of MAPKs but not that of the MAP2Ks",
+          "page_number": 4,
+          "id": "prov-3-biochemical_activity_or_function",
+          "box": {
+            "x": 0.2468,
+            "y": 0.5773,
+            "width": 0.3519,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.2468,
+              "y": 0.5773,
+              "width": 0.3519,
+              "height": 0.0159
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6105885-C4",
+    "paper_id": "PMC6105885",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/iai.00233-18",
+    "pmid": "29986890",
+    "pmcid": "PMC6105885",
+    "title": "Edwardsiella piscicida Type III Secretion System Effector EseK Inhibits Mitogen-Activated Protein Kinase Phosphorylation and Promotes Bacterial Colonization in Zebrafish Larvae.",
+    "authors": [
+      "Huifang Cao",
+      "Fajun Han",
+      "Jinchao Tan",
+      "Mingyu Hou",
+      "Yuanxing Zhang",
+      "Dahai Yang",
+      "Qin Liu"
+    ],
+    "journal": "Infection and immunity",
+    "pub_date": "2018-08-22",
+    "pub_year": 2018,
+    "effector_names": [
+      "EseK"
+    ],
+    "bacterial_species": "Edwardsiella piscicida EIB202",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "fish (including farmed turbot)",
+      "Danio rerio"
+    ],
+    "assay_systems": [
+      "HeLa cell infection",
+      "ZF4 cell infection",
+      "Danio rerio larvae microinjection"
+    ],
+    "host_targets_or_substrates": [
+      "TNF-alpha (downstream cytokine transcript)",
+      "p38",
+      "JNK",
+      "ERK1/2"
+    ],
+    "biochemical_activity_or_function": "Attenuates host TNF-alpha transcription (not IL-6 or IFN-gamma) in a MAPK-dependent manner",
+    "experimental_methods": [
+      "quantitative real-time PCR",
+      "pharmacological MAPK inhibition",
+      "one-way ANOVA"
+    ],
+    "key_claim": "EseK specifically inhibits TNF-alpha mRNA induction\u2014without significantly altering IL-6 or IFN-gamma transcripts\u2014in infected HeLa cells, ZF4 cells, and zebrafish larvae, and pretreating larvae with 50 uM p38, JNK, or ERK1/2 inhibitors suppresses delta-eseK-enhanced TNF-alpha expression.",
+    "quantitative_or_control_evidence": "qRT-PCR normalized to beta-actin vs PBS control (n=3 biological samples, 3 technical replicates, representative of 3 experiments; one-way ANOVA, *P<0.05, **P<0.01 vs delta-eseK): Fig. 3A-C delta-eseK increased TNF-alpha ~3-4-fold over PBS vs ~1.7-2.3-fold for EIB202 and pUEseK-complemented strain; Fig. 3D 50 uM SB202190 (*), SP600125 (**), and U0126-EtOH (*) reduced delta-eseK TNF-alpha induction while DMSO was ns.",
+    "section_locator": "Results, Figure 3A-D, pages 4 and 6",
+    "data_accessions_or_code": [
+      "CCTCC:M208068"
+    ],
+    "provenance": {
+      "id": "prov-PMC6105885-C4",
+      "paper_id": "PMC6105885",
+      "oa_status": "bronze",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC6105885/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "In contrast, no significant differences in IL-6 and IFN- transcript levels were observed between EIB202- and \u0394eseK mutant-infected cells (Fig. S4).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The MAPK inhibitor impaired \u0394eseK mutant-enhanced TNF- transcription in zebrafish larvae compared to the controls (Fig. 3D).",
+          "page_number": 4,
+          "id": "prov-4-key_claim",
+          "box": {
+            "x": 0.0865,
+            "y": 0.8901,
+            "width": 0.5582,
+            "height": 0.0465
+          },
+          "rects": [
+            {
+              "x": 0.5652,
+              "y": 0.8901,
+              "width": 0.0796,
+              "height": 0.0153
+            },
+            {
+              "x": 0.1239,
+              "y": 0.9054,
+              "width": 0.2785,
+              "height": 0.0156
+            },
+            {
+              "x": 0.4836,
+              "y": 0.9057,
+              "width": 0.1386,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0865,
+              "y": 0.9212,
+              "width": 0.1902,
+              "height": 0.0153
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EseK",
+          "normalized": [
+            "EseK"
+          ],
+          "page_number": 4,
+          "id": "prov-4-effector_names",
+          "box": {
+            "x": 0.4267,
+            "y": 0.5933,
+            "width": 0.0181,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.4267,
+              "y": 0.5933,
+              "width": 0.0181,
+              "height": 0.0153
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida",
+          "normalized": "Edwardsiella piscicida EIB202",
+          "page_number": 1,
+          "id": "prov-4-bacterial_species",
+          "box": {
+            "x": 0.0829,
+            "y": 0.156,
+            "width": 0.2936,
+            "height": 0.0255
+          },
+          "rects": [
+            {
+              "x": 0.0829,
+              "y": 0.156,
+              "width": 0.2936,
+              "height": 0.0255
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The data are presented as the mean SD for triplicate samples per experimental condition (n 3 per experimental condition with 3 technical replicates)",
+          "page_number": 6,
+          "id": "prov-4-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.113,
+            "y": 0.6171,
+            "width": 0.6965,
+            "height": 0.0267
+          },
+          "rects": [
+            {
+              "x": 0.113,
+              "y": 0.6171,
+              "width": 0.6965,
+              "height": 0.0263
+            },
+            {
+              "x": 0.1203,
+              "y": 0.6286,
+              "width": 0.3613,
+              "height": 0.0152
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "expression of TNF-",
+          "normalized": [
+            "TNF-alpha"
+          ],
+          "page_number": 4,
+          "id": "prov-4-host_targets_or_substrates",
+          "box": {
+            "x": 0.1648,
+            "y": 0.7963,
+            "width": 0.1238,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.1648,
+              "y": 0.7963,
+              "width": 0.1238,
+              "height": 0.0156
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "EseK-mediated MAPK inhibition significantly decreased the transcription of TNF-",
+          "page_number": 5,
+          "id": "prov-4-biochemical_activity_or_function",
+          "box": {
+            "x": 0.0829,
+            "y": 0.7824,
+            "width": 0.5694,
+            "height": 0.0309
+          },
+          "rects": [
+            {
+              "x": 0.2527,
+              "y": 0.7824,
+              "width": 0.3996,
+              "height": 0.0158
+            },
+            {
+              "x": 0.0829,
+              "y": 0.7976,
+              "width": 0.1421,
+              "height": 0.0157
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6105885-C5",
+    "paper_id": "PMC6105885",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/iai.00233-18",
+    "pmid": "29986890",
+    "pmcid": "PMC6105885",
+    "title": "Edwardsiella piscicida Type III Secretion System Effector EseK Inhibits Mitogen-Activated Protein Kinase Phosphorylation and Promotes Bacterial Colonization in Zebrafish Larvae.",
+    "authors": [
+      "Huifang Cao",
+      "Fajun Han",
+      "Jinchao Tan",
+      "Mingyu Hou",
+      "Yuanxing Zhang",
+      "Dahai Yang",
+      "Qin Liu"
+    ],
+    "journal": "Infection and immunity",
+    "pub_date": "2018-08-22",
+    "pub_year": 2018,
+    "effector_names": [
+      "EseK"
+    ],
+    "bacterial_species": "Edwardsiella piscicida EIB202",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "fish (including farmed turbot)",
+      "Danio rerio"
+    ],
+    "assay_systems": [
+      "Danio rerio larvae yolk-sac microinjection colonization assay"
+    ],
+    "host_targets_or_substrates": [
+      "p38",
+      "JNK",
+      "ERK1/2"
+    ],
+    "biochemical_activity_or_function": "MAPK-dependent modulation of bacterial burden/clearance in zebrafish larvae",
+    "experimental_methods": [
+      "zebrafish larva microinjection",
+      "pharmacological MAPK inhibition",
+      "CFU plating on DHL-colistin plates",
+      "one-way ANOVA"
+    ],
+    "key_claim": "In zebrafish larvae injected with 50 CFU, delta-eseK shows whole-larva bacterial loads not statistically different from wild-type EIB202 across 6-48 hpi (Fig. 4A, all ns; complemented strain omitted from plot), whereas pharmacological inhibition of p38, JNK, or ERK1/2 significantly alters (plotted as higher in Fig. 4B, contradicting text 'decreased' on p. 6) delta-eseK bacterial burden at 24-48 hpi.",
+    "quantitative_or_control_evidence": "Combined means of 3 separate experiments (5 larvae/group/time point, 50 CFU/fish; one-way ANOVA): Fig. 4A EIB202 vs delta-eseK ns at 6, 12, 24, 36, 48 hpi. Fig. 4B plotted CFU/larva increased with MAPK inhibitors vs delta-eseK (DMSO ns at all times; 24 hpi: SP600125 *, U0126-EtOH **; 36 hpi: all three ***; 48 hpi: all three **; note internal source discrepancy: Results text p. 6 writes 'decreased').",
+    "section_locator": "Results, Figure 4A-B, pages 5-7",
+    "data_accessions_or_code": [
+      "CCTCC:M208068"
+    ],
+    "provenance": {
+      "id": "prov-PMC6105885-C5",
+      "paper_id": "PMC6105885",
+      "oa_status": "bronze",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC6105885/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "The \u0394eseK mutant showed a trend of bacterial colonization in whole zebrafish larvae similar to that of the wild-type and complemented strains, and the difference was not statistically significant (Fig. 4A)",
+      "fields": {
+        "key_claim": {
+          "target_text": "The \u0394eseK mutant showed a trend of bacterial colonization in whole zebrafish larvae similar to that of the wild-type and complemented strains, and the difference was not statistically significant (Fig. 4A)",
+          "page_number": 5,
+          "id": "prov-5-key_claim",
+          "box": {
+            "x": 0.0984,
+            "y": 0.8597,
+            "width": 0.5489,
+            "height": 0.0616
+          },
+          "rects": [
+            {
+              "x": 0.5329,
+              "y": 0.8597,
+              "width": 0.1144,
+              "height": 0.0156
+            },
+            {
+              "x": 0.1173,
+              "y": 0.875,
+              "width": 0.5273,
+              "height": 0.0156
+            },
+            {
+              "x": 0.1272,
+              "y": 0.8906,
+              "width": 0.0431,
+              "height": 0.0153
+            },
+            {
+              "x": 0.2584,
+              "y": 0.8903,
+              "width": 0.3889,
+              "height": 0.0156
+            },
+            {
+              "x": 0.0984,
+              "y": 0.9058,
+              "width": 0.0456,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EseK",
+          "normalized": [
+            "EseK"
+          ],
+          "page_number": 5,
+          "id": "prov-5-effector_names",
+          "box": {
+            "x": 0.2527,
+            "y": 0.7824,
+            "width": 0.103,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.2527,
+              "y": 0.7824,
+              "width": 0.103,
+              "height": 0.0156
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Edwardsiella piscicida",
+          "normalized": "Edwardsiella piscicida EIB202",
+          "page_number": 1,
+          "id": "prov-5-bacterial_species",
+          "box": {
+            "x": 0.0829,
+            "y": 0.156,
+            "width": 0.2936,
+            "height": 0.0255
+          },
+          "rects": [
+            {
+              "x": 0.0829,
+              "y": 0.156,
+              "width": 0.2936,
+              "height": 0.0255
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Five zebrafish were used per group per time point. Fish were injected with 50 CFU per fish and then sacrificed at 6 h, 12 h, 24 h, 36 h, and 48 h after infection.",
+          "page_number": 7,
+          "id": "prov-5-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.0829,
+            "y": 0.4684,
+            "width": 0.5694,
+            "height": 0.0253
+          },
+          "rects": [
+            {
+              "x": 0.3203,
+              "y": 0.4684,
+              "width": 0.332,
+              "height": 0.0139
+            },
+            {
+              "x": 0.0829,
+              "y": 0.4798,
+              "width": 0.4915,
+              "height": 0.0139
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "EseK-mediated MAPK inhibition promotes E. piscicida infection in vivo.",
+          "page_number": 6,
+          "id": "prov-5-biochemical_activity_or_function",
+          "box": {
+            "x": 0.0829,
+            "y": 0.77,
+            "width": 0.5648,
+            "height": 0.0306
+          },
+          "rects": [
+            {
+              "x": 0.611,
+              "y": 0.77,
+              "width": 0.0367,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0829,
+              "y": 0.7851,
+              "width": 0.4339,
+              "height": 0.0156
+            }
+          ]
+        }
+      }
+    }
+  }
+]

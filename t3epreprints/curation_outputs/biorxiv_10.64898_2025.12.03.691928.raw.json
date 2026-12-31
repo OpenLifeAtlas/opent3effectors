@@ -1,0 +1,438 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2025.12.03.691928-C1",
+    "paper_id": "biorxiv_10.64898_2025.12.03.691928",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2025.12.03.691928",
+    "server": "biorxiv",
+    "v1_date": "2025-12-04",
+    "pub_date": "2025-12-04",
+    "pub_year": 2025,
+    "title": "A Type III secretion system effector evolved to be mechanically labile and initiate unfolding from the N-terminus",
+    "authors": [
+      "DaPron KE",
+      "Plastow AM",
+      "Fink MR",
+      "Dzuba B",
+      "LeBlanc M-A",
+      "Perkins TT",
+      "Tajkhorshid E",
+      "Sousa MC"
+    ],
+    "effector_names": [
+      "NleC"
+    ],
+    "bacterial_species": "Escherichia coli (enterohemorrhagic E. coli, EHEC)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in vitro AFM-based single-molecule force spectroscopy (SMFS)",
+      "ybbr-ddFLN4-NleC-dockerin polyprotein stretched by cohesin-coated FIB-modified cantilever"
+    ],
+    "host_targets_or_substrates": [
+      "NF-κB (literature context)"
+    ],
+    "biochemical_activity_or_function": "Mechanical lability of the zinc-dependent metalloprotease T3SS effector NleC under low pulling forces with heterogeneous unfolding intermediates",
+    "experimental_methods": [
+      "AFM single-molecule force spectroscopy (Cypher ES, 50 kHz digitized)",
+      "focused-ion-beam-modified cantilevers",
+      "sfp-mediated PEG-CoA covalent surface anchoring and cohesin-dockerin tethering",
+      "worm-like chain (WLC) fitting (p = 0.4 nm)"
+    ],
+    "key_claim": "In AFM-based single-molecule force spectroscopy (100–3200 nm/s pulling velocity), the enterohemorrhagic E. coli T3SS effector NleC (332 aa) unfolded at low force (13.5 ± 0.5 pN at 100 nm/s; N = 64) with a contour-length gain ΔL0 of 91.6 ± 0.5 nm (N = 283, expected 90.4 nm) and heterogeneous intermediate counts (0: 8%, 1: 42%, 2: 37%, ≥3: 13%).",
+    "quantitative_or_control_evidence": "~4% of cantilever retractions yielded single-molecule attachments showing the characteristic two-step ddFLN4 marker domain unfolding signature; N = 64 unfolding events at 100 nm/s (13.5 ± 0.5 pN, mean ± SEM); N = 283 total WLC fits (ΔL0 = 91.6 ± 0.5 nm vs expected 90.4 nm at 0.365 nm/aa).",
+    "section_locator": "Results and Discussion, Figure 1C-D, F, SI Appendix Fig. S1, pages 3-5",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Single-molecule AFM force spectroscopy with FIB-modified cantilevers and ddFLN4/dockerin-cohesin specificity controls quantifies NleC unfolding force and intermediates; neither NleC nor mechanical unfolding biophysics is represented in the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2025.12.03.691928",
+      "file_path": "t3epreprints/downloads/10.64898_2025.12.03.691928/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "NleC unfolded at low force [13.5 ± 0.5 pN (mean ± SEM; N = 64 at 100 nm/s)].",
+      "fields": {
+        "key_claim": {
+          "target_text": "NleC unfolded at low force [13.5 ± 0.5 pN (mean ± SEM; N = 64 at 100 nm/s)].",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "NleC [332 amino acids (aa)]",
+          "normalized": [
+            "NleC"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "enterohemorrhagic Escherichia coli effector NleC",
+          "normalized": "Escherichia coli (enterohemorrhagic E. coli, EHEC)",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "∆L0 between the first peak in the FEC and the ddFLN4 marker domain was 91.6 ± 0.5 nm",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "These FECs showed 0 (8%), 1 (42%), 2 (37%) and",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2025.12.03.691928-C2",
+    "paper_id": "biorxiv_10.64898_2025.12.03.691928",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2025.12.03.691928",
+    "server": "biorxiv",
+    "v1_date": "2025-12-04",
+    "pub_date": "2025-12-04",
+    "pub_year": 2025,
+    "title": "A Type III secretion system effector evolved to be mechanically labile and initiate unfolding from the N-terminus",
+    "authors": [
+      "DaPron KE",
+      "Plastow AM",
+      "Fink MR",
+      "Dzuba B",
+      "LeBlanc M-A",
+      "Perkins TT",
+      "Tajkhorshid E",
+      "Sousa MC"
+    ],
+    "effector_names": [
+      "NleC"
+    ],
+    "bacterial_species": "Escherichia coli (EHEC; compared to Serratia proteamaculans non-effector protealysin)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in vitro AFM-based single-molecule force spectroscopy (SMFS)",
+      "GB1-protealysin-dockerin polyprotein comparator"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Comparative mechanical stability demonstrating >3-fold higher unfolding force for non-effector MA-clan zincin homolog protealysin relative to effector NleC",
+    "experimental_methods": [
+      "AFM single-molecule force spectroscopy (30–3000 nm/s)",
+      "GB1 marker domain substitution for single-molecule verification",
+      "worm-like chain (WLC) fitting",
+      "unpaired t-test comparison"
+    ],
+    "key_claim": "Protealysin, a 341 aa non-effector MA-clan zincin homolog from Serratia proteamaculans (which has no T3SS), unfolded at more than 3-fold higher force than NleC across all tested pulling velocities (50.7 ± 2.7 pN at 100 nm/s, N = 37, vs 13.5 ± 0.5 pN for NleC; p < 0.001, unpaired t-test), with ΔL0 = 126.3 ± 0.7 nm (N = 156, expected 120.9 nm) and 0 (18%), 1 (48%), 2 (25%), or ≥3 (9%) intermediates.",
+    "quantitative_or_control_evidence": "~7% of retractions yielded single-molecule attachments preceding two GB1 marker unfolding peaks; N = 37 at 100 nm/s (50.7 ± 2.7 pN vs 13.5 ± 0.5 pN NleC, p < 0.001, unpaired t-test); N = 156 total WLC fits (ΔL0 = 126.3 ± 0.7 nm vs expected 120.9 nm).",
+    "section_locator": "Results and Discussion, Figure 1B, E-F, SI Appendix Fig. S2, pages 3-5",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "First matched structural-homolog comparison (effector NleC vs non-effector protealysin sharing the zincin fold at <15% sequence identity) directly quantifying selective mechanical lability of a T3SS effector."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2025.12.03.691928",
+      "file_path": "t3epreprints/downloads/10.64898_2025.12.03.691928/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "protealysin unfolded at 50.7 ± 2.7 pN (mean ± SEM; N = 37 at 100 nm/s)",
+      "fields": {
+        "key_claim": {
+          "target_text": "protealysin unfolded at 50.7 ± 2.7 pN (mean ± SEM; N = 37 at 100 nm/s)",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "NleC",
+          "normalized": [
+            "NleC"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "protealysin was identified as a 341 aa thermolysin",
+          "normalized": "Escherichia coli (EHEC; compared to Serratia proteamaculans non-effector protealysin)",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a highly significant difference (p < 0.001; unpaired T-test).",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "average NleC unfolding force was more than 3-fold lower than protealysin",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2025.12.03.691928-C3",
+    "paper_id": "biorxiv_10.64898_2025.12.03.691928",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2025.12.03.691928",
+    "server": "biorxiv",
+    "v1_date": "2025-12-04",
+    "pub_date": "2025-12-04",
+    "pub_year": 2025,
+    "title": "A Type III secretion system effector evolved to be mechanically labile and initiate unfolding from the N-terminus",
+    "authors": [
+      "DaPron KE",
+      "Plastow AM",
+      "Fink MR",
+      "Dzuba B",
+      "LeBlanc M-A",
+      "Perkins TT",
+      "Tajkhorshid E",
+      "Sousa MC"
+    ],
+    "effector_names": [
+      "NleC"
+    ],
+    "bacterial_species": "Escherichia coli (EHEC; compared to Serratia proteamaculans protealysin)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in vitro AFM dynamic force spectroscopy (Bell-Evans model fitting)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "High mechanical compliance (large transition-state distance Δx‡) distinguishing T3SS effector NleC from brittle non-effector homolog protealysin",
+    "experimental_methods": [
+      "dynamic force spectrum loading-rate analysis (∂F/∂t across 30–3200 nm/s)",
+      "Bell-Evans model fitting"
+    ],
+    "key_claim": "Bell-Evans analysis of dynamic force spectra (≥20 unfolding events per loading-rate point) yielded a distance to the transition state Δx‡ of 2.7 ± 0.3 nm for NleC—indicating extreme mechanical compliance comparable to previously studied effectors SopE2 (1.6 ± 0.4 nm) and SptP (1.4 ± 0.2 nm)—whereas protealysin yielded a brittle Δx‡ of 0.7 ± 0.1 nm, closer to secretion-impaired proteins GFP (0.28 nm), ubiquitin (0.23 nm), and DHFR (0.37 nm).",
+    "quantitative_or_control_evidence": "Each plotted dynamic force spectrum average determined from at least 20 unfolding events (mean ± SEM); Bell-Evans fit errors: NleC Δx‡ = 2.7 ± 0.3 nm, protealysin Δx‡ = 0.7 ± 0.1 nm.",
+    "section_locator": "Results and Discussion, Figure 1F, SI Appendix Table S1 & Fig. S3, pages 4-5",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Quantifies the physical parameter (Δx‡) governing exponential force-accelerated unfolding via Bell-Evans theory across 5 pulling speeds, establishing mechanical compliance as a quantitative cross-system effector signature absent from T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2025.12.03.691928",
+      "file_path": "t3epreprints/downloads/10.64898_2025.12.03.691928/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "For NleC, Δx‡ was 2.7 ± 0.3 nm (mean ± fit error),",
+      "fields": {
+        "key_claim": {
+          "target_text": "For NleC, Δx‡ was 2.7 ± 0.3 nm (mean ± fit error),",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "NleC",
+          "normalized": [
+            "NleC"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "protealysin",
+          "normalized": "Escherichia coli (EHEC; compared to Serratia proteamaculans protealysin)",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Δx‡ = 0.7 ± 0.1 nm (mean ± fit error), which is significantly closer to proteins that inhibit secretion",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Effector NleC is Mechanically Compliant.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2025.12.03.691928-C4",
+    "paper_id": "biorxiv_10.64898_2025.12.03.691928",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2025.12.03.691928",
+    "server": "biorxiv",
+    "v1_date": "2025-12-04",
+    "pub_date": "2025-12-04",
+    "pub_year": 2025,
+    "title": "A Type III secretion system effector evolved to be mechanically labile and initiate unfolding from the N-terminus",
+    "authors": [
+      "DaPron KE",
+      "Plastow AM",
+      "Fink MR",
+      "Dzuba B",
+      "LeBlanc M-A",
+      "Perkins TT",
+      "Tajkhorshid E",
+      "Sousa MC"
+    ],
+    "effector_names": [
+      "SopE2",
+      "SptP",
+      "NleC"
+    ],
+    "bacterial_species": "Escherichia coli (EHEC, NleC) and Salmonella enterica (SopE2, SptP)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in vitro circular dichroism (CD) stopped-flow and manual-mixing denaturant unfolding kinetics"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Unexceptional intrinsic zero-denaturant unfolding rate constants (k0) matching SCOP structural-class reference proteins, distinguishing mechanical lability from intrinsic kinetic instability",
+    "experimental_methods": [
+      "circular dichroism spectroscopy (222 nm for SopE2/SptP, 225 nm for NleC)",
+      "urea and guanidinium hydrochloride rapid-mixing kinetic unfolding (SX-20 stopped-flow / ChiraScan Plus)",
+      "linear ln(k) vs denaturant extrapolation with 95% confidence intervals",
+      "SCOP structural-class reference comparison (N = 108 proteins)"
+    ],
+    "key_claim": "Ensemble denaturant-induced circular dichroism unfolding kinetics yielded extrapolated zero-denaturant rate constants (k0) of 13.2 ± 1.1 × 10^-1 s^-1 for SopE2 (α-helical), 55.2 ± 1.1 × 10^-3 s^-1 for SptP (αβ), and 28.7 ± 1.1 × 10^-5 s^-1 for NleC (αβ); none differed significantly from reference distributions of 108 globular proteins matched by SCOP fold class (N = 31 α, 37 β, 40 αβ).",
+    "quantitative_or_control_evidence": "Three independent kinetic replicates per denaturant concentration fitted with single or double exponentials (95% CI linear extrapolation); benchmarked against 108 SCOP reference proteins (N = 31 α, N = 37 β, N = 40 αβ).",
+    "section_locator": "Results and Discussion, Figure 2A-D, Materials and Methods, pages 5-6, 9-10",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Orthogonally tests and separates intrinsic unfolding kinetics (k0) from force-driven mechanical stability across three effectors (including SopE2 from T3Epedia) benchmarked against 108 SCOP class reference proteins."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2025.12.03.691928",
+      "file_path": "t3epreprints/downloads/10.64898_2025.12.03.691928/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "This yielded k0 of 13.2 ± 1.1 x 10-1 (mean ± SD), 55.2 ± 1.1",
+      "fields": {
+        "key_claim": {
+          "target_text": "This yielded k0 of 13.2 ± 1.1 x 10-1 (mean ± SD), 55.2 ± 1.1",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "SopE2, SptP and NleC effector domains",
+          "normalized": [
+            "SopE2",
+            "SptP",
+            "NleC"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "enterohemorrhagic Escherichia coli effector NleC",
+          "normalized": "Escherichia coli (EHEC, NleC) and Salmonella enterica (SopE2, SptP)",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a set of 108 proteins, representing k0 values across all α-helical,",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "are not significantly different from those of reference proteins in the same structural class",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2025.12.03.691928-C5",
+    "paper_id": "biorxiv_10.64898_2025.12.03.691928",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2025.12.03.691928",
+    "server": "biorxiv",
+    "v1_date": "2025-12-04",
+    "pub_date": "2025-12-04",
+    "pub_year": 2025,
+    "title": "A Type III secretion system effector evolved to be mechanically labile and initiate unfolding from the N-terminus",
+    "authors": [
+      "DaPron KE",
+      "Plastow AM",
+      "Fink MR",
+      "Dzuba B",
+      "LeBlanc M-A",
+      "Perkins TT",
+      "Tajkhorshid E",
+      "Sousa MC"
+    ],
+    "effector_names": [
+      "NleC"
+    ],
+    "bacterial_species": "Escherichia coli (EHEC; compared to Serratia proteamaculans protealysin and 4 reference zincins)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "all-atom steered molecular dynamics (SMD) simulations (NAMD3, CHARMM36m, TIP3P)",
+      "AlphaFold2 modeling of protealysin (from PDB:2VQX) and comparative zincin structural analysis"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "N-terminal unfolding initiation of NleC (associated with divergent peripheral N-terminal α-helices) versus C-terminal unfolding initiation of protealysin (β-strand-rich N-terminus)",
+    "experimental_methods": [
+      "triplicate all-atom SMD pulling simulations (N-terminal restraint, C-terminal pulling at ~2.06 Å/ns for NleC and 2.73 Å/ns for protealysin, 310 K NPT)",
+      "AlphaFold2 structure modeling of protealysin full chain",
+      "comparative 3D structural superposition of six MA-clan zincins"
+    ],
+    "key_claim": "In triplicate all-atom SMD simulations mimicking the AFM pulling geometry, NleC (residues 22–280, PDB:4Q3J) consistently initiated unfolding by detachment of its N-terminal α-helix (two major force peaks separated by 24 nm, matching the common ~27 nm AFM intermediate), whereas protealysin (residues 1–341, AlphaFold2 model derived from PDB:2VQX) consistently initiated unfolding by detachment of its C-terminal α-helix (peaks separated by 22 nm, matching the ~21 nm AFM intermediate). Structural comparison showed NleC harbors two peripheral N-terminal α-helices whereas five non-effector zincins (protealysin, thermolysin, MMP-8, astacin, astrolysin) add N-terminal β-strands to the conserved β-sheet.",
+    "quantitative_or_control_evidence": "Three independent SMD replicas each for NleC and protealysin reproduced identical unfolding directionalities (SI Appendix Fig. S4); simulated peak spacings (24 nm NleC, 22 nm protealysin) matched the prominent AFM experimental intermediate ΔL0 values (~27 nm and ~21 nm, respectively).",
+    "section_locator": "Results and Discussion, Figure 3A-F, Figure 4A-F, Materials and Methods, SI Appendix Figs. S4-S7, pages 6-10",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Resolves atomic-level unfolding directionality directly matching single-molecule AFM intermediates and links N-terminal mechanical lability to a concrete α-helical versus β-sheet N-terminal structural remodeling absent from T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2025.12.03.691928",
+      "file_path": "t3epreprints/downloads/10.64898_2025.12.03.691928/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "first unfolding event always",
+      "fields": {
+        "key_claim": {
+          "target_text": "first unfolding event always",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "NleC",
+          "normalized": [
+            "NleC"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "AlphaFold2 model of protealysin",
+          "normalized": "Escherichia coli (EHEC; compared to Serratia proteamaculans protealysin and 4 reference zincins)",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "All replicas showed similar unfolding profiles",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "NleC has two N-terminal helices that pack against the conserved zincin fold.",
+          "page_number": 9
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,486 @@
+[
+  {
+    "claim_id": "PMC7561375-C1",
+    "paper_id": "PMC7561375",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fcimb.2020.511798",
+    "pmid": "33117724",
+    "pmcid": "PMC7561375",
+    "title": "The Shigella Type III Secretion Effector IpaH4.5 Targets NLRP3 to Activate Inflammasome Signaling.",
+    "authors": [
+      "Xiaolin Wang",
+      "Jin Sun",
+      "Luming Wan",
+      "Xiaopan Yang",
+      "Haotian Lin",
+      "Yanhong Zhang",
+      "Xiang He",
+      "Hui Zhong",
+      "Kai Guan",
+      "Min Min",
+      "Zhenxue Sun",
+      "Xiaoli Yang",
+      "Bin Wang",
+      "Mingxin Dong",
+      "Congwen Wei"
+    ],
+    "journal": "Frontiers in cellular and infection microbiology",
+    "pub_date": "2020-09-30",
+    "pub_year": 2020,
+    "effector_names": [
+      "IpaH4.5"
+    ],
+    "bacterial_species": "Shigella flexneri strain 2a 301",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid (AH109/Y187, human spleen cDNA library)",
+      "HEK293/HEK293T cell transfection and co-immunoprecipitation",
+      "RAW264.7 murine macrophage cell line transfection and endogenous co-IP",
+      "in_vitro GST pull-down assay"
+    ],
+    "host_targets_or_substrates": [
+      "NLRP3"
+    ],
+    "biochemical_activity_or_function": "Directly interacts with the inflammasome sensor NLRP3 (unlike paralog IpaH9.8)",
+    "experimental_methods": [
+      "yeast two-hybrid screening",
+      "co-immunoprecipitation",
+      "GST pull-down assay",
+      "immunoblotting"
+    ],
+    "key_claim": "The Shigella flexneri T3SS effector IpaH4.5 associates with NLRP3 in yeast two-hybrid, HEK293/293T co-immunoprecipitation, RAW264.7 endogenous co-IP, and GST pull-down assays, whereas the related effector IpaH9.8 shows no interaction with NLRP3.",
+    "quantitative_or_control_evidence": "Co-IP and GST pull-down images representative of at least three independent experiments (B-E); Y2H performed twice (A); positive controls pGBKT7-TP53 + pGADT7-T (Y2H) and IpaH7.8 (Fig 1B); negative controls pGBKT7-lam + pGADT7-T, pGBKT7-IpaH4.5 + pACT-2, Flag-Vector, IgG IP, and GST alone.",
+    "section_locator": "Results ('IpaH4.5 Protein Associates With NLRP3'), Figure 1A-E, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC7561375",
+      "file_path": "t3epedia/downloads/PMC7561375/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "Additionally, the interaction between IpaH4.5 and NLRP3 was further demonstrated by a GST pull-down assay (Figure 1E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Coimmunoprecipitation experiments showed the no interaction between NLRP3 with IpaH9.8 (Figure 1D).",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "IpaH4.5 Protein Associates With NLRP3",
+          "normalized": [
+            "IpaH4.5"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "The Shigella flexneri strain 2a 301 was utilized as the wild-type (WT).",
+          "normalized": "Shigella flexneri strain 2a 301",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "a possible interaction between IpaH4.5 and NLRP3 was revealed (Figure 1A).",
+          "normalized": [
+            "NLRP3"
+          ],
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Images are representative of at least three independent experiments (B–E), except for (A), which were performed twice.",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Additionally, the interaction between IpaH4.5 and NLRP3 was further demonstrated by a GST pull-down assay (Figure 1E).",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7561375-C2",
+    "paper_id": "PMC7561375",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fcimb.2020.511798",
+    "pmid": "33117724",
+    "pmcid": "PMC7561375",
+    "title": "The Shigella Type III Secretion Effector IpaH4.5 Targets NLRP3 to Activate Inflammasome Signaling.",
+    "authors": [
+      "Xiaolin Wang",
+      "Jin Sun",
+      "Luming Wan",
+      "Xiaopan Yang",
+      "Haotian Lin",
+      "Yanhong Zhang",
+      "Xiang He",
+      "Hui Zhong",
+      "Kai Guan",
+      "Min Min",
+      "Zhenxue Sun",
+      "Xiaoli Yang",
+      "Bin Wang",
+      "Mingxin Dong",
+      "Congwen Wei"
+    ],
+    "journal": "Frontiers in cellular and infection microbiology",
+    "pub_date": "2020-09-30",
+    "pub_year": 2020,
+    "effector_names": [
+      "IpaH4.5"
+    ],
+    "bacterial_species": "Shigella flexneri strain 2a 301",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293 cell transfection and in cellulo ubiquitination assay"
+    ],
+    "host_targets_or_substrates": [
+      "NLRP3"
+    ],
+    "biochemical_activity_or_function": "E3 ubiquitin ligase catalyzing predominantly K63-linked polyubiquitination of NLRP3 dependent on catalytic residue Cys379",
+    "experimental_methods": [
+      "site-directed mutagenesis (C379A)",
+      "co-immunoprecipitation",
+      "ubiquitination assay with K48/K63-linked HA-Ub",
+      "immunoblotting"
+    ],
+    "key_claim": "IpaH4.5 stimulates K63-linked polyubiquitination of NLRP3 in HEK293 cells (rather than K48-linked ubiquitination), and mutating its E3 ubiquitin ligase active-site cysteine (C379A) impairs this ubiquitination.",
+    "quantitative_or_control_evidence": "Images representative of at least three independent experiments; Myc-vector and catalytically impaired Myc-IpaH4.5 C379A negative controls; HA-Ub, HA-Ub K48, and HA-Ub K63 linkage comparison; anti-Flag IP with anti-HA, anti-Flag, and anti-Myc input controls.",
+    "section_locator": "Results ('IpaH4.5 Stimulates K63-Linked Ubiquitination of NLRP3'), Figure 2A-B, pages 2, 4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC7561375",
+      "file_path": "t3epedia/downloads/PMC7561375/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "the ubiquitination of NLRP3 was catalyzed by IpaH4.5 mainly at position K63 (Figure 2B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the ubiquitination of NLRP3 was catalyzed by IpaH4.5 mainly at position K63 (Figure 2B).",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "IpaH4.5 Stimulates K63-Linked Ubiquitination of NLRP3",
+          "normalized": [
+            "IpaH4.5"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "The Shigella flexneri strain 2a 301 was utilized as the wild-type (WT).",
+          "normalized": "Shigella flexneri strain 2a 301",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "mutation of the IpaH4.5 E3 ligase motif (C379A mutant) did not upregulate NLRP3 ubiquitination to the same intensity as wildtype IpaH4.5 (Figure 2A)",
+          "normalized": [
+            "NLRP3"
+          ],
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Images are representative of at least three independent experiments.",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "indicating the importance of Cys 379 active site in regulating NLRP3 ubiquitination.",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7561375-C3",
+    "paper_id": "PMC7561375",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fcimb.2020.511798",
+    "pmid": "33117724",
+    "pmcid": "PMC7561375",
+    "title": "The Shigella Type III Secretion Effector IpaH4.5 Targets NLRP3 to Activate Inflammasome Signaling.",
+    "authors": [
+      "Xiaolin Wang",
+      "Jin Sun",
+      "Luming Wan",
+      "Xiaopan Yang",
+      "Haotian Lin",
+      "Yanhong Zhang",
+      "Xiang He",
+      "Hui Zhong",
+      "Kai Guan",
+      "Min Min",
+      "Zhenxue Sun",
+      "Xiaoli Yang",
+      "Bin Wang",
+      "Mingxin Dong",
+      "Congwen Wei"
+    ],
+    "journal": "Frontiers in cellular and infection microbiology",
+    "pub_date": "2020-09-30",
+    "pub_year": 2020,
+    "effector_names": [
+      "IpaH4.5"
+    ],
+    "bacterial_species": "Shigella flexneri strain 2a 301",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "RAW264.7 murine macrophage cell line transfection and RT-qPCR",
+      "HEK293 cell transfection",
+      "C57BL/6 murine BMDM infection (MOI 10)"
+    ],
+    "host_targets_or_substrates": [
+      "NLRP3"
+    ],
+    "biochemical_activity_or_function": "Stabilizes NLRP3 protein posttranscriptionally in an E3 ligase-dependent manner without altering NLRP3 mRNA or NLRC4 protein levels",
+    "experimental_methods": [
+      "immunoblotting",
+      "densitometry",
+      "quantitative RT-PCR",
+      "allelic-exchange knockout and complementation",
+      "macrophage bacterial infection"
+    ],
+    "key_claim": "IpaH4.5 increases NLRP3 protein levels posttranscriptionally in an E3 ligase-dependent (Cys379) manner without altering NLRP3 mRNA levels or NLRC4 protein levels, and Shigella lacking IpaH4.5 yields lower endogenous NLRP3 protein levels in infected BMDMs than WT or complemented bacteria.",
+    "quantitative_or_control_evidence": "Figure 3C relative Flag-NLRP3 blot intensity in HEK293: Myc-v 1.00, IpaH4.5 3.45, C379A 1.13 (Myc input 1.00 vs 0.86); Figure 3D qRT-PCR at 0, 0.2, 0.4, and 0.8 µg Flag-IpaH4.5 normalized to β-actin (no change, ≥3 independent experiments, means ± SEMs); BMDM infection at MOI 10 (0, 0.5, 1, 2, 4 h); α-Tubulin loading control.",
+    "section_locator": "Results ('IpaH4.5 Mediates the Stabilization of NLRP3'), Figure 3A-E, pages 2-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC7561375",
+      "file_path": "t3epedia/downloads/PMC7561375/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "the endogenous level of NLRP3 in cells infected with 1IpaH4.5 bacteria was significantly lower than that of NLRP3 in cells infected with WT and complemented bacteria (Figure 3E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the endogenous level of NLRP3 in cells infected with 1IpaH4.5 bacteria was significantly lower than that of NLRP3 in cells infected with WT and complemented bacteria (Figure 3E).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "IpaH4.5 mediates the stabilization of NLRP3 during Shigella infection.",
+          "normalized": [
+            "IpaH4.5"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "The Shigella flexneri strain 2a 301 was utilized as the wild-type (WT).",
+          "normalized": "Shigella flexneri strain 2a 301",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Quantitative RT-PCR showed that NLRP3 mRNA levels were not affected by IpaH4.5 overexpression (Figure 3D)",
+          "normalized": [
+            "NLRP3"
+          ],
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The experiments were performed independently at least three times with comparable results and the error bars are presented as the means ± SEMs.",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "IpaH4.5 did not affect the level of the transfected ICE protease-activating factor NLRC4 protein (Figure 3B).",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7561375-C4",
+    "paper_id": "PMC7561375",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fcimb.2020.511798",
+    "pmid": "33117724",
+    "pmcid": "PMC7561375",
+    "title": "The Shigella Type III Secretion Effector IpaH4.5 Targets NLRP3 to Activate Inflammasome Signaling.",
+    "authors": [
+      "Xiaolin Wang",
+      "Jin Sun",
+      "Luming Wan",
+      "Xiaopan Yang",
+      "Haotian Lin",
+      "Yanhong Zhang",
+      "Xiang He",
+      "Hui Zhong",
+      "Kai Guan",
+      "Min Min",
+      "Zhenxue Sun",
+      "Xiaoli Yang",
+      "Bin Wang",
+      "Mingxin Dong",
+      "Congwen Wei"
+    ],
+    "journal": "Frontiers in cellular and infection microbiology",
+    "pub_date": "2020-09-30",
+    "pub_year": 2020,
+    "effector_names": [
+      "IpaH4.5"
+    ],
+    "bacterial_species": "Shigella flexneri strain 2a 301",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "RAW264.7 murine macrophage cell line transfection (ASC reconstitution) and siNLRP3 knockdown",
+      "C57BL/6 murine BMDM infection (MOI 10)",
+      "IL-1β ELISA"
+    ],
+    "host_targets_or_substrates": [
+      "NLRP3"
+    ],
+    "biochemical_activity_or_function": "Activates NLRP3-dependent inflammasome signaling, promoting procaspase-1 cleavage (p10) and IL-1β secretion via E3 ligase activity",
+    "experimental_methods": [
+      "siRNA knockdown",
+      "ELISA",
+      "immunoblotting and densitometry",
+      "macrophage bacterial infection",
+      "allelic-exchange knockout and complementation"
+    ],
+    "key_claim": "IpaH4.5 enhances IL-1β secretion in ASC-reconstituted RAW264.7 cells in an NLRP3- and Cys379-dependent manner, and Shigella lacking IpaH4.5 exhibits reduced procaspase-1 cleavage (p10) and IL-1β secretion in infected BMDMs compared with WT and complemented strains.",
+    "quantitative_or_control_evidence": "Figure 4D cleaved caspase-1 P10 relative levels (0, 0.5, 1, 2, 4 h): WT Shigella 1.00, 1.19, 2.94, 4.18, 4.35; ΔIpaH4.5 1.00, 1.09, 1.02, 1.20, 1.15; ΔIpaH4.5/IpaH4.5 1.00, 0.95, 0.98, 1.82, 2.21; LPS+ATP positive control lane; at least three independent experiments; means ± SEMs; Student's t-test *P < 0.05, **P < 0.01.",
+    "section_locator": "Results ('IpaH4.5 Stimulates NLRP3-Mediated Inflammasome Activation'), Figure 4A-F, pages 4, 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC7561375",
+      "file_path": "t3epedia/downloads/PMC7561375/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "IL-1β production was specifically upregulated by WT IpaH4.5 but not the C379A mutant (Figure 4C)",
+      "fields": {
+        "key_claim": {
+          "target_text": "IL-1β production was specifically upregulated by WT IpaH4.5 but not the C379A mutant (Figure 4C)",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "Shigella-induced inflammasome activation requires the E3 ligase activity of IpaH4.5.",
+          "normalized": [
+            "IpaH4.5"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "The Shigella flexneri strain 2a 301 was utilized as the wild-type (WT).",
+          "normalized": "Shigella flexneri strain 2a 301",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "inhibition of NLRP3 by siRNA in RAW264.7 cells overexpressed ASC significantly abolished the enhancement of IpaH4.5-induced IL-1β secretion (Figure 4B).",
+          "normalized": [
+            "NLRP3"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Student’s t-test was used for statistical analysis: *P < 0.05; **P < 0.01.",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "induced significantly reduced caspase-1 activation (Figure 4D) and IL-1β production (Figure 4F).",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7561375-C5",
+    "paper_id": "PMC7561375",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fcimb.2020.511798",
+    "pmid": "33117724",
+    "pmcid": "PMC7561375",
+    "title": "The Shigella Type III Secretion Effector IpaH4.5 Targets NLRP3 to Activate Inflammasome Signaling.",
+    "authors": [
+      "Xiaolin Wang",
+      "Jin Sun",
+      "Luming Wan",
+      "Xiaopan Yang",
+      "Haotian Lin",
+      "Yanhong Zhang",
+      "Xiang He",
+      "Hui Zhong",
+      "Kai Guan",
+      "Min Min",
+      "Zhenxue Sun",
+      "Xiaoli Yang",
+      "Bin Wang",
+      "Mingxin Dong",
+      "Congwen Wei"
+    ],
+    "journal": "Frontiers in cellular and infection microbiology",
+    "pub_date": "2020-09-30",
+    "pub_year": 2020,
+    "effector_names": [
+      "IpaH4.5"
+    ],
+    "bacterial_species": "Shigella flexneri strain 2a 301",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "RAW264.7 murine macrophage cell line transfection",
+      "C57BL/6 murine BMDM infection (MOI 10)",
+      "LDH release cytotoxicity assay",
+      "Annexin V/PI flow cytometry"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Promotes macrophage pyroptotic cell death (LDH release) during Shigella infection in an E3 ubiquitin ligase (Cys379)-dependent manner",
+    "experimental_methods": [
+      "LDH release assay",
+      "macrophage bacterial infection",
+      "allelic-exchange knockout and complementation",
+      "site-directed mutagenesis (C379A)",
+      "flow cytometry"
+    ],
+    "key_claim": "IpaH4.5 overexpression increases LDH release in RAW264.7 cells, and BMDMs infected with IpaH4.5-deficient Shigella or the catalytically inactive C379A-complemented strain exhibit significantly lower LDH release than WT or WT-complemented Shigella.",
+    "quantitative_or_control_evidence": "RAW264.7 LDH measured 48 h posttransfection (0, 0.1, 0.2, 0.4 µg Myc-IpaH4.5 + ASC); BMDM infection at MOI 10 measured at 0, 1, 2, 4 h with uninfected, WT, ΔIpaH4.5, ΔIpaH4.5/IpaH4.5, and ΔIpaH4.5/IpaH4.5 C379A controls; at least three independent experiments; means ± SEMs; Student's t-test *P < 0.05, **P < 0.01.",
+    "section_locator": "Results ('IpaH4.5 Contributes to Pyroptosis in Macrophages Infected With Shigella'), Figure 5A-B, pages 4, 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC7561375",
+      "file_path": "t3epedia/downloads/PMC7561375/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "We observed significantly lower LDH release in BMDMs infected with IpaH4.5-deficient Shigella when compared to that of WT and 1IpaH4.5/IpaH4.5 Shigella (Figure 5B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "We observed significantly lower LDH release in BMDMs infected with IpaH4.5-deficient Shigella when compared to that of WT and 1IpaH4.5/IpaH4.5 Shigella (Figure 5B).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "IpaH4.5 contributes to pyroptosis in macrophages infected with Shigella.",
+          "normalized": [
+            "IpaH4.5"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "The Shigella flexneri strain 2a 301 was utilized as the wild-type (WT).",
+          "normalized": "Shigella flexneri strain 2a 301",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Images are representative of at least three independent experiments. The data are presented as the means ± SEMs. Student’s t-test was used for statistical analysis: *P < 0.05; **P < 0.01.",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "IpaH4.5 E3 ligase activity is important in Shigella-induced cell death.",
+          "page_number": 4
+        }
+      }
+    }
+  }
+]

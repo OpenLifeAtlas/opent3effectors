@@ -1,0 +1,48 @@
+{
+  "preprint_id": "biorxiv_10.64898_2026.07.25.740577",
+  "doi": "10.64898/2026.07.25.740577",
+  "title": "Targeting of ELMO2 by the Shigella E3 Ligase IpaH4.5 Reveals Key Differences Between ELMO Paralogs",
+  "server": "biorxiv",
+  "v1_date": "2026-07-25",
+  "bacterial_species": "Shigella flexneri serotype 5a strain M90T",
+  "interaction_mode": "pathogen_animal",
+  "native_hosts": [
+    "Homo sapiens"
+  ],
+  "assay_systems": [
+    "IFNgamma and LPS-primed Caco-2 cell lysate UBAIT mass spectrometry",
+    "in vitro recombinant UBAIT, polyubiquitination, GST pull-down, and size-exclusion chromatography assays",
+    "HEK-293-T co-transfection degradation, co-immunoprecipitation, and PAK1-PBD RAC1 activation assays",
+    "CRISPR-Cas9 ELMO1/ELMO2 knockout profiling across HEK-293-T, HeLa, U-2 OS, Caco-2, T84, and THP-1"
+  ],
+  "effector_names": [
+    "IpaH4.5",
+    "IpaH5",
+    "IpaH2.5",
+    "IpaH7.8",
+    "IpaH9.8"
+  ],
+  "experimental_outputs_summary": "This preprint uses triplicate Ubiquitin-Activated Interaction Trap (UBAIT) mass spectrometry screens in IFNgamma- and LPS-primed Caco-2 lysates, combined with in vitro ubiquitination, co-immunoprecipitation, GST pull-downs, size-exclusion chromatography, and HEK-293-T degradation assays, to identify human ELMO2 as a specific substrate of the Shigella flexneri E3 ubiquitin ligase IpaH4.5. The authors map IpaH4.5 binding and ubiquitination to the divergent ELMO2 Armadillo Repeat Region (aa 80-300) and confirm paralog selectivity over ELMO1 and ELMO3 using reciprocal ARR-swap chimeras. Benchmarking six commercial ELMO antibodies alongside dual-sgRNA CRISPR-Cas9 knockouts establishes antibody cross-reactivity patterns and demonstrates that ELMO2 is the predominant ELMO1/2 paralog expressed across six human cell lines. Finally, biochemical complex isolation and PAK1-PBD pull-down assays show that IpaH4.5 binds active RhoG-associated ELMO2 and significantly suppresses RhoGQ61L-induced RAC1 activation in an E3-ligase-dependent manner.",
+  "strengths": [
+    "Unbiased triplicate UBAIT proteomics screen in Caco-2 lysate paired with reconstituted catalytic-cysteine (C379S), ubiquitin di-glycine deletion, and paralog (IpaH2.5, IpaH7.8, IpaH9.8) specificity controls (Figure 1A-D).",
+    "Comprehensive HEK-293-T specificity profiling testing all nine unique S. flexneri IpaH effectors, 20 uM MG132 proteasome rescue, GBP1-7, and previously reported substrates p65, TBK1, and RPN13 alongside IpaH9.8 controls (Figure 1E-I).",
+    "Orthogonal domain mapping via Co-IP, titrated in vitro polyubiquitination, truncation pull-downs, Superdex 200 size-exclusion chromatography, and reciprocal ELMO1/ELMO2 ARR-swap chimeras (Figures 2 and 3).",
+    "Systematic validation of six commercial ELMO antibodies and dual-sgRNA CRISPR-Cas9 ELMO1, ELMO2, and double knockouts across six human cell lines (HEK-293-T, HeLa, U-2 OS, Caco-2, T84, and THP-1) documenting endogenous ELMO2 predominance (Figure 4).",
+    "Trimeric RhoG/ELMO2/IpaH4.5 complex reconstitution and replicated (n = 3) quantitative PAK1-PBD RAC1-GTP assays with one-way ANOVA and Tukey's multiple comparison test (p < 0.01 vs C379S; Figure 5)."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline of 45 curated peer-reviewed VoRs, Shigella flexneri is represented by OspB, OspC1, and OspD3, while IpaH NEL E3 ubiquitin ligases and the ELMO2/DOCK signaling complex represent new effector and host-target entries. The demonstrated suppression of RhoG-induced RAC1 activation also connects effector-mediated ubiquitination to host small-GTPase manipulation themes represented by effectors such as Salmonella SopE2 and Vibrio VopX in T3Epedia.",
+  "quality_tier": "Strong Experimental",
+  "badges": {
+    "native_host_tested": false,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "Construct sequences reference existing UniProt entries (P18009, Q92556-1, Q96JJ3-1, Q96BJ8-1, P63000-1, P84095, Q13153-1) and Addgene plasmids (83480, 98290), and CRISPR sgRNA oligonucleotides and commercial antibodies are tabulated in Supplementary Tables 1 and 2."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Multiple orthogonal biochemical and cellular assays with catalytic-dead, MG132, paralog, ARR-swap chimera, and dual-sgRNA CRISPR-Cas9 knockout controls define a selective IpaH4.5-ELMO2 ubiquitination mechanism and an antibody benchmarking reference for ELMO/DOCK signaling research relative to the T3Epedia baseline."
+  }
+}

@@ -1,0 +1,1053 @@
+[
+  {
+    "claim_id": "PMC11021425-C1",
+    "paper_id": "PMC11021425",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s44318-024-00076-7",
+    "pmid": "38528181",
+    "pmcid": "PMC11021425",
+    "title": "Salmonella manipulates macrophage migration via SteC-mediated myosin light chain activation to penetrate the gut-vascular barrier.",
+    "authors": [
+      "Dai Y",
+      "Zhang M",
+      "Liu X",
+      "Sun T",
+      "Qi W",
+      "Ding W",
+      "Chen Z",
+      "Zhang P",
+      "Liu R",
+      "Chen H",
+      "Chen S",
+      "Wang Y",
+      "Yue Y",
+      "Song N",
+      "Wang W",
+      "Jia H",
+      "Ma Z",
+      "Li C",
+      "Chen Q",
+      "Li B"
+    ],
+    "journal": "The EMBO journal",
+    "pub_date": "2024-03-25",
+    "pub_year": 2024,
+    "effector_names": [
+      "SteC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "RAW264.7 macrophage infection",
+      "mouse bone marrow-derived macrophage (BMDM) infection",
+      "stable SteC-expressing RAW264.7 cell line",
+      "Boyden chamber / transwell migration and invasion assays"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Induces actin rearrangement and macrophage migration/invasion via kinase activity independently of the MEK-ERK-MLCK pathway",
+    "experimental_methods": [
+      "gene knockout mutagenesis",
+      "Boyden chamber transwell migration and invasion assays",
+      "live-cell motion tracking",
+      "F-actin fluorescence microscopy",
+      "pharmacological kinase inhibitor treatment"
+    ],
+    "key_claim": "During Salmonella infection of RAW264.7 macrophages and BMDMs, the SPI-2 effector SteC is required for actin-dependent enhancement of macrophage migration, invasion, and F-actin reorganization, and ectopic SteC (but not kinase-dead SteC K256H) promotes these phenotypes independently of MEK, MLCK, and ROCK inhibitors.",
+    "quantitative_or_control_evidence": "ΔsteC and ΔssaW strains completely lost the ability to induce RAW264.7 migration whereas ΔsseI retained partial ability (MOI = 10, n = 3 biological replicates); ERK, MLCK, and ROCK inhibitors (PD98059, ML-7, Y-33075) showed almost no effect on SteC-expressing RAW264.7 migration/invasion or F-actin rearrangement.",
+    "section_locator": "Results, Figures 2D-H and 3A-J, page 4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC11021425",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11021425/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "confirming that SteC is a key determinant of the enhanced mobility of macrophages induced by Salmonella.",
+      "fields": {
+        "key_claim": {
+          "target_text": "confirming that SteC is a key determinant of the enhanced mobility of macrophages induced by Salmonella.",
+          "page_number": 4,
+          "box": {
+            "x": 0.0681,
+            "y": 0.5313,
+            "width": 0.4211,
+            "height": 0.0448
+          },
+          "rects": [
+            {
+              "x": 0.3258,
+              "y": 0.5313,
+              "width": 0.1633,
+              "height": 0.016
+            },
+            {
+              "x": 0.0681,
+              "y": 0.5457,
+              "width": 0.4211,
+              "height": 0.016
+            },
+            {
+              "x": 0.0681,
+              "y": 0.5601,
+              "width": 0.097,
+              "height": 0.016
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SteC",
+          "normalized": [
+            "SteC"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5109,
+            "y": 0.675,
+            "width": 0.035,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.675,
+              "width": 0.035,
+              "height": 0.016
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. typhimurium ATCC14028",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+          "page_number": 14,
+          "box": {
+            "x": 0.0681,
+            "y": 0.5744,
+            "width": 0.1892,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.0681,
+              "y": 0.5744,
+              "width": 0.1892,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the ΔsteC and ΔssaW strains completely lost the ability to induce cell migration while the ΔsseI strain exhibited partial ability",
+          "page_number": 4,
+          "box": {
+            "x": 0.0681,
+            "y": 0.4587,
+            "width": 0.4214,
+            "height": 0.0314
+          },
+          "rects": [
+            {
+              "x": 0.0994,
+              "y": 0.4587,
+              "width": 0.3897,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0681,
+              "y": 0.473,
+              "width": 0.4214,
+              "height": 0.0171
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "independent of the MEK-ERK-MLCK pathway.",
+          "page_number": 4,
+          "box": {
+            "x": 0.5109,
+            "y": 0.6893,
+            "width": 0.4211,
+            "height": 0.0303
+          },
+          "rects": [
+            {
+              "x": 0.687,
+              "y": 0.6893,
+              "width": 0.245,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7037,
+              "width": 0.0617,
+              "height": 0.016
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11021425-C2",
+    "paper_id": "PMC11021425",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s44318-024-00076-7",
+    "pmid": "38528181",
+    "pmcid": "PMC11021425",
+    "title": "Salmonella manipulates macrophage migration via SteC-mediated myosin light chain activation to penetrate the gut-vascular barrier.",
+    "authors": [
+      "Dai Y",
+      "Zhang M",
+      "Liu X",
+      "Sun T",
+      "Qi W",
+      "Ding W",
+      "Chen Z",
+      "Zhang P",
+      "Liu R",
+      "Chen H",
+      "Chen S",
+      "Wang Y",
+      "Yue Y",
+      "Song N",
+      "Wang W",
+      "Jia H",
+      "Ma Z",
+      "Li C",
+      "Chen Q",
+      "Li B"
+    ],
+    "journal": "The EMBO journal",
+    "pub_date": "2024-03-25",
+    "pub_year": 2024,
+    "effector_names": [
+      "SteC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid assay (RAW264.7 cDNA library)",
+      "HeLa cell co-transfection",
+      "in vitro Ni-NTA pull-down assay",
+      "biolayer interferometry (BLI)"
+    ],
+    "host_targets_or_substrates": [
+      "Myl12a"
+    ],
+    "biochemical_activity_or_function": "Directly binds host myosin regulatory light chain Myl12a (and homologs Myl12b and Myl9) via a mechanism requiring regions N-terminal to SteC-C (194-457 aa)",
+    "experimental_methods": [
+      "yeast two-hybrid screening and pairwise assay",
+      "fluorescence colocalization",
+      "in vitro pull-down assay",
+      "biolayer interferometry (BLI)"
+    ],
+    "key_claim": "SteC directly interacts with macrophage myosin light chain Myl12a, identified in 14 of 46 sequenced yeast two-hybrid clones and confirmed by colocalization in HeLa cells, in vitro pull-down, and BLI showing stronger binding for full-length SteC than the C-terminal kinase fragment SteC-C (194-457 aa).",
+    "quantitative_or_control_evidence": "14 of 46 positive Y2H clones corresponded to Myl12a; BLI Kd = 1.34 ± 0.054 μM for full-length SteC vs Kd = 23.3 ± 1.4 μM for SteC-C (194-457 aa), a greater than tenfold reduction in binding.",
+    "section_locator": "Results, Figure 4A-H, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC11021425",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11021425/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Kd value of full-lengh SteC and Myl12a was 1.34 ± 0.054 μM and that of the SteC-C fragment and Myl12a was 23.3 ± 1.4 μM",
+      "fields": {
+        "key_claim": {
+          "target_text": "Kd value of full-lengh SteC and Myl12a was 1.34 ± 0.054 μM and that of the SteC-C fragment and Myl12a was 23.3 ± 1.4 μM",
+          "page_number": 5,
+          "box": {
+            "x": 0.5109,
+            "y": 0.876,
+            "width": 0.421,
+            "height": 0.0449
+          },
+          "rects": [
+            {
+              "x": 0.7612,
+              "y": 0.876,
+              "width": 0.1707,
+              "height": 0.0169
+            },
+            {
+              "x": 0.5109,
+              "y": 0.8894,
+              "width": 0.421,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5109,
+              "y": 0.9038,
+              "width": 0.1975,
+              "height": 0.0171
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SteC",
+          "normalized": [
+            "SteC"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.897,
+            "y": 0.876,
+            "width": 0.0349,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.897,
+              "y": 0.876,
+              "width": 0.0349,
+              "height": 0.016
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. typhimurium ATCC14028",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+          "page_number": 14,
+          "box": {
+            "x": 0.0681,
+            "y": 0.5744,
+            "width": 0.1892,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.0681,
+              "y": 0.5744,
+              "width": 0.1892,
+              "height": 0.016
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "myosin light chain protein Myl12a",
+          "normalized": [
+            "Myl12a"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.7125,
+            "y": 0.8329,
+            "width": 0.2195,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.7125,
+              "y": 0.8329,
+              "width": 0.2195,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "14 were sequenced and found to be myosin light chain protein Myl12a",
+          "page_number": 4,
+          "box": {
+            "x": 0.5109,
+            "y": 0.8186,
+            "width": 0.421,
+            "height": 0.0303
+          },
+          "rects": [
+            {
+              "x": 0.9106,
+              "y": 0.8186,
+              "width": 0.0213,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.8329,
+              "width": 0.421,
+              "height": 0.016
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "direct interaction between SteC and Myl12a",
+          "page_number": 4,
+          "box": {
+            "x": 0.6105,
+            "y": 0.8472,
+            "width": 0.2916,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.6105,
+              "y": 0.8472,
+              "width": 0.2916,
+              "height": 0.016
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11021425-C3",
+    "paper_id": "PMC11021425",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s44318-024-00076-7",
+    "pmid": "38528181",
+    "pmcid": "PMC11021425",
+    "title": "Salmonella manipulates macrophage migration via SteC-mediated myosin light chain activation to penetrate the gut-vascular barrier.",
+    "authors": [
+      "Dai Y",
+      "Zhang M",
+      "Liu X",
+      "Sun T",
+      "Qi W",
+      "Ding W",
+      "Chen Z",
+      "Zhang P",
+      "Liu R",
+      "Chen H",
+      "Chen S",
+      "Wang Y",
+      "Yue Y",
+      "Song N",
+      "Wang W",
+      "Jia H",
+      "Ma Z",
+      "Li C",
+      "Chen Q",
+      "Li B"
+    ],
+    "journal": "The EMBO journal",
+    "pub_date": "2024-03-25",
+    "pub_year": 2024,
+    "effector_names": [
+      "SteC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in vitro kinase phosphorylation assay",
+      "RAW264.7 macrophage infection",
+      "mouse bone marrow-derived macrophage (BMDM) infection",
+      "stable SteC-expressing RAW264.7 phosphoproteomics"
+    ],
+    "host_targets_or_substrates": [
+      "Myl12a",
+      "Myl12b",
+      "Myl9"
+    ],
+    "biochemical_activity_or_function": "Broad-NTP-donor protein kinase that directly phosphorylates Myl12a exclusively at T19 and S20 (and activates homologs Myl12b and Myl9) using ATP, UTP, CTP, or GTP",
+    "experimental_methods": [
+      "gamma-32P-ATP autoradiography",
+      "Phos-tag gel electrophoresis",
+      "LC-MS/MS mass spectrometry and phosphoproteomics",
+      "site-directed mutagenesis",
+      "Michaelis-Menten NTP kinetics",
+      "Western blotting"
+    ],
+    "key_claim": "SteC directly phosphorylates Myl12a specifically at T19 and S20 (+160 Da mass shift; abolished in the T19A/S20A double mutant), drives Myl12a phosphorylation during WT (but not ΔsteC) infection of RAW264.7 cells and BMDMs, also binds and phosphorylates Myl12b and Myl9, and can utilize all four NTPs (ATP, UTP, CTP, GTP) as phosphate donors in Mn2+.",
+    "quantitative_or_control_evidence": "Mass shift of +160 Da on SteC-modified Myl12a; Myl12a T19A/S20A abolished phosphorylation; Km values in Mn2+ = 1.56 μM (ATP), 5.53 μM (UTP), and 5.84 μM (GTP); Myl12a-/- RAW264.7 showed a ~1/2 decrease in migration and invasion; Myl12a was among the top five upregulated phosphoproteins in pSteC vs pGFP phosphoproteomics (PXD042038).",
+    "section_locator": "Results, Figure 5A-L and Appendix Fig. S2-S4, page 6",
+    "data_accessions_or_code": [
+      "ProteomeXchange:PXD042038"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC11021425",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11021425/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "SteC catalyzes phosphorylation at both T19 and S20 of Myl12a (Fig. 5E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "SteC catalyzes phosphorylation at both T19 and S20 of Myl12a (Fig. 5E).",
+          "page_number": 6,
+          "box": {
+            "x": 0.0681,
+            "y": 0.5457,
+            "width": 0.421,
+            "height": 0.0303
+          },
+          "rects": [
+            {
+              "x": 0.4541,
+              "y": 0.5457,
+              "width": 0.0349,
+              "height": 0.016
+            },
+            {
+              "x": 0.0681,
+              "y": 0.5601,
+              "width": 0.421,
+              "height": 0.016
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SteC",
+          "normalized": [
+            "SteC"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.5109,
+            "y": 0.3303,
+            "width": 0.0349,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.3303,
+              "width": 0.0349,
+              "height": 0.016
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. typhimurium ATCC14028",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+          "page_number": 14,
+          "box": {
+            "x": 0.0681,
+            "y": 0.5744,
+            "width": 0.1892,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.0681,
+              "y": 0.5744,
+              "width": 0.1892,
+              "height": 0.016
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "SteC can directly interact, phosphorylate, and activate Myl12b and Myl9",
+          "normalized": [
+            "Myl12a",
+            "Myl12b",
+            "Myl9"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.5109,
+            "y": 0.3303,
+            "width": 0.4211,
+            "height": 0.0303
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.3303,
+              "width": 0.4211,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.3447,
+              "width": 0.0384,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Km values of 1.56 μM for ATP, 5.53 μM for UTP, and 5.84 μM for GTP",
+          "page_number": 6,
+          "box": {
+            "x": 0.5109,
+            "y": 0.6884,
+            "width": 0.421,
+            "height": 0.0314
+          },
+          "rects": [
+            {
+              "x": 0.7932,
+              "y": 0.6884,
+              "width": 0.1387,
+              "height": 0.0178
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7028,
+              "width": 0.3463,
+              "height": 0.0171
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SteC was able to phosphorylate Myl12a using all four types of NTPs as phosphate donors",
+          "page_number": 6,
+          "box": {
+            "x": 0.5109,
+            "y": 0.6032,
+            "width": 0.4209,
+            "height": 0.0304
+          },
+          "rects": [
+            {
+              "x": 0.7303,
+              "y": 0.6032,
+              "width": 0.2015,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.6175,
+              "width": 0.4209,
+              "height": 0.016
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11021425-C4",
+    "paper_id": "PMC11021425",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s44318-024-00076-7",
+    "pmid": "38528181",
+    "pmcid": "PMC11021425",
+    "title": "Salmonella manipulates macrophage migration via SteC-mediated myosin light chain activation to penetrate the gut-vascular barrier.",
+    "authors": [
+      "Dai Y",
+      "Zhang M",
+      "Liu X",
+      "Sun T",
+      "Qi W",
+      "Ding W",
+      "Chen Z",
+      "Zhang P",
+      "Liu R",
+      "Chen H",
+      "Chen S",
+      "Wang Y",
+      "Yue Y",
+      "Song N",
+      "Wang W",
+      "Jia H",
+      "Ma Z",
+      "Li C",
+      "Chen Q",
+      "Li B"
+    ],
+    "journal": "The EMBO journal",
+    "pub_date": "2024-03-25",
+    "pub_year": 2024,
+    "effector_names": [
+      "SteC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "X-ray crystallography of purified SteC 202-375 aa",
+      "in vitro BLI binding assay",
+      "in vitro Phos-tag phosphorylation assay",
+      "molecular dynamics simulation"
+    ],
+    "host_targets_or_substrates": [
+      "Myl12a"
+    ],
+    "biochemical_activity_or_function": "Forms a tightly dimeric kinase active site across the dimer interface and uses its N-terminal M-helix (168-202 aa) to recruit Myl12a",
+    "experimental_methods": [
+      "X-ray crystallography (SeMet SAD)",
+      "site-directed mutagenesis",
+      "biolayer interferometry (BLI)",
+      "molecular docking and MD simulation"
+    ],
+    "key_claim": "The crystal structure of SteC 202-375 aa (PDB:8JBI) reveals a tight dimer that positions the nucleotide at the dimer interface between adenine-binding residues (Ile238, Val254, Tyr314, Ile315) from molecule A and catalytic residues (Asn350, Asp362, Asp364) from molecule B, while the M-helix (168-202 aa) is required for Myl12a recruitment.",
+    "quantitative_or_control_evidence": "SteC 202-364 aa showed no detectable BLI binding to Myl12a, whereas SteC 168-364 aa matched full-length affinity and SteC 194-364 aa lost tenfold affinity; L186A/I187A/D188A and D188A/F189A/L190A mutations abolished Myl12a binding (PDB:8JBI).",
+    "section_locator": "Results, Figure 6C-J, pages 7-8",
+    "data_accessions_or_code": [
+      "PDB:8JBI"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC11021425",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11021425/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "the ATP molecule was fixed at the dimeric interface of SteC, where Ile238, Val254, Tyr314 and Ile315 from molecule A are involved in adenine-binding and Asn350, Asp362 and Asp364 from molecule B act as the catalytic center for phosphate ion transfer",
+      "fields": {
+        "key_claim": {
+          "target_text": "the ATP molecule was fixed at the dimeric interface of SteC, where Ile238, Val254, Tyr314 and Ile315 from molecule A are involved in adenine-binding and Asn350, Asp362 and Asp364 from molecule B act as the catalytic center for phosphate ion transfer",
+          "page_number": 8,
+          "box": {
+            "x": 0.0681,
+            "y": 0.3303,
+            "width": 0.4225,
+            "height": 0.059
+          },
+          "rects": [
+            {
+              "x": 0.1454,
+              "y": 0.3303,
+              "width": 0.3451,
+              "height": 0.016
+            },
+            {
+              "x": 0.0681,
+              "y": 0.3447,
+              "width": 0.421,
+              "height": 0.016
+            },
+            {
+              "x": 0.0681,
+              "y": 0.359,
+              "width": 0.4211,
+              "height": 0.016
+            },
+            {
+              "x": 0.0681,
+              "y": 0.3734,
+              "width": 0.4209,
+              "height": 0.016
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SteC",
+          "normalized": [
+            "SteC"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.0681,
+            "y": 0.3447,
+            "width": 0.0384,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.0681,
+              "y": 0.3447,
+              "width": 0.0384,
+              "height": 0.016
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. typhimurium ATCC14028",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+          "page_number": 14,
+          "box": {
+            "x": 0.0681,
+            "y": 0.5744,
+            "width": 0.1892,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.0681,
+              "y": 0.5744,
+              "width": 0.1892,
+              "height": 0.016
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Myl12a",
+          "normalized": [
+            "Myl12a"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.0681,
+            "y": 0.9334,
+            "width": 0.0524,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.0681,
+              "y": 0.9334,
+              "width": 0.0524,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "L186A/I187A/D188A and D188A/F189A/L190A mutations lost the ability to interact with Myl12a",
+          "page_number": 8,
+          "box": {
+            "x": 0.5109,
+            "y": 0.3734,
+            "width": 0.4209,
+            "height": 0.0304
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.3734,
+              "width": 0.4209,
+              "height": 0.016
+            },
+            {
+              "x": 0.5109,
+              "y": 0.3878,
+              "width": 0.2255,
+              "height": 0.016
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "M-helix (168 aa–202 aa) is crucial for SteC–My12a interaction.",
+          "page_number": 8,
+          "box": {
+            "x": 0.0681,
+            "y": 0.876,
+            "width": 0.421,
+            "height": 0.0303
+          },
+          "rects": [
+            {
+              "x": 0.1637,
+              "y": 0.876,
+              "width": 0.3254,
+              "height": 0.016
+            },
+            {
+              "x": 0.0681,
+              "y": 0.8903,
+              "width": 0.0771,
+              "height": 0.016
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11021425-C5",
+    "paper_id": "PMC11021425",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s44318-024-00076-7",
+    "pmid": "38528181",
+    "pmcid": "PMC11021425",
+    "title": "Salmonella manipulates macrophage migration via SteC-mediated myosin light chain activation to penetrate the gut-vascular barrier.",
+    "authors": [
+      "Dai Y",
+      "Zhang M",
+      "Liu X",
+      "Sun T",
+      "Qi W",
+      "Ding W",
+      "Chen Z",
+      "Zhang P",
+      "Liu R",
+      "Chen H",
+      "Chen S",
+      "Wang Y",
+      "Yue Y",
+      "Song N",
+      "Wang W",
+      "Jia H",
+      "Ma Z",
+      "Li C",
+      "Chen Q",
+      "Li B"
+    ],
+    "journal": "The EMBO journal",
+    "pub_date": "2024-03-25",
+    "pub_year": 2024,
+    "effector_names": [
+      "SteC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "C57BL/6 and BALB/c and BALB/c-nu mouse oral infection",
+      "in vitro fixed HUVEC vascular endothelial penetration assay",
+      "RAW264.7 macrophage intracellular replication assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Enables Salmonella-bearing macrophages to breach the gut-vascular barrier and disseminate systemically without differentially increasing PV-1 vascular damage",
+    "experimental_methods": [
+      "oral gavage mouse infection",
+      "in vivo bioluminescence imaging",
+      "immunofluorescence microscopy",
+      "CFU bacterial burden assay",
+      "transwell endothelial penetration assay"
+    ],
+    "key_claim": "Although ΔsteC replicated better inside RAW264.7 macrophages and accumulated around intestinal microvessels (~30% of bacteria at 1 h p.i.) with PV-1 levels comparable to WT, ΔsteC failed to efficiently enter the bloodstream and liver at 1 h p.i., remained restricted near intestinal vessels at 20 h p.i. with impaired multi-organ dissemination in nude mice, and poorly traversed a fixed HUVEC barrier in vitro.",
+    "quantitative_or_control_evidence": "At 1 h p.i., ΔsteC accounted for ~30% of bacteria in perivascular macrophages (n = 5 mice) yet displayed reduced blood and liver CFU (n = 3 mice) and unchanged PV-1 relative to WT; HUVEC penetration assay (n = 3) showed reduced transmigration of ΔsteC-infected macrophages vs WT.",
+    "section_locator": "Results, Figure 7A-L, pages 8-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC11021425",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11021425/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "WT-infected mice showed multi-organ metastases of bacteria, while the infection of ΔsteC-infected mice was mainly concentrated in the small intestine",
+      "fields": {
+        "key_claim": {
+          "target_text": "WT-infected mice showed multi-organ metastases of bacteria, while the infection of ΔsteC-infected mice was mainly concentrated in the small intestine",
+          "page_number": 9,
+          "box": {
+            "x": 0.0681,
+            "y": 0.8329,
+            "width": 0.421,
+            "height": 0.059
+          },
+          "rects": [
+            {
+              "x": 0.404,
+              "y": 0.8329,
+              "width": 0.0851,
+              "height": 0.016
+            },
+            {
+              "x": 0.0681,
+              "y": 0.8473,
+              "width": 0.4209,
+              "height": 0.016
+            },
+            {
+              "x": 0.0681,
+              "y": 0.8608,
+              "width": 0.4209,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0681,
+              "y": 0.876,
+              "width": 0.0627,
+              "height": 0.016
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SteC",
+          "normalized": [
+            "SteC"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.226,
+            "y": 0.876,
+            "width": 0.0349,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.226,
+              "y": 0.876,
+              "width": 0.0349,
+              "height": 0.016
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. typhimurium ATCC14028",
+          "normalized": "Salmonella enterica serovar Typhimurium strain ATCC 14028",
+          "page_number": 14,
+          "box": {
+            "x": 0.0681,
+            "y": 0.5744,
+            "width": 0.1892,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.0681,
+              "y": 0.5744,
+              "width": 0.1892,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "ΔsteC strains displayed a temporary inability to infiltrate the bloodstream and tissues 1 h post-infection",
+          "page_number": 8,
+          "box": {
+            "x": 0.5109,
+            "y": 0.7603,
+            "width": 0.4209,
+            "height": 0.0312
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.7603,
+              "width": 0.4209,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7755,
+              "width": 0.2811,
+              "height": 0.016
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SteC is involved in breaking through the vascular barrier and spreading of Salmonella",
+          "page_number": 9,
+          "box": {
+            "x": 0.0681,
+            "y": 0.876,
+            "width": 0.4209,
+            "height": 0.0304
+          },
+          "rects": [
+            {
+              "x": 0.226,
+              "y": 0.876,
+              "width": 0.2629,
+              "height": 0.016
+            },
+            {
+              "x": 0.0681,
+              "y": 0.8903,
+              "width": 0.2793,
+              "height": 0.016
+            }
+          ]
+        }
+      }
+    }
+  }
+]

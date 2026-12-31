@@ -1,0 +1,398 @@
+[
+  {
+    "claim_id": "PMC11723619-C1",
+    "paper_id": "PMC11723619",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1012814",
+    "pmid": "39724074",
+    "pmcid": "PMC11723619",
+    "title": "A Ralstonia solanacearum type III effector alters the actin and microtubule cytoskeleton to promote bacterial virulence in plants",
+    "authors": [
+      "Rachel Hiles",
+      "Abigail Rogers",
+      "Namrata Jaiswal",
+      "Weiwei Zhang",
+      "Jules Butchacas",
+      "Marcus V. Merfa",
+      "Taylor Klass",
+      "Pragya Barua",
+      "Venkatesh P. Thirumalaikumar",
+      "Jonathan M. Jacobs",
+      "Christopher J. Staiger",
+      "Matthew Helm",
+      "Anjali S. Iyer-Pascuzzi"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2024-12-26",
+    "pub_year": 2024,
+    "effector_names": ["RipU", "RipUK60"],
+    "bacterial_species": "Ralstonia solanacearum strain K60",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum lycopersicum"],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression (agroinfiltration)",
+      "Ralstonia pseudosolanacearum GMI1000 / delta-hrcC secretion assay (pAM5)"
+    ],
+    "host_targets_or_substrates": ["microtubules (TUB5-mCherry)", "actin filaments (fABD2-mCherry)"],
+    "biochemical_activity_or_function": "Type III-secreted effector that colocalizes with cortical microtubules (and shows limited filamentous overlap with actin) in plant epidermal cells",
+    "experimental_methods": [
+      "spinning disk confocal microscopy (SDCM)",
+      "Pearson correlation coefficient (Pcc) colocalization analysis",
+      "type III secretion assay (Western blot, HA-tagged RipUK60)"
+    ],
+    "key_claim": "RipUK60 is secreted via the type III secretion system (tested in R. pseudosolanacearum GMI1000 vs delta-hrcC) and significantly colocalizes with the microtubule reporter TUB5-mCherry at 48 hpi in Nicotiana benthamiana leaf epidermal cells relative to both RipBDK60 and cytoplasmic RipAYGMI controls (while full-stack colocalization with fABD2-mCherry is weak and uppermost-slice Pcc is not significantly above RipAYGMI).",
+    "quantitative_or_control_evidence": "At 48 hpi with TUB5-mCherry, full-stack Pcc = 0.57 (Wilcoxon rank sum test, p = 0.0051 vs RipBDK60 < 0.15) and uppermost-two-slice Pcc = 0.55 vs RipAYGMI (0.36) and RipBDK60 (0.13); with fABD2-mCherry, full-stack Pcc = 0.26 at 36 hpi (t-test p = 0.015) and 0.28 at 48 hpi (p = 0.0016 vs RipBDK60), while uppermost-two-slice Pcc < 0.2 (not significant vs RipAYGMI, p < 0.2).",
+    "section_locator": "Results, Figures 1-2, pages 4-6 (citing S1 and S5 Figs)",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC11723619",
+      "file_path": "t3epedia/downloads/PMC11723619/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Transient expression of RipUK60 with the microtubule reporter TUB5-mCherry revealed co-localization at 48 hpi (Fig 2; Pcc = 0.57,Wilcoxon rank sum test, p-value = 0.0051).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Transient expression of RipUK60 with the microtubule reporter TUB5-mCherry revealed co-localization at 48 hpi (Fig 2; Pcc = 0.57,Wilcoxon rank sum test, p-value = 0.0051).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "RipUK60",
+          "normalized": ["RipU", "RipUK60"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum strain K60",
+          "normalized": "Ralstonia solanacearum strain K60",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a moderate co-localization value of Pcc = 0.55 at 48 hpi (S5B and S5D Fig), significantly greater than the Pcc value for RipAYGMI-GFP (Pcc = 0.36) and RipBDK60-GFP (Pcc = 0.13).",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TUB5-mCherry",
+          "normalized": ["microtubules (TUB5-mCherry)", "actin filaments (fABD2-mCherry)"],
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11723619-C2",
+    "paper_id": "PMC11723619",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1012814",
+    "pmid": "39724074",
+    "pmcid": "PMC11723619",
+    "title": "A Ralstonia solanacearum type III effector alters the actin and microtubule cytoskeleton to promote bacterial virulence in plants",
+    "authors": [
+      "Rachel Hiles",
+      "Abigail Rogers",
+      "Namrata Jaiswal",
+      "Weiwei Zhang",
+      "Jules Butchacas",
+      "Marcus V. Merfa",
+      "Taylor Klass",
+      "Pragya Barua",
+      "Venkatesh P. Thirumalaikumar",
+      "Jonathan M. Jacobs",
+      "Christopher J. Staiger",
+      "Matthew Helm",
+      "Anjali S. Iyer-Pascuzzi"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2024-12-26",
+    "pub_year": 2024,
+    "effector_names": ["RipU", "RipUK60"],
+    "bacterial_species": "Ralstonia solanacearum strain K60",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum lycopersicum"],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression (agroinfiltration)",
+      "Saccharomyces cerevisiae MaV203 yeast two-hybrid assay"
+    ],
+    "host_targets_or_substrates": [
+      "actin (SlActin, Solyc10g086460; plant actin)",
+      "tubulin (alpha- and beta-tubulin)"
+    ],
+    "biochemical_activity_or_function": "Physically associates with host cytoskeletal components actin and tubulin (in planta co-IP, reciprocal Y2H with SlActin, and Co-IP/LC-MS/MS proteomics)",
+    "experimental_methods": [
+      "co-immunoprecipitation (GFP-Trap) and immunoblotting",
+      "reciprocal yeast two-hybrid (ProQuest pDEST32/pDEST22)",
+      "Co-IP/LC-MS/MS label-free proteomics (3 independent experiments)"
+    ],
+    "key_claim": "RipUK60 physically associates with both actin and tubulin in Nicotiana benthamiana co-IPs, interacts reciprocally with tomato SlActin (Solyc10g086460) in yeast two-hybrid assays, and consistently recovers alpha-tubulin, beta-tubulin, and actin-depolymerizing factor across three Co-IP/LC-MS/MS experiments.",
+    "quantitative_or_control_evidence": "Anti-actin and anti-tubulin blots detected both in RipUK60-GFP IPs but not free GFP control (3 repeats); reciprocal Y2H supported growth on SC-Leu-Trp-His with 10 mM and 100 mM 3AT (absent with empty pDEST32/pDEST22 controls); Co-IP/MS (n=3) identified alpha-tubulin, beta-tubulin, and actin-depolymerizing factor in all three replicates uniquely for RipUK60, with >=1.5-fold (log2FC > 0.585) enrichment of two alpha-tubulin subunits and one actin subunit vs GFP (note: Fig. 3C volcano plot shows those labeled dots below -log10 p = 0.5).",
+    "section_locator": "Results, Figure 3A-C, pages 5-8",
+    "data_accessions_or_code": ["SolGenomics:Solyc10g086460"],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC11723619",
+      "file_path": "t3epedia/downloads/PMC11723619/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "both actin and tubulin were detected in the RipUK60-GFP immunoprecipitates (Fig 3A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "both actin and tubulin were detected in the RipUK60-GFP immunoprecipitates (Fig 3A).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "RipUK60",
+          "normalized": ["RipU", "RipUK60"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum strain K60",
+          "normalized": "Ralstonia solanacearum strain K60",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a 1.5-fold (log2FC > 0.585) or more enrichment of two tubulin alpha subunits and one actin subunit was observed in the RipU samples compared to GFP only samples",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "SlActin: Solyc10g086460",
+          "normalized": ["actin (SlActin, Solyc10g086460; plant actin)", "tubulin (alpha- and beta-tubulin)"],
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11723619-C3",
+    "paper_id": "PMC11723619",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1012814",
+    "pmid": "39724074",
+    "pmcid": "PMC11723619",
+    "title": "A Ralstonia solanacearum type III effector alters the actin and microtubule cytoskeleton to promote bacterial virulence in plants",
+    "authors": [
+      "Rachel Hiles",
+      "Abigail Rogers",
+      "Namrata Jaiswal",
+      "Weiwei Zhang",
+      "Jules Butchacas",
+      "Marcus V. Merfa",
+      "Taylor Klass",
+      "Pragya Barua",
+      "Venkatesh P. Thirumalaikumar",
+      "Jonathan M. Jacobs",
+      "Christopher J. Staiger",
+      "Matthew Helm",
+      "Anjali S. Iyer-Pascuzzi"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2024-12-26",
+    "pub_year": 2024,
+    "effector_names": ["RipU", "RipUK60"],
+    "bacterial_species": "Ralstonia solanacearum strain K60",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum lycopersicum"],
+    "assay_systems": [
+      "native host soil-drench infection (Solanum lycopersicum H7996, L390, and Moneymaker)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Required for full root colonization, wilting severity (AUDPC), and bacterial wilt disease incidence in tomato",
+    "experimental_methods": [
+      "clean deletion mutagenesis (pK18mobsacB)",
+      "single-copy miniTn7 complementation",
+      "soil-drench inoculation",
+      "root CFU colonization assay",
+      "daily wilting index and AUDPC scoring"
+    ],
+    "key_claim": "Deleting ripUK60 severely reduces R. solanacearum K60 root colonization in resistant (H7996) and susceptible (L390, Moneymaker) tomato varieties at 24, 48, and 72 hpi, and significantly reduces wilting severity (AUDPC) and disease incidence in L390 and Moneymaker; complementation (delta-ripUK60::RipUK60) restores wild-type phenotypes.",
+    "quantitative_or_control_evidence": "Root colonization dropped to ~10^4 vs ~10^7 CFU/g root tissue for WT/complement across all timepoints and genotypes (n=9 roots/timepoint/genotype, Wilcoxon test); L390 AUDPC fell to 19.5 (wilt score 2.6, incidence 22/27 = 81.4%) vs WT 28.8 (3.9, 27/27 = 100%, P = 0.001) and comp 27.6 (3.8, 27/27, P = 0.003); MM AUDPC fell to 10.7 (1.67, 15/27 = 55.5%) vs WT 20.2 (2.7, 23/27 = 85%, P = 0.002) and comp 20.1 (2.7, 22/27 = 81.4%, P = 0.003; one-tailed t-test).",
+    "section_locator": "Results, Figure 4A-C, pages 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC11723619",
+      "file_path": "t3epedia/downloads/PMC11723619/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "L390 inoculated with the ΔripU K60 mutant an average wilting score of 2.6 at 12 dpi and Area Under the Disease Progress Curve (AUDPC) score of 19.5.",
+      "fields": {
+        "key_claim": {
+          "target_text": "L390 inoculated with the ΔripU K60 mutant an average wilting score of 2.6 at 12 dpi and Area Under the Disease Progress Curve (AUDPC) score of 19.5.",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "RipUK60",
+          "normalized": ["RipU", "RipUK60"],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum K60",
+          "normalized": "Ralstonia solanacearum strain K60",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "only 55.5% (15/27) of MM plants inoculated with the ΔripUK60 mutant had wilting symptoms (Fig 4C).",
+          "page_number": 10
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11723619-C4",
+    "paper_id": "PMC11723619",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1012814",
+    "pmid": "39724074",
+    "pmcid": "PMC11723619",
+    "title": "A Ralstonia solanacearum type III effector alters the actin and microtubule cytoskeleton to promote bacterial virulence in plants",
+    "authors": [
+      "Rachel Hiles",
+      "Abigail Rogers",
+      "Namrata Jaiswal",
+      "Weiwei Zhang",
+      "Jules Butchacas",
+      "Marcus V. Merfa",
+      "Taylor Klass",
+      "Pragya Barua",
+      "Venkatesh P. Thirumalaikumar",
+      "Jonathan M. Jacobs",
+      "Christopher J. Staiger",
+      "Matthew Helm",
+      "Anjali S. Iyer-Pascuzzi"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2024-12-26",
+    "pub_year": 2024,
+    "effector_names": ["RipU", "RipUK60"],
+    "bacterial_species": "Ralstonia solanacearum strain K60",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum lycopersicum"],
+    "assay_systems": [
+      "agar plate tomato seedling root inoculation with pharmacological inhibitors (H7996 and Moneymaker)"
+    ],
+    "host_targets_or_substrates": ["actin cytoskeleton", "microtubule cytoskeleton"],
+    "biochemical_activity_or_function": "Pharmacological disruption of either actin (LatB) or microtubules (oryzalin) functionally substitutes for RipUK60 to restore delta-ripUK60 root colonization to wild-type K60 levels",
+    "experimental_methods": [
+      "pharmacological pretreatment (10 uM Latrunculin B, 100 uM oryzalin, DMSO mock)",
+      "root CFU colonization assay"
+    ],
+    "key_claim": "Pre-treating tomato seedling roots (H7996 and Moneymaker) with the actin inhibitor Latrunculin B (10 uM) or the microtubule disruptor oryzalin (100 uM) significantly increases colonization of both WT R. solanacearum K60 and delta-ripUK60, restoring delta-ripUK60 colonization to levels statistically indistinguishable from untreated WT K60 across most timepoints.",
+    "quantitative_or_control_evidence": "Three independent experiments (n=18 plants per treatment/genotype, Wilcoxon test): LatB increased WT K60 at 24, 48, 72 hpi and delta-ripUK60 at 24 and 72 hpi (ns at 48 hpi) in both H7996 and MM; oryzalin increased both strains at 24, 48, 72 hpi in H7996 and WT (48, 72 hpi) / delta-ripUK60 (24, 48 hpi) in MM. Only MM+LatB 48 hpi (P = 0.0498) and H7996+oryzalin 48 hpi differed significantly between WT K60 and inhibitor-treated delta-ripUK60.",
+    "section_locator": "Results, Figure 5A-B, pages 10-12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC11723619",
+      "file_path": "t3epedia/downloads/PMC11723619/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "We found no statistical difference in colonization level between tomato roots inoculated with R. solanacearum K60 and those treated with a pharmacological cytoskeletal disruptor and subsequently inoculated with ΔripUK60 (Fig 5A and 5B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "We found no statistical difference in colonization level between tomato roots inoculated with R. solanacearum K60 and those treated with a pharmacological cytoskeletal disruptor and subsequently inoculated with ΔripUK60 (Fig 5A and 5B).",
+          "page_number": 12
+        },
+        "effector_names": {
+          "target_text": "ΔripUK60",
+          "normalized": ["RipU", "RipUK60"],
+          "page_number": 12
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum K60",
+          "normalized": "Ralstonia solanacearum strain K60",
+          "page_number": 12
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "except for MM 48 hpi (P = 0.0498 for latB treatment)",
+          "page_number": 12
+        },
+        "host_targets_or_substrates": {
+          "target_text": "actin or microtubule cytoskeleton",
+          "normalized": ["actin cytoskeleton", "microtubule cytoskeleton"],
+          "page_number": 12
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11723619-C5",
+    "paper_id": "PMC11723619",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1012814",
+    "pmid": "39724074",
+    "pmcid": "PMC11723619",
+    "title": "A Ralstonia solanacearum type III effector alters the actin and microtubule cytoskeleton to promote bacterial virulence in plants",
+    "authors": [
+      "Rachel Hiles",
+      "Abigail Rogers",
+      "Namrata Jaiswal",
+      "Weiwei Zhang",
+      "Jules Butchacas",
+      "Marcus V. Merfa",
+      "Taylor Klass",
+      "Pragya Barua",
+      "Venkatesh P. Thirumalaikumar",
+      "Jonathan M. Jacobs",
+      "Christopher J. Staiger",
+      "Matthew Helm",
+      "Anjali S. Iyer-Pascuzzi"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2024-12-26",
+    "pub_year": 2024,
+    "effector_names": ["RipU", "RipUK60"],
+    "bacterial_species": "Ralstonia solanacearum strain K60",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum lycopersicum"],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression (agroinfiltration)"
+    ],
+    "host_targets_or_substrates": ["actin cytoskeleton", "microtubule cytoskeleton"],
+    "biochemical_activity_or_function": "Remodels host cytoskeleton organization by increasing cortical actin filament density (lowering bundling relative to RipBDK60) and decreasing cortical microtubule abundance",
+    "experimental_methods": [
+      "spinning disk confocal microscopy (SDCM) z-series projection",
+      "actin percent occupancy and coefficient of variation (CV) quantification",
+      "microtubule line-intercept counting"
+    ],
+    "key_claim": "Transient expression of RipUK60-GFP in Nicotiana benthamiana leaf epidermal cells significantly increases cortical actin filament density (and reduces actin bundling vs RipBDK60) and significantly decreases microtubule abundance at 48 hpi, with no significant actin changes at 24 or 36 hpi.",
+    "quantitative_or_control_evidence": "Actin density (ANOVA): ns at 24 hpi (p = 0.82) and 36 hpi (p = 0.58); at 48 hpi significantly increased vs fABD2 alone (Tukey p = 0.01) and RipBDK60 (p = 0.026; vs RipAYGMI p = 0.08, ns). Actin bundling (CV): ns at 24/36 hpi (p = 0.69/0.95); at 48 hpi reduced vs RipBDK60 (Tukey p = 0.04; ns vs fABD2/RipAYGMI). Microtubule number at 48 hpi significantly decreased vs RipBDK60 (Wilcoxon p = 0.003) and RipAYGMI (p = 0.026).",
+    "section_locator": "Results, Figures 6-7, pages 12-14 (citing S8 Fig)",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC11723619",
+      "file_path": "t3epedia/downloads/PMC11723619/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "significantly decreased microtubule abundance at 48 hpi compared to the plasma membrane-localized effector RipBD-GFP (Fig 7A and 7B; Wilcoxon rank sum test, p-value = 0.003) and cytoplasmic and nuclear localized effector RipAY (p- value = 0.026; S8B Fig).",
+      "fields": {
+        "key_claim": {
+          "target_text": "significantly decreased microtubule abundance at 48 hpi compared to the plasma membrane-localized effector RipBD-GFP (Fig 7A and 7B; Wilcoxon rank sum test, p-value = 0.003) and cytoplasmic and nuclear localized effector RipAY (p- value = 0.026; S8B Fig).",
+          "page_number": 12
+        },
+        "effector_names": {
+          "target_text": "RipUK60-GFP",
+          "normalized": ["RipU", "RipUK60"],
+          "page_number": 12
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum K60",
+          "normalized": "Ralstonia solanacearum strain K60",
+          "page_number": 12
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "p-value for RipU-fABD2 = 0.01, p-value for RipU-RipBD = 0.026",
+          "page_number": 12
+        },
+        "host_targets_or_substrates": {
+          "target_text": "actin filament density as well as decreased microtubule numbers",
+          "normalized": ["actin cytoskeleton", "microtubule cytoskeleton"],
+          "page_number": 12
+        }
+      }
+    }
+  }
+]

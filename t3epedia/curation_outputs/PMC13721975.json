@@ -1,0 +1,1135 @@
+[
+  {
+    "claim_id": "PMC13721975-C1",
+    "paper_id": "PMC13721975",
+    "claim_type": "primary_experimental",
+    "doi": "10.1021/acs.jafc.6c07326",
+    "pmid": "42949329",
+    "pmcid": "PMC13721975",
+    "title": "The Rhizobial Type III Effector NopD Regulates the GmPP2C-ENOD93 Axis to Control Symbiotic Nodulation and Yield in Soybean.",
+    "authors": [
+      "Liang Mi",
+      "Liying Lu",
+      "Jiake Sun",
+      "Yansong Li",
+      "Chao Ma",
+      "Shengnan Ma",
+      "Mingliang Yang",
+      "Siyan Hong",
+      "Miao Wang",
+      "Lin Chen",
+      "Chunyan Liu",
+      "Dawei Xin",
+      "Qingshan Chen",
+      "Jinhui Wang"
+    ],
+    "journal": "Journal of agricultural and food chemistry",
+    "pub_date": "2026-Oct-28",
+    "pub_year": 2026,
+    "effector_names": [
+      "NopD"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain HH103",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "soybean (Glycine max cv. Dong Nong 50) root inoculation",
+      "RT-qPCR time course (0-96 h.p.i.)",
+      "hairy-root GmPP2Cpro:GUS reporter assay"
+    ],
+    "host_targets_or_substrates": [
+      "GmPP2C (Glyma.19g069200)"
+    ],
+    "biochemical_activity_or_function": "Rhizobial T3SS effector that promotes early symbiotic infection events and restrains transcriptional induction of host nuclear-localized GmPP2C beginning around 48 h.p.i. (downstream regulatory target; direct physical interaction not assayed).",
+    "experimental_methods": [
+      "nopD deletion mutant inoculation",
+      "RT-qPCR (2^-ddCt vs GmUNK1)",
+      "GUS promoter activity assay",
+      "infection thread microscopy"
+    ],
+    "key_claim": "Loss of the Sinorhizobium fredii HH103 T3SS effector NopD markedly amplified GmPP2C transcript induction in Glycine max cv. DN50 roots from 1.60-fold to 6.36-fold at 48 h.p.i. and from 2.21-fold to 8.58-fold at 72 h.p.i., accompanied by fewer infection threads and nodule primordia.",
+    "quantitative_or_control_evidence": "RT-qPCR (n=3 biological replicates): 48 h.p.i. GmPP2C 1.60-fold (WT HH103) vs 6.36-fold (nopD); 72 h.p.i. 2.21-fold (WT HH103) vs 8.58-fold (nopD); infection events at 48 h.p.i. significantly reduced (***P<0.001, Student's t-test, n=15, Fig. 1B); GmPP2C promoter activity showed concordant surge between 24 and 48 h.p.i. (Fig. 1C, F).",
+    "section_locator": "Results Section 3.1, Figure 1A-F, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC13721975",
+      "license": "cc-by-nc-nd",
+      "oa_status": "hybrid",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC13721975/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "At 48 h.p.i., GmPP2C expression increased to 1.60-fold in HH103-inoculated roots and to 6.36- fold in roots inoculated with the nopD mutant. By 72 h.p.i., these values rose further to 2.21-fold and 8.58-fold, respectively (Figure 1E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "At 48 h.p.i., GmPP2C expression increased to 1.60-fold in HH103-inoculated roots and to 6.36- fold in roots inoculated with the nopD mutant.",
+          "page_number": 5,
+          "box": {
+            "x": 0.516,
+            "y": 0.8441,
+            "width": 0.4017,
+            "height": 0.0454
+          },
+          "rects": [
+            {
+              "x": 0.6999,
+              "y": 0.8441,
+              "width": 0.2178,
+              "height": 0.0175
+            },
+            {
+              "x": 0.516,
+              "y": 0.8581,
+              "width": 0.4017,
+              "height": 0.0175
+            },
+            {
+              "x": 0.516,
+              "y": 0.872,
+              "width": 0.3161,
+              "height": 0.0175
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the rhizobial type III effector NopD",
+          "normalized": [
+            "NopD"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.1797,
+            "y": 0.7906,
+            "width": 0.2358,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1797,
+              "y": 0.7906,
+              "width": 0.2358,
+              "height": 0.0175
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "the broad-host-range strain S. fredii HH103 or with a nopD deletion mutant.",
+          "normalized": "Sinorhizobium fredii strain HH103",
+          "page_number": 5,
+          "box": {
+            "x": 0.0813,
+            "y": 0.8317,
+            "width": 0.4018,
+            "height": 0.045
+          },
+          "rects": [
+            {
+              "x": 0.4567,
+              "y": 0.8317,
+              "width": 0.0265,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0813,
+              "y": 0.8455,
+              "width": 0.4018,
+              "height": 0.0176
+            },
+            {
+              "x": 0.0815,
+              "y": 0.8593,
+              "width": 0.1157,
+              "height": 0.0175
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the soybean gene GmPP2C (Glyma.19g069200)",
+          "normalized": [
+            "GmPP2C (Glyma.19g069200)"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.0815,
+            "y": 0.8043,
+            "width": 0.4016,
+            "height": 0.0312
+          },
+          "rects": [
+            {
+              "x": 0.3614,
+              "y": 0.8043,
+              "width": 0.1217,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0815,
+              "y": 0.817,
+              "width": 0.1982,
+              "height": 0.0185
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "By 72 h.p.i., these values rose further to 2.21-fold and 8.58-fold, respectively (Figure 1E).",
+          "page_number": 5,
+          "box": {
+            "x": 0.516,
+            "y": 0.872,
+            "width": 0.4021,
+            "height": 0.0454
+          },
+          "rects": [
+            {
+              "x": 0.8322,
+              "y": 0.872,
+              "width": 0.0856,
+              "height": 0.0175
+            },
+            {
+              "x": 0.516,
+              "y": 0.886,
+              "width": 0.4021,
+              "height": 0.0175
+            },
+            {
+              "x": 0.516,
+              "y": 0.899,
+              "width": 0.0886,
+              "height": 0.0185
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the absence of NopD markedly amplifies this induction.",
+          "page_number": 6,
+          "box": {
+            "x": 0.516,
+            "y": 0.9001,
+            "width": 0.4034,
+            "height": 0.0314
+          },
+          "rects": [
+            {
+              "x": 0.8174,
+              "y": 0.9001,
+              "width": 0.102,
+              "height": 0.0175
+            },
+            {
+              "x": 0.516,
+              "y": 0.914,
+              "width": 0.2812,
+              "height": 0.0175
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13721975-C2",
+    "paper_id": "PMC13721975",
+    "claim_type": "primary_experimental",
+    "doi": "10.1021/acs.jafc.6c07326",
+    "pmid": "42949329",
+    "pmcid": "PMC13721975",
+    "title": "The Rhizobial Type III Effector NopD Regulates the GmPP2C-ENOD93 Axis to Control Symbiotic Nodulation and Yield in Soybean.",
+    "authors": [
+      "Liang Mi",
+      "Liying Lu",
+      "Jiake Sun",
+      "Yansong Li",
+      "Chao Ma",
+      "Shengnan Ma",
+      "Mingliang Yang",
+      "Siyan Hong",
+      "Miao Wang",
+      "Lin Chen",
+      "Chunyan Liu",
+      "Dawei Xin",
+      "Qingshan Chen",
+      "Jinhui Wang"
+    ],
+    "journal": "Journal of agricultural and food chemistry",
+    "pub_date": "2026-Oct-28",
+    "pub_year": 2026,
+    "effector_names": [
+      "NopD"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain HH103",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "stable transgenic soybean (Glycine max cv. DN50) overexpression lines",
+      "nodulation assay (28 dpi)",
+      "infection-thread microscopy (48 h.p.i.)"
+    ],
+    "host_targets_or_substrates": [
+      "GmPP2C (Glyma.19g069200)"
+    ],
+    "biochemical_activity_or_function": "NopD-responsive host PP2C gene whose overexpression suppresses early rhizobial infection-thread density, primordium initiation, nodule number, and nodule dry weight.",
+    "experimental_methods": [
+      "stable Agrobacterium transformation",
+      "Western blotting",
+      "RT-qPCR",
+      "two-way ANOVA"
+    ],
+    "key_claim": "Stable overexpression of the NopD-regulated gene GmPP2C in soybean DN50 significantly reduced infection-thread density, nodule primordia (under HH103), nodule number, and nodule dry weight at 28 dpi, mirroring the phenotype of the Sinorhizobium fredii nopD mutant.",
+    "quantitative_or_control_evidence": "Two overexpression lines (PP2C-1-6 and PP2C-2-1); nodulation parameters at 28 dpi (P<0.05, two-way ANOVA, n=20, Fig. 2E-F); infection events at 48 h.p.i. (P<0.05, two-way ANOVA, n=15, Fig. 2G-H); nopD inoculation reduced infection-thread numbers further in PP2C-1 and PP2C-2 vs WT while primordia were comparable.",
+    "section_locator": "Results Section 3.2, Figure 2A-H, page 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC13721975",
+      "license": "cc-by-nc-nd",
+      "oa_status": "hybrid",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC13721975/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Upon examination of nodules, the overexpression lines exhibited a significant reduction in both nodule number and nodule dry weight (Figure 2E, F).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Upon examination of nodules, the overexpression lines exhibited a significant reduction in both nodule number and nodule dry weight (Figure 2E, F).",
+          "page_number": 7,
+          "box": {
+            "x": 0.0815,
+            "y": 0.3149,
+            "width": 0.4017,
+            "height": 0.0449
+          },
+          "rects": [
+            {
+              "x": 0.2492,
+              "y": 0.3149,
+              "width": 0.234,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0815,
+              "y": 0.3286,
+              "width": 0.4017,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0815,
+              "y": 0.3413,
+              "width": 0.3799,
+              "height": 0.0185
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "loss of NopD and overexpression of GmPP2C elicit analogous effects",
+          "normalized": [
+            "NopD"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.0815,
+            "y": 0.3973,
+            "width": 0.4016,
+            "height": 0.0312
+          },
+          "rects": [
+            {
+              "x": 0.0815,
+              "y": 0.3973,
+              "width": 0.4016,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0815,
+              "y": 0.411,
+              "width": 0.046,
+              "height": 0.0175
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "the broad-host-range strain S. fredii HH103 or with a nopD deletion mutant.",
+          "normalized": "Sinorhizobium fredii strain HH103",
+          "page_number": 5,
+          "box": {
+            "x": 0.0813,
+            "y": 0.8317,
+            "width": 0.4018,
+            "height": 0.045
+          },
+          "rects": [
+            {
+              "x": 0.4567,
+              "y": 0.8317,
+              "width": 0.0265,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0813,
+              "y": 0.8455,
+              "width": 0.4018,
+              "height": 0.0176
+            },
+            {
+              "x": 0.0815,
+              "y": 0.8593,
+              "width": 0.1157,
+              "height": 0.0175
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "stable transgenic soybean lines overexpressing this gene in the DN50 background.",
+          "normalized": [
+            "GmPP2C (Glyma.19g069200)"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.0815,
+            "y": 0.1501,
+            "width": 0.4017,
+            "height": 0.0312
+          },
+          "rects": [
+            {
+              "x": 0.1494,
+              "y": 0.1501,
+              "width": 0.3337,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0815,
+              "y": 0.1638,
+              "width": 0.2131,
+              "height": 0.0175
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "PP2C-1\u22126 and PP2C-2\u22121",
+          "page_number": 7,
+          "box": {
+            "x": 0.2579,
+            "y": 0.2315,
+            "width": 0.1892,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.2579,
+              "y": 0.2315,
+              "width": 0.1892,
+              "height": 0.0185
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "elevated GmPP2C expression suppresses early infection processes and ultimately reduces nodulation efficiency",
+          "page_number": 7,
+          "box": {
+            "x": 0.0815,
+            "y": 0.5621,
+            "width": 0.4016,
+            "height": 0.0449
+          },
+          "rects": [
+            {
+              "x": 0.211,
+              "y": 0.5621,
+              "width": 0.2721,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0815,
+              "y": 0.5759,
+              "width": 0.4016,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0815,
+              "y": 0.5896,
+              "width": 0.0686,
+              "height": 0.0175
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13721975-C3",
+    "paper_id": "PMC13721975",
+    "claim_type": "primary_experimental",
+    "doi": "10.1021/acs.jafc.6c07326",
+    "pmid": "42949329",
+    "pmcid": "PMC13721975",
+    "title": "The Rhizobial Type III Effector NopD Regulates the GmPP2C-ENOD93 Axis to Control Symbiotic Nodulation and Yield in Soybean.",
+    "authors": [
+      "Liang Mi",
+      "Liying Lu",
+      "Jiake Sun",
+      "Yansong Li",
+      "Chao Ma",
+      "Shengnan Ma",
+      "Mingliang Yang",
+      "Siyan Hong",
+      "Miao Wang",
+      "Lin Chen",
+      "Chunyan Liu",
+      "Dawei Xin",
+      "Qingshan Chen",
+      "Jinhui Wang"
+    ],
+    "journal": "Journal of agricultural and food chemistry",
+    "pub_date": "2026-Oct-28",
+    "pub_year": 2026,
+    "effector_names": [
+      "NopD"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain HH103",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "CRISPR/Cas9 GmPP2C knockout soybean (Glycine max cv. DN50)",
+      "nodulation assay (28 dpi)",
+      "infection-thread microscopy (48 h.p.i.)"
+    ],
+    "host_targets_or_substrates": [
+      "GmPP2C (Glyma.19g069200)"
+    ],
+    "biochemical_activity_or_function": "Negative regulator of rhizobial infection and nodulation acting downstream of NopD; knockout enhances nodulation and partially rescues NopD deficiency.",
+    "experimental_methods": [
+      "CRISPR/Cas9 gene editing",
+      "nodulation phenotyping",
+      "infection-thread microscopy",
+      "two-way ANOVA"
+    ],
+    "key_claim": "CRISPR/Cas9 knockout of GmPP2C (4 bp and 11 bp deletions) significantly increased nodule number, nodule dry weight, infection-thread formation, and primordium initiation in soybean upon both HH103 and nopD inoculation, partially mitigating NopD deficiency.",
+    "quantitative_or_control_evidence": "Two knockout lines carrying 4 bp and 11 bp deletions; nodulation traits at 28 dpi (P<0.05, two-way ANOVA, n=20, Fig. 3D-E); infection events at 48 h.p.i. (P<0.05, two-way ANOVA, n=15, Fig. 3F-G); nopD inoculation still reduced nodule number in the pp2c knockout background.",
+    "section_locator": "Results Section 3.3, Figure 3A-G, page 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC13721975",
+      "license": "cc-by-nc-nd",
+      "oa_status": "hybrid",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC13721975/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Examination of nodules revealed that disruption of GmPP2C significantly increased both nodule number and nodule dry weight, regardless of whether plants were inoculated with HH103 or the nopD mutant (Figure 3D, E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Examination of nodules revealed that disruption of GmPP2C significantly increased both nodule number and nodule dry weight, regardless of whether plants were inoculated with HH103 or the nopD mutant (Figure 3D, E).",
+          "page_number": 7,
+          "box": {
+            "x": 0.0813,
+            "y": 0.8043,
+            "width": 0.4022,
+            "height": 0.0587
+          },
+          "rects": [
+            {
+              "x": 0.0815,
+              "y": 0.8043,
+              "width": 0.4017,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0815,
+              "y": 0.818,
+              "width": 0.402,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0813,
+              "y": 0.8317,
+              "width": 0.4018,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0815,
+              "y": 0.8446,
+              "width": 0.304,
+              "height": 0.0185
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the nodulation suppression induced by the loss of NopD.",
+          "normalized": [
+            "NopD"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.0815,
+            "y": 0.8593,
+            "width": 0.4016,
+            "height": 0.0312
+          },
+          "rects": [
+            {
+              "x": 0.3791,
+              "y": 0.8593,
+              "width": 0.104,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0815,
+              "y": 0.873,
+              "width": 0.2968,
+              "height": 0.0175
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "the broad-host-range strain S. fredii HH103 or with a nopD deletion mutant.",
+          "normalized": "Sinorhizobium fredii strain HH103",
+          "page_number": 5,
+          "box": {
+            "x": 0.0813,
+            "y": 0.8317,
+            "width": 0.4018,
+            "height": 0.045
+          },
+          "rects": [
+            {
+              "x": 0.4567,
+              "y": 0.8317,
+              "width": 0.0265,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0813,
+              "y": 0.8455,
+              "width": 0.4018,
+              "height": 0.0176
+            },
+            {
+              "x": 0.0815,
+              "y": 0.8593,
+              "width": 0.1157,
+              "height": 0.0175
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "CRISPR/Cas9-mediated knockout mutants of GmPP2C",
+          "normalized": [
+            "GmPP2C (Glyma.19g069200)"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.1212,
+            "y": 0.667,
+            "width": 0.3273,
+            "height": 0.0312
+          },
+          "rects": [
+            {
+              "x": 0.2187,
+              "y": 0.667,
+              "width": 0.2298,
+              "height": 0.0175
+            },
+            {
+              "x": 0.1212,
+              "y": 0.6807,
+              "width": 0.0867,
+              "height": 0.0175
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "deletions of 4 bp and 11 bp, respectively",
+          "page_number": 7,
+          "box": {
+            "x": 0.188,
+            "y": 0.7082,
+            "width": 0.2671,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.188,
+              "y": 0.7082,
+              "width": 0.2671,
+              "height": 0.0175
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "negatively regulates infection processes and nodule formation in soybean.",
+          "page_number": 7,
+          "box": {
+            "x": 0.516,
+            "y": 0.2113,
+            "width": 0.4017,
+            "height": 0.0314
+          },
+          "rects": [
+            {
+              "x": 0.5521,
+              "y": 0.2113,
+              "width": 0.3656,
+              "height": 0.0175
+            },
+            {
+              "x": 0.516,
+              "y": 0.2252,
+              "width": 0.1457,
+              "height": 0.0175
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13721975-C4",
+    "paper_id": "PMC13721975",
+    "claim_type": "primary_experimental",
+    "doi": "10.1021/acs.jafc.6c07326",
+    "pmid": "42949329",
+    "pmcid": "PMC13721975",
+    "title": "The Rhizobial Type III Effector NopD Regulates the GmPP2C-ENOD93 Axis to Control Symbiotic Nodulation and Yield in Soybean.",
+    "authors": [
+      "Liang Mi",
+      "Liying Lu",
+      "Jiake Sun",
+      "Yansong Li",
+      "Chao Ma",
+      "Shengnan Ma",
+      "Mingliang Yang",
+      "Siyan Hong",
+      "Miao Wang",
+      "Lin Chen",
+      "Chunyan Liu",
+      "Dawei Xin",
+      "Qingshan Chen",
+      "Jinhui Wang"
+    ],
+    "journal": "Journal of agricultural and food chemistry",
+    "pub_date": "2026-Oct-28",
+    "pub_year": 2026,
+    "effector_names": [
+      "NopD"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain HH103",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "soybean root RNA-seq profiling (28 dpi)",
+      "RT-qPCR"
+    ],
+    "host_targets_or_substrates": [
+      "GmPP2C (Glyma.19g069200)",
+      "ENOD93 (Glyma.06g247600)"
+    ],
+    "biochemical_activity_or_function": "Co-regulates host symbiotic transcriptome with GmPP2C; GmPP2C strongly represses ENOD93 transcription in the presence of NopD.",
+    "experimental_methods": [
+      "RNA-seq (Illumina NovaSeq 5000, DESeq2)",
+      "PCA and hierarchical clustering",
+      "RT-qPCR"
+    ],
+    "key_claim": "RNA-seq of soybean roots at 28 dpi identified 5,053, 2,018, and 8,973 NopD-responsive DEGs (400 shared) across pp2c, WT, and GmPP2C-overexpressing plants, and identified ENOD93 (Glyma.06g247600) as strongly repressed by GmPP2C overexpression when NopD is present but persistently low without NopD.",
+    "quantitative_or_control_evidence": "n=3 biological replicates, DESeq2 |log2FC|>=1, FDR<=0.05; 5,053 (pp2c), 2,018 (WT), and 8,973 (PP2C) DEGs with 400 shared (Fig. 4A); ENOD93 log2(FC) in Fig. 4D: pp2c-H 2.1839, WT-H 1.9046, PP2C-H -1.4482, PP2C-D -1.8022, WT-D -2.0202, pp2c-D -2.0743.",
+    "section_locator": "Results Section 3.4, Figure 4A-E, pages 7-8",
+    "data_accessions_or_code": [
+      "CNCB GSA:CRA026004"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC13721975",
+      "license": "cc-by-nc-nd",
+      "oa_status": "hybrid",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC13721975/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Comparative transcriptome analysis identified 5,053, 2,018, and 8,973 differentially expressed genes (DEGs) in pp2c, WT, and PP2C plants, respectively, in response to NopD deficiency, with 400 DEGs shared across all three genotypes (Figure 4A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Comparative transcriptome analysis identified 5,053, 2,018, and 8,973 differentially expressed genes (DEGs) in pp2c, WT, and PP2C plants, respectively, in response to NopD deficiency, with 400 DEGs shared across all three genotypes (Figure 4A).",
+          "page_number": 7,
+          "box": {
+            "x": 0.5158,
+            "y": 0.3316,
+            "width": 0.4019,
+            "height": 0.0591
+          },
+          "rects": [
+            {
+              "x": 0.516,
+              "y": 0.3316,
+              "width": 0.4017,
+              "height": 0.0175
+            },
+            {
+              "x": 0.516,
+              "y": 0.3444,
+              "width": 0.4017,
+              "height": 0.0185
+            },
+            {
+              "x": 0.516,
+              "y": 0.3593,
+              "width": 0.4017,
+              "height": 0.0175
+            },
+            {
+              "x": 0.5158,
+              "y": 0.3722,
+              "width": 0.4019,
+              "height": 0.0185
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "in response to NopD deficiency",
+          "normalized": [
+            "NopD"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.1314,
+            "y": 0.1278,
+            "width": 0.1386,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1314,
+              "y": 0.1278,
+              "width": 0.1386,
+              "height": 0.0175
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "with either HH103 or the nopD mutant.",
+          "normalized": "Sinorhizobium fredii strain HH103",
+          "page_number": 7,
+          "box": {
+            "x": 0.0815,
+            "y": 0.2599,
+            "width": 0.4017,
+            "height": 0.0312
+          },
+          "rects": [
+            {
+              "x": 0.4489,
+              "y": 0.2599,
+              "width": 0.0342,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0815,
+              "y": 0.2737,
+              "width": 0.2259,
+              "height": 0.0175
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "ENOD93 (Glyma.06g247600)",
+          "normalized": [
+            "GmPP2C (Glyma.19g069200)",
+            "ENOD93 (Glyma.06g247600)"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.516,
+            "y": 0.2563,
+            "width": 0.0619,
+            "height": 0.0169
+          },
+          "rects": [
+            {
+              "x": 0.516,
+              "y": 0.2563,
+              "width": 0.0619,
+              "height": 0.0169
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "5,053, 2,018, and 8,973 differentially expressed genes (DEGs)",
+          "page_number": 7,
+          "box": {
+            "x": 0.516,
+            "y": 0.3316,
+            "width": 0.4017,
+            "height": 0.0314
+          },
+          "rects": [
+            {
+              "x": 0.8262,
+              "y": 0.3316,
+              "width": 0.0916,
+              "height": 0.0175
+            },
+            {
+              "x": 0.516,
+              "y": 0.3444,
+              "width": 0.3143,
+              "height": 0.0185
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "a pronounced repression of ENOD93 transcription",
+          "page_number": 8,
+          "box": {
+            "x": 0.0815,
+            "y": 0.6252,
+            "width": 0.3441,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.0815,
+              "y": 0.6252,
+              "width": 0.3441,
+              "height": 0.0175
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13721975-C5",
+    "paper_id": "PMC13721975",
+    "claim_type": "primary_experimental",
+    "doi": "10.1021/acs.jafc.6c07326",
+    "pmid": "42949329",
+    "pmcid": "PMC13721975",
+    "title": "The Rhizobial Type III Effector NopD Regulates the GmPP2C-ENOD93 Axis to Control Symbiotic Nodulation and Yield in Soybean.",
+    "authors": [
+      "Liang Mi",
+      "Liying Lu",
+      "Jiake Sun",
+      "Yansong Li",
+      "Chao Ma",
+      "Shengnan Ma",
+      "Mingliang Yang",
+      "Siyan Hong",
+      "Miao Wang",
+      "Lin Chen",
+      "Chunyan Liu",
+      "Dawei Xin",
+      "Qingshan Chen",
+      "Jinhui Wang"
+    ],
+    "journal": "Journal of agricultural and food chemistry",
+    "pub_date": "2026-Oct-28",
+    "pub_year": 2026,
+    "effector_names": [
+      "NopD"
+    ],
+    "bacterial_species": "Sinorhizobium fredii strain HH103",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "soybean hairy-root transformation (Agrobacterium rhizogenes K599)",
+      "nodulation assay (28 dpi)"
+    ],
+    "host_targets_or_substrates": [
+      "GmPP2C (Glyma.19g069200)",
+      "ENOD93 (Glyma.06g247600)"
+    ],
+    "biochemical_activity_or_function": "ENOD93 acts downstream of the NopD-GmPP2C module as a positive regulator of soybean nodulation, partially rescuing GmPP2C overexpression.",
+    "experimental_methods": [
+      "hairy-root transformation",
+      "native-promoter ENOD93-FLAG expression",
+      "nodule counting and dry weight",
+      "one-way ANOVA"
+    ],
+    "key_claim": "Overexpression of ENOD93 in soybean hairy roots significantly increased nodule number and nodule dry weight at 28 dpi in WT DN50 and partially rescued the nodulation inhibition caused by GmPP2C overexpression, while failing to enhance nodulation in the pp2c mutant background.",
+    "quantitative_or_control_evidence": "n=15 biological replicates per condition, one-way ANOVA P<0.05 (Fig. 5D-F); ENOD93 transcript overexpression confirmed in transgenic roots (Fig. 5F); no enhancement in pp2c mutant hairy roots (Fig. S8).",
+    "section_locator": "Results Section 3.5, Figure 5A-F, page 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC13721975",
+      "license": "cc-by-nc-nd",
+      "oa_status": "hybrid",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC13721975/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "It also partially rescued the inhibitory effects on nodulation caused by GmPP2C overexpression (Figure 5D, E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "It also partially rescued the inhibitory effects on nodulation caused by GmPP2C overexpression (Figure 5D, E).",
+          "page_number": 8,
+          "box": {
+            "x": 0.0815,
+            "y": 0.9001,
+            "width": 0.402,
+            "height": 0.0454
+          },
+          "rects": [
+            {
+              "x": 0.3792,
+              "y": 0.9001,
+              "width": 0.1043,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0815,
+              "y": 0.914,
+              "width": 0.402,
+              "height": 0.0175
+            },
+            {
+              "x": 0.0815,
+              "y": 0.9269,
+              "width": 0.2698,
+              "height": 0.0185
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "suppressing ENOD93 expression under the control of NopD.",
+          "normalized": [
+            "NopD"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.516,
+            "y": 0.8622,
+            "width": 0.3994,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.516,
+              "y": 0.8622,
+              "width": 0.3994,
+              "height": 0.0175
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "infection with strain HH103",
+          "normalized": "Sinorhizobium fredii strain HH103",
+          "page_number": 8,
+          "box": {
+            "x": 0.516,
+            "y": 0.6391,
+            "width": 0.4017,
+            "height": 0.0314
+          },
+          "rects": [
+            {
+              "x": 0.7848,
+              "y": 0.6391,
+              "width": 0.1329,
+              "height": 0.0175
+            },
+            {
+              "x": 0.516,
+              "y": 0.6531,
+              "width": 0.0592,
+              "height": 0.0175
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GmPP2C regulates ENOD93",
+          "normalized": [
+            "GmPP2C (Glyma.19g069200)",
+            "ENOD93 (Glyma.06g247600)"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.5941,
+            "y": 0.8482,
+            "width": 0.2269,
+            "height": 0.0314
+          },
+          "rects": [
+            {
+              "x": 0.6251,
+              "y": 0.8482,
+              "width": 0.0647,
+              "height": 0.0175
+            },
+            {
+              "x": 0.7591,
+              "y": 0.8482,
+              "width": 0.062,
+              "height": 0.0175
+            },
+            {
+              "x": 0.5941,
+              "y": 0.8622,
+              "width": 0.0656,
+              "height": 0.0175
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "one-way ANOVA, n = 15",
+          "page_number": 8,
+          "box": {
+            "x": 0.6866,
+            "y": 0.5991,
+            "width": 0.1638,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.6866,
+              "y": 0.5991,
+              "width": 0.1638,
+              "height": 0.0162
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "GmPP2C negatively regulates nodulation by suppressing ENOD93 expression under the control of NopD.",
+          "page_number": 8,
+          "box": {
+            "x": 0.516,
+            "y": 0.8482,
+            "width": 0.4021,
+            "height": 0.0314
+          },
+          "rects": [
+            {
+              "x": 0.6251,
+              "y": 0.8482,
+              "width": 0.293,
+              "height": 0.0175
+            },
+            {
+              "x": 0.516,
+              "y": 0.8622,
+              "width": 0.3994,
+              "height": 0.0175
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,277 @@
+[
+  {
+    "claim_id": "PMC12774368-C1",
+    "paper_id": "PMC12774368",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1013376",
+    "pmid": "41452939",
+    "pmcid": "PMC12774368",
+    "title": "Cyclic-di-GMP controls Type III effector export and symptom development in Pseudomonas syringae infections via the export ATPase HrcN.",
+    "authors": [
+      "Ward D",
+      "Little RH",
+      "Thompson CMA",
+      "Malone JG"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2025-12-26",
+    "pub_year": 2025,
+    "effector_names": ["HopAA1-2", "HopAM1", "HopAF1", "HopH1", "AvrE", "HopQ1"],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum lycopersicum", "Arabidopsis thaliana"],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 leaf infiltration CyaA-fusion cAMP ELISA translocation assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Translocation of a specific subset of T3Es (including HopAA1-2, HopAM1, HopAF1, and AvrE) is differentially reduced in Pto hrcNG176A and hrcNG311A mutants, while HopH1 remains unaffected and HopQ1 increases in hrcNG311A.",
+    "experimental_methods": [
+      "CyaA-fusion effector translocation reporter assay",
+      "direct cAMP ELISA",
+      "allelic exchange mutagenesis"
+    ],
+    "key_claim": "In a 23-effector CyaA-fusion translocation screen in Arabidopsis thaliana Col-0, the Pseudomonas syringae pv. tomato DC3000 hrcNG176A and hrcNG311A mutants exhibit selectively altered effector translocation rather than a global export block, with reduced translocation of HopAA1-2, HopAM1, and HopAF1 (and AvrE in hrcNG176A) while HopH1 is unaffected and ΔhrcN abolishes all translocation.",
+    "quantitative_or_control_evidence": "Initial screen (Fig. 4A-B, n = 3, unpaired two-tailed t-tests, *p <= 0.05) showed reduced HopAA1-2 and AvrE in hrcNG176A, reduced HopAM1 and increased HopQ1 in hrcNG311A, and zero translocation in ΔhrcN; follow-up assay at 6 hpi (Fig. 4C, n = 6, one-way ANOVA with Tukey's test) confirmed significantly lower translocation in hrcNG176A for HopAA1-2 (*), HopAM1, and HopAF1 (***) vs WT (per Results text), with HopH1 unchanged.",
+    "section_locator": "Results, Figure 4A-C, pages 6, 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC12774368",
+      "file_path": "t3epedia/downloads/PMC12774368/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "significantly lower than WT Pto for HopAA1–2, HopAM1 and HopAF1, while no significant difference was observed for HopH1 (Fig 4C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "both hrcNG176A and hrcNG311A showed substantial differences in the extent of translocation relative to WT Pto for multiple effectors.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "HopAA1–2, HopAM1 and HopAF1",
+          "normalized": ["HopAA1-2", "HopAM1", "HopAF1", "HopH1", "AvrE", "HopQ1"],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. tomato DC3000 (Pto)",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "No effector translocation was observed for any ΔhrcN strain, as expected.",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "significantly lower than WT Pto for HopAA1–2, HopAM1 and HopAF1, while no significant difference was observed for HopH1 (Fig 4C).",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12774368-C2",
+    "paper_id": "PMC12774368",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1013376",
+    "pmid": "41452939",
+    "pmcid": "PMC12774368",
+    "title": "Cyclic-di-GMP controls Type III effector export and symptom development in Pseudomonas syringae infections via the export ATPase HrcN.",
+    "authors": [
+      "Ward D",
+      "Little RH",
+      "Thompson CMA",
+      "Malone JG"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2025-12-26",
+    "pub_year": 2025,
+    "effector_names": ["HopAA1-2", "HopH1"],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum lycopersicum", "Arabidopsis thaliana"],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 leaf infiltration 24 h time-course CyaA-fusion cAMP ELISA"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "HopAA1-2 exhibits both delayed onset and persistently diminished translocation into plant cells in the hrcNG176A background compared with the unaffected effector HopH1.",
+    "experimental_methods": [
+      "24 h time-course CyaA-fusion translocation reporter assay",
+      "direct cAMP ELISA"
+    ],
+    "key_claim": "Over a 24-hour infection time course in Arabidopsis thaliana Col-0, HopAA1-2 translocation from Pseudomonas syringae pv. tomato DC3000 hrcNG176A is delayed by approximately 3 hours and remains markedly reduced compared to WT Pto, whereas HopH1 translocation kinetics are unchanged.",
+    "quantitative_or_control_evidence": "Measured as pmol cAMP/ug protein at 0, 3, 6, 9, 12, and 24 hpi (Fig. 4D): HopAA1-2 onset in hrcNG176A was delayed ~3 h and plateaued well below WT (ΔhrcN remained baseline ~0.1-0.2), while HopH1 accumulated comparably in WT and hrcNG176A over 24 h.",
+    "section_locator": "Results, Figure 4D, pages 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC12774368",
+      "file_path": "t3epedia/downloads/PMC12774368/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "the onset of HopAA1–2 translocation was delayed by approximately 3 hours in the hrcNG176A mutant compared to WT Pto, and occurred to a significantly reduced extent.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the onset of HopAA1–2 translocation was delayed by approximately 3 hours in the hrcNG176A mutant compared to WT Pto, and occurred to a significantly reduced extent.",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "HopAA1–2",
+          "normalized": ["HopAA1-2", "HopH1"],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. tomato DC3000 (Pto)",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "No differences were seen for HopH1 translocation over the same time period (Fig 4D).",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the onset of HopAA1–2 translocation was delayed by approximately 3 hours in the hrcNG176A mutant",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12774368-C3",
+    "paper_id": "PMC12774368",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1013376",
+    "pmid": "41452939",
+    "pmcid": "PMC12774368",
+    "title": "Cyclic-di-GMP controls Type III effector export and symptom development in Pseudomonas syringae infections via the export ATPase HrcN.",
+    "authors": [
+      "Ward D",
+      "Little RH",
+      "Thompson CMA",
+      "Malone JG"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2025-12-26",
+    "pub_year": 2025,
+    "effector_names": ["HopAA1-2", "HopAM1", "HopAF1", "HopH1"],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum lycopersicum", "Arabidopsis thaliana"],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 leaf infiltration virulence and bacterial load assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "In-trans expression of HopAA1-2, HopAM1, or HopAF1 partially rescues leaf chlorosis and necrosis in the asymptomatic hrcNG176A mutant.",
+    "experimental_methods": [
+      "in-trans plasmid overexpression (pBBR1MCS-2)",
+      "leaf symptom imaging and chlorosis quantification",
+      "CFU enumeration"
+    ],
+    "key_claim": "In-trans overexpression of hopAA1-2, hopAM1, or hopAF1 partially restores leaf chlorosis and necrosis in the asymptomatic Pseudomonas syringae pv. tomato DC3000 hrcNG176A mutant without altering WT symptoms or bacterial load, whereas hopH1 overexpression has little effect.",
+    "quantitative_or_control_evidence": "Evaluated at 6 dpi in A. thaliana Col-0 (Fig. 5A, 3 independent plants for imaging; S4A-S4B Fig, n = 3 plants for CFU at 0, 2, 3 dpi and n = 8 leaves for ImageJ pixel intensity); pBBR2 empty vector, ΔhrcN, and uninfected leaves served as controls.",
+    "section_locator": "Results, Figure 5A, S4A-S4B Fig, pages 8, 11, 16-17",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC12774368",
+      "file_path": "t3epedia/downloads/PMC12774368/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "Overexpression of hopAA1–2, hopAM1 and hopAF1 had little or no impact on infection phenotypes (Fig 5A) or bacterial load (S4A-S4B Fig) in WT Pto, but led to a partial recovery of chlorosis and necrosis in hrcNG176A.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Overexpression of hopAA1–2, hopAM1 and hopAF1 had little or no impact on infection phenotypes (Fig 5A) or bacterial load (S4A-S4B Fig) in WT Pto, but led to a partial recovery of chlorosis and necrosis in hrcNG176A.",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "hopAA1–2, hopAM1 and hopAF1",
+          "normalized": ["HopAA1-2", "HopAM1", "HopAF1", "HopH1"],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. tomato DC3000 (Pto)",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "or bacterial load (S4A-S4B Fig) in WT Pto",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "partial recovery of chlorosis and necrosis in hrcNG176A.",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12774368-C4",
+    "paper_id": "PMC12774368",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1013376",
+    "pmid": "41452939",
+    "pmcid": "PMC12774368",
+    "title": "Cyclic-di-GMP controls Type III effector export and symptom development in Pseudomonas syringae infections via the export ATPase HrcN.",
+    "authors": [
+      "Ward D",
+      "Little RH",
+      "Thompson CMA",
+      "Malone JG"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2025-12-26",
+    "pub_year": 2025,
+    "effector_names": ["HopAA1-2", "HopAM1"],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum lycopersicum", "Arabidopsis thaliana"],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 leaf infiltration virulence and bacterial load assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "HopAA1-2 is specifically required for full development of chlorosis and necrosis symptoms during Pto DC3000 infection of Arabidopsis thaliana without being required for apoplastic bacterial proliferation.",
+    "experimental_methods": [
+      "chromosomal effector gene deletion (allelic exchange)",
+      "leaf symptom imaging and chlorosis quantification",
+      "CFU enumeration"
+    ],
+    "key_claim": "Chromosomal deletion of hopAA1-2 (ΔhopAA1-2 and ΔhopAA1-2/hopAM1 double mutant) in WT Pseudomonas syringae pv. tomato DC3000 phenocopies hrcNG176A by abolishing visible leaf disease symptoms without reducing bacterial load in Arabidopsis thaliana Col-0, whereas ΔhopAM1 alone retains WT symptoms.",
+    "quantitative_or_control_evidence": "Evaluated at 6 dpi in A. thaliana Col-0 (Fig. 5B, 3 independent plants; S4C-S4D Fig, n = 3 plants for CFU at 0, 2, 3 dpi and n = 8 leaves for ImageJ pixel intensity); WT Pto, hrcNG176A, ΔhrcN, and uninfected leaves served as controls.",
+    "section_locator": "Results, Figure 5B, S4C-S4D Fig, pages 8, 11, 16-17",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC12774368",
+      "file_path": "t3epedia/downloads/PMC12774368/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "while hopAM1 deletion produced no obvious effects on Pto infection phenotypes,",
+      "fields": {
+        "key_claim": {
+          "target_text": "a central role for HopAA1–2 in enabling symptom onset during Pto Arabidopsis infections.",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "ΔhopAA1–2, ΔhopAM1",
+          "normalized": ["HopAA1-2", "HopAM1"],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. tomato DC3000 (Pto)",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "while hopAM1 deletion produced no obvious effects on Pto infection phenotypes,",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "a central role for HopAA1–2 in enabling symptom onset during Pto Arabidopsis infections.",
+          "page_number": 8
+        }
+      }
+    }
+  }
+]

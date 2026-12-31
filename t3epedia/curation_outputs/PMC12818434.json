@@ -1,0 +1,934 @@
+[
+  {
+    "claim_id": "PMC12818434-C1",
+    "paper_id": "PMC12818434",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2510950123",
+    "pmid": "41533441",
+    "pmcid": "PMC12818434",
+    "title": "Shigella OspF blocks rapid p38-dependent priming of the NAIP-NLRC4 inflammasome.",
+    "authors": [
+      "Elizabeth A Turcotte",
+      "Kyungsub Kim",
+      "Kevin D Eislmayr",
+      "Lisa Goers",
+      "Patrick S Mitchell",
+      "Cammie F Lesser",
+      "Russell E Vance"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2026-01-14",
+    "pub_year": 2026,
+    "effector_names": [
+      "OspF",
+      "IpaH7.8",
+      "IpaH1.4",
+      "OspI",
+      "OspC3",
+      "IpaH9.8"
+    ],
+    "bacterial_species": "Shigella flexneri serovar 2a strain 2457T (mT3Sf minimal T3SS platform)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "mT3Sf minimal Shigella single-effector secretion platform (MOI 5)",
+      "WT, CASP4-/-, NLRC4-/-, CASP4/NLRC4-/-, and GSDMD-/- human THP-1 macrophages",
+      "propidium iodide (PI) uptake cell death assay (2 hpi) and NeedleTox/Nigericin challenge"
+    ],
+    "host_targets_or_substrates": [
+      "NAIP-NLRC4 inflammasome (indirect suppression)"
+    ],
+    "biochemical_activity_or_function": "Specific suppressor of NAIP-NLRC4 inflammasome-dependent pyroptosis and IL-1beta processing during infection, without blocking CASP4-dependent death or NLRP3 activation by nigericin.",
+    "experimental_methods": [
+      "bottom-up single-effector bacterial screen (19 effectors)",
+      "CRISPR-Cas9 gene knockout in THP-1 cells",
+      "propidium iodide uptake cytotoxicity assay",
+      "NeedleTox (PA+LFn-Needle) agonist challenge"
+    ],
+    "key_claim": "A mT3Sf single-effector screen of 19 Shigella flexneri T3SS effectors in CASP4-/- and NLRC4-/- THP-1 macrophages identified OspF as the strongest specific suppressor of NAIP-NLRC4-dependent cell death and IL-1beta processing, whereas OspC3 and IpaH9.8 specifically inhibited CASP4-dependent death and IpaH7.8, IpaH1.4, and OspI inhibited both pathways.",
+    "quantitative_or_control_evidence": "Two independent experimental repeats of 19 single-effector mT3Sf strains (each point mean of 3 technical replicates, MOI 5, 2 hpi, one-way ANOVA): OspF, IpaH7.8, IpaH1.4, and OspI significantly suppressed death in CASP4-/- THP-1 (OspF *P < 0.0332 in Fig. 1C) relative to mT3Sf::empty; OspI, IpaH7.8, IpaH9.8, OspC3, and IpaH1.4 significantly suppressed death in NLRC4-/- THP-1; OspF yielded the lowest CASP4-/-:NLRC4-/- ratio (~0.58 in Fig. 1E) and did not block nigericin-induced NLRP3 activation.",
+    "section_locator": "Results, Figure 1A-E, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC12818434",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12818434/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "NLRC4-dependent cell death was specifically and most strongly suppressed by OspF.",
+      "fields": {
+        "key_claim": {
+          "target_text": "OspF, IpaH7.8, IpaH1.4, and OspI significantly suppressed cell death relative to mT3Sf::empty",
+          "page_number": 2,
+          "box": {
+            "x": 0.0581,
+            "y": 0.7707,
+            "width": 0.4303,
+            "height": 0.0354
+          },
+          "rects": [
+            {
+              "x": 0.2876,
+              "y": 0.7707,
+              "width": 0.2006,
+              "height": 0.0213
+            },
+            {
+              "x": 0.0581,
+              "y": 0.7848,
+              "width": 0.4303,
+              "height": 0.0213
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "OspI, IpaH7.8, IpaH9.8, OspC3, and IpaH1.4",
+          "normalized": [
+            "OspF",
+            "IpaH7.8",
+            "IpaH1.4",
+            "OspI",
+            "OspC3",
+            "IpaH9.8"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.0581,
+            "y": 0.8409,
+            "width": 0.4296,
+            "height": 0.0354
+          },
+          "rects": [
+            {
+              "x": 0.3187,
+              "y": 0.8409,
+              "width": 0.1691,
+              "height": 0.0213
+            },
+            {
+              "x": 0.0581,
+              "y": 0.855,
+              "width": 0.1442,
+              "height": 0.0213
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "WT S. flexneri serovar 2a 2457T strain",
+          "normalized": "Shigella flexneri serovar 2a strain 2457T (mT3Sf minimal T3SS platform)",
+          "page_number": 10,
+          "box": {
+            "x": 0.0581,
+            "y": 0.1428,
+            "width": 0.4299,
+            "height": 0.0323
+          },
+          "rects": [
+            {
+              "x": 0.3702,
+              "y": 0.1428,
+              "width": 0.1179,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0581,
+              "y": 0.1562,
+              "width": 0.0932,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "OspF did not block the ability of Nigericin to activate NLRP3",
+          "page_number": 2,
+          "box": {
+            "x": 0.512,
+            "y": 0.2931,
+            "width": 0.4319,
+            "height": 0.0354
+          },
+          "rects": [
+            {
+              "x": 0.7093,
+              "y": 0.2931,
+              "width": 0.2345,
+              "height": 0.0213
+            },
+            {
+              "x": 0.512,
+              "y": 0.3071,
+              "width": 0.2056,
+              "height": 0.0213
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12818434-C2",
+    "paper_id": "PMC12818434",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2510950123",
+    "pmid": "41533441",
+    "pmcid": "PMC12818434",
+    "title": "Shigella OspF blocks rapid p38-dependent priming of the NAIP-NLRC4 inflammasome.",
+    "authors": [
+      "Elizabeth A Turcotte",
+      "Kyungsub Kim",
+      "Kevin D Eislmayr",
+      "Lisa Goers",
+      "Patrick S Mitchell",
+      "Cammie F Lesser",
+      "Russell E Vance"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2026-01-14",
+    "pub_year": 2026,
+    "effector_names": [
+      "OspF",
+      "SpvC"
+    ],
+    "bacterial_species": "Shigella flexneri serovar 2a strain 2457T (and Salmonella enterica serovar Typhimurium SpvC complement)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "WT, NLRC4-/-, CASP4-/-, and GSDMD-/- human THP-1 macrophages infected at MOI 10",
+      "PI uptake cytotoxicity assay (1 hpi)",
+      "phospho-p38 and phospho-ERK1/2 immunoblot"
+    ],
+    "host_targets_or_substrates": [
+      "p38 MAPK",
+      "ERK1/2 MAPK"
+    ],
+    "biochemical_activity_or_function": "Phosphothreonine lyase requiring its N-terminal MAPK-binding D-domain to prevent p38/ERK1/2 phosphorylation and suppress NAIP-NLRC4-dependent pyroptosis; functionally substituted by Salmonella SpvC.",
+    "experimental_methods": [
+      "Shigella delta-ospF deletion and plasmid complementation",
+      "OspF KLA D-domain mutagenesis",
+      "heterologous SpvC cross-complementation",
+      "Western blot (anti-pp38, anti-pERK1/2)",
+      "PI uptake cell death assay"
+    ],
+    "key_claim": "During virulent Shigella flexneri infection of human THP-1 macrophages, OspF suppresses NLRC4-dependent pyroptosis and prevents p38 and ERK1/2 phosphorylation in a manner requiring its N-terminal MAPK-binding D-domain (KLA mutant fails to complement), and is fully complemented by the Salmonella phosphothreonine lyase homolog SpvC.",
+    "quantitative_or_control_evidence": "Infection at MOI 10, 1 hpi (representative of >3 independent experiments, two-way ANOVA): delta-ospF induced significantly elevated cell death vs WT in WT and CASP4-/- THP-1 (****P < 0.0001 in Fig. 2A), abolished in NLRC4-/- and GSDMD-/- cells (ns), fully reversed by plasmid OspF or Salmonella SpvC (ns vs WT) but not by OspF KLA (*P < 0.0332 vs WT in Fig. 2B); WT, OspF-, and SpvC-complemented strains suppressed pp38 and pERK1/2 in GSDMD-/- cells whereas delta-ospF, KLA, and BS103 did not (Fig. 2C).",
+    "section_locator": "Results, Figure 2A-C, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC12818434",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12818434/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "the OspF KLA mutant was unable to reverse the enhanced cell death",
+      "fields": {
+        "key_claim": {
+          "target_text": "complementation with plasmid-encoded OspF fully reversed the enhanced death",
+          "page_number": 2,
+          "box": {
+            "x": 0.512,
+            "y": 0.7005,
+            "width": 0.4303,
+            "height": 0.0635
+          },
+          "rects": [
+            {
+              "x": 0.8355,
+              "y": 0.7005,
+              "width": 0.1063,
+              "height": 0.0213
+            },
+            {
+              "x": 0.6857,
+              "y": 0.7145,
+              "width": 0.0437,
+              "height": 0.0213
+            },
+            {
+              "x": 0.9054,
+              "y": 0.7286,
+              "width": 0.0369,
+              "height": 0.0213
+            },
+            {
+              "x": 0.512,
+              "y": 0.7426,
+              "width": 0.2198,
+              "height": 0.0213
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the Salmonella OspF homolog, SpvC",
+          "normalized": [
+            "OspF",
+            "SpvC"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.6095,
+            "y": 0.4322,
+            "width": 0.1886,
+            "height": 0.3037
+          },
+          "rects": [
+            {
+              "x": 0.6095,
+              "y": 0.4322,
+              "width": 0.0778,
+              "height": 0.0244
+            },
+            {
+              "x": 0.6107,
+              "y": 0.7145,
+              "width": 0.1874,
+              "height": 0.0213
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "WT S. flexneri serovar 2a 2457T strain",
+          "normalized": "Shigella flexneri serovar 2a strain 2457T (and Salmonella enterica serovar Typhimurium SpvC complement)",
+          "page_number": 10,
+          "box": {
+            "x": 0.0581,
+            "y": 0.1428,
+            "width": 0.4299,
+            "height": 0.0323
+          },
+          "rects": [
+            {
+              "x": 0.3702,
+              "y": 0.1428,
+              "width": 0.1179,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0581,
+              "y": 0.1562,
+              "width": 0.0932,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "SpvC fully reversed the enhanced cell death produced by infection with the",
+          "page_number": 2,
+          "box": {
+            "x": 0.512,
+            "y": 0.7286,
+            "width": 0.4303,
+            "height": 0.0354
+          },
+          "rects": [
+            {
+              "x": 0.8618,
+              "y": 0.7286,
+              "width": 0.0805,
+              "height": 0.0213
+            },
+            {
+              "x": 0.512,
+              "y": 0.7426,
+              "width": 0.4299,
+              "height": 0.0213
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "OspF is a phosphothreonine lyase that irreversibly removes the phosphorylated hydroxyl moiety from activated mitogen-activated protein kinases",
+          "page_number": 2,
+          "box": {
+            "x": 0.512,
+            "y": 0.5319,
+            "width": 0.4299,
+            "height": 0.0494
+          },
+          "rects": [
+            {
+              "x": 0.5291,
+              "y": 0.5319,
+              "width": 0.4128,
+              "height": 0.0213
+            },
+            {
+              "x": 0.512,
+              "y": 0.5459,
+              "width": 0.4299,
+              "height": 0.0213
+            },
+            {
+              "x": 0.512,
+              "y": 0.56,
+              "width": 0.1057,
+              "height": 0.0213
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12818434-C3",
+    "paper_id": "PMC12818434",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2510950123",
+    "pmid": "41533441",
+    "pmcid": "PMC12818434",
+    "title": "Shigella OspF blocks rapid p38-dependent priming of the NAIP-NLRC4 inflammasome.",
+    "authors": [
+      "Elizabeth A Turcotte",
+      "Kyungsub Kim",
+      "Kevin D Eislmayr",
+      "Lisa Goers",
+      "Patrick S Mitchell",
+      "Cammie F Lesser",
+      "Russell E Vance"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2026-01-14",
+    "pub_year": 2026,
+    "effector_names": [
+      "OspF"
+    ],
+    "bacterial_species": "Shigella flexneri serovar 2a strain 2457T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "WT human THP-1 macrophages pretreated with p38 inhibitors (PD169316, SB203580, TAK715) or MEK1/2 inhibitor (Mirdametinib)",
+      "anthrax lethal factor (PA+LF) MKK3/MKK6 cleavage assay",
+      "Shigella infection (MOI 10, 1 hpi) PI uptake cytotoxicity assay"
+    ],
+    "host_targets_or_substrates": [
+      "p38 MAPK"
+    ],
+    "biochemical_activity_or_function": "Suppresses NAIP-NLRC4 inflammasome activation specifically via inactivation of p38 MAPK rather than ERK1/2.",
+    "experimental_methods": [
+      "pharmacological kinase inhibition (PD169316, SB203580, TAK715, Mirdametinib)",
+      "PA-delivered Bacillus anthracis lethal factor perturbation",
+      "PI uptake cell death assay"
+    ],
+    "key_claim": "Three independent p38 inhibitors (PD169316, SB203580, and TAK715) and Bacillus anthracis lethal factor (which cleaves MKK3/MKK6 upstream of p38) prevent NAIP-NLRC4-dependent cell death during delta-ospF Shigella flexneri infection, whereas MEK1/2-ERK1/2 inhibition with Mirdametinib has no effect.",
+    "quantitative_or_control_evidence": "1 h pretreatment with 5 \u03bcM PD169316, SB203580, or TAK715 significantly blocked elevated delta-ospF and delta-ospF+KLA cell death at 1 hpi (****P < 0.0001 vs DMSO, Fig. 2D; representative of >3 independent experiments, two-way ANOVA), while 10 nM Mirdametinib produced no significant reduction (ns vs DMSO, Fig. 2E).",
+    "section_locator": "Results, Figure 2D-E, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC12818434",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12818434/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "three different p38 inhibitors (PD169316, SB203580, and TAK715) all prevented NAIP\u2013NLRC4-dependent cell death during \u0394ospF infection",
+      "fields": {
+        "key_claim": {
+          "target_text": "OspF suppresses NAIP\u2013NLRC4 indirectly via inactivation of p38 MAPK.",
+          "page_number": 3,
+          "box": {
+            "x": 0.512,
+            "y": 0.9092,
+            "width": 0.4318,
+            "height": 0.0354
+          },
+          "rects": [
+            {
+              "x": 0.512,
+              "y": 0.9092,
+              "width": 0.4318,
+              "height": 0.0213
+            },
+            {
+              "x": 0.512,
+              "y": 0.9233,
+              "width": 0.0875,
+              "height": 0.0213
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "OspF",
+          "normalized": [
+            "OspF"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.512,
+            "y": 0.9092,
+            "width": 0.0434,
+            "height": 0.0213
+          },
+          "rects": [
+            {
+              "x": 0.512,
+              "y": 0.9092,
+              "width": 0.0434,
+              "height": 0.0213
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "WT S. flexneri serovar 2a 2457T strain",
+          "normalized": "Shigella flexneri serovar 2a strain 2457T",
+          "page_number": 10,
+          "box": {
+            "x": 0.0581,
+            "y": 0.1428,
+            "width": 0.4299,
+            "height": 0.0323
+          },
+          "rects": [
+            {
+              "x": 0.3702,
+              "y": 0.1428,
+              "width": 0.1179,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0581,
+              "y": 0.1562,
+              "width": 0.0932,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Mirdametinib to inhibit MEK1/2 upstream of ERK1/2 had no effect",
+          "page_number": 3,
+          "box": {
+            "x": 0.3729,
+            "y": 0.8249,
+            "width": 0.5005,
+            "height": 0.1197
+          },
+          "rects": [
+            {
+              "x": 0.512,
+              "y": 0.8249,
+              "width": 0.3614,
+              "height": 0.0213
+            },
+            {
+              "x": 0.3729,
+              "y": 0.9233,
+              "width": 0.1151,
+              "height": 0.0213
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "p38 MAPK",
+          "normalized": [
+            "p38 MAPK"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.512,
+            "y": 0.9233,
+            "width": 0.0875,
+            "height": 0.0213
+          },
+          "rects": [
+            {
+              "x": 0.512,
+              "y": 0.9233,
+              "width": 0.0875,
+              "height": 0.0213
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12818434-C4",
+    "paper_id": "PMC12818434",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2510950123",
+    "pmid": "41533441",
+    "pmcid": "PMC12818434",
+    "title": "Shigella OspF blocks rapid p38-dependent priming of the NAIP-NLRC4 inflammasome.",
+    "authors": [
+      "Elizabeth A Turcotte",
+      "Kyungsub Kim",
+      "Kevin D Eislmayr",
+      "Lisa Goers",
+      "Patrick S Mitchell",
+      "Cammie F Lesser",
+      "Russell E Vance"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2026-01-14",
+    "pub_year": 2026,
+    "effector_names": [
+      "OspF"
+    ],
+    "bacterial_species": "Shigella flexneri serovar 2a strain 2457T (including virulence-plasmid-cured BS103)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "WT, NLRC4-/-, NAIP-/-, GSDMD-/-, and ASC-/- human THP-1 macrophages",
+      "rapid PRR priming (Pam3CSK4, ADP-L-Heptose, C12-iE-DAP, BS103) followed by NeedleTox or nigericin challenge",
+      "pharmacological inhibition (PD169316, cycloheximide, actinomycin D, VX-765, MCC950)",
+      "MSCV2.2 NLRC4(WT/S533A) complementation"
+    ],
+    "host_targets_or_substrates": [
+      "p38 MAPK",
+      "NAIP-NLRC4 inflammasome"
+    ],
+    "biochemical_activity_or_function": "Counteracts rapid, transient, transcription- and translation-independent p38-dependent posttranslational priming of NAIP-NLRC4 that bypasses the requirement for ASC.",
+    "experimental_methods": [
+      "time-course PRR priming assays (15 min to overnight)",
+      "cycloheximide and actinomycin D blockade",
+      "ASC-/- genetic epistasis test",
+      "pro-IL-1beta p17 immunoblot",
+      "NLRC4 S533A mutagenesis"
+    ],
+    "key_claim": "Acute (<=1 h) p38-dependent priming with Pam3CSK4, ADP-L-Heptose, C12-iE-DAP, or avirulent Shigella BS103 sensitizes human THP-1 cells to NeedleTox-triggered NAIP-NLRC4 cell death and IL-1beta processing independently of new transcription, translation, NLRP3, and NLRC4 S533 phosphorylation, and bypasses the requirement for ASC in ASC-/- THP-1 cells.",
+    "quantitative_or_control_evidence": "Priming peaked at <=1 h and decayed by 4 h (overnight Pam3CSK4 had no effect, ns, Fig. 4A-B); priming required p38 (blocked by PD169316, Fig. 3D) and Caspase-1 (VX-765) but was unaffected by ERK inhibition (Mirdametinib), MCC950, cycloheximide (250 ng/mL), or actinomycin D (2 \u03bcg/mL) (ns, Fig. 4C); unprimed ASC-/- cells failed to respond to NeedleTox whereas 1 h Pam3CSK4-primed ASC-/- cells underwent pyroptosis (Fig. 4D); priming was retained in NLRC4(S533A)-complemented cells (SI Fig. S6D).",
+    "section_locator": "Results, Figures 3A-D and 4A-D, pages 4-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC12818434",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12818434/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "rapid priming with Pam3CSK4 alleviated the requirement of ASC for the response to NeedleTox",
+      "fields": {
+        "key_claim": {
+          "target_text": "p38 inhibition completely prevented enhanced cell death upon NeedleTox challenge",
+          "page_number": 5,
+          "box": {
+            "x": 0.0581,
+            "y": 0.5038,
+            "width": 0.4299,
+            "height": 0.0354
+          },
+          "rects": [
+            {
+              "x": 0.0581,
+              "y": 0.5038,
+              "width": 0.4299,
+              "height": 0.0213
+            },
+            {
+              "x": 0.0581,
+              "y": 0.5178,
+              "width": 0.1343,
+              "height": 0.0213
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "OspF",
+          "normalized": [
+            "OspF"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.4294,
+            "y": 0.1245,
+            "width": 0.0432,
+            "height": 0.0213
+          },
+          "rects": [
+            {
+              "x": 0.4294,
+              "y": 0.1245,
+              "width": 0.0432,
+              "height": 0.0213
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "avirulent BS103 Shigella",
+          "normalized": "Shigella flexneri serovar 2a strain 2457T (including virulence-plasmid-cured BS103)",
+          "page_number": 5,
+          "box": {
+            "x": 0.0581,
+            "y": 0.3773,
+            "width": 0.168,
+            "height": 0.0213
+          },
+          "rects": [
+            {
+              "x": 0.0581,
+              "y": 0.3773,
+              "width": 0.168,
+              "height": 0.0213
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "treatment of cells with the translation inhibitor cycloheximide, or the transcription inhibitor actinomycin D, had no effect on rapid priming",
+          "page_number": 5,
+          "box": {
+            "x": 0.512,
+            "y": 0.2369,
+            "width": 0.4299,
+            "height": 0.0494
+          },
+          "rects": [
+            {
+              "x": 0.6248,
+              "y": 0.2369,
+              "width": 0.3171,
+              "height": 0.0213
+            },
+            {
+              "x": 0.512,
+              "y": 0.2509,
+              "width": 0.4299,
+              "height": 0.0213
+            },
+            {
+              "x": 0.512,
+              "y": 0.265,
+              "width": 0.1812,
+              "height": 0.0213
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "After 1 h, the priming effect became less pronounced and was significantly reduced by 4 h",
+          "page_number": 5,
+          "box": {
+            "x": 0.512,
+            "y": 0.1807,
+            "width": 0.4301,
+            "height": 0.0494
+          },
+          "rects": [
+            {
+              "x": 0.7919,
+              "y": 0.1807,
+              "width": 0.1502,
+              "height": 0.0213
+            },
+            {
+              "x": 0.512,
+              "y": 0.1947,
+              "width": 0.4299,
+              "height": 0.0213
+            },
+            {
+              "x": 0.512,
+              "y": 0.2088,
+              "width": 0.0525,
+              "height": 0.0213
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12818434-C5",
+    "paper_id": "PMC12818434",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2510950123",
+    "pmid": "41533441",
+    "pmcid": "PMC12818434",
+    "title": "Shigella OspF blocks rapid p38-dependent priming of the NAIP-NLRC4 inflammasome.",
+    "authors": [
+      "Elizabeth A Turcotte",
+      "Kyungsub Kim",
+      "Kevin D Eislmayr",
+      "Lisa Goers",
+      "Patrick S Mitchell",
+      "Cammie F Lesser",
+      "Russell E Vance"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2026-01-14",
+    "pub_year": 2026,
+    "effector_names": [
+      "OspF"
+    ],
+    "bacterial_species": "Shigella flexneri serovar 2a strain 2457T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "primary human monocyte-derived macrophages (HMDMs, 4 donors)",
+      "mouse bone marrow-derived macrophages (WT, Nlrc4+/-, Nlrc4-/- BMMs)",
+      "NLRC4- and mNaip1/mNaip2-transduced THP-1 macrophages",
+      "NeedleTox (PA+LFn-Needle) and RodTox (PA+LFn-Rod) PI uptake assays"
+    ],
+    "host_targets_or_substrates": [
+      "NAIP-NLRC4 inflammasome",
+      "p38 MAPK"
+    ],
+    "biochemical_activity_or_function": "Demonstrates that p38-dependent rapid priming targeted by OspF operates across human and mouse NAIP isoforms specifically when NLRC4 expression is low.",
+    "experimental_methods": [
+      "retroviral transduction (MSCV2.2-hNLRC4, mNaip1, mNaip2)",
+      "primary HMDM and mouse BMM differentiation",
+      "NeedleTox and RodTox dose-response PI uptake assays"
+    ],
+    "key_claim": "Sensitivity to rapid p38-dependent NAIP-NLRC4 priming is determined by low NLRC4 expression rather than NAIP isoform: priming is revealed in heterozygous Nlrc4+/- mouse BMMs and mNaip1- or mNaip2-transduced THP-1 cells, but largely masked in high-NLRC4 WT mouse BMMs, NLRC4-overexpressing THP-1 cells, and primary HMDMs.",
+    "quantitative_or_control_evidence": "Primary HMDMs (4 donors) responded to 100- to 1,000-fold lower NeedleTox doses (0.1 and 1.0 ng/mL) than THP-1 cells (100 ng/mL) with only a modest LPS priming effect (Fig. 5B); WT mouse BMMs showed no priming effect (ns) with Pam3CSK4 or ADP-L-Heptose before 1 \u03bcg/mL RodTox, whereas heterozygous Nlrc4+/- BMMs displayed significant rapid priming (Fig. 5C); mNaip1- or mNaip2-transduced NAIP-/- THP-1 cells remained PD169316-sensitive to rapid priming (Fig. 5D), whereas NLRC4WT overexpression masked priming (Fig. 5A).",
+    "section_locator": "Results, Figure 5A-D, pages 7-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC12818434",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC12818434/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "BMMs derived from Nlrc4+/\u2013 (heterozygous) mice, which express reduced levels of NLRC4, we found that these mac",
+      "fields": {
+        "key_claim": {
+          "target_text": "NLRC4 levels determine the sensitivity to priming.",
+          "page_number": 9,
+          "box": {
+            "x": 0.0581,
+            "y": 0.0683,
+            "width": 0.4303,
+            "height": 0.0354
+          },
+          "rects": [
+            {
+              "x": 0.208,
+              "y": 0.0683,
+              "width": 0.2804,
+              "height": 0.0213
+            },
+            {
+              "x": 0.0581,
+              "y": 0.0823,
+              "width": 0.0821,
+              "height": 0.0213
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "OspF",
+          "normalized": [
+            "OspF"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.4294,
+            "y": 0.1245,
+            "width": 0.0432,
+            "height": 0.0213
+          },
+          "rects": [
+            {
+              "x": 0.4294,
+              "y": 0.1245,
+              "width": 0.0432,
+              "height": 0.0213
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "WT S. flexneri serovar 2a 2457T strain",
+          "normalized": "Shigella flexneri serovar 2a strain 2457T",
+          "page_number": 10,
+          "box": {
+            "x": 0.0581,
+            "y": 0.1428,
+            "width": 0.4299,
+            "height": 0.0323
+          },
+          "rects": [
+            {
+              "x": 0.3702,
+              "y": 0.1428,
+              "width": 0.1179,
+              "height": 0.0189
+            },
+            {
+              "x": 0.0581,
+              "y": 0.1562,
+              "width": 0.0932,
+              "height": 0.0189
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "100- and 1,000 -fold lower doses than typically used to see a response in THP-1 cells",
+          "page_number": 8,
+          "box": {
+            "x": 0.0581,
+            "y": 0.7558,
+            "width": 0.4299,
+            "height": 0.0367
+          },
+          "rects": [
+            {
+              "x": 0.2325,
+              "y": 0.7558,
+              "width": 0.2556,
+              "height": 0.0244
+            },
+            {
+              "x": 0.0581,
+              "y": 0.7712,
+              "width": 0.3088,
+              "height": 0.0213
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "THP-1 cells expressing mouse Naip1 or Naip2 in place of human NAIP were still regulated by rapid priming",
+          "page_number": 8,
+          "box": {
+            "x": 0.512,
+            "y": 0.8555,
+            "width": 0.4299,
+            "height": 0.0494
+          },
+          "rects": [
+            {
+              "x": 0.6953,
+              "y": 0.8555,
+              "width": 0.2466,
+              "height": 0.0213
+            },
+            {
+              "x": 0.512,
+              "y": 0.8695,
+              "width": 0.4299,
+              "height": 0.0213
+            },
+            {
+              "x": 0.512,
+              "y": 0.8836,
+              "width": 0.0597,
+              "height": 0.0213
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,957 @@
+[
+  {
+    "claim_id": "PMC9135338-C1",
+    "paper_id": "PMC9135338",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1010541",
+    "pmid": "35576228",
+    "pmcid": "PMC9135338",
+    "title": "Metaeffector interactions modulate the type III effector-triggered immunity load of Pseudomonas syringae.",
+    "authors": [
+      "Martel A",
+      "Laflamme B",
+      "Breit-McNally C",
+      "Wang P",
+      "Lonjon F",
+      "Desveaux D",
+      "Guttman DS"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2022-05-16",
+    "pub_year": 2022,
+    "effector_names": [
+      "AvrPto1",
+      "HopT1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. maculicola ES4326",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Raphanus sativus"
+    ],
+    "assay_systems": [
+      "native host infection (Arabidopsis thaliana Col-0 spray inoculation)",
+      "image-based disease symptom quantification (PIDIQ)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Strain-background-dependent ETI elicitation in Arabidopsis thaliana Col-0 across the 529-allele PsyTEC library",
+    "experimental_methods": [
+      "spray inoculation",
+      "PIDIQ percent chlorosis quantification",
+      "immunoblotting (expression check)"
+    ],
+    "key_claim": "Screening 529 PsyTEC T3SE alleles delivered from P. syringae pv. maculicola ES4326 on A. thaliana Col-0 identified 69 alleles across 21 families eliciting ETI in at least one background (59 in PtoDC3000, 60 in PmaES4326, 50 in both), uncovering 19 differential ETI responses including two new ETI-eliciting families, AvrPto1 and HopT1.",
+    "quantitative_or_control_evidence": "529 alleles screened at a 0.45 disease score threshold (HopZ1a=0.0, EV=1.0); 78% (412/529) expressed in PmaES4326 vs 76% (402/529) in PtoDC3000; 27.5% (19/69) displayed variable ETI phenotypes (ETI Jaccard similarity=0.72, average delta disease score=0.00066).",
+    "section_locator": "Results, Figure 1A-B and Table 1, pages 6-9",
+    "data_accessions_or_code": [
+      "DOI:10.6084/m9.figshare.19516303"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC9135338",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9135338/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "Of the 529 PsyTEC effector alleles screened, 69 alleles from 21 T3SE families elicited ETI in at least one strain background",
+      "fields": {
+        "key_claim": {
+          "target_text": "including AvrPto1 and HopT1, two T3SE families that have not previously been described to elicit ETI in A. thaliana Col-0 (Fig 1A).",
+          "page_number": 8,
+          "box": {
+            "x": 0.3732,
+            "y": 0.2922,
+            "width": 0.5358,
+            "height": 0.034
+          },
+          "rects": [
+            {
+              "x": 0.4898,
+              "y": 0.2922,
+              "width": 0.4191,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3732,
+              "y": 0.3085,
+              "width": 0.3785,
+              "height": 0.0177
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrPto1 and HopT1",
+          "normalized": [
+            "AvrPto1",
+            "HopT1"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.5559,
+            "y": 0.2922,
+            "width": 0.1438,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.5559,
+              "y": 0.2922,
+              "width": 0.1438,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. maculicola ES4326 (PmaES4326)",
+          "normalized": "Pseudomonas syringae pv. maculicola ES4326",
+          "page_number": 3,
+          "box": {
+            "x": 0.3518,
+            "y": 0.7681,
+            "width": 0.3198,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3518,
+              "y": 0.7681,
+              "width": 0.3198,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "27.5% (19/69) of T3SE alleles display variable ETI phenotypes",
+          "page_number": 8,
+          "box": {
+            "x": 0.3236,
+            "y": 0.4071,
+            "width": 0.4094,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.3236,
+              "y": 0.4071,
+              "width": 0.4094,
+              "height": 0.0174
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "69 alleles from 21 T3SE families elicited ETI in at least one strain background",
+          "page_number": 1,
+          "box": {
+            "x": 0.3235,
+            "y": 0.6239,
+            "width": 0.6197,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.6108,
+              "y": 0.6239,
+              "width": 0.3324,
+              "height": 0.0159
+            },
+            {
+              "x": 0.3235,
+              "y": 0.6417,
+              "width": 0.0679,
+              "height": 0.0158
+            },
+            {
+              "x": 0.4567,
+              "y": 0.6417,
+              "width": 0.044,
+              "height": 0.0158
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9135338-C2",
+    "paper_id": "PMC9135338",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1010541",
+    "pmid": "35576228",
+    "pmcid": "PMC9135338",
+    "title": "Metaeffector interactions modulate the type III effector-triggered immunity load of Pseudomonas syringae.",
+    "authors": [
+      "Martel A",
+      "Laflamme B",
+      "Breit-McNally C",
+      "Wang P",
+      "Lonjon F",
+      "Desveaux D",
+      "Guttman DS"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2022-05-16",
+    "pub_year": 2022,
+    "effector_names": [
+      "AvrPto1m",
+      "HopT1b",
+      "HopI1k"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato DC3000 and pv. maculicola ES4326",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Solanum lycopersicum",
+      "Raphanus sativus"
+    ],
+    "assay_systems": [
+      "native host infection (Arabidopsis thaliana Col-0 spray inoculation)",
+      "in_planta bacterial growth assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Qualitative and quantitative strain-specific restriction of bacterial growth via ETI",
+    "experimental_methods": [
+      "spray inoculation",
+      "in_planta bacterial growth assay (CFU at 3 dpi)",
+      "two-tailed Student t-test"
+    ],
+    "key_claim": "Comparative in planta bacterial growth assays on A. thaliana Col-0 show that 16/19 differentially ETI-eliciting T3SEs restrict growth in both PtoDC3000 and PmaES4326, whereas only three show qualitative strain-specific growth reduction: AvrPto1m and HopT1b solely in PmaES4326, and HopI1k solely in PtoDC3000.",
+    "quantitative_or_control_evidence": "All 19 T3SEs compromised bacterial growth at 3 dpi; 16/19 reduced growth in both backgrounds while 3/19 (AvrPto1m, HopT1b, HopI1k) showed statistically significant strain-specific reductions despite being expressed in both strains.",
+    "section_locator": "Results, Figure 2, pages 8 and 10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC9135338",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9135338/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "AvrPto1m and HopT1b reduced bacterial growth solely when delivered from PmaES4326, while HopI1k only reduced PtoDC3000 growth",
+      "fields": {
+        "key_claim": {
+          "target_text": "All 19 T3SEs compromised bacterial growth, with 16/19 T3SEs reducing bacterial growth in both P. syringae genetic backgrounds",
+          "page_number": 8,
+          "box": {
+            "x": 0.3235,
+            "y": 0.4976,
+            "width": 0.6126,
+            "height": 0.0504
+          },
+          "rects": [
+            {
+              "x": 0.9104,
+              "y": 0.4976,
+              "width": 0.0258,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.514,
+              "width": 0.6124,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3235,
+              "y": 0.5303,
+              "width": 0.2173,
+              "height": 0.0177
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrPto1m and HopT1b reduced bacterial growth solely when delivered from PmaES4326, while HopI1k",
+          "normalized": [
+            "AvrPto1m",
+            "HopT1b",
+            "HopI1k"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.3235,
+            "y": 0.5469,
+            "width": 0.5848,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.8035,
+              "y": 0.5469,
+              "width": 0.1029,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.5633,
+              "width": 0.5848,
+              "height": 0.0174
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "PmaES4326 and PtoDC3000",
+          "normalized": "Pseudomonas syringae pv. tomato DC3000 and pv. maculicola ES4326",
+          "page_number": 6,
+          "box": {
+            "x": 0.6617,
+            "y": 0.621,
+            "width": 0.1924,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.6617,
+              "y": 0.621,
+              "width": 0.1924,
+              "height": 0.0164
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "16/19 T3SEs reducing bacterial growth in both P. syringae genetic backgrounds, and only three T3SEs displaying statistically significant strain-specific reductions",
+          "page_number": 8,
+          "box": {
+            "x": 0.3235,
+            "y": 0.514,
+            "width": 0.6124,
+            "height": 0.0493
+          },
+          "rects": [
+            {
+              "x": 0.6269,
+              "y": 0.514,
+              "width": 0.3091,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3235,
+              "y": 0.5303,
+              "width": 0.5766,
+              "height": 0.0177
+            },
+            {
+              "x": 0.3235,
+              "y": 0.5469,
+              "width": 0.1712,
+              "height": 0.0164
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "strain-specific differences in ETI potential are predominantly quantitative rather than qualitative.",
+          "page_number": 8,
+          "box": {
+            "x": 0.3235,
+            "y": 0.6289,
+            "width": 0.6107,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.6548,
+              "y": 0.6289,
+              "width": 0.2794,
+              "height": 0.0171
+            },
+            {
+              "x": 0.3235,
+              "y": 0.6454,
+              "width": 0.3605,
+              "height": 0.0174
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9135338-C3",
+    "paper_id": "PMC9135338",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1010541",
+    "pmid": "35576228",
+    "pmcid": "PMC9135338",
+    "title": "Metaeffector interactions modulate the type III effector-triggered immunity load of Pseudomonas syringae.",
+    "authors": [
+      "Martel A",
+      "Laflamme B",
+      "Breit-McNally C",
+      "Wang P",
+      "Lonjon F",
+      "Desveaux D",
+      "Guttman DS"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2022-05-16",
+    "pub_year": 2022,
+    "effector_names": [
+      "AvrRpt2a",
+      "HopO2a",
+      "HopO1b",
+      "AvrE1x",
+      "AvrE1o",
+      "AvrE1aa",
+      "AvrPto1m",
+      "HopT1b"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. maculicola ES4326",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Raphanus sativus"
+    ],
+    "assay_systems": [
+      "native host infection (Arabidopsis thaliana Col-0 and NLR knockout lines)",
+      "hypersensitive response (HR) leaf infiltration assay"
+    ],
+    "host_targets_or_substrates": [
+      "RPS2",
+      "ZAR1",
+      "ZRK3",
+      "CAR1"
+    ],
+    "biochemical_activity_or_function": "NLR-dependent ETI elicitation (RPS2, ZAR1/ZRK3, CAR1) and HR-independent ETI elicitation by AvrPto1m and HopT1b",
+    "experimental_methods": [
+      "Arabidopsis T-DNA knockout screening",
+      "spray inoculation",
+      "syringe-infiltration HR assay (18-22 hpi)"
+    ],
+    "key_claim": "Newly identified ETI-eliciting alleles AvrRpt2a, HopO2a/HopO1b, and AvrE1x/AvrE1o/AvrE1aa require RPS2, ZAR1/ZRK3, and CAR1, respectively, whereas AvrPto1m and HopT1b trigger HR-independent ETI in A. thaliana Col-0 that is independent of the eight tested canonical NLRs.",
+    "quantitative_or_control_evidence": "AvrPto1m and HopT1b failed to elicit macroscopic HR when delivered from either PmaES4326 or effectorless PtoDC3000 D36E (repeated 3 times, 16 leaves per assay), expanding HR-independent ETI responses to 13/21 T3SE families in A. thaliana Col-0.",
+    "section_locator": "Results, page 8 (citing S5 and S6 Figs)",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC9135338",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9135338/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "We confirmed that AvrRpt2a requires RPS2, HopO2a and HopO1b require ZAR1 and ZRK3, and AvrE1x, AvrE1o, and AvrE1aa require CAR1",
+      "fields": {
+        "key_claim": {
+          "target_text": "neither AvrPto1m nor HopT1b elicit HR on A. thaliana Col-0 when delivered from either PmaES4326 or the effectorless derivative of PtoDC3000 D36E",
+          "page_number": 8,
+          "box": {
+            "x": 0.3235,
+            "y": 0.8342,
+            "width": 0.6075,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.5221,
+              "y": 0.8342,
+              "width": 0.409,
+              "height": 0.0177
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8507,
+              "width": 0.5867,
+              "height": 0.0164
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrRpt2a requires RPS2, HopO2a and HopO1b require ZAR1 and ZRK3, and AvrE1x, AvrE1o, and AvrE1aa",
+          "normalized": [
+            "AvrRpt2a",
+            "HopO2a",
+            "HopO1b",
+            "AvrE1x",
+            "AvrE1o",
+            "AvrE1aa",
+            "AvrPto1m",
+            "HopT1b"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.3235,
+            "y": 0.7358,
+            "width": 0.6146,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.4244,
+              "y": 0.7358,
+              "width": 0.5137,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7523,
+              "width": 0.2046,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. maculicola ES4326 (PmaES4326)",
+          "normalized": "Pseudomonas syringae pv. maculicola ES4326",
+          "page_number": 3,
+          "box": {
+            "x": 0.3518,
+            "y": 0.7681,
+            "width": 0.3198,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3518,
+              "y": 0.7681,
+              "width": 0.3198,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the number of HR-independent ETI responses is further increased to 13/21 T3SE families recognized by A. thaliana Col-0",
+          "page_number": 8,
+          "box": {
+            "x": 0.3235,
+            "y": 0.8672,
+            "width": 0.5695,
+            "height": 0.034
+          },
+          "rects": [
+            {
+              "x": 0.5204,
+              "y": 0.8672,
+              "width": 0.3727,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8835,
+              "width": 0.4282,
+              "height": 0.0177
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RPS2, HopO2a and HopO1b require ZAR1 and ZRK3, and AvrE1x, AvrE1o, and AvrE1aa require CAR1",
+          "normalized": [
+            "RPS2",
+            "ZAR1",
+            "ZRK3",
+            "CAR1"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.3235,
+            "y": 0.7358,
+            "width": 0.6146,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.5478,
+              "y": 0.7358,
+              "width": 0.3903,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7523,
+              "width": 0.299,
+              "height": 0.0164
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "HR-independent ETI responses",
+          "page_number": 8,
+          "box": {
+            "x": 0.6168,
+            "y": 0.8672,
+            "width": 0.2128,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.6168,
+              "y": 0.8672,
+              "width": 0.2128,
+              "height": 0.0164
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9135338-C4",
+    "paper_id": "PMC9135338",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1010541",
+    "pmid": "35576228",
+    "pmcid": "PMC9135338",
+    "title": "Metaeffector interactions modulate the type III effector-triggered immunity load of Pseudomonas syringae.",
+    "authors": [
+      "Martel A",
+      "Laflamme B",
+      "Breit-McNally C",
+      "Wang P",
+      "Lonjon F",
+      "Desveaux D",
+      "Guttman DS"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2022-05-16",
+    "pub_year": 2022,
+    "effector_names": [
+      "HopQ1a",
+      "HopG1c",
+      "HopF1g",
+      "AvrPto1m",
+      "HopT1b"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "heterologous delivery in PmaES4326 on Arabidopsis thaliana Col-0",
+      "in_planta bacterial growth assay",
+      "delta79AvrRpt2 translocation reporter assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Allele-specific metaeffector suppression of AvrPto1m- or HopT1b-triggered immunity",
+    "experimental_methods": [
+      "two-vector co-expression screen (pBBR1-MCS2 / pUCP20TC)",
+      "spray inoculation and PIDIQ quantification",
+      "bacterial growth assay with one-way ANOVA and Tukey HSD (P < 0.05)",
+      "delta79AvrRpt2 HR translocation assay"
+    ],
+    "key_claim": "Co-expression of 36 PtoDC3000 T3SEs in PmaES4326 identified three partial and specific ETI suppressors on A. thaliana Col-0: HopQ1a specifically suppresses AvrPto1m ETI without blocking AvrPto1m translocation, while HopG1c and HopF1g specifically suppress HopT1b ETI.",
+    "quantitative_or_control_evidence": "Normalized disease scores: HopQ1a + AvrPto1m = 45%, HopG1c + HopT1b = 39%, HopF1g + HopT1b = 57% (vs positive ETI control 0.0 and EV 1.0); pairwise cross-tests confirmed specificity in growth assays (Tukey HSD, P < 0.05), and AvrPto1m-delta79AvrRpt2 still elicited rps2-dependent HR with HopQ1a.",
+    "section_locator": "Results, Figure 4A-G, pages 12-13",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC9135338",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9135338/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "Overall, our screen identified three partial and specific suppressors of ETI: HopF1g and HopG1c suppressed HopT1b ETI, whereas HopQ1a suppressed AvrPto1m ETI.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Overall, our screen identified three partial and specific suppressors of ETI: HopF1g and HopG1c suppressed HopT1b ETI, whereas HopQ1a suppressed AvrPto1m ETI.",
+          "page_number": 12,
+          "box": {
+            "x": 0.3235,
+            "y": 0.8507,
+            "width": 0.6091,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.4641,
+              "y": 0.8507,
+              "width": 0.4574,
+              "height": 0.0171
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8672,
+              "width": 0.6091,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "HopF1g and HopG1c suppressed HopT1b ETI, whereas HopQ1a suppressed AvrPto1m",
+          "normalized": [
+            "HopQ1a",
+            "HopG1c",
+            "HopF1g",
+            "AvrPto1m",
+            "HopT1b"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.3557,
+            "y": 0.8672,
+            "width": 0.577,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.3557,
+              "y": 0.8672,
+              "width": 0.577,
+              "height": 0.0174
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "PtoDC3000",
+          "normalized": "Pseudomonas syringae pv. tomato DC3000",
+          "page_number": 12,
+          "box": {
+            "x": 0.3656,
+            "y": 0.5717,
+            "width": 0.0827,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3656,
+              "y": 0.5717,
+              "width": 0.0827,
+              "height": 0.0164
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "HopG1c and HopF1g suppressed HopT1b (39% and 57% disease score, respectively)",
+          "page_number": 12,
+          "box": {
+            "x": 0.3235,
+            "y": 0.5881,
+            "width": 0.6043,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.6092,
+              "y": 0.5881,
+              "width": 0.3187,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3235,
+              "y": 0.6046,
+              "width": 0.2387,
+              "height": 0.0164
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "partial and specific suppressors of ETI",
+          "page_number": 12,
+          "box": {
+            "x": 0.3235,
+            "y": 0.8507,
+            "width": 0.5979,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.6943,
+              "y": 0.8507,
+              "width": 0.2272,
+              "height": 0.0171
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8672,
+              "width": 0.0351,
+              "height": 0.0164
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9135338-C5",
+    "paper_id": "PMC9135338",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1010541",
+    "pmid": "35576228",
+    "pmcid": "PMC9135338",
+    "title": "Metaeffector interactions modulate the type III effector-triggered immunity load of Pseudomonas syringae.",
+    "authors": [
+      "Martel A",
+      "Laflamme B",
+      "Breit-McNally C",
+      "Wang P",
+      "Lonjon F",
+      "Desveaux D",
+      "Guttman DS"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2022-05-16",
+    "pub_year": 2022,
+    "effector_names": [
+      "HopQ1a",
+      "HopF1g",
+      "HopG1c",
+      "AvrPto1m",
+      "HopT1b"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "native host infection (Arabidopsis thaliana Col-0 and zar1-1)",
+      "in_planta bacterial growth assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Native metaeffector ETI suppression in PtoDC3000 and full-length allele-specific conservation across T3SE subfamilies",
+    "experimental_methods": [
+      "effector knockout and complementation growth assays",
+      "Tukey HSD (P < 0.05)",
+      "subfamily allelic suppression screen (HopF1: 23 alleles, HopG1: 7 alleles, HopQ1: 6 alleles)"
+    ],
+    "key_claim": "Native PtoDC3000 deletion of HopQ1a, HopF1g, or HopG1c unmasks ETI triggered by AvrPto1m (>10-fold growth reduction) or HopT1b on A. thaliana Col-0, and complementation restores growth; across the HopF1, HopG1, and HopQ1 subfamilies, ETI suppression is allele-specific and restricted to full-length alleles.",
+    "quantitative_or_control_evidence": "AvrPto1m caused >10-fold greater growth reduction in PtoDC3000 deltaHopQ1a than WT; HopT1b reduced growth only in deltaHopF1g and deltaHopG1c (Tukey HSD, P < 0.05); in subfamily screens (23 HopF1, 7 HopG1, 6 HopQ1 alleles), HopF1g/i/d/q showed moderate suppression while only 1 member each of HopG1 and HopQ1 suppressed ETI.",
+    "section_locator": "Results, Figure 5A-I, pages 14-15",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC9135338",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9135338/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "target_text": "Across all three suppressing T3SE families, only full-length alleles were capable of ETI suppression.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Across all three suppressing T3SE families, only full-length alleles were capable of ETI suppression.",
+          "page_number": 14,
+          "box": {
+            "x": 0.3813,
+            "y": 0.5449,
+            "width": 0.5051,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.7798,
+              "y": 0.5449,
+              "width": 0.1066,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3813,
+              "y": 0.5613,
+              "width": 0.463,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "native PtoDC3000 T3SEs HopQ1a, HopF1g and HopG1c can suppress the ETI responses of AvrPto1m or HopT1b.",
+          "normalized": [
+            "HopQ1a",
+            "HopF1g",
+            "HopG1c",
+            "AvrPto1m",
+            "HopT1b"
+          ],
+          "page_number": 14,
+          "box": {
+            "x": 0.3603,
+            "y": 0.321,
+            "width": 0.5518,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.5077,
+              "y": 0.321,
+              "width": 0.4044,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3603,
+              "y": 0.3374,
+              "width": 0.2911,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "PtoDC3000",
+          "normalized": "Pseudomonas syringae pv. tomato DC3000",
+          "page_number": 14,
+          "box": {
+            "x": 0.3236,
+            "y": 0.2061,
+            "width": 0.0864,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3236,
+              "y": 0.2061,
+              "width": 0.0864,
+              "height": 0.0164
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a greater reduction was observed (>10-fold) when delivered from the PtoDC3000 \u0394HopQ1a background (Fig 5A).",
+          "page_number": 14,
+          "box": {
+            "x": 0.3236,
+            "y": 0.2061,
+            "width": 0.6201,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.407,
+              "y": 0.2061,
+              "width": 0.5366,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3236,
+              "y": 0.2204,
+              "width": 0.2163,
+              "height": 0.0195
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "ETI suppression phenotypes are not broadly distributed across T3SE families and display allele specificity.",
+          "page_number": 14,
+          "box": {
+            "x": 0.3235,
+            "y": 0.5777,
+            "width": 0.6006,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.3902,
+              "y": 0.5777,
+              "width": 0.534,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3235,
+              "y": 0.5941,
+              "width": 0.1614,
+              "height": 0.0174
+            }
+          ]
+        }
+      }
+    }
+  }
+]

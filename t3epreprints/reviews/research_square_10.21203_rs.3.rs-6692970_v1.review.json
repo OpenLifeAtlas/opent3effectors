@@ -1,0 +1,46 @@
+{
+  "preprint_id": "research_square_10.21203_rs.3.rs-6692970_v1",
+  "doi": "10.21203/rs.3.rs-6692970/v1",
+  "title": "A Bacterial Effector Acquired via Horizontal Gene Transfer Suppresses Plant Immunity by Hijacking the Rubisco Small Subunit via Condensate Formation",
+  "server": "research_square",
+  "v1_date": "2025-06-04",
+  "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+  "interaction_mode": "pathogen_plant",
+  "native_hosts": [
+    "Oryza sativa"
+  ],
+  "assay_systems": [
+    "comparative genomics and AlphaFold2/US-align structural comparison",
+    "XOM3 T3SS-inducing RT-qPCR and secretion immunoblot",
+    "Nicotiana benthamiana transient expression (HR, DAB, FRAP, BiFC, split-LUC, Co-IP, confocal microscopy)",
+    "Saccharomyces cerevisiae Y2H cDNA library screening",
+    "native host Oryza sativa (Nipponbare and ZH11) leaf infiltration, stable OsRBCS2-OE, citG-OE, and CRISPR-Cas9 OsRBCS2-KO lines"
+  ],
+  "effector_names": [
+    "CitG",
+    "XopBI",
+    "XOC_2066"
+  ],
+  "experimental_outputs_summary": "Through comparative genomics across 24 Xoc and 26 Xoo genomes and broader phylogenetics across 2,790 Xanthomonas and 46,449 bacterial genomes, this preprint identifies CitG (XOC_2066, tentatively named XopBI) as an Xoc-specific genomic-island gene linked to Paenibacillus sp. and validates HrpG-dependent expression, HrcV-dependent secretion, HR/ROS/defense-gene elicitation in N. benthamiana, and virulence contribution on Oryza sativa cv. Nipponbare (BΔcitG lesion length 3.02 cm vs 6.36 cm WT and 5.14 cm complemented). Live-cell fusion imaging, FRAP, and IDR deletion mapping demonstrate that CitG forms dynamic cytoplasmic condensates requiring IDR3 (aa 122-151) and IDR4 (aa 230-263). Yeast two-hybrid screening, AlphaFold2-Multimer modeling (ipTM+pTM = 0.81), split-LUC, Co-IP, Phos-tag SDS-PAGE, and BiFC establish direct phosphorylation-independent binding to the rice Rubisco small subunit OsRbcS2 (Os12g0274700), which WT CitG—and not IDR3/IDR4 deletion mutants—relocalizes from chloroplasts to cytoplasmic condensates. Stable OsRBCS2 overexpression and CRISPR-Cas9 knockout rice lines demonstrate positive regulation of Xoc resistance, PR gene induction, and flg22-triggered ROS bursts alongside inverse Rubisco ELISA activity readouts relative to citG-OE plants, and heterologous citG expression in vascular Xoo PXO99A produces a modestly expanded non-vascular lesion phenotype (P = 0.0435).",
+  "strengths": [
+    "Integrates large-scale comparative genomics and AlphaFold2/US-align structural clustering (Fig. 1a-d) with direct wet-lab T3SS validation (BΔhrpG/BΔhrpX RT-qPCR, BΔhrcV secretion blot, and BΔcitG/CBΔcitG rice inoculation, n = 10 biological replicates, Fig. 2a-b, 2k-l).",
+    "Characterizes phase separation quantitatively via condensate fusion time-lapse, FRAP kinetics (n = 3), PONDR disorder prediction, and four systematic IDR deletion constructs (Fig. 3a-g), directly coupling IDR3/IDR4 condensate formation to OsRbcS2 relocalization (Fig. 5a-b).",
+    "Verifies the CitG-OsRbcS2 interaction across five orthogonal approaches—Y2H library screening, AlphaFold2-Multimer (ipTM+pTM = 0.81), split-LUC, Co-IP with phosphatase-inhibitor control, and BiFC—plus Phos-tag SDS-PAGE evaluation (Fig. 4a-d, Suppl. Figs. S3-S5).",
+    "Tests host target function in the native Oryza sativa host using three independent OsRBCS2-OE lines, two CRISPR-Cas9 OsRBCS2-KO lines, citG-OE lines, bacterial CFU counts at 7 dpi, PR gene RT-qPCR, flg22 ROS bursts (n = 8), and Rubisco activity assays (n = 3), plus cross-pathovar expression in Xoo PXO99A (Fig. 6a-k, Fig. 7a-c, Suppl. Fig. S7)."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline, Xanthomonas effector phase separation is represented by XopR coacervation with host actin/formins (PMC8249405), alongside several rice/solanaceous Xanthomonas effectors (XopAU, XopD, XopJ6, XopN, iTALEs). This preprint introduces a horizontally acquired effector class (CitG/XopBI) and links effector-driven condensate formation to sequestration of a nuclear-encoded chloroplast protein (OsRbcS2) in rice bacterial leaf streak, broadening the T3Epedia host-target landscape to plastid Rubisco-associated immunity and inter-pathovar tissue adaptation.",
+  "quality_tier": "Rigorous Multi-Modal",
+  "badges": {
+    "native_host_tested": true,
+    "structural_data": true,
+    "open_data_or_code": false,
+    "data_and_resources_note": "The Data Availability Statement notes that supporting data are provided in the main text and Supplementary Information files (Additionalfile2TableS1XXXTableS7.xls and Additionalfile2Legends.docx); dedicated AlphaFold2/US-align structural comparisons and AlphaFold2-Multimer complex modeling (ipTM+pTM = 0.81) are presented in Figs. 1d and 4a, and locus identifier Os12g0274700 is listed."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "high",
+    "novelty_vs_t3epedia": "first_in_class",
+    "t3epedia_connection": "new_effector_or_mechanism",
+    "utility_scope": "field_relevant_framework",
+    "rationale": "Multiple orthogonal lines—comparative phylogenomics, T3SS genetics in Xoc and native rice, FRAP/IDR-deletion condensate mapping, AlphaFold2-Multimer plus four wet-lab PPI assays, and complementary OsRBCS2 overexpression and CRISPR-Cas9 knockout rice lines—establish CitG (XopBI) and condensate-mediated sequestration of plastid OsRbcS2, a previously unrepresented effector and host-target mechanism relative to T3Epedia."
+  }
+}

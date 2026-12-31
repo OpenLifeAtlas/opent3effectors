@@ -1,0 +1,893 @@
+[
+  {
+    "claim_id": "PMC13804577-C1",
+    "paper_id": "PMC13804577",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms272210456",
+    "pmid": "43092076",
+    "pmcid": "PMC13804577",
+    "title": "A Conserved Xanthomonas Type III Effector, XopAZ, Encodes a Putative Peptidyl-Prolyl Isomerase and Promotes Rapid Cell Death in Tomato.",
+    "authors": [
+      "Sharma A",
+      "Minsavage GV",
+      "Kara S",
+      "Poudel M",
+      "Vinson A",
+      "Tran N",
+      "Bendure H",
+      "Timilsina S",
+      "Vallad GE",
+      "Hurlbert JC",
+      "Jones JB"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2026-11-20",
+    "pub_year": 2026,
+    "effector_names": [
+      "XopAZ",
+      "ORF510"
+    ],
+    "bacterial_species": "Xanthomonas hortorum pv. cynarae strain CFBP 4188",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Cynara scolymus",
+      "Capsicum annuum",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "genomic cosmid library screening and restriction subcloning",
+      "Xanthomonas hortorum pv. gardneri Xg51RifR conjugation",
+      "Solanum lycopersicum cv. Bonny Best leaflet infiltration",
+      "GUS (uidA) promoter-translation fusion assay in Xanthomonas euvesicatoria 85-10RifR"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Putative bipartite peptidyl-prolyl cis-trans isomerase (PPIase) with an Insert-in-Flap (IF) chaperone domain (43.4% identity, 61.8% similarity to E. coli SlyD); elicits cell death/necrosis in tomato leaflets.",
+    "experimental_methods": [
+      "pLAFR3 genomic cosmid library screening",
+      "triparental mating",
+      "restriction subcloning into pLAFR6",
+      "tomato leaflet infiltration",
+      "MMseqs2 3D structure search",
+      "GUS (uidA) colorimetric assay"
+    ],
+    "key_claim": "Cosmid library screening and subcloning of Xanthomonas hortorum pv. cynarae CFBP 4188 identified a 510 bp ORF (ORF510, encoding a 169 AA putative SlyD-like PPIase, later named XopAZ) that elicits cell death in tomato cv. Bonny Best leaflets when expressed in X. hortorum pv. gardneri Xg51RifR, and its upstream promoter drives translation upstream of the nested ORF474 start codon.",
+    "quantitative_or_control_evidence": "Three positive cosmids (p671, p673, p689) from ~1000 pLAFR3 clones (25-30 kb inserts) subcloned to 4.5 kb EcoRI, 1.9 kbp EcoRI/SpeI, 923 bp SpeI/KpnI, and 510 bp ORF510 (169 AA); 43.4% identity and 61.8% similarity to E. coli SlyD; GUS fusion pLAFR6:prORF510::uidA produced indigo color matching lacZ-uidA positive control and absent in terminator-flanked negative control.",
+    "section_locator": "Results 2.2-2.3, Figure 1, pages 2-4",
+    "data_accessions_or_code": [
+      "BioProject:PRJNA1103152"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC13804577",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC13804577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Infiltration of this transconjugant into tomato leaflets was associated with cell death (Figure S2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "a 510 bp ORF (ORF510) encoding a 169 AA protein (Figure 1).",
+          "page_number": 3,
+          "box": {
+            "x": 0.2762,
+            "y": 0.1357,
+            "width": 0.6667,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.8754,
+              "y": 0.1357,
+              "width": 0.0675,
+              "height": 0.0168
+            },
+            {
+              "x": 0.2762,
+              "y": 0.1521,
+              "width": 0.395,
+              "height": 0.017
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "ORF510",
+          "normalized": [
+            "XopAZ",
+            "ORF510"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.2762,
+            "y": 0.7062,
+            "width": 0.0655,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.2762,
+              "y": 0.7062,
+              "width": 0.0655,
+              "height": 0.0167
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "X. hortorum pv. cynarae strain CFBP 4188",
+          "normalized": "Xanthomonas hortorum pv. cynarae strain CFBP 4188",
+          "page_number": 2,
+          "box": {
+            "x": 0.6275,
+            "y": 0.5071,
+            "width": 0.3153,
+            "height": 0.0169
+          },
+          "rects": [
+            {
+              "x": 0.6275,
+              "y": 0.5071,
+              "width": 0.3153,
+              "height": 0.0169
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "43.4% identity and 61.8% similarity with ORF510.",
+          "page_number": 3,
+          "box": {
+            "x": 0.2757,
+            "y": 0.6564,
+            "width": 0.362,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.2757,
+              "y": 0.6564,
+              "width": 0.362,
+              "height": 0.0168
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "bipartite peptidyl-prolyl isomerase (PPIase) and the Insert-in-Flap domains",
+          "page_number": 3,
+          "box": {
+            "x": 0.276,
+            "y": 0.5196,
+            "width": 0.5081,
+            "height": 0.0158
+          },
+          "rects": [
+            {
+              "x": 0.276,
+              "y": 0.5196,
+              "width": 0.5081,
+              "height": 0.0158
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13804577-C2",
+    "paper_id": "PMC13804577",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms272210456",
+    "pmid": "43092076",
+    "pmcid": "PMC13804577",
+    "title": "A Conserved Xanthomonas Type III Effector, XopAZ, Encodes a Putative Peptidyl-Prolyl Isomerase and Promotes Rapid Cell Death in Tomato.",
+    "authors": [
+      "Sharma A",
+      "Minsavage GV",
+      "Kara S",
+      "Poudel M",
+      "Vinson A",
+      "Tran N",
+      "Bendure H",
+      "Timilsina S",
+      "Vallad GE",
+      "Hurlbert JC",
+      "Jones JB"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2026-11-20",
+    "pub_year": 2026,
+    "effector_names": [
+      "XopAZ",
+      "ORF510",
+      "ORF474"
+    ],
+    "bacterial_species": "Xanthomonas hortorum pv. cynarae strain CFBP 4188 (assayed via Xanthomonas euvesicatoria 85-10, pv. perforans Xp2B, and pv. euvesicatoria TED3)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "Xanthomonas euvesicatoria 85-10RifR and delta-hrcV secretion mutant infiltration in tomato",
+      "AvrBs262-574 translocation reporter in transgenic Solanum lycopersicum line FL8111-Bs2",
+      "AvrBs262-574 translocation reporter in Capsicum annuum cv. ECW and ECW20R (Bs2)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Novel Xanthomonas type III effector containing an N-terminal RXXPXXPXXXXH translocation motif (residues 37-49) translocated into plant cells via the T3SS.",
+    "experimental_methods": [
+      "hrcV T3SS mutant loss-of-function test",
+      "AvrBs2 C-terminal translocation reporter assay",
+      "hypersensitive response leaf infiltration assay",
+      "BLASTP against Xanthomonas T3E database"
+    ],
+    "key_claim": "XopAZ (ORF510) and its N-terminally truncated homolog ORF474 are bona fide T3SS-translocated effectors: ORF510 chlorosis in tomato requires hrcV, and N-terminal fusions ORF510(1-75)-AvrBs2(62-574) and ORF474(1-42)-AvrBs2(62-574) trigger Bs2- and hrcV-dependent HR in transgenic tomato FL8111-Bs2 and pepper ECW20R.",
+    "quantitative_or_control_evidence": "Extensive chlorosis at 4 dpi in X. euvesicatoria 85-10:ORF510 vs no symptoms in 85-10RifR delta-hrcV or empty vector; HR at 2 dpi in FL8111-Bs2 with Xp2B expressing ORF510(1-75)-AvrBs2(62-574) or ORF474(1-42)-AvrBs2(62-574) vs none with AvrBs2(62-574) control; HR at 2 dpi in pepper ECW20R (Bs2) but not ECW or hrcV mutant; BLASTP (coverage >50%, identity >50%) found no homology to known Xanthomonas T3Es.",
+    "section_locator": "Results 2.4, Figure 2A-C, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC13804577",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC13804577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "when translocated from X. euvesicatoria 85-10RifR\u0394hrcV mutant, ORF510 did not produce any symptoms",
+      "fields": {
+        "key_claim": {
+          "target_text": "ORF510 belongs to a novel family of effectors, and was therefore designated XopAZ.",
+          "page_number": 5,
+          "box": {
+            "x": 0.2762,
+            "y": 0.8699,
+            "width": 0.6279,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.2762,
+              "y": 0.8699,
+              "width": 0.6279,
+              "height": 0.0168
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopAZ",
+          "normalized": [
+            "XopAZ",
+            "ORF510",
+            "ORF474"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.6512,
+            "y": 0.332,
+            "width": 0.0577,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.6512,
+              "y": 0.332,
+              "width": 0.0577,
+              "height": 0.0167
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "X. euvesicatoria 85-10RifR\u0394hrcV",
+          "normalized": "Xanthomonas hortorum pv. cynarae strain CFBP 4188 (assayed via Xanthomonas euvesicatoria 85-10, pv. perforans Xp2B, and pv. euvesicatoria TED3)",
+          "page_number": 15,
+          "box": {
+            "x": 0.0837,
+            "y": 0.2039,
+            "width": 0.5545,
+            "height": 0.0604
+          },
+          "rects": [
+            {
+              "x": 0.5617,
+              "y": 0.2039,
+              "width": 0.0764,
+              "height": 0.0143
+            },
+            {
+              "x": 0.3978,
+              "y": 0.2213,
+              "width": 0.0867,
+              "height": 0.0144
+            },
+            {
+              "x": 0.0837,
+              "y": 0.25,
+              "width": 0.0736,
+              "height": 0.0144
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "elicited an HR when infiltrated into transgenic tomato line FL8111-Bs2",
+          "page_number": 4,
+          "box": {
+            "x": 0.4356,
+            "y": 0.6994,
+            "width": 0.5093,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.4356,
+              "y": 0.6994,
+              "width": 0.5093,
+              "height": 0.0168
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the RXXPXXPXXXXH motif (Figure 1) that resembles the translocation motif of XopAH",
+          "page_number": 4,
+          "box": {
+            "x": 0.2762,
+            "y": 0.4014,
+            "width": 0.6275,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.2762,
+              "y": 0.4014,
+              "width": 0.6275,
+              "height": 0.017
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13804577-C3",
+    "paper_id": "PMC13804577",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms272210456",
+    "pmid": "43092076",
+    "pmcid": "PMC13804577",
+    "title": "A Conserved Xanthomonas Type III Effector, XopAZ, Encodes a Putative Peptidyl-Prolyl Isomerase and Promotes Rapid Cell Death in Tomato.",
+    "authors": [
+      "Sharma A",
+      "Minsavage GV",
+      "Kara S",
+      "Poudel M",
+      "Vinson A",
+      "Tran N",
+      "Bendure H",
+      "Timilsina S",
+      "Vallad GE",
+      "Hurlbert JC",
+      "Jones JB"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2026-11-20",
+    "pub_year": 2026,
+    "effector_names": [
+      "XopAZ"
+    ],
+    "bacterial_species": "Xanthomonas hortorum pv. cynarae CFBP 4188 and Xanthomonas hortorum pv. gardneri Xg51",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Solanum lycopersicum cv. Bonny Best leaflet infiltration",
+      "electrolyte leakage conductivity assay",
+      "in planta bacterial population assay",
+      "DAB histochemical ROS staining"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Triggers rapid host cell death (ion leakage), visible leaf symptoms/necrosis, and reactive oxygen species (ROS) accumulation in tomato without restricting in planta bacterial multiplication.",
+    "experimental_methods": [
+      "pOK1 sucrose counter-selection allelic deletion",
+      "electrolyte leakage assay",
+      "serial dilution plating for CFU/cm2",
+      "DAB histochemical staining"
+    ],
+    "key_claim": "XopAZ promotes rapid ion leakage, necrosis, and ROS accumulation in tomato leaflets in both X. hortorum pv. cynarae CFBP 4188 and X. hortorum pv. gardneri Xg51 backgrounds, yet deleting or expressing xopAZ does not alter in planta bacterial titers.",
+    "quantitative_or_control_evidence": "At 36 hpi (10^8 CFU/mL, n=3 replicates), conductance was ~190 \u03bcS for wild-type Xc4188 vs ~120 \u03bcS for Xc4188 delta-xopAZ, and ~178 \u03bcS for Xg51:xopAZXhc vs ~101 \u03bcS for Xg51:EV; at 6 dpi, bacterial populations reached ~10^7 CFU/cm2 for both Xc4188RifR and Xc4188 delta-xopAZ and ~10^8 CFU/cm2 for both Xg51:xopAZXhc and Xg51:EV; Xg51 delta-xopAZ reduced symptoms at 5 dpi (and 7 dpi) without changing titer; stronger DAB staining at 24 hpi for Xg51 delta-xopAZ:xopAZXhc vs Xg51 delta-xopAZ:EV.",
+    "section_locator": "Results 2.5, Figure 3A-E, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC13804577",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC13804577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "wild-type Xc4188 showed much higher conductance (~190 \u03bcS) than the mutant lacking XopAZ (~120 \u03bcS).",
+      "fields": {
+        "key_claim": {
+          "target_text": "A similar increase in conductance was observed in Xg51:xopAZXhc (~178 \u03bcS) compared to Xg51:EV (~101 \u03bcS)",
+          "page_number": 6,
+          "box": {
+            "x": 0.2762,
+            "y": 0.2552,
+            "width": 0.6667,
+            "height": 0.0349
+          },
+          "rects": [
+            {
+              "x": 0.6638,
+              "y": 0.2552,
+              "width": 0.2791,
+              "height": 0.0167
+            },
+            {
+              "x": 0.2762,
+              "y": 0.2714,
+              "width": 0.5045,
+              "height": 0.0187
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopAZ",
+          "normalized": [
+            "XopAZ"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.2756,
+            "y": 0.3213,
+            "width": 0.1138,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.2756,
+              "y": 0.3213,
+              "width": 0.1138,
+              "height": 0.0168
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "X. hortorum pv. cynarae XopAZ (xopAZXhc)",
+          "normalized": "Xanthomonas hortorum pv. cynarae CFBP 4188 and Xanthomonas hortorum pv. gardneri Xg51",
+          "page_number": 6,
+          "box": {
+            "x": 0.4366,
+            "y": 0.106,
+            "width": 0.3393,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.4366,
+              "y": 0.106,
+              "width": 0.3393,
+              "height": 0.017
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "both Xg51:xopAZXhc and Xg51:EV reached a maximum of ~108 CFU/cm2 at 6 dpi",
+          "page_number": 6,
+          "box": {
+            "x": 0.2759,
+            "y": 0.3363,
+            "width": 0.5863,
+            "height": 0.02
+          },
+          "rects": [
+            {
+              "x": 0.2759,
+              "y": 0.3363,
+              "width": 0.5863,
+              "height": 0.02
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "rapid and elevated reactive oxygen species (ROS) accumulation in response to X. hortorum",
+          "page_number": 6,
+          "box": {
+            "x": 0.2939,
+            "y": 0.5692,
+            "width": 0.649,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.2939,
+              "y": 0.5692,
+              "width": 0.649,
+              "height": 0.017
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13804577-C4",
+    "paper_id": "PMC13804577",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms272210456",
+    "pmid": "43092076",
+    "pmcid": "PMC13804577",
+    "title": "A Conserved Xanthomonas Type III Effector, XopAZ, Encodes a Putative Peptidyl-Prolyl Isomerase and Promotes Rapid Cell Death in Tomato.",
+    "authors": [
+      "Sharma A",
+      "Minsavage GV",
+      "Kara S",
+      "Poudel M",
+      "Vinson A",
+      "Tran N",
+      "Bendure H",
+      "Timilsina S",
+      "Vallad GE",
+      "Hurlbert JC",
+      "Jones JB"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2026-11-20",
+    "pub_year": 2026,
+    "effector_names": [
+      "XopAZ"
+    ],
+    "bacterial_species": "Xanthomonas hortorum pv. gardneri Xg51 delivering X. hortorum pv. cynarae XopAZ or codon-optimized E. coli K12 SlyD",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "AlphaFold3 and RoseTTAFold structural modeling and alignment",
+      "AutoDock Vina in silico peptide docking",
+      "Xanthomonas hortorum pv. gardneri Xg51 and Xg51 delta-xopAZ leaflet infiltration in Solanum lycopersicum",
+      "electrolyte leakage assay with linear mixed model (lme4/emmeans)"
+    ],
+    "host_targets_or_substrates": [
+      "partial ribosomal protein S2 peptide (in silico docking analog)"
+    ],
+    "biochemical_activity_or_function": "Structural homolog of SlyD PPIase chaperones (TM-score 0.82 to E. coli SlyD) whose predicted PPIase activity is phenocopied by T3SS-delivered E. coli SlyD lacking the metal-binding domain.",
+    "experimental_methods": [
+      "AlphaFold3 structural prediction",
+      "Icarus flexible structural alignment",
+      "RoseTTAFold modeling",
+      "AutoDock Vina molecular docking",
+      "codon-optimized AvrBs2(1-98) fusion expression in pUFR043",
+      "electrolyte leakage quantification"
+    ],
+    "key_claim": "XopAZ shows high structural similarity to SlyD PPIases and similar in silico S2 peptide docking affinity, and T3SS-mediated delivery of codon-optimized E. coli SlyD (lacking the C-terminal metal-binding domain) from Xg51 or Xg51 delta-xopAZ recapitulates XopAZ-induced necrosis and elevated electrolyte leakage in tomato leaflets at 24 hpi.",
+    "quantitative_or_control_evidence": "AlphaFold3 ORF510 vs ORF474 TM-score = 0.99; flexible alignment vs E. coli SlyD (PDB:2K8I) TM-score = 0.82; RoseTTAFold vs T. thermophilus SlyD (PDB:7OXH) main-chain RMSD = 1.090 A; S2 peptide docking energy = -6.2 +/- 0.21 kcal/mol (XopAZ) vs -7.1 +/- 0.16 kcal/mol (SlyDTt); at 24 hpi (n=9 replicates), conductance increased vs empty vector by +113.7 \u03bcS (95% CI: 60.4-167.0 \u03bcS; adjusted p = 0.0002) for AvrBs2(1-98)-XopAZXhc and +58.8 \u03bcS (95% CI: 5.5-112.1 \u03bcS; adjusted p = 0.0306) for AvrBs2(1-98)-SlyDEc.",
+    "section_locator": "Results 2.6, Figures 4A-C and 5A-E, pages 6-9",
+    "data_accessions_or_code": [
+      "PDB:2K8I",
+      "PDB:7OXH",
+      "UniProt:P0A9K9"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC13804577",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC13804577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "XopAZ and SlyD significantly increased electrolyte leakage by 113.7 \u03bcS (95% CI: 60.4\u2013167.0 \u03bcS; adjusted p = 0.0002) and 58.8 \u03bcS (95% CI: 5.5\u2013112.1 \u03bcS; adjusted p = 0.0306), respectively",
+      "fields": {
+        "key_claim": {
+          "target_text": "both AvrBs21\u201398\u2212SlyDEc and AvrBs21\u201398\u2212XopAZXhc elicited enhanced necrosis at 24 h in tomato leaflets",
+          "page_number": 8,
+          "box": {
+            "x": 0.2755,
+            "y": 0.6541,
+            "width": 0.6674,
+            "height": 0.0499
+          },
+          "rects": [
+            {
+              "x": 0.9017,
+              "y": 0.6541,
+              "width": 0.0412,
+              "height": 0.0168
+            },
+            {
+              "x": 0.2755,
+              "y": 0.6706,
+              "width": 0.6674,
+              "height": 0.0185
+            },
+            {
+              "x": 0.2762,
+              "y": 0.6871,
+              "width": 0.0594,
+              "height": 0.0168
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopAZ",
+          "normalized": [
+            "XopAZ"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.833,
+            "y": 0.6873,
+            "width": 0.1099,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.833,
+              "y": 0.6873,
+              "width": 0.1099,
+              "height": 0.0167
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "X. hortorum pv. gardneri Xg51",
+          "normalized": "Xanthomonas hortorum pv. gardneri Xg51 delivering X. hortorum pv. cynarae XopAZ or codon-optimized E. coli K12 SlyD",
+          "page_number": 8,
+          "box": {
+            "x": 0.4989,
+            "y": 0.6871,
+            "width": 0.2237,
+            "height": 0.0169
+          },
+          "rects": [
+            {
+              "x": 0.4989,
+              "y": 0.6871,
+              "width": 0.2237,
+              "height": 0.0169
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "binding energies of \u22126.2 \u00b1 0.21 and \u22127.1 \u00b1 0.16 kcal mol\u22121",
+          "page_number": 7,
+          "box": {
+            "x": 0.2759,
+            "y": 0.8965,
+            "width": 0.4259,
+            "height": 0.0183
+          },
+          "rects": [
+            {
+              "x": 0.2759,
+              "y": 0.8965,
+              "width": 0.4259,
+              "height": 0.0183
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "E. coli SlyD (PDB: 2K8I; [23]) with a TM-score of 0.82",
+          "page_number": 6,
+          "box": {
+            "x": 0.2762,
+            "y": 0.7854,
+            "width": 0.6667,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.7727,
+              "y": 0.7854,
+              "width": 0.1702,
+              "height": 0.0171
+            },
+            {
+              "x": 0.2762,
+              "y": 0.8022,
+              "width": 0.0542,
+              "height": 0.0168
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13804577-C5",
+    "paper_id": "PMC13804577",
+    "claim_type": "primary_experimental",
+    "doi": "10.3390/ijms272210456",
+    "pmid": "43092076",
+    "pmcid": "PMC13804577",
+    "title": "A Conserved Xanthomonas Type III Effector, XopAZ, Encodes a Putative Peptidyl-Prolyl Isomerase and Promotes Rapid Cell Death in Tomato.",
+    "authors": [
+      "Sharma A",
+      "Minsavage GV",
+      "Kara S",
+      "Poudel M",
+      "Vinson A",
+      "Tran N",
+      "Bendure H",
+      "Timilsina S",
+      "Vallad GE",
+      "Hurlbert JC",
+      "Jones JB"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pub_date": "2026-11-20",
+    "pub_year": 2026,
+    "effector_names": [
+      "XopAZ",
+      "ORF474"
+    ],
+    "bacterial_species": "Xanthomonas spp. (including X. hortorum pv. gardneri, X. euvesicatoria, X. vesicatoria, and X. maliensis)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "PCR and Sanger sequencing across X. hortorum pv. gardneri strains",
+      "comparative genomics (BLASTN/TBLASTN against NCBI RefSeq)",
+      "maximum likelihood phylogeny (RAxML LG+G+F, 1000 bootstraps)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Conserved Xanthomonas gene family split into three phylogenetic variants (XopAZ1, XopAZ2, XopAZ3) that is frequently disrupted by deletion, frameshift, start-loss, or nonsense mutations in tomato-pathogenic strains.",
+    "experimental_methods": [
+      "PCR and flanking-region sequencing",
+      "BLASTN/TBLASTN homology searches",
+      "Clustal Omega alignment and Gblocks trimming",
+      "RAxML maximum likelihood phylogenetics"
+    ],
+    "key_claim": "XopAZ orthologs are conserved in 41 of 45 Xanthomonas species across three phylogenetic variants (~67% inter-variant identity), yet are repeatedly truncated or disrupted in tomato- and/or pepper-pathogenic lineages including X. hortorum pv. gardneri (-30delT; early stop in Xg101), X. euvesicatoria (223delTTGATCC), and X. vesicatoria (274delCC or start-loss T>G).",
+    "quantitative_or_control_evidence": "Homologs detected in 41/45 Xanthomonas species (>60% identity, >80% coverage); remaining 4 carried distinct PPIase WP_006449968.1 lacking the translocation motif; XopAZ1 (group 2) and XopAZ2 (group 1) show >83% within-group identity and ~67% between variants; 223delTTGATCC frameshift present in X. euvesicatoria pvs. euvesicatoria, daturae, physalidis, uppalii and cluster 10 pv. perforans (0 of 23 other pathovars); X. vesicatoria has 19 strains with 274delCC and 18 strains (including all 4 pepper isolates) with ORF474 T>G start-loss; XopAZ largely intact in >3000 non-target Xanthomonas genomes.",
+    "section_locator": "Results 2.3 and 2.7, Figure 6, pages 3 and 8-10",
+    "data_accessions_or_code": [
+      "RefSeq:WP_006449968.1"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC13804577",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC13804577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "we identified homologs in 41 of 45 Xanthomonas species at >60% identity and >80% coverage",
+      "fields": {
+        "key_claim": {
+          "target_text": "Outside the three species, XopAZ was largely intact, when present, in >3000 Xanthomonas genomes available in NCBI.",
+          "page_number": 10,
+          "box": {
+            "x": 0.2762,
+            "y": 0.846,
+            "width": 0.6667,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.5058,
+              "y": 0.846,
+              "width": 0.4371,
+              "height": 0.0168
+            },
+            {
+              "x": 0.2762,
+              "y": 0.8626,
+              "width": 0.4404,
+              "height": 0.0168
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopAZ",
+          "normalized": [
+            "XopAZ",
+            "ORF474"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.847,
+            "y": 0.0862,
+            "width": 0.0618,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.847,
+              "y": 0.0862,
+              "width": 0.0618,
+              "height": 0.0167
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "X. hortorum pv. gardneri genomes",
+          "normalized": "Xanthomonas spp. (including X. hortorum pv. gardneri, X. euvesicatoria, X. vesicatoria, and X. maliensis)",
+          "page_number": 3,
+          "box": {
+            "x": 0.2762,
+            "y": 0.7735,
+            "width": 0.6718,
+            "height": 0.0333
+          },
+          "rects": [
+            {
+              "x": 0.9226,
+              "y": 0.7735,
+              "width": 0.0254,
+              "height": 0.0168
+            },
+            {
+              "x": 0.2762,
+              "y": 0.7899,
+              "width": 0.2286,
+              "height": 0.0169
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Nineteen strains carried a frameshift ( 274delCC) in the middle of the IF domain",
+          "page_number": 10,
+          "box": {
+            "x": 0.2762,
+            "y": 0.6957,
+            "width": 0.6682,
+            "height": 0.0348
+          },
+          "rects": [
+            {
+              "x": 0.5822,
+              "y": 0.6957,
+              "width": 0.3622,
+              "height": 0.0183
+            },
+            {
+              "x": 0.2762,
+              "y": 0.7137,
+              "width": 0.2407,
+              "height": 0.0168
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "a single nucleotide deletion ( \u201330delT) in X. hortorum pv. gardneri genomes is responsible for the truncation of ORF510 from 169 AA to 157 AA protein (ORF474)",
+          "page_number": 3,
+          "box": {
+            "x": 0.2757,
+            "y": 0.7719,
+            "width": 0.6722,
+            "height": 0.0514
+          },
+          "rects": [
+            {
+              "x": 0.62,
+              "y": 0.7719,
+              "width": 0.3279,
+              "height": 0.0183
+            },
+            {
+              "x": 0.2762,
+              "y": 0.7899,
+              "width": 0.6667,
+              "height": 0.0169
+            },
+            {
+              "x": 0.2757,
+              "y": 0.8063,
+              "width": 0.2007,
+              "height": 0.017
+            }
+          ]
+        }
+      }
+    }
+  }
+]

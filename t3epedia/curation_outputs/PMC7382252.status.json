@@ -1,0 +1,16 @@
+{
+  "paper_id": "PMC7382252",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_fields": 0,
+  "interaction_mode": "symbiont_mutualist",
+  "bacterial_species": "Mycetohabitans sp. B13 (endosymbiont of Rhizopus microsporus ATCC 52813)",
+  "effectors": [
+    "Btl19-13",
+    "btl19-13",
+    "btl18-14"
+  ],
+  "notes": "Curated 5 atomic primary_experimental claims from Results/Figures 1-4 (hybrid OA, pmc_s3, CC BY-NC-ND). IMPORTANT: corrected metadata guild_hint from pathogen_plant to symbiont_mutualist because Mycetohabitans sp. B13 (formerly Burkholderia) is an endofungal bacterial endosymbiont of Rhizopus microsporus ATCC 52813. Covers Pst DC3000 surrogate T3SS translocation (aa 1-45 necessary/sufficient), functional C-terminal NLS (RIRK aa 692-695) in S. cerevisiae, lack of activation/repression in N. benthamiana GUS reporter despite EMSA binding, native-host 0.005% SDS tolerance phenotype (not rescued by btl18-14 from B14), and RNA-seq identification of 15 shared DEGs (9 up, 6 down; 14 with predicted BEs; BioProject PRJNA629487)."
+}

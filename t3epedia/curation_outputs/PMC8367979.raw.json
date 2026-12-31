@@ -1,0 +1,429 @@
+[
+  {
+    "claim_id": "PMC8367979-C1",
+    "paper_id": "PMC8367979",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-021-95925-4",
+    "pmid": "34400661",
+    "pmcid": "PMC8367979",
+    "title": "The Bradyrhizobium diazoefficiens type III effector NopE modulates the regulation of plant hormones towards nodulation in Vigna radiata.",
+    "authors": [
+      "Piromyou P",
+      "Nguyen HP",
+      "Songwattana P",
+      "Boonchuen P",
+      "Teamtisong K",
+      "Tittabutr P",
+      "Boonkerd N",
+      "Alisha Tantasawat P",
+      "Göttfert M",
+      "Okazaki S",
+      "Teaumroong N"
+    ],
+    "journal": "Scientific reports",
+    "pub_date": "2021-08-16",
+    "pub_year": 2021,
+    "effector_names": [
+      "NopE1",
+      "NopE2"
+    ],
+    "bacterial_species": "Bradyrhizobium diazoefficiens USDA110",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Vigna radiata"
+    ],
+    "assay_systems": [
+      "Vigna radiata cv. KPS1 Leonard's jar root inoculation and nodulation assay",
+      "bacterial RT-qPCR (genistein induction)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Genistein-induced T3SS effectors requiring calcium-dependent autocleavage to promote symbiotic nodulation in compatible Vigna radiata cv. KPS1",
+    "experimental_methods": [
+      "nodulation assay",
+      "single and double effector mutant analysis",
+      "complementation with noncleavable NopE1 mutant",
+      "plant biomass measurement",
+      "RT-qPCR"
+    ],
+    "key_claim": "In Vigna radiata cv. KPS1, single mutation of either nopE1 (blr1806) or nopE2 (blr1649) strongly reduced nodulation, the double mutant 110nopE1E2 phenocopied the T3SS-deficient mutant 110T3SS, and complementing 110nopE1E2 with wild-type nopE1—but not the noncleavable nopE1 variant (110E1E2::ncE1)—enhanced KPS1 nodulation.",
+    "quantitative_or_control_evidence": "NopE1 and NopE2 share approximately 77% sequence identity; means of at least 9 to 12 plants from two to three independent inoculation assays at 35 dpi; one-way ANOVA with Tukey's test (P≤0.05); error bars indicate SD; controls include WT USDA110, 110T3SS, 110E1E2::E1, and 110E1E2::ncE1.",
+    "section_locator": "Results ('Functional analysis of B. diazoefficiens NopEs in determining the nodulation of V. radiata varieties'), Figure 1A-B, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC8367979",
+      "file_path": "t3epedia/downloads/PMC8367979/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "A single mutation in either nopE1 or nopE2 strongly reduced nodulation (Fig. 1). 110nopE1E2 showed a similar phenotype to 110T3SS.",
+      "fields": {
+        "key_claim": {
+          "target_text": "A single mutation in either nopE1 or nopE2 strongly reduced nodulation (Fig. 1). 110nopE1E2 showed a similar phenotype to 110T3SS.",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "The expression levels of blr1806 (nopE1) and blr1649 (nopE2) were induced by genistein (Fig. S2).",
+          "normalized": [
+            "NopE1",
+            "NopE2"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Bradyrhizobium diazoefficiens USDA110",
+          "normalized": "Bradyrhizobium diazoefficiens USDA110",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The data shown are the means of at least 9 to 12 plants from two to three independent inoculation assays at 35 dpi.",
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "could not enhance KPS1 nodulation to the same degree as that in the wild-type nopE1 (110E1E2::E1) (Fig. 1).",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8367979-C2",
+    "paper_id": "PMC8367979",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-021-95925-4",
+    "pmid": "34400661",
+    "pmcid": "PMC8367979",
+    "title": "The Bradyrhizobium diazoefficiens type III effector NopE modulates the regulation of plant hormones towards nodulation in Vigna radiata.",
+    "authors": [
+      "Piromyou P",
+      "Nguyen HP",
+      "Songwattana P",
+      "Boonchuen P",
+      "Teamtisong K",
+      "Tittabutr P",
+      "Boonkerd N",
+      "Alisha Tantasawat P",
+      "Göttfert M",
+      "Okazaki S",
+      "Teaumroong N"
+    ],
+    "journal": "Scientific reports",
+    "pub_date": "2021-08-16",
+    "pub_year": 2021,
+    "effector_names": [
+      "NopE1",
+      "NopE2"
+    ],
+    "bacterial_species": "Bradyrhizobium diazoefficiens USDA110",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Vigna radiata"
+    ],
+    "assay_systems": [
+      "Vigna radiata cv. KPS1 Leonard's jar early nodulation time course (7, 11, 15, 35 dpi)",
+      "stereo and confocal microscopy (PI/SYTO9 live/dead bacteroid staining)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Required for early nodule primordia initiation and young nodule organogenesis in compatible KPS1 roots without affecting mature nodule morphology or bacteroid differentiation",
+    "experimental_methods": [
+      "nodule primordia microscopy",
+      "confocal microscopy (PI/SYTO9 staining)",
+      "nodulation time course"
+    ],
+    "key_claim": "Compared with wild-type USDA110, the 110nopE1E2 double mutant caused greatly reduced nodule primordia at 7 and 11 dpi and significantly fewer young nodules at 11 and 15 dpi on Vigna radiata cv. KPS1 roots, without altering mature nodule morphology or bacteroid differentiation at 35 dpi.",
+    "quantitative_or_control_evidence": "Means of at least 6 plants at 7 and 15 dpi and 18 plants at 11 dpi (3 basal lateral root samples/plant, n=18); Student's t-test *P<0.05 and **P<0.01.",
+    "section_locator": "Results ('Nodulation of V. radiata induced by nopE mutants'), Figure 2A-E, page 3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC8367979",
+      "file_path": "t3epedia/downloads/PMC8367979/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "110nopE1E2 caused greatly reduced nodule primordia on taproots and in basal regions of lateral roots (Fig. 2A,C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "110nopE1E2 caused greatly reduced nodule primordia on taproots and in basal regions of lateral roots (Fig. 2A,C).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "110nopE1E2 caused greatly reduced nodule primordia on taproots and in basal regions of lateral roots (Fig. 2A,C).",
+          "normalized": [
+            "NopE1",
+            "NopE2"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Bradyrhizobium diazoefficiens USDA110",
+          "normalized": "Bradyrhizobium diazoefficiens USDA110",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The data shown are the means of at least 6 plants at 7 and 15 dpi and of 18 plants at 11 dpi.",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "nodule morphology and bacteroid differentiation did not differ between USDA110 and 110nopE1E2 inoculation (Fig. 2E).",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8367979-C3",
+    "paper_id": "PMC8367979",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-021-95925-4",
+    "pmid": "34400661",
+    "pmcid": "PMC8367979",
+    "title": "The Bradyrhizobium diazoefficiens type III effector NopE modulates the regulation of plant hormones towards nodulation in Vigna radiata.",
+    "authors": [
+      "Piromyou P",
+      "Nguyen HP",
+      "Songwattana P",
+      "Boonchuen P",
+      "Teamtisong K",
+      "Tittabutr P",
+      "Boonkerd N",
+      "Alisha Tantasawat P",
+      "Göttfert M",
+      "Okazaki S",
+      "Teaumroong N"
+    ],
+    "journal": "Scientific reports",
+    "pub_date": "2021-08-16",
+    "pub_year": 2021,
+    "effector_names": [
+      "NopE1",
+      "NopE2"
+    ],
+    "bacterial_species": "Bradyrhizobium diazoefficiens USDA110",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Vigna radiata"
+    ],
+    "assay_systems": [
+      "Vigna radiata cv. KPS2 and mutant cv. CN72 Leonard's jar nodulation assays (35 dpi)",
+      "confocal microscopy (PI/SYTO9 live/dead bacteroid staining)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Acts as a host-genotype-specific determinant: restricts nodulation and plant growth in V. radiata cv. KPS2 while promoting nodulation and growth in the KPS2-derived gamma-irradiated mutant cv. CN72",
+    "experimental_methods": [
+      "nodulation assay",
+      "host genotype comparison (KPS2 vs CN72)",
+      "plant biomass measurement",
+      "confocal microscopy (PI/SYTO9 staining)"
+    ],
+    "key_claim": "On Vigna radiata cv. KPS2, wild-type USDA110 formed only ~2-4 nodules/plant without promoting growth, whereas 110nopE1E2 formed ~15 nodules/plant with significantly higher growth promotion; conversely, on the KPS2-derived mutant cultivar CN72 (600 Gy gamma-rays), USDA110 produced up to 50 nodules/plant and significantly promoted plant growth over 110nopE1E2 and noninoculated controls.",
+    "quantitative_or_control_evidence": "Means of at least 6 plants at 35 dpi; KPS2: USDA110 ~2-4 nodules/plant vs 110nopE1E2 ~15 nodules/plant; CN72: USDA110 up to 50 nodules/plant vs 110nopE1E2 (~5 nodules/plant stated in text); noninoculated (NI) control; Student's t-test *P<0.05, **P<0.01; Tukey's test P≤0.05.",
+    "section_locator": "Results ('Nodulation of V. radiata induced by nopE mutants'), Figure 3A-B, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC8367979",
+      "file_path": "t3epedia/downloads/PMC8367979/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "KPS2 growth promotion by 110nopE1E2 inoculation was significantly higher than that by USDA110 inoculation.",
+      "fields": {
+        "key_claim": {
+          "target_text": "KPS2 growth promotion by 110nopE1E2 inoculation was significantly higher than that by USDA110 inoculation.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "compared with USDA110, 110nopE1E2 could establish significantly more symbiotic nodules (approximately 15 nodules per plant).",
+          "normalized": [
+            "NopE1",
+            "NopE2"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Bradyrhizobium diazoefficiens USDA110",
+          "normalized": "Bradyrhizobium diazoefficiens USDA110",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "USDA110 could produce up to 50 nodules per plant by 35 dpi (Fig. 3B).",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The data shown are the means of at least 6 plants.",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8367979-C4",
+    "paper_id": "PMC8367979",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-021-95925-4",
+    "pmid": "34400661",
+    "pmcid": "PMC8367979",
+    "title": "The Bradyrhizobium diazoefficiens type III effector NopE modulates the regulation of plant hormones towards nodulation in Vigna radiata.",
+    "authors": [
+      "Piromyou P",
+      "Nguyen HP",
+      "Songwattana P",
+      "Boonchuen P",
+      "Teamtisong K",
+      "Tittabutr P",
+      "Boonkerd N",
+      "Alisha Tantasawat P",
+      "Göttfert M",
+      "Okazaki S",
+      "Teaumroong N"
+    ],
+    "journal": "Scientific reports",
+    "pub_date": "2021-08-16",
+    "pub_year": 2021,
+    "effector_names": [
+      "NopE1",
+      "NopE2"
+    ],
+    "bacterial_species": "Bradyrhizobium diazoefficiens USDA110",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Vigna radiata"
+    ],
+    "assay_systems": [
+      "Vigna radiata cv. KPS1 root RNA-seq (4 dpi, 3 biological replicates)",
+      "Vigna radiata cv. KPS1, KPS2, and CN72 root qRT-PCR (1 and 4 dpi)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Reprograms host phytohormone and immune-related gene expression: suppresses SA/SAR-related transcripts (e.g., ICS, GLY2, SGT1) in compatible roots while triggering defensin (PDF) expression in incompatible cv. KPS2",
+    "experimental_methods": [
+      "RNA sequencing (Illumina)",
+      "GO enrichment analysis",
+      "quantitative RT-PCR"
+    ],
+    "key_claim": "Root RNA-seq of Vigna radiata cv. KPS1 (4 dpi) identified 242 significant DEGs (131 up, 111 down) distinguishing inoculation responses including USDA110 vs 110nopE1E2; qRT-PCR showed that SA-biosynthesis/SAR-related genes ICS (KPS1) and GLY2 (KPS1, KPS2, CN72 at 4 dpi) were higher under 110nopE1E2 than WT USDA110, whereas PDF was induced by USDA110 in KPS2 and strongly decreased in KPS1 at 4 dpi.",
+    "quantitative_or_control_evidence": "3 biological replicates per RNA-seq condition (4 dpi, Padj<0.05 and fold change>2 in Methods; 242 DEGs: 131 upregulated, 111 downregulated); qRT-PCR normalized to V. radiata β-actin (n=3, means ± SD, P<0.05 in Fig 5; Student's t-test *P<0.05 and **P<0.01 in Fig 6); 11/12 hormone-related DEGs matched RNA-seq direction (CHS diverged).",
+    "section_locator": "Results ('V. radiata transcriptomic changes in response to the USDA110 nopE effector', 'Plant hormone-related gene expression'), Figures 4-6, pages 4-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC8367979",
+      "file_path": "t3epedia/downloads/PMC8367979/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "with the expression of 242 DEGs being significant (Fig. 4A), with 131 upregulated DEGs and 111 downregulated DEGs identified.",
+      "fields": {
+        "key_claim": {
+          "target_text": "with the expression of 242 DEGs being significant (Fig. 4A), with 131 upregulated DEGs and 111 downregulated DEGs identified.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "to more clearly understand the effect of NopE effectors on the V. radiata KPS1 response, a comparison of genes differentially expressed between USDA110 and 110nopE1E2 was performed (Fig. 4B).",
+          "normalized": [
+            "NopE1",
+            "NopE2"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Bradyrhizobium diazoefficiens USDA110",
+          "normalized": "Bradyrhizobium diazoefficiens USDA110",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "At 4 dpi, the GLY2 genes of KPS1, KPS2, and CN72 were also more highly expressed in response to 110nopE1E2 inoculation than in response to USDA110 inoculation",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "USDA110 can trigger plant defensin (PDF) gene expression in KPS2, while KPS1 PDF expression drastically decreased in response to USDA110 inoculation at 4 dpi (Fig. 6).",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8367979-C5",
+    "paper_id": "PMC8367979",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-021-95925-4",
+    "pmid": "34400661",
+    "pmcid": "PMC8367979",
+    "title": "The Bradyrhizobium diazoefficiens type III effector NopE modulates the regulation of plant hormones towards nodulation in Vigna radiata.",
+    "authors": [
+      "Piromyou P",
+      "Nguyen HP",
+      "Songwattana P",
+      "Boonchuen P",
+      "Teamtisong K",
+      "Tittabutr P",
+      "Boonkerd N",
+      "Alisha Tantasawat P",
+      "Göttfert M",
+      "Okazaki S",
+      "Teaumroong N"
+    ],
+    "journal": "Scientific reports",
+    "pub_date": "2021-08-16",
+    "pub_year": 2021,
+    "effector_names": [
+      "NopE1",
+      "NopE2"
+    ],
+    "bacterial_species": "Bradyrhizobium diazoefficiens USDA110",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Vigna radiata"
+    ],
+    "assay_systems": [
+      "Vigna radiata root salicylic acid extraction (4 dpi)",
+      "HPLC-DAD metabolite quantification"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Suppresses salicylic acid (SA) accumulation in Vigna radiata roots during early symbiotic colonization",
+    "experimental_methods": [
+      "HPLC-DAD phytohormone quantification",
+      "double mutant inoculation assay"
+    ],
+    "key_claim": "At 4 dpi, salicylic acid (SA) content in Vigna radiata roots inoculated with the 110nopE1E2 double mutant was significantly higher than in noninoculated (NI) and wild-type USDA110-inoculated roots, which did not differ markedly from each other.",
+    "quantitative_or_control_evidence": "HPLC-DAD at 4 dpi (means ± SD, n=3; different letters indicate significance at P<0.05: NI 'c', USDA110 'bc', nopE1E2 'a'); NI and WT USDA110 controls.",
+    "section_locator": "Results ('Salicylic acid content'), Figure 7, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC8367979",
+      "file_path": "t3epedia/downloads/PMC8367979/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "the SA content in the 110nopE1E2 inoculation was significantly higher than those in the NI and USDA110 inoculations.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the SA content in the 110nopE1E2 inoculation was significantly higher than those in the NI and USDA110 inoculations.",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "double mutant strain of nopE1 and nopE2 (nopE1E2) inoculation.",
+          "normalized": [
+            "NopE1",
+            "NopE2"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Bradyrhizobium diazoefficiens USDA110",
+          "normalized": "Bradyrhizobium diazoefficiens USDA110",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The means followed by different letters are significantly different at P<0.05 is indicated by the means±standard deviations (n=3).",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "NopE might reduce SA accumulation at this stage of V. radiata-B. diazoefficiens USDA110 symbiosis.",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

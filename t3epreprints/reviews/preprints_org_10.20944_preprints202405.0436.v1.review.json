@@ -1,0 +1,44 @@
+{
+  "preprint_id": "preprints_org_10.20944_preprints202405.0436.v1",
+  "doi": "10.20944/preprints202405.0436.v1",
+  "title": "CopG1, a Novel Transcriptional Regulator Affecting Symbiosis in Bradyrhizobium sp. SUTN9-2",
+  "server": "preprints_org",
+  "v1_date": "2024-05-08",
+  "bacterial_species": "Bradyrhizobium sp. strain SUTN9-2",
+  "interaction_mode": "symbiont_mutualist",
+  "native_hosts": [
+    "Vigna radiata"
+  ],
+  "assay_systems": [
+    "Vigna radiata cv. SUT4 Leonard jar nodulation assay (7, 14, and 21 dpi)",
+    "acetylene reduction assay (ARA) gas chromatography",
+    "confocal live/dead (SYTO9/PI/calcofluor) nodule imaging",
+    "in vitro 20 μM genistein induction qRT-PCR",
+    "12% SDS-PAGE and Q-ToF LC-MS/MS secretome band identification (Mascot)"
+  ],
+  "effector_names": [
+    "NopP",
+    "NopX"
+  ],
+  "experimental_outputs_summary": "This preprint investigates three genes in the chromosomal T4SS1 cluster (copG1, traG1, virD21) and the paralogous regulator copG2 in the legume symbiont Bradyrhizobium sp. SUTN9-2 during nodulation of Vigna radiata cv. SUT4. Double-crossover deletion of copG1 abolishes nodule organogenesis and nitrogenase activity (7–21 dpi) while live and dead bacteria remain detectable in root cortex and vascular tissue, whereas ΔtraG1, ΔvirD21, and ΔcopG2 form nodules with altered kinetics, symbiosome cell death, or reduced acetylene reduction activity. qRT-PCR under 20 μM genistein induction shows strong suppression of nodA, nodC, nodD1, nodD2, and the T3SS master regulator ttsI in ΔcopG1 alongside condition-dependent shifts in T4SS structural genes trbE1 and traG1. SDS-PAGE and LC-MS/MS of genistein-induced culture supernatants identify the T3SS translocon NopX (27% coverage) and effector NopP (18%) in wild-type bands (not observed at corresponding ΔT4SS1 positions) and Dct (31%) in WT and ΔT4SS1 (band 5 of ΔcopG1 matching a glutamate/aspartate ABC transporter subunit at 38%), paired with qRT-PCR confirming significant downregulation of nopX, dct, and nopP in ΔcopG1.",
+  "strengths": [
+    "Evaluates symbiotic nodulation and nitrogen fixation directly in the natural legume host Vigna radiata cv. SUT4 using double-crossover deletion mutants (ΔcopG1, ΔcopG2, ΔtraG1, ΔvirD21), multi-timepoint nodule counts and acetylene reduction assays (n = 5, 7–21 dpi), and SYTO9/PI/calcofluor confocal live/dead imaging.",
+    "Connects T4SS1-cluster regulation to the T3SS pathway via triplicate qRT-PCR panels covering nodulation genes (nodA/B/C/D1/D2), the T3SS regulator ttsI, T4SS structural genes (trbE1, traG1), and T3SS/transport genes (nopX, nopP, dct) with and without 20 μM genistein.",
+    "Pairs secreted-protein SDS-PAGE profiling across WT, ΔT4SS1, and ΔcopG1 (± genistein) with Q-ToF LC-MS/MS band identification (Mascot v2.6.0, p ≤ 0.05) confirming NopX, NopP, Dct, and glutamate/aspartate ABC transporter proteins."
+  ],
+  "scope_and_context": "Within the T3Epedia baseline of 45 curated peer-reviewed studies (2018-2026), symbiotic mutualists comprise six legume-rhizobia studies centered on individual effectors (NopP, NopL, NopD, NopAA, Bel2-5). This preprint adds a regulatory-crosstalk angle in Bradyrhizobium sp. SUTN9-2, linking the T4SS1-cluster gene copG1 to flavonoid-inducible nodD1/2, ttsI, T4SS structural genes, dct, and expression/secretion of the T3SS effector NopP and translocon NopX.",
+  "quality_tier": "Focused / Mechanistic",
+  "badges": {
+    "native_host_tested": true,
+    "structural_data": false,
+    "open_data_or_code": false,
+    "data_and_resources_note": "References previously published sequence identifiers for Bradyrhizobium sp. SUTN9-2 (LAXE00000001) and the 16S rRNA control (JN578804); new public deposition identifiers for the LC-MS/MS proteomics spectra are absent from the preprint text."
+  },
+  "preprint_qualitative_inputs": {
+    "evidence_rigor": "focused",
+    "novelty_vs_t3epedia": "major_extension",
+    "t3epedia_connection": "bridges_existing_themes",
+    "utility_scope": "taxon_specific",
+    "rationale": "Focused genetic, microscopy, qRT-PCR, and gel-band LC-MS/MS study in Vigna radiata demonstrating transcriptional crosstalk between the T4SS1-locus regulator copG1, nodD1/2, TtsI, and rhizobial NopP/NopX in Bradyrhizobium sp. SUTN9-2, building on the NopP symbiosis studies in the T3Epedia baseline."
+  }
+}

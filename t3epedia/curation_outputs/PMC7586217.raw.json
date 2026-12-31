@@ -1,0 +1,434 @@
+[
+  {
+    "claim_id": "PMC7586217-C1",
+    "paper_id": "PMC7586217",
+    "claim_type": "primary_experimental",
+    "doi": "10.1074/jbc.ra120.015219",
+    "pmid": "32843479",
+    "pmcid": "PMC7586217",
+    "title": "A post-invasion role for Chlamydia type III effector TarP in modulating the dynamics and organization of host cell focal adhesions.",
+    "authors": [
+      "Pedrosa AT",
+      "Murphy KN",
+      "Nogueira AT",
+      "Brinkworth AJ",
+      "Thwaites TR",
+      "Aaron J",
+      "Chew TL",
+      "Carabeo RA"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "pub_date": "2020-08-25",
+    "pub_year": 2020,
+    "effector_names": [
+      "TarP"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain L2/434/Bu",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "MEF WT, vinculin-knockout (vcl-/-), and FAK-knockout (ptk2-/-) cell transfection",
+      "confocal immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "vinculin",
+      "focal adhesions"
+    ],
+    "biochemical_activity_or_function": "Vinculin-dependent localization of TarP via its LDVBD domain to host cell focal adhesions (independent of FAK)",
+    "experimental_methods": [
+      "ectopic expression",
+      "knockout cell lines",
+      "indirect immunofluorescence",
+      "confocal microscopy"
+    ],
+    "key_claim": "Focal adhesion localization of the ectopically expressed Chlamydia trachomatis TarP LDVBD domain requires host vinculin, whereas FAK (ptk2) is dispensable.",
+    "quantitative_or_control_evidence": "mTurquoise-LDVBD localized to paxillin- and active beta1-integrin-positive focal adhesions in WT MEFs and FAK-deficient (ptk2-/-) MEFs, but failed to localize to focal adhesions in vinculin-knockout (vcl-/-) MEFs.",
+    "section_locator": "Results, Figure 3A-C, page 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC7586217",
+      "file_path": "t3epedia/downloads/PMC7586217/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Together, the data indicated that TarP localization to FAs required the host protein vinculin, likely through its interaction with the VBD domain. FAK was dispensable in this regard.",
+      "fields": {
+        "key_claim": {
+          "target_text": "TarP localization to FAs required the host protein vinculin, likely through its interaction with the VBD domain. FAK was dispensable in this regard.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "TarP",
+          "normalized": [
+            "TarP"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis serovar L2 (L2/434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 strain L2/434/Bu",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "host protein vinculin",
+          "normalized": [
+            "vinculin",
+            "focal adhesions"
+          ],
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "We observed FA localization of mTurquoise-LDVBD in WT MEFs, but not in vcl2/2 MEFs (Fig. 3A). The loss of FAK did not affect the focal adhesion localization of LDVBD (Fig. 3B).",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7586217-C2",
+    "paper_id": "PMC7586217",
+    "claim_type": "primary_experimental",
+    "doi": "10.1074/jbc.ra120.015219",
+    "pmid": "32843479",
+    "pmcid": "PMC7586217",
+    "title": "A post-invasion role for Chlamydia type III effector TarP in modulating the dynamics and organization of host cell focal adhesions.",
+    "authors": [
+      "Pedrosa AT",
+      "Murphy KN",
+      "Nogueira AT",
+      "Brinkworth AJ",
+      "Thwaites TR",
+      "Aaron J",
+      "Chew TL",
+      "Carabeo RA"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "pub_date": "2020-08-25",
+    "pub_year": 2020,
+    "effector_names": [
+      "TarP"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain L2/434/Bu",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "MEF WT and vinculin-knockout (vcl-/-) cell transfection",
+      "blebbistatin disassembly assay",
+      "confocal immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "vinculin",
+      "focal adhesions"
+    ],
+    "biochemical_activity_or_function": "Stabilizes host focal adhesions against myosin II inhibition-induced disassembly in a vinculin-dependent manner",
+    "experimental_methods": [
+      "ectopic expression",
+      "knockout cell lines",
+      "pharmacological inhibition (blebbistatin)",
+      "indirect immunofluorescence"
+    ],
+    "key_claim": "Ectopic expression of the Chlamydia trachomatis TarP LDVBD domain is sufficient to confer resistance of focal adhesions to 10 μM blebbistatin-induced disassembly in a host vinculin-dependent manner.",
+    "quantitative_or_control_evidence": "In WT MEFs, LDVBD transfection preserved paxillin-marked focal adhesions after 60 min of 10 μM blebbistatin treatment, whereas vcl-/- MEFs lost focal adhesions despite LDVBD expression (and empty vector controls disassembled).",
+    "section_locator": "Results, Figure 5, page 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC7586217",
+      "file_path": "t3epedia/downloads/PMC7586217/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "LDVBD transfection of WT MEFs led to the retention of FAs after the 60-min treatment with blebbistatin, whereas the vcl2/2 MEFs lost these structures despite LDVBD expression (Fig. 5, bottom).",
+      "fields": {
+        "key_claim": {
+          "target_text": "LDVBD transfection of WT MEFs led to the retention of FAs after the 60-min treatment with blebbistatin, whereas the vcl2/2 MEFs lost these structures despite LDVBD expression",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "TarP-dependent stabilization of FAs",
+          "normalized": [
+            "TarP"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis serovar L2 (L2/434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 strain L2/434/Bu",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "vinculin plays an important role in TarP-dependent stabilization of FAs",
+          "normalized": [
+            "vinculin",
+            "focal adhesions"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "LDVBD transfection of WT MEFs led to the retention of FAs after the 60-min treatment with blebbistatin, whereas the vcl2/2 MEFs lost these structures despite LDVBD expression",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7586217-C3",
+    "paper_id": "PMC7586217",
+    "claim_type": "primary_experimental",
+    "doi": "10.1074/jbc.ra120.015219",
+    "pmid": "32843479",
+    "pmcid": "PMC7586217",
+    "title": "A post-invasion role for Chlamydia type III effector TarP in modulating the dynamics and organization of host cell focal adhesions.",
+    "authors": [
+      "Pedrosa AT",
+      "Murphy KN",
+      "Nogueira AT",
+      "Brinkworth AJ",
+      "Thwaites TR",
+      "Aaron J",
+      "Chew TL",
+      "Carabeo RA"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "pub_date": "2020-08-25",
+    "pub_year": 2020,
+    "effector_names": [
+      "TarP"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain L2/434/Bu",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "MEF cell co-transfection with RFP-zyxin and LDVBD-mTurquoise2",
+      "quantitative fluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "focal adhesions",
+      "zyxin"
+    ],
+    "biochemical_activity_or_function": "Promotes focal adhesion maturation as measured by increased proportion of zyxin-positive focal adhesions",
+    "experimental_methods": [
+      "ectopic expression",
+      "indirect immunofluorescence",
+      "Focal Adhesion Analysis Server image quantification",
+      "ANOVA"
+    ],
+    "key_claim": "Ectopic expression of the TarP LDVBD domain increases the proportion of mature zyxin-positive focal adhesions per cell in MEFs compared with vector-only control.",
+    "quantitative_or_control_evidence": "Ratio of zyxin-positive to paxillin-positive focal adhesions per cell was significantly higher in LDVBD-mTurquoise2-expressing MEFs versus vector-only control (ANOVA, p < 0.05, n = 10 cells).",
+    "section_locator": "Results, Figure 6D-E, pages 7 and 9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC7586217",
+      "file_path": "t3epedia/downloads/PMC7586217/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "We found that LDVBD-expressing cells also exhibited an increase in the number of zyxin-positive focal adhesions present compared with vector alone (Fig. 6, D and E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "We found that LDVBD-expressing cells also exhibited an increase in the number of zyxin-positive focal adhesions present compared with vector alone (Fig. 6, D and E).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "LDVBD-mTurquoise2",
+          "normalized": [
+            "TarP"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis serovar L2 (L2/434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 strain L2/434/Bu",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "zyxin-positive focal adhesions",
+          "normalized": [
+            "focal adhesions",
+            "zyxin"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "For statistical analyses, ANOVA was used to determine significance when compared with vector-only control (*, p , 0.05) (n = 10 cells).",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7586217-C4",
+    "paper_id": "PMC7586217",
+    "claim_type": "primary_experimental",
+    "doi": "10.1074/jbc.ra120.015219",
+    "pmid": "32843479",
+    "pmcid": "PMC7586217",
+    "title": "A post-invasion role for Chlamydia type III effector TarP in modulating the dynamics and organization of host cell focal adhesions.",
+    "authors": [
+      "Pedrosa AT",
+      "Murphy KN",
+      "Nogueira AT",
+      "Brinkworth AJ",
+      "Thwaites TR",
+      "Aaron J",
+      "Chew TL",
+      "Carabeo RA"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "pub_date": "2020-08-25",
+    "pub_year": 2020,
+    "effector_names": [
+      "TarP"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain L2/434/Bu",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "COS7 cell transfection",
+      "Chlamydia trachomatis serovar L2 infection of COS7 cells",
+      "iPALM superresolution microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "paxillin",
+      "focal adhesion kinase (FAK)"
+    ],
+    "biochemical_activity_or_function": "Reorganizes focal adhesion nanoscale vertical architecture by displacing paxillin and FAK upward from the signaling layer",
+    "experimental_methods": [
+      "iPALM superresolution microscopy",
+      "ectopic expression",
+      "electroporation"
+    ],
+    "key_claim": "Superresolution iPALM shows that Chlamydia trachomatis serovar L2 infection vertically displaces paxillin and FAK upward in focal adhesions without moving vinculin, and ectopic expression of TarP ΔPRD is sufficient to vertically displace paxillin.",
+    "quantitative_or_control_evidence": "In representative control COS7 cells, paxillin, FAK, and vinculin localized at z = 50.5, 40.4, and 71 nm; in CtrL2-infected cells (n = 3), paxillin and FAK shifted to 176.9 and 96 nm while vinculin was unchanged; TarP ΔPRD shifted paxillin to 240.2 nm (n = 2; LDVBD shifted paxillin to 47 nm with a second peak at 130 nm).",
+    "section_locator": "Results, Figure 7A-B, pages 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC7586217",
+      "file_path": "t3epedia/downloads/PMC7586217/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "Expression of TarP DPRD also caused a shift (240.2 nm) in paxillin localization (Fig. 7B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "paxillin and FAK shifted upward to 176.9 and 96 nm, respectively, in representative infected cells, whereas no change in location was observed for vinculin (Fig. 7A)",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "TarP DPRD",
+          "normalized": [
+            "TarP"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis serovar L2 (L2/434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 strain L2/434/Bu",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "paxillin, FAK, and vinculin",
+          "normalized": [
+            "paxillin",
+            "focal adhesion kinase (FAK)"
+          ],
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "In representative control samples, paxillin, FAK, and vinculin were found 50.5, 40.4, and 71 nm from the bottom of the cell, respectively",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7586217-C5",
+    "paper_id": "PMC7586217",
+    "claim_type": "primary_experimental",
+    "doi": "10.1074/jbc.ra120.015219",
+    "pmid": "32843479",
+    "pmcid": "PMC7586217",
+    "title": "A post-invasion role for Chlamydia type III effector TarP in modulating the dynamics and organization of host cell focal adhesions.",
+    "authors": [
+      "Pedrosa AT",
+      "Murphy KN",
+      "Nogueira AT",
+      "Brinkworth AJ",
+      "Thwaites TR",
+      "Aaron J",
+      "Chew TL",
+      "Carabeo RA"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "pub_date": "2020-08-25",
+    "pub_year": 2020,
+    "effector_names": [
+      "TarP"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain L2/434/Bu",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "MEF cell infection",
+      "MEF cell transfection with LDVBD-mTurquoise2",
+      "live-cell time-lapse DIC microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "focal adhesions"
+    ],
+    "biochemical_activity_or_function": "Restricts host cell migration velocity and Euclidean distance traveled via focal adhesion stabilization",
+    "experimental_methods": [
+      "live-cell time-lapse imaging",
+      "manual cell tracking (ImageJ)",
+      "ANOVA"
+    ],
+    "key_claim": "Ectopic expression of the TarP LDVBD domain is sufficient to significantly restrict host cell migration velocity and Euclidean distance traveled, mimicking and exceeding the motility restriction seen in Chlamydia trachomatis-infected MEFs.",
+    "quantitative_or_control_evidence": "Infected MEFs showed a 1.5-fold decrease in mean migration velocity (5-h window, ANOVA, p < 0.01 vs mock); LDVBD-transfected MEFs had even further restricted distance and velocity compared with vector-transfected controls (10-h window, ANOVA, p < 0.01).",
+    "section_locator": "Results, Figure 8A-C, pages 10-11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC7586217",
+      "file_path": "t3epedia/downloads/PMC7586217/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "Both distance and velocity of LDVBD-transfected cells were further restricted to those of infected cells (Fig. 8C), indicating that inhibition of cell migration by C. trachomatis could be accounted for fully by TarP overexpression.",
+      "fields": {
+        "key_claim": {
+          "target_text": "As shown in Fig. 8 (A and B), infected and LDVBD-transfected cells were significantly restricted in their motility relative to mock-infected or vector-transfected controls.",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "TarP overexpression",
+          "normalized": [
+            "TarP"
+          ],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis serovar L2 (L2/434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 strain L2/434/Bu",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Velocity measurements revealed a 1.5-fold decrease in the mean rate of migration of infected cells (Fig. 8, A and C).",
+          "page_number": 10
+        }
+      }
+    }
+  }
+]

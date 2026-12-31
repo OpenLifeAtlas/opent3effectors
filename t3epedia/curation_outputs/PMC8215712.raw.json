@@ -1,0 +1,297 @@
+[
+  {
+    "claim_id": "PMC8215712-C1",
+    "paper_id": "PMC8215712",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2021.689064",
+    "pmid": "34163515",
+    "pmcid": "PMC8215712",
+    "title": "Multiple Domains in the Rhizobial Type III Effector Bel2-5 Determine Symbiotic Efficiency With Soybean.",
+    "authors": ["Ratu STN", "Hirata A", "Kalaw CO", "Yasuda M", "Tabuchi M", "Okazaki S"],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2021-06-07",
+    "pub_year": 2021,
+    "effector_names": ["Bel2-5"],
+    "bacterial_species": "Bradyrhizobium elkanii strain USDA61",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Glycine max"],
+    "assay_systems": ["native host Glycine max cv. En1282 (nfr1 mutant) root nodulation assay"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Nod factor-independent nodulation in nfr1 mutant soybean requiring RD1, RD2, ULP active-site C1286, and EAR2 domains/motifs",
+    "experimental_methods": ["gene deletion", "domain deletion", "site-directed mutagenesis", "plant nodulation assay (30 dai)"],
+    "key_claim": "In En1282 (nfr1 mutant) soybean, Bel2-5-mediated Nod factor-independent nodulation requires the RD1, RD2, ULP catalytic site (C1286), and EAR2 motifs—BERD1, BERD2, BEC1286A, and BEEAR2 reduce or abolish nodulation to Δbel2-5 levels—whereas BEEAR1 and BENLS still induce nodules.",
+    "quantitative_or_control_evidence": "Nodule numbers counted at 30 dai (n = at least 10 plants from two independent inoculation tests; Tukey's test, p < 0.05); Δbel2-5 and EAR2 produced no detectable nodules (N.D.) on En1282 (Fig. 1B-C).",
+    "section_locator": "Results, Figure 1A-C, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC8215712",
+      "file_path": "t3epedia/downloads/PMC8215712/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "The nodule numbers observed with the other mutants, namely, BERD1, BERD2, BEC1286A, and BEEAR2, were also decreased to similar levels as those observed upon inoculation with the bel2-5 deletion mutant.",
+      "fields": {
+        "key_claim": {
+          "target_text": "The nodule numbers observed with the other mutants, namely, BERD1, BERD2, BEC1286A, and BEEAR2, were also decreased to similar levels as those observed upon inoculation with the bel2-5 deletion mutant.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "Bel2-5",
+          "normalized": ["Bel2-5"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "USDA61, Bradyrhizobium elkanii wild-type",
+          "normalized": "Bradyrhizobium elkanii strain USDA61",
+          "page_number": 1
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "some domains/motifs (RD1, RD2, C1286A, and EAR2) play pivotal roles in Bel2-5 during nodulation of the nfr1 mutant soybean, while EAR1 and NLS are less important.",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Nodule numbers were counted at 30 days after inoculation (dai). The values represent the mean ± SD (n = at least 10 plants, from two independent inoculation tests).",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8215712-C2",
+    "paper_id": "PMC8215712",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2021.689064",
+    "pmid": "34163515",
+    "pmcid": "PMC8215712",
+    "title": "Multiple Domains in the Rhizobial Type III Effector Bel2-5 Determine Symbiotic Efficiency With Soybean.",
+    "authors": ["Ratu STN", "Hirata A", "Kalaw CO", "Yasuda M", "Tabuchi M", "Okazaki S"],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2021-06-07",
+    "pub_year": 2021,
+    "effector_names": ["Bel2-5"],
+    "bacterial_species": "Bradyrhizobium elkanii strain USDA61",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Glycine max"],
+    "assay_systems": ["native host Glycine max cv. BARC-2 (Rj4/Rj4) root nodulation assay"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Restriction of nodulation on Rj4/Rj4 soybean requiring RD1, RD2, NLS, ULP active-site C1286, and EAR2 domains/motifs",
+    "experimental_methods": ["gene deletion", "domain deletion", "site-directed mutagenesis", "plant nodulation assay (30 dai)"],
+    "key_claim": "In incompatible BARC-2 (Rj4/Rj4) soybean, wild-type B. elkanii USDA61 and BEEAR1 form few nodules, whereas loss of bel2-5 or mutations in ULP C1286, RD2, RD1, NLS, or EAR2 relieve nodulation restriction and significantly increase nodule numbers.",
+    "quantitative_or_control_evidence": "BEC1286A increased nodule numbers to levels similar to BERD2 and Δbel2-5, followed by BERD1, BENLS, and BEEAR2, while BEEAR1 formed few nodules similar to WT USDA61 (n = at least 10 plants, two independent tests, Tukey's test p < 0.05; Fig. 1B-C).",
+    "section_locator": "Results, Figure 1A-C, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC8215712",
+      "file_path": "t3epedia/downloads/PMC8215712/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "BARC-2 plants inoculated with B. elkanii USDA61 formed only a few nodules, whereas those inoculated with the bel2-5 deletion mutant formed numerous nodules (Figures 1B,C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "BARC-2 plants inoculated with B. elkanii USDA61 formed only a few nodules, whereas those inoculated with the bel2-5 deletion mutant formed numerous nodules (Figures 1B,C).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "bel2-5 deletion mutant",
+          "normalized": ["Bel2-5"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "USDA61, Bradyrhizobium elkanii wild-type",
+          "normalized": "Bradyrhizobium elkanii strain USDA61",
+          "page_number": 1
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "each domain/motif plays a vital role in the nodulation phenotypes of both En1282 and BARC-2, except for EAR1",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The nodule numbers derived by BEC1286A also increased to similar levels as those observed for BERD2 and the bel2-5 deletion mutant, followed by those observed for BERD1, BENLS, and BEEAR2",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8215712-C3",
+    "paper_id": "PMC8215712",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2021.689064",
+    "pmid": "34163515",
+    "pmcid": "PMC8215712",
+    "title": "Multiple Domains in the Rhizobial Type III Effector Bel2-5 Determine Symbiotic Efficiency With Soybean.",
+    "authors": ["Ratu STN", "Hirata A", "Kalaw CO", "Yasuda M", "Tabuchi M", "Okazaki S"],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2021-06-07",
+    "pub_year": 2021,
+    "effector_names": ["Bel2-5"],
+    "bacterial_species": "Bradyrhizobium elkanii strain USDA61",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Glycine max"],
+    "assay_systems": ["native host Glycine max cv. BARC-2 (Rj4/Rj4) root inoculation and qRT-PCR"],
+    "host_targets_or_substrates": ["PR1", "Rj4"],
+    "biochemical_activity_or_function": "Induction of soybean defense-related PR1 and Rj4 transcripts in BARC-2 roots requiring every putative Bel2-5 domain/motif",
+    "experimental_methods": ["gene deletion", "domain/motif mutagenesis", "RT-qPCR normalized to SUBI-2"],
+    "key_claim": "In BARC-2 (Rj4/Rj4) soybean roots at 3 days after inoculation, induction of the defense-related genes PR1 and Rj4 triggered by wild-type B. elkanii USDA61 is diminished to Δbel2-5 levels by mutation of each individual Bel2-5 domain or motif.",
+    "quantitative_or_control_evidence": "qRT-PCR on roots at 3 dai (n = 3-4 independent soybean roots, Student's t-test *P < 0.05, **P < 0.01 vs mock or WT USDA61; Fig. 2B).",
+    "section_locator": "Results, Figure 2B, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC8215712",
+      "file_path": "t3epedia/downloads/PMC8215712/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "These results suggest that each domain/motif of the Bel2-5 effector plays pivotal roles in the induction of the expression of the PR1 and Rj4 genes.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These results suggest that each domain/motif of the Bel2-5 effector plays pivotal roles in the induction of the expression of the PR1 and Rj4 genes.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "Bel2-5 effector",
+          "normalized": ["Bel2-5"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "USDA61, Bradyrhizobium elkanii wild-type",
+          "normalized": "Bradyrhizobium elkanii strain USDA61",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "PR1 and Rj4 genes",
+          "normalized": ["PR1", "Rj4"],
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "induction of the expression of the PR1 and Rj4 genes",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The values represent the mean ± SD (n = 3–4 independent soybean roots)",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8215712-C4",
+    "paper_id": "PMC8215712",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2021.689064",
+    "pmid": "34163515",
+    "pmcid": "PMC8215712",
+    "title": "Multiple Domains in the Rhizobial Type III Effector Bel2-5 Determine Symbiotic Efficiency With Soybean.",
+    "authors": ["Ratu STN", "Hirata A", "Kalaw CO", "Yasuda M", "Tabuchi M", "Okazaki S"],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2021-06-07",
+    "pub_year": 2021,
+    "effector_names": ["Bel2-5"],
+    "bacterial_species": "Bradyrhizobium elkanii strain USDA61",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Glycine max"],
+    "assay_systems": ["heterologous Saccharomyces cerevisiae MTY914 galactose-inducible expression", "yeast fluorescence microscopy"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Nuclear localization and yeast growth inhibition mediated independently by the NLS-containing N-terminal domain and the C1286-dependent C-terminal ULP catalytic domain",
+    "experimental_methods": ["heterologous yeast expression", "truncation and site-directed mutagenesis", "serial dilution spot assay", "fluorescence microscopy"],
+    "key_claim": "In Saccharomyces cerevisiae, Bel2-5 localizes to the nucleus and inhibits yeast growth through two independent activities: an N-terminal region requiring the NLS (1-1143 and 1-931 inhibit growth; 1-787 and 1-714 lose inhibition) and a C-terminal ULP domain (Δ2-1109 inhibits growth, abolished by C1286A).",
+    "quantitative_or_control_evidence": "Full-length Bel2-5 inhibited growth similarly to yeast Ulp1; C-terminal truncations 1-787 and 1-714 lost activity, and Δ2-1109 C1286A exhibited complete loss of growth inhibitory activity (while full-length C1286A retained inhibition; Fig. 3C-D).",
+    "section_locator": "Results, Figure 3A-D, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC8215712",
+      "file_path": "t3epedia/downloads/PMC8215712/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Together, these results confirm that Bel2-5 possesses independent functional activities in the N-terminal domain containing the NLS sequence and the C-terminal domain containing the ULP domain.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Together, these results confirm that Bel2-5 possesses independent functional activities in the N-terminal domain containing the NLS sequence and the C-terminal domain containing the ULP domain.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "Bel2-5",
+          "normalized": ["Bel2-5"],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "USDA61, Bradyrhizobium elkanii wild-type",
+          "normalized": "Bradyrhizobium elkanii strain USDA61",
+          "page_number": 1
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Bel2-5 was localized in the nucleus in yeast",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "C-terminal truncation mutant, the 1-1143 mutant, which lacked the ULP domain, exhibited even stronger yeast growth inhibitory activity than WT, and the 1-931 mutant showed the same level of growth inhibitory activity as WT (Figure 3C).",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8215712-C5",
+    "paper_id": "PMC8215712",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fpls.2021.689064",
+    "pmid": "34163515",
+    "pmcid": "PMC8215712",
+    "title": "Multiple Domains in the Rhizobial Type III Effector Bel2-5 Determine Symbiotic Efficiency With Soybean.",
+    "authors": ["Ratu STN", "Hirata A", "Kalaw CO", "Yasuda M", "Tabuchi M", "Okazaki S"],
+    "journal": "Frontiers in plant science",
+    "pub_date": "2021-06-07",
+    "pub_year": 2021,
+    "effector_names": ["Bel2-5", "XopD"],
+    "bacterial_species": "Bradyrhizobium elkanii strain USDA61",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Glycine max"],
+    "assay_systems": ["native host Glycine max cv. En1282 (nfr1 mutant) root nodulation assay with domain-swapped B. elkanii Δbel2-5 complementation"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Partial functional interchangeability of the ULP domain between rhizobial Bel2-5 and phytopathogenic Xcv XopD, requiring both the ULP domain and upstream region of Bel2-5 for full NF-independent nodulation",
+    "experimental_methods": ["ULP domain-swap chimera construction", "single-crossover complementation in Δbel2-5", "plant nodulation assay (30 dai)"],
+    "key_claim": "In B. elkanii Δbel2-5 assayed on En1282 (nfr1 mutant) soybean, full-length X. campestris pv. vesicatoria XopD fails to restore nodulation, whereas both ULP-domain chimeras (xopD_bel2-5ULP and bel2-5_xopDULP) induce only very few nodules far below wild-type USDA61.",
+    "quantitative_or_control_evidence": "Nodule numbers at 30 dai (n = 10 plants, two independent inoculation tests, Tukey's test p < 0.05): Δbel2-5 and Δbel2-5::xopD produced N.D. nodules, while both chimeras formed minimal nodules (letter b vs WT letter a; Fig. 4B-C).",
+    "section_locator": "Results, Figure 4A-C, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC8215712",
+      "file_path": "t3epedia/downloads/PMC8215712/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "In En1282, the full-length Xcv. XopD (1bel2-5:xopD) did not complement the nodulation capability of the bel2-5 deletion mutant.",
+      "fields": {
+        "key_claim": {
+          "target_text": "In En1282, the full-length Xcv. XopD (1bel2-5:xopD) did not complement the nodulation capability of the bel2-5 deletion mutant.",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "Bel2-5 and Xcv. Effector XopD",
+          "normalized": ["Bel2-5", "XopD"],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "USDA61, Bradyrhizobium elkanii wild-type",
+          "normalized": "Bradyrhizobium elkanii strain USDA61",
+          "page_number": 1
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the ULP domains of these effectors are partially exchangeable and function similarly during nodulation events, while other parts of Bel2-5 also contain unique features",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Nodule numbers were counted at 30 days after inoculation (dai). The values represent the mean ± SD (n = 10 plants, from two independent inoculation tests).",
+          "page_number": 8
+        }
+      }
+    }
+  }
+]

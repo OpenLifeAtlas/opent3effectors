@@ -1,0 +1,446 @@
+[
+  {
+    "claim_id": "PMC7156461-C1",
+    "paper_id": "PMC7156461",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41419-020-2427-y",
+    "pmid": "32286254",
+    "pmcid": "PMC7156461",
+    "title": "Bacterial type III effector protein HopQ inhibits melanoma motility through autophagic degradation of vimentin.",
+    "authors": [
+      "Seung-Ho Park",
+      "Sung-Jin Yoon",
+      "Song Choi",
+      "Jun-Seob Kim",
+      "Moo-Seung Lee",
+      "Seon-Jin Lee",
+      "Sang-Hyun Lee",
+      "Jeong-Ki Min",
+      "Mi-Young Son",
+      "Choong-Min Ryu",
+      "Jiyun Yoo",
+      "Young-Jun Park"
+    ],
+    "journal": "Cell Death & Disease",
+    "pub_date": "2020-04-14",
+    "pub_year": 2020,
+    "effector_names": [
+      "HopQ"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "B16F10 mouse melanoma cell transfection",
+      "SK-MEL-2, SK-MEL-28, and UACC-257 human melanoma cell transfection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "When heterologously overexpressed in mammalian melanoma cells, suppresses migration, invasion, and single-cell motility without affecting cell viability or colony formation.",
+    "experimental_methods": [
+      "scratch wound-healing assay (40 μg/ml mitomycin C)",
+      "transwell migration and Matrigel invasion assays",
+      "live-cell motility tracking (10 single cells, 11 h)",
+      "CCK8 cell viability assay",
+      "colony formation assay"
+    ],
+    "key_claim": "Ectopic expression of HopQ in mouse B16F10 and human melanoma cell lines (SK-MEL-2, SK-MEL-28, UACC-257) significantly suppresses wound-healing migration, transwell migration, Matrigel invasion, and live-cell motility without affecting cell viability or colony-forming potential.",
+    "quantitative_or_control_evidence": "Wound-healing, transwell migration, and Matrigel invasion assays showed significant reductions vs pCMV-Myc-N empty vector (***P ≤ 0.001, t-test; experiments performed in triplicate, mean ± S.D.). CCK8 viability (0, 24, 48 h) and 7 d colony formation showed no significant difference (NS). Live-cell tracking monitored 10 single cells every 20 min for 11 h.",
+    "section_locator": "Results, Figure 1a-f, Supplementary Fig. S1, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC7156461",
+      "file_path": "t3epedia/downloads/PMC7156461/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "transwell assays for tumor cell migration and invasion revealed a significant reduction in the number of migratory and invaded HopQ-expressing B16F10 cells in comparison with the control (Fig. 1b, c).",
+      "fields": {
+        "key_claim": {
+          "target_text": "transwell assays for tumor cell migration and invasion revealed a significant reduction in the number of migratory and invaded HopQ-expressing B16F10 cells in comparison with the control (Fig. 1b, c).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "HopQ",
+          "normalized": [
+            "HopQ"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. tomato DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato DC3000",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "(***P ≤ 0.001).",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7156461-C2",
+    "paper_id": "PMC7156461",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41419-020-2427-y",
+    "pmid": "32286254",
+    "pmcid": "PMC7156461",
+    "title": "Bacterial type III effector protein HopQ inhibits melanoma motility through autophagic degradation of vimentin.",
+    "authors": [
+      "Seung-Ho Park",
+      "Sung-Jin Yoon",
+      "Song Choi",
+      "Jun-Seob Kim",
+      "Moo-Seung Lee",
+      "Seon-Jin Lee",
+      "Sang-Hyun Lee",
+      "Jeong-Ki Min",
+      "Mi-Young Son",
+      "Choong-Min Ryu",
+      "Jiyun Yoo",
+      "Young-Jun Park"
+    ],
+    "journal": "Cell Death & Disease",
+    "pub_date": "2020-04-14",
+    "pub_year": 2020,
+    "effector_names": [
+      "HopQ"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "B16F10 mouse melanoma cell transfection",
+      "co-immunoprecipitation and confocal microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "14-3-3"
+    ],
+    "biochemical_activity_or_function": "Undergoes serine phosphorylation at Ser51 and interacts with mammalian 14-3-3 isoforms via its N-terminal domain, a binding event required to suppress B16F10 melanoma cell motility.",
+    "experimental_methods": [
+      "truncation mutagenesis (ΔN, ΔC, NH, N90)",
+      "site-directed mutagenesis (S51A)",
+      "co-immunoprecipitation (anti-Myc / anti-14-3-3 / anti-pSerine)",
+      "confocal immunofluorescence microscopy",
+      "wound-healing, migration, and Matrigel invasion assays"
+    ],
+    "key_claim": "In B16F10 melanoma cells, HopQ is serine-phosphorylated and interacts with 14-3-3 through its N-terminal domain requiring Ser51; substituting Ser51 with alanine (HopQ S51A) abolishes 14-3-3 binding and cytosolic colocalization and eliminates HopQ inhibition of wound healing, migration, and invasion.",
+    "quantitative_or_control_evidence": "Empty vector (pCMV-Myc-N), Myc-HopQ WT, and Myc-HopQ S51A compared across wound healing, migration, and invasion (*P ≤ 0.05, **P ≤ 0.01, ***P ≤ 0.001, t-test; experiments performed in triplicate).",
+    "section_locator": "Results, Figure 2a-h, Supplementary Fig. S2, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC7156461",
+      "file_path": "t3epedia/downloads/PMC7156461/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "The HopQ S51A mutant could not interact with 14-3-3 (Fig. 2d).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The HopQ S51A mutant could not interact with 14-3-3 (Fig. 2d).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "HopQ S51A",
+          "normalized": [
+            "HopQ"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. tomato DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato DC3000",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "(*P ≤ 0.05, **P ≤ 0.01, ***P ≤ 0.001).",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "14-3-3",
+          "normalized": [
+            "14-3-3"
+          ],
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7156461-C3",
+    "paper_id": "PMC7156461",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41419-020-2427-y",
+    "pmid": "32286254",
+    "pmcid": "PMC7156461",
+    "title": "Bacterial type III effector protein HopQ inhibits melanoma motility through autophagic degradation of vimentin.",
+    "authors": [
+      "Seung-Ho Park",
+      "Sung-Jin Yoon",
+      "Song Choi",
+      "Jun-Seob Kim",
+      "Moo-Seung Lee",
+      "Seon-Jin Lee",
+      "Sang-Hyun Lee",
+      "Jeong-Ki Min",
+      "Mi-Young Son",
+      "Choong-Min Ryu",
+      "Jiyun Yoo",
+      "Young-Jun Park"
+    ],
+    "journal": "Cell Death & Disease",
+    "pub_date": "2020-04-14",
+    "pub_year": 2020,
+    "effector_names": [
+      "HopQ"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "B16F10 mouse melanoma cell transfection",
+      "human melanoma cell lines (vimentin immunoblot)"
+    ],
+    "host_targets_or_substrates": [
+      "vimentin",
+      "14-3-3"
+    ],
+    "biochemical_activity_or_function": "Co-immunoprecipitates with endogenous vimentin via its nucleoside hydrolase (NH) domain and promotes post-transcriptional vimentin destabilization in a manner regulated by 14-3-3 binding to the N-terminal domain.",
+    "experimental_methods": [
+      "RT-qPCR (normalized to RPS18)",
+      "cycloheximide (10 μM CHX) chase immunoblot",
+      "co-immunoprecipitation (anti-Vimentin / anti-Myc)",
+      "R18 14-3-3 inhibitor treatment (10 and 25 μM)",
+      "N90 competition and ΔN truncation analysis"
+    ],
+    "key_claim": "HopQ dose-dependently decreases vimentin protein levels post-transcriptionally (without altering vimentin mRNA) and shortens vimentin half-life in B16F10 cells; it co-immunoprecipitates with vimentin via its NH domain, and this association and vimentin loss depend on 14-3-3 (weakened by S51A, blocked by R18 or N90).",
+    "quantitative_or_control_evidence": "Vimentin mRNA showed no significant difference (NS); CHX (10 μM) chase showed significantly reduced vimentin half-life vs EV and vs HopQ S51A (**P ≤ 0.01, normalized to β-actin). 14-3-3 inhibitor R18 tested at 10 μM and 25 μM.",
+    "section_locator": "Results, Figures 3a-f and 4a-f, Supplementary Fig. S3, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC7156461",
+      "file_path": "t3epedia/downloads/PMC7156461/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "treatment with a 14-3-3 inhibitor R18 inhibited the interaction between vimentin with both HopQ and 14-3-3 (Fig. 4d).",
+      "fields": {
+        "key_claim": {
+          "target_text": "treatment with a 14-3-3 inhibitor R18 inhibited the interaction between vimentin with both HopQ and 14-3-3 (Fig. 4d).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "HopQ",
+          "normalized": [
+            "HopQ"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. tomato DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato DC3000",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "treated with R18 10 μM and 25 μM for an additional 12 h.",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "vimentin with both HopQ and 14-3-3",
+          "normalized": [
+            "vimentin",
+            "14-3-3"
+          ],
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7156461-C4",
+    "paper_id": "PMC7156461",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41419-020-2427-y",
+    "pmid": "32286254",
+    "pmcid": "PMC7156461",
+    "title": "Bacterial type III effector protein HopQ inhibits melanoma motility through autophagic degradation of vimentin.",
+    "authors": [
+      "Seung-Ho Park",
+      "Sung-Jin Yoon",
+      "Song Choi",
+      "Jun-Seob Kim",
+      "Moo-Seung Lee",
+      "Seon-Jin Lee",
+      "Sang-Hyun Lee",
+      "Jeong-Ki Min",
+      "Mi-Young Son",
+      "Choong-Min Ryu",
+      "Jiyun Yoo",
+      "Young-Jun Park"
+    ],
+    "journal": "Cell Death & Disease",
+    "pub_date": "2020-04-14",
+    "pub_year": 2020,
+    "effector_names": [
+      "HopQ"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "B16F10 mouse melanoma cell transfection",
+      "siRNA knockdown and pharmacological inhibitor assays"
+    ],
+    "host_targets_or_substrates": [
+      "vimentin",
+      "p62/SQSTM1"
+    ],
+    "biochemical_activity_or_function": "Undergoes ubiquitination on its NH domain, associates with the selective autophagy cargo receptor p62, increases autophagic flux, and routes vimentin to p62-dependent autolysosomal degradation.",
+    "experimental_methods": [
+      "pharmacological inhibition (BafA1 10 nM, CQ 20 μM, MG132, Z-VAD-FMK)",
+      "siRNA silencing (ATG5, ATG7, 50 nM)",
+      "LC3-I/II immunoblot and GFP-LC3 / mRFP-GFP-LC3 confocal flux assay",
+      "anti-Ubiquitin and anti-p62 co-immunoprecipitation"
+    ],
+    "key_claim": "HopQ-mediated vimentin degradation occurs via p62-dependent selective autophagy rather than the proteasome or caspases: it is completely blocked by bafilomycin A1 or chloroquine and reduced by ATG5/ATG7 knockdown, accompanied by increased LC3-II, GFP-LC3 puncta, autophagic flux, HopQ ubiquitination, and enhanced vimentin-p62 co-immunoprecipitation.",
+    "quantitative_or_control_evidence": "BafA1 (10 nM) or CQ (20 μM) for 12 h completely inhibited vimentin degradation; MG132 and Z-VAD-FMK did not restore vimentin (Fig. S4). siRNAs targeting ATG5 and ATG7 used at 50 nM. GFP-LC3 dots per transfected cell significantly increased (**P ≤ 0.01, t-test).",
+    "section_locator": "Results, Figures 5a-g and 6a-c, Supplementary Figs. S4-S5, pages 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC7156461",
+      "file_path": "t3epedia/downloads/PMC7156461/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "found that HopQ-mediated degradation of vimentin was completely inhibited by the inhibitors (Fig. 5a).",
+      "fields": {
+        "key_claim": {
+          "target_text": "found that HopQ-mediated degradation of vimentin was completely inhibited by the inhibitors (Fig. 5a).",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "HopQ",
+          "normalized": [
+            "HopQ"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. tomato DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato DC3000",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "bafilomycin A1 (BafA1) 10 nM or chloroquine (CQ) 20 μM for 12 h,",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "vimentin binding to p62",
+          "normalized": [
+            "vimentin",
+            "p62/SQSTM1"
+          ],
+          "page_number": 10
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7156461-C5",
+    "paper_id": "PMC7156461",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41419-020-2427-y",
+    "pmid": "32286254",
+    "pmcid": "PMC7156461",
+    "title": "Bacterial type III effector protein HopQ inhibits melanoma motility through autophagic degradation of vimentin.",
+    "authors": [
+      "Seung-Ho Park",
+      "Sung-Jin Yoon",
+      "Song Choi",
+      "Jun-Seob Kim",
+      "Moo-Seung Lee",
+      "Seon-Jin Lee",
+      "Sang-Hyun Lee",
+      "Jeong-Ki Min",
+      "Mi-Young Son",
+      "Choong-Min Ryu",
+      "Jiyun Yoo",
+      "Young-Jun Park"
+    ],
+    "journal": "Cell Death & Disease",
+    "pub_date": "2020-04-14",
+    "pub_year": 2020,
+    "effector_names": [
+      "HopQ"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "C57BL/6 mouse tail-vein B16F10 lung metastasis assay"
+    ],
+    "host_targets_or_substrates": [
+      "vimentin"
+    ],
+    "biochemical_activity_or_function": "Overexpression in injected B16F10 melanoma cells suppresses pulmonary metastasis in a heterologous mouse model.",
+    "experimental_methods": [
+      "tail-vein injection (3 x 10^5 B16F10 cells in 200 μl PBS)",
+      "visual lung metastasis nodule counting (2 weeks)",
+      "H&E lung tissue histology"
+    ],
+    "key_claim": "Tail-vein injection of Myc-HopQ-expressing B16F10 melanoma cells into 8-week-old male C57BL/6 mice significantly reduces the number of lung metastatic nodules compared to empty-vector controls, as confirmed visually and by H&E histology at 2 weeks.",
+    "quantitative_or_control_evidence": "n = 5 male C57BL/6 mice per group (EV vs Myc-HopQ); 3 × 10^5 cells injected in 200 μl PBS; lungs harvested within 2 weeks; significant reduction in both visual metastatic nodules and H&E-stained lung nodules (*P ≤ 0.05, t-test).",
+    "section_locator": "Results, Figure 6d-g, pages 4, 9-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC7156461",
+      "file_path": "t3epedia/downloads/PMC7156461/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "injection of HopQ-overexpressing B16F10 cells resulted in a decreased number of metastatic tumors in the lungs (Fig. 6d, e).",
+      "fields": {
+        "key_claim": {
+          "target_text": "injection of HopQ-overexpressing B16F10 cells resulted in a decreased number of metastatic tumors in the lungs (Fig. 6d, e).",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "Myc-HopQ",
+          "normalized": [
+            "HopQ"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. tomato DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato DC3000",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Number of lung nodules in H&E-stained lung sections in EV (N = 5) and Myc-HopQ (N = 5) groups. (*P ≤ 0.05).",
+          "page_number": 9
+        }
+      }
+    }
+  }
+]

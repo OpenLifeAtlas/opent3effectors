@@ -1,0 +1,942 @@
+[
+  {
+    "claim_id": "PMC7748017-C1",
+    "paper_id": "PMC7748017",
+    "claim_type": "primary_experimental",
+    "doi": "10.1016/j.xplc.2020.100087",
+    "pmid": "33367250",
+    "pmcid": "PMC7748017",
+    "title": "Xa1 Allelic R Genes Activate Rice Blight Resistance Suppressed by Interfering TAL Effectors.",
+    "authors": [
+      "Ji C",
+      "Ji Z",
+      "Liu B",
+      "Cheng H",
+      "Liu H",
+      "Liu S",
+      "Yang B",
+      "Chen G"
+    ],
+    "journal": "Plant communications",
+    "pub_date": "2020-06-20",
+    "pub_year": 2020,
+    "effector_names": [
+      "iTal3a",
+      "iTal3b"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae strain PXO99A",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "rice leaf syringe infiltration HR assay",
+      "rice leaf tip clipping lesion length assay",
+      "transgenic Kitaake complementation lines"
+    ],
+    "host_targets_or_substrates": [
+      "XA2",
+      "XA31(t)",
+      "CGS-Xo111",
+      "XA1"
+    ],
+    "biochemical_activity_or_function": "Interfering TAL effectors (type A iTal3a and type B iTal3b) suppress NLR R-gene-mediated bacterial blight resistance conferred by Xa1 allelic genes",
+    "experimental_methods": [
+      "gene cloning",
+      "Agrobacterium-mediated rice transformation",
+      "effector complementation",
+      "disease resistance phenotyping",
+      "one-way ANOVA with Tukey HSD"
+    ],
+    "key_claim": "Both type A (iTal3a) and type B (iTal3b) interfering TAL effectors of Xanthomonas oryzae pv. oryzae PXO99A suppress bacterial blight resistance mediated by the cloned rice Xa1 allelic R genes Xa2, Xa31(t), and CGS-Xo111.",
+    "quantitative_or_control_evidence": "In donor cultivars (IRBB1, IRBB2, ZCL, CGS) and PCR-positive transgenic Kitaake lines, \u0394Tal3 produced resistant reactions (T0 lesion lengths 0.1\u20130.7 cm vs 11.3\u201314.7 cm in wild-type and transgene-negative Kitaake controls; p < 0.01), whereas PXO99A, \u0394Tal3/iTAL3a, and \u0394Tal3/iTAL3b caused susceptible lesions (>5 cm, usually >10 cm).",
+    "section_locator": "Results, Figure 1 and Table 1, pages 3-4",
+    "data_accessions_or_code": [
+      "GenBank:MT395899",
+      "GenBank:MT395900",
+      "GenBank:MT395901"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC7748017",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7748017/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Except for IRBB14, their resistance to DTal3 could be suppressed by the introduction of iTal3a or iTal3b.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Except for IRBB14, their resistance to DTal3 could be suppressed by the introduction of iTal3a or iTal3b.",
+          "page_number": 3,
+          "box": {
+            "x": 0.0797,
+            "y": 0.5192,
+            "width": 0.4013,
+            "height": 0.0432
+          },
+          "rects": [
+            {
+              "x": 0.406,
+              "y": 0.5192,
+              "width": 0.075,
+              "height": 0.0152
+            },
+            {
+              "x": 0.0797,
+              "y": 0.5333,
+              "width": 0.4013,
+              "height": 0.016
+            },
+            {
+              "x": 0.0797,
+              "y": 0.5472,
+              "width": 0.2062,
+              "height": 0.0152
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "iTal3a or iTal3b",
+          "normalized": [
+            "iTal3a",
+            "iTal3b"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.1776,
+            "y": 0.5473,
+            "width": 0.1083,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.1776,
+              "y": 0.5473,
+              "width": 0.1083,
+              "height": 0.0151
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pathovar oryzae (Xoo)",
+          "normalized": "Xanthomonas oryzae pv. oryzae strain PXO99A",
+          "page_number": 2,
+          "box": {
+            "x": 0.0982,
+            "y": 0.224,
+            "width": 0.4012,
+            "height": 0.0291
+          },
+          "rects": [
+            {
+              "x": 0.3028,
+              "y": 0.224,
+              "width": 0.1966,
+              "height": 0.0151
+            },
+            {
+              "x": 0.0982,
+              "y": 0.2378,
+              "width": 0.0869,
+              "height": 0.0153
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Xa2, Xa31(t), CGS-Xo111, and Xa14",
+          "normalized": [
+            "XA2",
+            "XA31(t)",
+            "CGS-Xo111",
+            "XA1"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.0787,
+            "y": 0.8067,
+            "width": 0.2474,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.0787,
+              "y": 0.8067,
+              "width": 0.2474,
+              "height": 0.0167
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "resistant to DTal3, with the lesion length ranging from 0.1 to 0.7 cm, whereas the wild-type control and transgene-negative lines were susceptible to DTal3, with the lesion length ranging from 11.3 to 14.7 cm",
+          "page_number": 3,
+          "box": {
+            "x": 0.5006,
+            "y": 0.4773,
+            "width": 0.4013,
+            "height": 0.0571
+          },
+          "rects": [
+            {
+              "x": 0.7298,
+              "y": 0.4773,
+              "width": 0.172,
+              "height": 0.016
+            },
+            {
+              "x": 0.5006,
+              "y": 0.4913,
+              "width": 0.4012,
+              "height": 0.0152
+            },
+            {
+              "x": 0.5006,
+              "y": 0.5053,
+              "width": 0.4012,
+              "height": 0.016
+            },
+            {
+              "x": 0.5006,
+              "y": 0.5192,
+              "width": 0.4013,
+              "height": 0.0152
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7748017-C2",
+    "paper_id": "PMC7748017",
+    "claim_type": "primary_experimental",
+    "doi": "10.1016/j.xplc.2020.100087",
+    "pmid": "33367250",
+    "pmcid": "PMC7748017",
+    "title": "Xa1 Allelic R Genes Activate Rice Blight Resistance Suppressed by Interfering TAL Effectors.",
+    "authors": [
+      "Ji C",
+      "Ji Z",
+      "Liu B",
+      "Cheng H",
+      "Liu H",
+      "Liu S",
+      "Yang B",
+      "Chen G"
+    ],
+    "journal": "Plant communications",
+    "pub_date": "2020-06-20",
+    "pub_year": 2020,
+    "effector_names": [
+      "iTal3a",
+      "iTal3b",
+      "type A iTALE",
+      "type B iTALE"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae strains PXO99A, PXO83, and PXO86",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "rice leaf tip clipping lesion length assay",
+      "IRBB14 cultivar and transgenic Kitaake-Xa14 infection"
+    ],
+    "host_targets_or_substrates": [
+      "XA14"
+    ],
+    "biochemical_activity_or_function": "Differential suppression of Xa14-mediated blight resistance by type A but not type B iTALEs",
+    "experimental_methods": [
+      "effector deletion/complementation",
+      "transgenic complementation",
+      "disease spectrum phenotyping (leaf tip clipping)"
+    ],
+    "key_claim": "Unlike Xa1, Xa2, Xa31(t), and CGS-Xo111, rice Xa14 resistance (in IRBB14 and transgenic Kit-Xa14) is suppressed by type A iTALEs (iTal3a, PXO83\u0394Tal6) but not by tested type B-only strains \u0394Tal3/iTAL3b or PXO83\u0394Tal3.",
+    "quantitative_or_control_evidence": "In Table 1 disease scores (R: lesion <5 cm; S: lesion >5 cm), both IRBB14 and Kit-Xa14 were resistant (R) to \u0394Tal3/iTAL3b and PXO83\u0394Tal3 (type B iTALE only) and susceptible (S) to \u0394Tal3/iTAL3a and PXO83\u0394Tal6 (type A iTALE only); natural type B-only strain PXO112 was R on IRBB14 and S on Kit-Xa14.",
+    "section_locator": "Results, Table 1, pages 3-4",
+    "data_accessions_or_code": [
+      "GenBank:MT395902"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC7748017",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7748017/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "whereas a PXO86 mutant containing only a type B iTALE gene and PXO112 were incompatible with IRBB14.",
+      "fields": {
+        "key_claim": {
+          "target_text": "whereas a PXO86 mutant containing only a type B iTALE gene and PXO112 were incompatible with IRBB14.",
+          "page_number": 3,
+          "box": {
+            "x": 0.0797,
+            "y": 0.6313,
+            "width": 0.4013,
+            "height": 0.043
+          },
+          "rects": [
+            {
+              "x": 0.3567,
+              "y": 0.6313,
+              "width": 0.1243,
+              "height": 0.0151
+            },
+            {
+              "x": 0.0797,
+              "y": 0.6453,
+              "width": 0.4012,
+              "height": 0.0151
+            },
+            {
+              "x": 0.0797,
+              "y": 0.6593,
+              "width": 0.1743,
+              "height": 0.0151
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "type B iTALE gene",
+          "normalized": [
+            "iTal3a",
+            "iTal3b",
+            "type A iTALE",
+            "type B iTALE"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.2389,
+            "y": 0.6453,
+            "width": 0.1237,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.2389,
+              "y": 0.6453,
+              "width": 0.1237,
+              "height": 0.0151
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pathovar oryzae (Xoo)",
+          "normalized": "Xanthomonas oryzae pv. oryzae strains PXO99A, PXO83, and PXO86",
+          "page_number": 2,
+          "box": {
+            "x": 0.0982,
+            "y": 0.224,
+            "width": 0.4012,
+            "height": 0.0291
+          },
+          "rects": [
+            {
+              "x": 0.3028,
+              "y": 0.224,
+              "width": 0.1966,
+              "height": 0.0151
+            },
+            {
+              "x": 0.0982,
+              "y": 0.2378,
+              "width": 0.0869,
+              "height": 0.0153
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "IRBB14",
+          "normalized": [
+            "XA14"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.2944,
+            "y": 0.6313,
+            "width": 0.0615,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.2944,
+              "y": 0.6313,
+              "width": 0.0615,
+              "height": 0.0151
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "R represents the disease reaction with a lesion length shorter than 5 cm, whereas S indicates the reaction with a lesion length longer than 5 cm",
+          "page_number": 4,
+          "box": {
+            "x": 0.1022,
+            "y": 0.6735,
+            "width": 0.8065,
+            "height": 0.0267
+          },
+          "rects": [
+            {
+              "x": 0.1022,
+              "y": 0.6735,
+              "width": 0.8065,
+              "height": 0.0267
+            },
+            {
+              "x": 0.1161,
+              "y": 0.6862,
+              "width": 0.6462,
+              "height": 0.0139
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7748017-C3",
+    "paper_id": "PMC7748017",
+    "claim_type": "primary_experimental",
+    "doi": "10.1016/j.xplc.2020.100087",
+    "pmid": "33367250",
+    "pmcid": "PMC7748017",
+    "title": "Xa1 Allelic R Genes Activate Rice Blight Resistance Suppressed by Interfering TAL Effectors.",
+    "authors": [
+      "Ji C",
+      "Ji Z",
+      "Liu B",
+      "Cheng H",
+      "Liu H",
+      "Liu S",
+      "Yang B",
+      "Chen G"
+    ],
+    "journal": "Plant communications",
+    "pub_date": "2020-06-20",
+    "pub_year": 2020,
+    "effector_names": [
+      "iTALEs"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae strain PXO99A",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza nivara",
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "transgenic Kitaake T0 and T1 complementation lines",
+      "rice leaf syringe infiltration HR assay",
+      "rice leaf tip clipping lesion length assay"
+    ],
+    "host_targets_or_substrates": [
+      "XA45(t)"
+    ],
+    "biochemical_activity_or_function": "Suppression of Xa45(t)-mediated hypersensitive response and bacterial blight resistance by iTALE-carrying Xoo",
+    "experimental_methods": [
+      "PCR gene cloning",
+      "Sanger sequencing",
+      "Agrobacterium-mediated rice transformation",
+      "disease phenotyping",
+      "segregation genotyping"
+    ],
+    "key_claim": "Transgenic Kitaake rice expressing Xa45(t) (cloned from Oryza nivara-1 IRGC 102463 and encoding seven 93-aa LRR repeats) is resistant to iTALE-deficient Xoo \u0394Tal3 but susceptible to iTALE-carrying PXO99A.",
+    "quantitative_or_control_evidence": "PCR-positive T0 and T1 transgenic Kitaake lines mounted an HR (3 dpi) and resistance (<5 cm lesion length at 12 dpi) to \u0394Tal3 while showing water soaking and susceptibility (>10 cm lesion length) to PXO99A.",
+    "section_locator": "Results, Figure 4A-C, pages 5 and 7",
+    "data_accessions_or_code": [
+      "GenBank:MT395903"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC7748017",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7748017/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "As expected, the transgenic plants (T0 and T1 generations) that were positive for the transgene were resistant to DTal3 but susceptible to PXO99A (Figure 4).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the transgenic plants (T0 and T1 generations) that were positive for the transgene were resistant to DTal3 but susceptible to PXO99A (Figure 4).",
+          "page_number": 5,
+          "box": {
+            "x": 0.6272,
+            "y": 0.3866,
+            "width": 0.2747,
+            "height": 0.0573
+          },
+          "rects": [
+            {
+              "x": 0.7137,
+              "y": 0.3866,
+              "width": 0.1882,
+              "height": 0.0153
+            },
+            {
+              "x": 0.6272,
+              "y": 0.4007,
+              "width": 0.2746,
+              "height": 0.0153
+            },
+            {
+              "x": 0.6272,
+              "y": 0.4148,
+              "width": 0.2427,
+              "height": 0.016
+            },
+            {
+              "x": 0.68,
+              "y": 0.4266,
+              "width": 0.1377,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "iTALE genes",
+          "normalized": [
+            "iTALEs"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.7268,
+            "y": 0.4982,
+            "width": 0.0963,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.7268,
+              "y": 0.4982,
+              "width": 0.0963,
+              "height": 0.0157
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pathovar oryzae (Xoo)",
+          "normalized": "Xanthomonas oryzae pv. oryzae strain PXO99A",
+          "page_number": 2,
+          "box": {
+            "x": 0.0982,
+            "y": 0.224,
+            "width": 0.4012,
+            "height": 0.0291
+          },
+          "rects": [
+            {
+              "x": 0.3028,
+              "y": 0.224,
+              "width": 0.1966,
+              "height": 0.0151
+            },
+            {
+              "x": 0.0982,
+              "y": 0.2378,
+              "width": 0.0869,
+              "height": 0.0153
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "We named the new gene Xa45(t).",
+          "normalized": [
+            "XA45(t)"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.6866,
+            "y": 0.4708,
+            "width": 0.2054,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.6866,
+              "y": 0.4708,
+              "width": 0.2054,
+              "height": 0.0151
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "lesion lengths were >10 cm and \u2018\u2018R\u2019\u2019 for resistance when lesion lengths were <5 cm 12 days after leaf tip clipping inoculation with DTal3.",
+          "page_number": 7,
+          "box": {
+            "x": 0.0871,
+            "y": 0.487,
+            "width": 0.6297,
+            "height": 0.0139
+          },
+          "rects": [
+            {
+              "x": 0.0871,
+              "y": 0.487,
+              "width": 0.6297,
+              "height": 0.0139
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7748017-C4",
+    "paper_id": "PMC7748017",
+    "claim_type": "primary_experimental",
+    "doi": "10.1016/j.xplc.2020.100087",
+    "pmid": "33367250",
+    "pmcid": "PMC7748017",
+    "title": "Xa1 Allelic R Genes Activate Rice Blight Resistance Suppressed by Interfering TAL Effectors.",
+    "authors": [
+      "Ji C",
+      "Ji Z",
+      "Liu B",
+      "Cheng H",
+      "Liu H",
+      "Liu S",
+      "Yang B",
+      "Chen G"
+    ],
+    "journal": "Plant communications",
+    "pub_date": "2020-06-20",
+    "pub_year": 2020,
+    "effector_names": [
+      "iTal3a",
+      "iTal3b"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae strain PXO99A",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "PCR germplasm screening across 87 rice accessions",
+      "rice leaf syringe infiltration HR and water-soaking assay across 22 accessions"
+    ],
+    "host_targets_or_substrates": [
+      "Xa1 allelic R genes"
+    ],
+    "biochemical_activity_or_function": "Suppression of HR resistance mediated by diverse natural Xa1 allelic R genes (4 to 7 93-aa repeats) by both type A and type B iTALEs",
+    "experimental_methods": [
+      "PCR junction screening",
+      "effector complementation",
+      "syringe infiltration disease assay"
+    ],
+    "key_claim": "In diverse rice accessions carrying natural Xa1 allelic R genes (4\u20137 C-terminal 93-aa repeats), HR resistance to iTALE-deficient Xoo \u0394Tal3 is suppressed to susceptible water soaking by wild-type PXO99A or \u0394Tal3 expressing either iTal3a or iTal3b.",
+    "quantitative_or_control_evidence": "16 of 87 screened rice accessions tested positive for the Xa1 signature junction sequence (4\u20137 tandem 93-aa repeats; 463/3000 accessions at \u226510 reads in the 3000 rice genomes dataset); tested allele-positive accessions (among 22 inoculated accessions) displayed HR to \u0394Tal3 and water soaking to PXO99A, \u0394Tal3/iTal3a, and \u0394Tal3/iTal3b.",
+    "section_locator": "Results, Figure 3A-D, page 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC7748017",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7748017/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "indicating that the resistance by Xa1 allelic R genes was specifically suppressed by iTALEs.",
+      "fields": {
+        "key_claim": {
+          "target_text": "accessions that contained Xa1 allelic genes exhibited the HR phenotype in response to DTal3, and the disease phenotype (water soaking) after the inoculation of both PXO99A and DTal3 with either iTal3a or iTal3b",
+          "page_number": 5,
+          "box": {
+            "x": 0.0797,
+            "y": 0.8105,
+            "width": 0.4014,
+            "height": 0.058
+          },
+          "rects": [
+            {
+              "x": 0.1324,
+              "y": 0.8105,
+              "width": 0.3487,
+              "height": 0.0151
+            },
+            {
+              "x": 0.0797,
+              "y": 0.8245,
+              "width": 0.4013,
+              "height": 0.016
+            },
+            {
+              "x": 0.0797,
+              "y": 0.8363,
+              "width": 0.4014,
+              "height": 0.0173
+            },
+            {
+              "x": 0.0797,
+              "y": 0.8525,
+              "width": 0.2467,
+              "height": 0.016
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "iTal3a or iTal3b",
+          "normalized": [
+            "iTal3a",
+            "iTal3b"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.3755,
+            "y": 0.7965,
+            "width": 0.1056,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.3755,
+              "y": 0.7965,
+              "width": 0.1056,
+              "height": 0.0151
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pathovar oryzae (Xoo)",
+          "normalized": "Xanthomonas oryzae pv. oryzae strain PXO99A",
+          "page_number": 2,
+          "box": {
+            "x": 0.0982,
+            "y": 0.224,
+            "width": 0.4012,
+            "height": 0.0291
+          },
+          "rects": [
+            {
+              "x": 0.3028,
+              "y": 0.224,
+              "width": 0.1966,
+              "height": 0.0151
+            },
+            {
+              "x": 0.0982,
+              "y": 0.2378,
+              "width": 0.0869,
+              "height": 0.0153
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Xa1 allelic R genes",
+          "normalized": [
+            "Xa1 allelic R genes"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.5522,
+            "y": 0.7964,
+            "width": 0.1313,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.5522,
+              "y": 0.7964,
+              "width": 0.1313,
+              "height": 0.0151
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "16 out of 87 accessions were positive for the Xa1 signature sequence. Among them, the repeats ranged from four to seven",
+          "page_number": 5,
+          "box": {
+            "x": 0.0797,
+            "y": 0.6985,
+            "width": 0.4014,
+            "height": 0.0431
+          },
+          "rects": [
+            {
+              "x": 0.4346,
+              "y": 0.6985,
+              "width": 0.0464,
+              "height": 0.0151
+            },
+            {
+              "x": 0.0797,
+              "y": 0.7124,
+              "width": 0.4013,
+              "height": 0.0152
+            },
+            {
+              "x": 0.0797,
+              "y": 0.7264,
+              "width": 0.345,
+              "height": 0.0152
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7748017-C5",
+    "paper_id": "PMC7748017",
+    "claim_type": "primary_experimental",
+    "doi": "10.1016/j.xplc.2020.100087",
+    "pmid": "33367250",
+    "pmcid": "PMC7748017",
+    "title": "Xa1 Allelic R Genes Activate Rice Blight Resistance Suppressed by Interfering TAL Effectors.",
+    "authors": [
+      "Ji C",
+      "Ji Z",
+      "Liu B",
+      "Cheng H",
+      "Liu H",
+      "Liu S",
+      "Yang B",
+      "Chen G"
+    ],
+    "journal": "Plant communications",
+    "pub_date": "2020-06-20",
+    "pub_year": 2020,
+    "effector_names": [
+      "iTALEs"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae and pv. oryzicola",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "comparative genomics survey of NCBI Xanthomonas oryzae genomes"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Geographic distribution of type A and type B iTALE genes across Asian, Australian, and African X. oryzae populations",
+    "experimental_methods": [
+      "BLASTn genome survey",
+      "SnapGene ORF annotation"
+    ],
+    "key_claim": "Type A and/or type B iTALE genes are prevalent in Asian and Australian Xanthomonas oryzae pv. oryzae (40/42, ~95%) and Asian pv. oryzicola (10/10, 100%) genomes, but absent from surveyed African Xoo genomes (0/33).",
+    "quantitative_or_control_evidence": "NCBI genome survey: 40/42 (~95%) Asian and Australian Xoo genomes carried type A, type B, or both iTALE genes vs 0/33 African Xoo genomes; 10/10 (100%) Asian Xoc genomes carried type B or both vs 2/3 African Xoc genomes carrying type B.",
+    "section_locator": "Results, page 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC7748017",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7748017/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Out of 42 Xoo strains from Asia and Australia, 40 ( 95%) strains contained type A, type B, or both types of iTALE genes, whereas none of the 33 African Xoo genomes contained iTALE genes",
+      "fields": {
+        "key_claim": {
+          "target_text": "Out of 42 Xoo strains from Asia and Australia, 40 ( 95%) strains contained type A, type B, or both types of iTALE genes, whereas none of the 33 African Xoo genomes contained iTALE genes",
+          "page_number": 5,
+          "box": {
+            "x": 0.5006,
+            "y": 0.6843,
+            "width": 0.4014,
+            "height": 0.0432
+          },
+          "rects": [
+            {
+              "x": 0.5945,
+              "y": 0.6843,
+              "width": 0.3073,
+              "height": 0.0153
+            },
+            {
+              "x": 0.5006,
+              "y": 0.6983,
+              "width": 0.4014,
+              "height": 0.0153
+            },
+            {
+              "x": 0.5006,
+              "y": 0.7123,
+              "width": 0.4012,
+              "height": 0.0152
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "iTALE genes",
+          "normalized": [
+            "iTALEs"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.5006,
+            "y": 0.7124,
+            "width": 0.0916,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.5006,
+              "y": 0.7124,
+              "width": 0.0916,
+              "height": 0.0151
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae",
+          "normalized": "Xanthomonas oryzae pv. oryzae and pv. oryzicola",
+          "page_number": 5,
+          "box": {
+            "x": 0.5,
+            "y": 0.8104,
+            "width": 0.1403,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.5,
+              "y": 0.8104,
+              "width": 0.1403,
+              "height": 0.0151
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "ten (100%) Xoc genomes from Asia contained either type B or both A and B iTALE genes, whereas two out of three African Xoc strains contained type B iTALE genes",
+          "page_number": 5,
+          "box": {
+            "x": 0.5005,
+            "y": 0.7402,
+            "width": 0.4013,
+            "height": 0.0432
+          },
+          "rects": [
+            {
+              "x": 0.5434,
+              "y": 0.7402,
+              "width": 0.3584,
+              "height": 0.0153
+            },
+            {
+              "x": 0.5006,
+              "y": 0.7543,
+              "width": 0.4012,
+              "height": 0.0152
+            },
+            {
+              "x": 0.5005,
+              "y": 0.7684,
+              "width": 0.4013,
+              "height": 0.0151
+            }
+          ]
+        }
+      }
+    }
+  }
+]

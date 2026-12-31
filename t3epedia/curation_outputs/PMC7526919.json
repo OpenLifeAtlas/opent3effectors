@@ -1,0 +1,983 @@
+[
+  {
+    "claim_id": "PMC7526919-C1",
+    "paper_id": "PMC7526919",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1008878",
+    "pmid": "32946535",
+    "pmcid": "PMC7526919",
+    "title": "The Chlamydia trachomatis secreted effector TmeA hijacks the N-WASP-ARP2/3 actin remodeling axis to facilitate cellular invasion.",
+    "authors": [
+      "Faris R",
+      "McCullough A",
+      "Andersen SE",
+      "Moninger TO",
+      "Weber MM"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2020-09-18",
+    "pub_year": 2020,
+    "effector_names": [
+      "TmeA"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell transfection and co-immunoprecipitation",
+      "Eukaryotic Linear Motif (ELM) bioinformatic analysis"
+    ],
+    "host_targets_or_substrates": [
+      "N-WASP"
+    ],
+    "biochemical_activity_or_function": "Binds the GTPase binding domain (GBD, residues 190-274) of N-WASP via a C-helix GBD ligand motif (residues 118-126, LATHIQSKL)",
+    "experimental_methods": [
+      "ELM motif prediction",
+      "site-directed mutagenesis",
+      "co-immunoprecipitation",
+      "immunoblotting"
+    ],
+    "key_claim": "Chlamydia trachomatis T3SS effector TmeA (CT694), but not TmeB (CT695) or CT696, binds N-WASP in HeLa cells; conservative mutation of its GBD ligand motif (residues 118-126, LATHIQSKL to VSTHVQSKV) substantially reduces binding, and deleting the N-WASP GBD (residues 190-274) abolishes binding.",
+    "quantitative_or_control_evidence": "Data representative of 3 independent experiments; GFP alone, GFP-TmeB (CT695), and GFP-CT696 negative controls; TmeA LATHIQSKL->VSTHVQSKV motif mutant; N-WASP\u0394GBD (residues 190-274 deletion) mutant.",
+    "section_locator": "Results ('TmeA possesses a C-helix GTPase binding domain ligand motif that binds to the GTPase binding domain of N-WASP'), Figure 1A-D, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC7526919",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7526919/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "we show that TmeA, but not TmeB or CT696, binds to N-WASP (Fig 1B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "we show that TmeA, but not TmeB or CT696, binds to N-WASP (Fig 1B).",
+          "page_number": 4,
+          "box": {
+            "x": 0.3235,
+            "y": 0.6643,
+            "width": 0.6087,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.6978,
+              "y": 0.6643,
+              "width": 0.2344,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.6807,
+              "width": 0.2538,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "TmeA is a C. trachomatis T3SS effector protein",
+          "normalized": [
+            "TmeA"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.3235,
+            "y": 0.6701,
+            "width": 0.3115,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.6701,
+              "width": 0.3115,
+              "height": 0.0177
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "page_number": 14,
+          "box": {
+            "x": 0.3235,
+            "y": 0.5208,
+            "width": 0.326,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.5208,
+              "width": 0.326,
+              "height": 0.0177
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "deletion of the GBD region of N-WASP abolished TmeA binding.",
+          "normalized": [
+            "N-WASP"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.3235,
+            "y": 0.8449,
+            "width": 0.5961,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.5895,
+              "y": 0.8449,
+              "width": 0.3301,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8613,
+              "width": 0.1063,
+              "height": 0.0164
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data are representative of 3 independent experiments.",
+          "page_number": 4,
+          "box": {
+            "x": 0.6556,
+            "y": 0.5047,
+            "width": 0.2865,
+            "height": 0.0141
+          },
+          "rects": [
+            {
+              "x": 0.6556,
+              "y": 0.5047,
+              "width": 0.2865,
+              "height": 0.0141
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "this helix motif spans amino acid residues 118\u2013126 (LATHIQSKL)",
+          "page_number": 3,
+          "box": {
+            "x": 0.3723,
+            "y": 0.8343,
+            "width": 0.4401,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3723,
+              "y": 0.8343,
+              "width": 0.4401,
+              "height": 0.0164
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7526919-C2",
+    "paper_id": "PMC7526919",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1008878",
+    "pmid": "32946535",
+    "pmcid": "PMC7526919",
+    "title": "The Chlamydia trachomatis secreted effector TmeA hijacks the N-WASP-ARP2/3 actin remodeling axis to facilitate cellular invasion.",
+    "authors": [
+      "Faris R",
+      "McCullough A",
+      "Andersen SE",
+      "Moninger TO",
+      "Weber MM"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2020-09-18",
+    "pub_year": 2020,
+    "effector_names": [
+      "TmeA"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "human cervical keratinocytes (HCK) infection (MOI 5)",
+      "immunofluorescence and confocal microscopy",
+      "siRNA knockdown"
+    ],
+    "host_targets_or_substrates": [
+      "N-WASP",
+      "ARP2/3"
+    ],
+    "biochemical_activity_or_function": "Required for N-WASP recruitment and partially required for ARP2/3 complex recruitment to invading elementary bodies (EBs)",
+    "experimental_methods": [
+      "immunofluorescence microscopy",
+      "confocal microscopy",
+      "siRNA knockdown",
+      "immunoblotting"
+    ],
+    "key_claim": "During Chlamydia trachomatis L2 invasion of human cervical cells, TmeA is necessary for endogenous N-WASP recruitment to invading EBs and partially required for ARP2/3 recruitment (reduced from 26% in WT to 8% in tmeA-lx at 30 min), and N-WASP knockdown similarly reduces ARP2/3 recruitment from 38% to 12%.",
+    "quantitative_or_control_evidence": "WT N-WASP recruitment: 29% (15 min), 29% (30 min), 7.3% (45 min); WT ARP2/3 recruitment: ~20% (15/30 min), ~5% (45 min) in Fig 2A; tmeA-lx vs WT at 30 min: ARP2/3 8% vs 26% (t-test, P<0.001, 30 FOV/exp, 2 independent experiments); N-WASP siRNA vs scramble: ARP2/3 12% vs 38% (t-test, P<0.01, 30 FOV/exp, 2 independent experiments); serovar D also showed recruitment (S2A Fig).",
+    "section_locator": "Results ('TmeA temporally recruits N-WASP and the ARP2/3 complex to the site of Chlamydia trachomatis invasion'), Figures 2A-B and 3, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC7526919",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7526919/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "recruitment of N-WASP to the chlamydial EBs was nearly abolished in the absence of TmeA",
+      "fields": {
+        "key_claim": {
+          "target_text": "Whereas 38% of EBs recruited ARP2/3 in scramble treated cells, only 12% of EBs recruited the ARP2/3 complex in N-WASP knockdown cells (Fig 3).",
+          "page_number": 6,
+          "box": {
+            "x": 0.3235,
+            "y": 0.4399,
+            "width": 0.5922,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.4399,
+              "width": 0.5922,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3235,
+              "y": 0.4563,
+              "width": 0.3486,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the chlamydial T3SS effector protein TmeA is required to recruit N-WASP to the bacterial entry site",
+          "normalized": [
+            "TmeA"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.3235,
+            "y": 0.4727,
+            "width": 0.6047,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.4727,
+              "width": 0.6047,
+              "height": 0.0174
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "page_number": 14,
+          "box": {
+            "x": 0.3235,
+            "y": 0.5208,
+            "width": 0.326,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.5208,
+              "width": 0.326,
+              "height": 0.0177
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "both TmeA and N-WASP are partially required for the recruitment of the ARP2/3 complex.",
+          "normalized": [
+            "N-WASP",
+            "ARP2/3"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.3508,
+            "y": 0.4892,
+            "width": 0.5785,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.3508,
+              "y": 0.4892,
+              "width": 0.5785,
+              "height": 0.0174
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "compared to WT (26% vs. 8%).",
+          "page_number": 6,
+          "box": {
+            "x": 0.5285,
+            "y": 0.3086,
+            "width": 0.2091,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.5285,
+              "y": 0.3086,
+              "width": 0.2091,
+              "height": 0.0164
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Recruitment was assessed from 30 fields of view per experiment. Data are representative of 2 independent experiments.",
+          "page_number": 5,
+          "box": {
+            "x": 0.185,
+            "y": 0.8579,
+            "width": 0.7339,
+            "height": 0.0262
+          },
+          "rects": [
+            {
+              "x": 0.3678,
+              "y": 0.8579,
+              "width": 0.551,
+              "height": 0.0147
+            },
+            {
+              "x": 0.185,
+              "y": 0.8699,
+              "width": 0.0734,
+              "height": 0.0141
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7526919-C3",
+    "paper_id": "PMC7526919",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1008878",
+    "pmid": "32946535",
+    "pmcid": "PMC7526919",
+    "title": "The Chlamydia trachomatis secreted effector TmeA hijacks the N-WASP-ARP2/3 actin remodeling axis to facilitate cellular invasion.",
+    "authors": [
+      "Faris R",
+      "McCullough A",
+      "Andersen SE",
+      "Moninger TO",
+      "Weber MM"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2020-09-18",
+    "pub_year": 2020,
+    "effector_names": [
+      "TmeA"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "human cervical keratinocytes (HCK) infection (MOI 5, 60 min)",
+      "siRNA knockdown (N-WASP, ARP3, dual)",
+      "small-molecule inhibition (CK-666)",
+      "differential immunostaining invasion assay"
+    ],
+    "host_targets_or_substrates": [
+      "N-WASP",
+      "ARP2/3"
+    ],
+    "biochemical_activity_or_function": "Drives host cell invasion through direct interaction of its GBD ligand motif with N-WASP, while ARP2/3 contributes additional TmeA-independent invasion activity",
+    "experimental_methods": [
+      "siRNA knockdown",
+      "pharmacological inhibition (CK-666)",
+      "complementation with GBD-motif mutant",
+      "differential immunostaining invasion assay"
+    ],
+    "key_claim": "In human cervical cells, N-WASP knockdown (58% invasion reduction) does not exacerbate the tmeA-lx invasion defect, whereas ARP3 knockdown (69% WT reduction; dual KD 70%) or CK-666 inhibition further reduces tmeA-lx invasion by 70%; complementing tmeA-lx with WT TmeA, but not the N-WASP-binding-deficient GBD ligand motif mutant (LATHIQSKL to VSTHVQSKV), restores invasion.",
+    "quantitative_or_control_evidence": "MOI 5, 60 min; 30 FOV/exp, 2 independent experiments; One-Way ANOVA (Fig 4A, Fig 5) or t-test (Fig 4B, 4C), P<0.001; N-WASP KD 58% reduction, ARP3 KD 69% reduction, dual KD 70% reduction, ARP3 KD + tmeA-lx further 70% reduction; CK-666 vs DMSO control; similar expression of WT and GBD-mutant TmeA verified in S3 Fig.",
+    "section_locator": "Results ('N-WASP and the ARP2/3 complex are essential for C. trachomatis invasion of nonphagocytic cells'), Figures 4A-C and 5, pages 6-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC7526919",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7526919/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "complementation of the TmeA mutant with a TmeA variant possessing mutations in the GBD ligand motif did not restore the EB invasion defect (Fig 5).",
+      "fields": {
+        "key_claim": {
+          "target_text": "complementation of the TmeA mutant with a TmeA variant possessing mutations in the GBD ligand motif did not restore the EB invasion defect (Fig 5).",
+          "page_number": 8,
+          "box": {
+            "x": 0.3236,
+            "y": 0.4563,
+            "width": 0.5836,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.3656,
+              "y": 0.4563,
+              "width": 0.5416,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3236,
+              "y": 0.4727,
+              "width": 0.3399,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the interaction between TmeA and N-WASP is necessary for chlamydial invasion.",
+          "normalized": [
+            "TmeA"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.3721,
+            "y": 0.0952,
+            "width": 0.5094,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.4808,
+              "y": 0.0952,
+              "width": 0.4007,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3721,
+              "y": 0.1116,
+              "width": 0.0655,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "page_number": 14,
+          "box": {
+            "x": 0.3235,
+            "y": 0.5208,
+            "width": 0.326,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.5208,
+              "width": 0.326,
+              "height": 0.0177
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "siRNA knockdown of N-WASP expression resulted in a 58% reduction in chlamydial invasion whereas siRNA knockdown of ARP3 resulted in a 69% reduction in invasion (Fig 4A).",
+          "normalized": [
+            "N-WASP",
+            "ARP2/3"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.3235,
+            "y": 0.6993,
+            "width": 0.5775,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.6993,
+              "width": 0.5775,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7157,
+              "width": 0.4617,
+              "height": 0.0174
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "siRNA knockdown of N-WASP did not further exacerbate the TmeA null mutant phenotype (Fig 4A)",
+          "page_number": 7,
+          "box": {
+            "x": 0.3235,
+            "y": 0.7484,
+            "width": 0.6063,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.3944,
+              "y": 0.7484,
+              "width": 0.5354,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7649,
+              "width": 0.137,
+              "height": 0.0174
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "siRNA knockdown of ARP3 further reduced the TmeA null mutant\u2019s invasion defect by 70% (Fig 4A).",
+          "page_number": 7,
+          "box": {
+            "x": 0.3235,
+            "y": 0.7813,
+            "width": 0.6017,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.4708,
+              "y": 0.7813,
+              "width": 0.4545,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7977,
+              "width": 0.2168,
+              "height": 0.0174
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7526919-C4",
+    "paper_id": "PMC7526919",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1008878",
+    "pmid": "32946535",
+    "pmcid": "PMC7526919",
+    "title": "The Chlamydia trachomatis secreted effector TmeA hijacks the N-WASP-ARP2/3 actin remodeling axis to facilitate cellular invasion.",
+    "authors": [
+      "Faris R",
+      "McCullough A",
+      "Andersen SE",
+      "Moninger TO",
+      "Weber MM"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2020-09-18",
+    "pub_year": 2020,
+    "effector_names": [
+      "TmeA"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "human cervical keratinocytes (HCK) infection (MOI 50, 15 min)",
+      "scanning electron microscopy (SEM)",
+      "transmission electron microscopy (TEM)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Promotes filopodia length and filopodial capture/association of invading elementary bodies at the host plasma membrane",
+    "experimental_methods": [
+      "scanning electron microscopy",
+      "transmission electron microscopy",
+      "morphometric quantification (Fiji)"
+    ],
+    "key_claim": "In electron microscopy of infected human cervical cells (15 min, MOI 50), loss of TmeA reduced the fraction of elementary bodies associated with filopodia from 41% (WT) to 20% (tmeA-lx) and yielded shorter associated filopodial structures.",
+    "quantitative_or_control_evidence": "Two independent experiments, 50 EBs enumerated per experiment; WT 41% vs tmeA-lx 20% EBs associated with filopodia; Fig 6B top graph shows shorter filopodia length for tmeA-lx vs WT (** plotted; exact test/p-value not specified in Fig 6 caption).",
+    "section_locator": "Results ('TmeA is important for filopodia capture of Chlamydia trachomatis'), Figure 6A-B, page 9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC7526919",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7526919/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "we observed 41% of wild-type EBs in association with filopodia, however only 20% of tmeA-lx EBs were observed in association with filopodia (Fig 6B bottom graph).",
+      "fields": {
+        "key_claim": {
+          "target_text": "we observed 41% of wild-type EBs in association with filopodia, however only 20% of tmeA-lx EBs were observed in association with filopodia (Fig 6B bottom graph).",
+          "page_number": 9,
+          "box": {
+            "x": 0.3235,
+            "y": 0.3158,
+            "width": 0.5763,
+            "height": 0.0501
+          },
+          "rects": [
+            {
+              "x": 0.6301,
+              "y": 0.3158,
+              "width": 0.2452,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3537,
+              "y": 0.3321,
+              "width": 0.5462,
+              "height": 0.0177
+            },
+            {
+              "x": 0.3235,
+              "y": 0.3486,
+              "width": 0.2175,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "TmeA is partially required for chlamydial association with filopodia.",
+          "normalized": [
+            "TmeA"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.1587,
+            "y": 0.8307,
+            "width": 0.3774,
+            "height": 0.0148
+          },
+          "rects": [
+            {
+              "x": 0.1587,
+              "y": 0.8307,
+              "width": 0.3774,
+              "height": 0.0148
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "page_number": 14,
+          "box": {
+            "x": 0.3235,
+            "y": 0.5208,
+            "width": 0.326,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.5208,
+              "width": 0.326,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Quantification of EBs associated with filopodia was assessed from two independent experiments with 50 EBs counted per experiment.",
+          "page_number": 9,
+          "box": {
+            "x": 0.1246,
+            "y": 0.8427,
+            "width": 0.7748,
+            "height": 0.0268
+          },
+          "rects": [
+            {
+              "x": 0.5325,
+              "y": 0.8427,
+              "width": 0.3668,
+              "height": 0.0141
+            },
+            {
+              "x": 0.1246,
+              "y": 0.8547,
+              "width": 0.3328,
+              "height": 0.0147
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the tmeA-lx mutant was observed associated with shorter filopodial structures compared to wild-type (Fig 6B top graph).",
+          "page_number": 9,
+          "box": {
+            "x": 0.3235,
+            "y": 0.3486,
+            "width": 0.5979,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.5938,
+              "y": 0.3486,
+              "width": 0.3277,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.365,
+              "width": 0.4652,
+              "height": 0.0174
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC7526919-C5",
+    "paper_id": "PMC7526919",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1008878",
+    "pmid": "32946535",
+    "pmcid": "PMC7526919",
+    "title": "The Chlamydia trachomatis secreted effector TmeA hijacks the N-WASP-ARP2/3 actin remodeling axis to facilitate cellular invasion.",
+    "authors": [
+      "Faris R",
+      "McCullough A",
+      "Andersen SE",
+      "Moninger TO",
+      "Weber MM"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2020-09-18",
+    "pub_year": 2020,
+    "effector_names": [
+      "TmeA",
+      "TarP"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "human cervical keratinocytes (HCK) infection (MOI 5)",
+      "differential immunostaining invasion assay",
+      "immunofluorescence microscopy",
+      "siRNA knockdown (N-WASP, ARP3)"
+    ],
+    "host_targets_or_substrates": [
+      "N-WASP",
+      "ARP2/3"
+    ],
+    "biochemical_activity_or_function": "TmeA and TarP act via distinct, nonredundant signaling pathways (only TmeA recruits N-WASP) that converge on ARP2/3 complex recruitment and host cell invasion",
+    "experimental_methods": [
+      "TargeTron insertional mutagenesis",
+      "double mutant analysis",
+      "differential immunostaining invasion assay",
+      "immunofluorescence microscopy",
+      "siRNA knockdown"
+    ],
+    "key_claim": "Compared with tmeA-lx or tarP::bla single mutants, the tmeA-lx tarP::bla double mutant exhibits a more pronounced invasion defect and abolished ARP2/3 recruitment; tarP::bla retains normal N-WASP recruitment, and N-WASP knockdown further reduces tarP::bla invasion by 50% without significantly affecting the tmeA-lx or double mutants.",
+    "quantitative_or_control_evidence": "MOI 5, 30 min (recruitment) or 60 min (invasion); 30 FOV/exp, 2 independent experiments; One-Way ANOVA (P<0.001, P<0.01, P<0.05; N.S. for tarP::bla N-WASP recruitment and KD in double mutant); N-WASP KD reduced tarP::bla invasion by 50%; ARP3 KD further impaired both single mutants but not the double mutant.",
+    "section_locator": "Results ('TarP and TmeA target distinct signaling pathways that ultimately converge on the ARP2/3 complex'), Figure 7A-C, pages 10-12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC7526919",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC7526919/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "the double mutant had an even more pronounced invasion defect than observed for the tmeA-lx or tarP::bla single mutants (Fig 7A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the double mutant had an even more pronounced invasion defect than observed for the tmeA-lx or tarP::bla single mutants (Fig 7A).",
+          "page_number": 10,
+          "box": {
+            "x": 0.3235,
+            "y": 0.1773,
+            "width": 0.5961,
+            "height": 0.0492
+          },
+          "rects": [
+            {
+              "x": 0.6732,
+              "y": 0.1773,
+              "width": 0.2464,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.1936,
+              "width": 0.5905,
+              "height": 0.0177
+            },
+            {
+              "x": 0.3235,
+              "y": 0.2101,
+              "width": 0.0347,
+              "height": 0.0164
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "while both TmeA and TarP are essential for chlamydial invasion, they target distinct cellular pathways that converge on the ARP2/3 complex.",
+          "normalized": [
+            "TmeA",
+            "TarP"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.3235,
+            "y": 0.4892,
+            "width": 0.6153,
+            "height": 0.0492
+          },
+          "rects": [
+            {
+              "x": 0.6721,
+              "y": 0.4892,
+              "width": 0.2667,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.5056,
+              "width": 0.5955,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3235,
+              "y": 0.522,
+              "width": 0.0658,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "page_number": 14,
+          "box": {
+            "x": 0.3235,
+            "y": 0.5208,
+            "width": 0.326,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.5208,
+              "width": 0.326,
+              "height": 0.0177
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "No difference in N-WASP recruitment was noted between tarP::bla and wild-type L2 (Fig 7B).",
+          "normalized": [
+            "N-WASP",
+            "ARP2/3"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.3235,
+            "y": 0.2593,
+            "width": 0.6047,
+            "height": 0.0341
+          },
+          "rects": [
+            {
+              "x": 0.8157,
+              "y": 0.2593,
+              "width": 0.1125,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.2757,
+              "width": 0.5084,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the TarP mutant was further impaired in its ability to invade cells by 50% (Fig 7C).",
+          "page_number": 10,
+          "box": {
+            "x": 0.3235,
+            "y": 0.4235,
+            "width": 0.6178,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.6513,
+              "y": 0.4235,
+              "width": 0.2901,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.4399,
+              "width": 0.254,
+              "height": 0.0174
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "ARP recruitment to chlamydial EBs was abolished in the absence of both TmeA and TarP (Fig 7B).",
+          "page_number": 10,
+          "box": {
+            "x": 0.3235,
+            "y": 0.3086,
+            "width": 0.6051,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.4055,
+              "y": 0.3086,
+              "width": 0.5231,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.325,
+              "width": 0.1269,
+              "height": 0.0174
+            }
+          ]
+        }
+      }
+    }
+  }
+]

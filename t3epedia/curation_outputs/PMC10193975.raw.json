@@ -1,0 +1,385 @@
+[
+  {
+    "claim_id": "PMC10193975-C1",
+    "paper_id": "PMC10193975",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2303487120",
+    "pmid": "37155906",
+    "pmcid": "PMC10193975",
+    "title": "The Chlamydia trachomatis type III-secreted effector protein CteG induces centrosome amplification through interactions with centrin-2",
+    "authors": [
+      "Brianna Steiert",
+      "Carolina M. Icardi",
+      "Robert Faris",
+      "Paige N. McCaslin",
+      "Parker Smith",
+      "Aloysius J. Klingelhutz",
+      "Peter M. Yau",
+      "Mary M. Weber"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2023-05-08",
+    "pub_year": 2023,
+    "effector_names": ["CteG", "CT105", "CTL0360"],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": [
+      "HeLa cell infection",
+      "HeLa cell cotransfection",
+      "Escherichia coli BL21-lambdaDE3 recombinant protein purification",
+      "in_vitro GST-MBP pulldown assay"
+    ],
+    "host_targets_or_substrates": ["CETN2 (centrin-2)"],
+    "biochemical_activity_or_function": "Direct physical binding to host centrosomal protein centrin-2 (CETN2) independently of other host or bacterial factors",
+    "experimental_methods": [
+      "affinity purification-mass spectrometry (AP-MS)",
+      "co-immunoprecipitation",
+      "western blotting",
+      "immunofluorescence colocalization",
+      "in vitro GST pulldown"
+    ],
+    "key_claim": "CteG directly binds human centrin-2 (CETN2) during Chlamydia trachomatis infection, in cotransfected HeLa cells, and in vitro with purified recombinant proteins without requiring other host or bacterial factors.",
+    "quantitative_or_control_evidence": "AP-MS identified CETN2 (UniProt P41208) with an average score of 844, average of 21 significant matches, and average of 9 unique peptides across 3 biological replicates (second most abundant behind ACTG1); purified CteG-MBP, but not MBP alone or CpoS-MBP control, bound GST-CETN2; GFP-CteG colocalized with CETN2-dsRed (one-way ANOVA with Tukey's test, ****P < 0.0001 vs GFP and TmeA-GFP controls).",
+    "section_locator": "Results, Table 1, Figure 2A-D, pages 3-4",
+    "data_accessions_or_code": ["UniProt:P41208", "UniProt:A0A654L6L6"],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC10193975",
+      "file_path": "t3epedia/downloads/PMC10193975/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "CteG specifically binds to CETN2, and that this interaction does not require any additional host or bacterial factors.",
+      "fields": {
+        "key_claim": {
+          "target_text": "CteG specifically binds to CETN2, and that this interaction does not require any additional host or bacterial factors.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "CteG (CT105, CTL0360)",
+          "normalized": ["CteG", "CT105", "CTL0360"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "C.t. serovar L2 (LGV 434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "an average unique peptide count of 9 and an average of 21 matches across three biological replicates",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Centrin-2 P41208 UniProt_Human",
+          "normalized": ["CETN2 (centrin-2)"],
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10193975-C2",
+    "paper_id": "PMC10193975",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2303487120",
+    "pmid": "37155906",
+    "pmcid": "PMC10193975",
+    "title": "The Chlamydia trachomatis type III-secreted effector protein CteG induces centrosome amplification through interactions with centrin-2",
+    "authors": [
+      "Brianna Steiert",
+      "Carolina M. Icardi",
+      "Robert Faris",
+      "Paige N. McCaslin",
+      "Parker Smith",
+      "Aloysius J. Klingelhutz",
+      "Peter M. Yau",
+      "Mary M. Weber"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2023-05-08",
+    "pub_year": 2023,
+    "effector_names": ["CteG"],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": [
+      "HeLa cell infection",
+      "A2EN endocervical epithelial cell infection",
+      "primary human cervical epithelial cell infection"
+    ],
+    "host_targets_or_substrates": ["centrosome"],
+    "biochemical_activity_or_function": "Promotes supernumerary centrosome (>2 centrosomes) amplification during host cell infection without driving multinucleation or altered centrosome positioning",
+    "experimental_methods": [
+      "confocal immunofluorescence microscopy",
+      "pericentrin centrosome counting",
+      "genetic knockout (cteG::aadA) and complementation"
+    ],
+    "key_claim": "CteG is required for maximal infection-induced centrosome amplification (>2 centrosomes) at 36 h postinfection in HeLa, A2EN, and primary human cervical cells, whereas multinucleation and altered centrosome positioning occur independently of CteG.",
+    "quantitative_or_control_evidence": "At 36 h postinfection, cteG::aadA significantly reduced cells with >2 centrosomes compared to WT L2, negative effector control CT144::bla, and CteG comp in HeLa and A2EN cells (*P < 0.05, **P < 0.01) and compared to WT L2 and CteG comp in primary cervical cells (**P < 0.01, ***P < 0.001; one-way ANOVA with Tukey's test, 2-3 replicates).",
+    "section_locator": "Results, Figure 3A-C, page 4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC10193975",
+      "file_path": "t3epedia/downloads/PMC10193975/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "A significant decrease in the percentage of cells with >2 centrosomes in cteG::aadA-infected HeLa and A2EN cells was noted compared to WT L2, CT144::bla (negative effector control), and CteG comp-infected cells",
+      "fields": {
+        "key_claim": {
+          "target_text": "A significant decrease in the percentage of cells with >2 centrosomes in cteG::aadA-infected HeLa and A2EN cells was noted compared to WT L2, CT144::bla (negative effector control), and CteG comp-infected cells",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "CteG",
+          "normalized": ["CteG"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "C.t. serovar L2 (LGV 434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "statistically significant decrease in centrosome amplification was observed between WT L2 and cteG::aadA-infected primary cervical cells",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "centrosome amplification",
+          "normalized": ["centrosome"],
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10193975-C3",
+    "paper_id": "PMC10193975",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2303487120",
+    "pmid": "37155906",
+    "pmcid": "PMC10193975",
+    "title": "The Chlamydia trachomatis type III-secreted effector protein CteG induces centrosome amplification through interactions with centrin-2",
+    "authors": [
+      "Brianna Steiert",
+      "Carolina M. Icardi",
+      "Robert Faris",
+      "Paige N. McCaslin",
+      "Parker Smith",
+      "Aloysius J. Klingelhutz",
+      "Peter M. Yau",
+      "Mary M. Weber"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2023-05-08",
+    "pub_year": 2023,
+    "effector_names": ["CteG"],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": [
+      "HeLa cell siRNA knockdown and infection",
+      "HeLa cell cotransfection"
+    ],
+    "host_targets_or_substrates": ["CETN2 (centrin-2)"],
+    "biochemical_activity_or_function": "Requires host CETN2 (and an intact C-terminal EF-hand 4 calcium-binding motif) for CteG binding and infection-associated centrosome amplification",
+    "experimental_methods": [
+      "siRNA knockdown",
+      "QuantiGene transcript quantification",
+      "confocal immunofluorescence microscopy",
+      "truncation and site-directed mutagenesis",
+      "co-immunoprecipitation"
+    ],
+    "key_claim": "Host CETN2 is required for supernumerary centrosome formation during Chlamydia trachomatis infection, and CteG binding requires the C-terminal 39 amino acids of CETN2 containing an intact EF-hand 4 calcium-binding domain (DRDGDG to SRSGSA), whereas phosphorylation site S170 is dispensable.",
+    "quantitative_or_control_evidence": "siRNA knockdown achieved an average 12-fold decrease in CETN2 mRNA transcript and significantly reduced cells with >2 centrosomes at 36 h postinfection in WT L2 (**P < 0.01) and cteG::aadA (*P < 0.05) compared to Cyclophilin B control KD (two-way ANOVA with Tukey's test, 2 replicates); FL and 1-162 CETN2 bound CteG, 1-149 showed greatly reduced binding, S170A retained binding, and EF-hand 4 mutant (DRDGDG-->SRSGSA) abolished binding.",
+    "section_locator": "Results, Figures 4A-B and 5A-E, pages 4-5",
+    "data_accessions_or_code": ["UniProt:P41208"],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC10193975",
+      "file_path": "t3epedia/downloads/PMC10193975/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "While CteG coimmunoprecipitated with full-length (FL) CETN2, as well as S170A CETN2, no binding was noted with the EF hand 4 domain mutant (Fig. 5E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "While CteG coimmunoprecipitated with full-length (FL) CETN2, as well as S170A CETN2, no binding was noted with the EF hand 4 domain mutant (Fig. 5E).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "CteG",
+          "normalized": ["CteG"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "C.t. serovar L2 (LGV 434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "an average of a 12-fold decrease in CETN2 mRNA transcript",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "EF hand 4 domain mutant",
+          "normalized": ["CETN2 (centrin-2)"],
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10193975-C4",
+    "paper_id": "PMC10193975",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2303487120",
+    "pmid": "37155906",
+    "pmcid": "PMC10193975",
+    "title": "The Chlamydia trachomatis type III-secreted effector protein CteG induces centrosome amplification through interactions with centrin-2",
+    "authors": [
+      "Brianna Steiert",
+      "Carolina M. Icardi",
+      "Robert Faris",
+      "Paige N. McCaslin",
+      "Parker Smith",
+      "Aloysius J. Klingelhutz",
+      "Peter M. Yau",
+      "Mary M. Weber"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2023-05-08",
+    "pub_year": 2023,
+    "effector_names": ["CteG"],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": [
+      "Saccharomyces cerevisiae W303 heterologous overexpression",
+      "HeLa cell infection",
+      "A2EN endocervical epithelial cell infection",
+      "primary human cervical epithelial cell infection",
+      "HeLa cell transfection during cteG::aadA infection"
+    ],
+    "host_targets_or_substrates": ["CETN2 (centrin-2)"],
+    "biochemical_activity_or_function": "C-terminal 17 amino acids mediate CETN2 binding, yeast toxicity, and centrosome amplification independently of the N-terminal 100-amino-acid Golgi-targeting region",
+    "experimental_methods": [
+      "C- and N-terminal truncation mutagenesis",
+      "co-immunoprecipitation",
+      "GSK secretion assay",
+      "yeast spot dilution toxicity assay",
+      "confocal immunofluorescence microscopy"
+    ],
+    "key_claim": "The last 17 C-terminal amino acids of CteG are required for CETN2 binding, toxicity in Saccharomyces cerevisiae, and centrosome amplification during infection (without affecting effector secretion), whereas the N-terminal 100 amino acids are dispensable for centrosome amplification; ectopic CteG-GFP rescues cteG::aadA but cannot induce centrosome amplification without infection.",
+    "quantitative_or_control_evidence": "In A2EN cells, -17C CteG comp phenocopied cteG::aadA and was significantly reduced vs WT L2 (****P < 0.0001); in primary cervical cells, -17C comp was significantly reduced vs CteG FL comp (****P < 0.0001); in transfected cteG::aadA-infected HeLa cells, CteG-FL-GFP restored >2 centrosomes vs vector (****P < 0.0001) while CteG-17C-GFP did not (***P < 0.001 vs FL, ns vs vector) and CteG-100N-GFP did not significantly impair rescue (one-way ANOVA with Tukey's test, 2-3 replicates).",
+    "section_locator": "Results, Figure 6A-E, pages 5 and 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC10193975",
+      "file_path": "t3epedia/downloads/PMC10193975/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Deletion of the last 17 amino acids of CteG resulted in loss of toxicity when overexpressed in yeast (Fig. 6B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Deletion of the last 17 amino acids of CteG resulted in loss of toxicity when overexpressed in yeast (Fig. 6B).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "CteG",
+          "normalized": ["CteG"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "C.t. serovar L2 (LGV 434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the last 17 amino acids of CteG are important for CETN2 binding (Fig. 6A).",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "CETN2",
+          "normalized": ["CETN2 (centrin-2)"],
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10193975-C5",
+    "paper_id": "PMC10193975",
+    "claim_type": "primary_experimental",
+    "doi": "10.1073/pnas.2303487120",
+    "pmid": "37155906",
+    "pmcid": "PMC10193975",
+    "title": "The Chlamydia trachomatis type III-secreted effector protein CteG induces centrosome amplification through interactions with centrin-2",
+    "authors": [
+      "Brianna Steiert",
+      "Carolina M. Icardi",
+      "Robert Faris",
+      "Paige N. McCaslin",
+      "Parker Smith",
+      "Aloysius J. Klingelhutz",
+      "Peter M. Yau",
+      "Mary M. Weber"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pub_date": "2023-05-08",
+    "pub_year": 2023,
+    "effector_names": ["CteG"],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": [
+      "HeLa cell infection growth curve",
+      "A2EN endocervical epithelial cell infection growth curve",
+      "primary human cervical epithelial cell infection growth curve",
+      "C3H/HeJ mouse intravaginal infection model"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Required for efficient chlamydial replication in primary human cervical epithelial cells and persistence in vivo in a murine intravaginal infection model, while dispensable for growth in immortalized HeLa and A2EN cells",
+    "experimental_methods": [
+      "infectious forming unit (IFU) growth curve",
+      "intravaginal mouse infection and bacterial shedding assay"
+    ],
+    "key_claim": "Loss of CteG or deletion of its C-terminal 17 amino acids significantly impairs infectious progeny production in primary human cervical cells without causing growth defects in immortalized HeLa or A2EN cells, and cteG::aadA is cleared faster than WT L2 in intravaginally infected C3H/HeJ mice.",
+    "quantitative_or_control_evidence": "At 48 h postinfection in primary cervical cells, cteG::aadA and CteG -17C comp showed significant IFU decreases vs WT L2 and CteG FL comp (****P < 0.0001; ns in HeLa and A2EN); in C3H/HeJ mice (5 mice per group, 5 x 10^5 IFU), 100% (5/5) of cteG::aadA-infected mice cleared infection by day 14 postinfection compared to 0% (0/5) of WT L2-infected mice.",
+    "section_locator": "Results, Figure 6F-G, pages 5-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC10193975",
+      "file_path": "t3epedia/downloads/PMC10193975/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "While no growth defect was noted in HeLa or A2EN cells, a significant decrease in infectious progeny from cteG::aadA was noted compared to WT L2- and CteG comp-infected primary human cervical cells",
+      "fields": {
+        "key_claim": {
+          "target_text": "While no growth defect was noted in HeLa or A2EN cells, a significant decrease in infectious progeny from cteG::aadA was noted compared to WT L2- and CteG comp-infected primary human cervical cells",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "CteG",
+          "normalized": ["CteG"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "C.t. serovar L2 (LGV 434/Bu)",
+          "normalized": "Chlamydia trachomatis serovar L2 (LGV 434/Bu)",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "before or by day 14 postinfection compared to zero WT-infected mice (Fig. 6G).",
+          "page_number": 6
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,478 @@
+[
+  {
+    "claim_id": "PMC9239266-C1",
+    "paper_id": "PMC9239266",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.00690-22",
+    "pmid": "35446120",
+    "pmcid": "PMC9239266",
+    "title": "Calmodulin Binding Activates Chromobacterium CopC Effector to ADP-Riboxanate Host Apoptotic Caspases.",
+    "authors": [
+      "Liu Y",
+      "Zeng H",
+      "Hou Y",
+      "Li Z",
+      "Li L",
+      "Song X",
+      "Ding J",
+      "Shao F",
+      "Xu Y"
+    ],
+    "journal": "mBio",
+    "pub_date": "2022-04-21",
+    "pub_year": 2022,
+    "effector_names": [
+      "CopC"
+    ],
+    "bacterial_species": "Chromobacterium violaceum strain 12472",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell transfection",
+      "293T cell transfection",
+      "in_vitro biochemical assay"
+    ],
+    "host_targets_or_substrates": [
+      "calmodulin (CaM)"
+    ],
+    "biochemical_activity_or_function": "Binds calcium-free calmodulin (apo-CaM) at 1:1 stoichiometry, stimulating NAD+ hydrolysis activity without modifying CaM",
+    "experimental_methods": [
+      "co-immunoprecipitation",
+      "mass spectrometry proteomics",
+      "gel-filtration chromatography",
+      "fluorescence NAD+ hydrolysis assay"
+    ],
+    "key_claim": "Chromobacterium violaceum CopC binds host calmodulin (CaM) specifically in the calcium-free state at a 1:1 molar ratio via its N-terminal region, and apo-CaM binding stimulates CopC NAD+ hydrolysis activity without CaM itself being ADP-riboxanated.",
+    "quantitative_or_control_evidence": "Co-IP interaction and NAD+ hydrolysis stimulation were blocked by 5 mM CaCl2; deletion of the first two helices (CopC deltaN92) abolished CaM binding; recombinant CopC and CaM formed a 1:1 complex by gel filtration, and anti-ADPr blot detected auto-modification of WT CopC but not CaM.",
+    "section_locator": "Results, Figure 1A-E, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC9239266",
+      "file_path": "t3epedia/downloads/PMC9239266/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "binding to calcium-free CaM stimulates the enzymatic activity of CopC.",
+      "fields": {
+        "key_claim": {
+          "target_text": "binding to calcium-free CaM stimulates the enzymatic activity of CopC.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "CopC",
+          "normalized": [
+            "CopC"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "C. violaceum 12472",
+          "normalized": "Chromobacterium violaceum strain 12472",
+          "page_number": 15
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "blocked by 5 mM CaCl2 (Fig. 1E).",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "calmodulin (CaM)",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "CaM is not a substrate of CopC.",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9239266-C2",
+    "paper_id": "PMC9239266",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.00690-22",
+    "pmid": "35446120",
+    "pmcid": "PMC9239266",
+    "title": "Calmodulin Binding Activates Chromobacterium CopC Effector to ADP-Riboxanate Host Apoptotic Caspases.",
+    "authors": [
+      "Liu Y",
+      "Zeng H",
+      "Hou Y",
+      "Li Z",
+      "Li L",
+      "Song X",
+      "Ding J",
+      "Shao F",
+      "Xu Y"
+    ],
+    "journal": "mBio",
+    "pub_date": "2022-04-21",
+    "pub_year": 2022,
+    "effector_names": [
+      "CopC"
+    ],
+    "bacterial_species": "Chromobacterium violaceum strain 12472",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "293T cell infection",
+      "HeLa cell infection"
+    ],
+    "host_targets_or_substrates": [
+      "caspase-7",
+      "caspase-8",
+      "caspase-9"
+    ],
+    "biochemical_activity_or_function": "ADP-riboxanates and inactivates initiator caspase-8/9 and executioner caspase-7 to suppress extrinsic and intrinsic apoptosis",
+    "experimental_methods": [
+      "bacterial infection (MOI 100)",
+      "immunoprecipitation and anti-ADPr immunoblotting",
+      "fluorogenic caspase activity assay (Ac-IETD-AFC, Ac-LEHD-AFC, Ac-DEVD-AFC)",
+      "AP20187-induced caspase dimerization"
+    ],
+    "key_claim": "During infection by C. violaceum, T3SS effector CopC ADP-riboxanates and inactivates apoptotic caspase-7, caspase-8, and caspase-9 (but not caspase-3 or -6 at physiological levels), blocking both extrinsic (TNF-alpha, TRAIL, FasL) and intrinsic (tBid) apoptosis pathways.",
+    "quantitative_or_control_evidence": "Modification of caspase-7/8/9 and inhibition of AP20187- or ligand-triggered cleavage of Bid, caspase-3, caspase-7, and PARP1 were lost in the copC deletion mutant and restored by complementation with CopC; caspase activities measured in three determinations (mean +/- SD).",
+    "section_locator": "Results, Figure 2A-G, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC9239266",
+      "file_path": "t3epedia/downloads/PMC9239266/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "WT C. violaceum infection caused evident ADP-riboxanation of caspase-7, -8, and -9 but not caspase-3 and -6 (Fig. 2A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "inactivates caspase-8 and -9, thereby blocking both extrinsic and intrinsic apoptosis pathways.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "CopC",
+          "normalized": [
+            "CopC"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "C. violaceum 12472",
+          "normalized": "Chromobacterium violaceum strain 12472",
+          "page_number": 15
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "WT C. violaceum infection caused evident ADP-riboxanation of caspase-7, -8, and -9 but not caspase-3 and -6 (Fig. 2A).",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "caspase-7, -8, and -9",
+          "normalized": [
+            "caspase-7",
+            "caspase-8",
+            "caspase-9"
+          ],
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "ADP-riboxanation of caspase-7, -8, and -9",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9239266-C3",
+    "paper_id": "PMC9239266",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.00690-22",
+    "pmid": "35446120",
+    "pmcid": "PMC9239266",
+    "title": "Calmodulin Binding Activates Chromobacterium CopC Effector to ADP-Riboxanate Host Apoptotic Caspases.",
+    "authors": [
+      "Liu Y",
+      "Zeng H",
+      "Hou Y",
+      "Li Z",
+      "Li L",
+      "Song X",
+      "Ding J",
+      "Shao F",
+      "Xu Y"
+    ],
+    "journal": "mBio",
+    "pub_date": "2022-04-21",
+    "pub_year": 2022,
+    "effector_names": [
+      "CopC"
+    ],
+    "bacterial_species": "Chromobacterium violaceum strain 12472",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro biochemical assay",
+      "293T cell infection"
+    ],
+    "host_targets_or_substrates": [
+      "caspase-7 (Arg233)",
+      "caspase-8 (Arg413)",
+      "caspase-9 (Arg355)"
+    ],
+    "biochemical_activity_or_function": "CaM-dependent arginine ADP-riboxanase catalyzing a +524 Da modification on conserved arginine residues in caspase p10 subunits",
+    "experimental_methods": [
+      "in_vitro reconstitution",
+      "native-PAGE mobility-shift assay",
+      "EThcD tandem mass spectrometry",
+      "site-directed mutagenesis",
+      "fluorogenic caspase activity assay"
+    ],
+    "key_claim": "In the presence of calcium-free CaM, CopC catalyzes arginine ADP-riboxanation (+524 Da) specifically on Arg233 of caspase-7, Arg413 of caspase-8, and Arg355 of caspase-9, completely inactivating their proteolytic activity; mutating these arginines to alanine blocks modification during infection.",
+    "quantitative_or_control_evidence": "At 1:50 enzyme-substrate molar ratio, CopC alone failed to modify caspases whereas CopC plus CaM completely modified p10 subunits and abolished activity (blocked by 100 uM or 5 mM CaCl2, unaffected by 100 nM Ca2+); at 1:150 ratio, modification selectively favored caspase-7/8/9; EThcD-MS detected a 524-Da mass increase on Arg233, Arg413, and Arg355.",
+    "section_locator": "Results, Figure 3A-E, pages 5, 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC9239266",
+      "file_path": "t3epedia/downloads/PMC9239266/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "revealed a 524-Dalton mass increase on Arg233, Arg413, and Arg355 in CopC-modified caspase-7, -8, and -9, respectively",
+      "fields": {
+        "key_claim": {
+          "target_text": "mutation of the arginine to alanine completely blocked C. violaceum infection-induced modification of caspase-7, -8 and -9 (Fig. 3E).",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "CopC",
+          "normalized": [
+            "CopC"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "C. violaceum 12472",
+          "normalized": "Chromobacterium violaceum strain 12472",
+          "page_number": 15
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "524-Dalton mass increase on Arg233, Arg413, and Arg355",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Arg233, Arg413, and Arg355 in CopC-modified caspase-7, -8, and -9",
+          "normalized": [
+            "caspase-7 (Arg233)",
+            "caspase-8 (Arg413)",
+            "caspase-9 (Arg355)"
+          ],
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "CopC-modified caspase-7/8/9 was completely inactive in hydrolyzing their peptide substrates",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9239266-C4",
+    "paper_id": "PMC9239266",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.00690-22",
+    "pmid": "35446120",
+    "pmcid": "PMC9239266",
+    "title": "Calmodulin Binding Activates Chromobacterium CopC Effector to ADP-Riboxanate Host Apoptotic Caspases.",
+    "authors": [
+      "Liu Y",
+      "Zeng H",
+      "Hou Y",
+      "Li Z",
+      "Li L",
+      "Song X",
+      "Ding J",
+      "Shao F",
+      "Xu Y"
+    ],
+    "journal": "mBio",
+    "pub_date": "2022-04-21",
+    "pub_year": 2022,
+    "effector_names": [
+      "CopC"
+    ],
+    "bacterial_species": "Chromobacterium violaceum strain 12472",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "X-ray crystallography",
+      "293T cell transfection",
+      "in_vitro biochemical assay",
+      "HeLa cell infection"
+    ],
+    "host_targets_or_substrates": [
+      "calmodulin (CaM)",
+      "caspase-7"
+    ],
+    "biochemical_activity_or_function": "Ternary complex architecture mediating apo-CaM activation via CopC-NTD alpha1 (I55/F58/L59) and substrate recruitment via CopC-CTD ankyrin repeats",
+    "experimental_methods": [
+      "X-ray crystallography",
+      "molecular replacement",
+      "co-immunoprecipitation",
+      "site-directed mutagenesis",
+      "bacterial infection"
+    ],
+    "key_claim": "The 3.60 A crystal structure of the CaM-CopC deltaN50-CASP7 p30 (C186A) ternary complex (PDB:7WZS) shows a 2:2:2 assembly in which CopC-CTD ankyrin repeats bind the caspase-7 p20 subunit while the apo-CaM C-lobe grips helix alpha1 of CopC-NTD; mutating CopC I55/F58/L59 to Asp disrupts CaM binding, caspase modification, and apoptosis inhibition during infection.",
+    "quantitative_or_control_evidence": "Space group P43212, resolution 47.65-3.60 A, 21794 reflections, Rwork/Rfree 27.43/31.37%, Ramachandran favored 92.90%; N443A/K454A, H417A/Y455A, and V442D disrupted caspase-7 binding; I55D/F58D/L59D abolished CaM interaction, caspase-7/8/9 modification, and apoptosis blockade in infected HeLa cells.",
+    "section_locator": "Results, Table 1 and Figure 4A-G, pages 8-11",
+    "data_accessions_or_code": [
+      "PDB:7WZS"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC9239266",
+      "file_path": "t3epedia/downloads/PMC9239266/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "When the hydrophobic residues I55, F58, and L59 involved in CopC binding to CaM were mutated into aspartic acid, the resulting triple mutant CopC lost the ability to interact with CaM",
+      "fields": {
+        "key_claim": {
+          "target_text": "the resulting triple mutant CopC lost the ability to interact with CaM and failed to modify its substrate caspases despite the presence of CaM (Fig. 4E and F).",
+          "page_number": 11
+        },
+        "effector_names": {
+          "target_text": "CopC",
+          "normalized": [
+            "CopC"
+          ],
+          "page_number": 11
+        },
+        "bacterial_species": {
+          "target_text": "C. violaceum 12472",
+          "normalized": "Chromobacterium violaceum strain 12472",
+          "page_number": 15
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Rwork/Rfree (%)b 27.43/31.37",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "caspase-7",
+          "normalized": [
+            "calmodulin (CaM)",
+            "caspase-7"
+          ],
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The C-lobe of CaM binds",
+          "normalized": "Ternary complex architecture mediating apo-CaM activation via CopC-NTD alpha1 (I55/F58/L59) and substrate recruitment via CopC-CTD ankyrin repeats",
+          "page_number": 11
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9239266-C5",
+    "paper_id": "PMC9239266",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.00690-22",
+    "pmid": "35446120",
+    "pmcid": "PMC9239266",
+    "title": "Calmodulin Binding Activates Chromobacterium CopC Effector to ADP-Riboxanate Host Apoptotic Caspases.",
+    "authors": [
+      "Liu Y",
+      "Zeng H",
+      "Hou Y",
+      "Li Z",
+      "Li L",
+      "Song X",
+      "Ding J",
+      "Shao F",
+      "Xu Y"
+    ],
+    "journal": "mBio",
+    "pub_date": "2022-04-21",
+    "pub_year": 2022,
+    "effector_names": [
+      "CopC"
+    ],
+    "bacterial_species": "Chromobacterium violaceum strain 12472",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "X-ray crystallography",
+      "in_vitro biochemical assay",
+      "293T cell infection",
+      "HeLa cell infection"
+    ],
+    "host_targets_or_substrates": [
+      "caspase-7",
+      "caspase-8"
+    ],
+    "biochemical_activity_or_function": "ART-like Rossmann fold catalytic domain requiring Glu325, Asp230, and Asp172 for arginine ADP-riboxanation",
+    "experimental_methods": [
+      "Dali structural homology search",
+      "site-directed mutagenesis",
+      "in_vitro ADP-riboxanation assay",
+      "bacterial infection and immunoblotting"
+    ],
+    "key_claim": "CopC-NTD contains an ART-like Rossmann fold with a His137-Phe183-Glu325 triad; single mutations E325A, D230A, or D172A abolish caspase-7/8 ADP-riboxanation in vitro and during infection and abrogate apoptosis inhibition in HeLa cells, whereas H137A and F183A/F207A retain activity.",
+    "quantitative_or_control_evidence": "Dali top-10 Z-scores were all below 4; E325A, D230A, and D172A completely abolished modification of caspase-7/8 in vitro and in infected 293T cells and failed to inhibit TNF-alpha plus CHX-induced apoptosis in HeLa cells, while H137A and F183A/F207A showed no apparent inhibition.",
+    "section_locator": "Results, Figure 5A-E, pages 11-13",
+    "data_accessions_or_code": [
+      "PDB:7WZS"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC9239266",
+      "file_path": "t3epedia/downloads/PMC9239266/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "harboring CopC D230A or D172A failed to inhibit the apoptotic pathway in HeLa cells (Fig. 5E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The mutant protein failed to inhibit signal-induced activation of the apoptotic program in C. violaceum-infected HeLa cells (Fig. 5E).",
+          "page_number": 13
+        },
+        "effector_names": {
+          "target_text": "CopC",
+          "normalized": [
+            "CopC"
+          ],
+          "page_number": 13
+        },
+        "bacterial_species": {
+          "target_text": "C. violaceum 12472",
+          "normalized": "Chromobacterium violaceum strain 12472",
+          "page_number": 15
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "H137A and F183A/F207A in the potential catalytic triad did not show an apparent inhibition of CopC modification of caspase-7/8",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "modification of caspase-7/8",
+          "normalized": [
+            "caspase-7",
+            "caspase-8"
+          ],
+          "page_number": 13
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "H-F-E (His137- Phe183-Glu325) rather than H-Y-E motif (Fig. 5B).",
+          "page_number": 13
+        }
+      }
+    }
+  }
+]

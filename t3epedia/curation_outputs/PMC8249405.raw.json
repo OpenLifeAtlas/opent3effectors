@@ -1,0 +1,312 @@
+[
+  {
+    "claim_id": "PMC8249405-C1",
+    "paper_id": "PMC8249405",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-021-24375-3",
+    "pmid": "34210966",
+    "pmcid": "PMC8249405",
+    "title": "Xanthomonas effector XopR hijacks host actin cytoskeleton via complex coacervation.",
+    "authors": ["Sun H", "Zhu X", "Li C", "Ma Z", "Han X", "Luo Y", "Yang L", "Yu J", "Miao Y"],
+    "journal": "Nature communications",
+    "pub_date": "2021-07-01",
+    "pub_year": 2021,
+    "effector_names": ["XopR"],
+    "bacterial_species": "Xanthomonas campestris pv. campestris strain 8004",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Arabidopsis thaliana"],
+    "assay_systems": ["Arabidopsis thaliana seedling flood- and dip-inoculation", "split-GFP live-cell translocation assay", "Lifeact-Venus cortical actin imaging"],
+    "host_targets_or_substrates": ["F-actin"],
+    "biochemical_activity_or_function": "Cumulative translocation to host plasma membrane and biphasic remodeling of cortical F-actin (early polymerization increase at 6-12 hpi, late T3SS-dependent bundling at 12-24 hpi)",
+    "experimental_methods": ["split-GFP effector translocation imaging", "confocal microscopy", "skewness and density quantification", "gene deletion", "Latrunculin B washout assay"],
+    "key_claim": "During X. campestris pv. campestris 8004 infection of Arabidopsis thaliana, T3SS-delivered XopR localizes to the host plasma membrane (weakly by 6 hpi, clearly by 12 hpi) and drives F-actin polymerization (6-12 hpi) followed by T3SS-dependent F-actin bundling (12-24 hpi).",
+    "quantitative_or_control_evidence": "Actin bundling was drastically attenuated with XccΔxopR and disappeared with the T3SS mutant XccΔhrcC (n = 50 images from ten seedlings; Fig. 1c-e, Supplementary Fig. 1d-f).",
+    "section_locator": "Results, Fig. 1a-e, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC8249405",
+      "file_path": "t3epedia/downloads/PMC8249405/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "Xcc-stimulated actin-bundling was drastically attenuated when using XccΔxopR (Fig. 1c, e and Supplementary Fig. 1d) and disappeared when using the T3SS mutant XccΔhrcC (Supplementary Fig. 1e, f).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Xcc-stimulated actin-bundling was drastically attenuated when using XccΔxopR (Fig. 1c, e and Supplementary Fig. 1d) and disappeared when using the T3SS mutant XccΔhrcC (Supplementary Fig. 1e, f).",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "XopR-GFP signals gradually increased and started to show weak PM localization at 6 h postinoculation (hpi) and a clear PM pattern at 12 hpi",
+          "normalized": ["XopR"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas campestris pv. campestris (Xcc) 8004 bacteria strain was used in this study.",
+          "normalized": "Xanthomonas campestris pv. campestris strain 8004",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "total F-actin density continued to increase from 6 to 12 hpi",
+          "normalized": ["F-actin"],
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "enhanced polymerization or reduced depolymerization during the early phase (6–12 hpi) and increased F-actin crosslinking during a later phase",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "n = 50 images from ten individual seedlings",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8249405-C2",
+    "paper_id": "PMC8249405",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-021-24375-3",
+    "pmid": "34210966",
+    "pmcid": "PMC8249405",
+    "title": "Xanthomonas effector XopR hijacks host actin cytoskeleton via complex coacervation.",
+    "authors": ["Sun H", "Zhu X", "Li C", "Ma Z", "Han X", "Luo Y", "Yang L", "Yu J", "Miao Y"],
+    "journal": "Nature communications",
+    "pub_date": "2021-07-01",
+    "pub_year": 2021,
+    "effector_names": ["XopR"],
+    "bacterial_species": "Xanthomonas campestris pv. campestris strain 8004",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Arabidopsis thaliana"],
+    "assay_systems": ["in_vitro purified recombinant protein biophysical assays"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Reversible, electrostatic- and N-terminal IDR-dependent liquid-liquid phase separation (LLPS) and salt-tunable multivalent oligomerization",
+    "experimental_methods": ["size exclusion chromatography", "surface plasmon resonance (SPR)", "fluorescence and electron microscopy", "surface forces apparatus (SFA)"],
+    "key_claim": "Positively charged recombinant XopR (pI = 10.77, net charge +23.8 at neutral pH) undergoes reversible, ionic-strength-dependent liquid-liquid phase separation driven primarily by its N-terminal IDR, shifting from monomers (300 mM NaCl) to trimers (150 mM NaCl) and multivalent oligomers (50 mM NaCl).",
+    "quantitative_or_control_evidence": "SFA adhesion force (Fad) of XopR coacervates decreased from −5.11 mN/m in 50 mM NaCl to −1.22 mN/m in 100 mM NaCl (Fig. 2c-f).",
+    "section_locator": "Results, Fig. 2b-f, page 4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC8249405",
+      "file_path": "t3epedia/downloads/PMC8249405/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "XopR was eluted as monomers at 300 mM NaCl, trimers at 150 mM NaCl saline, and multivalent oligomers at 50 mM NaCl (Fig. 2c).",
+      "fields": {
+        "key_claim": {
+          "target_text": "XopR was eluted as monomers at 300 mM NaCl, trimers at 150 mM NaCl saline, and multivalent oligomers at 50 mM NaCl (Fig. 2c).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "XopR LLPS is primarily dependent on the N-terminal IDR",
+          "normalized": ["XopR"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas campestris pv. campestris (Xcc) 8004 bacteria strain was used in this study.",
+          "normalized": "Xanthomonas campestris pv. campestris strain 8004",
+          "page_number": 13
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "XopR proteins form spherical droplets (Fig. 2d and Supplementary Fig. 3b) that undergo coalescence",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "An average Fad of −5.11 mN/m was detected in 50 mM NaCl saline, which was noticeably reduced to −1.22 mN/m in 100 mM NaCl.",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8249405-C3",
+    "paper_id": "PMC8249405",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-021-24375-3",
+    "pmid": "34210966",
+    "pmcid": "PMC8249405",
+    "title": "Xanthomonas effector XopR hijacks host actin cytoskeleton via complex coacervation.",
+    "authors": ["Sun H", "Zhu X", "Li C", "Ma Z", "Han X", "Luo Y", "Yang L", "Yu J", "Miao Y"],
+    "journal": "Nature communications",
+    "pub_date": "2021-07-01",
+    "pub_year": 2021,
+    "effector_names": ["XopR"],
+    "bacterial_species": "Xanthomonas campestris pv. campestris strain 8004",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Arabidopsis thaliana"],
+    "assay_systems": ["in_vitro SPR and phase-separation assay", "Arabidopsis thaliana 35S::AtFH6-GFP seedling infection with VA-TIRFM"],
+    "host_targets_or_substrates": ["AtFH1", "AtFH6"],
+    "biochemical_activity_or_function": "Direct binding, complex coacervation, and plasma-membrane nanoclustering/immobilization of Arabidopsis type I formins",
+    "experimental_methods": ["surface plasmon resonance (SPR)", "complex coacervation imaging", "VA-TIRFM single-particle tracking", "single-particle photobleaching"],
+    "key_claim": "XopR directly binds Arabidopsis type I formins AtFH1-FH1C and AtFH6-FH1C in vitro (forming complex coacervates with AtFH1-FH1C in 50 mM NaCl), and induces XopR- and T3SS-dependent clustering and confined diffusion of PM-localized AtFH6-GFP in Arabidopsis at 24 hpi.",
+    "quantitative_or_control_evidence": "AtFH6-GFP clustering and immobilization at 24 hpi were attenuated with XccΔxopR and abolished with XccΔhrcC (n = 454, 406, 650, and 636 puncta across mock, Xcc, XccΔhrcC, and XccΔxopR; Fig. 3a-e).",
+    "section_locator": "Results, Fig. 2g-h, Fig. 3a-e, pages 4-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC8249405",
+      "file_path": "t3epedia/downloads/PMC8249405/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Xcc-infection-triggered clustering and immobilization of AtFH6-GFP were both attenuated when using XccΔxopR and abolished with XccΔhrcC (Fig. 3a–d).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Xcc-infection-triggered clustering and immobilization of AtFH6-GFP were both attenuated when using XccΔxopR and abolished with XccΔhrcC (Fig. 3a–d).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "direct binding with XopR in vitro using the SPR system",
+          "normalized": ["XopR"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas campestris pv. campestris (Xcc) 8004 bacteria strain was used in this study.",
+          "normalized": "Xanthomonas campestris pv. campestris strain 8004",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "physical interaction between XopR and AtFH6-FH1C biochemically via SPR",
+          "normalized": ["AtFH1", "AtFH6"],
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "complex coacervation of XopR and AtFH1",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "n = 454, n = 406, n = 650, and n = 636 punctates",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8249405-C4",
+    "paper_id": "PMC8249405",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-021-24375-3",
+    "pmid": "34210966",
+    "pmcid": "PMC8249405",
+    "title": "Xanthomonas effector XopR hijacks host actin cytoskeleton via complex coacervation.",
+    "authors": ["Sun H", "Zhu X", "Li C", "Ma Z", "Han X", "Luo Y", "Yang L", "Yu J", "Miao Y"],
+    "journal": "Nature communications",
+    "pub_date": "2021-07-01",
+    "pub_year": 2021,
+    "effector_names": ["XopR"],
+    "bacterial_species": "Xanthomonas campestris pv. campestris strain 8004",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Arabidopsis thaliana"],
+    "assay_systems": ["in_vitro pyrene-actin polymerization assay (150 mM NaCl)", "in_vitro TIRF-actin polymerization assay"],
+    "host_targets_or_substrates": ["AtFH1", "actin"],
+    "biochemical_activity_or_function": "Biphasic, stoichiometry-dependent regulation of type I formin AtFH1-mediated actin nucleation (activation at low XopR:AtFH1 ratios, inhibition at high 16:1 ratio)",
+    "experimental_methods": ["pyrene-actin fluorescence kinetics assay", "TIRF-actin polymerization assay"],
+    "key_claim": "XopR regulates AtFH1-FH1C-mediated actin nucleation biphasically depending on stoichiometry, significantly elevating initial F-actin polymerization at XopR:AtFH1-FH1C ratios of 0.25:1 to 8:1 (robust promotion at 4:1) while inhibiting AtFH1-mediated nucleation at a 16:1 molar ratio.",
+    "quantitative_or_control_evidence": "In pyrene-actin assays (100 nM AtFH1-FH1C, 5 μM AtPRF1, 150 mM NaCl), polymerization increased from 0.25:1 to 8:1 and decreased at 16:1 (1600 nM XopR); in TIRF assays (10 nM AtFH1-FH1C), 4:1 promoted and 16:1 (160 nM XopR) inhibited formin nucleation (Fig. 3i, Fig. 4a-c).",
+    "section_locator": "Results, Fig. 3i, Fig. 4a-c, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC8249405",
+      "file_path": "t3epedia/downloads/PMC8249405/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "In the stoichiometry range of 0.25:1 to 8:1 of XopR-AtFH1-FH1C, the initial polymerization rate of F-actin by formin was elevated significantly, but decreased when the stoichiometry was increased to 16:1 (Fig. 3i and Supplementary Fig. 6a–c).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In the stoichiometry range of 0.25:1 to 8:1 of XopR-AtFH1-FH1C, the initial polymerization rate of F-actin by formin was elevated significantly, but decreased when the stoichiometry was increased to 16:1 (Fig. 3i and Supplementary Fig. 6a–c).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "XopR-AtFH1-FH1C",
+          "normalized": ["XopR"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas campestris pv. campestris (Xcc) 8004 bacteria strain was used in this study.",
+          "normalized": "Xanthomonas campestris pv. campestris strain 8004",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "AtFH1-mediated actin polymerization",
+          "normalized": ["AtFH1", "actin"],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "biphasic regulation of AtFH1 activities by XopR",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "showing an inhibitory effect on AtFH1 activity at a 16:1 molar ratio of XopR:AtFH1",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8249405-C5",
+    "paper_id": "PMC8249405",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41467-021-24375-3",
+    "pmid": "34210966",
+    "pmcid": "PMC8249405",
+    "title": "Xanthomonas effector XopR hijacks host actin cytoskeleton via complex coacervation.",
+    "authors": ["Sun H", "Zhu X", "Li C", "Ma Z", "Han X", "Luo Y", "Yang L", "Yu J", "Miao Y"],
+    "journal": "Nature communications",
+    "pub_date": "2021-07-01",
+    "pub_year": 2021,
+    "effector_names": ["XopR"],
+    "bacterial_species": "Xanthomonas campestris pv. campestris strain 8004",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Arabidopsis thaliana"],
+    "assay_systems": ["in_vitro TIRF and pyrene-based F-actin depolymerization assays", "Arabidopsis thaliana Lifeact-Venus Latrunculin B treatment during Xcc infection and XVE-XopR induction"],
+    "host_targets_or_substrates": ["F-actin", "AtADF3"],
+    "biochemical_activity_or_function": "Inhibition of AtADF3-mediated F-actin depolymerization dependent on XopR-IDR and its HH motif without direct binding to AtADF3",
+    "experimental_methods": ["TIRF-actin depolymerization assay", "pyrene-actin depolymerization assay", "surface plasmon resonance (SPR)", "Latrunculin B in vivo actin stability assay"],
+    "key_claim": "XopR potently inhibits AtADF3-mediated F-actin depolymerization via its N-terminal IDR and HH motif (without interacting directly with AtADF3) and renders Arabidopsis cortical F-actin more resistant to Latrunculin B-induced depolymerization during Xcc infection and XopR overexpression.",
+    "quantitative_or_control_evidence": "G-actin binding Kd by MST: EHWH2 = 16.5 ± 4.53 μM, HH = 73.94 ± 63 μM, WH2 >100 μM (n = 3); F-actin cosedimentation Kd: EHWH2 = 1.00 ± 0.06 μM, HH = 1.27 ± 0.05 μM; AtADF3 depolymerization assay used 100 nM XopR, 0.2 μM AtADF3, n = 6; LatB resistance quantified in n = 50 images from five seedlings (Fig. 5b-c, Fig. 6a-e).",
+    "section_locator": "Results, Fig. 5b-c, Fig. 6a-e, pages 9-11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC8249405",
+      "file_path": "t3epedia/downloads/PMC8249405/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "XopR displayed potent inhibition of AtADF3, which depends on XopR-IDR, specifically the HH motif (Fig. 6a, b and Supplementary Fig. 7b–i, k, l).",
+      "fields": {
+        "key_claim": {
+          "target_text": "XopR displayed potent inhibition of AtADF3, which depends on XopR-IDR, specifically the HH motif (Fig. 6a, b and Supplementary Fig. 7b–i, k, l).",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "XopR-IDR, specifically the HH motif",
+          "normalized": ["XopR"],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas campestris pv. campestris (Xcc) 8004 bacteria strain was used in this study.",
+          "normalized": "Xanthomonas campestris pv. campestris strain 8004",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "AtADF3-mediated depolymerization",
+          "normalized": ["F-actin", "AtADF3"],
+          "page_number": 10
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "no evidence of interaction between XopR and AtADF3 was detected",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "EHWH2 = 16.5 ± 4.53 μM, HH = 73.94 ± 63 μM, and WH2 >100 μM",
+          "page_number": 9
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "generated_at_utc": "2026-12-31T00:08:48.889427+00:00",
+  "total_reference_effectors": 370,
+  "with_uniprot_accession_and_sequence": 186,
+  "with_pdb_structure": 65,
+  "linked_to_t3epedia_vors": 206,
+  "linked_to_t3epreprints": 96,
+  "linked_to_allt3effectors_pangenome": 118,
+  "t3epedia_links_merged_into_uniprot": 28,
+  "t3epedia_only_new_effectors_added": 184,
+  "by_interaction_mode": {
+    "pathogen_animal": 226,
+    "pathogen_invertebrate": 2,
+    "pathogen_plant": 121,
+    "symbiont_mutualist": 21
+  },
+  "by_source_combination": {
+    "t3epedia_verified_vor": 184,
+    "t3epedia_verified_vor+uniprot_swissprot_reviewed": 22,
+    "uniprot_swissprot_reviewed": 164
+  },
+  "by_validation_criterion": {
+    "allelic_recognition_or_specificity_series": 72,
+    "biochemical_enzymatic_activity": 180,
+    "experimental_structure_or_complex": 58,
+    "host_target_interaction": 134,
+    "host_virulence_or_symbiosis_phenotype": 238,
+    "immune_modulation_or_recognition": 148,
+    "translocation_verified": 251
+  },
+  "unique_genera": 28,
+  "top_genera": {
+    "Salmonella": 81,
+    "Pseudomonas": 66,
+    "Chlamydia": 30,
+    "Ralstonia": 29,
+    "Shigella": 28,
+    "Burkholderia": 25,
+    "Xanthomonas": 25,
+    "Escherichia": 20,
+    "Yersinia": 11,
+    "Bradyrhizobium": 10,
+    "Sinorhizobium": 8,
+    "Citrobacter": 6,
+    "Edwardsiella": 6,
+    "Vibrio": 5,
+    "Erwinia": 4,
+    "Bordetella": 2,
+    "enteropathogenic": 2,
+    "Mycetohabitans": 2,
+    "Aeromonas": 1,
+    "Chromobacterium": 1
+  },
+  "outputs": {
+    "json": "reft3effectors/data/reft3effectors.json",
+    "fasta": "reft3effectors/data/reft3effectors.fasta",
+    "rubric": "reft3effectors/REFT3EFFECTORS_RUBRIC.md"
+  }
+}

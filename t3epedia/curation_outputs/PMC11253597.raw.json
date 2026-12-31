@@ -1,0 +1,474 @@
+[
+  {
+    "claim_id": "PMC11253597-C1",
+    "paper_id": "PMC11253597",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.01128-24",
+    "pmid": "38904384",
+    "pmcid": "PMC11253597",
+    "title": "Modulation of Salmonella virulence by a novel SPI-2 injectisome effector that interacts with the dystrophin-associated protein complex.",
+    "authors": [
+      "Xiu-Jun Yu",
+      "Haixia Xie",
+      "Yan Li",
+      "Mei Liu",
+      "Ruhong Hou",
+      "Alexander V. Predeus",
+      "Blanca M. Perez Sepulveda",
+      "Jay C. D. Hinton",
+      "David W. Holden",
+      "Teresa L. M. Thurston"
+    ],
+    "journal": "mBio",
+    "pub_date": "2024-06-21",
+    "pub_year": 2024,
+    "effector_names": [
+      "SseM",
+      "D24359_01053",
+      "STM2779"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Enteritidis strain D24359",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro SPI-2-inducing MgM-MES pH 5.0 culture",
+      "gatekeeper hypersecretion mutant secretome LC-MS/MS",
+      "comparative genomics across 834 Enterobase genomes"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Newly identified conserved SPI-2 injectisome-secreted effector protein (103 amino acids)",
+    "experimental_methods": [
+      "lambda Red mutagenesis",
+      "SDS-PAGE",
+      "mass spectrometry proteomics",
+      "BLAST/Enterobase comparative genomics"
+    ],
+    "key_claim": "Secretomic profiling of the gatekeeper hypersecretion mutant delta-spiC versus the SPI-2 null mutant delta-spiCssaC in Salmonella enterica serovar Enteritidis strain D24359 identified a previously uncharacterized 103-amino-acid effector, SseM (D24359_01053), homologous to STM2779 in S. Typhimurium LT2.",
+    "quantitative_or_control_evidence": "SseM (D24359_01053) showed ion score 1,050 (7 distinct peptides) in delta-spiC vs 150 (3 peptides) in delta-spiCssaC (ratio 7.0) in Expt. 1, and 1,788 (7 peptides) vs 0 (ratio infinity) in Expt. 2; 22 known SPI-2 effectors were co-identified; 95 identical residues with STM2779.",
+    "section_locator": "Results, Discovery of SPI-2 injectisome effector SseM by proteomic analysis, Table 1, Figure 1A-D, pages 3-5",
+    "data_accessions_or_code": [
+      "D24359_01053",
+      "STM2779",
+      "ENA:ERR037572",
+      "https://github.com/apredeus/D24359"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC11253597",
+      "file_path": "t3epedia/downloads/PMC11253597/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "From two experiments, we identified 22 known SPI-2 effectors and one previously unidentified effector D24359_01053 (Table 1; Fig. 1B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "effectors and one previously unidentified effector D24359_01053 (Table 1; Fig. 1B).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "We named this effector SseM",
+          "normalized": [
+            "SseM",
+            "D24359_01053",
+            "STM2779"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "invasive non-typhoidal Salmonella Enteritidis strain D24359",
+          "normalized": "Salmonella enterica serovar Enteritidis strain D24359",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "SseM D24359_01053 1,050 (7) 150 (3) 7.0 1,788 (7) 0",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "D24359_01053 consists of 103 amino acids.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11253597-C2",
+    "paper_id": "PMC11253597",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.01128-24",
+    "pmid": "38904384",
+    "pmcid": "PMC11253597",
+    "title": "Modulation of Salmonella virulence by a novel SPI-2 injectisome effector that interacts with the dystrophin-associated protein complex.",
+    "authors": [
+      "Xiu-Jun Yu",
+      "Haixia Xie",
+      "Yan Li",
+      "Mei Liu",
+      "Ruhong Hou",
+      "Alexander V. Predeus",
+      "Blanca M. Perez Sepulveda",
+      "Jay C. D. Hinton",
+      "David W. Holden",
+      "Teresa L. M. Thurston"
+    ],
+    "journal": "mBio",
+    "pub_date": "2024-06-21",
+    "pub_year": 2024,
+    "effector_names": [
+      "SseM"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus",
+      "Gallus gallus"
+    ],
+    "assay_systems": [
+      "in_vitro MgM-MES pH 5.0 to pH 7.2 secretion assay",
+      "HeLa cell infection translocation assay",
+      "confocal immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "SPI-2 injectisome-secreted and host-translocated effector encoded bicistronically with pipB2 from an ATG start codon",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "pH-shift secretion assay",
+      "Triton X-100 cell fractionation",
+      "immunoblotting",
+      "confocal microscopy"
+    ],
+    "key_claim": "SseM is expressed bicistronically with pipB2 from an ATG start codon (103 residues) under SsrAB control, secreted upon pH shift in an ssaV-dependent manner, and translocated into infected HeLa cells via the SPI-2 injectisome.",
+    "quantitative_or_control_evidence": "Secreted SseM was detected in wt but not delta-ssaV cultures; translocated SseM was 7.50 +/- 1.18 times higher in the delta-sseM strain carrying psseM than in wt (mean of 3 biological repeats +/- SD; P = 0.011); translocated SseM-HA was detected in wt- but not delta-ssaV-infected HeLa cells.",
+    "section_locator": "Results, Expression, secretion, and translocation of SseM, Figure 2A-F, pages 3-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC11253597",
+      "file_path": "t3epedia/downloads/PMC11253597/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "demonstrate that SseM is translocated into the host cell via the SPI-2 injectisome.",
+      "fields": {
+        "key_claim": {
+          "target_text": "demonstrate that SseM is translocated into the host cell via the SPI-2 injectisome.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "Translocated SseM-HA was detected with an anti-HA epitope",
+          "normalized": [
+            "SseM"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium 12023 wt",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "7.50 ± 1.18 times more was detected in the mutant strain",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the data indicate that sseM and pipB2 are bicistronic, with their expression activated by",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11253597-C3",
+    "paper_id": "PMC11253597",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.01128-24",
+    "pmid": "38904384",
+    "pmcid": "PMC11253597",
+    "title": "Modulation of Salmonella virulence by a novel SPI-2 injectisome effector that interacts with the dystrophin-associated protein complex.",
+    "authors": [
+      "Xiu-Jun Yu",
+      "Haixia Xie",
+      "Yan Li",
+      "Mei Liu",
+      "Ruhong Hou",
+      "Alexander V. Predeus",
+      "Blanca M. Perez Sepulveda",
+      "Jay C. D. Hinton",
+      "David W. Holden",
+      "Teresa L. M. Thurston"
+    ],
+    "journal": "mBio",
+    "pub_date": "2024-06-21",
+    "pub_year": 2024,
+    "effector_names": [
+      "SseM",
+      "SseMSEN"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus",
+      "Gallus gallus"
+    ],
+    "assay_systems": [
+      "HeLa stable cell line GFP-trap IP-MS",
+      "HEK293 cell transient transfection Flag IP-MS",
+      "HeLa cell infection endogenous co-IP"
+    ],
+    "host_targets_or_substrates": [
+      "SNTB2 (beta-2-syntrophin)",
+      "UTRN (utrophin)",
+      "DMD (dystrophin)",
+      "CTNNAL1 (alpha-catulin)",
+      "DTNA (alpha-dystrobrevin)",
+      "DTNB (beta-dystrobrevin)"
+    ],
+    "biochemical_activity_or_function": "Interacts with host dystrophin-associated protein complex (DAPC) signalosome components, including beta-2-syntrophin and alpha-dystrobrevin, during infection",
+    "experimental_methods": [
+      "GFP-trap immunoprecipitation",
+      "anti-Flag affinity purification",
+      "LC-MS/MS",
+      "endogenous anti-SseM co-immunoprecipitation",
+      "immunoblotting"
+    ],
+    "key_claim": "SseM co-purifies with five dystrophin-associated protein complex (DAPC) components in human cells, and bacterially translocated SseM co-immunoprecipitates endogenous beta-2-syntrophin and alpha-dystrobrevin in infected HeLa cells.",
+    "quantitative_or_control_evidence": "SNTB2 (Q13425) ion score 4,530 (19 peptides) vs 0 (GFP), 1,945 (18) vs 0 (GFP), and 2,086 (15) vs 0 (Flag::SpvD); DTNA and SNTB2 co-IPed from wt- and delta-sseM psseM-infected HeLa cells but not delta-sseM-infected cells; GFP::SseMSEN also bound both targets.",
+    "section_locator": "Results, SseM interacts with beta-2-syntrophin and its associated proteins, Table 2, Figure 3A-B, pages 5-7",
+    "data_accessions_or_code": [
+      "UniProt:Q13425",
+      "UniProt:P46939",
+      "UniProt:P11532",
+      "UniProt:Q9UBT7",
+      "UniProt:Q9Y4J8",
+      "UniProt:O60941"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC11253597",
+      "file_path": "t3epedia/downloads/PMC11253597/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "translocated SseM interacts with β-2-syntrophin and α-dystrobrevin in physiological conditions.",
+      "fields": {
+        "key_claim": {
+          "target_text": "translocated SseM interacts with β-2-syntrophin and α-dystrobrevin in physiological conditions.",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "Like GFP::SseM, GFP:: SseMSEN also interacted with β-2-syntrophin and",
+          "normalized": [
+            "SseM",
+            "SseMSEN"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium 12023 wt",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "β-2-Syntrophin SNTB2 Q13425 4,530 (19) 0 1,945 (18) 0 2,086 (15) 0",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "β-2-Syntrophin, utrophin/dystrophin,",
+          "normalized": [
+            "SNTB2 (beta-2-syntrophin)",
+            "UTRN (utrophin)",
+            "DMD (dystrophin)",
+            "CTNNAL1 (alpha-catulin)",
+            "DTNA (alpha-dystrobrevin)",
+            "DTNB (beta-dystrobrevin)"
+          ],
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11253597-C4",
+    "paper_id": "PMC11253597",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.01128-24",
+    "pmid": "38904384",
+    "pmcid": "PMC11253597",
+    "title": "Modulation of Salmonella virulence by a novel SPI-2 injectisome effector that interacts with the dystrophin-associated protein complex.",
+    "authors": [
+      "Xiu-Jun Yu",
+      "Haixia Xie",
+      "Yan Li",
+      "Mei Liu",
+      "Ruhong Hou",
+      "Alexander V. Predeus",
+      "Blanca M. Perez Sepulveda",
+      "Jay C. D. Hinton",
+      "David W. Holden",
+      "Teresa L. M. Thurston"
+    ],
+    "journal": "mBio",
+    "pub_date": "2024-06-21",
+    "pub_year": 2024,
+    "effector_names": [
+      "SseM"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus",
+      "Gallus gallus"
+    ],
+    "assay_systems": [
+      "HEK293 cell transient transfection GFP-trap co-IP",
+      "CRISPR/Cas9 SNTB2 knockout HEK293 cells (KO1 and KO2)",
+      "HeLa cell infection co-IP"
+    ],
+    "host_targets_or_substrates": [
+      "SNTB2 (beta-2-syntrophin PDZ domain)",
+      "DTNA (alpha-dystrobrevin)"
+    ],
+    "biochemical_activity_or_function": "C-terminal RETDV PDZ-binding motif (PBM) binds the PDZ domain of host beta-2-syntrophin to bridge interaction with alpha-dystrobrevin",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "CRISPR/Cas9 gene knockout",
+      "GFP-trap co-immunoprecipitation",
+      "immunoblotting",
+      "AlphaFold Colab Multimer modeling"
+    ],
+    "key_claim": "SseM binds the PDZ domain of beta-2-syntrophin via its C-terminal RETDV PDZ-binding motif (PBM), and beta-2-syntrophin is required to bridge the interaction between SseM and alpha-dystrobrevin.",
+    "quantitative_or_control_evidence": "GFP::SseMRE2A, GFP::SseMT101A, GFP::SseMV103A, GFP::SseM-HA, and translocated SseMV103A all failed to co-IP SNTB2 and DTNA; SNTB2 knockout (two gRNAs, g361 and g363) abolished DTNA co-IP with GFP::SseM; SNTB2 GLGI125-128AAAA, H176Y, and H176V abolished SseM binding while retaining DTNA binding.",
+    "section_locator": "Results, A PDZ domain-binding motif of SseM and PDZ domain of beta-2-syntrophin are essential for interaction between SseM and beta-2-syntrophin, Figure 3B-G, pages 7-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC11253597",
+      "file_path": "t3epedia/downloads/PMC11253597/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "Taken together, the data demonstrate that the PBM of SseM and PDZ domain of β-2-syntrophin are essential for the interaction between SseM and β-2-syntrophin.",
+      "fields": {
+        "key_claim": {
+          "target_text": "and PDZ domain of β-2-syntrophin are essential for the interaction between SseM and",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "SseM indeed has a RETDV sequence at its C-terminus",
+          "normalized": [
+            "SseM"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium 12023 wt",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "GFP::SseMRE2A, GFP::SseMT101A, and GFP::SseMV103A",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "125GLGI128 or H176 of β-2-syntrophin",
+          "normalized": [
+            "SNTB2 (beta-2-syntrophin PDZ domain)",
+            "DTNA (alpha-dystrobrevin)"
+          ],
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11253597-C5",
+    "paper_id": "PMC11253597",
+    "claim_type": "primary_experimental",
+    "doi": "10.1128/mbio.01128-24",
+    "pmid": "38904384",
+    "pmcid": "PMC11253597",
+    "title": "Modulation of Salmonella virulence by a novel SPI-2 injectisome effector that interacts with the dystrophin-associated protein complex.",
+    "authors": [
+      "Xiu-Jun Yu",
+      "Haixia Xie",
+      "Yan Li",
+      "Mei Liu",
+      "Ruhong Hou",
+      "Alexander V. Predeus",
+      "Blanca M. Perez Sepulveda",
+      "Jay C. D. Hinton",
+      "David W. Holden",
+      "Teresa L. M. Thurston"
+    ],
+    "journal": "mBio",
+    "pub_date": "2024-06-21",
+    "pub_year": 2024,
+    "effector_names": [
+      "SseM",
+      "SseMSEN"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus",
+      "Gallus gallus"
+    ],
+    "assay_systems": [
+      "BALB/c mouse intraperitoneal mixed infection competitive index assay",
+      "primary murine bone marrow-derived macrophage (BMDM) replication assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Restrains systemic bacterial growth in mice (PBM-dependent) and intracellular replication in macrophages",
+    "experimental_methods": [
+      "mouse competitive index (CI) infection",
+      "gentamicin protection CFU plating assay",
+      "genetic complementation",
+      "single-sample t-test and one-way ANOVA with Dunnett's test"
+    ],
+    "key_claim": "Loss of SseM conferred a PBM-dependent competitive growth advantage in systemic mouse infection and enhanced intracellular replication in primary bone marrow-derived macrophages (BMDMs), demonstrating that SseM restrains Salmonella growth in vivo and in macrophages.",
+    "quantitative_or_control_evidence": "Spleen CI at 72 h post-inoculation: delta-sseM vs wt::Km = 1.800 +/- 0.558 (P = 0.002); complemented by psseM (CI = 0.842 +/- 0.196, P = 0.136) and psseMSEN (CI = 0.885 +/- 0.215, P = 0.296), but not psseM-HA (CI = 2.137 +/- 0.979, P = 0.039) or psseMV103A (CI = 1.394 +/- 0.253, P = 0.024). BMDM 24h/2h fold increase (n = 3): wt 10.04 +/- 1.05, delta-sseM 15.10 +/- 1.32, positive control delta-steC 17.50 +/- 1.25.",
+    "section_locator": "Results, SseM modulates in vivo virulence and intracellular Salmonella growth, Figure 4A-B, pages 9-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC11253597",
+      "file_path": "t3epedia/downloads/PMC11253597/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "This result demonstrates that SseM restrains intramacrophage bacterial growth.",
+      "fields": {
+        "key_claim": {
+          "target_text": "This result demonstrates that SseM restrains intramacrophage bacterial growth.",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "the ΔsseM mutant strain significantly outcompeted the wt::Km strain",
+          "normalized": [
+            "SseM",
+            "SseMSEN"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium 12023 wt",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the ΔsseM mutant strain significantly outcompeted the wt::Km strain (CI = 1.800 ± 0.558).",
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SseM modulates the growth of Salmonella",
+          "page_number": 9
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,789 @@
+[
+  {
+    "claim_id": "PMC11685577-C1",
+    "paper_id": "PMC11685577",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-024-78913-2",
+    "pmid": "39738104",
+    "pmcid": "PMC11685577",
+    "title": "A new type III effector from Bradyrhizobium sp. DOA9 encoding a putative SUMO-protease blocks nodulation in Arachis hypogaea L.",
+    "authors": [
+      "Beedou Aphaiso",
+      "Pongdet Piromyou",
+      "Pakpoom Boonchuen",
+      "Pongpan Songwattana",
+      "Jenjira Wongdee",
+      "Teerana Greetatorn",
+      "Kamonluck Teamtisong",
+      "Alicia Camuel",
+      "Panlada Tittabutr",
+      "Nantakorn Boonkerd",
+      "Eric Giraud",
+      "Neung Teaumroong"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2024-12-30",
+    "pub_year": 2024,
+    "effector_names": [
+      "p0903",
+      "SkP48",
+      "p0490",
+      "p0871"
+    ],
+    "bacterial_species": "Bradyrhizobium sp. DOA9",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Aeschynomene americana",
+      "Arachis hypogaea"
+    ],
+    "assay_systems": [
+      "Arachis hypogaea cv. KK5 Leonard jar nodulation assay",
+      "acetylene reduction assay (ARA)",
+      "confocal laser scanning microscopy (SYTO9/PI/calcofluor staining)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Putative SUMO-protease (ULP-domain) type III effectors p0903 and SkP48 (but not p0490 or p0871) negatively regulate symbiotic nodulation, nitrogenase activity, plant biomass, and bacteroid viability in Arachis hypogaea",
+    "experimental_methods": [
+      "double homologous recombination gene deletion",
+      "plant nodulation assay",
+      "acetylene reduction assay (ARA)",
+      "live/dead confocal microscopy"
+    ],
+    "key_claim": "Deleting either putative SUMO-protease effector SkP48 or p0903 in Bradyrhizobium sp. DOA9 relieves T3SS-dependent restriction of peanut (Arachis hypogaea cv. KK5) symbiosis, increasing nodule number, ARA nitrogenase activity, plant dry weight, and living bacteroids similarly to the T3SS mutant DOA9-\u03a9rhcN, whereas \u0394p0490 and \u0394p0871 behave like wild-type DOA9.",
+    "quantitative_or_control_evidence": "At 30 dpi on KK5 (n=10 plants; n=5 for ARA; Tukey's test, P <= 0.001), DOA9-\u0394SkP48 and DOA9-\u0394p0903 significantly increased nodule number, ARA activity, and dry weight relative to WT DOA9, DOA9-\u0394p0490, DOA9-\u0394p0871, and even Bradyrhizobium arachidis LMG26795 (whose T3SS mutant LMG26795-\u03a9rhcN showed no significant difference from WT LMG26795).",
+    "section_locator": "Results, Figure 3a-d, pages 3-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC11685577",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11685577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "In contrast, the other two mutants, DOA9-\u0394SkP48 and DOA9-\u0394p0903, behave as DOA9- \u2126rhcN, which increases the nodule number, ARA activity, and plant dry weight.",
+      "fields": {
+        "key_claim": {
+          "target_text": "In contrast, the other two mutants, DOA9-\u0394SkP48 and DOA9-\u0394p0903, behave as DOA9- \u2126rhcN, which increases the nodule number, ARA activity, and plant dry weight.",
+          "page_number": 4,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3787,
+            "width": 0.6758,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.3751,
+              "y": 0.3787,
+              "width": 0.5592,
+              "height": 0.0208
+            },
+            {
+              "x": 0.2585,
+              "y": 0.3916,
+              "width": 0.5168,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "p0490, p0871, SkP48, and p0903",
+          "normalized": [
+            "p0903",
+            "SkP48",
+            "p0490",
+            "p0871"
+          ],
+          "page_number": 11,
+          "box": {
+            "x": 0.414,
+            "y": 0.7193,
+            "width": 0.3265,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.414,
+              "y": 0.7193,
+              "width": 0.3265,
+              "height": 0.0208
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Bradyrhizobium sp. DOA9",
+          "normalized": "Bradyrhizobium sp. DOA9",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.4095,
+            "width": 0.1731,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.4095,
+              "width": 0.1731,
+              "height": 0.0188
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "significantly different at the 0.1% level (P\u22640.001, according to Tukey\u2019s test), with a sample size of n=10, except for ARA activity, where n=5.",
+          "page_number": 5,
+          "box": {
+            "x": 0.2585,
+            "y": 0.8503,
+            "width": 0.6651,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.3751,
+              "y": 0.8503,
+              "width": 0.5485,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2585,
+              "y": 0.863,
+              "width": 0.3114,
+              "height": 0.0208
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11685577-C2",
+    "paper_id": "PMC11685577",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-024-78913-2",
+    "pmid": "39738104",
+    "pmcid": "PMC11685577",
+    "title": "A new type III effector from Bradyrhizobium sp. DOA9 encoding a putative SUMO-protease blocks nodulation in Arachis hypogaea L.",
+    "authors": [
+      "Beedou Aphaiso",
+      "Pongdet Piromyou",
+      "Pakpoom Boonchuen",
+      "Pongpan Songwattana",
+      "Jenjira Wongdee",
+      "Teerana Greetatorn",
+      "Kamonluck Teamtisong",
+      "Alicia Camuel",
+      "Panlada Tittabutr",
+      "Nantakorn Boonkerd",
+      "Eric Giraud",
+      "Neung Teaumroong"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2024-12-30",
+    "pub_year": 2024,
+    "effector_names": [
+      "p0903"
+    ],
+    "bacterial_species": "Bradyrhizobium sp. DOA9",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Aeschynomene americana",
+      "Arachis hypogaea"
+    ],
+    "assay_systems": [
+      "Arachis hypogaea cv. KK5, TN9, KS2, and SK38 Leonard jar nodulation assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Restricts nodule number, nitrogen fixation efficiency, bacterial viability, and plant growth across four tested peanut cultivars",
+    "experimental_methods": [
+      "gene deletion mutagenesis",
+      "genetic complementation (pMG103-p0903-8xHis-npt2-cefo)",
+      "multi-cultivar plant nodulation assay"
+    ],
+    "key_claim": "Putative SUMO-protease p0903 restricts nodulation across all four tested Arachis hypogaea cultivars (KK5, TN9, KS2, and SK38) at 30 dpi, and re-introducing p0903 into DOA9-\u0394p0903 restores the wild-type DOA9 low-nodulation phenotype across all four cultivars.",
+    "quantitative_or_control_evidence": "At 30 dpi (n=6 plants per cultivar; Tukey's test, P <= 0.001), DOA9-\u0394p0903 markedly increased nodule numbers per plant compared to WT DOA9 and complemented strain \u0394p0903+p0903 in KK5, TN9, KS2, and SK38 (restoration of WT-like bacterial viability observed in all cultivars except TN9).",
+    "section_locator": "Results, Figure 4a-d, pages 4 and 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC11685577",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11685577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "When the p0903 gene was re-introduced into the DOA9-\u2206p0903 mutant, the complemented strain \u2206p0903+p0903 exhibited nodulation patterns similar to the DOA9 strain across four peanut cultivars",
+      "fields": {
+        "key_claim": {
+          "target_text": "When the p0903 gene was re-introduced into the DOA9-\u2206p0903 mutant, the complemented strain \u2206p0903+p0903 exhibited nodulation patterns similar to the DOA9 strain across four peanut cultivars",
+          "page_number": 4,
+          "box": {
+            "x": 0.2585,
+            "y": 0.7136,
+            "width": 0.6758,
+            "height": 0.0463
+          },
+          "rects": [
+            {
+              "x": 0.6778,
+              "y": 0.7136,
+              "width": 0.2566,
+              "height": 0.0208
+            },
+            {
+              "x": 0.2585,
+              "y": 0.7264,
+              "width": 0.6758,
+              "height": 0.0208
+            },
+            {
+              "x": 0.2585,
+              "y": 0.7393,
+              "width": 0.2932,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "p0903",
+          "normalized": [
+            "p0903"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.7423,
+            "y": 0.7136,
+            "width": 0.0439,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.7423,
+              "y": 0.7136,
+              "width": 0.0439,
+              "height": 0.0208
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Bradyrhizobium sp. DOA9",
+          "normalized": "Bradyrhizobium sp. DOA9",
+          "page_number": 6,
+          "box": {
+            "x": 0.4784,
+            "y": 0.519,
+            "width": 0.1664,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.4784,
+              "y": 0.519,
+              "width": 0.1664,
+              "height": 0.0208
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "P\u22640.001, according to Tukey\u2019s test, with a sample size of n=6",
+          "page_number": 6,
+          "box": {
+            "x": 0.2585,
+            "y": 0.5575,
+            "width": 0.6612,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.7229,
+              "y": 0.5575,
+              "width": 0.1968,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2585,
+              "y": 0.5701,
+              "width": 0.2003,
+              "height": 0.0208
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11685577-C3",
+    "paper_id": "PMC11685577",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-024-78913-2",
+    "pmid": "39738104",
+    "pmcid": "PMC11685577",
+    "title": "A new type III effector from Bradyrhizobium sp. DOA9 encoding a putative SUMO-protease blocks nodulation in Arachis hypogaea L.",
+    "authors": [
+      "Beedou Aphaiso",
+      "Pongdet Piromyou",
+      "Pakpoom Boonchuen",
+      "Pongpan Songwattana",
+      "Jenjira Wongdee",
+      "Teerana Greetatorn",
+      "Kamonluck Teamtisong",
+      "Alicia Camuel",
+      "Panlada Tittabutr",
+      "Nantakorn Boonkerd",
+      "Eric Giraud",
+      "Neung Teaumroong"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2024-12-30",
+    "pub_year": 2024,
+    "effector_names": [
+      "p0903"
+    ],
+    "bacterial_species": "Bradyrhizobium sp. DOA9",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Aeschynomene americana",
+      "Arachis hypogaea"
+    ],
+    "assay_systems": [
+      "Bradyrhizobium sp. DOA9 pure-culture flavonoid induction (AG medium)",
+      "Bradyrhizobium arachidis LMG26795 pure-culture flavonoid induction (AG medium)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Transcriptionally inducible by the legume root-exudate flavonoid naringenin",
+    "experimental_methods": [
+      "flavonoid induction (20 uM naringenin or genistein)",
+      "qRT-PCR (-ddCt normalized to 16S rRNA)"
+    ],
+    "key_claim": "In pure bacterial culture, expression of the putative T3E gene p0903 in Bradyrhizobium sp. DOA9 is upregulated 3.59-fold by 20 uM naringenin relative to uninduced DMSO control, whereas 20 uM genistein causes no significant change (while both flavonoids significantly induce rhcN in B. arachidis LMG26795).",
+    "quantitative_or_control_evidence": "p0903 transcript expression increased 3.59-fold with 20 uM naringenin compared to DMSO negative control (3 biological replicates, >=3 PCR amplifications per sample), with no significant difference under 20 uM genistein.",
+    "section_locator": "Results, page 4; Methods, page 12 (citing Fig. S7a-b)",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC11685577",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11685577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Compared to the control, the expression of the p0903 gene was upregulated 3.59-fold when induced with naringenin, but showed no significant difference when induced with genistein",
+      "fields": {
+        "key_claim": {
+          "target_text": "Compared to the control, the expression of the p0903 gene was upregulated 3.59-fold when induced with naringenin, but showed no significant difference when induced with genistein",
+          "page_number": 4,
+          "box": {
+            "x": 0.2585,
+            "y": 0.867,
+            "width": 0.6758,
+            "height": 0.0463
+          },
+          "rects": [
+            {
+              "x": 0.5652,
+              "y": 0.867,
+              "width": 0.3691,
+              "height": 0.0208
+            },
+            {
+              "x": 0.2585,
+              "y": 0.8799,
+              "width": 0.6758,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2585,
+              "y": 0.8927,
+              "width": 0.0932,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "p0903",
+          "normalized": [
+            "p0903"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.8578,
+            "y": 0.867,
+            "width": 0.0439,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.8578,
+              "y": 0.867,
+              "width": 0.0439,
+              "height": 0.0208
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "DOA9",
+          "normalized": "Bradyrhizobium sp. DOA9",
+          "page_number": 4,
+          "box": {
+            "x": 0.3177,
+            "y": 0.3661,
+            "width": 0.05,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3177,
+              "y": 0.3661,
+              "width": 0.05,
+              "height": 0.0206
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "upregulated 3.59-fold when induced with naringenin",
+          "page_number": 4,
+          "box": {
+            "x": 0.2853,
+            "y": 0.8799,
+            "width": 0.3333,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2853,
+              "y": 0.8799,
+              "width": 0.3333,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11685577-C4",
+    "paper_id": "PMC11685577",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-024-78913-2",
+    "pmid": "39738104",
+    "pmcid": "PMC11685577",
+    "title": "A new type III effector from Bradyrhizobium sp. DOA9 encoding a putative SUMO-protease blocks nodulation in Arachis hypogaea L.",
+    "authors": [
+      "Beedou Aphaiso",
+      "Pongdet Piromyou",
+      "Pakpoom Boonchuen",
+      "Pongpan Songwattana",
+      "Jenjira Wongdee",
+      "Teerana Greetatorn",
+      "Kamonluck Teamtisong",
+      "Alicia Camuel",
+      "Panlada Tittabutr",
+      "Nantakorn Boonkerd",
+      "Eric Giraud",
+      "Neung Teaumroong"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2024-12-30",
+    "pub_year": 2024,
+    "effector_names": [
+      "p0903"
+    ],
+    "bacterial_species": "Bradyrhizobium sp. DOA9",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Aeschynomene americana",
+      "Arachis hypogaea"
+    ],
+    "assay_systems": [
+      "Arachis hypogaea cv. KK5 Leonard jar nodulation assay",
+      "acetylene reduction assay (ARA)",
+      "confocal laser scanning microscopy (SYTO9/PI/calcofluor staining)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "C-terminal ULP domain (including putative catalytic residues D728 and C763) partially accounts for nodulation restriction and mediates bacteroid cell death in nodules, while other domains also contribute",
+    "experimental_methods": [
+      "ULP domain deletion",
+      "site-directed mutagenesis (D728A, C763A)",
+      "genetic complementation",
+      "plant nodulation assay",
+      "ARA assay",
+      "SPAD chlorophyll measurement",
+      "live/dead confocal microscopy"
+    ],
+    "key_claim": "Complementing DOA9-\u0394p0903 with a ULP-deleted variant (p0903-ULP-lack) or catalytic-core point mutants (p0903-D728A, p0903-C763A) yields an intermediate nodule number between DOA9-\u0394p0903 and WT DOA9/\u0394p0903+p0903 and prevents WT-like bacteroid death, while chlorophyll content, plant dry weight, and ARA remain statistically similar to WT/WT-complemented strains.",
+    "quantitative_or_control_evidence": "At 30 dpi on KK5 (n=10 plants; n=5 for ARA; Tukey's test, P <= 0.01), \u0394p0903+p0903-ULP-lack, \u0394p0903+p0903-D728A, and \u0394p0903+p0903-C763A produced intermediate nodule numbers compared to DOA9-\u0394p0903 and \u0394p0903+p0903, showed higher bacteroid viability inside nodules (confocal SYTO9/PI staining), and showed no significant differences in chlorophyll, biomass, or ARA vs WT DOA9 or \u0394p0903+p0903.",
+    "section_locator": "Results, Figure 5a-f, pages 6-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC11685577",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11685577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "presented an intermediate phenotype in terms of the number of nodules compared with DOA9-\u2206p0903 and DOA9-\u2206p0903 complemented with the wild-type form of p0903 (\u2206p0903+p0903).",
+      "fields": {
+        "key_claim": {
+          "target_text": "presented an intermediate phenotype in terms of the number of nodules compared with DOA9-\u2206p0903 and DOA9-\u2206p0903 complemented with the wild-type form of p0903 (\u2206p0903+p0903).",
+          "page_number": 6,
+          "box": {
+            "x": 0.2585,
+            "y": 0.8277,
+            "width": 0.6758,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.3091,
+              "y": 0.8277,
+              "width": 0.6252,
+              "height": 0.0208
+            },
+            {
+              "x": 0.2585,
+              "y": 0.8405,
+              "width": 0.535,
+              "height": 0.0208
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "p0903-D728A and p0903-C763A",
+          "normalized": [
+            "p0903"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.2575,
+            "y": 0.7894,
+            "width": 0.1199,
+            "height": 0.0591
+          },
+          "rects": [
+            {
+              "x": 0.2575,
+              "y": 0.7894,
+              "width": 0.1199,
+              "height": 0.0208
+            },
+            {
+              "x": 0.2585,
+              "y": 0.8279,
+              "width": 0.0542,
+              "height": 0.0206
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "DOA9",
+          "normalized": "Bradyrhizobium sp. DOA9",
+          "page_number": 6,
+          "box": {
+            "x": 0.446,
+            "y": 0.8022,
+            "width": 0.0978,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.446,
+              "y": 0.8022,
+              "width": 0.0978,
+              "height": 0.0208
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "significantly different at the 1% level (P\u22640.01, according to Tukey\u2019s test), with a sample size of n=10, except for ARA activity, where n=5.",
+          "page_number": 7,
+          "box": {
+            "x": 0.2585,
+            "y": 0.7992,
+            "width": 0.6644,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.4482,
+              "y": 0.7992,
+              "width": 0.4747,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2585,
+              "y": 0.8118,
+              "width": 0.3672,
+              "height": 0.0208
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11685577-C5",
+    "paper_id": "PMC11685577",
+    "claim_type": "primary_experimental",
+    "doi": "10.1038/s41598-024-78913-2",
+    "pmid": "39738104",
+    "pmcid": "PMC11685577",
+    "title": "A new type III effector from Bradyrhizobium sp. DOA9 encoding a putative SUMO-protease blocks nodulation in Arachis hypogaea L.",
+    "authors": [
+      "Beedou Aphaiso",
+      "Pongdet Piromyou",
+      "Pakpoom Boonchuen",
+      "Pongpan Songwattana",
+      "Jenjira Wongdee",
+      "Teerana Greetatorn",
+      "Kamonluck Teamtisong",
+      "Alicia Camuel",
+      "Panlada Tittabutr",
+      "Nantakorn Boonkerd",
+      "Eric Giraud",
+      "Neung Teaumroong"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2024-12-30",
+    "pub_year": 2024,
+    "effector_names": [
+      "p0903"
+    ],
+    "bacterial_species": "Bradyrhizobium sp. DOA9",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Aeschynomene americana",
+      "Arachis hypogaea"
+    ],
+    "assay_systems": [
+      "Arachis hypogaea cv. KK5 root inoculation assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Triggers early jasmonic acid (JA) accumulation (dependent on the ULP domain), upregulates JA-related defense genes (Myc2, PR4, Def2-2), and downregulates early symbiosis genes (CNGC, SYMREM, CERBERUS) in inoculated peanut roots",
+    "experimental_methods": [
+      "plant root qRT-PCR (-ddCt normalized to beta-actin)",
+      "triple quadrupole LC-MS/MS phytohormone quantification"
+    ],
+    "key_claim": "At 3 dpi in Arachis hypogaea cv. KK5 roots, WT DOA9 carrying p0903 downregulates early symbiosis-related genes (CNGC, SYMREM, CERBERUS), upregulates JA-related defense genes (Myc2, PR4, Def2-2), and drives ULP-domain-dependent jasmonic acid (JA) accumulation relative to DOA9-\u0394p0903 and \u0394p0903+p0903-ULP-lack.",
+    "quantitative_or_control_evidence": "At 3 dpi (n=3; Student's t-test P <= 0.05 for qRT-PCR; Tukey's test P <= 0.01 for JA), root JA levels were 2.32-, 1.27-, and 0.64-fold relative to non-inoculated plants (49.56 ug/g root fresh weight) in DOA9, DOA9-\u0394p0903, and \u0394p0903+p0903-ULP-lack, respectively.",
+    "section_locator": "Results, Figure 6a-c, pages 8-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC11685577",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11685577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "The expression levels of Myc2, PR4, and Def2-2 were significantly increased in the DOA9 plants than in the DOA9-\u2206p0903-inoculated plants.",
+      "fields": {
+        "key_claim": {
+          "target_text": "The expression levels of Myc2, PR4, and Def2-2 were significantly increased in the DOA9 plants than in the DOA9-\u2206p0903-inoculated plants.",
+          "page_number": 8,
+          "box": {
+            "x": 0.2585,
+            "y": 0.2275,
+            "width": 0.6758,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.3863,
+              "y": 0.2275,
+              "width": 0.5481,
+              "height": 0.0208
+            },
+            {
+              "x": 0.2585,
+              "y": 0.2405,
+              "width": 0.3191,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "p0903",
+          "normalized": [
+            "p0903"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.2585,
+            "y": 0.2916,
+            "width": 0.0561,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.2916,
+              "width": 0.0561,
+              "height": 0.0206
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Bradyrhizobium sp. DOA9",
+          "normalized": "Bradyrhizobium sp. DOA9",
+          "page_number": 8,
+          "box": {
+            "x": 0.7189,
+            "y": 0.3554,
+            "width": 0.1698,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.7189,
+              "y": 0.3554,
+              "width": 0.1698,
+              "height": 0.0208
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "2.32-, 1.27-, and 0.64- fold greater in DOA9, DOA9-\u2206p0903, and \u2206p0903+p0903-ULP-lack, respectively, than in non-inoculated plants, with a JA concentration of 49.56 \u00b5g/g root fresh weight.",
+          "page_number": 8,
+          "box": {
+            "x": 0.2585,
+            "y": 0.2916,
+            "width": 0.6758,
+            "height": 0.0462
+          },
+          "rects": [
+            {
+              "x": 0.7961,
+              "y": 0.2916,
+              "width": 0.1383,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2585,
+              "y": 0.3044,
+              "width": 0.6758,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2585,
+              "y": 0.3172,
+              "width": 0.3783,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  }
+]

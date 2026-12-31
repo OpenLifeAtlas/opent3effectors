@@ -1,0 +1,428 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.11.07.764371-C1",
+    "paper_id": "biorxiv_10.64898_2026.11.07.764371",
+    "preprint_id": "biorxiv_10.64898_2026.11.07.764371",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.11.07.764371",
+    "server": "biorxiv",
+    "v1_date": "2026-11-07",
+    "title": "Citrobacter rodentium infection disrupts colonic mucus barrier function via ablation of intercrypt goblet cells",
+    "authors": [
+      "Subramani MV",
+      "Bailo JS",
+      "Thiran A",
+      "Reddy A",
+      "Hansson KT",
+      "Blancke G",
+      "Vereecke L",
+      "Nyström EE",
+      "Gustafsson J",
+      "Birchenough GM"
+    ],
+    "effector_names": [],
+    "bacterial_species": "Citrobacter rodentium strain DBS100",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "murine oral gavage infection (C57BL/6)",
+      "ex vivo colonic inner mucus layer (IML) penetrability and thickness imaging",
+      "ex vivo IML growth-rate measurement",
+      "ex vivo faecal mucus layer (FML) 3D confocal imaging"
+    ],
+    "host_targets_or_substrates": [
+      "colonic inner mucus layer (IML)",
+      "faecal mucus layer (FML)"
+    ],
+    "biochemical_activity_or_function": "Infection-driven disruption of distal colonic inner mucus layer thickness, barrier penetrability, and replenishment accompanied by transient expansion of the stool-associated faecal mucus layer.",
+    "experimental_methods": [
+      "oral gavage infection",
+      "CFU plating",
+      "ex vivo confocal microscopy with fluorescent microbeads",
+      "lectin staining (WGA, UEA-1)",
+      "ex vivo mucus growth-rate assay"
+    ],
+    "key_claim": "During Citrobacter rodentium DBS100 infection in mice, the distal colonic inner mucus layer undergoes progressive thinning, increased ex vivo bead penetrability, and reduced baseline growth at 7 and 10 dpi, whereas faecal mucus layer thickness rises markedly up to 7 dpi alongside peak stool bacterial shedding near 10^9 CFU/g by day 9.",
+    "quantitative_or_control_evidence": "Stool C. rodentium counts peaked at approximately 10^9 CFU/g by day 9 and remained 10^6 CFU/g by day 14; colonic tissue counts were 10^7 CFU/g at 3 dpi, ~10^8 CFU/g at 7 dpi, and ~10^6 CFU/g at 14 dpi; n = 4-7 (Fig. 2A-D), n = 8-10 (Fig. 2E), n = 3-4 (Fig. 2F) mice per group versus uninfected controls.",
+    "section_locator": "Results, Figures 1-2, pages 5-6",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Combines ex vivo inner and faecal mucus biophysical measurements with live-tissue growth kinetics in the native murine C. rodentium model, establishing a mucus-layer compartment framework not represented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.11.07.764371",
+      "file_path": "t3epreprints/downloads/10.64898_2026.11.07.764371/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Our analyses revealed a progressive, infection-dependent thinning of the IML, alongside a significant increase in ex vivo mucus penetrability at 7 and 10 dpi (Fig. 2A–D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "baseline IML growth over 30 min remained unchanged between uninfected control mice and those at 3 dpi but fell significantly at 7 and 10 dpi compared to controls",
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Citrobacter rodentium",
+          "normalized": "Citrobacter rodentium strain DBS100",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "FML thickness rose markedly up to 7 dpi (Fig. 2F)",
+          "page_number": 5
+        },
+        "native_hosts": {
+          "target_text": "wild-type (WT) C57BL/6 mice",
+          "normalized": [
+            "Mus musculus"
+          ],
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.11.07.764371-C2",
+    "paper_id": "biorxiv_10.64898_2026.11.07.764371",
+    "preprint_id": "biorxiv_10.64898_2026.11.07.764371",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.11.07.764371",
+    "server": "biorxiv",
+    "v1_date": "2026-11-07",
+    "title": "Citrobacter rodentium infection disrupts colonic mucus barrier function via ablation of intercrypt goblet cells",
+    "authors": [
+      "Subramani MV",
+      "Bailo JS",
+      "Thiran A",
+      "Reddy A",
+      "Hansson KT",
+      "Blancke G",
+      "Vereecke L",
+      "Nyström EE",
+      "Gustafsson J",
+      "Birchenough GM"
+    ],
+    "effector_names": [],
+    "bacterial_species": "Citrobacter rodentium strain DBS100",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Spdef-/- and Spdef+/+ littermate mouse infection",
+      "Tgm3-/- and Tgm3+/- littermate mouse infection",
+      "distal colonic whole-mount confocal microscopy",
+      "CFU plating"
+    ],
+    "host_targets_or_substrates": [
+      "Spdef",
+      "Tgm3",
+      "intercrypt goblet cells (icGCs)"
+    ],
+    "biochemical_activity_or_function": "Genetic requirement for Spdef (intercrypt goblet cell regulator), but not Tgm3 (crypt plume Muc2 cross-linker), in controlling early epithelial colonization and promoting clearance of C. rodentium.",
+    "experimental_methods": [
+      "knockout mouse infection with littermate controls",
+      "CFU quantification",
+      "confocal whole-mount imaging of GFP-expressing C. rodentium"
+    ],
+    "key_claim": "Spdef-deficient mice exhibit markedly impaired early control and delayed clearance of Citrobacter rodentium compared with Spdef+/+ littermates (~2 log higher distal colonic tissue CFU at 3 dpi and elevated tissue CFU and crypt invasion at 14 dpi), whereas Tgm3-deficient mice show comparable weight loss and bacterial burdens to Tgm3+/- littermates at 3, 7, and 14 dpi.",
+    "quantitative_or_control_evidence": "In Spdef-/- vs Spdef+/+ mice, colonic tissue CFUs were 10^6 vs 10^4 CFU/g at 3 dpi and 10^6 vs 10^4 CFU/g at 14 dpi (n = 5-14 mice/genotype for CFU; n = 2 mice/genotype for GFP whole-mount MFI, Mann-Whitney U test); Tgm3-/- and Tgm3+/- littermates (n = 7-8 mice/genotype) showed ~5-6% weight loss by 6 dpi and peak burdens of ~10^7 CFU/g stool and ~10^8 CFU/g mucosa by 7 dpi with no significant genotype differences.",
+    "section_locator": "Results, Figure 6E-M, pages 9-10",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Uses co-housed littermate genetic knockouts (Spdef-/- and Tgm3-/-) to dissociate intercrypt mucus barrier protection from crypt-plume Tgm3 cross-linking during enteric bacterial infection, a host-barrier axis absent from T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.11.07.764371",
+      "file_path": "t3epreprints/downloads/10.64898_2026.11.07.764371/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "Spdef-/- mice showed markedly impaired control of infection.",
+      "fields": {
+        "key_claim": {
+          "target_text": "maintaining elevated tissue CFUs at 14 dpi",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "colonic tissue CFU counts in Spdef-/-mice were ~2 log higher",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Tgm3-mediated cross-linking of crypt plume mucus is not a critical determinant of protection against this pathogen.",
+          "page_number": 9
+        },
+        "assay_systems": {
+          "target_text": "more frequent crypt invasion and increased epithelium-associated bacterial burden",
+          "page_number": 10
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.11.07.764371-C3",
+    "paper_id": "biorxiv_10.64898_2026.11.07.764371",
+    "preprint_id": "biorxiv_10.64898_2026.11.07.764371",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.11.07.764371",
+    "server": "biorxiv",
+    "v1_date": "2026-11-07",
+    "title": "Citrobacter rodentium infection disrupts colonic mucus barrier function via ablation of intercrypt goblet cells",
+    "authors": [
+      "Subramani MV",
+      "Bailo JS",
+      "Thiran A",
+      "Reddy A",
+      "Hansson KT",
+      "Blancke G",
+      "Vereecke L",
+      "Nyström EE",
+      "Gustafsson J",
+      "Birchenough GM"
+    ],
+    "effector_names": [],
+    "bacterial_species": "Citrobacter rodentium strain DBS100",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "RedMUC298trTg reporter mouse infection",
+      "flow cytometry for Atp12a+ goblet cells",
+      "distal colonic whole-mount confocal microscopy",
+      "lectin staining (UEA-1, WGA)"
+    ],
+    "host_targets_or_substrates": [
+      "Atp12a+ intercrypt goblet cells (icGCs)",
+      "intercrypt mucus lattice"
+    ],
+    "biochemical_activity_or_function": "Selective, transient depletion of Atp12a-positive intercrypt goblet cells and loss of the UEA-1-positive intercrypt mucus substructure with retention of WGA-positive crypt plumes.",
+    "experimental_methods": [
+      "flow cytometry",
+      "immunofluorescence microscopy",
+      "whole-mount confocal imaging",
+      "lectin staining"
+    ],
+    "key_claim": "Citrobacter rodentium infection transiently depletes Atp12a+ intercrypt goblet cells in RedMUC298trTg mice—decreasing their proportion among total goblet cells from 17% (uninfected) to 15% at 3 dpi and 4% at 7 dpi before recovering to 15% by 21 dpi—and reduces whole-mount icGCs per crypt from ~7 to 5 at 3 dpi and 3 at 7 dpi alongside marked loss of UEA-1-positive intercrypt mucus.",
+    "quantitative_or_control_evidence": "Flow cytometry (n = 6-7 mice/group, one-way ANOVA with Fisher's LSD): Atp12a+ GCs dropped from 17% (uninfected) to 15% (3 dpi), 4% (7 dpi), and 15% (21 dpi); correlation with stool CFU showed r = -0.29, p = 0.11. Whole-mount icGCs/crypt dropped from ~7 (uninfected) to 5 (3 dpi) and 3 (7 dpi), with a significant inverse correlation to pathogen burden.",
+    "section_locator": "Results, Figures 7-8, pages 10-11",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Orthogonally measures icGC depletion via flow cytometry (Atp12a) and whole-mount confocal imaging (RedMUC298trTg), coupled to lectin-resolved loss of intercrypt mucus versus preserved crypt plumes, defining a specialized epithelial cell-type target unrepresented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.11.07.764371",
+      "file_path": "t3epreprints/downloads/10.64898_2026.11.07.764371/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "This population dropped from 17% in uninfected animals to 15% at 3 dpi, significantly dropping to 4% at 7 dpi, before recovering to baseline levels (15%) by 21 dpi (Fig. 7D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "from ~7 per crypt in uninfected mice to 5 at 3 dpi and 3 at 7 dpi (Fig. 7F).",
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "moderate inverse trend (r = –0.29, p = 0.11)",
+          "page_number": 11
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the intercrypt substructure was markedly diminished or absent, despite preservation of WGA-positive crypt plumes",
+          "page_number": 11
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.11.07.764371-C4",
+    "paper_id": "biorxiv_10.64898_2026.11.07.764371",
+    "preprint_id": "biorxiv_10.64898_2026.11.07.764371",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.11.07.764371",
+    "server": "biorxiv",
+    "v1_date": "2026-11-07",
+    "title": "Citrobacter rodentium infection disrupts colonic mucus barrier function via ablation of intercrypt goblet cells",
+    "authors": [
+      "Subramani MV",
+      "Bailo JS",
+      "Thiran A",
+      "Reddy A",
+      "Hansson KT",
+      "Blancke G",
+      "Vereecke L",
+      "Nyström EE",
+      "Gustafsson J",
+      "Birchenough GM"
+    ],
+    "effector_names": [
+      "EspF"
+    ],
+    "bacterial_species": "Citrobacter rodentium strain DBS100 (WT, GFP DBS100, ΔespF, ΔescN)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "murine oral gavage infection with WT, ΔespF, and ΔescN mutants",
+      "stool CFU time course and AUC analysis",
+      "distal colonic whole-mount confocal microscopy (7 dpi)"
+    ],
+    "host_targets_or_substrates": [
+      "intercrypt goblet cells (icGCs)"
+    ],
+    "biochemical_activity_or_function": "T3SS effector EspF and T3SS ATPase EscN contribute to colonic bacterial colonization burden and depletion of intercrypt goblet cells during C. rodentium infection.",
+    "experimental_methods": [
+      "targeted bacterial mutant infection (ΔespF, ΔescN)",
+      "CFU plating and AUC analysis",
+      "whole-mount confocal microscopy"
+    ],
+    "key_claim": "Compared with wild-type Citrobacter rodentium DBS100, both ΔespF and ΔescN (T3SS ATPase) deletion mutants show significantly reduced stool bacterial burden AUC over 20 dpi and retain significantly higher colonic intercrypt goblet cell counts per crypt at 7 dpi (reported in Results text as 4 and 5.0 icGCs/crypt, respectively, versus ~2 icGCs/crypt in WT infection).",
+    "quantitative_or_control_evidence": "Peak stool CFU reached 10^8/g for ΔespF and 10^6 CFU/g for ΔescN, with significantly reduced log10 CFU/g*dpi AUC vs WT (n = 3-5 mice/group, one-way ANOVA with Fisher's LSD: p < 0.05 for ΔespF, p < 0.0001 for ΔescN); whole-mount icGC quantification (n = 5-7 mice/group, Fig. 9D) shows significantly preserved icGCs/crypt in ΔespF and ΔescN versus DBS100+GFP (Results text reports ~2, 4, and 5.0 per crypt).",
+    "section_locator": "Results, Figure 9A-E, page 12",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Directly tests both ΔespF and T3SS-null ΔescN mutants in the native murine infection host using longitudinal CFU burden and whole-mount icGC imaging; neither C. rodentium nor EspF appears in the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.11.07.764371",
+      "file_path": "t3epreprints/downloads/10.64898_2026.11.07.764371/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "the number of icGC per crypt in WT infection was estimated to be ~2 per crypt by 7 dpi, whereas ΔespF- and ΔescN-infected mice retained significantly higher icGC counts (4 and 5.0 per crypt, respectively; Fig. 9D).",
+      "fields": {
+        "effector_names": {
+          "target_text": "either EspF (ΔespF) or EscN (ΔescN)",
+          "normalized": [
+            "EspF"
+          ],
+          "page_number": 12
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a significant reduction in AUC values among ΔespF and ΔescN infected samples when compared to samples infected with WT (Fig. 9C).",
+          "page_number": 12
+        },
+        "bacterial_species": {
+          "target_text": "knockout strains of C. rodentium (both EspF and EscN)",
+          "normalized": "Citrobacter rodentium strain DBS100 (WT, GFP DBS100, ΔespF, ΔescN)",
+          "page_number": 12
+        },
+        "key_claim": {
+          "target_text": "ΔespF and ΔescN infected mice exhibited a comparatively preserved icGC frequency",
+          "page_number": 12
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.11.07.764371-C5",
+    "paper_id": "biorxiv_10.64898_2026.11.07.764371",
+    "preprint_id": "biorxiv_10.64898_2026.11.07.764371",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.11.07.764371",
+    "server": "biorxiv",
+    "v1_date": "2026-11-07",
+    "title": "Citrobacter rodentium infection disrupts colonic mucus barrier function via ablation of intercrypt goblet cells",
+    "authors": [
+      "Subramani MV",
+      "Bailo JS",
+      "Thiran A",
+      "Reddy A",
+      "Hansson KT",
+      "Blancke G",
+      "Vereecke L",
+      "Nyström EE",
+      "Gustafsson J",
+      "Birchenough GM"
+    ],
+    "effector_names": [
+      "EspF"
+    ],
+    "bacterial_species": "Citrobacter rodentium strain DBS100 (WT and ΔespF)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Muc2-YFP reporter mouse infection (7 dpi)",
+      "FACS sorting of colonic goblet cells (GCs) and enterocytes (ECs)",
+      "bulk RNA sequencing and DESeq2 differential expression",
+      "KEGG pathway enrichment and scRNA-seq cluster mapping (GSE157313)"
+    ],
+    "host_targets_or_substrates": [
+      "Spdef",
+      "Atoh1",
+      "mevalonate/steroid biosynthesis pathway genes"
+    ],
+    "biochemical_activity_or_function": "Goblet-cell-selective EspF-dependent transcriptional remodeling suppressing Atoh1, restricting Spdef elevation, and coordinately inducing mevalonate/steroid biosynthesis and MAPK signaling genes.",
+    "experimental_methods": [
+      "fluorescence-activated cell sorting (FACS)",
+      "bulk RNA-seq",
+      "DESeq2 differential expression analysis",
+      "PCA",
+      "KEGG pathway enrichment"
+    ],
+    "key_claim": "Bulk RNA-seq of FACS-sorted colonic goblet cells (GCs) and enterocytes (ECs) from Muc2-YFP mice at 7 dpi shows EspF-dependent transcriptional remodeling selectively in GCs—with no significant WT versus ΔespF DEGs in ECs—characterized by Atoh1 suppression and coordinated induction of mevalonate/steroid biosynthesis genes in WT infection, versus elevated Spdef and largely restored Atoh1 in ΔespF infection.",
+    "quantitative_or_control_evidence": "n = 5 mice/group for stool CFU (Fig. 10B) and >=3 independent biological replicates for RNA-seq (DESeq2, Benjamini-Hochberg padj < 0.05); FACS sorting yielded 13.7% YFP+ events in Muc2-YFP mice vs 0% in C57BL/6 controls; WT vs uninfected GCs showed 19 top GC markers downregulated while ΔespF vs uninfected showed 47 GC-enriched genes differentially regulated (including upregulated Spdef); Fig. 10I reports significant padj < 0.05 (*) for Spdef (Uninf vs ΔespF) and padj < 0.00001 (*****) for Atoh1 (Uninf vs WT) and *** (WT vs ΔespF).",
+    "section_locator": "Results, Figure 10A-N, pages 13-14",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Pairs in vivo cell-type-specific FACS sorting of neighboring GCs and ECs with bulk RNA-seq comparing WT and ΔespF infections, identifying GC-selective EspF-dependent sterol/mevalonate and Atoh1/Spdef remodeling unrepresented in T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.11.07.764371",
+      "file_path": "t3epreprints/downloads/10.64898_2026.11.07.764371/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "no significant differences were detected between WT and ΔespF infections in this cell type (Fig. 10D). In stark contrast, goblet cells exhibited a substantial number of EspF-dependent transcriptional changes",
+      "fields": {
+        "effector_names": {
+          "target_text": "infected with either WT C. rodentium or the ΔespF mutant",
+          "normalized": [
+            "EspF"
+          ],
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "13.7% YFP+ events in Muc2-YFP reporters versus 0% in C57Bl/6 controls",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "elevated Spdef specifically in ΔespF-infected GCs, while Atoh1 was suppressed in WT infection and largely restored in ΔespF infection",
+          "page_number": 14
+        },
+        "key_claim": {
+          "target_text": "mevalonate/steroid pathway genes are coordinately induced in WT but not ΔespF",
+          "page_number": 14
+        }
+      }
+    }
+  }
+]

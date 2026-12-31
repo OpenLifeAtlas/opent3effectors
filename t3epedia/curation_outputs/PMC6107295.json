@@ -1,0 +1,1073 @@
+[
+  {
+    "claim_id": "PMC6107295-C1",
+    "paper_id": "PMC6107295",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1007248",
+    "pmid": "30102745",
+    "pmcid": "PMC6107295",
+    "title": "Salmonella Typhimurium effector SseI inhibits chemotaxis and increases host cell survival by deamidation of heterotrimeric Gi proteins.",
+    "authors": [
+      "Thorsten Brink",
+      "Veronika Leiss",
+      "Peter Siegert",
+      "Doris Jehle",
+      "Julia K. Ebner",
+      "Carsten Schwan",
+      "Aliaksei Shymanets",
+      "Sebastian Wiese",
+      "Bernd N\u00fcrnberg",
+      "Michael Hensel",
+      "Klaus Aktories",
+      "Joachim H. C. Orth"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2018-08-13",
+    "pub_year": 2018,
+    "effector_names": [
+      "SseI"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium NCTC12023 (ATCC 14028)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "E. coli coexpression assay",
+      "in_vitro biochemical deamidation assay",
+      "HPLC-MS/MS"
+    ],
+    "host_targets_or_substrates": [
+      "G\u03b1i2 (Gln-205)",
+      "G\u03b1i3"
+    ],
+    "biochemical_activity_or_function": "Glutamine deamidase catalyzing deamidation of switch II Gln-205 of heterotrimeric G\u03b1i2 to Glu-205 via conserved C178/H216/D231 catalytic triad",
+    "experimental_methods": [
+      "E. coli coexpression",
+      "G\u03b1QE deamidation-specific immunoblotting",
+      "LC-MS/MS (ETD) Q-TOF mass spectrometry",
+      "site-directed mutagenesis (C178A, H216A, D231A)"
+    ],
+    "key_claim": "Salmonella Typhimurium SPI-2 T3SS effector SseI (and its C-terminal catalytic domain SseIC, aa 137-322) deamidates switch II Gln-205 of G\u03b1i2 to glutamic acid, and mutating any of the conserved catalytic triad residues C178A, H216A, or D231A abolishes deamidation activity.",
+    "quantitative_or_control_evidence": "HPLC-MS/MS detected unmodified tryptic peptide MFDVGGQR (residues 199-206, m/z 455.2170 2+) and +1 Da deamidated MFDVGGER (m/z 455.7102 2+, ETD y2+ shift) upon wt SseI coexpression, absent/negligible with SseI-C178A; purified G\u03b1i2 (1 uM) incubated with SseIC (100 nM, 16 C, 16 h) was deamidated only by wt SseIC and not C178A, H216A, or D231A (Fig. 1A-C, S1 Fig). G\u03b1i3 was similarly deamidated in vitro (S4A Fig).",
+    "section_locator": "Results, Figure 1A-C, pages 3 and 5",
+    "data_accessions_or_code": [
+      "UniProt:Q8ZQ79",
+      "UniProt:P17452"
+    ],
+    "provenance": {
+      "id": "prov-PMC6107295-C1",
+      "paper_id": "PMC6107295",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6107295/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Tandem MS analysis revealed that Gln-205 was deamidated, resulting in a glutamic acid residue at this position.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Tandem MS analysis revealed that Gln-205 was deamidated, resulting in a glutamic acid residue at this position.",
+          "page_number": 3,
+          "id": "prov-1-key_claim",
+          "box": {
+            "x": 0.3236,
+            "y": 0.488,
+            "width": 0.6175,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.3561,
+              "y": 0.488,
+              "width": 0.585,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3236,
+              "y": 0.5045,
+              "width": 0.091,
+              "height": 0.0171
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SseI",
+          "normalized": [
+            "SseI"
+          ],
+          "page_number": 3,
+          "id": "prov-1-effector_names",
+          "box": {
+            "x": 0.3236,
+            "y": 0.5209,
+            "width": 0.0984,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3236,
+              "y": 0.5209,
+              "width": 0.0984,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. enterica serovar Typhimurium NCTC12023 (ATCC 14028)",
+          "normalized": "Salmonella enterica serovar Typhimurium NCTC12023 (ATCC 14028)",
+          "page_number": 14,
+          "id": "prov-1-bacterial_species",
+          "box": {
+            "x": 0.3235,
+            "y": 0.6611,
+            "width": 0.4062,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.6611,
+              "width": 0.4062,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "No relevant deamidation occurred when G\u03b1i2 was coexpressed with mutant SseI (SseI-C178A), which lacks deamidation activity (Fig 1B and S1B and S1C Fig).",
+          "page_number": 3,
+          "id": "prov-1-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.3236,
+            "y": 0.5045,
+            "width": 0.6156,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.4116,
+              "y": 0.5045,
+              "width": 0.5275,
+              "height": 0.0177
+            },
+            {
+              "x": 0.3236,
+              "y": 0.5209,
+              "width": 0.5137,
+              "height": 0.0174
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "G\u03b1i2",
+          "normalized": [
+            "G\u03b1i2 (Gln-205)",
+            "G\u03b1i3"
+          ],
+          "page_number": 3,
+          "id": "prov-1-host_targets_or_substrates",
+          "box": {
+            "x": 0.6789,
+            "y": 0.5045,
+            "width": 0.0367,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.6789,
+              "y": 0.5045,
+              "width": 0.0367,
+              "height": 0.0177
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "recombinantly expressed wild type (wt) SseI (amino acids 137\u2013322, SseIC), but not the C178A, H216A, or D231A mutants, caused deamidation of purified G\u03b1i2 (Fig 1C).",
+          "page_number": 3,
+          "id": "prov-1-biochemical_activity_or_function",
+          "box": {
+            "x": 0.3236,
+            "y": 0.5347,
+            "width": 0.6175,
+            "height": 0.0367
+          },
+          "rects": [
+            {
+              "x": 0.3236,
+              "y": 0.5347,
+              "width": 0.6175,
+              "height": 0.0199
+            },
+            {
+              "x": 0.3236,
+              "y": 0.5537,
+              "width": 0.4873,
+              "height": 0.0177
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6107295-C2",
+    "paper_id": "PMC6107295",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1007248",
+    "pmid": "30102745",
+    "pmcid": "PMC6107295",
+    "title": "Salmonella Typhimurium effector SseI inhibits chemotaxis and increases host cell survival by deamidation of heterotrimeric Gi proteins.",
+    "authors": [
+      "Thorsten Brink",
+      "Veronika Leiss",
+      "Peter Siegert",
+      "Doris Jehle",
+      "Julia K. Ebner",
+      "Carsten Schwan",
+      "Aliaksei Shymanets",
+      "Sebastian Wiese",
+      "Bernd N\u00fcrnberg",
+      "Michael Hensel",
+      "Klaus Aktories",
+      "Joachim H. C. Orth"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2018-08-13",
+    "pub_year": 2018,
+    "effector_names": [
+      "SseI"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium NCTC12023 (ATCC 14028)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HEK-293 chimeric toxin (PMT-SseIC) treatment",
+      "HeLa Epac2-camps FRET assay",
+      "murine BMDM and RAW264.7 transfection"
+    ],
+    "host_targets_or_substrates": [
+      "G\u03b1i",
+      "PI3K\u03b3 (downstream via G\u03b2\u03b3)",
+      "Akt",
+      "mTOR",
+      "S6 ribosomal protein"
+    ],
+    "biochemical_activity_or_function": "Selectively deamidates and persistently activates G\u03b1i (not G\u03b1q), inhibiting adenylyl cyclase/cAMP and stimulating G\u03b2\u03b3-PI3K\u03b3-Akt-mTOR-S6 signaling",
+    "experimental_methods": [
+      "PMT-SseIC chimeric protein delivery",
+      "EPAC2-camps FRET cAMP assay",
+      "GFP-Grp1PH membrane translocation confocal microscopy",
+      "Western blotting"
+    ],
+    "key_claim": "In intact mammalian cells, the cell-permeable chimera PMT-SseIC selectively deamidates G\u03b1i (not G\u03b1q), inhibits forskolin-stimulated cAMP production, and activates PI3K\u03b3 (p110\u03b3/p101) independently of GPCR ligand fMLP, while GFP-SseI (but not C178A) elevates phosphorylation of Akt (Ser473), mTOR (Ser2448), and S6 (Ser235/236) in BMDMs and RAW264.7 cells.",
+    "quantitative_or_control_evidence": "HEK-293 dose-response 0.01-1 uM PMT-SseIC (16 h, C178A negative); 100 nM PMT-SseIC gave single G\u03b1i band vs 1 nM PMT giving both G\u03b1q and G\u03b1i (Fig. 2B-C); HeLa FRET (4 h, 100 nM, 40 uM forskolin) significantly attenuated cAMP rise (Fig. 2D, p < 0.05); HEK-293 GFP-Grp1PH ratio (mean +/- SEM, 3 experiments, n = 17-18 cells) increased to ~4.3 vs ~1.2 for C178A/control (p < 0.001, Fig. 2E); BMDMs starved 4 h post-transfection (Fig. 2F, S2C-E Fig).",
+    "section_locator": "Results, Figure 2A-F, pages 3 and 5-6",
+    "data_accessions_or_code": [
+      "UniProt:Q8ZQ79",
+      "UniProt:P17452"
+    ],
+    "provenance": {
+      "id": "prov-PMC6107295-C2",
+      "paper_id": "PMC6107295",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6107295/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "However, PMT-SseIC only induced one deamidation signal migrating at the molecular mass of G\u03b1i.",
+      "fields": {
+        "key_claim": {
+          "target_text": "However, PMT-SseIC only induced one deamidation signal migrating at the molecular mass of G\u03b1i.",
+          "page_number": 3,
+          "id": "prov-2-key_claim",
+          "box": {
+            "x": 0.3235,
+            "y": 0.7899,
+            "width": 0.6052,
+            "height": 0.0364
+          },
+          "rects": [
+            {
+              "x": 0.7819,
+              "y": 0.7899,
+              "width": 0.1469,
+              "height": 0.019
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8089,
+              "width": 0.5078,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SseI",
+          "normalized": [
+            "SseI"
+          ],
+          "page_number": 3,
+          "id": "prov-2-effector_names",
+          "box": {
+            "x": 0.3236,
+            "y": 0.5209,
+            "width": 0.0984,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3236,
+              "y": 0.5209,
+              "width": 0.0984,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. enterica serovar Typhimurium NCTC12023 (ATCC 14028)",
+          "normalized": "Salmonella enterica serovar Typhimurium NCTC12023 (ATCC 14028)",
+          "page_number": 14,
+          "id": "prov-2-bacterial_species",
+          "box": {
+            "x": 0.3235,
+            "y": 0.6611,
+            "width": 0.4062,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.6611,
+              "width": 0.4062,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data depicted represent the mean \u00b1SEM from 3 independent sets of experiments analyzing 17 or 18 cells in total.",
+          "page_number": 6,
+          "id": "prov-2-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.1148,
+            "y": 0.7568,
+            "width": 0.8171,
+            "height": 0.0262
+          },
+          "rects": [
+            {
+              "x": 0.4402,
+              "y": 0.7568,
+              "width": 0.4917,
+              "height": 0.0152
+            },
+            {
+              "x": 0.1148,
+              "y": 0.7689,
+              "width": 0.1007,
+              "height": 0.0141
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "phosphorylation of the PI3K downstream effectors Akt, mTOR, and S6 ribosomal protein in BMDMs",
+          "normalized": [
+            "G\u03b1i",
+            "PI3K\u03b3 (downstream via G\u03b2\u03b3)",
+            "Akt",
+            "mTOR",
+            "S6 ribosomal protein"
+          ],
+          "page_number": 5,
+          "id": "prov-2-host_targets_or_substrates",
+          "box": {
+            "x": 0.3722,
+            "y": 0.7597,
+            "width": 0.554,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.3722,
+              "y": 0.7597,
+              "width": 0.554,
+              "height": 0.0171
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "pretreatment with PMT-SseIC or PMT attenuated the effect of forskolin, indicating an inhibitory effect on adenylyl cyclase (Fig 2D).",
+          "page_number": 5,
+          "id": "prov-2-biochemical_activity_or_function",
+          "box": {
+            "x": 0.3236,
+            "y": 0.3049,
+            "width": 0.6123,
+            "height": 0.0364
+          },
+          "rects": [
+            {
+              "x": 0.3716,
+              "y": 0.3049,
+              "width": 0.5642,
+              "height": 0.02
+            },
+            {
+              "x": 0.3236,
+              "y": 0.324,
+              "width": 0.3009,
+              "height": 0.0174
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6107295-C3",
+    "paper_id": "PMC6107295",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1007248",
+    "pmid": "30102745",
+    "pmcid": "PMC6107295",
+    "title": "Salmonella Typhimurium effector SseI inhibits chemotaxis and increases host cell survival by deamidation of heterotrimeric Gi proteins.",
+    "authors": [
+      "Thorsten Brink",
+      "Veronika Leiss",
+      "Peter Siegert",
+      "Doris Jehle",
+      "Julia K. Ebner",
+      "Carsten Schwan",
+      "Aliaksei Shymanets",
+      "Sebastian Wiese",
+      "Bernd N\u00fcrnberg",
+      "Michael Hensel",
+      "Klaus Aktories",
+      "Joachim H. C. Orth"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2018-08-13",
+    "pub_year": 2018,
+    "effector_names": [
+      "SseI"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium NCTC12023 (ATCC 14028)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "RAW264.7 macrophage infection",
+      "primary murine BMDM infection"
+    ],
+    "host_targets_or_substrates": [
+      "G\u03b1i",
+      "Akt (Ser473, downstream via PI3K)"
+    ],
+    "biochemical_activity_or_function": "Translocated post-invasion to deamidate host G\u03b1i and sustain PI3K-dependent Akt Ser473 phosphorylation",
+    "experimental_methods": [
+      "isogenic delta-sseI infection",
+      "immunofluorescence confocal microscopy",
+      "time-resolved Western blotting",
+      "LY294002 PI3K inhibition",
+      "Student's t-test and Mann-Whitney test"
+    ],
+    "key_claim": "During infection of RAW264.7 macrophages and BMDMs, wild-type S. Typhimurium\u2014but not delta-sseI\u2014deamidates host G\u03b1i strictly after bacterial internalization (detectable by 2 h p.i.) and sustains PI3K-dependent Akt (Ser473) phosphorylation through 2-5 h p.i., which is suppressed concentration-dependently by LY294002.",
+    "quantitative_or_control_evidence": "Fig. 3A (RAW264.7, MOI 1, 5 h p.i., n=10 cells, Student's t-test): ~3.9-fold G\u03b1QE fluorescence vs uninfected (***) while delta-sseI was ns; Fig. 3B (MOI 30, 3 experiments, Mann-Whitney): p-Akt (Ser473) equivalent at 1 h (ns), significantly higher in wt vs delta-sseI at 2 h (*) and 4 h (*); Fig. 3D-E: LY294002 (1-100 uM, 3.5 h) dose-dependently abolished p-Akt (note minor panel discrepancy: blot Fig. 3D stops at 30 uM whereas bar graph Fig. 3E includes 100 uM).",
+    "section_locator": "Results, Figure 3A-E, pages 5 and 7-8",
+    "data_accessions_or_code": [
+      "UniProt:Q8ZQ79"
+    ],
+    "provenance": {
+      "id": "prov-PMC6107295-C3",
+      "paper_id": "PMC6107295",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6107295/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Notably, we observed deamidated G proteins, determined by the G\u03b1QE antibody, only in macrophages infected with wt-Salmonella. Moreover, deamidation occurred strictly after internalization of bacteria (Fig 3A, S3A and S3B Fig).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Notably, we observed deamidated G proteins, determined by the G\u03b1QE antibody, only in macrophages infected with wt-Salmonella. Moreover, deamidation occurred strictly after internalization of bacteria (Fig 3A, S3A and S3B Fig).",
+          "page_number": 6,
+          "id": "prov-3-key_claim",
+          "box": {
+            "x": 0.3235,
+            "y": 0.8376,
+            "width": 0.6147,
+            "height": 0.0502
+          },
+          "rects": [
+            {
+              "x": 0.5132,
+              "y": 0.8376,
+              "width": 0.425,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3235,
+              "y": 0.854,
+              "width": 0.5991,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8705,
+              "width": 0.4942,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SseI",
+          "normalized": [
+            "SseI"
+          ],
+          "page_number": 5,
+          "id": "prov-3-effector_names",
+          "box": {
+            "x": 0.812,
+            "y": 0.2419,
+            "width": 0.0327,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.812,
+              "y": 0.2419,
+              "width": 0.0327,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. enterica serovar Typhimurium NCTC12023 (ATCC 14028)",
+          "normalized": "Salmonella enterica serovar Typhimurium NCTC12023 (ATCC 14028)",
+          "page_number": 14,
+          "id": "prov-3-bacterial_species",
+          "box": {
+            "x": 0.3235,
+            "y": 0.6611,
+            "width": 0.4062,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.6611,
+              "width": 0.4062,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "G protein deamidation as early as ~2 h post infection (p.i.) with subsequent increase over time (Fig 3B).",
+          "page_number": 8,
+          "id": "prov-3-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.3236,
+            "y": 0.3896,
+            "width": 0.6169,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.3236,
+              "y": 0.3896,
+              "width": 0.6169,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3236,
+              "y": 0.406,
+              "width": 0.0628,
+              "height": 0.0174
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "deamidated G proteins",
+          "normalized": [
+            "G\u03b1i",
+            "Akt (Ser473, downstream via PI3K)"
+          ],
+          "page_number": 6,
+          "id": "prov-3-host_targets_or_substrates",
+          "box": {
+            "x": 0.6562,
+            "y": 0.8376,
+            "width": 0.1594,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.6562,
+              "y": 0.8376,
+              "width": 0.1594,
+              "height": 0.0171
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "LY294002 (LY29), a specific PI3K inhibitor, decreased phosphorylation of Akt in a concentration-dependent manner (Fig 3D and 3E).",
+          "page_number": 8,
+          "id": "prov-3-biochemical_activity_or_function",
+          "box": {
+            "x": 0.3236,
+            "y": 0.5045,
+            "width": 0.5979,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.4337,
+              "y": 0.5045,
+              "width": 0.4877,
+              "height": 0.0171
+            },
+            {
+              "x": 0.3236,
+              "y": 0.5209,
+              "width": 0.3947,
+              "height": 0.0174
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6107295-C4",
+    "paper_id": "PMC6107295",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1007248",
+    "pmid": "30102745",
+    "pmcid": "PMC6107295",
+    "title": "Salmonella Typhimurium effector SseI inhibits chemotaxis and increases host cell survival by deamidation of heterotrimeric Gi proteins.",
+    "authors": [
+      "Thorsten Brink",
+      "Veronika Leiss",
+      "Peter Siegert",
+      "Doris Jehle",
+      "Julia K. Ebner",
+      "Carsten Schwan",
+      "Aliaksei Shymanets",
+      "Sebastian Wiese",
+      "Bernd N\u00fcrnberg",
+      "Michael Hensel",
+      "Klaus Aktories",
+      "Joachim H. C. Orth"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2018-08-13",
+    "pub_year": 2018,
+    "effector_names": [
+      "SseI"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium NCTC12023 (ATCC 14028)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "RAW264.7 macrophage infection (starvation survival assay)"
+    ],
+    "host_targets_or_substrates": [
+      "PI3K/Akt survival pathway"
+    ],
+    "biochemical_activity_or_function": "Promotes survival and limits cell death of infected macrophages in a PI3K-dependent manner",
+    "experimental_methods": [
+      "LDH release cytotoxicity assay (CytoTox-ONE)",
+      "resazurin/resorufin cell viability assay (CellTiter-Blue)",
+      "LY294002 PI3K inhibition",
+      "ANOVA with Bonferroni post-test"
+    ],
+    "key_claim": "SseI promotes host macrophage survival during starvation post-infection: wild-type S. Typhimurium yields lower LDH release and higher metabolic viability than delta-sseI in RAW264.7 cells at 5 h p.i., and adding the PI3K inhibitor LY294002 (30 uM) abolishes this protective effect.",
+    "quantitative_or_control_evidence": "MOI 30 (30 min), EBSS starvation + 30 uM LY29 from 1.5 h p.i., assayed at 5 h p.i. (mean +/- SEM, >=3 independent experiments, ANOVA Bonferroni): Fig. 4A LDH release (% of max 1% Triton X-100): wt ~32% vs delta-sseI ~46% (***) vs wt+LY29 ~43% (*** vs wt, ns vs delta-sseI); Fig. 4B viability (% of uninfected control): wt ~189% vs delta-sseI ~131% (***) vs wt+LY29 ~112% (*** vs wt, ns vs delta-sseI).",
+    "section_locator": "Results, Figure 4A-B, pages 8-9",
+    "data_accessions_or_code": [
+      "UniProt:Q8ZQ79"
+    ],
+    "provenance": {
+      "id": "prov-PMC6107295-C4",
+      "paper_id": "PMC6107295",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6107295/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "This study revealed that infection with \u0394sseI-Salmonella caused higher amounts of LDH release than with wt-Salmonella (Fig 4A). Accordingly, cell viability measured by the metabolic capacity of the cells, was increased after infection with wt-Salmonella as compared to \u0394sseI-infected cells (Fig 4B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "This study revealed that infection with \u0394sseI-Salmonella caused higher amounts of LDH release than with wt-Salmonella (Fig 4A). Accordingly, cell viability measured by the metabolic capacity of the cells, was increased after infection with wt-Salmonella as compared to \u0394sseI-infected cells (Fig 4B).",
+          "page_number": 8,
+          "id": "prov-4-key_claim",
+          "box": {
+            "x": 0.3236,
+            "y": 0.6008,
+            "width": 0.6208,
+            "height": 0.069
+          },
+          "rects": [
+            {
+              "x": 0.632,
+              "y": 0.6008,
+              "width": 0.2925,
+              "height": 0.0198
+            },
+            {
+              "x": 0.3236,
+              "y": 0.6193,
+              "width": 0.5548,
+              "height": 0.0177
+            },
+            {
+              "x": 0.363,
+              "y": 0.6358,
+              "width": 0.5813,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3236,
+              "y": 0.6501,
+              "width": 0.4189,
+              "height": 0.0198
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SseI",
+          "normalized": [
+            "SseI"
+          ],
+          "page_number": 8,
+          "id": "prov-4-effector_names",
+          "box": {
+            "x": 0.5544,
+            "y": 0.6501,
+            "width": 0.097,
+            "height": 0.0191
+          },
+          "rects": [
+            {
+              "x": 0.5544,
+              "y": 0.6501,
+              "width": 0.097,
+              "height": 0.0191
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. enterica serovar Typhimurium NCTC12023 (ATCC 14028)",
+          "normalized": "Salmonella enterica serovar Typhimurium NCTC12023 (ATCC 14028)",
+          "page_number": 14,
+          "id": "prov-4-bacterial_species",
+          "box": {
+            "x": 0.3235,
+            "y": 0.6611,
+            "width": 0.4062,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.6611,
+              "width": 0.4062,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data show means \u00b1SEM from 3 independent experiments. Maximum LDH-release was obtained in the presence of 1% Triton X-100. Statistical significance was assessed using ANOVA (Bonferroni post-test).",
+          "page_number": 9,
+          "id": "prov-4-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.3235,
+            "y": 0.3502,
+            "width": 0.6061,
+            "height": 0.0382
+          },
+          "rects": [
+            {
+              "x": 0.4719,
+              "y": 0.3502,
+              "width": 0.4578,
+              "height": 0.0152
+            },
+            {
+              "x": 0.3235,
+              "y": 0.3622,
+              "width": 0.5921,
+              "height": 0.0149
+            },
+            {
+              "x": 0.3235,
+              "y": 0.3742,
+              "width": 0.0319,
+              "height": 0.0141
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Inhibition of PI3K with LY29 diminished the effects of wt-Salmonella (Fig 4A and 4B).",
+          "page_number": 8,
+          "id": "prov-4-biochemical_activity_or_function",
+          "box": {
+            "x": 0.3236,
+            "y": 0.6522,
+            "width": 0.6136,
+            "height": 0.034
+          },
+          "rects": [
+            {
+              "x": 0.7395,
+              "y": 0.6522,
+              "width": 0.1977,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3236,
+              "y": 0.6685,
+              "width": 0.372,
+              "height": 0.0177
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6107295-C5",
+    "paper_id": "PMC6107295",
+    "claim_type": "primary_experimental",
+    "doi": "10.1371/journal.ppat.1007248",
+    "pmid": "30102745",
+    "pmcid": "PMC6107295",
+    "title": "Salmonella Typhimurium effector SseI inhibits chemotaxis and increases host cell survival by deamidation of heterotrimeric Gi proteins.",
+    "authors": [
+      "Thorsten Brink",
+      "Veronika Leiss",
+      "Peter Siegert",
+      "Doris Jehle",
+      "Julia K. Ebner",
+      "Carsten Schwan",
+      "Aliaksei Shymanets",
+      "Sebastian Wiese",
+      "Bernd N\u00fcrnberg",
+      "Michael Hensel",
+      "Klaus Aktories",
+      "Joachim H. C. Orth"
+    ],
+    "journal": "PLoS pathogens",
+    "pub_date": "2018-08-13",
+    "pub_year": 2018,
+    "effector_names": [
+      "SseI"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium NCTC12023 (ATCC 14028)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "primary murine bone marrow-derived dendritic cells (wt, Gnai2-/-, Gnai3-/-) in 3D collagen CCL19 gradient"
+    ],
+    "host_targets_or_substrates": [
+      "G\u03b1i2 (predominant DC substrate)",
+      "G\u03b1i3"
+    ],
+    "biochemical_activity_or_function": "Inhibits directed chemotaxis (without altering migration speed) via persistent deamidation-mediated activation of G\u03b1i2",
+    "experimental_methods": [
+      "3D collagen matrix CCL19 chemotaxis time-lapse tracking",
+      "Gnai2-/- and Gnai3-/- knockout murine DCs",
+      "ectopic SseI/SseI-C178A and G\u03b1i2-Q205E expression",
+      "ANOVA/Bonferroni and Student's t-test"
+    ],
+    "key_claim": "SseI abolishes directed migration of mature murine dendritic cells toward a CCL19 gradient without affecting migration speed in a deamidase-dependent manner (C178A inactive); G\u03b1i2 is the predominant SseI substrate in DCs (G\u03b1QE lost in Gnai2-/-, retained in Gnai3-/-), and the deamidation-mimetic G\u03b1i2-Q205E mutant strongly inhibits directed DC migration.",
+    "quantitative_or_control_evidence": "3D collagen (1.5 mg/mL) + CCL19 (500 ng/mL, 4 h tracking, 3 independent experiments): Fig. 5B-C (n=30 DCs/condition, ANOVA): chemotactic index dropped to ~0.03 with wt S. Tm vs ~0.60 uninfected and ~0.55 delta-sseI (***), speed ns (~2.0-2.2 um/min); Fig. 5F-G (wt SseI n=43 vs C178A n=49, t-test): CI ~0.03 vs ~0.44 (***), speed ns; Fig. 6A-E (n>=34 DCs): G\u03b1QE strongly reduced in Gnai2-/- DCs vs Gnai2+/+ and unaffected in Gnai3-/-, and G\u03b1i2-Q205E lowered CI vs wt G\u03b1i2 and mock (***) with unchanged speed.",
+    "section_locator": "Results, Figures 5A-G and 6A-E, pages 8-13",
+    "data_accessions_or_code": [
+      "UniProt:Q8ZQ79"
+    ],
+    "provenance": {
+      "id": "prov-PMC6107295-C5",
+      "paper_id": "PMC6107295",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6107295/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "While infection of control Gnai2+/+ cells with wt-Salmonella resulted in strong labeling of deamidated G proteins after 6 h, almost no labeling was observed in Gnai2-/- DCs (Fig 6B). In Gnai3-/- DCs deamidation was observed in a similar intensity as in Gnai3+/+ cells (Fig 6B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "While infection of control Gnai2+/+ cells with wt-Salmonella resulted in strong labeling of deamidated G proteins after 6 h, almost no labeling was observed in Gnai2-/- DCs (Fig 6B). In Gnai3-/- DCs deamidation was observed in a similar intensity as in Gnai3+/+ cells (Fig 6B).",
+          "page_number": 9,
+          "id": "prov-5-key_claim",
+          "box": {
+            "x": 0.3236,
+            "y": 0.8481,
+            "width": 0.5889,
+            "height": 0.0531
+          },
+          "rects": [
+            {
+              "x": 0.3236,
+              "y": 0.8481,
+              "width": 0.5875,
+              "height": 0.0202
+            },
+            {
+              "x": 0.381,
+              "y": 0.8645,
+              "width": 0.5311,
+              "height": 0.0203
+            },
+            {
+              "x": 0.3236,
+              "y": 0.881,
+              "width": 0.5889,
+              "height": 0.0202
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SseI",
+          "normalized": [
+            "SseI"
+          ],
+          "page_number": 9,
+          "id": "prov-5-effector_names",
+          "box": {
+            "x": 0.8682,
+            "y": 0.5085,
+            "width": 0.03,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.8682,
+              "y": 0.5085,
+              "width": 0.03,
+              "height": 0.0177
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. enterica serovar Typhimurium NCTC12023 (ATCC 14028)",
+          "normalized": "Salmonella enterica serovar Typhimurium NCTC12023 (ATCC 14028)",
+          "page_number": 14,
+          "id": "prov-5-bacterial_species",
+          "box": {
+            "x": 0.3235,
+            "y": 0.6611,
+            "width": 0.4062,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.6611,
+              "width": 0.4062,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Tracks of n = 30 randomly selected DCs for each condition from 3 independent experiments were quantified",
+          "page_number": 10,
+          "id": "prov-5-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.1444,
+            "y": 0.8431,
+            "width": 0.7831,
+            "height": 0.0267
+          },
+          "rects": [
+            {
+              "x": 0.7831,
+              "y": 0.8431,
+              "width": 0.1444,
+              "height": 0.0149
+            },
+            {
+              "x": 0.1444,
+              "y": 0.8551,
+              "width": 0.4275,
+              "height": 0.0147
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "This indicates that G\u03b1i2 is the predominant SseI substrate in mouse DCs.",
+          "normalized": [
+            "G\u03b1i2 (predominant DC substrate)",
+            "G\u03b1i3"
+          ],
+          "page_number": 11,
+          "id": "prov-5-host_targets_or_substrates",
+          "box": {
+            "x": 0.3235,
+            "y": 0.1791,
+            "width": 0.4787,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.1791,
+              "width": 0.4787,
+              "height": 0.0177
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "transfection with wt sseI led to a similar loss of chemotaxis as compared to infection with wt-Salmonella, while cells transfected with SseI-C178A mutant migrated normally.",
+          "page_number": 9,
+          "id": "prov-5-biochemical_activity_or_function",
+          "box": {
+            "x": 0.3235,
+            "y": 0.5085,
+            "width": 0.6138,
+            "height": 0.0494
+          },
+          "rects": [
+            {
+              "x": 0.7345,
+              "y": 0.5085,
+              "width": 0.2029,
+              "height": 0.0177
+            },
+            {
+              "x": 0.3235,
+              "y": 0.525,
+              "width": 0.5509,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3661,
+              "y": 0.5414,
+              "width": 0.2969,
+              "height": 0.0164
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "paper_id": "PMC11633230",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_fields": 0,
+  "interaction_mode": "pathogen_animal",
+  "bacterial_species": "Bordetella bronchiseptica strain RB50; Bordetella pertussis strain B1917",
+  "effectors": ["BteA"],
+  "notes": "Curated 5 atomic primary_experimental claims from Results and Figures 1-5 (CC BY, gold OA, pmc_s3). BteA drives rapid ER and mitochondrial fragmentation prior to necrotic blebbing/permeabilization (faster in BbWT and Bp-delta-A503 than BpWT); genome-wide GeCKO v2 CRISPR-Cas9 screen in HEK-Cas9 (5 selection rounds, ~19,000 genes) found no single non-essential host gene required for BteA cytotoxicity; BteA triggers rapid sustained cytosolic Ca2+ influx upstream of membrane permeabilization (delayed by 100 uM 2-APB, onset unaffected by 5 mM glycine); pronounced mitochondrial Ca2+ overload plus slight 6% ER Ca2+ rise (n=30 cells); loss of mitochondrial membrane potential (TMRM), swelling, and cristolysis (FIB-SEM), with Ru360 (10 uM) and CsA (1 uM) unable to block permeabilization."
+}

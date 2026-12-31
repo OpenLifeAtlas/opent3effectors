@@ -1,0 +1,12 @@
+{
+  "paper_id": "PMC6829252",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_fields": 0,
+  "interaction_mode": "pathogen_plant",
+  "bacterial_species": "Xanthomonas axonopodis pv. citri strain XW19",
+  "effectors": ["XopAI"],
+  "notes": "Curated 5 atomic primary_experimental claims from Results 2.1-2.5, Tables 1-4, and Figures 1-5 (CC BY, pmc_s3). Crystal structures PDB:6KLY (P43212, 2.01 A), PDB:6K93 (P41212, 1.53 A), and PDB:6K94 (XopAI-ΔN70, P21, 2.26 A) reveal an R-S-E mART-like fold with altered active-site motifs (FTG/VLE/AAS) producing a negatively charged central cleft that binds an N-terminal Arg peptide (aa 60-69, R62*) in two poses, supported by Trp fluorescence (ArgP14aa vs free L-Arg), AUC (monomeric), and 50-ns MD/free-energy landscape analyses. No in planta virulence or enzymatic mART activity assay was performed (authors explicitly note lack of experimental validation of catalysis). Noted source discrepancies: p.11 text prints MM-PBSA total binding energy in 'kcal/mol' while Table 4 footnote p.12 gives 'kJ/mol' (components sum in kJ/mol); p.13 compares 'P43212 mode... to P43212 mode' (meant P41212 vs P43212); Fig. 4E labels 'T154 O' (meant 'W154 O'); pp. 4, 6, 14 contain duplicated pre-review text blocks."
+}

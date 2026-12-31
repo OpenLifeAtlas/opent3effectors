@@ -1,0 +1,939 @@
+[
+  {
+    "claim_id": "biorxiv_10.64898_2026.07.06.736757-C1",
+    "paper_id": "biorxiv_10.64898_2026.07.06.736757",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.07.06.736757",
+    "server": "biorxiv",
+    "v1_date": "2026-07-06",
+    "title": "It takes two: A Widespread Temperate Bacteriophage Contributes to Regulation of the Type III Secretion System in Pseudomonas syringae",
+    "authors": [
+      "Maddock D",
+      "Liberto S",
+      "Ognian B",
+      "Sundin GW",
+      "Hulin MT"
+    ],
+    "effector_names": [
+      "HopAR1"
+    ],
+    "bacterial_species": "Pseudomonas amygdali pv. morsprunorum strain IR 634",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Prunus avium"
+    ],
+    "assay_systems": [
+      "comparative genomics across 1,669 Pseudomonas syringae species complex genomes",
+      "phylogenomics and prophage taxonomic clustering"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Genomic carriage of the T3E gene hopAR1 (and a pseudogenized hopBK1) within the 51,236 bp temperate Caudoviricetes prophage PamPP1 encoding 13 predicted transcriptional regulators.",
+    "experimental_methods": [
+      "PhiSpy and PHASTEST prophage prediction",
+      "VipTreeGen and vConTACT3 viral taxonomy",
+      "Panaroo, VeryFastTree, and IQ-TREE2 phylogenomics",
+      "Pharokka with custom T3E HMMER database and HHpred annotation",
+      "clinker gene cluster alignment"
+    ],
+    "key_claim": "Across 1,669 filtered Pseudomonas syringae species complex genomes, 4,107 prophages are predicted (3,638 intact across 1,176 genomes, 70%); PamPP1 in P. amygdali pv. morsprunorum IR 634 belongs to VipTree group 26 (620 prophages, 454 intact) representing a novel Caudoviricetes family, carries hopAR1 alongside 13 predicted transcriptional regulators, and shows fragmented conservation in pv. myricae and pv. eriobotryae.",
+    "quantitative_or_control_evidence": "1,669 quality-filtered genomes from 2,542 PSSC assemblies clustered with 1,283 Pseudomonas phages from the Virus-Host database; 100 bootstrap replicates in phylogenetic reconstruction.",
+    "section_locator": "Results, Figures 1A-B and 2A-B, pages 8-9, 19-20, and 32-33",
+    "data_accessions_or_code": [
+      "JBTVRL000000000.1",
+      "GCF_054719885.1",
+      "https://github.com/michhulin/Hulinlab/"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Maps hopAR1-associated prophage diversity across 1,669 PSSC genomes and annotates PamPP1 cargo in a woody-host pathogen lineage absent from the T3Epedia baseline."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.64898_2026.07.06.736757",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.64898/2026.07.06.736757",
+      "file_path": "t3epreprints/downloads/10.64898_2026.07.06.736757/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "we predicted 4107 prophages across 1669 genomes (Figure 1A). Of these, 3638 were predicted as intact and contained a “head” gene found within 1176 genomes.",
+      "fields": {
+        "key_claim": {
+          "target_text": "we predicted 4107 prophages across 1669 genomes (Figure 1A). Of these, 3638 were predicted as intact and contained a “head” gene found within 1176 genomes.",
+          "page_number": 8,
+          "box": {
+            "x": 0.1143,
+            "y": 0.7716,
+            "width": 0.7715,
+            "height": 0.0713
+          },
+          "rects": [
+            {
+              "x": 0.7333,
+              "y": 0.7716,
+              "width": 0.152,
+              "height": 0.019
+            },
+            {
+              "x": 0.1143,
+              "y": 0.7977,
+              "width": 0.7715,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.8239,
+              "width": 0.4334,
+              "height": 0.019
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "VipTree group 26 contained 620 prophages and was distributed across the PSSC (Figure 1B). 454 of these prophages were predicted intact indicating likely functionality.",
+          "page_number": 9,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1436,
+            "width": 0.7715,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.1541,
+              "y": 0.1436,
+              "width": 0.7318,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1698,
+              "width": 0.6823,
+              "height": 0.019
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "All Pam strains possessed hopAR1, as did pv. myricae and all but one strain of pv. eriobotryae.",
+          "page_number": 9,
+          "normalized": [
+            "HopAR1"
+          ],
+          "box": {
+            "x": 0.1144,
+            "y": 0.368,
+            "width": 0.7712,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.6589,
+              "y": 0.368,
+              "width": 0.2267,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3941,
+              "width": 0.5941,
+              "height": 0.019
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "A major category of predicted bacterial (moron) proteins was transcriptional regulators (13 genes).",
+          "page_number": 9,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6552,
+            "width": 0.7713,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.3453,
+              "y": 0.6552,
+              "width": 0.5404,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6814,
+              "width": 0.297,
+              "height": 0.019
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pam IR 634 genome (JBTVRL000000000.1)",
+          "page_number": 6,
+          "normalized": "Pseudomonas amygdali pv. morsprunorum strain IR 634",
+          "box": {
+            "x": 0.5114,
+            "y": 0.3527,
+            "width": 0.3579,
+            "height": 0.019
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.3527,
+              "width": 0.3579,
+              "height": 0.019
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.07.06.736757-C2",
+    "paper_id": "biorxiv_10.64898_2026.07.06.736757",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.07.06.736757",
+    "server": "biorxiv",
+    "v1_date": "2026-07-06",
+    "title": "It takes two: A Widespread Temperate Bacteriophage Contributes to Regulation of the Type III Secretion System in Pseudomonas syringae",
+    "authors": [
+      "Maddock D",
+      "Liberto S",
+      "Ognian B",
+      "Sundin GW",
+      "Hulin MT"
+    ],
+    "effector_names": [
+      "HopAR1"
+    ],
+    "bacterial_species": "Pseudomonas amygdali pv. morsprunorum strain IR 634",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Prunus avium"
+    ],
+    "assay_systems": [
+      "detached sweet cherry leaf syringe-infiltration assay (cv. Coral Champagne)",
+      "dormant 1-year-old cherry woody tissue inoculation assay",
+      "in vitro twitching motility and biofilm formation assays"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Prophage-dependent enhancement of sweet cherry leaf colonization, woody canker lesion severity, twitching motility, and biofilm formation independent of hopAR1 deletion.",
+    "experimental_methods": [
+      "scarless allelic exchange deletion (pK18msB)",
+      "colony-forming unit population counts",
+      "ImageJ lesion area measurement",
+      "twitching motility assay on 1% KBA",
+      "crystal violet biofilm quantification in 96-well plates",
+      "Welch two-sample t-test and ANOVA with Tukey post-hoc test"
+    ],
+    "key_claim": "Deleting the 51 kb PamPP1 prophage in P. amygdali pv. morsprunorum IR 634 (IR 634:ΔP) reduces leaf bacterial populations at 7 dpi by over 1 log (p = 0.009), woody-tissue lesion severity and area at 10 weeks (p < 0.001), twitching motility (p = 0.03), and biofilm formation (p < 0.001) without altering growth in KB, LB, or HIM, whereas deleting hopAR1 alone (IR 634:ΔhopAR1) shows no significant virulence reduction in detached cherry leaves.",
+    "quantitative_or_control_evidence": "Leaf populations at 7 dpi (Welch two-sample t-test, p = 0.009; Figure 3A); woody tissue inoculations across 3 biological replicates x 6 inoculations per tree (p < 0.001; Figure 3B); twitching motility (p = 0.03; Figure 3C); biofilm formation (p < 0.001; Figure 3D); in vitro growth AUC ANOVA non-significant across KB, LB, and HIM (n = 3; Figure S4).",
+    "section_locator": "Results, Figures 3A-D, S3, and S4, pages 9-10, 20, 24, and 34",
+    "data_accessions_or_code": [
+      "Addgene:177839"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Compares scarless hopAR1 and full-prophage deletions directly in the natural sweet cherry host (leaf and woody tissue) alongside growth, motility, and biofilm assays, separating effector-cargo loss from broader prophage virulence contributions."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.64898_2026.07.06.736757",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.64898/2026.07.06.736757",
+      "file_path": "t3epreprints/downloads/10.64898_2026.07.06.736757/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "populations at 7 days post inoculation were over 1-log lower than the wildtype (p=0.009).",
+      "fields": {
+        "key_claim": {
+          "target_text": "populations at 7 days post inoculation were over 1-log lower than the wildtype (p=0.009).",
+          "page_number": 10,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1436,
+            "width": 0.7713,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.3902,
+              "y": 0.1436,
+              "width": 0.4955,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1698,
+              "width": 0.2447,
+              "height": 0.019
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "no significant difference was observed in the growth between the wildtype and IR 634:∆P in these media.",
+          "page_number": 10,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4834,
+            "width": 0.7708,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.4661,
+              "y": 0.4834,
+              "width": 0.419,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5096,
+              "width": 0.4171,
+              "height": 0.019
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Meanwhile IR 634:∆hopAR1 showed no significant reduction in virulence in detached leaf assays compared to the wildtype (Figure S3).",
+          "page_number": 10,
+          "normalized": [
+            "HopAR1"
+          ],
+          "box": {
+            "x": 0.1144,
+            "y": 0.2482,
+            "width": 0.7731,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2482,
+              "width": 0.7731,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2743,
+              "width": 0.3611,
+              "height": 0.019
+            }
+          ]
+        },
+        "native_hosts": {
+          "target_text": "Pathogenicity on cherry (scion: Coral Champagne, rootstock: Gisela 6)",
+          "page_number": 6,
+          "normalized": [
+            "Prunus avium"
+          ],
+          "box": {
+            "x": 0.0741,
+            "y": 0.5765,
+            "width": 0.6215,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.0741,
+              "y": 0.5765,
+              "width": 0.6215,
+              "height": 0.0193
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pam IR 634 genome (JBTVRL000000000.1)",
+          "page_number": 6,
+          "normalized": "Pseudomonas amygdali pv. morsprunorum strain IR 634",
+          "box": {
+            "x": 0.5114,
+            "y": 0.3527,
+            "width": 0.3579,
+            "height": 0.019
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.3527,
+              "width": 0.3579,
+              "height": 0.019
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.07.06.736757-C3",
+    "paper_id": "biorxiv_10.64898_2026.07.06.736757",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.07.06.736757",
+    "server": "biorxiv",
+    "v1_date": "2026-07-06",
+    "title": "It takes two: A Widespread Temperate Bacteriophage Contributes to Regulation of the Type III Secretion System in Pseudomonas syringae",
+    "authors": [
+      "Maddock D",
+      "Liberto S",
+      "Ognian B",
+      "Sundin GW",
+      "Hulin MT"
+    ],
+    "effector_names": [
+      "HopAZ1",
+      "HopF1"
+    ],
+    "bacterial_species": "Pseudomonas amygdali pv. morsprunorum strain IR 634",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Prunus avium"
+    ],
+    "assay_systems": [
+      "in vitro RNA-seq time course in KB and hrp-inducing minimal medium (HIM)",
+      "in vitro anti-HA immunoblotting in HIM at 24 h"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "In vitro repression of the hrp/hrc T3SS operon, sigma factor hrpL, and multiple T3E transcripts and proteins (HopF1, HopAZ1, HrpL) by the PamPP1 prophage during HIM induction.",
+    "experimental_methods": [
+      "paired-end Illumina RNA-seq (24 samples, Salmon + DESeq2)",
+      "STRING local network cluster enrichment",
+      "native-promoter C-terminal HA-tag expression (pUCP20-TK)",
+      "serial-dilution quantitative Western blotting with Ponceau S normalization"
+    ],
+    "key_claim": "Compared with wild-type IR 634, IR 634:ΔP shows minimal non-prophage divergence in KB (5 genes) but widespread remodeling in HIM (264, 745, and 1,241 DEGs with padj < 0.05 at 0, 5, and 25 h), consistently upregulating hrp/hrc T3SS genes including hrpL (while hrpR and hrpS remain unchanged) and multiple T3E genes, corroborated at the protein level by higher HA-tagged HrpL, HopF1, and HopAZ1 levels at 24 h in HIM.",
+    "quantitative_or_control_evidence": "24 RNA-seq samples (2 strains x 4 conditions x 3 replicates); DESeq2 padj < 0.05 yields 264 (0 h), 745 (5 h), and 1,241 (25 h) DEGs in HIM vs 41 total (5 outside prophage) in KB; 16 T3SS structural genes upregulated at 25 h; serial dilutions (undiluted to 1:8) with Ponceau S membrane controls in anti-HA immunoblots.",
+    "section_locator": "Results, Figures 4A-C, 5A-E, S5-S10, pages 10-12, 21-22, 24-26, and 35-36",
+    "data_accessions_or_code": [
+      "PRJNA1419900",
+      "https://github.com/michhulin/Hulinlab/"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "high",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Pairs a replicated 24-sample RNA-seq time course across inducing and non-inducing media with serial-dilution protein-level validation of HrpL, HopF1, and HopAZ1, connecting mobile-element biology to the T3SS/effector regulation theme represented in T3Epedia by Pseudomonas syringae c-di-GMP/HrcN control."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.64898_2026.07.06.736757",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.64898/2026.07.06.736757",
+      "file_path": "t3epreprints/downloads/10.64898_2026.07.06.736757/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "The RNA polymerase sigma factor hrpL was higher in IR 634:∆P at both 5h and 25 h.",
+      "fields": {
+        "key_claim": {
+          "target_text": "The RNA polymerase sigma factor hrpL was higher in IR 634:∆P at both 5h and 25 h.",
+          "page_number": 11,
+          "box": {
+            "x": 0.1144,
+            "y": 0.588,
+            "width": 0.771,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.3894,
+              "y": 0.588,
+              "width": 0.496,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6141,
+              "width": 0.2388,
+              "height": 0.019
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Is analysis at 0 h, with 264 genes with an adjp < 0.05. (B) is analysis at 5h with 745 genes with an adjp < 0.05. (C) is analysis at 25h with 1241 genes with an adjp < 0.05.",
+          "page_number": 21,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1175,
+            "width": 0.7713,
+            "height": 0.0713
+          },
+          "rects": [
+            {
+              "x": 0.6097,
+              "y": 0.1175,
+              "width": 0.276,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1436,
+              "width": 0.7711,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1698,
+              "width": 0.3424,
+              "height": 0.019
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "western blots of HA-tagged HrpL and T3E genes HopAZ1 and hopF1-3 were performed and protein level quantified (Figure 5C-E, graphs in Figure S10).",
+          "page_number": 12,
+          "normalized": [
+            "HopAZ1",
+            "HopF1"
+          ],
+          "box": {
+            "x": 0.1144,
+            "y": 0.1175,
+            "width": 0.7712,
+            "height": 0.0713
+          },
+          "rects": [
+            {
+              "x": 0.6546,
+              "y": 0.1175,
+              "width": 0.2306,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1436,
+              "width": 0.7712,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1698,
+              "width": 0.2488,
+              "height": 0.019
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "This confirmed that after 24 h of growth in HIM, IR 634:∆P produced these proteins at a higher level than the wildtype.",
+          "page_number": 12,
+          "box": {
+            "x": 0.1143,
+            "y": 0.1698,
+            "width": 0.7722,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.3653,
+              "y": 0.1698,
+              "width": 0.5213,
+              "height": 0.019
+            },
+            {
+              "x": 0.1143,
+              "y": 0.1959,
+              "width": 0.4691,
+              "height": 0.019
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pam IR 634 genome (JBTVRL000000000.1)",
+          "page_number": 6,
+          "normalized": "Pseudomonas amygdali pv. morsprunorum strain IR 634",
+          "box": {
+            "x": 0.5114,
+            "y": 0.3527,
+            "width": 0.3579,
+            "height": 0.019
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.3527,
+              "width": 0.3579,
+              "height": 0.019
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.07.06.736757-C4",
+    "paper_id": "biorxiv_10.64898_2026.07.06.736757",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.07.06.736757",
+    "server": "biorxiv",
+    "v1_date": "2026-07-06",
+    "title": "It takes two: A Widespread Temperate Bacteriophage Contributes to Regulation of the Type III Secretion System in Pseudomonas syringae",
+    "authors": [
+      "Maddock D",
+      "Liberto S",
+      "Ognian B",
+      "Sundin GW",
+      "Hulin MT"
+    ],
+    "effector_names": [
+      "HopA1",
+      "HopAZ1"
+    ],
+    "bacterial_species": "Pseudomonas amygdali pv. morsprunorum strain IR 634",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Prunus avium"
+    ],
+    "assay_systems": [
+      "in planta detached sweet cherry leaf RT-qPCR assay at 6 h and 24 h"
+    ],
+    "host_targets_or_substrates": [
+      "Prunus avium PR1-like (LOC110769299)",
+      "Prunus avium SAR-D1 (LOC110754122)",
+      "Prunus avium PR5-like (LOC110762616)"
+    ],
+    "biochemical_activity_or_function": "Temporal modulation of in planta bacterial T3SS/effector transcription (hopA1, hopAZ1, hrpA, hrpG, hrpL, hrpP) and associated sweet cherry immunity gene expression (PR1-like, SAR-D1).",
+    "experimental_methods": [
+      "RT-qPCR (delta-delta Cq normalized to Pam rpoD and cherry EF-alpha)",
+      "Shapiro-Wilk normality check and ANOVA"
+    ],
+    "key_claim": "In detached sweet cherry leaves, wild-type IR 634 expresses all six screened T3SS and effector genes (hopA1, hopAZ1, hrpA, hrpG, hrpL, hrpP) significantly higher than IR 634:ΔP at 6 hpi, whereas at 24 hpi IR 634:ΔP expresses four (hopAZ1, hrpA, hrpG, hrpL) significantly higher than wild type; concurrently, cherry PR1-like expression is higher under wild-type infection at 6 hpi while SAR-D1 is over three-fold higher under IR 634:ΔP infection at 24 hpi.",
+    "quantitative_or_control_evidence": "n = 3 biological replicates x 3 technical replicates per sample; delta-delta Cq normalized to bacterial rpoD (ACYHMY_24945) and plant EF-alpha (LOC110771043); ANOVA significance annotated in Figure 6A-I.",
+    "section_locator": "Results, Figure 6A-I, pages 12-13, 22, and 37",
+    "data_accessions_or_code": [
+      "GCF_002207925.1",
+      "GCF_054719885.1"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Quantifies natural-host temporal inversion of T3SS and effector transcripts (hopA1, hopAZ1) alongside cherry defense marker genes (PR1-like, SAR-D1), showing distinct in planta kinetics relative to minimal-medium induction."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.64898_2026.07.06.736757",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.64898/2026.07.06.736757",
+      "file_path": "t3epreprints/downloads/10.64898_2026.07.06.736757/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "At 6 h, expression of all 6 of the T3SS genes screened was significantly higher in the wildtype than in IR 634:∆P. However, at 24h the inverse was seen where IR 634:∆P expressed four of the observed T3SS genes at a significantly higher level than the wildtype.",
+      "fields": {
+        "key_claim": {
+          "target_text": "At 6 h, expression of all 6 of the T3SS genes screened was significantly higher in the wildtype than in IR 634:∆P. However, at 24h the inverse was seen where IR 634:∆P expressed four of the observed T3SS genes at a significantly higher level than the wildtype.",
+          "page_number": 12,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6552,
+            "width": 0.7715,
+            "height": 0.0974
+          },
+          "rects": [
+            {
+              "x": 0.818,
+              "y": 0.6552,
+              "width": 0.0679,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6814,
+              "width": 0.7711,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7075,
+              "width": 0.7715,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7336,
+              "width": 0.5541,
+              "height": 0.019
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "SAR-D1 gene expression was over three-fold higher in leaves inoculated with IR 634:∆P versus those inoculated with the wildtype.",
+          "page_number": 13,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2221,
+            "width": 0.7714,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.4324,
+              "y": 0.2221,
+              "width": 0.4534,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2482,
+              "width": 0.6291,
+              "height": 0.019
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "For the effectors hopA1 (ACYHMY_07405) and hopAZ1 (ACYHMY_09705)",
+          "page_number": 22,
+          "normalized": [
+            "HopA1",
+            "HopAZ1"
+          ],
+          "box": {
+            "x": 0.1144,
+            "y": 0.3527,
+            "width": 0.7715,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.7434,
+              "y": 0.3527,
+              "width": 0.1425,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3789,
+              "width": 0.5103,
+              "height": 0.019
+            }
+          ]
+        },
+        "native_hosts": {
+          "target_text": "For plant genes, the Prunus avium genome",
+          "page_number": 7,
+          "normalized": [
+            "Prunus avium"
+          ],
+          "box": {
+            "x": 0.4503,
+            "y": 0.8846,
+            "width": 0.3723,
+            "height": 0.019
+          },
+          "rects": [
+            {
+              "x": 0.4503,
+              "y": 0.8846,
+              "width": 0.3723,
+              "height": 0.019
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pam IR 634 genome (JBTVRL000000000.1)",
+          "page_number": 6,
+          "normalized": "Pseudomonas amygdali pv. morsprunorum strain IR 634",
+          "box": {
+            "x": 0.5114,
+            "y": 0.3527,
+            "width": 0.3579,
+            "height": 0.019
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.3527,
+              "width": 0.3579,
+              "height": 0.019
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.64898_2026.07.06.736757-C5",
+    "paper_id": "biorxiv_10.64898_2026.07.06.736757",
+    "claim_type": "primary_experimental",
+    "doi": "10.64898/2026.07.06.736757",
+    "server": "biorxiv",
+    "v1_date": "2026-07-06",
+    "title": "It takes two: A Widespread Temperate Bacteriophage Contributes to Regulation of the Type III Secretion System in Pseudomonas syringae",
+    "authors": [
+      "Maddock D",
+      "Liberto S",
+      "Ognian B",
+      "Sundin GW",
+      "Hulin MT"
+    ],
+    "effector_names": [
+      "HopAR1",
+      "HopA1",
+      "HopAZ1",
+      "HopF1"
+    ],
+    "bacterial_species": "Pseudomonas amygdali pv. morsprunorum strain IR 634",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Prunus avium"
+    ],
+    "assay_systems": [
+      "in planta detached sweet cherry leaf epistasis assay (cv. Coral Champagne)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "HrpL-dependent genetic epistasis linking PamPP1 prophage-mediated virulence enhancement to the T3SS/T3E regulon rather than basal in planta survival.",
+    "experimental_methods": [
+      "scarless allelic exchange double deletion (hrpL and PamPP1)",
+      "in planta bacterial population counts",
+      "ANOVA with Tukey post-hoc test (p < 0.05)"
+    ],
+    "key_claim": "Deleting the T3SS master sigma factor hrpL in both wild-type IR 634 and IR 634:ΔP renders both strains non-pathogenic and equalizes their bacterial population levels in sweet cherry leaves, linking the virulence reduction of IR 634:ΔP to altered T3SS/effector regulation.",
+    "quantitative_or_control_evidence": "Compact letter display groupings from ANOVA with Tukey post-hoc testing (p < 0.05) comparing IR 634, IR 634:ΔP, IR 634:ΔhrpL, and IR 634:ΔP:ΔhrpL (Figure 7).",
+    "section_locator": "Results, Figure 7, pages 13, 22, and 38",
+    "data_accessions_or_code": [
+      "Addgene:177839"
+    ],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "bridges_existing_themes",
+      "utility_scope": "field_relevant_framework",
+      "rationale": "Provides a genetic epistasis test in the natural sweet cherry host demonstrating that PamPP1-associated population differences depend on intact HrpL-regulated T3SS/T3E signaling."
+    },
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "biorxiv_10.64898_2026.07.06.736757",
+      "license": "cc-by",
+      "oa_status": "green",
+      "download_source": "https://doi.org/10.64898/2026.07.06.736757",
+      "file_path": "t3epreprints/downloads/10.64898_2026.07.06.736757/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "removal of hrpL made both strains non-pathogenic. Populations were found at the same level in planta",
+      "fields": {
+        "key_claim": {
+          "target_text": "removal of hrpL made both strains non-pathogenic. Populations were found at the same level in planta",
+          "page_number": 13,
+          "box": {
+            "x": 0.1144,
+            "y": 0.5248,
+            "width": 0.7714,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.815,
+              "y": 0.5248,
+              "width": 0.0705,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5509,
+              "width": 0.7714,
+              "height": 0.019
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Significant differences tested via ANOVA (P<0.05 Tukey post-hoc testing) are shown by the compact letter display groupings above.",
+          "page_number": 22,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6925,
+            "width": 0.7707,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.2042,
+              "y": 0.6925,
+              "width": 0.6808,
+              "height": 0.019
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7186,
+              "width": 0.373,
+              "height": 0.019
+            }
+          ]
+        },
+        "native_hosts": {
+          "target_text": "Pathogenicity on cherry (scion: Coral Champagne, rootstock: Gisela 6)",
+          "page_number": 6,
+          "normalized": [
+            "Prunus avium"
+          ],
+          "box": {
+            "x": 0.0741,
+            "y": 0.5765,
+            "width": 0.6215,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.0741,
+              "y": 0.5765,
+              "width": 0.6215,
+              "height": 0.0193
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "T3E gene hopAR1",
+          "page_number": 3,
+          "normalized": [
+            "HopAR1",
+            "HopA1",
+            "HopAZ1",
+            "HopF1"
+          ],
+          "box": {
+            "x": 0.7098,
+            "y": 0.6141,
+            "width": 0.1554,
+            "height": 0.019
+          },
+          "rects": [
+            {
+              "x": 0.7098,
+              "y": 0.6141,
+              "width": 0.1554,
+              "height": 0.019
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pam IR 634 genome (JBTVRL000000000.1)",
+          "page_number": 6,
+          "normalized": "Pseudomonas amygdali pv. morsprunorum strain IR 634",
+          "box": {
+            "x": 0.5114,
+            "y": 0.3527,
+            "width": 0.3579,
+            "height": 0.019
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.3527,
+              "width": 0.3579,
+              "height": 0.019
+            }
+          ]
+        }
+      }
+    }
+  }
+]

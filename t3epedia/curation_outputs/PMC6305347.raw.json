@@ -1,0 +1,322 @@
+[
+  {
+    "claim_id": "PMC6305347-C1",
+    "paper_id": "PMC6305347",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2018.03155",
+    "pmid": "30619219",
+    "pmcid": "PMC6305347",
+    "title": "InnB, a Novel Type III Effector of Bradyrhizobium elkanii USDA61, Controls Symbiosis With Vigna Species.",
+    "authors": [
+      "Hien P. Nguyen",
+      "Safirah T. N. Ratu",
+      "Michiko Yasuda",
+      "Michael Göttfert",
+      "Shin Okazaki"
+    ],
+    "journal": "Frontiers in microbiology",
+    "pub_date": "2018-12-18",
+    "pub_year": 2018,
+    "effector_names": ["InnB"],
+    "bacterial_species": "Bradyrhizobium elkanii USDA61",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Glycine max", "Vigna radiata", "Vigna mungo"],
+    "assay_systems": ["in_vitro bacterial culture RT-qPCR"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "TtsI- and flavonoid (genistein)-regulated T3SS effector gene",
+    "experimental_methods": ["real-time RT-PCR", "ttsI mutagenesis", "genistein induction"],
+    "key_claim": "Expression of Bradyrhizobium elkanii USDA61 innB is induced by the flavonoid genistein (10 uM), parallels nopA with higher levels at 24 h than 4 h, and is abolished in the ttsI-deficient mutant BEttsI.",
+    "quantitative_or_control_evidence": "Real-time RT-PCR normalized to atpD in PSY medium +/- 10 uM genistein at 4 h and 24 h (mean of triplicates, at least two RNA isolations; Fisher's test p <= 0.05); innB and nopA expression abolished in BEttsI mutant (Fig. 2, ~4.9 vs ~1.9 at 24 h in USDA61 Ge+ vs Ge-, vs near-zero in BEttsI).",
+    "section_locator": "Results, Figure 2, pages 4-5",
+    "data_accessions_or_code": ["KX499541"],
+    "provenance": {
+      "id": "prov-PMC6305347-C1",
+      "paper_id": "PMC6305347",
+      "file_path": "t3epedia/downloads/PMC6305347/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "In BEttsI, the expression of innB was completely abolished along with that of nopA, which suggests that innB expression was controlled by genistein and TtsI.",
+      "fields": {
+        "key_claim": {
+          "target_text": "In BEttsI, the expression of innB was completely abolished along with that of nopA, which suggests that innB expression was controlled by genistein and TtsI.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "innB",
+          "normalized": ["InnB"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Bradyrhizobium elkanii USDA61",
+          "normalized": "Bradyrhizobium elkanii USDA61",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The innB and nopA showed a very similar expression and induction pattern with significantly higher expression after 24 h (Figure 2 and Supplementary Figure S2).",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "controlled by genistein and TtsI",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6305347-C2",
+    "paper_id": "PMC6305347",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2018.03155",
+    "pmid": "30619219",
+    "pmcid": "PMC6305347",
+    "title": "InnB, a Novel Type III Effector of Bradyrhizobium elkanii USDA61, Controls Symbiosis With Vigna Species.",
+    "authors": [
+      "Hien P. Nguyen",
+      "Safirah T. N. Ratu",
+      "Michiko Yasuda",
+      "Michael Göttfert",
+      "Shin Okazaki"
+    ],
+    "journal": "Frontiers in microbiology",
+    "pub_date": "2018-12-18",
+    "pub_year": 2018,
+    "effector_names": ["InnB"],
+    "bacterial_species": "Bradyrhizobium elkanii USDA61",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Glycine max", "Vigna radiata", "Vigna mungo"],
+    "assay_systems": ["in_vitro bacterial extracellular protein analysis (SDS-PAGE, immunoblotting)"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Dispensable for T3SS-dependent secretion of other nodulation outer proteins (NopA, NopC)",
+    "experimental_methods": ["extracellular protein purification", "15% SDS-PAGE with CBB staining", "anti-FLAG Western blot", "rhcJ and innB mutagenesis"],
+    "key_claim": "Disruption of innB (mutant BE53) does not abolish T3SS-dependent extracellular secretion of other nodulation outer proteins including NopA and NopC, unlike the T3SS-defective mutant BErhcJ; FLAG-tagged InnB was not detected in culture supernatants.",
+    "quantitative_or_control_evidence": "Supernatants from 500 ml AG cultures +/- 10 uM genistein (48 h, 28 C) analyzed by 15% SDS-PAGE: NopA and NopC bands present in USDA61 and BE53 but absent in BErhcJ; 3xFLAG-tagged InnB undetectable in USDA61 supernatants by Western blot (Fig. 3, Supplementary Fig. S3).",
+    "section_locator": "Results, Figure 3, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC6305347-C2",
+      "paper_id": "PMC6305347",
+      "file_path": "t3epedia/downloads/PMC6305347/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "In contrast, the protein pattern of BE53 was similar to that of the wild-type USDA61 and secretions of NopA and NopC were detected.",
+      "fields": {
+        "key_claim": {
+          "target_text": "In contrast, the protein pattern of BE53 was similar to that of the wild-type USDA61 and secretions of NopA and NopC were detected.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "InnB",
+          "normalized": ["InnB"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Bradyrhizobium elkanii USDA61",
+          "normalized": "Bradyrhizobium elkanii USDA61",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "we could not detect the FLAG-tagged InnB in culture supernatants of USDA61 (Supplementary Figure S3).",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the mutation in innB was not essential for the secretion of other Nops.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6305347-C3",
+    "paper_id": "PMC6305347",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2018.03155",
+    "pmid": "30619219",
+    "pmcid": "PMC6305347",
+    "title": "InnB, a Novel Type III Effector of Bradyrhizobium elkanii USDA61, Controls Symbiosis With Vigna Species.",
+    "authors": [
+      "Hien P. Nguyen",
+      "Safirah T. N. Ratu",
+      "Michiko Yasuda",
+      "Michael Göttfert",
+      "Shin Okazaki"
+    ],
+    "journal": "Frontiers in microbiology",
+    "pub_date": "2018-12-18",
+    "pub_year": 2018,
+    "effector_names": ["InnB"],
+    "bacterial_species": "Bradyrhizobium elkanii USDA61",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Glycine max"],
+    "assay_systems": ["native host root nodule translocation assay (Glycine max cv. Enrei, Cya reporter)"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3SS-dependent translocation of InnB into legume host nodule cells",
+    "experimental_methods": ["adenylate cyclase (Cya) translocation reporter assay", "cAMP enzyme immunoassay", "rhcJ mutagenesis"],
+    "key_claim": "InnB is translocated into Glycine max cv. Enrei root nodule cells in a T3SS-dependent manner, as shown by significantly elevated cAMP accumulation with wild-type BEinnBC (InnB-Cya) versus reporter-free USDA61 and T3SS-defective BErhcJinnBC.",
+    "quantitative_or_control_evidence": "Root nodules harvested at 18 dpi from at least four plants per strain (mean of triplicates; Fisher's test p <= 0.05): BEinnBC produced ~3 pmol cAMP/mg fresh nodule (letter a), whereas wild-type USDA61 and T3SS-defective BErhcJinnBC remained near baseline (letter b) (Fig. 4).",
+    "section_locator": "Results, Figure 4, page 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC6305347-C3",
+      "paper_id": "PMC6305347",
+      "file_path": "t3epedia/downloads/PMC6305347/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "However, the cAMP level was significantly higher in nodules formed by USDA61 containing the InnB-Cya fusion, which suggests that InnB was translocated into the host cell.",
+      "fields": {
+        "key_claim": {
+          "target_text": "However, the cAMP level was significantly higher in nodules formed by USDA61 containing the InnB-Cya fusion, which suggests that InnB was translocated into the host cell.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "InnB-Cya",
+          "normalized": ["InnB"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Bradyrhizobium elkanii USDA61",
+          "normalized": "Bradyrhizobium elkanii USDA61",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "A low level of cAMP was detected in nodules induced by the wild-type USDA61 and the BErhcJinnBC mutant expressing the InnB-Cya fusion (Figure 4).",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "InnB was translocated into the host cell.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6305347-C4",
+    "paper_id": "PMC6305347",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2018.03155",
+    "pmid": "30619219",
+    "pmcid": "PMC6305347",
+    "title": "InnB, a Novel Type III Effector of Bradyrhizobium elkanii USDA61, Controls Symbiosis With Vigna Species.",
+    "authors": [
+      "Hien P. Nguyen",
+      "Safirah T. N. Ratu",
+      "Michiko Yasuda",
+      "Michael Göttfert",
+      "Shin Okazaki"
+    ],
+    "journal": "Frontiers in microbiology",
+    "pub_date": "2018-12-18",
+    "pub_year": 2018,
+    "effector_names": ["InnB"],
+    "bacterial_species": "Bradyrhizobium elkanii USDA61",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Vigna radiata"],
+    "assay_systems": ["native host nodulation and infection assay (Vigna radiata cv. KPS1)"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Restricts compatible nodulation by arresting infection and nodule organogenesis after primordium formation on Vigna radiata cv. KPS1",
+    "experimental_methods": ["nodulation assay", "genetic complementation", "DsRed2 tagging", "GUS staining microscopy"],
+    "key_claim": "InnB causes nodulation incompatibility on Vigna radiata cv. KPS1 by arresting development after nodule primordium formation, preventing mature nodule formation and reducing nodule and plant fresh weights; genetic complementation of BE53 restores wild-type incompatibility.",
+    "quantitative_or_control_evidence": "Means of >=5 plants (Fisher's test p <= 0.05): at 8 dpi, USDA61Ds and BE53Ds formed similar primordia numbers; at 15 and 30 dpi, USDA61Ds induced 5- to 20-fold more arrested nodule primordia than BE53Ds, whereas almost no nodules formed with USDA61Ds versus high nodule counts, nodule weight, and plant weight with BE53Ds (Fig. 5). In GUS assays (n=5), BE53G yielded significantly more infected primordia at 8 dpi and deep-blue infected small nodules at 15 dpi (Fig. 6). Complementation restored WT phenotype (Supplementary Fig. S4).",
+    "section_locator": "Results, Figures 5-6, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC6305347-C4",
+      "paper_id": "PMC6305347",
+      "file_path": "t3epedia/downloads/PMC6305347/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "In contrast, almost no nodules were formed with the wild-type strain but the innB mutant was a very efficient nodulator (Figures 5A–C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In contrast, almost no nodules were formed with the wild-type strain but the innB mutant was a very efficient nodulator (Figures 5A–C).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "InnB",
+          "normalized": ["InnB"],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Bradyrhizobium elkanii USDA61",
+          "normalized": "Bradyrhizobium elkanii USDA61",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "plants developed a higher number of nodule primordia if infected with the wild-type as compared to the infection with the innB mutant (5- to 20-fold).",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "negative impact of InnB on nodulation",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6305347-C5",
+    "paper_id": "PMC6305347",
+    "claim_type": "primary_experimental",
+    "doi": "10.3389/fmicb.2018.03155",
+    "pmid": "30619219",
+    "pmcid": "PMC6305347",
+    "title": "InnB, a Novel Type III Effector of Bradyrhizobium elkanii USDA61, Controls Symbiosis With Vigna Species.",
+    "authors": [
+      "Hien P. Nguyen",
+      "Safirah T. N. Ratu",
+      "Michiko Yasuda",
+      "Michael Göttfert",
+      "Shin Okazaki"
+    ],
+    "journal": "Frontiers in microbiology",
+    "pub_date": "2018-12-18",
+    "pub_year": 2018,
+    "effector_names": ["InnB"],
+    "bacterial_species": "Bradyrhizobium elkanii USDA61",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Vigna mungo"],
+    "assay_systems": ["native host nodulation assay (Vigna mungo cv. PI173934)"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Positive T3SS effector promoting nodulation and plant fresh weight on Vigna mungo cv. PI173934",
+    "experimental_methods": ["nodulation assay", "rhcJ and innB mutagenesis"],
+    "key_claim": "InnB positively promotes symbiosis with Vigna mungo (L.) Hepper cv. PI173934; innB-mutant BE53 and T3SS-defective BErhcJ form significantly fewer nodules and lower nodule and plant fresh weights than wild-type USDA61, while BE53 forms more small nodules than BErhcJ (implying an additional positive effector).",
+    "quantitative_or_control_evidence": "At 35 dpi (means of at least 10 plants from two independent assays; Fisher's test p <= 0.05): wild-type USDA61 formed approximately 140 nodules per plant (bar ~154 in Fig. 7B, letter a), whereas BE53 (letter b) and BErhcJ (letter c) formed significantly fewer nodules, and both showed significantly lower nodule and plant fresh weights than USDA61 (Fig. 7C-D).",
+    "section_locator": "Results, Figure 7, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC6305347-C5",
+      "paper_id": "PMC6305347",
+      "file_path": "t3epedia/downloads/PMC6305347/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "These observations indicate that the T3SS promotes symbiosis with V. mungo and that InnB is one of the positive effectors for the symbiosis.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These observations indicate that the T3SS promotes symbiosis with V. mungo and that InnB is one of the positive effectors for the symbiosis.",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "InnB",
+          "normalized": ["InnB"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Bradyrhizobium elkanii USDA61",
+          "normalized": "Bradyrhizobium elkanii USDA61",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "BErhcJ and BE53 induced significantly lower numbers of nodules, and plant weights were decreased.",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "positive effectors for the symbiosis",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

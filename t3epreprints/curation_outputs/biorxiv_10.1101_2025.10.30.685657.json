@@ -1,0 +1,593 @@
+[
+  {
+    "claim_id": "biorxiv_10.1101_2025.10.30.685657-C1",
+    "paper_id": "biorxiv_10.1101_2025.10.30.685657",
+    "preprint_id": "biorxiv_10.1101_2025.10.30.685657",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2025.10.30.685657",
+    "server": "biorxiv",
+    "v1_date": "2025-10-30",
+    "title": "Cooperative Binding of Cytosolic Type III Secretion System Proteins to the Injectisome Revealed by Live-Cell Single-Molecule Localization Microscopy",
+    "authors": [
+      "de Cuba OI",
+      "Lekshmi GA",
+      "Tyndall CF",
+      "Gahlmann A"
+    ],
+    "effector_names": [],
+    "bacterial_species": "Yersinia enterocolitica strain IML421asd (ΔHOPEMTasd, MRS40 derivative)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "live Yersinia enterocolitica long-exposure single-molecule localization microscopy (JFX-554 HaloTag on M9 agarose pads)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Secretion-state-dependent emergence of bi-exponential long-lived injectisome-bound states for cytosolic T3SS components SctQ, SctL, and SctN in the absence of six major Yop effectors",
+    "experimental_methods": [
+      "long-exposure single-molecule localization microscopy (500 ms exposure)",
+      "ThunderSTORM PSF localization and 2-state HMM Viterbi segmentation",
+      "mono- and bi-exponential nonlinear least-squares fitting with AIC selection"
+    ],
+    "key_claim": "In effector-free Yersinia enterocolitica IML421asd, Halo-SctQ, Halo-SctL, and Halo-SctN show distinct mono-exponential injectisome bound times under secretion-OFF conditions (2.5 s, 3.4 s, and 3.0 s) and develop bi-exponential long-lived binding subpopulations comprising 9%, 8%, and 12% of trajectories under secretion-ON conditions.",
+    "quantitative_or_control_evidence": "OFF: SctQ τ = 2.5 s [2.4, 2.5] (n = 4063), SctL τ = 3.4 s [3.3, 3.4] (n = 1973), SctN τ = 3.0 s [2.9, 3.0] (n = 5545). ON: SctQ τ_short = 2.1 s [1.9, 2.3], τ_long = 9 s [7, 12] (9%, n = 1417); SctL τ_short = 3.2 s [2.9, 3.5], τ_long = 20 s [14, 27] (8%, n = 1463); SctN τ_short = 2.2 s [2.1, 2.3], τ_long = 10 s [9, 11] (12%, n = 5857); 99% CIs shown; fusion stability and calcium-switch functionality confirmed (Fig. S1a-c).",
+    "section_locator": "Results, Figure 2a-f, Figure S1a-c, pages 7-10",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Quantifies thousands of live-cell single-molecule dwell events with AIC model selection and 99% CIs across endogenous Halo-SctQ/Halo-SctL and plasmid Halo-SctN, establishing a baseline for YopE comparisons absent from T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "biorxiv_10.1101_2025.10.30.685657",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.1101_2025.10.30.685657/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "Long-lived events comprise 9% (SctQ), 8% (SctL), and 12% (SctN) of trajectories, indicating two binding states at the injectisome.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Long-lived events comprise 9% (SctQ), 8% (SctL), and 12% (SctN) of trajectories, indicating two binding states at the injectisome.",
+          "page_number": 9,
+          "box": {
+            "x": 0.1144,
+            "y": 0.5856,
+            "width": 0.7528,
+            "height": 0.0571
+          },
+          "rects": [
+            {
+              "x": 0.7878,
+              "y": 0.5856,
+              "width": 0.0793,
+              "height": 0.0213
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6035,
+              "width": 0.7403,
+              "height": 0.0213
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6214,
+              "width": 0.0934,
+              "height": 0.0213
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia enterocolitica strain lacking six major effector proteins referred to as T3SSΔeffector (also known as IML421asd)",
+          "normalized": "Yersinia enterocolitica strain IML421asd (ΔHOPEMTasd, MRS40 derivative)",
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1714,
+            "width": 0.7296,
+            "height": 0.0615
+          },
+          "rects": [
+            {
+              "x": 0.3845,
+              "y": 0.1714,
+              "width": 0.4595,
+              "height": 0.0245
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2084,
+              "width": 0.5212,
+              "height": 0.0245
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a) n = 4063 counts, b) n = 1973 counts, c) n = 5545 counts, d) n = 1417 counts, e) n = 1463 counts, f) n = 5857 counts.",
+          "page_number": 9,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6214,
+            "width": 0.7172,
+            "height": 0.039
+          },
+          "rects": [
+            {
+              "x": 0.2045,
+              "y": 0.6214,
+              "width": 0.6271,
+              "height": 0.0213
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6391,
+              "width": 0.1924,
+              "height": 0.0213
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.1101_2025.10.30.685657-C2",
+    "paper_id": "biorxiv_10.1101_2025.10.30.685657",
+    "preprint_id": "biorxiv_10.1101_2025.10.30.685657",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2025.10.30.685657",
+    "server": "biorxiv",
+    "v1_date": "2025-10-30",
+    "title": "Cooperative Binding of Cytosolic Type III Secretion System Proteins to the Injectisome Revealed by Live-Cell Single-Molecule Localization Microscopy",
+    "authors": [
+      "de Cuba OI",
+      "Lekshmi GA",
+      "Tyndall CF",
+      "Gahlmann A"
+    ],
+    "effector_names": [],
+    "bacterial_species": "Yersinia enterocolitica strain IML421asd (ΔHOPEMTasd, MRS40 derivative)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "live Yersinia enterocolitica single-molecule localization DBSCAN clustering analysis"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Individual T3SS injectisomes sample both short-lived (<15 s) and long-lived (≥15 s) binding modes of SctQ, SctL, and SctN without spatial segregation between injectisome subpopulations",
+    "experimental_methods": [
+      "DBSCAN spatial clustering of single-molecule binding positions",
+      "one-sided hypergeometric enrichment test with Benjamini-Hochberg FDR correction (α = 0.05)"
+    ],
+    "key_claim": "Under secretion-ON conditions in both effector-free and YopE-expressing Y. enterocolitica, short- and long-lived binding events for SctQ, SctL, and SctN co-occur in mixed clusters at the same injectisome locations with no statistically significant spatial enrichment of either binding mode.",
+    "quantitative_or_control_evidence": "Hypergeometric test with Benjamini-Hochberg correction (α = 0.05) detected no enriched clusters for long (≥30 frames / 15 s) or short events across SctQ, SctL, and SctN (Fig. 3a-c, Fig. S3, Tables S2-S3). Minor manuscript parameter discrepancy noted factually: Results text lists DBSCAN ε = 150 nm whereas Fig. 3 caption and Methods list ε = 100 nm (minPts = 2 in all).",
+    "section_locator": "Results, Figure 3a-c, Figure S3, pages 10-12 and 14",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Applies FDR-controlled spatial cluster enrichment testing to single-molecule localization maps, distinguishing within-injectisome dynamic switching or pod asymmetry from cell-to-cell or injectisome-subpopulation heterogeneity."
+    },
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "biorxiv_10.1101_2025.10.30.685657",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.1101_2025.10.30.685657/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "No clusters showed significant enrichment of long events for any protein, indicating that long-lived binding events were not spatially localized beyond random expectation.",
+      "fields": {
+        "key_claim": {
+          "target_text": "No clusters showed significant enrichment of long events for any protein, indicating that long-lived binding events were not spatially localized beyond random expectation.",
+          "page_number": 12,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2353,
+            "width": 0.7393,
+            "height": 0.0985
+          },
+          "rects": [
+            {
+              "x": 0.7505,
+              "y": 0.2353,
+              "width": 0.1032,
+              "height": 0.0245
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2722,
+              "width": 0.7288,
+              "height": 0.0245
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3093,
+              "width": 0.6058,
+              "height": 0.0245
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia enterocolitica strain lacking six major effector proteins referred to as T3SSΔeffector (also known as IML421asd)",
+          "normalized": "Yersinia enterocolitica strain IML421asd (ΔHOPEMTasd, MRS40 derivative)",
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1714,
+            "width": 0.7296,
+            "height": 0.0615
+          },
+          "rects": [
+            {
+              "x": 0.3845,
+              "y": 0.1714,
+              "width": 0.4595,
+              "height": 0.0245
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2084,
+              "width": 0.5212,
+              "height": 0.0245
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "hypergeometric test with Benjamini–Hochberg correction (α = 0.05).",
+          "page_number": 12,
+          "box": {
+            "x": 0.1783,
+            "y": 0.2353,
+            "width": 0.5747,
+            "height": 0.0245
+          },
+          "rects": [
+            {
+              "x": 0.1783,
+              "y": 0.2353,
+              "width": 0.5747,
+              "height": 0.0245
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.1101_2025.10.30.685657-C3",
+    "paper_id": "biorxiv_10.1101_2025.10.30.685657",
+    "preprint_id": "biorxiv_10.1101_2025.10.30.685657",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2025.10.30.685657",
+    "server": "biorxiv",
+    "v1_date": "2025-10-30",
+    "title": "Cooperative Binding of Cytosolic Type III Secretion System Proteins to the Injectisome Revealed by Live-Cell Single-Molecule Localization Microscopy",
+    "authors": [
+      "de Cuba OI",
+      "Lekshmi GA",
+      "Tyndall CF",
+      "Gahlmann A"
+    ],
+    "effector_names": [
+      "YopE"
+    ],
+    "bacterial_species": "Yersinia enterocolitica strain IML421asd (ΔHOPEMTasd, MRS40 derivative)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "live Yersinia enterocolitica long-exposure single-molecule localization microscopy (pACAC::YopE vs effector-free)",
+      "TCA-precipitated bacterial culture supernatant secretion assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Presence of the secreted effector YopE prolongs and synchronizes injectisome bound times of cytosolic sorting-platform/ATPase proteins SctQ, SctL, and SctN (~4 s) even in the secretion-OFF state, and selectively extends SctQ dwell times under secretion-ON conditions",
+    "experimental_methods": [
+      "constitutive plasmid expression of YopE (pACAC::YopE)",
+      "in vitro TCA-precipitation secretion assay",
+      "long-exposure single-molecule localization microscopy",
+      "mono- and bi-exponential fitting with 99% CIs and AIC selection"
+    ],
+    "key_claim": "Expression of the T3SS effector YopE increases and synchronizes mono-exponential injectisome bound times of SctQ, SctL, and SctN to approximately 4 s in secretion-OFF Y. enterocolitica (nearly doubling SctQ bound time from 2.5 s to 4.1 s) and shifts SctQ to τ_short = 4.5 s and τ_long = 23 s (6%) under secretion-ON conditions.",
+    "quantitative_or_control_evidence": "YopE secretion verified in all strains (Fig. S1b). YopE/OFF: SctQ τ = 4.1 s [4.0, 4.2] (n = 1345), SctL τ = 3.9 s [3.8, 4.0] (n = 1446), SctN τ = 3.9 s [3.8, 3.9] (n = 2292). YopE/ON: SctQ τ_short = 4.5 s [3.9, 4.9], τ_long = 23 s [13, 44] (6%, n = 1003); SctL τ_short = 3.1 s [2.8, 3.5], τ_long = 19 s [12, 30] (3%, n = 1902); SctN τ_short = 2.1 s [1.7, 2.3], τ_long = 7 s [5, 10] (13%, n = 1240); 99% CIs shown (Fig. 4a-f).",
+    "section_locator": "Results, Figure 4a-f, Figure S1b, pages 12-14",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "first_in_class",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Directly compares effector-free IML421asd against YopE-expressing strains (secretion confirmed) across both OFF and ON calcium-switch states with >1,000 dwell events per condition, revealing effector-driven kinetic synchronization absent from T3Epedia."
+    },
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "biorxiv_10.1101_2025.10.30.685657",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.1101_2025.10.30.685657/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "Specifically, mono-exponential fits yielded average bound times of τ = 4.1 s [4.0, 4.2] for SctQ, τ = 3.9 s [3.8, 4.0] for SctL, and τ = 3.9 s [3.8, 3.9] for SctN.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Specifically, mono-exponential fits yielded average bound times of τ = 4.1 s [4.0, 4.2] for SctQ, τ = 3.9 s [3.8, 4.0] for SctL, and τ = 3.9 s [3.8, 3.9] for SctN.",
+          "page_number": 13,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7531,
+            "width": 0.718,
+            "height": 0.0615
+          },
+          "rects": [
+            {
+              "x": 0.2664,
+              "y": 0.7531,
+              "width": 0.566,
+              "height": 0.0245
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7901,
+              "width": 0.6908,
+              "height": 0.0245
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the presence of the effector protein YopE.",
+          "normalized": [
+            "YopE"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.4722,
+            "y": 0.6406,
+            "width": 0.357,
+            "height": 0.0245
+          },
+          "rects": [
+            {
+              "x": 0.4722,
+              "y": 0.6406,
+              "width": 0.357,
+              "height": 0.0245
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia enterocolitica strain lacking six major effector proteins referred to as T3SSΔeffector (also known as IML421asd)",
+          "normalized": "Yersinia enterocolitica strain IML421asd (ΔHOPEMTasd, MRS40 derivative)",
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1714,
+            "width": 0.7296,
+            "height": 0.0615
+          },
+          "rects": [
+            {
+              "x": 0.3845,
+              "y": 0.1714,
+              "width": 0.4595,
+              "height": 0.0245
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2084,
+              "width": 0.5212,
+              "height": 0.0245
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "These long-lived events comprised approximately 6% of SctQ, 3% of SctL, and 13% of SctN trajectories (Fig. 4d-f)",
+          "page_number": 14,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3563,
+            "width": 0.7215,
+            "height": 0.0616
+          },
+          "rects": [
+            {
+              "x": 0.3623,
+              "y": 0.3563,
+              "width": 0.4735,
+              "height": 0.0245
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3934,
+              "width": 0.4861,
+              "height": 0.0245
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "biorxiv_10.1101_2025.10.30.685657-C4",
+    "paper_id": "biorxiv_10.1101_2025.10.30.685657",
+    "preprint_id": "biorxiv_10.1101_2025.10.30.685657",
+    "claim_type": "primary_experimental",
+    "doi": "10.1101/2025.10.30.685657",
+    "server": "biorxiv",
+    "v1_date": "2025-10-30",
+    "title": "Cooperative Binding of Cytosolic Type III Secretion System Proteins to the Injectisome Revealed by Live-Cell Single-Molecule Localization Microscopy",
+    "authors": [
+      "de Cuba OI",
+      "Lekshmi GA",
+      "Tyndall CF",
+      "Gahlmann A"
+    ],
+    "effector_names": [
+      "YopE"
+    ],
+    "bacterial_species": "Yersinia enterocolitica strain IML421asd (ΔHOPEMTasd, MRS40 derivative)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "live Yersinia enterocolitica 3D double-helix PSF single-molecule tracking (Halo-SctQ)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Secretion state modulates cytosolic diffusion profiles of Halo-SctQ independently of YopE, while the injectisome-bound fraction of Halo-SctQ remains largely consistent across secretion states and YopE presence",
+    "experimental_methods": [
+      "3D DHPSF single-molecule tracking (25 ms exposure)",
+      "Omnipose cell segmentation and drift-corrected registration",
+      "cumulative displacement mobility analysis and spatial cluster-association quantification"
+    ],
+    "key_claim": "3D single-molecule tracking of Halo-SctQ across effector-free and YopE-expressing Y. enterocolitica under secretion-OFF and -ON conditions shows that secretion state reshapes cytosolic diffusion distributions independently of YopE, whereas the injectisome-bound fraction stays broadly consistent across all four conditions.",
+    "quantitative_or_control_evidence": "Slow-moving fraction (mean displacement < 4 nm/ms; Kruskal-Wallis p < 0.05 with small magnitude variation across ~0.14-0.16 in Fig. 5b; axis label reads '< 4.0 nm') and membrane-cluster-associated fraction (~0.19-0.22 in Fig. 5c) remain closely matched across Δeffector/ON, YopE/ON, Δeffector/OFF, and YopE/OFF (Fig. 5a-c, Fig. S5a).",
+    "section_locator": "Results, Figure 5a-c, Figures S4-S5a, pages 14-17",
+    "data_accessions_or_code": [],
+    "claim_qualitative_inputs": {
+      "evidence_rigor": "moderate",
+      "novelty_vs_t3epedia": "major_extension",
+      "t3epedia_connection": "new_effector_or_mechanism",
+      "utility_scope": "broad_cross_system",
+      "rationale": "Pairs two orthogonal 3D tracking readouts (cumulative displacement mobility and spatial cluster association) across the full 2×2 secretion × YopE matrix, separating secretion-state cytosolic remodeling from YopE-driven bound-time regulation."
+    },
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "biorxiv_10.1101_2025.10.30.685657",
+      "license": "cc-by-nc-nd",
+      "oa_status": "green",
+      "download_source": "openalex_content",
+      "file_path": "t3epreprints/downloads/10.1101_2025.10.30.685657/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "target_text": "This analysis also revealed that the fraction of cluster-associated trajectories did not change drastically across conditions (Fig. 5c), indicating that the injectisome-bound fraction of SctQ does not vary substantially with secretion state or effector presence.",
+      "fields": {
+        "key_claim": {
+          "target_text": "This analysis also revealed that the fraction of cluster-associated trajectories did not change drastically across conditions (Fig. 5c), indicating that the injectisome-bound fraction of SctQ does not vary substantially with secretion state or effector presence.",
+          "page_number": 16,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4673,
+            "width": 0.7665,
+            "height": 0.1355
+          },
+          "rects": [
+            {
+              "x": 0.688,
+              "y": 0.4673,
+              "width": 0.1538,
+              "height": 0.0245
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5043,
+              "width": 0.719,
+              "height": 0.0245
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5413,
+              "width": 0.7665,
+              "height": 0.0245
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5783,
+              "width": 0.5028,
+              "height": 0.0245
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "independently of effector presence.",
+          "normalized": [
+            "YopE"
+          ],
+          "page_number": 17,
+          "box": {
+            "x": 0.5793,
+            "y": 0.2913,
+            "width": 0.272,
+            "height": 0.0213
+          },
+          "rects": [
+            {
+              "x": 0.5793,
+              "y": 0.2913,
+              "width": 0.272,
+              "height": 0.0213
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia enterocolitica strain lacking six major effector proteins referred to as T3SSΔeffector (also known as IML421asd)",
+          "normalized": "Yersinia enterocolitica strain IML421asd (ΔHOPEMTasd, MRS40 derivative)",
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1714,
+            "width": 0.7296,
+            "height": 0.0615
+          },
+          "rects": [
+            {
+              "x": 0.3845,
+              "y": 0.1714,
+              "width": 0.4595,
+              "height": 0.0245
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2084,
+              "width": 0.5212,
+              "height": 0.0245
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "While this metric showed statistically significant (Kruskal–Wallis, p<0.05) differences across conditions, the observed variation was small",
+          "page_number": 16,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1613,
+            "width": 0.7242,
+            "height": 0.0985
+          },
+          "rects": [
+            {
+              "x": 0.7484,
+              "y": 0.1613,
+              "width": 0.0902,
+              "height": 0.0245
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1983,
+              "width": 0.6897,
+              "height": 0.0245
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2353,
+              "width": 0.381,
+              "height": 0.0245
+            }
+          ]
+        }
+      }
+    }
+  }
+]

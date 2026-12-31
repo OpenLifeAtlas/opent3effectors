@@ -1,0 +1,434 @@
+[
+  {
+    "claim_id": "PMC8995061-C1",
+    "paper_id": "PMC8995061",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.13184",
+    "pmid": "35150038",
+    "pmcid": "PMC8995061",
+    "title": "Suppression of XopQ–XopX-induced immune responses of rice by the type III effector XopG",
+    "authors": [
+      "Sohini Deb",
+      "C. G. Gokulan",
+      "Rajkanwar Nathawat",
+      "Hitendra K. Patel",
+      "Ramesh V. Sonti"
+    ],
+    "journal": "Molecular Plant Pathology",
+    "pub_date": "2022-02-11",
+    "pub_year": 2022,
+    "effector_names": [
+      "XopU",
+      "XopV",
+      "XopP",
+      "XopG",
+      "AvrBs2",
+      "XopQ",
+      "XopX"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae BXO43",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae PJ694a yeast two-hybrid assay",
+      "Nicotiana benthamiana BiFC assay",
+      "Oryza sativa cv. TN1 root Ni2+-NTA affinity pulldown assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Physical effector-effector binding of ETI-suppressor effectors to XopQ and XopX",
+    "experimental_methods": [
+      "yeast two-hybrid",
+      "bimolecular fluorescence complementation",
+      "affinity pulldown",
+      "immunoblotting"
+    ],
+    "key_claim": "Five Xanthomonas oryzae pv. oryzae ETI-suppressor effectors (XopU, XopV, XopP, XopG, and AvrBs2) each interact physically with both XopQ and XopX in yeast two-hybrid and Nicotiana benthamiana BiFC assays, and XopU, XopV, and XopG also pull down with XopQ-His and XopX-His in rice roots.",
+    "quantitative_or_control_evidence": "All five AD-fused effectors interacted with BD::XopQ and BD::XopX on selective -AHLW + 1 mM 3-AT plates (vs empty pDEST22) and complemented VFP fluorescence in N. benthamiana BiFC at 48 h; in rice roots, EGFP::XopU, EGFP::XopV, and EGFP::XopG (but not EGFP::GUS control) were pulled down by XopQ-His and XopX-His (XopP and AvrBs2 were not confirmed by pulldown).",
+    "section_locator": "Results Section 2.2, Figure 2a-g, pages 2-3, 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC8995061",
+      "file_path": "t3epedia/downloads/PMC8995061/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "A pairwise yeast two-hybrid analysis indicated that all the five effectors interacted individually with both XopQ (Figure 2a) and XopX (Figure 2b).",
+      "fields": {
+        "key_claim": {
+          "target_text": "A pairwise yeast two-hybrid analysis indicated that all the five effectors interacted individually with both XopQ (Figure 2a) and XopX (Figure 2b).",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "XopU, XopV, XopP, XopG, and AvrBs2",
+          "normalized": [
+            "XopU",
+            "XopV",
+            "XopP",
+            "XopG",
+            "AvrBs2",
+            "XopQ",
+            "XopX"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "X. oryzae pv. oryzae strain BXO43",
+          "normalized": "Xanthomonas oryzae pv. oryzae BXO43",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "EGFP::XopU, EGFP::XopV, and EGFP::XopG, but not EGFP::GUS, were pulled down by XopQ-His",
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "interact physically with XopQ and XopX",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8995061-C2",
+    "paper_id": "PMC8995061",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.13184",
+    "pmid": "35150038",
+    "pmcid": "PMC8995061",
+    "title": "Suppression of XopQ–XopX-induced immune responses of rice by the type III effector XopG",
+    "authors": [
+      "Sohini Deb",
+      "C. G. Gokulan",
+      "Rajkanwar Nathawat",
+      "Hitendra K. Patel",
+      "Ramesh V. Sonti"
+    ],
+    "journal": "Molecular Plant Pathology",
+    "pub_date": "2022-02-11",
+    "pub_year": 2022,
+    "effector_names": [
+      "XopG",
+      "XopQ",
+      "XopX"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae BXO43",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Allium cepa epidermal peel BiFC assay",
+      "Allium cepa epidermal cell EGFP localization assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Cytoplasmic sequestration of XopQ and XopX preventing their nuclear colocalization",
+    "experimental_methods": [
+      "bimolecular fluorescence complementation",
+      "DAPI staining",
+      "epifluorescence microscopy"
+    ],
+    "key_claim": "Unlike the nuclear XopQ-XopX complex, BiFC interaction complexes of XopG with either XopQ or XopX localize exclusively in the cytoplasm of onion epidermal cells, sequestering both effectors away from the nucleus.",
+    "quantitative_or_control_evidence": "EGFP-tagged XopG localized mainly to the cytoplasm with nuclear signal (Figure S1b), whereas BiFC with nVFP::XopQ + cVFP::XopG and nVFP::XopX + cVFP::XopG showed exclusively cytoplasmic VFP signal distinct from DAPI-stained nuclei at 48 h (vs nuclear nVFP::XopQ + cVFP::XopX control; Figure 4).",
+    "section_locator": "Results Section 2.4, Figure 4, Supplemental Figure S1b, pages 4, 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC8995061",
+      "file_path": "t3epedia/downloads/PMC8995061/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "the interaction of XopG with either XopQ or XopX seemed to take place exclusively in the cytoplasm (Figure 4).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the interaction of XopG with either XopQ or XopX seemed to take place exclusively in the cytoplasm (Figure 4).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "XopG with either XopQ or XopX",
+          "normalized": [
+            "XopG",
+            "XopQ",
+            "XopX"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "X. oryzae pv. oryzae strain BXO43",
+          "normalized": "Xanthomonas oryzae pv. oryzae BXO43",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "nVFP::XopQ + cVFP::XopX, nVFP::XopQ + cVFP::XopG, or nVFP::XopX + cVFP::XopG.",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "XopG sequesters both XopQ and XopX in the cytoplasm",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8995061-C3",
+    "paper_id": "PMC8995061",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.13184",
+    "pmid": "35150038",
+    "pmcid": "PMC8995061",
+    "title": "Suppression of XopQ–XopX-induced immune responses of rice by the type III effector XopG",
+    "authors": [
+      "Sohini Deb",
+      "C. G. Gokulan",
+      "Rajkanwar Nathawat",
+      "Hitendra K. Patel",
+      "Ramesh V. Sonti"
+    ],
+    "journal": "Molecular Plant Pathology",
+    "pub_date": "2022-02-11",
+    "pub_year": 2022,
+    "effector_names": [
+      "XopQ",
+      "XopX",
+      "XopG",
+      "XopP",
+      "XopV",
+      "XopU",
+      "AvrBs2"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae BXO43",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae PJ694a yeast two-hybrid assay",
+      "Nicotiana benthamiana BiFC assay",
+      "Oryza sativa cv. TN1 root PCD assay",
+      "Oryza sativa cv. TN1 leaf callose deposition assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Residue T222 of XopQ mediates interaction with XopX, XopG, XopP, and XopV and is required for XopQ-XopX-triggered PCD and callose deposition",
+    "experimental_methods": [
+      "molecular docking",
+      "site-directed mutagenesis",
+      "yeast two-hybrid",
+      "bimolecular fluorescence complementation",
+      "propidium iodide PCD staining",
+      "aniline blue callose staining"
+    ],
+    "key_claim": "The XopQ T222A mutation abolishes interaction with XopG, XopX, XopP, and XopV (while retaining binding to XopU and AvrBs2) and eliminates XopQ-XopX-induced programmed cell death and callose deposition in rice.",
+    "quantitative_or_control_evidence": "Lost interactions verified in Y2H (three independent experiments) and N. benthamiana BiFC at 48 h; in rice roots (n = 5 roots/cells, Student's t test p <= 0.05) and 14-day-old rice leaves (n = 5 leaves, 16 h post-infiltration, p <= 0.05), EGFP::XopQ T222A + EGFP::XopX failed to induce PI internalization or callose deposition compared with EGFP::XopQ + EGFP::XopX.",
+    "section_locator": "Results Section 2.5, Figures 5a-c and 6a-d, pages 5, 8-9",
+    "data_accessions_or_code": [
+      "PDB:2G7K",
+      "PDB:4KL0"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC8995061",
+      "file_path": "t3epedia/downloads/PMC8995061/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "However, XopQ T222A lost interaction with XopX, XopG, XopP, and XopV, but retained the interaction with XopU and AvrBs2 (Figure 5c).",
+      "fields": {
+        "key_claim": {
+          "target_text": "However, XopQ T222A lost interaction with XopX, XopG, XopP, and XopV, but retained the interaction with XopU and AvrBs2 (Figure 5c).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "XopQ T222A lost interaction with XopX, XopG, XopP, and XopV, but retained the interaction with XopU and AvrBs2",
+          "normalized": [
+            "XopQ",
+            "XopX",
+            "XopG",
+            "XopP",
+            "XopV",
+            "XopU",
+            "AvrBs2"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "X. oryzae pv. oryzae strain BXO43",
+          "normalized": "Xanthomonas oryzae pv. oryzae BXO43",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "XopQ T222A failed to induce callose deposition when coexpressed with XopX (Figure 6c,d).",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the XopQ T222A mutant is deficient in the induction of PCD when coexpressed with XopX.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8995061-C4",
+    "paper_id": "PMC8995061",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.13184",
+    "pmid": "35150038",
+    "pmcid": "PMC8995061",
+    "title": "Suppression of XopQ–XopX-induced immune responses of rice by the type III effector XopG",
+    "authors": [
+      "Sohini Deb",
+      "C. G. Gokulan",
+      "Rajkanwar Nathawat",
+      "Hitendra K. Patel",
+      "Ramesh V. Sonti"
+    ],
+    "journal": "Molecular Plant Pathology",
+    "pub_date": "2022-02-11",
+    "pub_year": 2022,
+    "effector_names": [
+      "XopG",
+      "XopQ",
+      "XopX"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae BXO43",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae PJ694a yeast two-hybrid assay",
+      "Nicotiana benthamiana BiFC assay",
+      "Oryza sativa cv. TN1 root PCD assay",
+      "Oryza sativa cv. TN1 leaf callose deposition assay",
+      "Oryza sativa cv. TN1 root Western blot stability check"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Suppression of XopQ-XopX-triggered PCD and callose deposition requiring residues E76 and conserved HEXXH motif residue E85",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "yeast two-hybrid",
+      "bimolecular fluorescence complementation",
+      "Western blotting",
+      "propidium iodide PCD staining",
+      "aniline blue callose staining"
+    ],
+    "key_claim": "XopG E76A and XopG E85A (in the conserved HEXXH/HELIH motif at residues 84-88) lose physical interaction with both XopQ and XopX without impairing protein stability and fail to suppress XopQ-XopX-induced PCD and callose deposition in rice.",
+    "quantitative_or_control_evidence": "Comparable protein stability in rice roots (Figure S2); loss of interaction with XopQ and XopX in Y2H (-AHLW + 1 mM 3-AT) and N. benthamiana BiFC at 48 h; failure to suppress XopQ-XopX-induced PI internalization (n = 5 roots/cells, Student's t test p <= 0.05) and callose deposition (n = 5 leaves, 16 h post-infiltration, p <= 0.05) versus wild-type EGFP::XopG.",
+    "section_locator": "Results Sections 2.3 and 2.6, Figure 7a-g, Supplemental Figure S2, pages 3, 5, 7, 10-11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC8995061",
+      "file_path": "t3epedia/downloads/PMC8995061/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "The XopG E76A and XopG E85A mutant proteins lost the ability to interact with both XopQ and XopX (Figure 7a,b).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The XopG E76A and XopG E85A mutant proteins lost the ability to interact with both XopQ and XopX (Figure 7a,b).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "XopG E76A and XopG E85A mutant proteins lost the ability to interact with both XopQ and XopX",
+          "normalized": [
+            "XopG",
+            "XopQ",
+            "XopX"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "X. oryzae pv. oryzae strain BXO43",
+          "normalized": "Xanthomonas oryzae pv. oryzae BXO43",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "XopG E76A and XopG E85A failed to suppress callose deposition induced by the coexpression of XopQ and XopX (Figure 7f,g).",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "defective in the interaction but not in protein stability",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8995061-C5",
+    "paper_id": "PMC8995061",
+    "claim_type": "primary_experimental",
+    "doi": "10.1111/mpp.13184",
+    "pmid": "35150038",
+    "pmcid": "PMC8995061",
+    "title": "Suppression of XopQ–XopX-induced immune responses of rice by the type III effector XopG",
+    "authors": [
+      "Sohini Deb",
+      "C. G. Gokulan",
+      "Rajkanwar Nathawat",
+      "Hitendra K. Patel",
+      "Ramesh V. Sonti"
+    ],
+    "journal": "Molecular Plant Pathology",
+    "pub_date": "2022-02-11",
+    "pub_year": 2022,
+    "effector_names": [
+      "XopG"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae BXO43",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "native host clip-inoculation virulence assay (Oryza sativa cv. TN1)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Virulence factor required for full leaf blight lesion development on rice, dependent on residues E76 and E85",
+    "experimental_methods": [
+      "gene disruption (pK18mob)",
+      "genetic complementation (pHM1)",
+      "leaf clip-inoculation virulence assay"
+    ],
+    "key_claim": "XopG is required for full virulence of Xanthomonas oryzae pv. oryzae BXO43 on susceptible rice TN1, and neither xopG E76A nor xopG E85A can complement the lesion-length defect of the xopG- mutant.",
+    "quantitative_or_control_evidence": "Lesion lengths on 60-day-old TN1 rice leaves measured at 14 dpi (n = 5 inoculated leaves, unpaired two-sided Student's t test p <= 0.05) were significantly reduced for xopG- and xopG-/pHM1 versus BXO43, fully restored by pHM1::xopG, and not restored by pHM1::xopG E76A or pHM1::xopG E85A.",
+    "section_locator": "Results Section 2.7, Figure 8a-b, pages 7, 11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC8995061",
+      "file_path": "t3epedia/downloads/PMC8995061/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "However, complementation with the wild-type copy of xopG through pHM1 restored the virulence of the xopG− strain.",
+      "fields": {
+        "key_claim": {
+          "target_text": "However, complementation with the wild-type copy of xopG through pHM1 restored the virulence of the xopG− strain.",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "xopG",
+          "normalized": [
+            "XopG"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "X. oryzae pv. oryzae BXO43",
+          "normalized": "Xanthomonas oryzae pv. oryzae BXO43",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Lesion lengths were measured at 14 dpi. Error bars indicate the standard deviation of readings from five inoculated leaves.",
+          "page_number": 11
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "expression of either the xopG E76A or xopG E85A mutants through pHM1 failed to restore the virulence",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

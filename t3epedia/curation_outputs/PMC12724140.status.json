@@ -1,0 +1,12 @@
+{
+  "paper_id": "PMC12724140",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_fields": 0,
+  "interaction_mode": "pathogen_animal",
+  "bacterial_species": "Edwardsiella piscicida strain PPD130/91",
+  "effectors": ["EseQ", "Orf2873"],
+  "notes": "Curated 5 atomic primary_experimental claims from Results and Figures 1-5 (CC BY, gold OA, pmc_s3). Note: E. piscicida is a marine/freshwater fish (vertebrate) pathogen (and emerging human pathogen), so interaction_mode is set to pathogen_animal rather than pathogen_invertebrate. EseQ lacks a WxxxE motif, binds alpha-tubulin and GEF-H1 (anti-FLAG IP), destabilizes microtubules (81.56% +/- 0.68% vs 3.65% +/- 0.47% YFP-HA, P<0.001), induces radial/parallel stress fibers (shared by E. ictaluri Orf2873, 84.90% +/- 2.44%), activates RhoA-ROCK-pMLCII (blocked by 10 uM Y27632; EPC invasion reduced in delta-eseQ), deforms ZO-1 tight junctions without degrading junctional proteins (FITC-dextran leakage 69.61 +/- 4.79 ng/mL WT vs 39.28 +/- 1.56 ng/mL delta-eseQ vs 83.61 +/- 4.87 ng/mL delta-eseQ[eseQ]), and inhibits adhesion (124 vs 182 CFU/larva) while promoting invasion (45 vs 24 CFU/larva; ~36.4% printed as '36.4%2 ± 1.33%' vs 13.33% +/- 1.64%, P<0.001) in zebrafish larvae. Note minor internal labeling discrepancies in the source paper (text references Fig. 4G for Fig. 4F and Fig. 5F for Fig. 5G; Results cite 12 h Caco-2 infection and MOI 10 EPC vs Methods 20 h and MOI 20)."
+}

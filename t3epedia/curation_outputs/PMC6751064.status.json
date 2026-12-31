@@ -1,0 +1,12 @@
+{
+  "paper_id": "PMC6751064",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_fields": 0,
+  "interaction_mode": "pathogen_animal",
+  "bacterial_species": "enteropathogenic Escherichia coli (EPEC)",
+  "effectors": ["Tir", "NleA"],
+  "notes": "Curated 5 atomic primary_experimental claims from Results and Figures 1-5 and 8 (CC BY, pmc_s3). Establishes cis-acting requirement for tir translation to preserve LEE5/cesT mRNA stability (length-dependent across stop-codon series, independent of Tir protein stabilization of CesT, conserved in E. coli K-12 MG1655, abolished by deleting tir under Ptac, and independent of RNase E rne3071) and shows that an in-frame tirΔ79-873 mutant preserving CesT derepresses NleA, reduces BfpA, and impairs microcolony formation/infectivity (phenocopying ΔcsrA). Exact EPEC strain identifier is not stated in main.pdf (referenced in Table S1), so bacterial_species is kept verbatim as enteropathogenic Escherichia coli (EPEC). Noted minor source discrepancies: Fig. 7B-C y-axes are labeled (%) while plotting 0-1 proportions; Fig. 2C caption says '(time, 30 min)' whereas blot marks '-30 min'."
+}

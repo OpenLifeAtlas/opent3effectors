@@ -1,0 +1,12 @@
+{
+  "paper_id": "PMC11591379",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_fields": 0,
+  "interaction_mode": "pathogen_animal",
+  "bacterial_species": "Vibrio alginolyticus strain HY9901",
+  "effectors": ["VopS"],
+  "notes": "Curated 5 atomic primary_experimental claims from Results 3.2-3.7, Table 3, and Figures 3-8 (CC BY, gold OA, pmc_s3). Note: interaction_mode is pathogen_animal (fish/human pathogen; tested in Epinephelus coioides and grass carp CIK cells, though sampled via invertebrate_marine stratum). Flagged internal paper discrepancies: (1) p7 calls HY9901 LD50 'higher' (6.29e5 vs 3.43e7 cfu/fish; Table 3 weight 20.0+/-2 g vs Methods 80.5+/-6.8 g); (2) Fig 3D lacks significance marker on hop; (3) Fig 5A delta-vopS LDH reaches ~30% vs ~7% uninfected despite text claiming no difference; (4) Fig 7B L-threonine bar is lower in delta-vopS (p=0.0358) despite text saying increased; (5) metabolomics/GSH/Fe2+ lack C-vopS complement, lipid peroxidation, or ferroptosis-inhibitor rescue (paper notes GSH/Fe2+ limitation in Discussion); (6) host_targets_or_substrates in C4-C5 list affected host metabolites/ions rather than direct binding substrates; (7) p9 text says CCCP while Fig 4 caption says 2 uM STS."
+}
