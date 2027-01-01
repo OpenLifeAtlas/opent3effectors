@@ -1,0 +1,458 @@
+[
+  {
+    "claim_id": "PMC3386239-C1",
+    "paper_id": "PMC3386239",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1002773",
+    "pmid": "22761574",
+    "pmcid": "PMC3386239",
+    "title": "GogB is an anti-inflammatory effector that limits tissue damage during Salmonella infection through interaction with human FBXO22 and Skp1.",
+    "authors": [
+      "Ana Victoria C. Pilar",
+      "Sarah A. Reid-Yu",
+      "Colin A. Cooper",
+      "David T. Mulder",
+      "Brian K. Coombes"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2012-06-28",
+    "pub_year": 2012,
+    "effector_names": [
+      "GogB"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell S. Typhimurium infection",
+      "RAW264.7 macrophage cell lysate GST pull-down",
+      "HeLa cell lysate GST pull-down",
+      "Skp1 siRNA knockdown in HeLa cells"
+    ],
+    "host_targets_or_substrates": [
+      "FBXO22",
+      "Skp1",
+      "SCF E3 ubiquitin ligase complex"
+    ],
+    "biochemical_activity_or_function": "Interacts with host SCF ubiquitin ligase components FBXO22 and Skp1 via its C-terminal domain (residues 254-497), binding FBXO22 independently of Skp1",
+    "experimental_methods": [
+      "co-immunoprecipitation and mass spectrometry",
+      "GST pull-down assay",
+      "domain truncation mapping (NT 1-253 vs CT 254-497)",
+      "siRNA knockdown (Skp1)"
+    ],
+    "key_claim": "T3SS-delivered GogB interacts with the human SCF E3 ubiquitin ligase components FBXO22 and Skp1 through its C-terminal domain (residues 254-497, not the N-terminal LRR domain 1-253); FBXO22 binds GogB specifically during infection and independently of Skp1.",
+    "quantitative_or_control_evidence": "GST pull-downs from RAW264.7 and HeLa lysates recovered Skp1 with GogB and GogB-CT (254-497) but not GogB-NT (1-253) or GST alone; T3SS-delivered GogB-HA and GogB-CT co-IPed both Skp1 and FBXO22 (not GogB-NT); 80 pmol Skp1 siRNA depleted Skp1 without preventing GogB-2HA co-IP of FBXO22.",
+    "section_locator": "Results, Figure 1A-E, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC3386239",
+      "file_path": "t3epedia/downloads/PMC3386239/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "the C-terminal domain of GogB mediates GogB-Skp1 and GogB-FBXO22 interactions",
+      "fields": {
+        "key_claim": {
+          "target_text": "the C-terminal domain of GogB mediates GogB-Skp1 and GogB-FBXO22 interactions",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "GogB",
+          "normalized": [
+            "GogB"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "S. enterica serovar Typhimurium strain SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "FBXO22 and Skp1",
+          "normalized": [
+            "FBXO22",
+            "Skp1",
+            "SCF E3 ubiquitin ligase complex"
+          ],
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "FBXO22 was precipitated by GogB-2HA in the absence or presence of Skp1",
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "GogB interacts with the SCF ubiquitin ligase complex",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3386239-C2",
+    "paper_id": "PMC3386239",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1002773",
+    "pmid": "22761574",
+    "pmcid": "PMC3386239",
+    "title": "GogB is an anti-inflammatory effector that limits tissue damage during Salmonella infection through interaction with human FBXO22 and Skp1.",
+    "authors": [
+      "Ana Victoria C. Pilar",
+      "Sarah A. Reid-Yu",
+      "Colin A. Cooper",
+      "David T. Mulder",
+      "Brian K. Coombes"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2012-06-28",
+    "pub_year": 2012,
+    "effector_names": [
+      "GogB"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell S. Typhimurium infection",
+      "co-immunoprecipitation"
+    ],
+    "host_targets_or_substrates": [
+      "Skp1"
+    ],
+    "biochemical_activity_or_function": "Uses a C-terminal eukaryotic-like F-box motif (residues 270-334) to bind host SCF adapter Skp1",
+    "experimental_methods": [
+      "sequence alignment",
+      "in-frame domain deletion (Δ264-352)",
+      "site-directed mutagenesis (L270A/P271A)",
+      "anti-HA co-immunoprecipitation"
+    ],
+    "key_claim": "GogB contains a C-terminal F-box-like domain (residues 270-334) that is required for binding host Skp1 during infection; deleting residues 264-352 abolishes Skp1 co-immunoprecipitation, whereas mutating L270A/P271A alone in full-length GogB does not abolish binding.",
+    "quantitative_or_control_evidence": "In infected HeLa cells (20 hpi), GogBΔ264-352 and GogB-NT failed to precipitate Skp1 despite bead recovery comparable to GogB-CT and GogB LP270AA, both of which retained Skp1 binding.",
+    "section_locator": "Results, Figure 2A-B, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC3386239",
+      "file_path": "t3epedia/downloads/PMC3386239/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "GogB contains an F-box-like domain that is essential for Skp1 binding",
+      "fields": {
+        "key_claim": {
+          "target_text": "GogB contains an F-box-like domain that is essential for Skp1 binding",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "GogB",
+          "normalized": [
+            "GogB"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "S. enterica serovar Typhimurium strain SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Skp1",
+          "normalized": [
+            "Skp1"
+          ],
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "these proteins did not precipitate Skp1",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "binding of Skp1 is dependent on the F-box-like domain found at the C-terminus of GogB",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3386239-C3",
+    "paper_id": "PMC3386239",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1002773",
+    "pmid": "22761574",
+    "pmcid": "PMC3386239",
+    "title": "GogB is an anti-inflammatory effector that limits tissue damage during Salmonella infection through interaction with human FBXO22 and Skp1.",
+    "authors": [
+      "Ana Victoria C. Pilar",
+      "Sarah A. Reid-Yu",
+      "Colin A. Cooper",
+      "David T. Mulder",
+      "Brian K. Coombes"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2012-06-28",
+    "pub_year": 2012,
+    "effector_names": [
+      "GogB"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "RAW264.7 murine macrophage infection",
+      "NFκB luciferase reporter assay",
+      "IL1β ELISA"
+    ],
+    "host_targets_or_substrates": [
+      "IκBα",
+      "NFκB pathway"
+    ],
+    "biochemical_activity_or_function": "Inhibits IκBα poly-ubiquitination and degradation to dampen NFκB activation and IL1β secretion in macrophages via its C-terminal F-box-like domain",
+    "experimental_methods": [
+      "IκBα degradation Western blot",
+      "IκBα poly-ubiquitination IP with MG-132",
+      "NFκB luciferase reporter assay",
+      "IL1β ELISA"
+    ],
+    "key_claim": "In infected RAW264.7 macrophages, GogB inhibits IκBα poly-ubiquitination and degradation, suppresses NFκB reporter activation by more than 10-fold relative to ΔgogB, and reduces secreted IL1β levels; full-length GogB or GogB-CT restores suppression whereas GogB-NT and GogBΔ264-352 do not.",
+    "quantitative_or_control_evidence": "Three independent experiments (n = 3): ΔgogB elicited >10-fold higher NFκB-luciferase activity than WT SL1344 (Fig 3C; ~4-fold higher with GogB-NT or GogBΔ264-352) and significantly higher IL1β secretion (P < 0.01, Fig 3D; ~9 pg/ml vs ~1.5 pg/ml in WT).",
+    "section_locator": "Results, Figure 3A-D, pages 3-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC3386239",
+      "file_path": "t3epedia/downloads/PMC3386239/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "inhibiting poly-ubiquitination of IkBa and thus NFkB-dependent gene expression",
+      "fields": {
+        "key_claim": {
+          "target_text": "inhibiting poly-ubiquitination of IkBa and thus NFkB-dependent gene expression",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "GogB",
+          "normalized": [
+            "GogB"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "S. enterica serovar Typhimurium strain SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "poly-ubiquitinated IkBa",
+          "normalized": [
+            "IκBα",
+            "NFκB pathway"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "10 fold higher luciferase levels compared to cells infected with wild type Salmonella",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "GogB partially blocks NFkB activation during Salmonella infection by inhibiting IkBa degradation",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3386239-C4",
+    "paper_id": "PMC3386239",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1002773",
+    "pmid": "22761574",
+    "pmcid": "PMC3386239",
+    "title": "GogB is an anti-inflammatory effector that limits tissue damage during Salmonella infection through interaction with human FBXO22 and Skp1.",
+    "authors": [
+      "Ana Victoria C. Pilar",
+      "Sarah A. Reid-Yu",
+      "Colin A. Cooper",
+      "David T. Mulder",
+      "Brian K. Coombes"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2012-06-28",
+    "pub_year": 2012,
+    "effector_names": [
+      "GogB"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell infection",
+      "Skp1 siRNA knockdown",
+      "NFκB luciferase reporter assay"
+    ],
+    "host_targets_or_substrates": [
+      "Skp1",
+      "NFκB pathway"
+    ],
+    "biochemical_activity_or_function": "Requires host SCF adapter Skp1 to differentially suppress NFκB activation during S. Typhimurium infection",
+    "experimental_methods": [
+      "siRNA knockdown (2 pmol Skp1 siRNA)",
+      "NFκB luciferase reporter assay",
+      "Western blot confirmation of knockdown"
+    ],
+    "key_claim": "In HeLa cells, siRNA knockdown of host Skp1 abolishes the 2- to 3-fold elevated NFκB activation triggered by ΔgogB and F-box-mutant Salmonella relative to wild-type SL1344, demonstrating that GogB's suppression of NFκB depends on Skp1.",
+    "quantitative_or_control_evidence": "Control siRNA HeLa cells showed 2 to 3 fold higher NFκB reporter activity for ΔgogB, gogB-NT, gogBΔ264-352, gogB LP270AA, and gogB-CT LP47AA vs WT SL1344/pWSK129 (n = 3 independent experiments in triplicate), which collapsed to similar levels upon 2 pmol Skp1 siRNA knockdown (Fig 3E-F).",
+    "section_locator": "Results, Figure 3E-F, pages 4-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC3386239",
+      "file_path": "t3epedia/downloads/PMC3386239/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "differences in NFkB activation in cells infected with wild-type Salmonella and DgogB are abolished in the absence of Skp1",
+      "fields": {
+        "key_claim": {
+          "target_text": "differences in NFkB activation in cells infected with wild-type Salmonella and DgogB are abolished in the absence of Skp1",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "GogB",
+          "normalized": [
+            "GogB"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "wild-type SL1344/pWSK129",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Skp1",
+          "normalized": [
+            "Skp1",
+            "NFκB pathway"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "2 to 3 fold increase in NFkB activity in cells infected with DgogB",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "this modulation requires the interaction of GogB with Skp1 of the SCF ubiquitin ligase",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3386239-C5",
+    "paper_id": "PMC3386239",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1002773",
+    "pmid": "22761574",
+    "pmcid": "PMC3386239",
+    "title": "GogB is an anti-inflammatory effector that limits tissue damage during Salmonella infection through interaction with human FBXO22 and Skp1.",
+    "authors": [
+      "Ana Victoria C. Pilar",
+      "Sarah A. Reid-Yu",
+      "Colin A. Cooper",
+      "David T. Mulder",
+      "Brian K. Coombes"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2012-06-28",
+    "pub_year": 2012,
+    "effector_names": [
+      "GogB"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "129S1/SvImJ (Nramp1+/+) chronic oral mouse infection model",
+      "C57BL/6 acute oral competitive infection model",
+      "RAW264.7 and HeLa gentamicin protection assays"
+    ],
+    "host_targets_or_substrates": [
+      "NFκB pathway"
+    ],
+    "biochemical_activity_or_function": "Anti-inflammatory effector that limits cecal pro-inflammatory cytokine induction, tissue pathology, and inflammation-driven gut colonization during chronic infection of Nramp1+/+ mice",
+    "experimental_methods": [
+      "oral mouse infection (CFU plating, days 4, 7, 39, 60)",
+      "dexamethasone immunosuppression",
+      "H&E histopathology",
+      "qRT-PCR of cytokines (normalized to 18S rRNA)",
+      "gentamicin protection assay"
+    ],
+    "key_claim": "Although dispensable for macrophage replication and acute infection in susceptible C57BL/6 mice, gogB deletion in resistant Nramp1+/+ (129S1/SvImJ) mice leads to elevated cecal pro-inflammatory cytokine expression (TNFα, IL1β, IL12p40, MIP2), severe cecal pathology, and up to 5-6 log higher cecal colonization at day 60.",
+    "quantitative_or_control_evidence": "At day 60 in 129S1/SvImJ mice (n = 5/group, P < 0.05 Mann-Whitney), ΔgogB persisted at up to 5-6 log greater CFU in cecum than WT; dexamethasone reduced day 4 cecal ΔgogB load to WT levels (Fig S2); day 4 cecal TNFα, IL1β, IL12p40, and MIP2 (and day 60 IL12p40 and MIP2) were significantly elevated (P < 0.05, Fig 7A, C).",
+    "section_locator": "Results, Figures 4, 5, 6, and 7, pages 6-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC3386239",
+      "file_path": "t3epedia/downloads/PMC3386239/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "DgogB mutants were present at up to 5–6 log greater numbers",
+      "fields": {
+        "key_claim": {
+          "target_text": "DgogB mutants were present at up to 5–6 log greater numbers",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "GogB",
+          "normalized": [
+            "GogB"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "S. enterica serovar Typhimurium strain SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "expression of the NFkB target genes, TNFa, IL1b and IL12p40 were significantly upregulated",
+          "normalized": [
+            "NFκB pathway"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "demonstrating a profound difference between wild type and DgogB to persist in the mouse cecum",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "dampening the host immune response and limiting tissue destruction during Salmonella infection in the gut",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

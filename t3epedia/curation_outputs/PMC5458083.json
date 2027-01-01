@@ -1,0 +1,1136 @@
+[
+  {
+    "claim_id": "PMC5458083-C1",
+    "paper_id": "PMC5458083",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1038/ncomms15588",
+    "pmid": "28537271",
+    "pmcid": "PMC5458083",
+    "title": "TAL effector driven induction of a SWEET gene confers susceptibility to bacterial blight of cotton",
+    "authors": [
+      "Kevin L. Cox",
+      "Fanhong Meng",
+      "Katherine E. Wilkins",
+      "Fangjun Li",
+      "Ping Wang",
+      "Nicholas J. Booher",
+      "Sara C.D. Carpenter",
+      "Li-Qing Chen",
+      "Hui Zheng",
+      "Xiquan Gao",
+      "Yi Zheng",
+      "Zhangjun Fei",
+      "John Z. Yu",
+      "Thomas Isakeit",
+      "Terry Wheeler",
+      "Wolf B. Frommer",
+      "Ping He",
+      "Adam J. Bogdanove",
+      "Libo Shan"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2017-05-24",
+    "pub_year": 2017,
+    "effector_names": [
+      "Avrb6",
+      "AvrB4",
+      "AvrB5",
+      "Avrb7",
+      "AvrB101",
+      "AvrB102",
+      "AvrB103",
+      "AvrB104",
+      "AvrBIn",
+      "AvrBn",
+      "PthN",
+      "PthN2",
+      "Tal6XcmH1005",
+      "Tal7XcmN1003"
+    ],
+    "bacterial_species": "Xanthomonas citri subsp. malvacearum strains XcmH1005 and XcmN1003",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Gossypium hirsutum"
+    ],
+    "assay_systems": [
+      "PacBio SMRT whole-genome sequencing and HGAP3 assembly"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Complete genome resolution of full-length chromosomal and plasmid-encoded TAL effector repertoires in two geographically distinct Xcm strains.",
+    "experimental_methods": [
+      "PacBio SMRT sequencing (>120x coverage)",
+      "HGAP3 genome assembly",
+      "progressiveMAUVE alignment"
+    ],
+    "key_claim": "Complete PacBio genome assemblies showed that XcmH1005 (5,212,564 bp chromosome; 88,283 bp plasmid pXcmH) encodes 12 TAL effectors (6 chromosomal, 6 plasmid), whereas XcmN1003 (5,218,607 bp chromosome; 59,644 bp plasmid pXcmN) harbours 9 tal genes (5 chromosomal, 4 plasmid, of which 5 are disrupted), with largely distinct RVD repertoires.",
+    "quantitative_or_control_evidence": "Table 1: XcmH1005 5,212,564 bp, 4,227 protein-coding genes, 64.62% GC, 6::6 tal genes (CP013004/CP013005); XcmN1003 5,218,607 bp, 4,218 protein-coding genes, 64.54% GC, 5::4 tal genes (CP013006/CP013007).",
+    "section_locator": "Results, Genome and TAL effector sequences of XcmH1005 and N1003, Table 1 and Figure 1a-b, pages 2-3",
+    "data_accessions_or_code": [
+      "CP013004",
+      "CP013005",
+      "CP013006",
+      "CP013007",
+      "SRP065335",
+      "SRP065336"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC5458083",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5458083/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "H1005 encodes 12 TAL effectors with six in the chromosome and six in pXcmH.",
+      "fields": {
+        "key_claim": {
+          "target_text": "H1005 encodes 12 TAL effectors with six in the chromosome and six in pXcmH.",
+          "page_number": 2,
+          "box": {
+            "x": 0.5066,
+            "y": 0.9044,
+            "width": 0.4235,
+            "height": 0.0301
+          },
+          "rects": [
+            {
+              "x": 0.5066,
+              "y": 0.9044,
+              "width": 0.4235,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5066,
+              "y": 0.9177,
+              "width": 0.1023,
+              "height": 0.0168
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "12 TAL effectors",
+          "normalized": [
+            "Avrb6",
+            "AvrB4",
+            "AvrB5",
+            "Avrb7",
+            "AvrB101",
+            "AvrB102",
+            "AvrB103",
+            "AvrB104",
+            "AvrBIn",
+            "AvrBn",
+            "PthN",
+            "PthN2",
+            "Tal6XcmH1005",
+            "Tal7XcmN1003"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.6079,
+            "y": 0.9044,
+            "width": 0.1127,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.6079,
+              "y": 0.9044,
+              "width": 0.1127,
+              "height": 0.0168
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "XcmH1005 and XcmN1003",
+          "normalized": "Xanthomonas citri subsp. malvacearum strains XcmH1005 and XcmN1003",
+          "page_number": 3,
+          "box": {
+            "x": 0.3117,
+            "y": 0.0674,
+            "width": 0.1861,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.3117,
+              "y": 0.0674,
+              "width": 0.1861,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Length (bp) 5,212,564 bp 5,218,607 bp",
+          "page_number": 3,
+          "box": {
+            "x": 0.0767,
+            "y": 0.1085,
+            "width": 0.6355,
+            "height": 0.0138
+          },
+          "rects": [
+            {
+              "x": 0.0767,
+              "y": 0.1085,
+              "width": 0.069,
+              "height": 0.0138
+            },
+            {
+              "x": 0.3386,
+              "y": 0.1086,
+              "width": 0.0729,
+              "height": 0.0137
+            },
+            {
+              "x": 0.6385,
+              "y": 0.1086,
+              "width": 0.0737,
+              "height": 0.0137
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5458083-C2",
+    "paper_id": "PMC5458083",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1038/ncomms15588",
+    "pmid": "28537271",
+    "pmcid": "PMC5458083",
+    "title": "TAL effector driven induction of a SWEET gene confers susceptibility to bacterial blight of cotton",
+    "authors": [
+      "Kevin L. Cox",
+      "Fanhong Meng",
+      "Katherine E. Wilkins",
+      "Fangjun Li",
+      "Ping Wang",
+      "Nicholas J. Booher",
+      "Sara C.D. Carpenter",
+      "Li-Qing Chen",
+      "Hui Zheng",
+      "Xiquan Gao",
+      "Yi Zheng",
+      "Zhangjun Fei",
+      "John Z. Yu",
+      "Thomas Isakeit",
+      "Terry Wheeler",
+      "Wolf B. Frommer",
+      "Ping He",
+      "Adam J. Bogdanove",
+      "Libo Shan"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2017-05-24",
+    "pub_year": 2017,
+    "effector_names": [
+      "Avrb6",
+      "PthN"
+    ],
+    "bacterial_species": "Xanthomonas citri subsp. malvacearum strain XcmH1005",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Gossypium hirsutum"
+    ],
+    "assay_systems": [
+      "Gossypium hirsutum Ac44E protoplast transfection and RNA-Seq",
+      "Ac44E cotton leaf Xcm infiltration with cycloheximide (50 µM)",
+      "luciferase promoter transactivation assay"
+    ],
+    "host_targets_or_substrates": [
+      "GhSWEET10D (Gh_D12G1898 / Gorai.008G209000.1)"
+    ],
+    "biochemical_activity_or_function": "Direct, sequence-specific transcriptional activation of the host clade III SWEET promoter pGhSWEET10D via its Avrb6 effector-binding element (EBE), independent of de novo host protein synthesis.",
+    "experimental_methods": [
+      "Illumina HiSeq 2000 RNA-Seq",
+      "TALE-NT 2.0 EBE prediction and machine-learning ranking",
+      "RT-PCR with 50 µM cycloheximide",
+      "dual LUC/UBQ10-GUS protoplast transactivation",
+      "EBE site-directed mutagenesis (CA to GG)"
+    ],
+    "key_claim": "RNA-Seq of Avrb6-expressing Ac44E cotton protoplasts (2,026 induced genes, >=2-fold, adj. P < 0.05) intersected with TALE-NT 2.0 EBE prediction identified GhSWEET10D (Gorai.008G209000.1 / Gh_D12G1898) induced 5,973.1-fold (EBE probability 1.0); Avrb6 induced GhSWEET10 in the presence of 50 µM cycloheximide, activated pGhSWEET10D::LUC ~110-fold (not activated by PthN), and failed to activate an EBE 'CA'-to-'GG' mutant (mEBE).",
+    "quantitative_or_control_evidence": "2,026 induced genes (>=2-fold, adj. P < 0.05; 58 overlapping with 927 EBE-containing genes, Fig. 2d); Table 2 GhSWEET10D induction 5,973.1-fold, EBE prob. 1.0; pGhSWEET10D::LUC ~110-fold activation by Avrb6 vs empty vector and PthN controls (n=3, P < 0.05, Fig. 3f); CHX 50 µM visually verified on page 5 PNG (text layer renders µM as mM).",
+    "section_locator": "Results, Candidate targets of Avrb6 / Direct induction of targets by Avrb6, Table 2 and Figures 2d, 3a-h, pages 4-6",
+    "data_accessions_or_code": [
+      "SRP100553"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC5458083",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5458083/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Avrb6 strongly activated pGhSWEET10D::LUC carrying the wild-type EBE, but not the mEBE (Fig. 3h).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Avrb6 strongly activated pGhSWEET10D::LUC carrying the wild-type EBE, but not the mEBE (Fig. 3h).",
+          "page_number": 5,
+          "box": {
+            "x": 0.5066,
+            "y": 0.8242,
+            "width": 0.4234,
+            "height": 0.0301
+          },
+          "rects": [
+            {
+              "x": 0.5066,
+              "y": 0.8242,
+              "width": 0.4234,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5066,
+              "y": 0.8375,
+              "width": 0.3111,
+              "height": 0.0168
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "not activated by PthN, another Xcm TAL effector",
+          "normalized": [
+            "Avrb6",
+            "PthN"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.5424,
+            "y": 0.6771,
+            "width": 0.3324,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.5424,
+              "y": 0.6771,
+              "width": 0.3324,
+              "height": 0.0168
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "XcmH1005",
+          "normalized": "Xanthomonas citri subsp. malvacearum strain XcmH1005",
+          "page_number": 8,
+          "box": {
+            "x": 0.0698,
+            "y": 0.3616,
+            "width": 0.0674,
+            "height": 0.0143
+          },
+          "rects": [
+            {
+              "x": 0.0698,
+              "y": 0.3616,
+              "width": 0.0674,
+              "height": 0.0143
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Gorai.008G209000.1 GhSWEET10D 5973.1 1.0 Bidirectional sugar transporter N3",
+          "page_number": 5,
+          "box": {
+            "x": 0.0767,
+            "y": 0.1249,
+            "width": 0.7941,
+            "height": 0.0143
+          },
+          "rects": [
+            {
+              "x": 0.0767,
+              "y": 0.1249,
+              "width": 0.2687,
+              "height": 0.0143
+            },
+            {
+              "x": 0.4269,
+              "y": 0.1249,
+              "width": 0.0431,
+              "height": 0.0143
+            },
+            {
+              "x": 0.5717,
+              "y": 0.1249,
+              "width": 0.0226,
+              "height": 0.0143
+            },
+            {
+              "x": 0.674,
+              "y": 0.1249,
+              "width": 0.1969,
+              "height": 0.0143
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Gh_D12G1898 for Gorai.008G209000.1",
+          "normalized": [
+            "GhSWEET10D (Gh_D12G1898 / Gorai.008G209000.1)"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.0699,
+            "y": 0.5434,
+            "width": 0.2819,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.0699,
+              "y": 0.5434,
+              "width": 0.2819,
+              "height": 0.0168
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the EBE is required for Avrb6-induced expression of GhSWEET10D.",
+          "page_number": 5,
+          "box": {
+            "x": 0.5066,
+            "y": 0.8777,
+            "width": 0.425,
+            "height": 0.0301
+          },
+          "rects": [
+            {
+              "x": 0.5425,
+              "y": 0.8777,
+              "width": 0.3891,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5066,
+              "y": 0.891,
+              "width": 0.1044,
+              "height": 0.0168
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5458083-C3",
+    "paper_id": "PMC5458083",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1038/ncomms15588",
+    "pmid": "28537271",
+    "pmcid": "PMC5458083",
+    "title": "TAL effector driven induction of a SWEET gene confers susceptibility to bacterial blight of cotton",
+    "authors": [
+      "Kevin L. Cox",
+      "Fanhong Meng",
+      "Katherine E. Wilkins",
+      "Fangjun Li",
+      "Ping Wang",
+      "Nicholas J. Booher",
+      "Sara C.D. Carpenter",
+      "Li-Qing Chen",
+      "Hui Zheng",
+      "Xiquan Gao",
+      "Yi Zheng",
+      "Zhangjun Fei",
+      "John Z. Yu",
+      "Thomas Isakeit",
+      "Terry Wheeler",
+      "Wolf B. Frommer",
+      "Ping He",
+      "Adam J. Bogdanove",
+      "Libo Shan"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2017-05-24",
+    "pub_year": 2017,
+    "effector_names": [
+      "Avrb6"
+    ],
+    "bacterial_species": "Xanthomonas citri subsp. malvacearum strains XcmH1005, H1005Δavrb6, and HM2.2S",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Gossypium hirsutum",
+      "Gossypium arboreum"
+    ],
+    "assay_systems": [
+      "cotton cotyledon syringe infiltration with designer TALEs (dTALE1-4)",
+      "Agrobacterium-mediated VIGS silencing in Gossypium hirsutum Ac44E"
+    ],
+    "host_targets_or_substrates": [
+      "GhSWEET10D",
+      "GhSWEET10A",
+      "GaSWEET10"
+    ],
+    "biochemical_activity_or_function": "Induction of SWEET10 susceptibility (S) genes in both A and D cotton genomes is necessary and sufficient (via dTALE substitution) to restore Xcm water-soaking virulence.",
+    "experimental_methods": [
+      "Golden Gate designer TALE (dTALE) construction",
+      "Xcm tri-parental mating and cotyledon disease assays (OD600 = 0.1)",
+      "TRV-mediated VIGS silencing and vacuum infiltration (OD600 = 0.01)",
+      "RT-PCR"
+    ],
+    "key_claim": "A designer TALE activating GhSWEET10D (dTALE1) restored water-soaking to avrb6-deficient Xcm HM2.2S on Ac44E cotton (unlike dTALE3/GhMDR1, dTALE4/GhKBS1, or vector control), dTALE2 targeting GaSWEET10 restored water-soaking to H1005Δavrb6 on G. arboreum, and VIGS silencing of GhSWEET10A/D in Ac44E significantly reduced XcmH1005 water-soaked lesions.",
+    "quantitative_or_control_evidence": "dTALE1/GhSWEET10D (+) vs dTALE3/GhMDR1 (-), dTALE4/GhKBS1 (-), vector (-) in HM2.2S at 4 dpi (Fig. 4b); dTALE2/GaSWEET10 (+) vs dTALE1 (-) and vector (-) in H1005Δavrb6 on G. arboreum (Fig. 4f); VIGS-GhSWEET10 vs VIGS-Ctrl (GFP): n=10 plants per repeat, 3 repeats, Student's t-test P < 0.05 (Fig. 5b).",
+    "section_locator": "Results, GhSWEET10 activation using a dTALE / both A and D genomes / GhSWEET10 silencing, Figures 4a-f and 5a-c, pages 6-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC5458083",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5458083/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "HM2.2S transformants carrying the dTALE targeting GhSWEET10D (dTALE1), but not those targeting GhMDR1 (dTALE3) or GhKBS1 (dTALE4), or the vector control, induced water-soaking in Ac44E cotton, similarly to XcmH1005 (Fig. 4b).",
+      "fields": {
+        "key_claim": {
+          "target_text": "HM2.2S transformants carrying the dTALE targeting GhSWEET10D (dTALE1), but not those targeting GhMDR1 (dTALE3) or GhKBS1 (dTALE4), or the vector control, induced water-soaking in Ac44E cotton, similarly to XcmH1005 (Fig. 4b).",
+          "page_number": 6,
+          "box": {
+            "x": 0.0699,
+            "y": 0.8242,
+            "width": 0.4235,
+            "height": 0.0703
+          },
+          "rects": [
+            {
+              "x": 0.4343,
+              "y": 0.8242,
+              "width": 0.059,
+              "height": 0.0168
+            },
+            {
+              "x": 0.0699,
+              "y": 0.8375,
+              "width": 0.4234,
+              "height": 0.0168
+            },
+            {
+              "x": 0.0699,
+              "y": 0.8509,
+              "width": 0.4234,
+              "height": 0.0168
+            },
+            {
+              "x": 0.0699,
+              "y": 0.8643,
+              "width": 0.4235,
+              "height": 0.0168
+            },
+            {
+              "x": 0.0699,
+              "y": 0.8777,
+              "width": 0.3315,
+              "height": 0.0168
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "which lacks avrb6",
+          "normalized": [
+            "Avrb6"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.0699,
+            "y": 0.7707,
+            "width": 0.4234,
+            "height": 0.0301
+          },
+          "rects": [
+            {
+              "x": 0.4482,
+              "y": 0.7707,
+              "width": 0.0451,
+              "height": 0.0168
+            },
+            {
+              "x": 0.0699,
+              "y": 0.784,
+              "width": 0.0812,
+              "height": 0.0168
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xcm HM2.2S strain",
+          "normalized": "Xanthomonas citri subsp. malvacearum strains XcmH1005, H1005Δavrb6, and HM2.2S",
+          "page_number": 6,
+          "box": {
+            "x": 0.3158,
+            "y": 0.7707,
+            "width": 0.1352,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.3158,
+              "y": 0.7707,
+              "width": 0.1352,
+              "height": 0.0168
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the VIGS-GhSWEET10 plants consistently showed fewer water-soaked lesions after XcmH1005 infection (Fig. 5a,b).",
+          "page_number": 8,
+          "box": {
+            "x": 0.0695,
+            "y": 0.8108,
+            "width": 0.424,
+            "height": 0.0435
+          },
+          "rects": [
+            {
+              "x": 0.3363,
+              "y": 0.8108,
+              "width": 0.1571,
+              "height": 0.0168
+            },
+            {
+              "x": 0.0699,
+              "y": 0.8242,
+              "width": 0.4236,
+              "height": 0.0168
+            },
+            {
+              "x": 0.0695,
+              "y": 0.8375,
+              "width": 0.2246,
+              "height": 0.0168
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "identifying GhSWEET10D as a relevant target of Avrb6 in cotton and an S gene.",
+          "normalized": [
+            "GhSWEET10D",
+            "GhSWEET10A",
+            "GaSWEET10"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.5066,
+            "y": 0.7707,
+            "width": 0.4234,
+            "height": 0.0302
+          },
+          "rects": [
+            {
+              "x": 0.6293,
+              "y": 0.7707,
+              "width": 0.3008,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5066,
+              "y": 0.784,
+              "width": 0.2179,
+              "height": 0.0168
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "silencing of GhSWEET10 in cotton reduces the development of water-soaking following Xcm inoculation",
+          "page_number": 8,
+          "box": {
+            "x": 0.0699,
+            "y": 0.8777,
+            "width": 0.4236,
+            "height": 0.0302
+          },
+          "rects": [
+            {
+              "x": 0.1957,
+              "y": 0.8777,
+              "width": 0.2978,
+              "height": 0.0168
+            },
+            {
+              "x": 0.0699,
+              "y": 0.891,
+              "width": 0.4234,
+              "height": 0.0168
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5458083-C4",
+    "paper_id": "PMC5458083",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1038/ncomms15588",
+    "pmid": "28537271",
+    "pmcid": "PMC5458083",
+    "title": "TAL effector driven induction of a SWEET gene confers susceptibility to bacterial blight of cotton",
+    "authors": [
+      "Kevin L. Cox",
+      "Fanhong Meng",
+      "Katherine E. Wilkins",
+      "Fangjun Li",
+      "Ping Wang",
+      "Nicholas J. Booher",
+      "Sara C.D. Carpenter",
+      "Li-Qing Chen",
+      "Hui Zheng",
+      "Xiquan Gao",
+      "Yi Zheng",
+      "Zhangjun Fei",
+      "John Z. Yu",
+      "Thomas Isakeit",
+      "Terry Wheeler",
+      "Wolf B. Frommer",
+      "Ping He",
+      "Adam J. Bogdanove",
+      "Libo Shan"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2017-05-24",
+    "pub_year": 2017,
+    "effector_names": [
+      "Avrb6"
+    ],
+    "bacterial_species": "Xanthomonas citri subsp. malvacearum strain XcmH1005",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Gossypium hirsutum"
+    ],
+    "assay_systems": [
+      "HEK293T cell FRET sucrose sensor assay (FLIPsuc90µδ3A)",
+      "Nicotiana benthamiana transient expression and apoplastic sucrose assay",
+      "yeast EBY4000 hexose-transport complementation assay"
+    ],
+    "host_targets_or_substrates": [
+      "GhSWEET10D"
+    ],
+    "biochemical_activity_or_function": "Avrb6 target GhSWEET10D is a functional clade III sucrose transporter (not mediating efficient glucose or fructose transport), belonging to a 51-member GhSWEET family (18 clade III members).",
+    "experimental_methods": [
+      "FRET sucrose perfusion imaging (FLIPsuc90µδ3A, 25 mM sucrose)",
+      "apoplastic fluid sucrose quantification",
+      "yeast EBY4000 spotting assay (2% glucose/fructose/maltose)",
+      "BLASTp and MEGA 6.06 neighbor-joining phylogeny"
+    ],
+    "key_claim": "Co-expression of the Avrb6 target GhSWEET10D with the FRET sucrose sensor FLIPsuc90µδ3A in HEK293T cells enabled sucrose uptake comparable to Arabidopsis AtSWEET11, transient expression in Nicotiana benthamiana raised apoplastic sucrose levels, and GhSWEET10D failed to complement glucose or fructose growth defects in yeast EBY4000; phylogeny placed GhSWEET10 within clade III (18 of 51 total G. hirsutum SWEETs).",
+    "quantitative_or_control_evidence": "HEK293T FRET perfusion with 25 mM sucrose (n>10 cells, 4 independent repeats, vs sensor-alone and AtSWEET11 controls, Fig. 6a); 51 total GhSWEET genes (9 clade I, 14 clade II, 18 clade III, 10 clade IV, Fig. 6b).",
+    "section_locator": "Results, GhSWEET10D encodes a functional sucrose transporter / member of a large gene family, Figure 6a-c and Figure S6, pages 8-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC5458083",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5458083/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "expression of GhSWEET10D enabled HEK293T cells to accumulate sucrose, which was detected as a negative ratio change, to a level comparable to the well-characterized Arabidopsis transporter AtSWEET11 (Fig. 6a).",
+      "fields": {
+        "key_claim": {
+          "target_text": "expression of GhSWEET10D enabled HEK293T cells to accumulate sucrose, which was detected as a negative ratio change, to a level comparable to the well-characterized Arabidopsis transporter AtSWEET11 (Fig. 6a).",
+          "page_number": 8,
+          "box": {
+            "x": 0.5066,
+            "y": 0.1423,
+            "width": 0.425,
+            "height": 0.0702
+          },
+          "rects": [
+            {
+              "x": 0.8399,
+              "y": 0.1423,
+              "width": 0.0918,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5066,
+              "y": 0.1556,
+              "width": 0.4235,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5066,
+              "y": 0.169,
+              "width": 0.4235,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5066,
+              "y": 0.1824,
+              "width": 0.4235,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5066,
+              "y": 0.1958,
+              "width": 0.1484,
+              "height": 0.0168
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Avrb6",
+          "normalized": [
+            "Avrb6"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.5066,
+            "y": 0.9177,
+            "width": 0.0463,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.5066,
+              "y": 0.9177,
+              "width": 0.0463,
+              "height": 0.0168
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "XcmH1005",
+          "normalized": "Xanthomonas citri subsp. malvacearum strain XcmH1005",
+          "page_number": 8,
+          "box": {
+            "x": 0.2084,
+            "y": 0.0698,
+            "width": 0.0663,
+            "height": 0.0134
+          },
+          "rects": [
+            {
+              "x": 0.2084,
+              "y": 0.0698,
+              "width": 0.0663,
+              "height": 0.0134
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "nine in clade I, 14 in clade II, 18 in clade III and 10 in clade IV.",
+          "page_number": 8,
+          "box": {
+            "x": 0.5066,
+            "y": 0.5768,
+            "width": 0.4234,
+            "height": 0.0302
+          },
+          "rects": [
+            {
+              "x": 0.8954,
+              "y": 0.5768,
+              "width": 0.0347,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5066,
+              "y": 0.5902,
+              "width": 0.4234,
+              "height": 0.0168
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GhSWEET10D encodes a functional sucrose transporter.",
+          "normalized": [
+            "GhSWEET10D"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.5066,
+            "y": 0.062,
+            "width": 0.3849,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.5066,
+              "y": 0.062,
+              "width": 0.3849,
+              "height": 0.0168
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "GhSWEET10D does not mediate efficient fructose or glucose transport",
+          "page_number": 8,
+          "box": {
+            "x": 0.5066,
+            "y": 0.3295,
+            "width": 0.4234,
+            "height": 0.0302
+          },
+          "rects": [
+            {
+              "x": 0.6038,
+              "y": 0.3295,
+              "width": 0.3263,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5066,
+              "y": 0.3428,
+              "width": 0.141,
+              "height": 0.0168
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5458083-C5",
+    "paper_id": "PMC5458083",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1038/ncomms15588",
+    "pmid": "28537271",
+    "pmcid": "PMC5458083",
+    "title": "TAL effector driven induction of a SWEET gene confers susceptibility to bacterial blight of cotton",
+    "authors": [
+      "Kevin L. Cox",
+      "Fanhong Meng",
+      "Katherine E. Wilkins",
+      "Fangjun Li",
+      "Ping Wang",
+      "Nicholas J. Booher",
+      "Sara C.D. Carpenter",
+      "Li-Qing Chen",
+      "Hui Zheng",
+      "Xiquan Gao",
+      "Yi Zheng",
+      "Zhangjun Fei",
+      "John Z. Yu",
+      "Thomas Isakeit",
+      "Terry Wheeler",
+      "Wolf B. Frommer",
+      "Ping He",
+      "Adam J. Bogdanove",
+      "Libo Shan"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2017-05-24",
+    "pub_year": 2017,
+    "effector_names": [
+      "Avrb6"
+    ],
+    "bacterial_species": "Xanthomonas citri subsp. malvacearum strains XcmH1005, H1005Δavrb6, and HM2.2S",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Gossypium hirsutum"
+    ],
+    "assay_systems": [
+      "Gossypium hirsutum near-isogenic Ac44E and Acb6 protoplast RNA-Seq",
+      "FM706V cotton protoplast luciferase transactivation assay",
+      "Acb6 cotyledon Xcm inoculation"
+    ],
+    "host_targets_or_substrates": [
+      "GhSWEET10D"
+    ],
+    "biochemical_activity_or_function": "Recessive b6-mediated resistance is associated with polymorphisms flanking (not inside) the conserved Avrb6 EBE in pGhSWEET10D that attenuate Avrb6 transactivation nearly threefold, independently of Avrb6-triggered HR.",
+    "experimental_methods": [
+      "protoplast RNA-Seq and qRT-PCR (normalized to GhUBQ1)",
+      "promoter sequencing",
+      "LUC transactivation assay (n=3, two-tailed t-test, P < 0.05)",
+      "dTALE2 inoculation in Acb6"
+    ],
+    "key_claim": "In the near-isogenic BBC-resistant line Acb6, Avrb6 induction of GhSWEET10 was significantly lower than in susceptible Ac44E and transactivation of pGhSWEET10DAcb6::LUC was nearly threefold lower than pGhSWEET10DAc44E::LUC despite a perfectly conserved EBE, implicating flanking polymorphisms (a 5' SNP plus a 2 bp insertion and six SNPs ~20 bp downstream); H1005Δavrb6 carrying dTALE2 triggered water-soaking without HR in Acb6.",
+    "quantitative_or_control_evidence": "pGhSWEET10DAcb6::LUC vs pGhSWEET10DAc44E::LUC: nearly 3-fold lower activation (n=3, 3 repeats, two-tailed t-test P < 0.05, Fig. 7c); EBE sequence perfectly conserved, flanking 5' SNP and 2 bp insertion + 6 SNPs ~20 bp downstream (Fig. S9c).",
+    "section_locator": "Results, GhSWEET10 induction by Avrb6 is reduced in b6 cotton, Figure 7a-c and Figure S9a-d, pages 9-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC5458083",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5458083/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "the induction of the pGhSWEET10DAcb6::LUC reporter by Avrb6 was nearly three folds lower than that of the reporter carrying the promoter from Ac44E (pGhSWEET10DAc44E::LUC) (Fig. 7c).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the induction of the pGhSWEET10DAcb6::LUC reporter by Avrb6 was nearly three folds lower than that of the reporter carrying the promoter from Ac44E (pGhSWEET10DAc44E::LUC) (Fig. 7c).",
+          "page_number": 9,
+          "box": {
+            "x": 0.5056,
+            "y": 0.7707,
+            "width": 0.4245,
+            "height": 0.0568
+          },
+          "rects": [
+            {
+              "x": 0.7752,
+              "y": 0.7707,
+              "width": 0.1549,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5056,
+              "y": 0.784,
+              "width": 0.4245,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5066,
+              "y": 0.7975,
+              "width": 0.4235,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5066,
+              "y": 0.8108,
+              "width": 0.3294,
+              "height": 0.0168
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Avrb6",
+          "normalized": [
+            "Avrb6"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.7623,
+            "y": 0.784,
+            "width": 0.0463,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.7623,
+              "y": 0.784,
+              "width": 0.0463,
+              "height": 0.0168
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "HM2.2S carrying avrb6",
+          "normalized": "Xanthomonas citri subsp. malvacearum strains XcmH1005, H1005Δavrb6, and HM2.2S",
+          "page_number": 9,
+          "box": {
+            "x": 0.0699,
+            "y": 0.8375,
+            "width": 0.4235,
+            "height": 0.0302
+          },
+          "rects": [
+            {
+              "x": 0.3764,
+              "y": 0.8375,
+              "width": 0.117,
+              "height": 0.0168
+            },
+            {
+              "x": 0.0699,
+              "y": 0.8509,
+              "width": 0.0428,
+              "height": 0.0168
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The EBE is perfectly conserved, but in Acb6, there is a SNP immediately adjacent to the 50 of the EBE and a 2 bp insertion surrounded by six additional SNPs",
+          "page_number": 9,
+          "box": {
+            "x": 0.356,
+            "y": 0.6905,
+            "width": 0.5743,
+            "height": 0.2575
+          },
+          "rects": [
+            {
+              "x": 0.5066,
+              "y": 0.6905,
+              "width": 0.4235,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5066,
+              "y": 0.7017,
+              "width": 0.4236,
+              "height": 0.0189
+            },
+            {
+              "x": 0.5066,
+              "y": 0.7172,
+              "width": 0.1089,
+              "height": 0.0168
+            },
+            {
+              "x": 0.356,
+              "y": 0.9312,
+              "width": 0.1376,
+              "height": 0.0168
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the promoter of GhSWEET10D from Acb6",
+          "normalized": [
+            "GhSWEET10D"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.5066,
+            "y": 0.7306,
+            "width": 0.4235,
+            "height": 0.0302
+          },
+          "rects": [
+            {
+              "x": 0.6612,
+              "y": 0.7306,
+              "width": 0.2689,
+              "height": 0.0168
+            },
+            {
+              "x": 0.5066,
+              "y": 0.744,
+              "width": 0.0398,
+              "height": 0.0168
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the bacterium triggered water-soaking, but not HR in Acb6",
+          "page_number": 9,
+          "box": {
+            "x": 0.5474,
+            "y": 0.891,
+            "width": 0.3827,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.5474,
+              "y": 0.891,
+              "width": 0.3827,
+              "height": 0.0168
+            }
+          ]
+        }
+      }
+    }
+  }
+]

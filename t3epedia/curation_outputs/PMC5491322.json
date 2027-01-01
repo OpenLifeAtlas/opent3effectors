@@ -1,0 +1,969 @@
+[
+  {
+    "claim_id": "PMC5491322-C1",
+    "paper_id": "PMC5491322",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1006442",
+    "pmid": "28628666",
+    "pmcid": "PMC5491322",
+    "title": "The effector AvrRxo1 phosphorylates NAD in planta.",
+    "authors": [
+      "Teja Shidore",
+      "Corey D. Broeckling",
+      "Jay S. Kirkwood",
+      "John J. Long",
+      "Jiamin Miao",
+      "Bingyu Zhao",
+      "Jan E. Leach",
+      "Lindsay R. Triplett"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2017-06-19",
+    "pub_year": 2017,
+    "effector_names": [
+      "AvrRxo1"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Escherichia coli heterologous expression",
+      "Saccharomyces cerevisiae heterologous expression",
+      "Nicotiana benthamiana transient expression"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Catalytic aspartate D193 and Walker A threonine T167 are required for AvrRxo1 growth suppression in bacteria and yeast and toxic cell collapse in N. benthamiana",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "serial dilution growth assay",
+      "Agrobacterium-mediated transient expression",
+      "immunoblot"
+    ],
+    "key_claim": "Substitutions in the conserved catalytic aspartate (D193T) and Walker A threonine (T167N) abolish AvrRxo1-mediated growth suppression in E. coli and S. cerevisiae as well as toxic cell collapse upon transient expression in N. benthamiana.",
+    "quantitative_or_control_evidence": "6xHis-AvrRxo1, but not T167N or D193T, abolished E. coli growth when induced below 2X107 CFU/mL (not at 4X107 CFU/mL or above); both mutants abolished yeast growth suppression across all densities and HA-AvrRxo1 cell collapse at 50 hpi in N. benthamiana (pDESTcv / pESC-TRP vector controls; Western blot S1 Fig).",
+    "section_locator": "Results, Figure 1A-C, S1 Fig, page 3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC5491322",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5491322/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "6xHis-AvrRxo1, but not T167N and D193T mutant derivatives, abolished E. coli growth when expression was induced below the density of 2X107 CFU/mL, but not at 4X107 CFU/mL or above (Fig 1A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "6xHis-AvrRxo1, but not T167N and D193T mutant derivatives, abolished E. coli growth when expression was induced below the density of 2X107 CFU/mL, but not at 4X107 CFU/mL or above (Fig 1A).",
+          "page_number": 3,
+          "box": {
+            "x": 0.3235,
+            "y": 0.7031,
+            "width": 0.6015,
+            "height": 0.0501
+          },
+          "rects": [
+            {
+              "x": 0.4268,
+              "y": 0.7031,
+              "width": 0.4842,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7169,
+              "width": 0.6015,
+              "height": 0.0201
+            },
+            {
+              "x": 0.3236,
+              "y": 0.7333,
+              "width": 0.2298,
+              "height": 0.0199
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1",
+          "normalized": [
+            "AvrRxo1"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.4268,
+            "y": 0.7031,
+            "width": 0.1125,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.4268,
+              "y": 0.7031,
+              "width": 0.1125,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+          "page_number": 17,
+          "box": {
+            "x": 0.3398,
+            "y": 0.4679,
+            "width": 0.3235,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3398,
+              "y": 0.4679,
+              "width": 0.3235,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "below the density of 2X107 CFU/mL, but not at 4X107 CFU/mL or above",
+          "page_number": 3,
+          "box": {
+            "x": 0.3236,
+            "y": 0.7169,
+            "width": 0.6015,
+            "height": 0.0354
+          },
+          "rects": [
+            {
+              "x": 0.6121,
+              "y": 0.7169,
+              "width": 0.3129,
+              "height": 0.0199
+            },
+            {
+              "x": 0.3236,
+              "y": 0.7333,
+              "width": 0.1684,
+              "height": 0.019
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "both the T167 and D193 residues were necessary for this phenotype",
+          "page_number": 3,
+          "box": {
+            "x": 0.3236,
+            "y": 0.8343,
+            "width": 0.6211,
+            "height": 0.0335
+          },
+          "rects": [
+            {
+              "x": 0.6226,
+              "y": 0.8343,
+              "width": 0.3221,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3236,
+              "y": 0.8507,
+              "width": 0.1254,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5491322-C2",
+    "paper_id": "PMC5491322",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1006442",
+    "pmid": "28628666",
+    "pmcid": "PMC5491322",
+    "title": "The effector AvrRxo1 phosphorylates NAD in planta.",
+    "authors": [
+      "Teja Shidore",
+      "Corey D. Broeckling",
+      "Jay S. Kirkwood",
+      "John J. Long",
+      "Jiamin Miao",
+      "Bingyu Zhao",
+      "Jan E. Leach",
+      "Lindsay R. Triplett"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2017-06-19",
+    "pub_year": 2017,
+    "effector_names": [
+      "AvrRxo1"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "transgenic Oryza sativa cv. Kitaake expressing Rxo1 inoculated with X. oryzae strain X11-5A"
+    ],
+    "host_targets_or_substrates": [
+      "Rxo1"
+    ],
+    "biochemical_activity_or_function": "Triggering of Rxo1-mediated hypersensitive resistance response requiring D193 but retained by T167N",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "leaf infiltration assay",
+      "immunoblot"
+    ],
+    "key_claim": "In transgenic rice cv. Kitaake expressing Rxo1, the catalytic aspartate mutant AvrRxo1-D193T fails to trigger Rxo1-mediated browning resistance and instead causes watersoaking, whereas the Walker A mutant AvrRxo1-T167N retains the ability to trigger the browning response at 5 dpi.",
+    "quantitative_or_control_evidence": "At 5 dpi in Kitaake Rxo1 rice, X11-5A(pHM1) and X11-5A(pHM1-AvrRxo1-D193T) produced watersoaking, whereas X11-5A(pHM1-AvrRxo1) and X11-5A(pHM1-AvrRxo1-T167N) produced browning without watersoaking (protein expression confirmed in S2 Fig; T167N accumulated to lower levels than D193T or wild-type).",
+    "section_locator": "Results, Figure 1D, S2 Fig, page 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC5491322",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5491322/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "X11-5A (pHM1-AvrRxo1-D193T) caused a watersoaking phenotype similar to the control, indicating that the catalytic aspartate is necessary for triggering Rxo1.",
+      "fields": {
+        "key_claim": {
+          "target_text": "X11-5A (pHM1-AvrRxo1-D193T) caused a watersoaking phenotype similar to the control, indicating that the catalytic aspartate is necessary for triggering Rxo1.",
+          "page_number": 4,
+          "box": {
+            "x": 0.3236,
+            "y": 0.7749,
+            "width": 0.6195,
+            "height": 0.0501
+          },
+          "rects": [
+            {
+              "x": 0.6702,
+              "y": 0.7749,
+              "width": 0.2703,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3236,
+              "y": 0.7913,
+              "width": 0.6195,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3236,
+              "y": 0.8077,
+              "width": 0.1303,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1",
+          "normalized": [
+            "AvrRxo1"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.7231,
+            "y": 0.7749,
+            "width": 0.1711,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.7231,
+              "y": 0.7749,
+              "width": 0.1711,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+          "page_number": 17,
+          "box": {
+            "x": 0.3398,
+            "y": 0.4679,
+            "width": 0.3235,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3398,
+              "y": 0.4679,
+              "width": 0.3235,
+              "height": 0.0177
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Rxo1",
+          "normalized": [
+            "Rxo1"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.7679,
+            "y": 0.7256,
+            "width": 0.0386,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.7679,
+              "y": 0.7256,
+              "width": 0.0386,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "At five days post infiltration (dpi) into leaves of Kitaake Rxo1 transgenic rice, vector control X11-5A (pHM1) caused watersoaking",
+          "page_number": 4,
+          "box": {
+            "x": 0.3456,
+            "y": 0.7256,
+            "width": 0.5594,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.4183,
+              "y": 0.7256,
+              "width": 0.4867,
+              "height": 0.0177
+            },
+            {
+              "x": 0.3456,
+              "y": 0.7421,
+              "width": 0.2981,
+              "height": 0.0164
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the catalytic aspartate is necessary for triggering Rxo1",
+          "page_number": 4,
+          "box": {
+            "x": 0.3236,
+            "y": 0.7913,
+            "width": 0.6195,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.7252,
+              "y": 0.7913,
+              "width": 0.2178,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3236,
+              "y": 0.8077,
+              "width": 0.1303,
+              "height": 0.0174
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5491322-C3",
+    "paper_id": "PMC5491322",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1006442",
+    "pmid": "28628666",
+    "pmcid": "PMC5491322",
+    "title": "The effector AvrRxo1 phosphorylates NAD in planta.",
+    "authors": [
+      "Teja Shidore",
+      "Corey D. Broeckling",
+      "Jay S. Kirkwood",
+      "John J. Long",
+      "Jiamin Miao",
+      "Bingyu Zhao",
+      "Jan E. Leach",
+      "Lindsay R. Triplett"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2017-06-19",
+    "pub_year": 2017,
+    "effector_names": [
+      "AvrRxo1"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Escherichia coli heterologous expression",
+      "Saccharomyces cerevisiae heterologous expression",
+      "in vitro biochemical kinase assay"
+    ],
+    "host_targets_or_substrates": [
+      "NAD"
+    ],
+    "biochemical_activity_or_function": "NAD kinase that directly phosphorylates NAD to produce 3'-NADP in a D193-dependent manner",
+    "experimental_methods": [
+      "ZIC-HILIC-TOF-MS untargeted metabolomics",
+      "MS/MS standard spiking",
+      "His-tag protein purification",
+      "in vitro NAD kinase assay"
+    ],
+    "key_claim": "Untargeted metabolomics, synthetic standard spiking, and purified-protein kinase assays demonstrate that AvrRxo1 directly phosphorylates NAD to generate 3'-NADP as its major detected product in E. coli, S. cerevisiae, and in vitro, requiring catalytic residue D193.",
+    "quantitative_or_control_evidence": "Triplicate cultures (n=3; yeast WT n=2 in S4 Fig/S1 File) revealed a single dramatic peak (m/z 742.067 negative mode) matching synthetic 3'-NADP in retention time (~10 s shorter than NADP) and MS/MS spectrum; purified 6xHis-AvrRxo1 (3 uM with 5 mM NAD+ and 5 mM ATP) produced 3'-NADP whereas 6xHis-AvrRxo1-D193T did not (S7C-D Fig).",
+    "section_locator": "Results, Figure 2A-C, S5-S7 Figs, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC5491322",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5491322/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "confirming that AvrRxo1 is an NAD kinase dependent on the D193 catalytic site.",
+      "fields": {
+        "key_claim": {
+          "target_text": "confirming that AvrRxo1 is an NAD kinase dependent on the D193 catalytic site.",
+          "page_number": 6,
+          "box": {
+            "x": 0.3235,
+            "y": 0.4727,
+            "width": 0.6038,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.8473,
+              "y": 0.4727,
+              "width": 0.0801,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3235,
+              "y": 0.4892,
+              "width": 0.4545,
+              "height": 0.0164
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1",
+          "normalized": [
+            "AvrRxo1"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.3235,
+            "y": 0.4727,
+            "width": 0.065,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.4727,
+              "width": 0.065,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+          "page_number": 17,
+          "box": {
+            "x": 0.3398,
+            "y": 0.4679,
+            "width": 0.3235,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3398,
+              "y": 0.4679,
+              "width": 0.3235,
+              "height": 0.0177
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NAD",
+          "normalized": [
+            "NAD"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.4481,
+            "y": 0.4892,
+            "width": 0.0418,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.4481,
+              "y": 0.4892,
+              "width": 0.0418,
+              "height": 0.0164
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "3’-NADP accumulated in the presence of 6xHis-AvrRxo1 (S7C Fig) but not in the presence of 6xHis-AvrRxo1-D193T (S7D Fig)",
+          "page_number": 6,
+          "box": {
+            "x": 0.3235,
+            "y": 0.4563,
+            "width": 0.5921,
+            "height": 0.0335
+          },
+          "rects": [
+            {
+              "x": 0.6011,
+              "y": 0.4563,
+              "width": 0.3145,
+              "height": 0.0171
+            },
+            {
+              "x": 0.3235,
+              "y": 0.4727,
+              "width": 0.5268,
+              "height": 0.0171
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "an NAD kinase dependent on the D193 catalytic site",
+          "page_number": 6,
+          "box": {
+            "x": 0.4285,
+            "y": 0.4892,
+            "width": 0.3496,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.4285,
+              "y": 0.4892,
+              "width": 0.3496,
+              "height": 0.0164
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5491322-C4",
+    "paper_id": "PMC5491322",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1006442",
+    "pmid": "28628666",
+    "pmcid": "PMC5491322",
+    "title": "The effector AvrRxo1 phosphorylates NAD in planta.",
+    "authors": [
+      "Teja Shidore",
+      "Corey D. Broeckling",
+      "Jay S. Kirkwood",
+      "John J. Long",
+      "Jiamin Miao",
+      "Bingyu Zhao",
+      "Jan E. Leach",
+      "Lindsay R. Triplett"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2017-06-19",
+    "pub_year": 2017,
+    "effector_names": [
+      "AvrRxo1"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression",
+      "Oryza sativa cv. Kitaake native host leaf infiltration"
+    ],
+    "host_targets_or_substrates": [
+      "NAD"
+    ],
+    "biochemical_activity_or_function": "In planta production of 3'-NADP during transient expression and natural bacterial leaf streak infection",
+    "experimental_methods": [
+      "Agrobacterium-mediated transient expression",
+      "rice leaf infiltration",
+      "LC-MS/MS selected reaction monitoring"
+    ],
+    "key_claim": "3'-NADP accumulates in planta upon transient expression of HA-AvrRxo1 (but not HA-AvrRxo1-D193T) in N. benthamiana at 36 hpi and during rice cv. Kitaake infection with avrRxo1-positive X. oryzae pv. oryzicola BLS256 from 12 to 48 hpi, but not with avrRxo1-deficient MAI10 or water control.",
+    "quantitative_or_control_evidence": "3'-NADP peak area increased across 12, 24, and 48 hpi in BLS256-infected rice (n=3 biological replicates, means +/- SEM, p<0.05 vs 12 h) and was not detected in MAI10 or water controls; introducing pHM1-AvrRxo1 into MAI10 yielded low 3'-NADP in 3 of 4 replicates (S8 Fig), with no significant change in total 2'-NADP levels (Fig 4D).",
+    "section_locator": "Results, Figures 3A-B and 4A-E, S8-S9 Figs, pages 6-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC5491322",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5491322/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "3’-NADP was detected in samples inoculated with BLS256, but not with MAI10 or a water control (Fig 4A–4C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "3’-NADP was detected in samples inoculated with BLS256, but not with MAI10 or a water control (Fig 4A–4C).",
+          "page_number": 8,
+          "box": {
+            "x": 0.3235,
+            "y": 0.1444,
+            "width": 0.6098,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.4946,
+              "y": 0.1444,
+              "width": 0.4388,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.1608,
+              "width": 0.2939,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1",
+          "normalized": [
+            "AvrRxo1"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.526,
+            "y": 0.2429,
+            "width": 0.065,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.526,
+              "y": 0.2429,
+              "width": 0.065,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+          "page_number": 17,
+          "box": {
+            "x": 0.3398,
+            "y": 0.4679,
+            "width": 0.3235,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3398,
+              "y": 0.4679,
+              "width": 0.3235,
+              "height": 0.0177
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NAD",
+          "normalized": [
+            "NAD"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.588,
+            "y": 0.2429,
+            "width": 0.0418,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.588,
+              "y": 0.2429,
+              "width": 0.0418,
+              "height": 0.0164
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "A very low but distinct 3’-NADP signal was detected in three out of four replicates of the inoculations with MAI10 (pHM1-AvrRxo1)",
+          "page_number": 8,
+          "box": {
+            "x": 0.3235,
+            "y": 0.1937,
+            "width": 0.6127,
+            "height": 0.0493
+          },
+          "rects": [
+            {
+              "x": 0.7822,
+              "y": 0.1937,
+              "width": 0.154,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3235,
+              "y": 0.2101,
+              "width": 0.5957,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.2265,
+              "width": 0.1287,
+              "height": 0.0164
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "AvrRxo1 NAD kinase activity occurs during Xoc infection of rice",
+          "page_number": 8,
+          "box": {
+            "x": 0.3235,
+            "y": 0.2428,
+            "width": 0.604,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.526,
+              "y": 0.2428,
+              "width": 0.4016,
+              "height": 0.0177
+            },
+            {
+              "x": 0.3235,
+              "y": 0.2593,
+              "width": 0.0345,
+              "height": 0.0164
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5491322-C5",
+    "paper_id": "PMC5491322",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1006442",
+    "pmid": "28628666",
+    "pmcid": "PMC5491322",
+    "title": "The effector AvrRxo1 phosphorylates NAD in planta.",
+    "authors": [
+      "Teja Shidore",
+      "Corey D. Broeckling",
+      "Jay S. Kirkwood",
+      "John J. Long",
+      "Jiamin Miao",
+      "Bingyu Zhao",
+      "Jan E. Leach",
+      "Lindsay R. Triplett"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2017-06-19",
+    "pub_year": 2017,
+    "effector_names": [
+      "AvrRxo1"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae heterologous expression",
+      "Nicotiana benthamiana transient expression"
+    ],
+    "host_targets_or_substrates": [
+      "NAD"
+    ],
+    "biochemical_activity_or_function": "Suppression of flg22-triggered ROS burst in plants (retained by low-activity T167N) and menadione-induced intracellular ROS in yeast (abolished by T167N and D193T)",
+    "experimental_methods": [
+      "HILIC-LC-MS/MS",
+      "luminol-HRP chemiluminescence ROS burst assay",
+      "H2DCFDA fluorescence intracellular ROS assay"
+    ],
+    "key_claim": "The toxicity-deficient Walker A mutant AvrRxo1-T167N retains low-level 3'-NADP synthesis in yeast and strongly suppresses the flg22-triggered ROS burst in N. benthamiana (unlike D193T), yet fails to suppress menadione-induced intracellular ROS in S. cerevisiae.",
+    "quantitative_or_control_evidence": "In N. benthamiana leaf discs (n=3 technical replicates, 3 independent experiments), both HA-AvrRxo1 and HA-AvrRxo1-T167N strongly suppressed flg22-triggered luminescence compared with HA-AvrRxo1-D193T; in yeast exposed to 8 mM menadione (n=4 technical replicates, 3 independent experiments), only wild-type AvrRxo1 reduced ROS fluorescence relative to AvrRxo1-D193T and empty vector.",
+    "section_locator": "Results, Figure 5A-F, pages 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC5491322",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5491322/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "AvrRxo1-T167N also strongly suppressed ROS accumulation (Fig 5D)",
+      "fields": {
+        "key_claim": {
+          "target_text": "AvrRxo1-T167N also strongly suppressed ROS accumulation (Fig 5D)",
+          "page_number": 10,
+          "box": {
+            "x": 0.4626,
+            "y": 0.2101,
+            "width": 0.4603,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.4626,
+              "y": 0.2101,
+              "width": 0.4603,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1",
+          "normalized": [
+            "AvrRxo1"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.3235,
+            "y": 0.128,
+            "width": 0.0644,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.128,
+              "width": 0.0644,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+          "page_number": 17,
+          "box": {
+            "x": 0.3398,
+            "y": 0.4679,
+            "width": 0.3235,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3398,
+              "y": 0.4679,
+              "width": 0.3235,
+              "height": 0.0177
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NAD",
+          "normalized": [
+            "NAD"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.3235,
+            "y": 0.8179,
+            "width": 0.0418,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.8179,
+              "width": 0.0418,
+              "height": 0.0164
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "AvrRxo1 expression reduced levels of menadione-induced ROS compared with AvrRxo1-D193T. AvrRxo1-T167N did not suppress yeast ROS levels (Fig 5F).",
+          "page_number": 10,
+          "box": {
+            "x": 0.3235,
+            "y": 0.3578,
+            "width": 0.616,
+            "height": 0.0502
+          },
+          "rects": [
+            {
+              "x": 0.7696,
+              "y": 0.3578,
+              "width": 0.1379,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.3742,
+              "width": 0.616,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.3907,
+              "width": 0.281,
+              "height": 0.0174
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "suppresses the PAMP-triggered ROS burst",
+          "page_number": 10,
+          "box": {
+            "x": 0.3235,
+            "y": 0.2758,
+            "width": 0.6021,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.7164,
+              "y": 0.2758,
+              "width": 0.2093,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.2922,
+              "width": 0.0733,
+              "height": 0.0164
+            }
+          ]
+        }
+      }
+    }
+  }
+]

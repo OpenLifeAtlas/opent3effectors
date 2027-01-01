@@ -1,0 +1,1084 @@
+[
+  {
+    "claim_id": "PMC5644667-C1",
+    "paper_id": "PMC5644667",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1016/j.chom.2017.09.007",
+    "pmid": "29024643",
+    "pmcid": "PMC5644667",
+    "title": "GBPs Inhibit Motility of Shigella flexneri but Are Targeted for Degradation by the Bacterial Ubiquitin Ligase IpaH9.8.",
+    "authors": [
+      "Michal P. Wandel",
+      "Claudio Pathe",
+      "Emma I. Werner",
+      "Cara J. Ellison",
+      "Keith B. Boyle",
+      "Alexander von der Malsburg",
+      "John Rohde",
+      "Felix Randow"
+    ],
+    "journal": "Cell Host & Microbe",
+    "pub_date": "2017-10-01",
+    "pub_year": 2017,
+    "effector_names": [
+      "IpaH9.8"
+    ],
+    "bacterial_species": "Shigella flexneri strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell infection",
+      "confocal immunofluorescence microscopy",
+      "ectopic GFP-IpaH expression"
+    ],
+    "host_targets_or_substrates": [
+      "K48-linked polyubiquitin",
+      "K27-linked polyubiquitin"
+    ],
+    "biochemical_activity_or_function": "T3SS E3 ubiquitin ligase required for K48- and K27-linked polyubiquitin coating of cytosolic S. flexneri in IFNgamma-stimulated cells via catalytic residue C337",
+    "experimental_methods": [
+      "bacterial gene deletion and complementation",
+      "site-directed mutagenesis (C337A)",
+      "immunofluorescence microscopy"
+    ],
+    "key_claim": "Among the tested panel of catalytically inactive IpaH effectors, only IpaH9.8 is recruited to S. flexneri in IFNgamma-stimulated HeLa cells, and IpaH9.8 catalytic activity (C337) is required to coat intracellular bacteria with K48- and K27-linked polyubiquitin chains.",
+    "quantitative_or_control_evidence": "S. flexneri delta-mxiE, delta-ipaH9.8, and empty-vector or ipaH9.8C337A-complemented delta-ipaH9.8 failed to acquire K48-linked ubiquitin (~1-2% vs ~30% WT in Fig. 3G, 3K; **p < 0.01), whereas delta-ipaH1.4 and delta-ipaH7.8 retained coating (ns); K27-linked ubiquitin also dropped from ~14% (WT) to ~1% (delta-ipaH9.8; **p < 0.01, Fig. 3I); n > 200 bacteria per coverslip, triplicate coverslips, 3 independent repeats.",
+    "section_locator": "Results, Figure 3A-K, pages 6-7",
+    "data_accessions_or_code": [
+      "GEO:GSE103363"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC5644667",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5644667/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Among a panel of catalytically inactive IpaHs, only IpaH9.8 was recruited to S. flexneri",
+      "fields": {
+        "key_claim": {
+          "target_text": "Complementation with ipaH9.8, but not with catalytically inactive ipaH9.8C337A, restored ubiquitin deposition on S. flexneri DIpaH9.8 (Figure 3K).",
+          "page_number": 6,
+          "box": {
+            "x": 0.5011,
+            "y": 0.2951,
+            "width": 0.4031,
+            "height": 0.0432
+          },
+          "rects": [
+            {
+              "x": 0.5706,
+              "y": 0.2951,
+              "width": 0.2827,
+              "height": 0.0153
+            },
+            {
+              "x": 0.5401,
+              "y": 0.3093,
+              "width": 0.3641,
+              "height": 0.0151
+            },
+            {
+              "x": 0.5011,
+              "y": 0.323,
+              "width": 0.2175,
+              "height": 0.0153
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "only IpaH9.8 was recruited to S. flexneri",
+          "normalized": [
+            "IpaH9.8"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.6359,
+            "y": 0.1413,
+            "width": 0.2054,
+            "height": 0.1271
+          },
+          "rects": [
+            {
+              "x": 0.6359,
+              "y": 0.1413,
+              "width": 0.1987,
+              "height": 0.0151
+            },
+            {
+              "x": 0.7544,
+              "y": 0.2531,
+              "width": 0.087,
+              "height": 0.0153
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. flexneri (strain M90T)",
+          "normalized": "Shigella flexneri strain M90T",
+          "page_number": 16,
+          "box": {
+            "x": 0.0848,
+            "y": 0.7706,
+            "width": 0.1539,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.0848,
+              "y": 0.7706,
+              "width": 0.1539,
+              "height": 0.0153
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "n > 200 bacteria per coverslip. ns, not significant; *p < 0.05, **p < 0.01, one-way ANOVA with Dunnett",
+          "page_number": 7,
+          "box": {
+            "x": 0.4246,
+            "y": 0.9253,
+            "width": 0.2823,
+            "height": 0.0133
+          },
+          "rects": [
+            {
+              "x": 0.4246,
+              "y": 0.9253,
+              "width": 0.2823,
+              "height": 0.0133
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "S. flexneri DipaH9.8 did not become coated with K48-linked ubiquitin chains, in contrast to S. flexneri DipaH1.4 or DipaH7.8 (Figures 3G and 3H).",
+          "normalized": [
+            "K48-linked polyubiquitin",
+            "K27-linked polyubiquitin"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.5011,
+            "y": 0.2391,
+            "width": 0.4031,
+            "height": 0.0433
+          },
+          "rects": [
+            {
+              "x": 0.5829,
+              "y": 0.2391,
+              "width": 0.3213,
+              "height": 0.0153
+            },
+            {
+              "x": 0.5011,
+              "y": 0.2531,
+              "width": 0.4031,
+              "height": 0.0153
+            },
+            {
+              "x": 0.5011,
+              "y": 0.2671,
+              "width": 0.2081,
+              "height": 0.0153
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the GBP1-dependent ubiquitin coat of S. flexneri in IFNg-stimulated cells is synthesized by IpaH9.8.",
+          "page_number": 6,
+          "box": {
+            "x": 0.5011,
+            "y": 0.3371,
+            "width": 0.3977,
+            "height": 0.0292
+          },
+          "rects": [
+            {
+              "x": 0.5011,
+              "y": 0.3371,
+              "width": 0.3977,
+              "height": 0.0153
+            },
+            {
+              "x": 0.5388,
+              "y": 0.3512,
+              "width": 0.2145,
+              "height": 0.0151
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5644667-C2",
+    "paper_id": "PMC5644667",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1016/j.chom.2017.09.007",
+    "pmid": "29024643",
+    "pmcid": "PMC5644667",
+    "title": "GBPs Inhibit Motility of Shigella flexneri but Are Targeted for Degradation by the Bacterial Ubiquitin Ligase IpaH9.8.",
+    "authors": [
+      "Michal P. Wandel",
+      "Claudio Pathe",
+      "Emma I. Werner",
+      "Cara J. Ellison",
+      "Keith B. Boyle",
+      "Alexander von der Malsburg",
+      "John Rohde",
+      "Felix Randow"
+    ],
+    "journal": "Cell Host & Microbe",
+    "pub_date": "2017-10-01",
+    "pub_year": 2017,
+    "effector_names": [
+      "IpaH9.8"
+    ],
+    "bacterial_species": "Shigella flexneri strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293ET cell co-transfection",
+      "LUMIER pull-down binding assay"
+    ],
+    "host_targets_or_substrates": [
+      "GBP1",
+      "GBP2",
+      "GBP4"
+    ],
+    "biochemical_activity_or_function": "Selectively binds and induces catalytically dependent depletion of human GBP1, GBP2, and GBP4, but not GBP3",
+    "experimental_methods": [
+      "co-transfection and immunoblotting",
+      "LUMIER luciferase pull-down assay",
+      "SDS-PAGE Coomassie staining"
+    ],
+    "key_claim": "IpaH9.8 binds GBP1, GBP2, and GBP4 but not GBP3 in LUMIER assays and requires its catalytic activity to reduce GBP1, GBP2, and GBP4 protein levels, while sparing GBP3, upon co-expression in 293ET cells.",
+    "quantitative_or_control_evidence": "LUMIER fold binding over GST control (mean ± SD, 2 independent repeats, Fig. 4E): GBP1 (~800-fold), GBP2 (~1800-fold), and GBP4 (~1000-fold) vs GBP3 (~3-fold); immunoblot in 293ET cells shows depletion of GFP::GBP1, GFP::GBP2, and GFP::GBP4 by WT IpaH9.8 but not catalytically inactive IpaH9.8 CD (Fig. 4D). Note: in Fig. 4B flow cytometry during HeLa infection, GBP4 reduction at 180 min is marked ns despite prose stating reduced levels 'to a lesser extent'.",
+    "section_locator": "Results, Figure 4D-E, page 8",
+    "data_accessions_or_code": [
+      "GEO:GSE103363"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC5644667",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5644667/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "expression of WT, but not catalytically inactive IpaH9.8, drastically reduced levels of GBP1, GBP2, and GBP4, but not GBP3",
+      "fields": {
+        "key_claim": {
+          "target_text": "expression of WT, but not catalytically inactive IpaH9.8, drastically reduced levels of GBP1, GBP2, and GBP4, but not GBP3",
+          "page_number": 8,
+          "box": {
+            "x": 0.0848,
+            "y": 0.8831,
+            "width": 0.403,
+            "height": 0.0291
+          },
+          "rects": [
+            {
+              "x": 0.1175,
+              "y": 0.8831,
+              "width": 0.3703,
+              "height": 0.0152
+            },
+            {
+              "x": 0.0848,
+              "y": 0.897,
+              "width": 0.3705,
+              "height": 0.0153
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "GST::ipaH9.8 coupled to beads",
+          "normalized": [
+            "IpaH9.8"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.7325,
+            "y": 0.761,
+            "width": 0.1717,
+            "height": 0.0135
+          },
+          "rects": [
+            {
+              "x": 0.7325,
+              "y": 0.761,
+              "width": 0.1717,
+              "height": 0.0135
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. flexneri (strain M90T)",
+          "normalized": "Shigella flexneri strain M90T",
+          "page_number": 16,
+          "box": {
+            "x": 0.0848,
+            "y": 0.7706,
+            "width": 0.1539,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.0848,
+              "y": 0.7706,
+              "width": 0.1539,
+              "height": 0.0153
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "protein binding was determined as luciferase activity over GST control. Mean ± SD of two independent repeats.",
+          "page_number": 8,
+          "box": {
+            "x": 0.1438,
+            "y": 0.7731,
+            "width": 0.7435,
+            "height": 0.0256
+          },
+          "rects": [
+            {
+              "x": 0.414,
+              "y": 0.7731,
+              "width": 0.4734,
+              "height": 0.0135
+            },
+            {
+              "x": 0.1438,
+              "y": 0.7853,
+              "width": 0.0489,
+              "height": 0.0133
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the ability of IpaH9.8 to bind GBP1, GBP2, and GBP4, but not GBP3 (Figures 4E and S5).",
+          "normalized": [
+            "GBP1",
+            "GBP2",
+            "GBP4"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.0848,
+            "y": 0.925,
+            "width": 0.4031,
+            "height": 0.0292
+          },
+          "rects": [
+            {
+              "x": 0.2516,
+              "y": 0.925,
+              "width": 0.2363,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0848,
+              "y": 0.939,
+              "width": 0.3349,
+              "height": 0.0153
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "reduced levels of GBP1, GBP2, and GBP4, but not GBP3",
+          "page_number": 8,
+          "box": {
+            "x": 0.0848,
+            "y": 0.897,
+            "width": 0.1666,
+            "height": 0.0573
+          },
+          "rects": [
+            {
+              "x": 0.0848,
+              "y": 0.897,
+              "width": 0.1603,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0848,
+              "y": 0.939,
+              "width": 0.1666,
+              "height": 0.0153
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5644667-C3",
+    "paper_id": "PMC5644667",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1016/j.chom.2017.09.007",
+    "pmid": "29024643",
+    "pmcid": "PMC5644667",
+    "title": "GBPs Inhibit Motility of Shigella flexneri but Are Targeted for Degradation by the Bacterial Ubiquitin Ligase IpaH9.8.",
+    "authors": [
+      "Michal P. Wandel",
+      "Claudio Pathe",
+      "Emma I. Werner",
+      "Cara J. Ellison",
+      "Keith B. Boyle",
+      "Alexander von der Malsburg",
+      "John Rohde",
+      "Felix Randow"
+    ],
+    "journal": "Cell Host & Microbe",
+    "pub_date": "2017-10-01",
+    "pub_year": 2017,
+    "effector_names": [
+      "IpaH9.8"
+    ],
+    "bacterial_species": "Shigella flexneri strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro biochemical ubiquitylation assay"
+    ],
+    "host_targets_or_substrates": [
+      "GBP1"
+    ],
+    "biochemical_activity_or_function": "Direct E3 ubiquitin ligase catalyzing ATP-dependent polyubiquitylation of purified His6-GBP1 (but not His6-GBP3) with E1 and UBE2D1",
+    "experimental_methods": [
+      "recombinant protein purification",
+      "in vitro ubiquitylation assay",
+      "Ni2+ affinity pull-down and SDS-PAGE"
+    ],
+    "key_claim": "Purified IpaH9.8 directly catalyzes ATP-dependent ubiquitylation of recombinant His6-GBP1, generating a high-molecular-weight ubiquitin smear, whereas it is inactive toward His6-GBP3.",
+    "quantitative_or_control_evidence": "30 min incubation at 37 C with His6-E1 (0.5 mM), UBE2D1 (3 mM), IpaH9.8 (5 mM), His6-GBP1 or His6-GBP3 (30 mM), ubiquitin (300 mM), and ±10 mM ATP (note PDF prints mM instead of muM in Methods e5); high-MW smear observed exclusively for His6-GBP1 with ATP in both total and Ni2+-bound fractions (Fig. 5A).",
+    "section_locator": "Results, Figure 5A, pages 8-9; STAR Methods, page 18",
+    "data_accessions_or_code": [
+      "GEO:GSE103363"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC5644667",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5644667/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "IpaH9.8 catalyzed almost quantitative ubiquitylation of GBP1, resulting in a high molecular weight ubiquitin smear, but was inactive toward GBP3 (Figure 5A)",
+      "fields": {
+        "key_claim": {
+          "target_text": "IpaH9.8 catalyzed almost quantitative ubiquitylation of GBP1, resulting in a high molecular weight ubiquitin smear, but was inactive toward GBP3 (Figure 5A)",
+          "page_number": 8,
+          "box": {
+            "x": 0.5011,
+            "y": 0.855,
+            "width": 0.4031,
+            "height": 0.0433
+          },
+          "rects": [
+            {
+              "x": 0.5011,
+              "y": 0.855,
+              "width": 0.4031,
+              "height": 0.0153
+            },
+            {
+              "x": 0.5011,
+              "y": 0.8692,
+              "width": 0.4031,
+              "height": 0.0151
+            },
+            {
+              "x": 0.5011,
+              "y": 0.883,
+              "width": 0.2247,
+              "height": 0.0153
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "IpaH9.8 catalyzed almost quantitative ubiquitylation of GBP1",
+          "normalized": [
+            "IpaH9.8"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.5011,
+            "y": 0.855,
+            "width": 0.4031,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.5011,
+              "y": 0.855,
+              "width": 0.4031,
+              "height": 0.0153
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. flexneri (strain M90T)",
+          "normalized": "Shigella flexneri strain M90T",
+          "page_number": 16,
+          "box": {
+            "x": 0.0848,
+            "y": 0.7706,
+            "width": 0.1539,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.0848,
+              "y": 0.7706,
+              "width": 0.1539,
+              "height": 0.0153
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "His6-GBP1 or His6-GBP3 was incubated with IpaH9.8 in the presence of His6-E1, UBE2D1, and ubiquitin in the presence or absence of ATP.",
+          "page_number": 9,
+          "box": {
+            "x": 0.0958,
+            "y": 0.6135,
+            "width": 0.8195,
+            "height": 0.0255
+          },
+          "rects": [
+            {
+              "x": 0.3337,
+              "y": 0.6135,
+              "width": 0.5816,
+              "height": 0.0134
+            },
+            {
+              "x": 0.0958,
+              "y": 0.6256,
+              "width": 0.1593,
+              "height": 0.0134
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "ubiquitylation of GBP1",
+          "normalized": [
+            "GBP1"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.7489,
+            "y": 0.855,
+            "width": 0.1553,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.7489,
+              "y": 0.855,
+              "width": 0.1553,
+              "height": 0.0153
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "performed in vitro ubiquitylation assays using purified proteins.",
+          "page_number": 8,
+          "box": {
+            "x": 0.5531,
+            "y": 0.8412,
+            "width": 0.351,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.5531,
+              "y": 0.8412,
+              "width": 0.351,
+              "height": 0.0151
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5644667-C4",
+    "paper_id": "PMC5644667",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1016/j.chom.2017.09.007",
+    "pmid": "29024643",
+    "pmcid": "PMC5644667",
+    "title": "GBPs Inhibit Motility of Shigella flexneri but Are Targeted for Degradation by the Bacterial Ubiquitin Ligase IpaH9.8.",
+    "authors": [
+      "Michal P. Wandel",
+      "Claudio Pathe",
+      "Emma I. Werner",
+      "Cara J. Ellison",
+      "Keith B. Boyle",
+      "Alexander von der Malsburg",
+      "John Rohde",
+      "Felix Randow"
+    ],
+    "journal": "Cell Host & Microbe",
+    "pub_date": "2017-10-01",
+    "pub_year": 2017,
+    "effector_names": [
+      "IpaH9.8"
+    ],
+    "bacterial_species": "Shigella flexneri strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293ET cell co-transfection",
+      "HeLa epithelial cell infection",
+      "flow cytometry",
+      "confocal immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "GBP1"
+    ],
+    "biochemical_activity_or_function": "Targets GBP1 for proteasome-dependent degradation to remove GBP1 coats from intracellular S. flexneri",
+    "experimental_methods": [
+      "immunoprecipitation and immunoblotting",
+      "proteasome inhibition (Carfilzomib)",
+      "flow cytometry",
+      "microscopy"
+    ],
+    "key_claim": "Proteasome inhibition with Carfilzomib causes accumulation of polyubiquitylated GBP1 in IpaH9.8-expressing 293ET cells, prevents degradation of endogenous GBP1 in S. flexneri-infected HeLa cells, and restores GFP::GBP1 coating of WT and complemented S. flexneri.",
+    "quantitative_or_control_evidence": "100 nM Carfilzomib added 30 min p.i. restored GFP::GBP1-positive bacteria at 4 hr p.i. from ~5% (WT) and ~7% (delta-ipaH9.8+ipaH9.8) in DMSO to ~58-64% across all strains (**p < 0.01 vs WT DMSO, Fig. 5D); n > 200 bacteria per coverslip, triplicate coverslips, 3 independent repeats.",
+    "section_locator": "Results, Figure 5B-D, page 9",
+    "data_accessions_or_code": [
+      "GEO:GSE103363"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC5644667",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5644667/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "Carfilzomib caused accumulation of polyubiquitin in immunoprecipitated GBP1 samples (Figure 5B), it rescued the degradation of endogenous GBP1 in cells infected with S. flexneri (Figure 5C), and it restored GBP1 coats on S. flexneri (Figure 5D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Carfilzomib caused accumulation of polyubiquitin in immunoprecipitated GBP1 samples (Figure 5B), it rescued the degradation of endogenous GBP1 in cells infected with S. flexneri (Figure 5C), and it restored GBP1 coats on S. flexneri (Figure 5D).",
+          "page_number": 9,
+          "box": {
+            "x": 0.0958,
+            "y": 0.771,
+            "width": 0.4032,
+            "height": 0.0713
+          },
+          "rects": [
+            {
+              "x": 0.3692,
+              "y": 0.771,
+              "width": 0.1297,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0958,
+              "y": 0.7851,
+              "width": 0.4032,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0958,
+              "y": 0.799,
+              "width": 0.4031,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0958,
+              "y": 0.813,
+              "width": 0.4032,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0958,
+              "y": 0.8271,
+              "width": 0.2668,
+              "height": 0.0153
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "IpaH9.8 to ubiquitylate specific GBPs and cause their proteasome-mediated degradation",
+          "normalized": [
+            "IpaH9.8"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.0958,
+            "y": 0.8412,
+            "width": 0.4031,
+            "height": 0.0291
+          },
+          "rects": [
+            {
+              "x": 0.302,
+              "y": 0.8412,
+              "width": 0.1969,
+              "height": 0.0151
+            },
+            {
+              "x": 0.0958,
+              "y": 0.855,
+              "width": 0.3796,
+              "height": 0.0153
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. flexneri (strain M90T)",
+          "normalized": "Shigella flexneri strain M90T",
+          "page_number": 16,
+          "box": {
+            "x": 0.0848,
+            "y": 0.7706,
+            "width": 0.1539,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.0848,
+              "y": 0.7706,
+              "width": 0.1539,
+              "height": 0.0153
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "A total of 100 nM Carfilzomib was added 30 min p.i. Mean ± SEM of triplicate coverslips from three independent repeats, n > 200 bacteria per coverslip.",
+          "page_number": 9,
+          "box": {
+            "x": 0.0958,
+            "y": 0.6981,
+            "width": 0.8196,
+            "height": 0.0255
+          },
+          "rects": [
+            {
+              "x": 0.864,
+              "y": 0.6981,
+              "width": 0.0514,
+              "height": 0.0134
+            },
+            {
+              "x": 0.0958,
+              "y": 0.7101,
+              "width": 0.7244,
+              "height": 0.0135
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "endogenous GBP1 in cells infected with S. flexneri",
+          "normalized": [
+            "GBP1"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.0958,
+            "y": 0.7992,
+            "width": 0.4031,
+            "height": 0.0291
+          },
+          "rects": [
+            {
+              "x": 0.4143,
+              "y": 0.7992,
+              "width": 0.0845,
+              "height": 0.0151
+            },
+            {
+              "x": 0.0958,
+              "y": 0.813,
+              "width": 0.2359,
+              "height": 0.0153
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "cause their proteasome-mediated degradation",
+          "page_number": 9,
+          "box": {
+            "x": 0.1674,
+            "y": 0.8552,
+            "width": 0.3079,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.1674,
+              "y": 0.8552,
+              "width": 0.3079,
+              "height": 0.0151
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5644667-C5",
+    "paper_id": "PMC5644667",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1016/j.chom.2017.09.007",
+    "pmid": "29024643",
+    "pmcid": "PMC5644667",
+    "title": "GBPs Inhibit Motility of Shigella flexneri but Are Targeted for Degradation by the Bacterial Ubiquitin Ligase IpaH9.8.",
+    "authors": [
+      "Michal P. Wandel",
+      "Claudio Pathe",
+      "Emma I. Werner",
+      "Cara J. Ellison",
+      "Keith B. Boyle",
+      "Alexander von der Malsburg",
+      "John Rohde",
+      "Felix Randow"
+    ],
+    "journal": "Cell Host & Microbe",
+    "pub_date": "2017-10-01",
+    "pub_year": 2017,
+    "effector_names": [
+      "IpaH9.8"
+    ],
+    "bacterial_species": "Shigella flexneri strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell infection",
+      "live-cell spinning-disk microscopy",
+      "flow cytometry",
+      "CFU plating"
+    ],
+    "host_targets_or_substrates": [
+      "GBP1"
+    ],
+    "biochemical_activity_or_function": "Counteracts GBP1-mediated inhibition of actin-dependent motility to promote cell-to-cell spread without altering intracellular proliferation",
+    "experimental_methods": [
+      "live-cell fluorescence microscopy",
+      "bacterial gene deletion and complementation",
+      "siRNA knockdown",
+      "flow cytometry",
+      "CFU assay"
+    ],
+    "key_claim": "Loss of IpaH9.8 leaves S. flexneri intracellular proliferation unchanged in IFNgamma-treated HeLa cells but causes persistent GBP1 coating, reduced actin tail formation, decreased spread to neighboring cells, and higher bacterial load per infected cell.",
+    "quantitative_or_control_evidence": "At 2 hr p.i. with IFNgamma, actin tails dropped in delta-ipaH9.8 vs WT (reversed by ipaH9.8 complementation, **p < 0.01, Fig. 6C) and GBP1-positive bacteria never carried actin tails (Fig. 6B); at 300 min p.i. with IFNgamma, delta-ipaH9.8 spread to fewer cells (~2.1-fold vs ~3.0-fold WT, *p < 0.05, Fig. 6G) and produced more cells with hyper-proliferating bacteria (~28% vs ~19% WT, **p < 0.01, Fig. 6H; rep. FACS 11.8% infected/29.5% high-load vs 15.5%/22.3% WT, Fig. 6F), while CFU fold replication was unaffected (~40-45-fold at 5 hr, Fig. 6E).",
+    "section_locator": "Results, Figure 6A-H, pages 9-11",
+    "data_accessions_or_code": [
+      "GEO:GSE103363"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC5644667",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5644667/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "bacteria lacking IpaH9.8 did not spread efficiently between cells, resulting in a much smaller number of cells becoming infected (Figures 6F, 6G, and S7) and those cells carrying a much higher bacterial load",
+      "fields": {
+        "key_claim": {
+          "target_text": "bacteria lacking IpaH9.8 did not spread efficiently between cells, resulting in a much smaller number of cells becoming infected (Figures 6F, 6G, and S7) and those cells carrying a much higher bacterial load",
+          "page_number": 11,
+          "box": {
+            "x": 0.0958,
+            "y": 0.3652,
+            "width": 0.4031,
+            "height": 0.0571
+          },
+          "rects": [
+            {
+              "x": 0.2129,
+              "y": 0.3652,
+              "width": 0.257,
+              "height": 0.0151
+            },
+            {
+              "x": 0.1392,
+              "y": 0.3791,
+              "width": 0.3597,
+              "height": 0.0152
+            },
+            {
+              "x": 0.0958,
+              "y": 0.3931,
+              "width": 0.3743,
+              "height": 0.0153
+            },
+            {
+              "x": 0.1327,
+              "y": 0.4072,
+              "width": 0.1948,
+              "height": 0.0151
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "IpaH9.8 antagonizes GBP-mediated cell-autonomous immunity",
+          "normalized": [
+            "IpaH9.8"
+          ],
+          "page_number": 11,
+          "box": {
+            "x": 0.1355,
+            "y": 0.4632,
+            "width": 0.3093,
+            "height": 0.0291
+          },
+          "rects": [
+            {
+              "x": 0.389,
+              "y": 0.4632,
+              "width": 0.0557,
+              "height": 0.0151
+            },
+            {
+              "x": 0.1355,
+              "y": 0.4771,
+              "width": 0.2775,
+              "height": 0.0153
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. flexneri (strain M90T)",
+          "normalized": "Shigella flexneri strain M90T",
+          "page_number": 16,
+          "box": {
+            "x": 0.0848,
+            "y": 0.7706,
+            "width": 0.1539,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.0848,
+              "y": 0.7706,
+              "width": 0.1539,
+              "height": 0.0153
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Bacterial proliferation in either resting or IFNg-treated cells was unaffected by deletion of IpaH9.8 (Figure 6E).",
+          "page_number": 11,
+          "box": {
+            "x": 0.0958,
+            "y": 0.3373,
+            "width": 0.4031,
+            "height": 0.043
+          },
+          "rects": [
+            {
+              "x": 0.2236,
+              "y": 0.3373,
+              "width": 0.2754,
+              "height": 0.0151
+            },
+            {
+              "x": 0.0958,
+              "y": 0.3512,
+              "width": 0.3698,
+              "height": 0.0152
+            },
+            {
+              "x": 0.1203,
+              "y": 0.3652,
+              "width": 0.0307,
+              "height": 0.0151
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GBP1 was essential for IFNg to antagonize actin tail formation on S. flexneri.",
+          "normalized": [
+            "GBP1"
+          ],
+          "page_number": 11,
+          "box": {
+            "x": 0.0958,
+            "y": 0.2671,
+            "width": 0.4031,
+            "height": 0.0292
+          },
+          "rects": [
+            {
+              "x": 0.3636,
+              "y": 0.2671,
+              "width": 0.1352,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0958,
+              "y": 0.281,
+              "width": 0.3556,
+              "height": 0.0153
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "targeting GBPs for proteasomal degradation, resulting in unrestricted spread of bacteria.",
+          "page_number": 11,
+          "box": {
+            "x": 0.0958,
+            "y": 0.4772,
+            "width": 0.4031,
+            "height": 0.043
+          },
+          "rects": [
+            {
+              "x": 0.4367,
+              "y": 0.4772,
+              "width": 0.0621,
+              "height": 0.0151
+            },
+            {
+              "x": 0.0958,
+              "y": 0.491,
+              "width": 0.4031,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0958,
+              "y": 0.5051,
+              "width": 0.1251,
+              "height": 0.0152
+            }
+          ]
+        }
+      }
+    }
+  }
+]

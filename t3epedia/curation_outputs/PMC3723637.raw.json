@@ -1,0 +1,498 @@
+[
+  {
+    "claim_id": "PMC3723637-C1",
+    "paper_id": "PMC3723637",
+    "claim_type": "primary_experimental",
+    "contribution_role": "systems_resource",
+    "doi": "10.1371/journal.ppat.1003518",
+    "pmid": "23935490",
+    "pmcid": "PMC3723637",
+    "title": "The Salmonella type III effector SspH2 specifically exploits the NLR co-chaperone activity of SGT1 to subvert immunity.",
+    "authors": [
+      "Amit P. Bhavsar",
+      "Nat F. Brown",
+      "Jan Stoepel",
+      "Marcel Wiermer",
+      "Dale D. O. Martin",
+      "Karolynn J. Hsu",
+      "Koshi Imami",
+      "Colin J. Ross",
+      "Michael R. Hayden",
+      "Leonard J. Foster",
+      "Xin Li",
+      "Phil Hieter",
+      "B. Brett Finlay"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2013-07-25",
+    "pub_year": 2013,
+    "effector_names": [
+      "SspH2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HEK293T cell transient transfection and co-IP",
+      "HeLa cell immunofluorescence colocalization",
+      "Arabidopsis thaliana SGT1A/B heterologous co-IP",
+      "Saccharomyces cerevisiae ScSgt1p heterologous co-IP and sgt1-3/sgt1-5 complementation",
+      "Nicotiana benthamiana Rx/PVX co-chaperone assay"
+    ],
+    "host_targets_or_substrates": [
+      "HsSGT1A",
+      "HsSGT1B",
+      "AtSGT1A",
+      "AtSGT1B"
+    ],
+    "biochemical_activity_or_function": "Selectively binds NLR co-chaperone-competent SGT1 proteins (CS and SGS domains) via SspH2 distal LRR residues 430-527, sparing yeast ScSgt1p and SGT1 cell-cycle function",
+    "experimental_methods": [
+      "reciprocal co-immunoprecipitation",
+      "domain truncation mapping",
+      "deconvolved immunofluorescence colocalization",
+      "yeast temperature-sensitive complementation (sgt1-3, sgt1-5)"
+    ],
+    "key_claim": "SspH2 (but not ~70%-identical paralog SspH1) binds human (HsSGT1A/B) and Arabidopsis (AtSGT1A/B) SGT1 proteins via SspH2 LRR residues 430-527 and SGT1 CS+SGS domains, while failing to bind yeast ScSgt1p (which lacks plant Rx NLR co-chaperone activity) and leaving SGT1 cell-cycle functions intact.",
+    "quantitative_or_control_evidence": "SspH1 shares ~70% sequence identity with SspH2 yet failed to co-IP HsSGT1 or AtSGT1A/B; deleting residues 430-527 (SspH2ΔBD) abolished HsSGT1 binding whereas catalytic mutant C580A retained binding; AtSGT1A/B share ~40% identity/60% similarity with HsSGT1A while ScSgt1p shares ~25% identity and failed to restore Rx/PVX immunity.",
+    "section_locator": "Results, Figures 1A-E, 4A-C, and 5A-D, pages 2-3 and 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC3723637",
+      "file_path": "t3epedia/downloads/PMC3723637/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "both the CS and SGS domains of HsSGT1 were required for binding to SspH2",
+      "fields": {
+        "key_claim": {
+          "target_text": "both the CS and SGS domains of HsSGT1 were required for binding to SspH2",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "SspH2",
+          "normalized": [
+            "SspH2"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "HsSGT1A and HsSGT1B",
+          "normalized": [
+            "HsSGT1A",
+            "HsSGT1B",
+            "AtSGT1A",
+            "AtSGT1B"
+          ],
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "SspH2 did not interact with ScSgt1p",
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "a construct lacking residues 430–527 of SspH2",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3723637-C2",
+    "paper_id": "PMC3723637",
+    "claim_type": "primary_experimental",
+    "contribution_role": "systems_resource",
+    "doi": "10.1371/journal.ppat.1003518",
+    "pmid": "23935490",
+    "pmcid": "PMC3723637",
+    "title": "The Salmonella type III effector SspH2 specifically exploits the NLR co-chaperone activity of SGT1 to subvert immunity.",
+    "authors": [
+      "Amit P. Bhavsar",
+      "Nat F. Brown",
+      "Jan Stoepel",
+      "Marcel Wiermer",
+      "Dale D. O. Martin",
+      "Karolynn J. Hsu",
+      "Koshi Imami",
+      "Colin J. Ross",
+      "Michael R. Hayden",
+      "Leonard J. Foster",
+      "Xin Li",
+      "Phil Hieter",
+      "B. Brett Finlay"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2013-07-25",
+    "pub_year": 2013,
+    "effector_names": [
+      "SspH2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell transient transfection (Nod1 + C12-iE-DAP/hIFN-γ)",
+      "HeLa cell S. Typhimurium infection",
+      "human IL-8 ELISA"
+    ],
+    "host_targets_or_substrates": [
+      "Nod1",
+      "HsSGT1"
+    ],
+    "biochemical_activity_or_function": "Enhances SGT1-dependent Nod1-mediated IL-8 secretion in a manner requiring both SGT1 binding (residues 430-527) and E3 ubiquitin ligase activity (C580)",
+    "experimental_methods": [
+      "IL-8 ELISA",
+      "transient co-transfection and mutagenesis (ΔBD, C580A, ΔN, LRR, NEL)",
+      "bacterial deletion and complementation (ΔsspH2 + psspH2-HA)"
+    ],
+    "key_claim": "SspH2 significantly enhances Nod1-mediated IL-8 secretion in HeLa cells when transiently expressed (requiring both HsSGT1-binding residues 430-527 and catalytic C580) or when bacterially delivered from complemented ΔsspH2 S. Typhimurium.",
+    "quantitative_or_control_evidence": "Transient expression (n = 12, Mann-Whitney p < 0.005): full-length SspH2 (~4,000 pg/ml IL-8) and SspH2ΔN (~3,400 pg/ml) significantly exceeded EV (~2,700 pg/ml), while SspH2ΔBD, SspH2C580A, LRR alone, NEL alone, and SspH1 did not enhance secretion; bacterial infection (n = 6, Mann-Whitney p < 0.005): ΔsspH2+psspH2-HA (~7,600 pg/ml) significantly exceeded WT, ΔsspH2, and ΔsspH2+pWSK (~4,000-5,400 pg/ml).",
+    "section_locator": "Results, Figure 2A-D, pages 2 and 4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC3723637",
+      "file_path": "t3epedia/downloads/PMC3723637/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "SspH2 either expressed directly in host cells, or bacterially delivered, can enhance Nod1 response",
+      "fields": {
+        "key_claim": {
+          "target_text": "SspH2 either expressed directly in host cells, or bacterially delivered, can enhance Nod1 response",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "SspH2",
+          "normalized": [
+            "SspH2"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Nod1-mediated IL-8 secretion",
+          "normalized": [
+            "Nod1",
+            "HsSGT1"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "both HsSGT1 binding, as well as a functional ubiquitin ligase domain, are required for this phenotype",
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SspH2 expression caused a significant increase in IL-8 secretion",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3723637-C3",
+    "paper_id": "PMC3723637",
+    "claim_type": "primary_experimental",
+    "contribution_role": "systems_resource",
+    "doi": "10.1371/journal.ppat.1003518",
+    "pmid": "23935490",
+    "pmcid": "PMC3723637",
+    "title": "The Salmonella type III effector SspH2 specifically exploits the NLR co-chaperone activity of SGT1 to subvert immunity.",
+    "authors": [
+      "Amit P. Bhavsar",
+      "Nat F. Brown",
+      "Jan Stoepel",
+      "Marcel Wiermer",
+      "Dale D. O. Martin",
+      "Karolynn J. Hsu",
+      "Koshi Imami",
+      "Colin J. Ross",
+      "Michael R. Hayden",
+      "Leonard J. Foster",
+      "Xin Li",
+      "Phil Hieter",
+      "B. Brett Finlay"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2013-07-25",
+    "pub_year": 2013,
+    "effector_names": [
+      "SspH2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transgenic Rx heterologous assay",
+      "TRV-mediated VIGS silencing of NbSGT1",
+      "Agrobacterium-mediated transient expression with PVX-GFP"
+    ],
+    "host_targets_or_substrates": [
+      "AtSGT1A",
+      "Rx NLR pathway"
+    ],
+    "biochemical_activity_or_function": "Cross-kingdom enhancement of SGT1-dependent plant NLR (Rx) hypersensitive response in a C580- and AtSGT1A-dependent manner",
+    "experimental_methods": [
+      "VIGS gene silencing (TRV:SGT)",
+      "agro-infiltration",
+      "UV autofluorescence and brightfield HR lesion imaging",
+      "anti-GFP immunoblot for PVX replication"
+    ],
+    "key_claim": "In a cross-kingdom N. benthamiana Rx/PVX immunity assay silenced for NbSGT1 and complemented with AtSGT1A, active SspH2 (but not SspH1 or catalytic mutant SspH2C580A) enhances the Rx-dependent hypersensitive response without allowing PVX-GFP replication.",
+    "quantitative_or_control_evidence": "Co-expression of AtSGT1A and SspH2 produced strong UV autofluorescence in approximately 70% of leaves (with undetectable PVX-GFP on anti-GFP immunoblot, confirming suppressed viral replication) and enhanced HR lesions; no HR lesions occurred in the absence of PVX or AtSGT1A (Fig S4C); representative of >=3 independent experiments.",
+    "section_locator": "Results, Figures 3A-C and S4B-C, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC3723637",
+      "file_path": "t3epedia/downloads/PMC3723637/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "SspH2, but not SspH1 or SspH2C580A, elicited enhanced HR in comparison to AtSGT1A expression alone",
+      "fields": {
+        "key_claim": {
+          "target_text": "SspH2, but not SspH1 or SspH2C580A, elicited enhanced HR in comparison to AtSGT1A expression alone",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "SspH2",
+          "normalized": [
+            "SspH2"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "AtSGT1A",
+          "normalized": [
+            "AtSGT1A",
+            "Rx NLR pathway"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "observed in approximately 70% of leaves",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "active SspH2 interacts with AtSGT1A to enhance plant innate immunity",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3723637-C4",
+    "paper_id": "PMC3723637",
+    "claim_type": "primary_experimental",
+    "contribution_role": "systems_resource",
+    "doi": "10.1371/journal.ppat.1003518",
+    "pmid": "23935490",
+    "pmcid": "PMC3723637",
+    "title": "The Salmonella type III effector SspH2 specifically exploits the NLR co-chaperone activity of SGT1 to subvert immunity.",
+    "authors": [
+      "Amit P. Bhavsar",
+      "Nat F. Brown",
+      "Jan Stoepel",
+      "Marcel Wiermer",
+      "Dale D. O. Martin",
+      "Karolynn J. Hsu",
+      "Koshi Imami",
+      "Colin J. Ross",
+      "Michael R. Hayden",
+      "Leonard J. Foster",
+      "Xin Li",
+      "Phil Hieter",
+      "B. Brett Finlay"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2013-07-25",
+    "pub_year": 2013,
+    "effector_names": [
+      "SspH2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293T cell transient transfection and co-IP",
+      "HeLa cell IL-8 secretion assay (with/without C12-iE-DAP agonist and MG132)"
+    ],
+    "host_targets_or_substrates": [
+      "Nod1",
+      "HsSGT1"
+    ],
+    "biochemical_activity_or_function": "NEL E3 ubiquitin ligase that forms a ternary complex with Nod1 and SGT1, monoubiquitinates Nod1, and activates Nod1 in an agonist- and proteasome-degradation-independent manner",
+    "experimental_methods": [
+      "reciprocal co-immunoprecipitation",
+      "dual-channel anti-FLAG/anti-Myc ubiquitination immunoblot",
+      "IL-8 ELISA without agonist",
+      "pharmacological proteasome inhibition (10 μM MG132)"
+    ],
+    "key_claim": "SspH2 (but not SspH1) binds Nod1 in a putative ternary complex with endogenous SGT1, monoubiquitinates Nod1 in a C580-dependent manner, and activates Nod1-dependent IL-8 secretion even in the absence of Nod1 agonist (requiring SGT1 binding and C580) without requiring proteasomal degradation.",
+    "quantitative_or_control_evidence": "Agonist-free IL-8 assay (n = 3, Mann-Whitney p < 0.005): SspH2 (~1,650 pg/ml) vs EV (~650 pg/ml), while SspH1, SspH2ΔBD, and SspH2C580A did not significantly enhance IL-8; MG132 assay (n = 8, Mann-Whitney p < 0.0005): SspH2 significantly exceeded SspH2C580A both with and without 10 μM MG132.",
+    "section_locator": "Results, Figure 6A-E, pages 6-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC3723637",
+      "file_path": "t3epedia/downloads/PMC3723637/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "The apparent molecular weight of the Nod1-ubiquitin species suggests that SspH2 monoubiquitinates Nod1",
+      "fields": {
+        "key_claim": {
+          "target_text": "The apparent molecular weight of the Nod1-ubiquitin species suggests that SspH2 monoubiquitinates Nod1",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "SspH2",
+          "normalized": [
+            "SspH2"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "putative ternary complex between SspH2, Nod1 and SGT1",
+          "normalized": [
+            "Nod1",
+            "HsSGT1"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "MG132 did not abrogate the significant increase in IL-8 secretion elicited by SspH2 compared to SspH2C580A",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "even in the absence of agonist, catalytically active SspH2 induced a significant increase in IL-8 secretion",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3723637-C5",
+    "paper_id": "PMC3723637",
+    "claim_type": "primary_experimental",
+    "contribution_role": "systems_resource",
+    "doi": "10.1371/journal.ppat.1003518",
+    "pmid": "23935490",
+    "pmcid": "PMC3723637",
+    "title": "The Salmonella type III effector SspH2 specifically exploits the NLR co-chaperone activity of SGT1 to subvert immunity.",
+    "authors": [
+      "Amit P. Bhavsar",
+      "Nat F. Brown",
+      "Jan Stoepel",
+      "Marcel Wiermer",
+      "Dale D. O. Martin",
+      "Karolynn J. Hsu",
+      "Koshi Imami",
+      "Colin J. Ross",
+      "Michael R. Hayden",
+      "Leonard J. Foster",
+      "Xin Li",
+      "Phil Hieter",
+      "B. Brett Finlay"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2013-07-25",
+    "pub_year": 2013,
+    "effector_names": [
+      "SspH2"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in vitro ubiquitination assay (recombinant GST-SspH2, His-HsSGT1A, UBE1, UbcH5b, HA-ubiquitin)"
+    ],
+    "host_targets_or_substrates": [
+      "HsSGT1A"
+    ],
+    "biochemical_activity_or_function": "SspH2 NEL E3 ubiquitin ligase stability and ubiquitin-polymerizing activity are enhanced by HsSGT1A without ubiquitinating HsSGT1A",
+    "experimental_methods": [
+      "in vitro ubiquitination time course",
+      "pre-incubation stability assay",
+      "Western immunoblotting"
+    ],
+    "key_claim": "In vitro, recombinant HsSGT1A acts as a co-chaperone rather than a substrate for SspH2, increasing both SspH2 protein stability and E3 ubiquitin ligase activity (ubiquitin polymerization) without undergoing SspH2-dependent ubiquitination.",
+    "quantitative_or_control_evidence": "SspH2-dependent ubiquitin polymerization was evident after 1 h and enhanced in the presence of His-HsSGT1A in both time-course (Fig 7A) and pre-incubation assays quenched at 2 h (Fig 7B), alongside higher retained GST-HA-SspH2 protein levels and no detectable ubiquitination of HsSGT1A.",
+    "section_locator": "Results, Figure 7A-B, pages 7 and 9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC3723637",
+      "file_path": "t3epedia/downloads/PMC3723637/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "SspH2 E3 ubiquitin ligase activity appeared to be enhanced in the presence of HsSGT1A",
+      "fields": {
+        "key_claim": {
+          "target_text": "SspH2 E3 ubiquitin ligase activity appeared to be enhanced in the presence of HsSGT1A",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "SspH2",
+          "normalized": [
+            "SspH2"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "HsSGT1A",
+          "normalized": [
+            "HsSGT1A"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "SspH2-dependent ubiquitination of HsSGT1A was not observed",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "both increased amounts of SspH2 protein, and increased ubiquitin signal intensity",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

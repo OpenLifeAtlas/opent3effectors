@@ -1,0 +1,952 @@
+[
+  {
+    "claim_id": "PMC4938570-C1",
+    "paper_id": "PMC4938570",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0158856",
+    "pmid": "27391081",
+    "pmcid": "PMC4938570",
+    "title": "AvrRxo1 Is a Bifunctional Type III Secreted Effector and Toxin-Antitoxin System Component with Homologs in Diverse Environmental Contexts.",
+    "authors": [
+      "Lindsay R. Triplett",
+      "Teja Shidore",
+      "John Long",
+      "Jiamin Miao",
+      "Shuchi Wu",
+      "Qian Han",
+      "Changhe Zhou",
+      "Hiromichi Ishihara",
+      "Jianyong Li",
+      "Bingyu Zhao",
+      "Jan E. Leach"
+    ],
+    "journal": "PLOS ONE",
+    "pub_date": "2016-07-08",
+    "pub_year": 2016,
+    "effector_names": [
+      "AvrRxo1",
+      "Arc1"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "structural superposition modeling",
+      "Escherichia coli BL21(DE3) two-plasmid toxin-antitoxin assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Bifunctional type III effector and toxin-antitoxin (TA) toxin structurally similar to zeta toxin whose bacteriostatic activity is neutralized in trans by Arc1",
+    "experimental_methods": [
+      "structural alignment",
+      "inducible two-plasmid co-expression",
+      "bacterial growth curve assay"
+    ],
+    "key_claim": "AvrRxo1 from X. oryzae pv. oryzicola shares conserved ATP-binding/kinase catalytic residues with Streptococcus pyogenes zeta toxin (K166, T167, D193, K196, R287) while diverging at substrate-binding residues, and co-expression of Arc1 from a separate plasmid abolishes AvrRxo1-mediated growth repression in E. coli BL21(DE3), establishing AvrRxo1:Arc1 as a functional TA system.",
+    "quantitative_or_control_evidence": "In E. coli BL21(DE3) co-transformed with pBAD33-avrRxo1 and pDEST-arc1 (n=9 replicate cultures across 3 starter cultures, repeated 3 times), growth curves in inducing (1% arabinose + 1 mM IPTG) and repressing (1% glucose) M9 media showed no difference, whereas pBAD33-avrRxo1 + pDESTcv was strongly repressed under arabinose induction (Fig 1D).",
+    "section_locator": "Results, Figure 1A-D, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC4938570",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4938570/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "However, in E. coli co-transformed with pBAD33- avrRxo1 and pDEST-arc1, there was no difference between the growth curves in avrRxo1- inducing and repressing media (Fig 1D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "However, in E. coli co-transformed with pBAD33- avrRxo1 and pDEST-arc1, there was no difference between the growth curves in avrRxo1- inducing and repressing media (Fig 1D).",
+          "page_number": 4,
+          "box": {
+            "x": 0.3235,
+            "y": 0.3743,
+            "width": 0.5856,
+            "height": 0.0501
+          },
+          "rects": [
+            {
+              "x": 0.563,
+              "y": 0.3743,
+              "width": 0.3312,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.3908,
+              "width": 0.5856,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.4072,
+              "width": 0.268,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1 and Arc1",
+          "normalized": [
+            "AvrRxo1",
+            "Arc1"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.4091,
+            "y": 0.0953,
+            "width": 0.1136,
+            "height": 0.3127
+          },
+          "rects": [
+            {
+              "x": 0.4916,
+              "y": 0.0953,
+              "width": 0.031,
+              "height": 0.0172
+            },
+            {
+              "x": 0.4356,
+              "y": 0.1938,
+              "width": 0.065,
+              "height": 0.0172
+            },
+            {
+              "x": 0.4091,
+              "y": 0.3908,
+              "width": 0.0907,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "X. oryzae pv. oryzicola strain BLS256",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+          "page_number": 5,
+          "box": {
+            "x": 0.0918,
+            "y": 0.4124,
+            "width": 0.2197,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.0918,
+              "y": 0.4124,
+              "width": 0.2197,
+              "height": 0.0145
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data points and error bars represent the means and standard deviations of nine cultures.",
+          "page_number": 3,
+          "box": {
+            "x": 0.0556,
+            "y": 0.846,
+            "width": 0.8635,
+            "height": 0.0265
+          },
+          "rects": [
+            {
+              "x": 0.8233,
+              "y": 0.846,
+              "width": 0.0957,
+              "height": 0.0145
+            },
+            {
+              "x": 0.0556,
+              "y": 0.8578,
+              "width": 0.4126,
+              "height": 0.0146
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Arc1 acts as an antitoxin suppressing the bacteriostatic effects of AvrRxo1",
+          "page_number": 4,
+          "box": {
+            "x": 0.3611,
+            "y": 0.4072,
+            "width": 0.5329,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.7909,
+              "y": 0.4072,
+              "width": 0.1031,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3611,
+              "y": 0.4236,
+              "width": 0.324,
+              "height": 0.0173
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4938570-C2",
+    "paper_id": "PMC4938570",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0158856",
+    "pmid": "27391081",
+    "pmcid": "PMC4938570",
+    "title": "AvrRxo1 Is a Bifunctional Type III Secreted Effector and Toxin-Antitoxin System Component with Homologs in Diverse Environmental Contexts.",
+    "authors": [
+      "Lindsay R. Triplett",
+      "Teja Shidore",
+      "John Long",
+      "Jiamin Miao",
+      "Shuchi Wu",
+      "Qian Han",
+      "Changhe Zhou",
+      "Hiromichi Ishihara",
+      "Jianyong Li",
+      "Bingyu Zhao",
+      "Jan E. Leach"
+    ],
+    "journal": "PLOS ONE",
+    "pub_date": "2016-07-08",
+    "pub_year": 2016,
+    "effector_names": [
+      "AvrRxo1",
+      "Arc1"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "comparative genomics and WGS BLAST analysis",
+      "PCR screening",
+      "Southern blot hybridization",
+      "maize B73/Mo17 leaf infiltration"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Horizontally acquired effector-chaperone operon (avrRxo1:arc1) showing lower GC content than host genomes and conserved arc1 retention even where avrRxo1 is pseudogenized",
+    "experimental_methods": [
+      "whole-genome sequencing",
+      "BLAST comparative genomics",
+      "PCR screening",
+      "Southern blot"
+    ],
+    "key_claim": "Across 99 plant-pathogen genomes plus PCR screens, avrRxo1:arc1 operons consistently exhibit lower GC content than host genomes, diverse flanking genes, universal intact presence in X. euvesicatoria (29/29 genomes, 5/5 PCR) and Asian X. oryzae pv. oryzicola (9/9 genomes, 8/8 PCR), frequent inactivation in A. citrulli, X. alfalfae, and non-Asian X. oryzae, and intact downstream arc1 in all surveyed homologs including pseudogenes.",
+    "quantitative_or_control_evidence": "59 avrRxo1 homologs were identified in 99 whole and draft genomes (S1 Table, Tables 1-2); operon GC% was 47.9%-59.9% vs 58.9%-68.8% genome GC% (Table 1); draft genome of B. andropogonis Ba3549 (AYSW00000000.1) and resequenced avrRxo1 (KR139796) revealed two copies by Southern blot.",
+    "section_locator": "Results, Tables 1-2, S1-S2 Figs, pages 4-6",
+    "data_accessions_or_code": [
+      "GenBank:AYSW00000000.1",
+      "GenBank:KR139796"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC4938570",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4938570/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "The arc1 gene is intact downstream of all avrRxo1 homologs, including pseudogenes.",
+      "fields": {
+        "key_claim": {
+          "target_text": "The arc1 gene is intact downstream of all avrRxo1 homologs, including pseudogenes.",
+          "page_number": 5,
+          "box": {
+            "x": 0.3235,
+            "y": 0.6867,
+            "width": 0.5993,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.8908,
+              "y": 0.6867,
+              "width": 0.032,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7031,
+              "width": 0.5256,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "avrRxo1",
+          "normalized": [
+            "AvrRxo1",
+            "Arc1"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.3428,
+            "y": 0.5553,
+            "width": 0.0602,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.3428,
+              "y": 0.5553,
+              "width": 0.0602,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "X. oryzae pv. oryzicola strain BLS256",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+          "page_number": 5,
+          "box": {
+            "x": 0.0918,
+            "y": 0.4124,
+            "width": 0.2197,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.0918,
+              "y": 0.4124,
+              "width": 0.2197,
+              "height": 0.0145
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "59 avrRxo1 homologs were identified (S1 Table).",
+          "page_number": 5,
+          "box": {
+            "x": 0.3235,
+            "y": 0.5553,
+            "width": 0.3209,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.5553,
+              "width": 0.3209,
+              "height": 0.0172
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "selective pressure favoring conservation of the gene module, perhaps in order to preserve expression of arc1",
+          "page_number": 5,
+          "box": {
+            "x": 0.3235,
+            "y": 0.7687,
+            "width": 0.6088,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.4104,
+              "y": 0.7687,
+              "width": 0.5219,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7851,
+              "width": 0.1849,
+              "height": 0.0172
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4938570-C3",
+    "paper_id": "PMC4938570",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0158856",
+    "pmid": "27391081",
+    "pmcid": "PMC4938570",
+    "title": "AvrRxo1 Is a Bifunctional Type III Secreted Effector and Toxin-Antitoxin System Component with Homologs in Diverse Environmental Contexts.",
+    "authors": [
+      "Lindsay R. Triplett",
+      "Teja Shidore",
+      "John Long",
+      "Jiamin Miao",
+      "Shuchi Wu",
+      "Qian Han",
+      "Changhe Zhou",
+      "Hiromichi Ishihara",
+      "Jianyong Li",
+      "Bingyu Zhao",
+      "Jan E. Leach"
+    ],
+    "journal": "PLOS ONE",
+    "pub_date": "2016-07-08",
+    "pub_year": 2016,
+    "effector_names": [
+      "AvrRxo1"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256; Xanthomonas euvesicatoria strain Xcv85-10; Xanthomonas translucens strain UPB468; Burkholderia andropogonis strain Ba3549; Acidovorax citrulli strain AAC00-1",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa",
+      "Capsicum annuum",
+      "Triticum aestivum",
+      "Zea mays",
+      "Cucumis melo"
+    ],
+    "assay_systems": [
+      "Escherichia coli BL21(DE3) IPTG-inducible growth curve assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Conserved bacteriostatic growth-suppression activity across diverse plant-pathogenic AvrRxo1 homologs",
+    "experimental_methods": [
+      "heterologous cloning",
+      "IPTG-inducible expression",
+      "bacterial growth curve assay"
+    ],
+    "key_claim": "Cloned avrRxo1 homologs from X. oryzae pv. oryzicola, X. euvesicatoria, X. translucens, and B. andropogonis suppress E. coli BL21(DE3) growth upon IPTG induction more strongly at 10^6 than at 10^7 CFU/mL, with X. translucens and B. andropogonis delaying log phase longer at 10^7 CFU/mL than X. euvesicatoria or X. oryzae, while intact A. citrulli avrRxo1-Ac could not be cloned in BL21(DE3) without inactivating mutations.",
+    "quantitative_or_control_evidence": "Growth monitored every 2 h for 12 h at 37 C in 16 replicate LB cultures (+1 mM IPTG) per treatment vs pDESTcv vector control, repeated 3 times on separate days, starting at 10^7 CFU/mL (Fig 2A) and 10^6 CFU/mL (Fig 2B).",
+    "section_locator": "Results, Figure 2A-B, page 6-7, Methods page 13",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC4938570",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4938570/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "The other four cloned AvrRxo1 homologs suppressed E. coli growth compared with a vector control upon IPTG-inducible expression (Fig 2A and 2B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The other four cloned AvrRxo1 homologs suppressed E. coli growth compared with a vector control upon IPTG-inducible expression (Fig 2A and 2B).",
+          "page_number": 6,
+          "box": {
+            "x": 0.3235,
+            "y": 0.6494,
+            "width": 0.6134,
+            "height": 0.0501
+          },
+          "rects": [
+            {
+              "x": 0.5841,
+              "y": 0.6494,
+              "width": 0.3529,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.6659,
+              "width": 0.5979,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.6823,
+              "width": 0.033,
+              "height": 0.0172
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1",
+          "normalized": [
+            "AvrRxo1"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.3235,
+            "y": 0.7151,
+            "width": 0.0602,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.7151,
+              "width": 0.0602,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "X. oryzae pv. oryzicola strain BLS256",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain BLS256; Xanthomonas euvesicatoria strain Xcv85-10; Xanthomonas translucens strain UPB468; Burkholderia andropogonis strain Ba3549; Acidovorax citrulli strain AAC00-1",
+          "page_number": 5,
+          "box": {
+            "x": 0.0918,
+            "y": 0.4124,
+            "width": 0.2197,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.0918,
+              "y": 0.4124,
+              "width": 0.2197,
+              "height": 0.0145
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Growth suppression phenotypes were more pronounced in cultures induced from a lower initial density (106 CFU/mL, Fig 2B) than from a higher density (107 CFU/mL, Fig 2A).",
+          "page_number": 6,
+          "box": {
+            "x": 0.3235,
+            "y": 0.6823,
+            "width": 0.6156,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.3536,
+              "y": 0.6823,
+              "width": 0.5855,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.6961,
+              "width": 0.5695,
+              "height": 0.0199
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "delayed log phase longer than the genes from X. euvesicatoria or X. oryzae",
+          "page_number": 6,
+          "box": {
+            "x": 0.3235,
+            "y": 0.7151,
+            "width": 0.584,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.6852,
+              "y": 0.7151,
+              "width": 0.2223,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7315,
+              "width": 0.2678,
+              "height": 0.0173
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4938570-C4",
+    "paper_id": "PMC4938570",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0158856",
+    "pmid": "27391081",
+    "pmcid": "PMC4938570",
+    "title": "AvrRxo1 Is a Bifunctional Type III Secreted Effector and Toxin-Antitoxin System Component with Homologs in Diverse Environmental Contexts.",
+    "authors": [
+      "Lindsay R. Triplett",
+      "Teja Shidore",
+      "John Long",
+      "Jiamin Miao",
+      "Shuchi Wu",
+      "Qian Han",
+      "Changhe Zhou",
+      "Hiromichi Ishihara",
+      "Jianyong Li",
+      "Bingyu Zhao",
+      "Jan E. Leach"
+    ],
+    "journal": "PLOS ONE",
+    "pub_date": "2016-07-08",
+    "pub_year": 2016,
+    "effector_names": [
+      "AvrRxo1"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256; Burkholderia andropogonis strain Ba3549; Xanthomonas euvesicatoria strain Xcv85-10; Acidovorax citrulli strain AAC00-1",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa",
+      "Zea mays",
+      "Capsicum annuum",
+      "Cucumis melo"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient Agrobacterium expression with and without maize Rxo1"
+    ],
+    "host_targets_or_substrates": [
+      "Rxo1"
+    ],
+    "biochemical_activity_or_function": "Triggering of Rxo1-dependent cell collapse decoupled from phytotoxic watersoaking and bacterial growth suppression",
+    "experimental_methods": [
+      "Agrobacterium-mediated transient expression",
+      "confocal microscopy"
+    ],
+    "key_claim": "In N. benthamiana transient expression, only YFP-tagged AvrRxo1-Xoc (not -Ba, -Ac, or -Xe) induced watersoaking and cell collapse alone after 4 days, whereas co-expression with maize Rxo1 triggered rapid cell collapse (visible after 24 h; imaged at 2 dpi) for AvrRxo1-Xoc, -Ba, and -Xe, but not AvrRxo1-Ac.",
+    "quantitative_or_control_evidence": "All YFP fusions were verified expressed in planta by confocal microscopy (S3 Fig), with YFP alone as negative control (Fig 2C-D); rapid Rxo1-dependent collapse appeared after 24 h vs watersoaking/collapse alone after 4 days.",
+    "section_locator": "Results, Figure 2C-D, S3 Fig, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC4938570",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4938570/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "This phenotype was shared by the constructs expressing fusions of AvrRxo1-Ba and–Xe, but not by AvrRxo1-Ac (Fig 2D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "This phenotype was shared by the constructs expressing fusions of AvrRxo1-Ba and–Xe, but not by AvrRxo1-Ac (Fig 2D).",
+          "page_number": 7,
+          "box": {
+            "x": 0.3235,
+            "y": 0.6559,
+            "width": 0.5861,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.5413,
+              "y": 0.6559,
+              "width": 0.3683,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.6723,
+              "width": 0.4285,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1-Ba",
+          "normalized": [
+            "AvrRxo1"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.8275,
+            "y": 0.7052,
+            "width": 0.065,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.8275,
+              "y": 0.7052,
+              "width": 0.065,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "X. oryzae pv. oryzicola strain BLS256",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain BLS256; Burkholderia andropogonis strain Ba3549; Xanthomonas euvesicatoria strain Xcv85-10; Acidovorax citrulli strain AAC00-1",
+          "page_number": 5,
+          "box": {
+            "x": 0.0918,
+            "y": 0.4124,
+            "width": 0.2197,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.0918,
+              "y": 0.4124,
+              "width": 0.2197,
+              "height": 0.0145
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Rxo1",
+          "normalized": [
+            "Rxo1"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.3571,
+            "y": 0.8464,
+            "width": 0.0428,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.3571,
+              "y": 0.8464,
+              "width": 0.0428,
+              "height": 0.0172
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "elicited a strong rapid cell collapse visible after 24 h.",
+          "page_number": 6,
+          "box": {
+            "x": 0.5888,
+            "y": 0.8464,
+            "width": 0.3404,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.5888,
+              "y": 0.8464,
+              "width": 0.3404,
+              "height": 0.0173
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "avirulence activity is conserved in diverse homologs of AvrRxo1",
+          "page_number": 7,
+          "box": {
+            "x": 0.3528,
+            "y": 0.7052,
+            "width": 0.423,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.3528,
+              "y": 0.7052,
+              "width": 0.423,
+              "height": 0.0173
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4938570-C5",
+    "paper_id": "PMC4938570",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0158856",
+    "pmid": "27391081",
+    "pmcid": "PMC4938570",
+    "title": "AvrRxo1 Is a Bifunctional Type III Secreted Effector and Toxin-Antitoxin System Component with Homologs in Diverse Environmental Contexts.",
+    "authors": [
+      "Lindsay R. Triplett",
+      "Teja Shidore",
+      "John Long",
+      "Jiamin Miao",
+      "Shuchi Wu",
+      "Qian Han",
+      "Changhe Zhou",
+      "Hiromichi Ishihara",
+      "Jianyong Li",
+      "Bingyu Zhao",
+      "Jan E. Leach"
+    ],
+    "journal": "PLOS ONE",
+    "pub_date": "2016-07-08",
+    "pub_year": 2016,
+    "effector_names": [
+      "AvrRxo1-Cf",
+      "Arc1-Cf"
+    ],
+    "bacterial_species": "Cystobacter fuscus strain DSM2262",
+    "interaction_mode": "commensal_environmental",
+    "native_hosts": [],
+    "assay_systems": [
+      "Escherichia coli BL21(DE3) growth curve assay",
+      "Nicotiana benthamiana transient Agrobacterium expression with and without maize Rxo1"
+    ],
+    "host_targets_or_substrates": [
+      "Rxo1"
+    ],
+    "biochemical_activity_or_function": "Environmental myxobacterial AvrRxo1 homolog capable of inducing watersoaking and Rxo1-dependent cell collapse in planta despite lacking E. coli bacteriostasis",
+    "experimental_methods": [
+      "BLAST homology search",
+      "heterologous E. coli expression",
+      "Agrobacterium-mediated transient expression"
+    ],
+    "key_claim": "The distant AvrRxo1 homolog (EPX56639, 378 aa, 30% identity/46% positives to AvrRxo1-Xoc) from the soil myxobacterium Cystobacter fuscus DSM2262 fails to suppress E. coli growth (and Arc1-Cf does not neutralize AvrRxo1-Xoc), yet YFP-AvrRxo1-Cf causes watersoaking within 3 days alone and rapid Rxo1-dependent cell collapse within 1 day in N. benthamiana.",
+    "quantitative_or_control_evidence": "E. coli growth assay used n=9 independent cultures from 3 starter cultures, repeated 3 times (S4 Fig); in N. benthamiana (Fig 4A-B), pEG104-AvrRxo1-Cf at OD600=0.1 and 0.4 caused watersoaking/browning by 3 dpi vs GFP control (OD600=0.4), and co-infiltration with Rxo1 (OD600=0.4) caused cell collapse visible from 1 dpi.",
+    "section_locator": "Results, Table 3, Figure 4A-B, S4 Fig, pages 8-10",
+    "data_accessions_or_code": [
+      "GenBank:EPX56639",
+      "GenBank:EPX56640"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC4938570",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4938570/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "When co-expressed with Rxo1, AvrRxo1-Cf triggered a rapid cell collapse within one day, consistent with the collapse seen after co-infiltration with AvrRxo1-Xoc (Fig 4B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "When co-expressed with Rxo1, AvrRxo1-Cf triggered a rapid cell collapse within one day, consistent with the collapse seen after co-infiltration with AvrRxo1-Xoc (Fig 4B).",
+          "page_number": 9,
+          "box": {
+            "x": 0.3235,
+            "y": 0.7186,
+            "width": 0.6179,
+            "height": 0.0501
+          },
+          "rects": [
+            {
+              "x": 0.5896,
+              "y": 0.7186,
+              "width": 0.3518,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7351,
+              "width": 0.6095,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7515,
+              "width": 0.1546,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1-Cf",
+          "normalized": [
+            "AvrRxo1-Cf",
+            "Arc1-Cf"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.7757,
+            "y": 0.7022,
+            "width": 0.088,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.7757,
+              "y": 0.7022,
+              "width": 0.088,
+              "height": 0.0173
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "C. fuscus strain DSM2262",
+          "normalized": "Cystobacter fuscus strain DSM2262",
+          "page_number": 11,
+          "box": {
+            "x": 0.3235,
+            "y": 0.8508,
+            "width": 0.5679,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.788,
+              "y": 0.8508,
+              "width": 0.1034,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8673,
+              "width": 0.0719,
+              "height": 0.0172
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Rxo1",
+          "normalized": [
+            "Rxo1"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.7534,
+            "y": 0.7186,
+            "width": 0.0438,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.7534,
+              "y": 0.7186,
+              "width": 0.0438,
+              "height": 0.0172
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a YFP fusion of AvrRxo1-Cf caused watersoaking within three days (Fig 4A).",
+          "page_number": 9,
+          "box": {
+            "x": 0.3235,
+            "y": 0.7022,
+            "width": 0.5848,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.6727,
+              "y": 0.7022,
+              "width": 0.2357,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7186,
+              "width": 0.269,
+              "height": 0.0173
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "capable of causing a resistance gene-mediated cell collapse",
+          "page_number": 9,
+          "box": {
+            "x": 0.558,
+            "y": 0.7679,
+            "width": 0.3863,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.558,
+              "y": 0.7679,
+              "width": 0.3863,
+              "height": 0.0173
+            }
+          ]
+        }
+      }
+    }
+  }
+]

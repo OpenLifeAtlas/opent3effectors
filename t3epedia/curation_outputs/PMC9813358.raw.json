@@ -1,0 +1,489 @@
+[
+  {
+    "claim_id": "PMC9813358-C1",
+    "paper_id": "PMC9813358",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41467-022-35725-0",
+    "pmid": "36599845",
+    "pmcid": "PMC9813358",
+    "title": "Insights into the GSDMB-mediated cellular lysis and its targeting by IpaH7.8",
+    "authors": [
+      "Hang Yin",
+      "Jian Zheng",
+      "Qiuqiu He",
+      "Xuan Zhang",
+      "Xuzichao Li",
+      "Yongjian Ma",
+      "Xiao Liang",
+      "Jiaqi Gao",
+      "Benjamin L. Kocsis",
+      "Zhuang Li",
+      "Xiang Liu",
+      "Neal M. Alto",
+      "Long Li",
+      "Heng Zhang"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2023-01-04",
+    "pub_year": 2023,
+    "effector_names": [
+      "IpaH7.8"
+    ],
+    "bacterial_species": "Shigella flexneri M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro size-exclusion chromatography",
+      "in_vitro isothermal titration calorimetry"
+    ],
+    "host_targets_or_substrates": [
+      "GSDMB"
+    ],
+    "biochemical_activity_or_function": "Direct heterodimeric binding to the N-terminal pore-forming domain (NTD) of GSDMB via the IpaH7.8 LRR domain",
+    "experimental_methods": [
+      "size-exclusion chromatography",
+      "isothermal titration calorimetry",
+      "domain truncation mapping"
+    ],
+    "key_claim": "The N-terminal LRR domain (residues 23-264) of IpaH7.8 directly binds full-length GSDMB with comparable affinity to IpaH7.8 (residues 23-565), whereas neither the NEL domain (residues 265-565) nor the GSDMB CTD shows detectable binding.",
+    "quantitative_or_control_evidence": "ITC dissociation constants: IpaH7.8 + GSDMB KD = 94 nM; LRR + GSDMB KD = 90 nM; NEL + GSDMB = ND (no detectable binding); IpaH7.8 + GSDMB CTD = ND.",
+    "section_locator": "Results, Figure 1b-d, pages 2-3",
+    "data_accessions_or_code": [
+      "UniProtKB:Q8TAX9"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC9813358",
+      "file_path": "t3epedia/downloads/PMC9813358/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "The isothermal titration calorimetry (ITC) measurement further revealed that both IpaH7.8 and LRR domain alone display similar affinities toward GSDMB (Fig. 1c), while no obvious binding was detected for the NEL domain.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the N-terminal LRR domain (residues 23–264) of IpaH7.8 was found co-eluted with GSDMB at a stoichiometric ratio (Fig. 1b), whereas the C-terminal NEL domain (residues 265–565) failed to interact with GSDMB",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "IpaH7.8",
+          "normalized": [
+            "IpaH7.8"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "WT or Δipah7.8 mutant Shigella flexneri M90T",
+          "normalized": "Shigella flexneri M90T",
+          "page_number": 11
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GSDMB",
+          "normalized": [
+            "GSDMB"
+          ],
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "94 nM 90 nM ND",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9813358-C2",
+    "paper_id": "PMC9813358",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41467-022-35725-0",
+    "pmid": "36599845",
+    "pmcid": "PMC9813358",
+    "title": "Insights into the GSDMB-mediated cellular lysis and its targeting by IpaH7.8",
+    "authors": [
+      "Hang Yin",
+      "Jian Zheng",
+      "Qiuqiu He",
+      "Xuan Zhang",
+      "Xuzichao Li",
+      "Yongjian Ma",
+      "Xiao Liang",
+      "Jiaqi Gao",
+      "Benjamin L. Kocsis",
+      "Zhuang Li",
+      "Xiang Liu",
+      "Neal M. Alto",
+      "Long Li",
+      "Heng Zhang"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2023-01-04",
+    "pub_year": 2023,
+    "effector_names": [
+      "IpaH7.8"
+    ],
+    "bacterial_species": "Shigella flexneri M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro X-ray crystallography",
+      "in_vitro small-angle X-ray scattering",
+      "in_vitro analytical ultracentrifugation",
+      "in_vitro size-exclusion chromatography"
+    ],
+    "host_targets_or_substrates": [
+      "GSDMB"
+    ],
+    "biochemical_activity_or_function": "Substrate recognition of the GSDMB NTD α1 helix, β3, β5, and β9 strands by LRR3-LRR9 of IpaH7.8 in a 1:1 heterodimer",
+    "experimental_methods": [
+      "X-ray crystallography",
+      "small-angle X-ray scattering",
+      "analytical ultracentrifugation",
+      "size-exclusion chromatography"
+    ],
+    "key_claim": "The crystal structure of full-length GSDMB (1-411) in complex with the IpaH7.8 LRR domain (23-264) was solved at 2.7 Å resolution (PDB: 7WJQ), revealing a 1:1 heterodimer in which seven of nine LRR motifs contact the GSDMB NTD (primarily α1 helix, β3, and β5 strands) with no contact to CTD.",
+    "quantitative_or_control_evidence": "PDB: 7WJQ; space group P 21 21 21; resolution 66.67-2.70 Å (outer shell 2.83-2.70 Å); Rwork/Rfree = 0.2102/0.2518; completeness 97% (95.6%); I/sigma(I) 22.6 (7.7); 1 copy of GSDMB-LRR complex per asymmetric unit.",
+    "section_locator": "Results, Figure 2a, Table 1, pages 3 and 5",
+    "data_accessions_or_code": [
+      "PDB:7WJQ",
+      "UniProtKB:Q8TAX9"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC9813358",
+      "file_path": "t3epedia/downloads/PMC9813358/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "we obtained the crystals of GSDMB in complex with the LRR domain of IpaH7.8, and then determined the complex structure at a resolution of 2.7 Å (Fig. 2a) (Table 1).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The contact surface of GSDMB recognized by IpaH7.8 is mainly formed by α1 helix, β3 and β5 strands from NTD, whereas no contact was observed between CTD and IpaH7.8 (Fig. 2a).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "IpaH7.8",
+          "normalized": [
+            "IpaH7.8"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "WT or Δipah7.8 mutant Shigella flexneri M90T",
+          "normalized": "Shigella flexneri M90T",
+          "page_number": 11
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GSDMB",
+          "normalized": [
+            "GSDMB"
+          ],
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "GSDMB-IpaH7.8 (PDB: 7WJQ)",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9813358-C3",
+    "paper_id": "PMC9813358",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41467-022-35725-0",
+    "pmid": "36599845",
+    "pmcid": "PMC9813358",
+    "title": "Insights into the GSDMB-mediated cellular lysis and its targeting by IpaH7.8",
+    "authors": [
+      "Hang Yin",
+      "Jian Zheng",
+      "Qiuqiu He",
+      "Xuan Zhang",
+      "Xuzichao Li",
+      "Yongjian Ma",
+      "Xiao Liang",
+      "Jiaqi Gao",
+      "Benjamin L. Kocsis",
+      "Zhuang Li",
+      "Xiang Liu",
+      "Neal M. Alto",
+      "Long Li",
+      "Heng Zhang"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2023-01-04",
+    "pub_year": 2023,
+    "effector_names": [
+      "IpaH7.8"
+    ],
+    "bacterial_species": "Shigella flexneri M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro isothermal titration calorimetry",
+      "HEK293T cell transfection and co-immunoprecipitation",
+      "ubiquitination assay"
+    ],
+    "host_targets_or_substrates": [
+      "GSDMB"
+    ],
+    "biochemical_activity_or_function": "E3 ubiquitin ligase activity targeting GSDMB dependent on LRR3, LRR4, and LRR6-LRR9 interface contacts",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "isothermal titration calorimetry",
+      "co-immunoprecipitation",
+      "ubiquitination assay",
+      "Western blotting"
+    ],
+    "key_claim": "Mutations in IpaH7.8 LRR3, LRR4, LRR6, LRR7, LRR8, or LRR9 abolish GSDMB binding by ITC, disrupt co-immunoprecipitation in HEK293T cells (with catalytically inactive IpaH7.8 C357S), and prevent GSDMB ubiquitination, whereas the LRR5 N146A mutation retains weaker binding.",
+    "quantitative_or_control_evidence": "ITC KD values: WT = 94 nM; LRR5 (N146A) = 360 nM; LRR3 (D105A/N106A), LRR4 (R125A), LRR6 (F161A/Y165A/Y166A), LRR7 (I181G/Q185A/R186A), LRR8 (E205A/Y207A/H209A/F210A), and LRR9 (R228A/N230A/S232A) = ND. C357S catalytic-dead control used for co-IP and ubiquitination assays.",
+    "section_locator": "Results, Figure 5a-c, pages 5 and 7",
+    "data_accessions_or_code": [
+      "UniProtKB:Q8TAX9"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC9813358",
+      "file_path": "t3epedia/downloads/PMC9813358/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "All mutations, except for those in LRR5, abolished the GSDMB binding (Fig. 5a).",
+      "fields": {
+        "key_claim": {
+          "target_text": "IpaH7.8 also failed to ubiquitinate GSDMB in vitro (Fig. 5c and Supplementary Fig. 7a).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "IpaH7.8",
+          "normalized": [
+            "IpaH7.8"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "WT or Δipah7.8 mutant Shigella flexneri M90T",
+          "normalized": "Shigella flexneri M90T",
+          "page_number": 11
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GSDMB",
+          "normalized": [
+            "GSDMB"
+          ],
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "LRR5 (N146A)",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9813358-C4",
+    "paper_id": "PMC9813358",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41467-022-35725-0",
+    "pmid": "36599845",
+    "pmcid": "PMC9813358",
+    "title": "Insights into the GSDMB-mediated cellular lysis and its targeting by IpaH7.8",
+    "authors": [
+      "Hang Yin",
+      "Jian Zheng",
+      "Qiuqiu He",
+      "Xuan Zhang",
+      "Xuzichao Li",
+      "Yongjian Ma",
+      "Xiao Liang",
+      "Jiaqi Gao",
+      "Benjamin L. Kocsis",
+      "Zhuang Li",
+      "Xiang Liu",
+      "Neal M. Alto",
+      "Long Li",
+      "Heng Zhang"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2023-01-04",
+    "pub_year": 2023,
+    "effector_names": [
+      "IpaH7.8"
+    ],
+    "bacterial_species": "Shigella flexneri M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro MBP pull-down",
+      "HEK293T cell transfection and co-immunoprecipitation",
+      "HEK293T infection with Shigella flexneri M90T co-cultured with NK92MI cells"
+    ],
+    "host_targets_or_substrates": [
+      "GSDMB"
+    ],
+    "biochemical_activity_or_function": "Suppression of NK cell-activated GSDMB bactericidal killing of intracellular Shigella flexneri via ubiquitination and proteasomal degradation",
+    "experimental_methods": [
+      "MBP pull-down",
+      "co-immunoprecipitation",
+      "ubiquitination assay",
+      "intracellular bacterial killing CFU assay"
+    ],
+    "key_claim": "GSDMB interface mutations D17A and I97D disrupt IpaH7.8 binding and ubiquitination without impairing NTD pore formation, enabling NK92MI cells to significantly reduce intracellular survival of WT Shigella flexneri M90T relative to cells expressing wild-type GSDMB.",
+    "quantitative_or_control_evidence": "WT vs Δipah7.8 S. flexneri M90T CFU recovery assay in GSDMB-FL, D17A, or I97D HEK293T cells co-cultured with NK92MI cells (two-way ANOVA, n = 3 independent biological replicates; ns: p = 0.4508, ****p < 0.0001).",
+    "section_locator": "Results, Figure 5d-g, pages 5 and 7",
+    "data_accessions_or_code": [
+      "UniProtKB:Q8TAX9"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC9813358",
+      "file_path": "t3epedia/downloads/PMC9813358/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "S. flexneri was eliminated by NK cells in the presence of the GSDMB harboring the D17A and I97D mutations that cannot be targeted by IpaH7.8 (Fig. 5g and Supplementary Fig. 7c).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The colony-forming units (CFU) of S. flexneri recovered from HEK293T cells bearing GSDMB D17A or I97D mutant were significantly reduced when co-cultured with NK cells.",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "IpaH7.8",
+          "normalized": [
+            "IpaH7.8"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "WT or Δipah7.8 mutant Shigella flexneri M90T",
+          "normalized": "Shigella flexneri M90T",
+          "page_number": 11
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GSDMB",
+          "normalized": [
+            "GSDMB"
+          ],
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Two-way ANOVA (mean ± sd, n = 3 independent biological replicates, ns (no significant): p = 0.4508, ****p < 0.0001).",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9813358-C5",
+    "paper_id": "PMC9813358",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41467-022-35725-0",
+    "pmid": "36599845",
+    "pmcid": "PMC9813358",
+    "title": "Insights into the GSDMB-mediated cellular lysis and its targeting by IpaH7.8",
+    "authors": [
+      "Hang Yin",
+      "Jian Zheng",
+      "Qiuqiu He",
+      "Xuan Zhang",
+      "Xuzichao Li",
+      "Yongjian Ma",
+      "Xiao Liang",
+      "Jiaqi Gao",
+      "Benjamin L. Kocsis",
+      "Zhuang Li",
+      "Xiang Liu",
+      "Neal M. Alto",
+      "Long Li",
+      "Heng Zhang"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2023-01-04",
+    "pub_year": 2023,
+    "effector_names": [
+      "IpaH7.8"
+    ],
+    "bacterial_species": "Shigella flexneri M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro isothermal titration calorimetry",
+      "in_vitro His pull-down",
+      "HEK293T cell transfection and degradation assay"
+    ],
+    "host_targets_or_substrates": [
+      "hGSDMD",
+      "mGSDMD",
+      "GSDMB"
+    ],
+    "biochemical_activity_or_function": "Species-selective proteasomal degradation of human GSDMD versus mouse GSDMD controlled by α1-α2 loop residues (Ser17/Arg20 bulge)",
+    "experimental_methods": [
+      "isothermal titration calorimetry",
+      "His pull-down",
+      "site-directed mutagenesis",
+      "cellular protein degradation assay with MG132",
+      "Western blotting"
+    ],
+    "key_claim": "IpaH7.8 binds human GSDMD weakly in vitro (enhanced to KD = 230 nM by S124R) and triggers MG132-sensitive degradation of hGSDMD in HEK293T cells, whereas inserting the mGSDMD-like α1-α2 loop bulge (G19S/insR20) protects GSDMB and hGSDMD from degradation and only the double mutation S17D/ΔR20 renders mouse GSDMD susceptible to IpaH7.8-mediated degradation.",
+    "quantitative_or_control_evidence": "ITC KD for IpaH7.8 + hGSDMD(S124R) = 230 nM vs weak binding for WT hGSDMD; MG132 proteasome inhibitor (0.5-1 μM) and catalytic-dead IpaH7.8 C357S controls in cellular degradation assays.",
+    "section_locator": "Results, Figure 6a-g, pages 5-8",
+    "data_accessions_or_code": [
+      "UniProtKB:P57764",
+      "UniProtKB:Q8TAX9"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC9813358",
+      "file_path": "t3epedia/downloads/PMC9813358/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "a combined mutation of S17D and ΔR20 rendered mGSDMD susceptible to IpaH7.8-mediated degradation (Fig. 6g).",
+      "fields": {
+        "key_claim": {
+          "target_text": "a combined mutation of S17D and ΔR20 rendered mGSDMD susceptible to IpaH7.8-mediated degradation (Fig. 6g).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "IpaH7.8",
+          "normalized": [
+            "IpaH7.8"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "WT or Δipah7.8 mutant Shigella flexneri M90T",
+          "normalized": "Shigella flexneri M90T",
+          "page_number": 11
+        },
+        "host_targets_or_substrates": {
+          "target_text": "hGSDMD",
+          "normalized": [
+            "hGSDMD",
+            "mGSDMD",
+            "GSDMB"
+          ],
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "230 nM",
+          "page_number": 8
+        }
+      }
+    }
+  }
+]

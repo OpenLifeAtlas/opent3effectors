@@ -1,0 +1,943 @@
+[
+  {
+    "claim_id": "PMC4646503-C1",
+    "paper_id": "PMC4646503",
+    "claim_type": "primary_experimental",
+    "contribution_role": "symbiosis_nodulation",
+    "doi": "10.1371/journal.pone.0142866",
+    "pmid": "26569401",
+    "pmcid": "PMC4646503",
+    "title": "NopC Is a Rhizobium-Specific Type 3 Secretion System Effector Secreted by Sinorhizobium (Ensifer) fredii HH103",
+    "authors": [
+      "Irene Jiménez-Guerrero",
+      "Francisco Pérez-Montaño",
+      "Carlos Medina",
+      "Francisco Javier Ollero",
+      "Francisco Javier López-Baena"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2015-11-16",
+    "pub_year": 2015,
+    "effector_names": [
+      "NopC"
+    ],
+    "bacterial_species": "Sinorhizobium (Ensifer) fredii HH103 RifR",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max",
+      "Vigna unguiculata"
+    ],
+    "assay_systems": [
+      "in_vitro liquid culture (YM medium with genistein)",
+      "qRT-PCR",
+      "SDS-PAGE and Western blot of extracellular culture supernatants"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Rhizobium-specific T3SS-secreted protein (~11 kDa) encoded downstream of a conserved tts box on symbiotic plasmid pSfHH103d; expression and secretion require flavonoids (genistein), NodD1, and TtsI",
+    "experimental_methods": [
+      "sequence alignment",
+      "neighbor-joining phylogeny",
+      "qRT-PCR",
+      "SDS-PAGE",
+      "immunoblotting"
+    ],
+    "key_claim": "In Sinorhizobium fredii HH103 RifR, nopC expression is induced about 45-fold by the flavonoid genistein (3.7 uM) in a NodD1- and TtsI-dependent manner, and the ~11 kDa NopC protein is secreted into culture supernatants only in the induced parental strain and not in nodD1 or ttsI mutants.",
+    "quantitative_or_control_evidence": "qRT-PCR relative to uninduced parental strain (2 biological replicates, >=3 technical replicates, Mann-Whitney p<0.05): nopC increased about 45-fold with 3.7 uM genistein in HH103 RifR, while transcription was not detected in nodD1::lacZ-GmR or ttsI::Omega mutants; ~11 kDa NopC immunoblot band detected only in genistein-induced HH103 RifR supernatants.",
+    "section_locator": "Results, Figure 1A-B and Figure 2A-B, pages 7-9",
+    "data_accessions_or_code": [
+      "NCBI:AAY33494",
+      "NCBI:YP_052972"
+    ],
+    "provenance": {
+      "id": "PMC4646503-prov-1",
+      "paper_id": "PMC4646503",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4646503/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "induction with genistein increased the transcription of nopC about 45-fold in the parental strain. By contrast, transcription of this gene was not detected either in the nodD1 or the ttsI mutants, confirming that the expression of nopC depends on flavonoids and on the transcriptional regulators NodD1 and TtsI.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the expression of nopC depends on flavonoids and on the transcriptional regulators NodD1 and TtsI.",
+          "page_number": 7,
+          "id": "prov-1-key_claim",
+          "box": {
+            "x": 0.3235,
+            "y": 0.5351,
+            "width": 0.5736,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.3528,
+              "y": 0.5351,
+              "width": 0.5443,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.5515,
+              "width": 0.1168,
+              "height": 0.0172
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopC",
+          "normalized": [
+            "NopC"
+          ],
+          "page_number": 7,
+          "id": "prov-1-effector_names",
+          "box": {
+            "x": 0.466,
+            "y": 0.5351,
+            "width": 0.0413,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.466,
+              "y": 0.5351,
+              "width": 0.0413,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium (Ensifer) fredii HH103",
+          "normalized": "Sinorhizobium (Ensifer) fredii HH103 RifR",
+          "page_number": 1,
+          "id": "prov-1-bacterial_species",
+          "box": {
+            "x": 0.3235,
+            "y": 0.2019,
+            "width": 0.4942,
+            "height": 0.0284
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.2019,
+              "width": 0.4942,
+              "height": 0.0284
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "induction with genistein increased the transcription of nopC about 45-fold in the parental strain.",
+          "page_number": 7,
+          "id": "prov-1-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.3235,
+            "y": 0.4858,
+            "width": 0.6179,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.8392,
+              "y": 0.4858,
+              "width": 0.1022,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.5023,
+              "width": 0.5296,
+              "height": 0.0173
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The band of about 11 kDa corresponding to NopC was only observed in the supernatants of HH103 RifR cultures induced with genistein",
+          "page_number": 7,
+          "id": "prov-1-biochemical_activity_or_function",
+          "box": {
+            "x": 0.3235,
+            "y": 0.6336,
+            "width": 0.62,
+            "height": 0.0501
+          },
+          "rects": [
+            {
+              "x": 0.7512,
+              "y": 0.6336,
+              "width": 0.1754,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.6474,
+              "width": 0.62,
+              "height": 0.0199
+            },
+            {
+              "x": 0.3235,
+              "y": 0.6664,
+              "width": 0.0973,
+              "height": 0.0173
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4646503-C2",
+    "paper_id": "PMC4646503",
+    "claim_type": "primary_experimental",
+    "contribution_role": "symbiosis_nodulation",
+    "doi": "10.1371/journal.pone.0142866",
+    "pmid": "26569401",
+    "pmcid": "PMC4646503",
+    "title": "NopC Is a Rhizobium-Specific Type 3 Secretion System Effector Secreted by Sinorhizobium (Ensifer) fredii HH103",
+    "authors": [
+      "Irene Jiménez-Guerrero",
+      "Francisco Pérez-Montaño",
+      "Carlos Medina",
+      "Francisco Javier Ollero",
+      "Francisco Javier López-Baena"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2015-11-16",
+    "pub_year": 2015,
+    "effector_names": [
+      "NopC",
+      "NopA",
+      "NopB",
+      "NopP",
+      "NopX"
+    ],
+    "bacterial_species": "Sinorhizobium (Ensifer) fredii HH103 RifR",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max",
+      "Vigna unguiculata"
+    ],
+    "assay_systems": [
+      "in_vitro liquid culture (YM medium with genistein)",
+      "qRT-PCR",
+      "silver-stained SDS-PAGE and Western blot of extracellular culture supernatants"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Non-essential for T3SS apparatus assembly or secretion of other Nops (NopA, NopB, NopP, NopX), distinguishing NopC from structural pilus proteins such as NopA",
+    "experimental_methods": [
+      "in-frame deletion mutagenesis",
+      "plasmid complementation",
+      "qRT-PCR",
+      "SDS-PAGE with silver staining",
+      "immunoblotting"
+    ],
+    "key_claim": "An in-frame deletion of nopC in Sinorhizobium fredii HH103 RifR preserves genistein-induced nopA transcription (~32-fold vs ~34-fold in parental HH103 RifR) and does not block T3SS secretion of NopA (~6 kDa), NopB (~20 kDa), NopP (~32 kDa), or NopX (~60 kDa), while abolishing only the ~11 kDa NopC band (restored by pMUS986).",
+    "quantitative_or_control_evidence": "qRT-PCR (S1 Fig): genistein increased nopA transcription about 34-fold in HH103 RifR and 32-fold in delta-nopC, with no induction in ttsI::Omega; nodA control induced across all strains. Immunoblots (Fig 4): NopC (~11 kDa) detected in HH103 RifR and delta-nopC(pMUS986) but absent in delta-nopC, whereas NopA, NopB, NopP, and NopX were detected in all genistein-induced strains.",
+    "section_locator": "Results, Figures 3 and 4, S1 Fig, pages 8-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "PMC4646503-prov-2",
+      "paper_id": "PMC4646503",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4646503/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "induction with genistein increased the transcription of nopA about 34-fold and 32-fold in the parental and the nopC mutant strain, respectively. This increase in gene expression was not detected in the ttsI mutant induced with flavonoids.",
+      "fields": {
+        "key_claim": {
+          "target_text": "in frame deletion of nopC did not block secretion of the rest of Nops.",
+          "page_number": 10,
+          "id": "prov-2-key_claim",
+          "box": {
+            "x": 0.1184,
+            "y": 0.596,
+            "width": 0.5935,
+            "height": 0.0146
+          },
+          "rects": [
+            {
+              "x": 0.1184,
+              "y": 0.5961,
+              "width": 0.0571,
+              "height": 0.0143
+            },
+            {
+              "x": 0.2289,
+              "y": 0.596,
+              "width": 0.352,
+              "height": 0.0146
+            },
+            {
+              "x": 0.6694,
+              "y": 0.5961,
+              "width": 0.0425,
+              "height": 0.0145
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Immunodetection of NopA, NopB, NopC, NopP, and NopX",
+          "normalized": [
+            "NopC",
+            "NopA",
+            "NopB",
+            "NopP",
+            "NopX"
+          ],
+          "page_number": 11,
+          "id": "prov-2-effector_names",
+          "box": {
+            "x": 0.3964,
+            "y": 0.3762,
+            "width": 0.3349,
+            "height": 0.0146
+          },
+          "rects": [
+            {
+              "x": 0.3964,
+              "y": 0.3762,
+              "width": 0.3349,
+              "height": 0.0146
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. fredii HH103",
+          "normalized": "Sinorhizobium (Ensifer) fredii HH103 RifR",
+          "page_number": 10,
+          "id": "prov-2-bacterial_species",
+          "box": {
+            "x": 0.5772,
+            "y": 0.596,
+            "width": 0.0961,
+            "height": 0.0146
+          },
+          "rects": [
+            {
+              "x": 0.5772,
+              "y": 0.596,
+              "width": 0.0961,
+              "height": 0.0146
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "induction with genistein increased the transcription of nopA about 34-fold and 32-fold in the parental and the nopC mutant strain, respectively.",
+          "page_number": 8,
+          "id": "prov-2-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.3235,
+            "y": 0.6355,
+            "width": 0.5978,
+            "height": 0.0501
+          },
+          "rects": [
+            {
+              "x": 0.7572,
+              "y": 0.6355,
+              "width": 0.1641,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.6519,
+              "width": 0.5934,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.6684,
+              "width": 0.1815,
+              "height": 0.0172
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "indicating that type 3 secretion was not blocked in this mutant (Fig 3).",
+          "page_number": 8,
+          "id": "prov-2-biochemical_activity_or_function",
+          "box": {
+            "x": 0.45,
+            "y": 0.7668,
+            "width": 0.4546,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.45,
+              "y": 0.7668,
+              "width": 0.4546,
+              "height": 0.0173
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4646503-C3",
+    "paper_id": "PMC4646503",
+    "claim_type": "primary_experimental",
+    "contribution_role": "symbiosis_nodulation",
+    "doi": "10.1371/journal.pone.0142866",
+    "pmid": "26569401",
+    "pmcid": "PMC4646503",
+    "title": "NopC Is a Rhizobium-Specific Type 3 Secretion System Effector Secreted by Sinorhizobium (Ensifer) fredii HH103",
+    "authors": [
+      "Irene Jiménez-Guerrero",
+      "Francisco Pérez-Montaño",
+      "Carlos Medina",
+      "Francisco Javier Ollero",
+      "Francisco Javier López-Baena"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2015-11-16",
+    "pub_year": 2015,
+    "effector_names": [
+      "NopC"
+    ],
+    "bacterial_species": "Sinorhizobium (Ensifer) fredii HH103 RifR",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "in vivo bioluminescence imaging (tts box-luxCDABE in Glycine max cv. Williams 82)",
+      "native host infection adenylate cyclase (Cya) translocation assay in 18 d.p.i. soybean nodules"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Translocated directly into the cytoplasm of Glycine max cv. Williams 82 root nodule cells via the T3SS",
+    "experimental_methods": [
+      "luxCDABE bioluminescence reporter imaging",
+      "chromosomal nopC-cya translational fusion",
+      "cAMP EIA quantification"
+    ],
+    "key_claim": "Sinorhizobium fredii HH103 translocates NopC into Glycine max cv. Williams 82 host cells via the T3SS, as shown by significantly elevated cAMP levels in 18 d.p.i. soybean nodules inoculated with HH103 RifR expressing chromosomally integrated nopC-cya compared with untransformed HH103 RifR and the ttsI::Omega nopC::cya mutant.",
+    "quantitative_or_control_evidence": "In vivo bioluminescence (pMUS1207, tts box-luxCDABE) peaked at 21-23 d.p.i. in pouch assays and was active in young vermiculite-grown nodules at 18 d.p.i. (empty vector pMUS1199 gave no signal). Cya EIA assay (18 d.p.i. nodules, two biological replicates, Mann-Whitney test): cAMP accumulation was significantly higher in HH103 RifR nopC::cya than in HH103 RifR or ttsI::Omega nopC::cya controls (p<0.05).",
+    "section_locator": "Results, Figure 5A-B, S2 Fig and S3 Fig, pages 10-12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "PMC4646503-prov-3",
+      "paper_id": "PMC4646503",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4646503/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "These results indicated that NopC was translocated into the host cells via the T3SS of S. fredii HH103.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These results indicated that NopC was translocated into the host cells via the T3SS of S. fredii HH103.",
+          "page_number": 12,
+          "id": "prov-3-key_claim",
+          "box": {
+            "x": 0.3235,
+            "y": 0.0953,
+            "width": 0.6199,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.8798,
+              "y": 0.0953,
+              "width": 0.0448,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.1117,
+              "width": 0.6199,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopC",
+          "normalized": [
+            "NopC"
+          ],
+          "page_number": 12,
+          "id": "prov-3-effector_names",
+          "box": {
+            "x": 0.755,
+            "y": 0.0953,
+            "width": 0.068,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.755,
+              "y": 0.0953,
+              "width": 0.068,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. fredii HH103",
+          "normalized": "Sinorhizobium (Ensifer) fredii HH103 RifR",
+          "page_number": 12,
+          "id": "prov-3-bacterial_species",
+          "box": {
+            "x": 0.8329,
+            "y": 0.1117,
+            "width": 0.1106,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.8329,
+              "y": 0.1117,
+              "width": 0.1106,
+              "height": 0.0173
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "cAMP levels measured in soybean nodules harvested 18 d.p.i. from plants inoculated with several strains carrying the nopC-cya fusion.",
+          "page_number": 11,
+          "id": "prov-3-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.0556,
+            "y": 0.8231,
+            "width": 0.863,
+            "height": 0.0265
+          },
+          "rects": [
+            {
+              "x": 0.8773,
+              "y": 0.8231,
+              "width": 0.0412,
+              "height": 0.0145
+            },
+            {
+              "x": 0.0556,
+              "y": 0.835,
+              "width": 0.7284,
+              "height": 0.0146
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The S. fredii HH103 NopC is translocated into Glycine max cv. Williams 82 root cells.",
+          "page_number": 11,
+          "id": "prov-3-biochemical_activity_or_function",
+          "box": {
+            "x": 0.0928,
+            "y": 0.7989,
+            "width": 0.5119,
+            "height": 0.0147
+          },
+          "rects": [
+            {
+              "x": 0.0928,
+              "y": 0.7989,
+              "width": 0.5119,
+              "height": 0.0147
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4646503-C4",
+    "paper_id": "PMC4646503",
+    "claim_type": "primary_experimental",
+    "contribution_role": "symbiosis_nodulation",
+    "doi": "10.1371/journal.pone.0142866",
+    "pmid": "26569401",
+    "pmcid": "PMC4646503",
+    "title": "NopC Is a Rhizobium-Specific Type 3 Secretion System Effector Secreted by Sinorhizobium (Ensifer) fredii HH103",
+    "authors": [
+      "Irene Jiménez-Guerrero",
+      "Francisco Pérez-Montaño",
+      "Carlos Medina",
+      "Francisco Javier Ollero",
+      "Francisco Javier López-Baena"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2015-11-16",
+    "pub_year": 2015,
+    "effector_names": [
+      "NopC",
+      "NopA"
+    ],
+    "bacterial_species": "Sinorhizobium (Ensifer) fredii HH103 RifR",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Glycine max"
+    ],
+    "assay_systems": [
+      "native host nodulation assay (Leonard jars, Glycine max cv. Williams 82, 6 weeks post-inoculation)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Promotes symbiotic nodulation (nodule number and nodule fresh mass) on Glycine max cv. Williams 82",
+    "experimental_methods": [
+      "in-frame deletion mutagenesis",
+      "in cis complementation",
+      "Leonard jar plant nodulation assay",
+      "Mann-Whitney test"
+    ],
+    "key_claim": "In Glycine max cv. Williams 82 nodulation assays (6 weeks post-inoculation), the HH103 RifR delta-nopC mutant formed significantly fewer nodules (118.2 ± 35.2 vs 162.8 ± 36, alpha=10%) and lower nodule fresh mass (1.436 ± 0.373 g vs 2.193 ± 0.408 g, alpha=5%) than parental HH103 RifR without significantly altering plant-top dry mass, whereas in cis complementation restored symbiotic phenotypes and nopA::lacZ-GmR reduced all three parameters (~40%).",
+    "quantitative_or_control_evidence": "Table 3 (6 jars, 2 plants/jar, 6 weeks): None 0/0/0.85±0.31 g; HH103 RifR 162.8±36 nodules, 2.193±0.408 g nodule fresh mass, 4.78±0.67 g plant-top dry mass; delta-nopC 118.2±35.2** (alpha=10%), 1.436±0.373* g (alpha=5%), 4.2±1.68 g; delta-nopC complemented in cis 166.6±51.2, 2±0.316 g, 4.54±0.62 g; nopA::lacZ-GmR 103.3±17.3*, 1.392±0.393* g, 2.7±0.67* g (alpha=5%).",
+    "section_locator": "Results, Table 3, page 12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "PMC4646503-prov-4",
+      "paper_id": "PMC4646503",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4646503/main.pdf",
+      "source_type": "pdf_table",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "HH103 RifR ΔnopC 118.2 ± 35.2** 1.436 ± 0.373* 4.2 ± 1.68",
+      "fields": {
+        "key_claim": {
+          "target_text": "These results indicated that NopC exerted a positive effect in the symbiosis between HH103 and soybean cv. Williams 82.",
+          "page_number": 12,
+          "id": "prov-4-key_claim",
+          "box": {
+            "x": 0.3236,
+            "y": 0.3333,
+            "width": 0.6159,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.6615,
+              "y": 0.3333,
+              "width": 0.278,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3236,
+              "y": 0.3497,
+              "width": 0.5144,
+              "height": 0.0172
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopC",
+          "normalized": [
+            "NopC",
+            "NopA"
+          ],
+          "page_number": 12,
+          "id": "prov-4-effector_names",
+          "box": {
+            "x": 0.3475,
+            "y": 0.3333,
+            "width": 0.0413,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.3475,
+              "y": 0.3333,
+              "width": 0.0413,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium fredii HH103",
+          "normalized": "Sinorhizobium (Ensifer) fredii HH103 RifR",
+          "page_number": 1,
+          "id": "prov-4-bacterial_species",
+          "box": {
+            "x": 0.3235,
+            "y": 0.4235,
+            "width": 0.2504,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.4235,
+              "width": 0.1035,
+              "height": 0.0163
+            },
+            {
+              "x": 0.4831,
+              "y": 0.4236,
+              "width": 0.0909,
+              "height": 0.0163
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "HH103 RifR ΔnopC 118.2 ± 35.2** 1.436 ± 0.373* 4.2 ± 1.68",
+          "page_number": 12,
+          "id": "prov-4-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.0556,
+            "y": 0.5318,
+            "width": 0.8496,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.0556,
+              "y": 0.5319,
+              "width": 0.1173,
+              "height": 0.0166
+            },
+            {
+              "x": 0.3882,
+              "y": 0.5318,
+              "width": 0.0928,
+              "height": 0.017
+            },
+            {
+              "x": 0.6028,
+              "y": 0.5318,
+              "width": 0.0928,
+              "height": 0.017
+            },
+            {
+              "x": 0.8411,
+              "y": 0.534,
+              "width": 0.064,
+              "height": 0.0145
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Complementation in cis of the nopC mutant restored all symbiotic phenotypes.",
+          "page_number": 12,
+          "id": "prov-4-biochemical_activity_or_function",
+          "box": {
+            "x": 0.3236,
+            "y": 0.3168,
+            "width": 0.6182,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.7619,
+              "y": 0.3168,
+              "width": 0.1798,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3236,
+              "y": 0.3333,
+              "width": 0.3408,
+              "height": 0.0172
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4646503-C5",
+    "paper_id": "PMC4646503",
+    "claim_type": "primary_experimental",
+    "contribution_role": "symbiosis_nodulation",
+    "doi": "10.1371/journal.pone.0142866",
+    "pmid": "26569401",
+    "pmcid": "PMC4646503",
+    "title": "NopC Is a Rhizobium-Specific Type 3 Secretion System Effector Secreted by Sinorhizobium (Ensifer) fredii HH103",
+    "authors": [
+      "Irene Jiménez-Guerrero",
+      "Francisco Pérez-Montaño",
+      "Carlos Medina",
+      "Francisco Javier Ollero",
+      "Francisco Javier López-Baena"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2015-11-16",
+    "pub_year": 2015,
+    "effector_names": [
+      "NopC",
+      "NopA"
+    ],
+    "bacterial_species": "Sinorhizobium (Ensifer) fredii HH103 RifR",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Vigna unguiculata"
+    ],
+    "assay_systems": [
+      "native host nodulation assay (Leonard jars, Vigna unguiculata, 6 weeks post-inoculation)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Exerts a positive effect on nodulation in Vigna unguiculata, opposite to the negative effect of the T3SS pilus mutant nopA::lacZ-GmR",
+    "experimental_methods": [
+      "in-frame deletion mutagenesis",
+      "in cis complementation",
+      "Leonard jar plant nodulation assay",
+      "Mann-Whitney test"
+    ],
+    "key_claim": "In Vigna unguiculata nodulation assays (6 weeks post-inoculation), the HH103 RifR delta-nopC mutant formed significantly fewer nodules than parental HH103 RifR (31.6 ± 7.7 vs 42 ± 3.2, alpha=5%), restored by in cis complementation (52.4 ± 9.5), whereas the nopA::lacZ-GmR mutant produced the opposite phenotype with significantly increased nodule number (72.2 ± 20) and fresh mass (0.775 ± 0.14 g) (alpha=5%).",
+    "quantitative_or_control_evidence": "Table 4 (6 jars, 2 plants/jar, 6 weeks): None 0/0/0.31±0.14 g; HH103 RifR 42±3.2 nodules, 0.517±0.129 g nodule fresh mass, 0.97±0.19 g plant-top dry mass; delta-nopC 31.6±7.7* (alpha=5%), 0.331±0.270 g, 1.35±0.38 g; delta-nopC complemented in cis 52.4±9.5, 0.717±0.271 g, 1.21±0.23 g; nopA::lacZ-GmR 72.2±20* (alpha=5%), 0.775±0.14* g (alpha=5%), 0.82±0.38 g.",
+    "section_locator": "Results, Table 4, pages 12-13",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "PMC4646503-prov-5",
+      "paper_id": "PMC4646503",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4646503/main.pdf",
+      "source_type": "pdf_table",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "HH103 RifR ΔnopC 31.6 ± 7.7* 0.331 ± 0.270 1.35 ± 0.38",
+      "fields": {
+        "key_claim": {
+          "target_text": "a lower number and fresh mass of nodules were obtained in plants inoculated with the nopC mutant strain with respect to plants inoculated with the parental strain",
+          "page_number": 12,
+          "id": "prov-5-key_claim",
+          "box": {
+            "x": 0.3236,
+            "y": 0.3825,
+            "width": 0.6122,
+            "height": 0.05
+          },
+          "rects": [
+            {
+              "x": 0.6883,
+              "y": 0.3825,
+              "width": 0.2266,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3236,
+              "y": 0.3989,
+              "width": 0.6122,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3236,
+              "y": 0.4153,
+              "width": 0.2291,
+              "height": 0.0172
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NopC",
+          "normalized": [
+            "NopC",
+            "NopA"
+          ],
+          "page_number": 12,
+          "id": "prov-5-effector_names",
+          "box": {
+            "x": 0.126,
+            "y": 0.7935,
+            "width": 0.0469,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.126,
+              "y": 0.7935,
+              "width": 0.0469,
+              "height": 0.0162
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Sinorhizobium fredii HH103",
+          "normalized": "Sinorhizobium (Ensifer) fredii HH103 RifR",
+          "page_number": 1,
+          "id": "prov-5-bacterial_species",
+          "box": {
+            "x": 0.3235,
+            "y": 0.4235,
+            "width": 0.2504,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.4235,
+              "width": 0.1035,
+              "height": 0.0163
+            },
+            {
+              "x": 0.4831,
+              "y": 0.4236,
+              "width": 0.0909,
+              "height": 0.0163
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "HH103 RifR nopA::lacZ-GmR 72.2 ± 20* 0.775 ± 0.14* 0.82 ± 0.38",
+          "page_number": 12,
+          "id": "prov-5-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.0556,
+            "y": 0.8089,
+            "width": 0.8532,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.0556,
+              "y": 0.809,
+              "width": 0.1712,
+              "height": 0.0166
+            },
+            {
+              "x": 0.4008,
+              "y": 0.8089,
+              "width": 0.0676,
+              "height": 0.017
+            },
+            {
+              "x": 0.6065,
+              "y": 0.8089,
+              "width": 0.0855,
+              "height": 0.017
+            },
+            {
+              "x": 0.8376,
+              "y": 0.8111,
+              "width": 0.0712,
+              "height": 0.0145
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Complementation of the nopC mutant restored all symbiotic phenotypes.",
+          "page_number": 13,
+          "id": "prov-5-biochemical_activity_or_function",
+          "box": {
+            "x": 0.3235,
+            "y": 0.1117,
+            "width": 0.6044,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.8025,
+              "y": 0.1117,
+              "width": 0.1254,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.1281,
+              "width": 0.3573,
+              "height": 0.0172
+            }
+          ]
+        }
+      }
+    }
+  }
+]

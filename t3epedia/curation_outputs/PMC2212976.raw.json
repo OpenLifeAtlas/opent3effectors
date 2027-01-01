@@ -1,0 +1,469 @@
+[
+  {
+    "claim_id": "PMC2212976-C1",
+    "paper_id": "PMC2212976",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1084/jem.20051194",
+    "pmid": "16301742",
+    "pmcid": "PMC2212976",
+    "title": "Yersinia virulence factor YopJ acts as a deubiquitinase to inhibit NF-κB activation",
+    "authors": [
+      "Honglin Zhou",
+      "Denise M. Monack",
+      "Nobuhiko Kayagaki",
+      "Ingrid Wertz",
+      "Jianpin Yin",
+      "Beni Wolf",
+      "Vishva M. Dixit"
+    ],
+    "journal": "The Journal of Experimental Medicine",
+    "pub_date": "2005-11-21",
+    "pub_year": 2005,
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293T cell transfection",
+      "dual-luciferase reporter assay",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "TRAF2",
+      "TRAF6",
+      "NIK",
+      "IKKα",
+      "IKKβ"
+    ],
+    "biochemical_activity_or_function": "Inhibits NF-κB reporter activation induced by TRAF2, TRAF6, NIK, IKKα, or IKKβ (but not c-Rel) in a catalytic cysteine C172-dependent manner.",
+    "experimental_methods": [
+      "cotransfection",
+      "dual-luciferase reporter assay",
+      "site-directed mutagenesis (C172A)",
+      "siRNA knockdown (Ubc9)"
+    ],
+    "key_claim": "WT YopJ, but not the catalytic cysteine mutant C172A, markedly reduces NF-κB transcriptional reporter activation induced by TRAF2, TRAF6, NIK, IKKα, or IKKβ in HEK293T cells, without inhibiting activation induced by c-Rel overexpression.",
+    "quantitative_or_control_evidence": "Dual-luciferase reporter assay measured after 36 h in HEK293T cells comparing empty vector, WT YopJ, and catalytically inactive YopJ C172A mutant; c-Rel overexpression served as a downstream control unaffected by WT YopJ.",
+    "section_locator": "Results and Discussion, Figure 1A, pages 1-2",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2212976",
+      "file_path": "t3epedia/downloads/PMC2212976/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 1,
+      "target_text": "markedly reduced by WT YopJ, but not by the catalytic cysteine YopJ mutant",
+      "fields": {
+        "key_claim": {
+          "target_text": "markedly reduced by WT YopJ, but not by the catalytic cysteine YopJ mutant",
+          "page_number": 1
+        },
+        "effector_names": {
+          "target_text": "WT YopJ",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 1
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia pseudotuberculosis",
+          "normalized": "Yersinia pseudotuberculosis",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "measured by dual-luciferase reporter assay after 36 h",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "overexpression of TRAF2, TRAF6, NIK",
+          "normalized": [
+            "TRAF2",
+            "TRAF6",
+            "NIK",
+            "IKKα",
+            "IKKβ"
+          ],
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2212976-C2",
+    "paper_id": "PMC2212976",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1084/jem.20051194",
+    "pmid": "16301742",
+    "pmcid": "PMC2212976",
+    "title": "Yersinia virulence factor YopJ acts as a deubiquitinase to inhibit NF-κB activation",
+    "authors": [
+      "Honglin Zhou",
+      "Denise M. Monack",
+      "Nobuhiko Kayagaki",
+      "Ingrid Wertz",
+      "Jianpin Yin",
+      "Beni Wolf",
+      "Vishva M. Dixit"
+    ],
+    "journal": "The Journal of Experimental Medicine",
+    "pub_date": "2005-11-21",
+    "pub_year": 2005,
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293T cell transfection",
+      "denaturing immunoprecipitation",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "TRAF2",
+      "TRAF6",
+      "polyubiquitinated proteins"
+    ],
+    "biochemical_activity_or_function": "Decreases cellular ubiquitinated proteins and abolishes TRAF2 and TRAF6 autoubiquitination without reducing SUMO-1 conjugates, correlating with impaired ERK1/2, JNK1/2, and p38 MAPK activation.",
+    "experimental_methods": [
+      "denaturing immunoprecipitation",
+      "immunoblotting",
+      "site-directed mutagenesis (C172A)"
+    ],
+    "key_claim": "In HEK293T cells, WT YopJ (but not YopJ C172A) decreases total cellular ubiquitinated proteins and abolishes TRAF2 and TRAF6 autoubiquitination while sparing total cellular SUMO-1-conjugated proteins.",
+    "quantitative_or_control_evidence": "Western blots of denatured immunoprecipitates and whole-cell lysates comparing empty vector, Flag-tagged WT YopJ, and catalytically inactive Flag-tagged YopJ C172A; HA-SUMO-1 and HA-ubiquitin served as parallel substrate controls.",
+    "section_locator": "Results and Discussion, Figure 2A-D, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2212976",
+      "file_path": "t3epedia/downloads/PMC2212976/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "YopJ, but not YopJ mutant C172A, abolished TRAF2 and TRAF6 autoubiquitination",
+      "fields": {
+        "key_claim": {
+          "target_text": "YopJ, but not YopJ mutant C172A, abolished TRAF2 and TRAF6 autoubiquitination",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "YopJ mutant C172A",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia pseudotuberculosis",
+          "normalized": "Yersinia pseudotuberculosis",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "YopJ did not decrease total cellular sumoylated protein levels",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TRAF2 and TRAF6 autoubiquitination",
+          "normalized": [
+            "TRAF2",
+            "TRAF6",
+            "polyubiquitinated proteins"
+          ],
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "cells expressing YopJ contained far fewer ubiquitinated proteins",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2212976-C3",
+    "paper_id": "PMC2212976",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1084/jem.20051194",
+    "pmid": "16301742",
+    "pmcid": "PMC2212976",
+    "title": "Yersinia virulence factor YopJ acts as a deubiquitinase to inhibit NF-κB activation",
+    "authors": [
+      "Honglin Zhou",
+      "Denise M. Monack",
+      "Nobuhiko Kayagaki",
+      "Ingrid Wertz",
+      "Jianpin Yin",
+      "Beni Wolf",
+      "Vishva M. Dixit"
+    ],
+    "journal": "The Journal of Experimental Medicine",
+    "pub_date": "2005-11-21",
+    "pub_year": 2005,
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293T cell transfection",
+      "proteasome inhibition (MG132)",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "K48-linked polyubiquitin chains",
+      "K63-linked polyubiquitin chains"
+    ],
+    "biochemical_activity_or_function": "Promotes cleavage of both K48-linked and K63-linked polyubiquitin chains, showing broader chain specificity than human CYLD (which only blocks K63-linked chains).",
+    "experimental_methods": [
+      "cotransfection with K48-only and K63-only HA-ubiquitin mutants",
+      "MG132 proteasome inhibition",
+      "immunoblotting"
+    ],
+    "key_claim": "In TRAF6-expressing HEK293T cells treated with 50 μM MG132, WT YopJ blocks accumulation of proteins modified by both K48-linked and K63-linked polyubiquitin chains, whereas CYLD only blocks accumulation of K63-linked chains.",
+    "quantitative_or_control_evidence": "50 μM MG132 treatment for 1 h before harvesting with HA-tagged K48-only or K63-only ubiquitin mutants; CYLD served as a K63-selective deubiquitinase comparator.",
+    "section_locator": "Results and Discussion, Figure 3C-D, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2212976",
+      "file_path": "t3epedia/downloads/PMC2212976/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "CYLD only blocked the accumulation of proteins with K63-linked polyubiquitin chains",
+      "fields": {
+        "key_claim": {
+          "target_text": "CYLD only blocked the accumulation of proteins with K63-linked polyubiquitin chains",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "WT YopJ",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia pseudotuberculosis",
+          "normalized": "Yersinia pseudotuberculosis",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "MG132 for 1 h before harvesting",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "cleavage of both K48- and K63-linked polyubiquitin chains",
+          "normalized": [
+            "K48-linked polyubiquitin chains",
+            "K63-linked polyubiquitin chains"
+          ],
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "YopJ can promote the cleavage of both K48- and K63-linked polyubiquitin chains",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2212976-C4",
+    "paper_id": "PMC2212976",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1084/jem.20051194",
+    "pmid": "16301742",
+    "pmcid": "PMC2212976",
+    "title": "Yersinia virulence factor YopJ acts as a deubiquitinase to inhibit NF-κB activation",
+    "authors": [
+      "Honglin Zhou",
+      "Denise M. Monack",
+      "Nobuhiko Kayagaki",
+      "Ingrid Wertz",
+      "Jianpin Yin",
+      "Beni Wolf",
+      "Vishva M. Dixit"
+    ],
+    "journal": "The Journal of Experimental Medicine",
+    "pub_date": "2005-11-21",
+    "pub_year": 2005,
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "native host infection (mouse RAW264.7 macrophages)",
+      "proteasome inhibition (MG132)",
+      "denaturing immunoprecipitation",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "IκBα"
+    ],
+    "biochemical_activity_or_function": "Reverses polyubiquitination of phosphorylated IκBα during bacterial infection and prevents its proteasomal degradation, requiring catalytic cysteine C172.",
+    "experimental_methods": [
+      "bacterial infection (MOI 50:1)",
+      "MG132 pretreatment (50 μM, 1 h)",
+      "immunoprecipitation from boiled lysates",
+      "immunoblotting"
+    ],
+    "key_claim": "During Y. pseudotuberculosis infection of mouse RAW264.7 macrophages, WT YopJ prevents IκBα degradation and rapidly clears polyubiquitinated IκBα even in the presence of MG132, whereas polyubiquitinated IκBα remains at 60 min post-infection with the YopJ C172A mutant strain.",
+    "quantitative_or_control_evidence": "MOI 50:1 infection of 2 × 10^6 RAW264.7 macrophages; time course at 0, 5, 15, 30, and 60 min post-infection with WT YopJ vs. YopJ-null complemented with C172A mutant; 50 μM MG132 added 1 h before infection.",
+    "section_locator": "Results and Discussion, Figure 4A-B, page 4; Materials and Methods, page 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2212976",
+      "file_path": "t3epedia/downloads/PMC2212976/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "disappeared rapidly from cells infected with WT YopJ",
+      "fields": {
+        "key_claim": {
+          "target_text": "disappeared rapidly from cells infected with WT YopJ",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "WT YopJ",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis",
+          "normalized": "Yersinia pseudotuberculosis",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "still evident in cells infected with YopJ C172A",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "reversing the ubiquitination of phosphorylated",
+          "normalized": [
+            "IκBα"
+          ],
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "reversing the ubiquitination of phosphorylated",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2212976-C5",
+    "paper_id": "PMC2212976",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1084/jem.20051194",
+    "pmid": "16301742",
+    "pmcid": "PMC2212976",
+    "title": "Yersinia virulence factor YopJ acts as a deubiquitinase to inhibit NF-κB activation",
+    "authors": [
+      "Honglin Zhou",
+      "Denise M. Monack",
+      "Nobuhiko Kayagaki",
+      "Ingrid Wertz",
+      "Jianpin Yin",
+      "Beni Wolf",
+      "Vishva M. Dixit"
+    ],
+    "journal": "The Journal of Experimental Medicine",
+    "pub_date": "2005-11-21",
+    "pub_year": 2005,
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro biochemical assay (purified recombinant protein)",
+      "insect cell (Sf9/Hi5) baculovirus expression"
+    ],
+    "host_targets_or_substrates": [
+      "ubiquitin-AMC"
+    ],
+    "biochemical_activity_or_function": "Intrinsic deubiquitinating cysteine protease that directly cleaves ubiquitin-AMC but not SUMO-1-AMC, requiring catalytic cysteine C172.",
+    "experimental_methods": [
+      "baculovirus recombinant protein expression and Ni-NTA/Superdex-75 purification",
+      "fluorogenic ubiquitin-AMC/SUMO-1-AMC cleavage assay",
+      "Michaelis-Menten kinetics"
+    ],
+    "key_claim": "Purified recombinant His-tagged WT YopJ directly cleaves ubiquitin-AMC in vitro, does not cleave SUMO-1-AMC, and loses ubiquitin-AMC cleavage activity upon C172A mutation.",
+    "quantitative_or_control_evidence": "For WT YopJ on ubiquitin-AMC (0.25-7.5 μM): Km ≈ 3.0 μM, Vmax = 7,975 pM s−1, kcat = 0.06 s−1 (assuming 100% active enzyme); YopJ C172A mutant had no activity against ubiquitin-AMC; recombinant SUMO protease 1 (~140 nM) served as positive control for SUMO-1-AMC cleavage (Fig. S1).",
+    "section_locator": "Results and Discussion, Figure 5A-B, page 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2212976",
+      "file_path": "t3epedia/downloads/PMC2212976/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "YopJ mutant C172A was inactive against ubiquitin-AMC",
+      "fields": {
+        "key_claim": {
+          "target_text": "YopJ mutant C172A was inactive against ubiquitin-AMC",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "Purified WT YopJ",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia pseudotuberculosis",
+          "normalized": "Yersinia pseudotuberculosis",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "7,975 pM",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "ubiquitin-AMC",
+          "normalized": [
+            "ubiquitin-AMC"
+          ],
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "intrinsic deubiquitinating protease activity that requires cysteine 172",
+          "page_number": 5
+        }
+      }
+    }
+  }
+]

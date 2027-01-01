@@ -1,0 +1,854 @@
+[
+  {
+    "claim_id": "PMC6690169-C1",
+    "paper_id": "PMC6690169",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1093/gbe/evz119",
+    "pmid": "31173069",
+    "pmcid": "PMC6690169",
+    "title": "The Population Structure of Pseudomonas aeruginosa Is Characterized by Genetic Isolation of exoU+ and exoS+ Lineages.",
+    "authors": [
+      "Egon A. Ozer",
+      "Ekpeno Nnah",
+      "Xavier Didelot",
+      "Rachel J. Whitaker",
+      "Alan R. Hauser"
+    ],
+    "journal": "Genome Biology and Evolution",
+    "pub_date": "2019-07-01",
+    "pub_year": 2019,
+    "effector_names": [
+      "exoS",
+      "exoU"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa (739 clinical and environmental isolates, including PAO1 and UCBPP-PA14)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "whole-genome sequencing (9 environmental isolates)",
+      "comparative genomics across 739 genomes",
+      "BLASTN and in silico PCR typing"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3SS effector genes (exoS and exoU) exhibiting near-mutually-exclusive lineage segregation between P. aeruginosa Group A and Group B across 739 genomes",
+    "experimental_methods": [
+      "Illumina HiSeq 2000 genome sequencing",
+      "de novo assembly (Ray v1.7.0)",
+      "BLASTN effector typing",
+      "in silico PCR",
+      "Spine/AGEnt/ClustAGE accessory genome analysis"
+    ],
+    "key_claim": "Across 739 P. aeruginosa genomes, the T3SS effector genes exoS and exoU strongly segregate between the two major phylogenetic lineages: 528 of 541 Group A isolates (98%) carry exoS without exoU, and 176 of 186 Group B isolates (95%) carry exoU without exoS.",
+    "quantitative_or_control_evidence": "528/541 (98%) Group A isolates are exoS+ exoU-; 176/186 (95%) Group B isolates are exoU+ exoS-; confirmed identically by in silico PCR targeting exoU bases 1098-1531.",
+    "section_locator": "Results, Figure 5A, Supplementary Table 5, page 11",
+    "data_accessions_or_code": [
+      "GCA_002239415.1",
+      "GCA_002239425.1",
+      "GCA_002239445.1",
+      "GCA_002239465.1",
+      "GCA_002239485.1",
+      "GCA_002239505.1",
+      "GCA_002239535.1",
+      "GCA_002239545.1",
+      "GCA_002239565.1",
+      "https://github.com/egonozer/in_silico_pcr"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6690169",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6690169/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "528 (98%) of the 541 Group A isolates",
+      "fields": {
+        "key_claim": {
+          "target_text": "exoS and exoU discriminate Group A and Group B isolates with a high degree of accuracy",
+          "page_number": 11,
+          "box": {
+            "x": 0.0837,
+            "y": 0.7909,
+            "width": 0.4028,
+            "height": 0.0469
+          },
+          "rects": [
+            {
+              "x": 0.4487,
+              "y": 0.7909,
+              "width": 0.0378,
+              "height": 0.0165
+            },
+            {
+              "x": 0.0837,
+              "y": 0.8061,
+              "width": 0.4025,
+              "height": 0.0165
+            },
+            {
+              "x": 0.0837,
+              "y": 0.8211,
+              "width": 0.1599,
+              "height": 0.0167
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the exoS and exoU genes",
+          "normalized": [
+            "exoS",
+            "exoU"
+          ],
+          "page_number": 11,
+          "box": {
+            "x": 0.3509,
+            "y": 0.5641,
+            "width": 0.1356,
+            "height": 0.2736
+          },
+          "rects": [
+            {
+              "x": 0.3528,
+              "y": 0.5641,
+              "width": 0.1337,
+              "height": 0.0165
+            },
+            {
+              "x": 0.3509,
+              "y": 0.8212,
+              "width": 0.0451,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas aeruginosa",
+          "normalized": "Pseudomonas aeruginosa (739 clinical and environmental isolates, including PAO1 and UCBPP-PA14)",
+          "page_number": 1,
+          "box": {
+            "x": 0.469,
+            "y": 0.1103,
+            "width": 0.3583,
+            "height": 0.027
+          },
+          "rects": [
+            {
+              "x": 0.469,
+              "y": 0.1103,
+              "width": 0.3583,
+              "height": 0.027
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "528 (98%) of the 541 Group A isolates",
+          "page_number": 11,
+          "box": {
+            "x": 0.1893,
+            "y": 0.685,
+            "width": 0.2636,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.1893,
+              "y": 0.685,
+              "width": 0.2636,
+              "height": 0.0166
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "effector proteins of the P. aeruginosa type III secretion system",
+          "page_number": 11,
+          "box": {
+            "x": 0.0837,
+            "y": 0.5943,
+            "width": 0.4025,
+            "height": 0.0317
+          },
+          "rects": [
+            {
+              "x": 0.2264,
+              "y": 0.5943,
+              "width": 0.2598,
+              "height": 0.0166
+            },
+            {
+              "x": 0.0837,
+              "y": 0.6095,
+              "width": 0.1653,
+              "height": 0.0165
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6690169-C2",
+    "paper_id": "PMC6690169",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1093/gbe/evz119",
+    "pmid": "31173069",
+    "pmcid": "PMC6690169",
+    "title": "The Population Structure of Pseudomonas aeruginosa Is Characterized by Genetic Isolation of exoU+ and exoS+ Lineages.",
+    "authors": [
+      "Egon A. Ozer",
+      "Ekpeno Nnah",
+      "Xavier Didelot",
+      "Rachel J. Whitaker",
+      "Alan R. Hauser"
+    ],
+    "journal": "Genome Biology and Evolution",
+    "pub_date": "2019-07-01",
+    "pub_year": 2019,
+    "effector_names": [
+      "exoU",
+      "spcU"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa (739 clinical and environmental isolates, including UCBPP-PA14)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "comparative genomics across 739 genomes",
+      "in silico PCR and BLASTN typing"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Genomic island (PAPI-2) distribution and chromosomal insertion site of the T3SS effector exoU and its chaperone spcU",
+    "experimental_methods": [
+      "in silico PCR",
+      "BLASTN alignment",
+      "genomic island marker typing"
+    ],
+    "key_claim": "Although other PAPI-2 markers occur in both major groups (RS07-RS08 in 86.0% of Group B vs 46.6% of Group A; xerC equally distributed), exoU itself is largely restricted to Group B (95.2% vs 1.8%), and 9 of 10 exoS+ Group A isolates carrying exoU harbor exoU and spcU upstream of PA0988 as in PA14.",
+    "quantitative_or_control_evidence": "exoU: 95.2% in Group B vs 1.8% in Group A; PAPI-2 RS07-RS08: 86.0% in Group B vs 46.6% in Group A; 9/10 exoS+/exoU+ Group A isolates carry exoU (2,064 bp) and spcU (414 bp) upstream of PA0988 (10th isolate ATCC 25324 on short contigs).",
+    "section_locator": "Results, Supplementary Tables 1 and 4, page 11",
+    "data_accessions_or_code": [
+      "CP000438.1"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6690169",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6690169/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "both Group A and Group B isolates contained portions of PAPI-2, but the exoU gene itself was largely restricted to Group B isolates",
+      "fields": {
+        "key_claim": {
+          "target_text": "both Group A and Group B isolates contained portions of PAPI-2, but the exoU gene itself was largely restricted to Group B isolates",
+          "page_number": 11,
+          "box": {
+            "x": 0.518,
+            "y": 0.2164,
+            "width": 0.4025,
+            "height": 0.0317
+          },
+          "rects": [
+            {
+              "x": 0.557,
+              "y": 0.2164,
+              "width": 0.3634,
+              "height": 0.0165
+            },
+            {
+              "x": 0.518,
+              "y": 0.2314,
+              "width": 0.4025,
+              "height": 0.0167
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "exoU and its chaperone gene spcU",
+          "normalized": [
+            "exoU",
+            "spcU"
+          ],
+          "page_number": 11,
+          "box": {
+            "x": 0.5178,
+            "y": 0.2769,
+            "width": 0.4027,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.706,
+              "y": 0.2769,
+              "width": 0.2145,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5178,
+              "y": 0.292,
+              "width": 0.0388,
+              "height": 0.0165
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Group B strain PA14",
+          "normalized": "Pseudomonas aeruginosa (739 clinical and environmental isolates, including UCBPP-PA14)",
+          "page_number": 11,
+          "box": {
+            "x": 0.7282,
+            "y": 0.3223,
+            "width": 0.1482,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.7282,
+              "y": 0.3223,
+              "width": 0.1482,
+              "height": 0.0165
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Group B (86.0%) compared with Group A (46.6%)",
+          "page_number": 11,
+          "box": {
+            "x": 0.5779,
+            "y": 0.1408,
+            "width": 0.3426,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.5779,
+              "y": 0.1408,
+              "width": 0.3426,
+              "height": 0.0166
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "located immediately upstream (2,064 and 414 bp, respectively) of conserved core gene PA0988",
+          "page_number": 11,
+          "box": {
+            "x": 0.5555,
+            "y": 0.2919,
+            "width": 0.3412,
+            "height": 0.0318
+          },
+          "rects": [
+            {
+              "x": 0.5555,
+              "y": 0.2919,
+              "width": 0.3412,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5871,
+              "y": 0.307,
+              "width": 0.2162,
+              "height": 0.0167
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6690169-C3",
+    "paper_id": "PMC6690169",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1093/gbe/evz119",
+    "pmid": "31173069",
+    "pmcid": "PMC6690169",
+    "title": "The Population Structure of Pseudomonas aeruginosa Is Characterized by Genetic Isolation of exoU+ and exoS+ Lineages.",
+    "authors": [
+      "Egon A. Ozer",
+      "Ekpeno Nnah",
+      "Xavier Didelot",
+      "Rachel J. Whitaker",
+      "Alan R. Hauser"
+    ],
+    "journal": "Genome Biology and Evolution",
+    "pub_date": "2019-07-01",
+    "pub_year": 2019,
+    "effector_names": [
+      "exoS",
+      "spcS"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa (739 clinical and environmental isolates, including PAO1 and AZPAE14404)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "comparative genomics across 739 genomes",
+      "in silico PCR locus scanning"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Conservation of flanking genes spcS and PA3840 at the exoS locus across Group A and Group B despite absence of exoS in nearly all Group B strains",
+    "experimental_methods": [
+      "in silico PCR spanning PA3840 and spcS"
+    ],
+    "key_claim": "In all Group A isolates and the single exoS+ Group B isolate (AZPAE14404), exoS resides between spcS and PA3840, whereas all other Group B isolates retain both flanking genes with the entire exoS gene absent.",
+    "quantitative_or_control_evidence": "100% of Group A isolates and 1 Group B isolate (AZPAE14404) carry exoS between spcS and PA3840; all other Group B isolates retain both flanking genes while lacking exoS.",
+    "section_locator": "Results, page 11",
+    "data_accessions_or_code": [
+      "https://github.com/egonozer/in_silico_pcr"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6690169",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6690169/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "both flanking genes were present but the entire exoS gene was absent",
+      "fields": {
+        "key_claim": {
+          "target_text": "both flanking genes were present but the entire exoS gene was absent",
+          "page_number": 11,
+          "box": {
+            "x": 0.518,
+            "y": 0.4733,
+            "width": 0.4024,
+            "height": 0.0319
+          },
+          "rects": [
+            {
+              "x": 0.6356,
+              "y": 0.4733,
+              "width": 0.2848,
+              "height": 0.0167
+            },
+            {
+              "x": 0.518,
+              "y": 0.4886,
+              "width": 0.2027,
+              "height": 0.0166
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the exoS chaperone gene spcS",
+          "normalized": [
+            "exoS",
+            "spcS"
+          ],
+          "page_number": 13,
+          "box": {
+            "x": 0.6687,
+            "y": 0.4584,
+            "width": 0.2072,
+            "height": 0.3189
+          },
+          "rects": [
+            {
+              "x": 0.845,
+              "y": 0.4584,
+              "width": 0.0309,
+              "height": 0.0165
+            },
+            {
+              "x": 0.7633,
+              "y": 0.67,
+              "width": 0.0373,
+              "height": 0.0165
+            },
+            {
+              "x": 0.6687,
+              "y": 0.7607,
+              "width": 0.1484,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "single Group B isolate that contained the exoS gene (AZPAE14404)",
+          "normalized": "Pseudomonas aeruginosa (739 clinical and environmental isolates, including PAO1 and AZPAE14404)",
+          "page_number": 11,
+          "box": {
+            "x": 0.518,
+            "y": 0.4432,
+            "width": 0.4028,
+            "height": 0.0317
+          },
+          "rects": [
+            {
+              "x": 0.5959,
+              "y": 0.4432,
+              "width": 0.3249,
+              "height": 0.0165
+            },
+            {
+              "x": 0.518,
+              "y": 0.4583,
+              "width": 0.1423,
+              "height": 0.0166
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "In all Group A isolates and in the single Group B isolate",
+          "page_number": 11,
+          "box": {
+            "x": 0.518,
+            "y": 0.4281,
+            "width": 0.4025,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.7625,
+              "y": 0.4281,
+              "width": 0.1579,
+              "height": 0.0165
+            },
+            {
+              "x": 0.518,
+              "y": 0.4432,
+              "width": 0.2333,
+              "height": 0.0165
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the two genes immediately flanking the exoS gene",
+          "page_number": 11,
+          "box": {
+            "x": 0.5442,
+            "y": 0.3979,
+            "width": 0.3358,
+            "height": 0.0317
+          },
+          "rects": [
+            {
+              "x": 0.6993,
+              "y": 0.3979,
+              "width": 0.1806,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5442,
+              "y": 0.413,
+              "width": 0.103,
+              "height": 0.0166
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6690169-C4",
+    "paper_id": "PMC6690169",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1093/gbe/evz119",
+    "pmid": "31173069",
+    "pmcid": "PMC6690169",
+    "title": "The Population Structure of Pseudomonas aeruginosa Is Characterized by Genetic Isolation of exoU+ and exoS+ Lineages.",
+    "authors": [
+      "Egon A. Ozer",
+      "Ekpeno Nnah",
+      "Xavier Didelot",
+      "Rachel J. Whitaker",
+      "Alan R. Hauser"
+    ],
+    "journal": "Genome Biology and Evolution",
+    "pub_date": "2019-07-01",
+    "pub_year": 2019,
+    "effector_names": [
+      "exoS",
+      "exoU"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa (739 clinical and environmental isolates)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "comparative genomics across 739 genomes",
+      "recombination inference (ClonalFrameML)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Population-level core genome recombination isolation between predominantly exoS+ Group A and predominantly exoU+ Group B lineages",
+    "experimental_methods": [
+      "kSNP v2.1.2 core SNV alignment",
+      "ClonalFrameML v1.11 recombination reconstruction",
+      "BAPS v6.0 admixture analysis"
+    ],
+    "key_claim": "Core genome recombination occurs predominantly within rather than between the major P. aeruginosa lineages (exoS+ Group A and exoU+ Group B), with 75.0% of Group A events originating within Group A vs 0.8% from Group B, and 74.6% of Group B events originating within Group B vs 1.2% from Group A.",
+    "quantitative_or_control_evidence": "Group A: 13,489/17,993 (75.0%) intragroup vs 150 (0.8%) from Group B; Group B: 1,219/1,635 (74.6%) intragroup vs 20 (1.2%) from Group A; <0.5% from Group C1 or C2 in either group.",
+    "section_locator": "Results, Figure 2A-B, page 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6690169",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6690169/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "only 150 events (0.8%) originated from Group B",
+      "fields": {
+        "key_claim": {
+          "target_text": "only 150 events (0.8%) originated from Group B",
+          "page_number": 7,
+          "box": {
+            "x": 0.0837,
+            "y": 0.5244,
+            "width": 0.4027,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.4517,
+              "y": 0.5244,
+              "width": 0.0347,
+              "height": 0.0166
+            },
+            {
+              "x": 0.0837,
+              "y": 0.5394,
+              "width": 0.3295,
+              "height": 0.0166
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the exoS and exoU genes",
+          "normalized": [
+            "exoS",
+            "exoU"
+          ],
+          "page_number": 11,
+          "box": {
+            "x": 0.0837,
+            "y": 0.5641,
+            "width": 0.4028,
+            "height": 0.0317
+          },
+          "rects": [
+            {
+              "x": 0.3528,
+              "y": 0.5641,
+              "width": 0.1337,
+              "height": 0.0165
+            },
+            {
+              "x": 0.0837,
+              "y": 0.5793,
+              "width": 0.0451,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas aeruginosa",
+          "normalized": "Pseudomonas aeruginosa (739 clinical and environmental isolates)",
+          "page_number": 1,
+          "box": {
+            "x": 0.469,
+            "y": 0.1103,
+            "width": 0.3583,
+            "height": 0.027
+          },
+          "rects": [
+            {
+              "x": 0.469,
+              "y": 0.1103,
+              "width": 0.3583,
+              "height": 0.027
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "only 20 events (1.2%) originated from Group A",
+          "page_number": 7,
+          "box": {
+            "x": 0.117,
+            "y": 0.5847,
+            "width": 0.3692,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.117,
+              "y": 0.5847,
+              "width": 0.3692,
+              "height": 0.0167
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6690169-C5",
+    "paper_id": "PMC6690169",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1093/gbe/evz119",
+    "pmid": "31173069",
+    "pmcid": "PMC6690169",
+    "title": "The Population Structure of Pseudomonas aeruginosa Is Characterized by Genetic Isolation of exoU+ and exoS+ Lineages.",
+    "authors": [
+      "Egon A. Ozer",
+      "Ekpeno Nnah",
+      "Xavier Didelot",
+      "Rachel J. Whitaker",
+      "Alan R. Hauser"
+    ],
+    "journal": "Genome Biology and Evolution",
+    "pub_date": "2019-07-01",
+    "pub_year": 2019,
+    "effector_names": [
+      "exoS",
+      "exoU"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa (739 clinical and environmental isolates)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "comparative genomics across 739 genomes",
+      "clinical and environmental metadata association testing"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Differential clinical and environmental source enrichment of predominantly exoS+ Group A versus predominantly exoU+ Group B P. aeruginosa lineages",
+    "experimental_methods": [
+      "exact test of goodness-of-fit with Holm correction",
+      "metadata stratification (CF vs non-CF, body site, environmental source)"
+    ],
+    "key_claim": "Group A (predominantly exoS+) contains all but 3 of 115 cystic fibrosis isolates (112/115) and a higher proportion of environmental isolates (P < 0.01), whereas non-CF eye, ear, and nose isolates (34/40 from eye infections) are predominantly Group B (predominantly exoU+).",
+    "quantitative_or_control_evidence": "CF isolates: 112/115 in Group A (P < 1 x 10^-10, maintained after removing 48 Liverpool Epidemic Strain isolates); environmental isolates enriched in Group A (P < 0.01); eye/ear/nose predominantly Group B (34/40 from eye infections).",
+    "section_locator": "Results, Figure 5C-D, Supplementary Tables 5 and 7, page 12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC6690169",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6690169/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "all but 3 of the 115 isolates cultured from CF patients were in Group A",
+      "fields": {
+        "key_claim": {
+          "target_text": "all but 3 of the 115 isolates cultured from CF patients were in Group A",
+          "page_number": 12,
+          "box": {
+            "x": 0.5499,
+            "y": 0.4611,
+            "width": 0.3474,
+            "height": 0.0318
+          },
+          "rects": [
+            {
+              "x": 0.5965,
+              "y": 0.4611,
+              "width": 0.3008,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5499,
+              "y": 0.4764,
+              "width": 0.1238,
+              "height": 0.0165
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the exoS and exoU genes",
+          "normalized": [
+            "exoS",
+            "exoU"
+          ],
+          "page_number": 11,
+          "box": {
+            "x": 0.0837,
+            "y": 0.5641,
+            "width": 0.4028,
+            "height": 0.0317
+          },
+          "rects": [
+            {
+              "x": 0.3528,
+              "y": 0.5641,
+              "width": 0.1337,
+              "height": 0.0165
+            },
+            {
+              "x": 0.0837,
+              "y": 0.5793,
+              "width": 0.0451,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas aeruginosa",
+          "normalized": "Pseudomonas aeruginosa (739 clinical and environmental isolates)",
+          "page_number": 1,
+          "box": {
+            "x": 0.469,
+            "y": 0.1103,
+            "width": 0.3583,
+            "height": 0.027
+          },
+          "rects": [
+            {
+              "x": 0.469,
+              "y": 0.1103,
+              "width": 0.3583,
+              "height": 0.027
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "majority (34 of 40) had been cultured from eye infections",
+          "page_number": 12,
+          "box": {
+            "x": 0.5503,
+            "y": 0.6125,
+            "width": 0.3702,
+            "height": 0.0317
+          },
+          "rects": [
+            {
+              "x": 0.5503,
+              "y": 0.6125,
+              "width": 0.3702,
+              "height": 0.0316
+            },
+            {
+              "x": 0.5584,
+              "y": 0.6275,
+              "width": 0.3392,
+              "height": 0.0167
+            }
+          ]
+        }
+      }
+    }
+  }
+]

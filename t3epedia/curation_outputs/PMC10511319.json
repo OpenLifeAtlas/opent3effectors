@@ -1,0 +1,1037 @@
+[
+  {
+    "claim_id": "PMC10511319-C1",
+    "paper_id": "PMC10511319",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41586-023-06531-5",
+    "pmid": "37704725",
+    "pmcid": "PMC10511319",
+    "title": "Bacterial pathogens deliver water- and solute-permeable channels to plant cells",
+    "authors": [
+      "Kinya Nomura",
+      "Felipe Andreazza",
+      "Jie Cheng",
+      "Ke Dong",
+      "Pei Zhou",
+      "Sheng Yang He"
+    ],
+    "journal": "Nature",
+    "pub_date": "2023-09-13",
+    "pub_year": 2023,
+    "effector_names": [
+      "DspE",
+      "AvrE",
+      "WtsE"
+    ],
+    "bacterial_species": "Erwinia amylovora strain Ea273; Pseudomonas syringae pv. tomato strain DC3000; Pectobacterium carotovorum strain Er18; Pantoea stewartii subsp. stewartii strain SS104",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "pear (Pyrus)",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "AlphaFold2/ColabFold structural modeling",
+      "single-particle cryo-EM 2D class averaging"
+    ],
+    "host_targets_or_substrates": [
+      "host cellular membrane"
+    ],
+    "biochemical_activity_or_function": "Porin-like beta-barrel transmembrane channel architecture",
+    "experimental_methods": [
+      "AlphaFold2 (ColabFold)",
+      "cryo-EM imaging"
+    ],
+    "key_claim": "AlphaFold2 models of DspE, AvrE, and WtsE predict a mushroom-like architecture with an approximately 40 A hydrophobic-exterior central beta-barrel stem, and cryo-EM 2D class averages of purified E. amylovora DspE show circularly arranged globular domains surrounding a central pore.",
+    "quantitative_or_control_evidence": "Predicted membrane-spanning hydrophobic lower beta-barrel length is about 40 A; 7,141 of 7,810 cryo-EM micrographs (4.0 A CTF cutoff) yielded ~167,000 full-length particles from ~2.4 million picked for 2D class averages (3 experimental replicates).",
+    "section_locator": "AlphaFold2 analysis and cryo-EM imaging, Figure 1a-d, Extended Data Figure 1, Methods, pages 1-2, 7, 10, 12",
+    "data_accessions_or_code": [
+      "UniProt:O54581",
+      "UniProt:D5GSK5",
+      "UniProt:Q887C9",
+      "UniProt:Q9FCY7"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC10511319",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10511319/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "two-dimensional class averages clearly reveal an overall similar top view to that of the AlphaFold model, with circularly arranged globular domains surrounding a central pore (Fig. 1a,b).",
+      "fields": {
+        "key_claim": {
+          "target_text": "two-dimensional class averages clearly reveal an overall similar top view to that of the AlphaFold model, with circularly arranged globular domains surrounding a central pore (Fig. 1a,b).",
+          "page_number": 2,
+          "box": {
+            "x": 0.0633,
+            "y": 0.479,
+            "width": 0.4353,
+            "height": 0.0587
+          },
+          "rects": [
+            {
+              "x": 0.2902,
+              "y": 0.479,
+              "width": 0.2082,
+              "height": 0.0179
+            },
+            {
+              "x": 0.0633,
+              "y": 0.4926,
+              "width": 0.4353,
+              "height": 0.0179
+            },
+            {
+              "x": 0.0633,
+              "y": 0.5062,
+              "width": 0.4351,
+              "height": 0.0179
+            },
+            {
+              "x": 0.0633,
+              "y": 0.5198,
+              "width": 0.0721,
+              "height": 0.0179
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "DspE from E. amylovora, DspE from P. carotovorum, AvrE from P. syringae pv. tomato (Pst) DC3000 and WtsE from P. stewartii",
+          "normalized": [
+            "DspE",
+            "AvrE",
+            "WtsE"
+          ],
+          "page_number": 1,
+          "box": {
+            "x": 0.5109,
+            "y": 0.8324,
+            "width": 0.4353,
+            "height": 0.0452
+          },
+          "rects": [
+            {
+              "x": 0.7476,
+              "y": 0.8324,
+              "width": 0.1986,
+              "height": 0.018
+            },
+            {
+              "x": 0.5109,
+              "y": 0.846,
+              "width": 0.4353,
+              "height": 0.018
+            },
+            {
+              "x": 0.5109,
+              "y": 0.8596,
+              "width": 0.1718,
+              "height": 0.018
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "E. amylovora strain Ea273",
+          "normalized": "Erwinia amylovora strain Ea273; Pseudomonas syringae pv. tomato strain DC3000; Pectobacterium carotovorum strain Er18; Pantoea stewartii subsp. stewartii strain SS104",
+          "page_number": 7,
+          "box": {
+            "x": 0.0633,
+            "y": 0.1256,
+            "width": 0.1676,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.1256,
+              "width": 0.1676,
+              "height": 0.018
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "surface β-barrel residues facing outside are enriched with hydrophobic amino acids (Fig. 1c), whereas inward-facing pore residues are predominantly hydrophilic (Fig. 1d).",
+          "page_number": 2,
+          "box": {
+            "x": 0.0633,
+            "y": 0.547,
+            "width": 0.4353,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.264,
+              "y": 0.547,
+              "width": 0.2055,
+              "height": 0.0179
+            },
+            {
+              "x": 0.0932,
+              "y": 0.5606,
+              "width": 0.4055,
+              "height": 0.0179
+            },
+            {
+              "x": 0.0633,
+              "y": 0.5742,
+              "width": 0.4353,
+              "height": 0.0179
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "A total of 7,141 micrographs were selected from a total of 7,810 images on the basis of the CTF fitting resolution using a cutoff value of 4.0 Å.",
+          "page_number": 7,
+          "box": {
+            "x": 0.5109,
+            "y": 0.2208,
+            "width": 0.4354,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.7649,
+              "y": 0.2208,
+              "width": 0.1815,
+              "height": 0.0179
+            },
+            {
+              "x": 0.5109,
+              "y": 0.2344,
+              "width": 0.414,
+              "height": 0.0179
+            },
+            {
+              "x": 0.5394,
+              "y": 0.248,
+              "width": 0.2397,
+              "height": 0.0179
+            }
+          ]
+        },
+        "data_accessions_or_code": {
+          "target_text": "E. amylovora Ea321 DspE (O54581), P. carotovorum Er18 DspE (D5GSK5); Pst DC3000 AvrE (Q887C9), P. stewartii subsp. stewartii SS104 WtsE (Q9FCY7).",
+          "normalized": [
+            "UniProt:O54581",
+            "UniProt:D5GSK5",
+            "UniProt:Q887C9",
+            "UniProt:Q9FCY7"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.0633,
+            "y": 0.2071,
+            "width": 0.4359,
+            "height": 0.0452
+          },
+          "rects": [
+            {
+              "x": 0.4723,
+              "y": 0.2071,
+              "width": 0.0269,
+              "height": 0.018
+            },
+            {
+              "x": 0.0633,
+              "y": 0.2207,
+              "width": 0.4353,
+              "height": 0.018
+            },
+            {
+              "x": 0.0633,
+              "y": 0.2344,
+              "width": 0.072,
+              "height": 0.0179
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10511319-C2",
+    "paper_id": "PMC10511319",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41586-023-06531-5",
+    "pmid": "37704725",
+    "pmcid": "PMC10511319",
+    "title": "Bacterial pathogens deliver water- and solute-permeable channels to plant cells",
+    "authors": [
+      "Kinya Nomura",
+      "Felipe Andreazza",
+      "Jie Cheng",
+      "Ke Dong",
+      "Pei Zhou",
+      "Sheng Yang He"
+    ],
+    "journal": "Nature",
+    "pub_date": "2023-09-13",
+    "pub_year": 2023,
+    "effector_names": [
+      "DspE",
+      "AvrE"
+    ],
+    "bacterial_species": "Erwinia amylovora strain Ea273; Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "pear (Pyrus)",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Xenopus laevis oocyte two-electrode voltage clamp (TEVC)",
+      "Xenopus laevis oocyte swelling assay",
+      "Arabidopsis thaliana DEX::his-avrE leaf protoplast swelling assay"
+    ],
+    "host_targets_or_substrates": [
+      "plasma membrane",
+      "water and ions (including Cl-)"
+    ],
+    "biochemical_activity_or_function": "Water- and ion-permeable transmembrane channel activity",
+    "experimental_methods": [
+      "two-electrode voltage clamp (TEVC)",
+      "ion replacement",
+      "hypoosmotic swelling assay",
+      "oocyte surface biotinylation"
+    ],
+    "key_claim": "Expression of E. amylovora DspE or Pst DC3000 AvrE in Xenopus oocytes conducts inward and outward ion currents (reversal potential around -25 mV, sensitive to Cl- replacement with MES- but not niflumic acid or fipronil) and induces hypoosmotic cell swelling and bursting, while AvrE also enhances swelling in Arabidopsis leaf protoplasts.",
+    "quantitative_or_control_evidence": "TEVC used 0.01 ng dspE or 0.1 ng avrE cRNA per oocyte (n=5); swelling/burst used 2 ng dspE or 20 ng avrE cRNA shifted from 200 mOsm to 40 mOsm (n=5; resting potential depolarized from -22.04 mV to -0.18 mV for 2 ng DspE and -23.24 mV to -0.1 mV for 20 ng AvrE at 24 h); Arabidopsis protoplasts n=24.",
+    "section_locator": "DspE and AvrE currents in Xenopus oocytes; DspE and AvrE induce cell swelling, Figure 2b-d, Extended Data Figures 3-5, Extended Data Table 1, pages 2-3, 14-16, 21",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC10511319",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10511319/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "both DspE- and AvrE-expressing oocytes markedly swelled (Fig. 2d) and eventually burst (Supplementary Videos 1 and 2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "both DspE- and AvrE-expressing oocytes markedly swelled (Fig. 2d) and eventually burst (Supplementary Videos 1 and 2).",
+          "page_number": 2,
+          "box": {
+            "x": 0.5109,
+            "y": 0.8053,
+            "width": 0.4353,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.8464,
+              "y": 0.8053,
+              "width": 0.0998,
+              "height": 0.0179
+            },
+            {
+              "x": 0.5109,
+              "y": 0.8188,
+              "width": 0.4353,
+              "height": 0.0179
+            },
+            {
+              "x": 0.5109,
+              "y": 0.8324,
+              "width": 0.2463,
+              "height": 0.0179
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "DspE and AvrE",
+          "normalized": [
+            "DspE",
+            "AvrE"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.0633,
+            "y": 0.7327,
+            "width": 0.1187,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.7327,
+              "width": 0.1187,
+              "height": 0.0205
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "DspE from E. amylovora",
+          "normalized": "Erwinia amylovora strain Ea273; Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 1,
+          "box": {
+            "x": 0.7476,
+            "y": 0.8324,
+            "width": 0.163,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.7476,
+              "y": 0.8324,
+              "width": 0.163,
+              "height": 0.018
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "inward currents and outward currents at negative and positive test potentials, respectively, were detected from oocytes injected with dspE or avrE complementary RNA (cRNA).",
+          "page_number": 2,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8053,
+            "width": 0.4361,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.8053,
+              "width": 0.4352,
+              "height": 0.0179
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8188,
+              "width": 0.4361,
+              "height": 0.018
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8324,
+              "width": 0.2354,
+              "height": 0.018
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The reversal potentials for DspE and AvrE channels are approximately −25 mV.",
+          "page_number": 2,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8324,
+            "width": 0.4356,
+            "height": 0.0315
+          },
+          "rects": [
+            {
+              "x": 0.2939,
+              "y": 0.8324,
+              "width": 0.205,
+              "height": 0.0179
+            },
+            {
+              "x": 0.0633,
+              "y": 0.846,
+              "width": 0.2934,
+              "height": 0.0179
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10511319-C3",
+    "paper_id": "PMC10511319",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41586-023-06531-5",
+    "pmid": "37704725",
+    "pmcid": "PMC10511319",
+    "title": "Bacterial pathogens deliver water- and solute-permeable channels to plant cells",
+    "authors": [
+      "Kinya Nomura",
+      "Felipe Andreazza",
+      "Jie Cheng",
+      "Ke Dong",
+      "Pei Zhou",
+      "Sheng Yang He"
+    ],
+    "journal": "Nature",
+    "pub_date": "2023-09-13",
+    "pub_year": 2023,
+    "effector_names": [
+      "DspE",
+      "AvrE"
+    ],
+    "bacterial_species": "Erwinia amylovora strain Ea273; Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "pear (Pyrus)",
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Xenopus laevis oocyte dye uptake assay",
+      "in vitro soybean liposome reconstitution assay"
+    ],
+    "host_targets_or_substrates": [
+      "small-molecule solutes (< 15-20 A pore cutoff)"
+    ],
+    "biochemical_activity_or_function": "Autonomous size-selective small-molecule channel permeation",
+    "experimental_methods": [
+      "fluorescent dye uptake assay",
+      "liposome reconstitution",
+      "carboxyfluorescein release assay"
+    ],
+    "key_claim": "DspE and AvrE form size-selective channels that allow fluorescein (332 Da, ~7 A) entry into Xenopus oocytes while excluding eGFP (27 kDa, ~30 A), and purified DspE alone reconstituted into soybean liposomes suffices to release carboxyfluorescein (376 Da) while excluding FITC-polysucrose 40 (30-50 kDa, ~80 A).",
+    "quantitative_or_control_evidence": "Fluorescein entered DspE-expressing (P=0.002 vs water) and AvrE-expressing (P=0.003 vs water) oocytes (n=5), whereas eGFP did not (P=0.966); 0.15 uM WT DspE triggered time-dependent carboxyfluorescein release from liposomes in contrast to buffer and DspE(delta-beta-barrel) controls.",
+    "section_locator": "DspE channel size selectivity, Figure 2e-h, Extended Data Figure 5d, pages 3-4, 16",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC10511319",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10511319/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "fluorescein entered oocytes expressing DspE or AvrE, whereas eGFP could not, consistent with the predicted AvrE/DspE channel diameter.",
+      "fields": {
+        "key_claim": {
+          "target_text": "fluorescein entered oocytes expressing DspE or AvrE, whereas eGFP could not, consistent with the predicted AvrE/DspE channel diameter.",
+          "page_number": 3,
+          "box": {
+            "x": 0.5109,
+            "y": 0.8596,
+            "width": 0.4353,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.7616,
+              "y": 0.8596,
+              "width": 0.1846,
+              "height": 0.0179
+            },
+            {
+              "x": 0.5109,
+              "y": 0.8732,
+              "width": 0.4352,
+              "height": 0.0179
+            },
+            {
+              "x": 0.5109,
+              "y": 0.8868,
+              "width": 0.2763,
+              "height": 0.0179
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "DspE or AvrE",
+          "normalized": [
+            "DspE",
+            "AvrE"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.5851,
+            "y": 0.8732,
+            "width": 0.0945,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.5851,
+              "y": 0.8732,
+              "width": 0.0945,
+              "height": 0.0179
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "E. amylovora strain Ea273",
+          "normalized": "Erwinia amylovora strain Ea273; Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 7,
+          "box": {
+            "x": 0.0633,
+            "y": 0.1256,
+            "width": 0.1676,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.1256,
+              "width": 0.1676,
+              "height": 0.018
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "in vitro reconstitution of DspE was sufficient to cause time-dependent release of carboxyfluorescein (molecular mass of 376 Da) encapsulated within soybean liposomes",
+          "page_number": 3,
+          "box": {
+            "x": 0.5109,
+            "y": 0.9004,
+            "width": 0.4354,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.9004,
+              "width": 0.4354,
+              "height": 0.0179
+            },
+            {
+              "x": 0.5109,
+              "y": 0.914,
+              "width": 0.4351,
+              "height": 0.0179
+            },
+            {
+              "x": 0.5109,
+              "y": 0.9276,
+              "width": 0.173,
+              "height": 0.0179
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "no time-dependent release of large molecules, such as fluorescein isothiocyanate–polysucrose 40 (molecular mass of 30–50 kDa with an estimated diameter of 80 Å), was observed (Extended Data Fig. 5d).",
+          "page_number": 4,
+          "box": {
+            "x": 0.0633,
+            "y": 0.6014,
+            "width": 0.4355,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.6014,
+              "width": 0.4355,
+              "height": 0.0179
+            },
+            {
+              "x": 0.0633,
+              "y": 0.615,
+              "width": 0.435,
+              "height": 0.0179
+            },
+            {
+              "x": 0.0633,
+              "y": 0.6285,
+              "width": 0.4352,
+              "height": 0.0179
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10511319-C4",
+    "paper_id": "PMC10511319",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41586-023-06531-5",
+    "pmid": "37704725",
+    "pmcid": "PMC10511319",
+    "title": "Bacterial pathogens deliver water- and solute-permeable channels to plant cells",
+    "authors": [
+      "Kinya Nomura",
+      "Felipe Andreazza",
+      "Jie Cheng",
+      "Ke Dong",
+      "Pei Zhou",
+      "Sheng Yang He"
+    ],
+    "journal": "Nature",
+    "pub_date": "2023-09-13",
+    "pub_year": 2023,
+    "effector_names": [
+      "DspE"
+    ],
+    "bacterial_species": "Erwinia amylovora strain Ea273",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "pear (Pyrus)"
+    ],
+    "assay_systems": [
+      "Xenopus laevis oocyte TEVC and swelling assay",
+      "oocyte surface biotinylation",
+      "in vitro soybean liposome reconstitution assay",
+      "Nicotiana benthamiana Agrobacterium transient expression"
+    ],
+    "host_targets_or_substrates": [
+      "plasma membrane"
+    ],
+    "biochemical_activity_or_function": "Beta-barrel-dependent membrane anchoring and water-soaking virulence activity",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "surface biotinylation",
+      "TEVC",
+      "oocyte swelling",
+      "liposome dye release",
+      "Agrobacterium-mediated transient expression"
+    ],
+    "key_claim": "Deletion of the DspE beta-barrel (delta-1278-1566 + delta-1649-1813) or triple substitution of outward-facing hydrophobic residues (L1776E/L1777E/L1778E) abolishes oocyte surface biotinylation, currents, swelling, liposome dye release, and water-soaking in Nicotiana benthamiana, whereas inward-facing K1399E/K1401E only partially reduces activity.",
+    "quantitative_or_control_evidence": "At 0.01 ng cRNA all mutant DspE proteins failed to induce currents (n=5); at 10-fold higher cRNA (0.1 ng), K1399E/K1401E retained partial currents and caused delayed water-soaking in N. benthamiana, whereas delta-beta-barrel and L1776E/L1777E/L1778E lost surface biotinylation and water-soaking completely.",
+    "section_locator": "Mutational analysis of the DspE channel, Extended Data Figures 4a and 6a-c, Methods, pages 4, 7, 15, 17",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC10511319",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10511319/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "triple substitution of three conserved hydrophobic, outward-facing residues (L1776, L1777 and L1778) of the predicted transmembrane region of DspE (location indicated by the orange asterisk in Fig. 1c) also abolished the DspE activities (Extended Data Fig. 6).",
+      "fields": {
+        "key_claim": {
+          "target_text": "DspE(Δβ-barrel) failed to induce water-soaking symptoms in Nicotiana benthamiana leaves, conduct ion currents, cause oocyte swelling or allow fluorescein release in the liposome assay (Fig. 2h and Extended Data Fig. 6).",
+          "page_number": 4,
+          "box": {
+            "x": 0.0633,
+            "y": 0.6965,
+            "width": 0.4353,
+            "height": 0.0587
+          },
+          "rects": [
+            {
+              "x": 0.2923,
+              "y": 0.6965,
+              "width": 0.2061,
+              "height": 0.0179
+            },
+            {
+              "x": 0.0633,
+              "y": 0.7101,
+              "width": 0.4353,
+              "height": 0.018
+            },
+            {
+              "x": 0.0633,
+              "y": 0.7237,
+              "width": 0.4353,
+              "height": 0.0179
+            },
+            {
+              "x": 0.0633,
+              "y": 0.7373,
+              "width": 0.3097,
+              "height": 0.0179
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "DspE(Δβ-barrel)",
+          "normalized": [
+            "DspE"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.1841,
+            "y": 0.8053,
+            "width": 0.1077,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.1841,
+              "y": 0.8053,
+              "width": 0.1077,
+              "height": 0.0179
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "E. amylovora strain Ea273",
+          "normalized": "Erwinia amylovora strain Ea273",
+          "page_number": 7,
+          "box": {
+            "x": 0.0633,
+            "y": 0.1256,
+            "width": 0.1676,
+            "height": 0.018
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.1256,
+              "width": 0.1676,
+              "height": 0.018
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Surface biotinylation of oocytes expressing DspE(Δβ-barrel) and DspE(L1776E/L1777E/L1778E) showed that they are no longer accessible by surface biotinylation",
+          "page_number": 4,
+          "box": {
+            "x": 0.0633,
+            "y": 0.7917,
+            "width": 0.4359,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.337,
+              "y": 0.7917,
+              "width": 0.1621,
+              "height": 0.0179
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8053,
+              "width": 0.4353,
+              "height": 0.0179
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8188,
+              "width": 0.4098,
+              "height": 0.0179
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "charge-reversal double substitution at K1399 and K1401, two inward-facing residues of the β-barrel",
+          "page_number": 4,
+          "box": {
+            "x": 0.0633,
+            "y": 0.846,
+            "width": 0.4355,
+            "height": 0.0315
+          },
+          "rects": [
+            {
+              "x": 0.1913,
+              "y": 0.846,
+              "width": 0.3075,
+              "height": 0.0179
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8596,
+              "width": 0.3006,
+              "height": 0.0179
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10511319-C5",
+    "paper_id": "PMC10511319",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41586-023-06531-5",
+    "pmid": "37704725",
+    "pmcid": "PMC10511319",
+    "title": "Bacterial pathogens deliver water- and solute-permeable channels to plant cells",
+    "authors": [
+      "Kinya Nomura",
+      "Felipe Andreazza",
+      "Jie Cheng",
+      "Ke Dong",
+      "Pei Zhou",
+      "Sheng Yang He"
+    ],
+    "journal": "Nature",
+    "pub_date": "2023-09-13",
+    "pub_year": 2023,
+    "effector_names": [
+      "DspE",
+      "AvrE"
+    ],
+    "bacterial_species": "Erwinia amylovora strain Ea273; Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "pear (Pyrus)"
+    ],
+    "assay_systems": [
+      "Xenopus laevis oocyte TEVC, swelling, and dye uptake assays",
+      "in vitro soybean liposome reconstitution assay",
+      "Arabidopsis thaliana Col-0 bacterial infection",
+      "immature pear fruit bacterial infection",
+      "in vitro LB agar bacterial growth assay"
+    ],
+    "host_targets_or_substrates": [
+      "plasma membrane"
+    ],
+    "biochemical_activity_or_function": "PAMAM dendrimer G1-sensitive channel activity required for bacterial virulence in planta",
+    "experimental_methods": [
+      "chemical channel inhibition",
+      "liposome dose-response IC50 assay",
+      "bacterial CFU counting",
+      "PR1 immunoblotting",
+      "in vitro growth assay"
+    ],
+    "key_claim": "PAMAM dendrimer G1 (22 A diameter) inhibits DspE and AvrE channel activities in oocytes and liposomes (IC50 = 31 uM) and suppresses both AvrE-dependent Pst DC3000 delta-hopM1 multiplication in Arabidopsis (50 nM) and DspE-dependent E. amylovora Ea273 fire blight on immature pear fruits (10 uM) without inducing PR1 or inhibiting bacterial growth in vitro.",
+    "quantitative_or_control_evidence": "At 10 mM G1 (50 mV pulse), currents were inhibited 71% (DspE) and 93% (AvrE); 5 mM G1 inhibited baseline swelling by 76% (DspE) and 89% (AvrE) and fluorescein uptake by 79% (DspE); liposome dye release IC50 = 31 uM (n=3-4 batches); in Arabidopsis delta-M strain, 50 nM G1 significantly reduced CFUs at day 3 (P < 0.001, n=3).",
+    "section_locator": "Inhibitors of DspE and AvrE channels; PAMAM G1 inhibits bacterial infection, Figures 3a-g and 4a-d, Extended Data Figure 7, pages 4-5, 18",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC10511319",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10511319/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Fitting of the dye release yielded an IC50 value of 31 µM for G1 (Fig. 3g).",
+      "fields": {
+        "key_claim": {
+          "target_text": "G1 completely inhibited E. amylovora infection of highly susceptible pear fruits, phenocopying the dspE mutant of E. amylovora",
+          "page_number": 5,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8596,
+            "width": 0.4354,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.1513,
+              "y": 0.8596,
+              "width": 0.3474,
+              "height": 0.018
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8732,
+              "width": 0.4353,
+              "height": 0.018
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "DspE and AvrE",
+          "normalized": [
+            "DspE",
+            "AvrE"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5536,
+            "y": 0.6693,
+            "width": 0.2864,
+            "height": 0.0179
+          },
+          "rects": [
+            {
+              "x": 0.5536,
+              "y": 0.6693,
+              "width": 0.0393,
+              "height": 0.0179
+            },
+            {
+              "x": 0.6416,
+              "y": 0.6693,
+              "width": 0.0308,
+              "height": 0.0179
+            },
+            {
+              "x": 0.8039,
+              "y": 0.6693,
+              "width": 0.036,
+              "height": 0.0179
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "E. amylovora or Pst DC3000",
+          "normalized": "Erwinia amylovora strain Ea273; Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 5,
+          "box": {
+            "x": 0.299,
+            "y": 0.3631,
+            "width": 0.0859,
+            "height": 0.5145
+          },
+          "rects": [
+            {
+              "x": 0.3021,
+              "y": 0.3631,
+              "width": 0.0755,
+              "height": 0.016
+            },
+            {
+              "x": 0.299,
+              "y": 0.8596,
+              "width": 0.0859,
+              "height": 0.018
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "G1 effectively inhibited Pst DC3000 infection of Arabidopsis in an AvrE-dependent manner",
+          "page_number": 5,
+          "box": {
+            "x": 0.0633,
+            "y": 0.7101,
+            "width": 0.4359,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.3247,
+              "y": 0.7101,
+              "width": 0.1746,
+              "height": 0.018
+            },
+            {
+              "x": 0.0633,
+              "y": 0.7237,
+              "width": 0.4019,
+              "height": 0.018
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "reaching 71% inhibition on the DspE channel and 93% inhibition on the AvrE channel, respectively, at 10 mM G1 at 50 mV test pulse (Fig. 3a,b)",
+          "page_number": 4,
+          "box": {
+            "x": 0.5109,
+            "y": 0.6557,
+            "width": 0.4353,
+            "height": 0.0451
+          },
+          "rects": [
+            {
+              "x": 0.7915,
+              "y": 0.6557,
+              "width": 0.1547,
+              "height": 0.0179
+            },
+            {
+              "x": 0.5109,
+              "y": 0.6693,
+              "width": 0.3859,
+              "height": 0.0179
+            },
+            {
+              "x": 0.5519,
+              "y": 0.6829,
+              "width": 0.2734,
+              "height": 0.0179
+            }
+          ]
+        }
+      }
+    }
+  }
+]

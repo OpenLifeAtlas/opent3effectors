@@ -1,0 +1,444 @@
+[
+  {
+    "claim_id": "PMC2147050-C1",
+    "paper_id": "PMC2147050",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pone.0001375",
+    "pmid": "18167536",
+    "pmcid": "PMC2147050",
+    "title": "Structural requirements for Yersinia YopJ inhibition of MAP kinase pathways.",
+    "authors": [
+      "Yi-Heng Hao",
+      "Yong Wang",
+      "Dara Burdette",
+      "Sohini Mukherjee",
+      "Gladys Keitany",
+      "Elizabeth Goldsmith",
+      "Kim Orth"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2008-01-02",
+    "pub_year": 2008,
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae BY4741 pbs2Delta growth assay"
+    ],
+    "host_targets_or_substrates": [
+      "Pbs2"
+    ],
+    "biochemical_activity_or_function": "Inhibits eukaryotic MAPK kinase activation upstream of phospho-mimic Pbs2 and downstream of MKKK Ssk2 in a catalytic-cysteine (C172)-dependent manner",
+    "experimental_methods": [
+      "yeast epistasis growth assay",
+      "site-directed mutagenesis",
+      "serial dilution plating"
+    ],
+    "key_claim": "Yersinia YopJ blocks the yeast HOG MAPK pathway in a C172-dependent manner, arresting growth on 1 M sorbitol, rescuing constitutive Ssk2DeltaN growth arrest, and failing to inhibit phospho-mimic Pbs2(S514D) or Pbs2(T518D).",
+    "quantitative_or_control_evidence": "Wild-type YopJ arrests growth on galactose plus 1 M sorbitol whereas empty vector and catalytically inactive YopJ-C172A grow; phospho-mimic Pbs2(S514D) and Pbs2(T518D) both grow in the presence of 1 M sorbitol and YopJ.",
+    "section_locator": "Results, Figure 1A-B, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2147050",
+      "file_path": "t3epedia/downloads/PMC2147050/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "We observed that both mutants grow in the presence of 1M sorbitol and YopJ (Figure 1B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "growth of yeast expressing YopJ is arrested when grown on galactose/sorbitol plates",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "YopJ",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia",
+          "normalized": "Yersinia",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Pbs2(S514D) or Pbs2(T518D)",
+          "normalized": [
+            "Pbs2"
+          ],
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "catalytically inactive YopJ-C172A mutant",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2147050-C2",
+    "paper_id": "PMC2147050",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pone.0001375",
+    "pmid": "18167536",
+    "pmcid": "PMC2147050",
+    "title": "Structural requirements for Yersinia YopJ inhibition of MAP kinase pathways.",
+    "authors": [
+      "Yi-Heng Hao",
+      "Yong Wang",
+      "Dara Burdette",
+      "Sohini Mukherjee",
+      "Gladys Keitany",
+      "Elizabeth Goldsmith",
+      "Kim Orth"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2008-01-02",
+    "pub_year": 2008,
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid assay (L40 strain)",
+      "in vitro acetylation assay (recombinant proteins, 14C-acetyl-CoA)"
+    ],
+    "host_targets_or_substrates": [
+      "Pbs2"
+    ],
+    "biochemical_activity_or_function": "Ser/Thr acetyltransferase that binds Pbs2 independently of activation-loop charge or C172 and acetylates the activation-loop SXXXT motif (Ser514 and Thr518)",
+    "experimental_methods": [
+      "yeast two-hybrid",
+      "site-directed mutagenesis",
+      "in vitro acetylation assay",
+      "autoradiography"
+    ],
+    "key_claim": "YopJ binds wild-type, inactive (S514A;T518A), and activated (S514D;T518D) Pbs2 regardless of YopJ C172A mutation, and directly acetylates the Pbs2 kinase domain (aa 331-668) on Ser514 and Thr518 of its activation-loop SXXXT motif.",
+    "quantitative_or_control_evidence": "Single Pbs2 Ser514Ala or Thr518Ala mutants remain acetylated by YopJ in vitro (1 h at 30 C with 14C-labeled acetyl-CoA), whereas the double mutant Pbs2 (Ser514Ala;Thr518Ala) is no longer acetylated; YopJ(C172A) fails to acetylate wild-type Pbs2.",
+    "section_locator": "Results, Figure 1C-D, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2147050",
+      "file_path": "t3epedia/downloads/PMC2147050/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "double mutation in Pbs2 (Ser514Ala;Thr518Ala) produced a substrate that is no longer acetylated by YopJ",
+      "fields": {
+        "key_claim": {
+          "target_text": "the Pbs2 kinase domain (331–668 aa) is a substrate for YopJ acetylation (Figure 1D).",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "YopJ",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia",
+          "normalized": "Yersinia",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Pbs2 kinase domain",
+          "normalized": [
+            "Pbs2"
+          ],
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "acetylating the serine and threonine residues in the MKK activation loop",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "either the Ser514 or Thr518 to an alanine results in a substrate that can be acetylated by YopJ",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2147050-C3",
+    "paper_id": "PMC2147050",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pone.0001375",
+    "pmid": "18167536",
+    "pmcid": "PMC2147050",
+    "title": "Structural requirements for Yersinia YopJ inhibition of MAP kinase pathways.",
+    "authors": [
+      "Yi-Heng Hao",
+      "Yong Wang",
+      "Dara Burdette",
+      "Sohini Mukherjee",
+      "Gladys Keitany",
+      "Elizabeth Goldsmith",
+      "Kim Orth"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2008-01-02",
+    "pub_year": 2008,
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae BY4741 pbs2Delta random mutagenesis screen",
+      "in vitro kinase assay (immunopurified HA-Pbs2 with MBP)",
+      "HEK293 cell transfection"
+    ],
+    "host_targets_or_substrates": [
+      "Pbs2",
+      "MKK1 (MEK1)"
+    ],
+    "biochemical_activity_or_function": "Inhibition of MKK activation can be bypassed without blocking YopJ binding or acetylation by mutating a conserved beta4-strand tyrosine (Pbs2 Y422H/Y423; MKK1 Y130H) that increases basal kinase activity",
+    "experimental_methods": [
+      "random PCR mutagenesis screen",
+      "yeast two-hybrid",
+      "in vitro acetylation assay",
+      "immunoprecipitation",
+      "in vitro kinase assay",
+      "immunoblotting"
+    ],
+    "key_claim": "The Pbs2 suppressor mutant P1 (conserved beta4-strand tyrosine, labeled Y422H in Figures 2C/5A and Y423 in text) retains YopJ binding and acetylation yet bypasses YopJ inhibition via elevated basal kinase activity, and the analogous human MKK1 Y130H (M1) mutant shows increased basal ERK phosphorylation in HEK293 cells.",
+    "quantitative_or_control_evidence": "80 suppressor clones recovered from 9x10^4 transformants screened (24 with single kinase-domain mutations); P1 grows in 1 M sorbitol with YopJ even when co-expressed with endogenous Pbs2, and shows higher unstimulated MBP phosphorylation than wild-type Pbs2; MKK1 Y130H retains elevated phospho-ERK with EGF and YopJ compared to wild-type MKK1.",
+    "section_locator": "Results, Figures 2-5, pages 2, 4-6; Materials and Methods, page 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2147050",
+      "file_path": "t3epedia/downloads/PMC2147050/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "the P1 mutant protein, exhibits high basal kinase activity in the absence of stimulus when compared to wild-type Pbs2.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Mutation of the conserved tyrosine to a histidine in the mammalian MKK1 also resulted in high basal activity (Figure 5B).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "YopJ",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia",
+          "normalized": "Yersinia",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "mammalian MKK1 (Y130)",
+          "normalized": [
+            "Pbs2",
+            "MKK1 (MEK1)"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "A total 80 positive clones were identified, 24 of which had a single mutation within the Pbs2 kinase domain.",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2147050-C4",
+    "paper_id": "PMC2147050",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pone.0001375",
+    "pmid": "18167536",
+    "pmcid": "PMC2147050",
+    "title": "Structural requirements for Yersinia YopJ inhibition of MAP kinase pathways.",
+    "authors": [
+      "Yi-Heng Hao",
+      "Yong Wang",
+      "Dara Burdette",
+      "Sohini Mukherjee",
+      "Gladys Keitany",
+      "Elizabeth Goldsmith",
+      "Kim Orth"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2008-01-02",
+    "pub_year": 2008,
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid assay (L40 strain)",
+      "in vitro acetylation assay (recombinant proteins, 14C-acetyl-CoA)",
+      "Saccharomyces cerevisiae BY4741 pbs2Delta growth assay"
+    ],
+    "host_targets_or_substrates": [
+      "Pbs2",
+      "MKK1 (MEK1)"
+    ],
+    "biochemical_activity_or_function": "Requires binding to the APE-loop-facing side of the conserved G alpha-helix on MKK kinase domains to acetylate the activation loop",
+    "experimental_methods": [
+      "random PCR mutagenesis screen",
+      "alanine-scanning site-directed mutagenesis",
+      "yeast two-hybrid",
+      "in vitro acetylation assay"
+    ],
+    "key_claim": "Pbs2 suppressor P4 (conserved isoleucine to phenylalanine on the G alpha-helix) and alanine mutants P17 and P20 on the APE-loop-facing side of the G alpha-helix abolish both YopJ binding and in vitro acetylation, whereas opposite-face mutants P15 and P16 retain both; analogous mutations in human MKK1 (M4, M17, M20) disrupt YopJ binding.",
+    "quantitative_or_control_evidence": "P15, P16, P17, and P20 all rescue pbs2Delta hyperosmotic growth (Figure S1B), yet only P15 and P16 interact with and are acetylated by YopJ while P4, P17, and P20 show neither binding nor acetylation; P4 fails to suppress YopJ when co-expressed with endogenous Pbs2 (Figure S2).",
+    "section_locator": "Results, Figures 2-4 and 6, pages 2, 4-5, 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2147050",
+      "file_path": "t3epedia/downloads/PMC2147050/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Only the mutants that bound to YopJ, P15 and P16, were acetylated by YopJ (Figure 6B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The P17 and P20 mutants on the G a-helix of the kinase domain did not bind to YopJ and were not acetylated (Figure 6B).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "YopJ",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia",
+          "normalized": "Yersinia",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "similar mutants in MKK (M4, M5, M15, M16, M17, and M20)",
+          "normalized": [
+            "Pbs2",
+            "MKK1 (MEK1)"
+          ],
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Mutants P15 and P16, but not mutants P17 and P20, were able to interact with YopJ",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2147050-C5",
+    "paper_id": "PMC2147050",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pone.0001375",
+    "pmid": "18167536",
+    "pmcid": "PMC2147050",
+    "title": "Structural requirements for Yersinia YopJ inhibition of MAP kinase pathways.",
+    "authors": [
+      "Yi-Heng Hao",
+      "Yong Wang",
+      "Dara Burdette",
+      "Sohini Mukherjee",
+      "Gladys Keitany",
+      "Elizabeth Goldsmith",
+      "Kim Orth"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2008-01-02",
+    "pub_year": 2008,
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae BY4741 pbs2Delta growth assay",
+      "yeast two-hybrid assay (L40 strain)",
+      "in vitro acetylation assay (recombinant proteins, 14C-acetyl-CoA)"
+    ],
+    "host_targets_or_substrates": [
+      "Pbs2",
+      "MKK1 (MEK1)"
+    ],
+    "biochemical_activity_or_function": "Substrate-selectivity determinant: a bulky phenylalanine on the APE loop (mimicking IKKalpha) blocks YopJ docking and acetylation of the kinase",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "yeast two-hybrid",
+      "in vitro acetylation assay"
+    ],
+    "key_claim": "Introducing the IKKalpha-like phenylalanine substitution Pbs2(I531F) (mutant P10) on the APE loop preserves kinase complementation of pbs2Delta hyperosmotic sensitivity but prevents both YopJ binding and in vitro acetylation, and the analogous MKK1 mutant (M10) loses YopJ binding.",
+    "quantitative_or_control_evidence": "P10 rescues the hyperosmotic-sensitive phenotype of pbs2Delta (Figure S1B) yet shows no interaction with YopJ or YopJ(C/A) in yeast two-hybrid (Figure 6A) and no acetylation signal with YopJ and 14C-acetyl-CoA (Figure 6B); suppressor P5 (Pro to Leu at end of G alpha-helix) retains YopJ binding but shows reduced acetylation (Figures 4, 6B).",
+    "section_locator": "Results, Figures 4 and 6A-D, pages 5, 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2147050",
+      "file_path": "t3epedia/downloads/PMC2147050/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "P10 is unable to bind to or be acetylated by YopJ (Figure 6A and 6B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "We found that the P10 mutant was an active kinase because it was able to rescue the hyper-osmotic sensitive phenotype of pbs2D strain (Figure S1B) but P10 is unable to bind to or be acetylated by YopJ (Figure 6A and 6B).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "YopJ",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia",
+          "normalized": "Yersinia",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Pbs2 mutant containing Ile531Phe (labeled P10)",
+          "normalized": [
+            "Pbs2",
+            "MKK1 (MEK1)"
+          ],
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Although YopJ can bind to P5, we observed that YopJ inefficiently acetylated P5 when compared to the wild type Pbs2 kinase domain (Figure 4 and 6B).",
+          "page_number": 5
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,567 @@
+[
+  {
+    "claim_id": "PMC3836246-C1",
+    "paper_id": "PMC3836246",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/nature12524",
+    "pmid": "24025841",
+    "pmcid": "PMC3836246",
+    "title": "A type III effector antagonises death receptor signalling during bacterial gut infection",
+    "authors": [
+      "Jaclyn S Pearson",
+      "Cristina Giogha",
+      "Sze Ying Ong",
+      "Catherine L Kennedy",
+      "Michelle Kelly",
+      "Keith S Robinson",
+      "Tania Wong",
+      "Ashley Mansell",
+      "Patrice Riedmaier",
+      "Clare VL Oates",
+      "Ali Zaid",
+      "Sabrina Mühlen",
+      "Valerie F Crepin",
+      "Olivier Marches",
+      "Ching-Seng Ang",
+      "Nicholas A Williamson",
+      "Lorraine A O’Reilly",
+      "Aleksandra Bankovacki",
+      "Ueli Nachbur",
+      "Giuseppe Infusini",
+      "Andrew I Webb",
+      "John Silke",
+      "Andreas Strasser",
+      "Gad Frankel",
+      "Elizabeth L Hartland"
+    ],
+    "journal": "Nature",
+    "pub_date": "2013-09-12",
+    "pub_year": 2013,
+    "effector_names": [
+      "NleB1"
+    ],
+    "bacterial_species": "Escherichia coli EPEC strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid assay (Saccharomyces cerevisiae AH109/Y187 and PJ69-4A)",
+      "HEK293T cell transfection (GFP-Trap co-IP)",
+      "native host epithelial cell infection (HeLa cells)"
+    ],
+    "host_targets_or_substrates": [
+      "FADD",
+      "TRADD",
+      "RIPK1"
+    ],
+    "biochemical_activity_or_function": "Binds the death domains (DD) of host death receptor signalling proteins FADD, TRADD, and RIPK1.",
+    "experimental_methods": [
+      "yeast two-hybrid screening",
+      "beta-galactosidase assay",
+      "GFP-Trap co-immunoprecipitation",
+      "anti-HA co-immunoprecipitation"
+    ],
+    "key_claim": "EPEC E2348/69 T3SS effector NleB1 binds host death domain proteins FADD, TRADD, and RIPK1 via their death domains in yeast two-hybrid assays, transfected HEK293T cells, and EPEC-infected HeLa cells.",
+    "quantitative_or_control_evidence": "FADD and RIPK1 recovered multiple times in HeLa cDNA library yeast two-hybrid screen; beta-galactosidase activity measured in at least three independent experiments performed in triplicate; GFP-Trap and anti-HA co-IPs performed as at least three biological replicates with FADDΔDD control lacking the death domain.",
+    "section_locator": "Results, Figure 1a-d, pages 2, 18-19",
+    "data_accessions_or_code": [
+      "GenBank:CAS10779"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC3836246",
+      "file_path": "t3epedia/downloads/PMC3836246/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "FADD-FLAG, TRADD-FLAG and RIPK1-FLAG co-purified with a GFP-NleB1 fusion protein",
+      "fields": {
+        "key_claim": {
+          "target_text": "FADD-FLAG, TRADD-FLAG and RIPK1-FLAG co-purified with a GFP-NleB1 fusion protein",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "T3SS effector NleB1",
+          "normalized": [
+            "NleB1"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "EPEC E2348/69",
+          "normalized": "Escherichia coli EPEC strain E2348/69",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "at least three independent experiments performed in triplicate",
+          "page_number": 18
+        },
+        "host_targets_or_substrates": {
+          "target_text": "FADD-FLAG, TRADD-FLAG and RIPK1-FLAG",
+          "normalized": [
+            "FADD",
+            "TRADD",
+            "RIPK1"
+          ],
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "DD of FADD was required for binding to NleB1",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3836246-C2",
+    "paper_id": "PMC3836246",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/nature12524",
+    "pmid": "24025841",
+    "pmcid": "PMC3836246",
+    "title": "A type III effector antagonises death receptor signalling during bacterial gut infection",
+    "authors": [
+      "Jaclyn S Pearson",
+      "Cristina Giogha",
+      "Sze Ying Ong",
+      "Catherine L Kennedy",
+      "Michelle Kelly",
+      "Keith S Robinson",
+      "Tania Wong",
+      "Ashley Mansell",
+      "Patrice Riedmaier",
+      "Clare VL Oates",
+      "Ali Zaid",
+      "Sabrina Mühlen",
+      "Valerie F Crepin",
+      "Olivier Marches",
+      "Ching-Seng Ang",
+      "Nicholas A Williamson",
+      "Lorraine A O’Reilly",
+      "Aleksandra Bankovacki",
+      "Ueli Nachbur",
+      "Giuseppe Infusini",
+      "Andrew I Webb",
+      "John Silke",
+      "Andreas Strasser",
+      "Gad Frankel",
+      "Elizabeth L Hartland"
+    ],
+    "journal": "Nature",
+    "pub_date": "2013-09-12",
+    "pub_year": 2013,
+    "effector_names": [
+      "NleB1"
+    ],
+    "bacterial_species": "Escherichia coli EPEC strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell transfection",
+      "MTT cell viability assay",
+      "immunoblotting",
+      "immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "caspase-8"
+    ],
+    "biochemical_activity_or_function": "Inhibits extrinsic FasL-induced cell death and caspase-8 proteolytic activation (p43/41 and p18) without blocking tunicamycin-induced intrinsic apoptosis (caspase-3 cleavage).",
+    "experimental_methods": [
+      "transient transfection",
+      "MTT reduction assay",
+      "immunoblotting for cleaved caspase-8",
+      "immunofluorescence microscopy"
+    ],
+    "key_claim": "Ectopic expression of GFP-NleB1 in HeLa cells preserves mitochondrial activity after FasL treatment and substantially reduces FasL-induced caspase-8 cleavage, without affecting tunicamycin-induced caspase-3 cleavage.",
+    "quantitative_or_control_evidence": "MTT absorbance at 540 nm from three independent experiments performed in triplicate (*P < 0.0001, unpaired two-tailed t-test) comparing GFP-NleB1 vs. pEGFP or GFP-NleB2; tunicamycin (5 μg/mL, 18 h) intrinsic apoptosis control showed comparable cleaved caspase-3 across untransfected, GFP, and GFP-NleB1 cells.",
+    "section_locator": "Results, Figure 1e-f, pages 2-3, 19",
+    "data_accessions_or_code": [
+      "GenBank:CAS10779"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC3836246",
+      "file_path": "t3epedia/downloads/PMC3836246/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "FasL-induced caspase-8 cleavage was substantially reduced in HeLa cells transfected with pGFP-NleB1",
+      "fields": {
+        "key_claim": {
+          "target_text": "FasL-induced caspase-8 cleavage was substantially reduced in HeLa cells transfected with pGFP-NleB1",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "pGFP-NleB1",
+          "normalized": [
+            "NleB1"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "EPEC E2348/69",
+          "normalized": "Escherichia coli EPEC strain E2348/69",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "*P < 0.0001, unpaired, two",
+          "page_number": 19
+        },
+        "host_targets_or_substrates": {
+          "target_text": "cleaved caspase-8",
+          "normalized": [
+            "caspase-8"
+          ],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "NleB1 had no effect on activation of the intrinsic apoptotic pathway",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3836246-C3",
+    "paper_id": "PMC3836246",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/nature12524",
+    "pmid": "24025841",
+    "pmcid": "PMC3836246",
+    "title": "A type III effector antagonises death receptor signalling during bacterial gut infection",
+    "authors": [
+      "Jaclyn S Pearson",
+      "Cristina Giogha",
+      "Sze Ying Ong",
+      "Catherine L Kennedy",
+      "Michelle Kelly",
+      "Keith S Robinson",
+      "Tania Wong",
+      "Ashley Mansell",
+      "Patrice Riedmaier",
+      "Clare VL Oates",
+      "Ali Zaid",
+      "Sabrina Mühlen",
+      "Valerie F Crepin",
+      "Olivier Marches",
+      "Ching-Seng Ang",
+      "Nicholas A Williamson",
+      "Lorraine A O’Reilly",
+      "Aleksandra Bankovacki",
+      "Ueli Nachbur",
+      "Giuseppe Infusini",
+      "Andrew I Webb",
+      "John Silke",
+      "Andreas Strasser",
+      "Gad Frankel",
+      "Elizabeth L Hartland"
+    ],
+    "journal": "Nature",
+    "pub_date": "2013-09-12",
+    "pub_year": 2013,
+    "effector_names": [
+      "NleB1"
+    ],
+    "bacterial_species": "Escherichia coli EPEC strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro biochemical assay (purified recombinant GST-NleB1 and His-FADD)",
+      "LC-MS intact protein and CID/ETD MS/MS peptide sequencing",
+      "HeLa cell transfection"
+    ],
+    "host_targets_or_substrates": [
+      "FADD (Arg117)"
+    ],
+    "biochemical_activity_or_function": "N-GlcNAc transferase that catalyses single GlcNAc modification of Arg117 in the death domain of FADD using UDP-GlcNAc.",
+    "experimental_methods": [
+      "in vitro GlcNAcylation assay",
+      "anti-GlcNAc (CTD110.6) immunoblotting",
+      "intact protein LC-MS",
+      "LC-MS/MS (CID and ETD) peptide sequencing",
+      "site-directed mutagenesis (FADD R117A/S122A and NleB1AAA)"
+    ],
+    "key_claim": "Purified GST-NleB1, but not catalytic mutant NleB1AAA, modifies recombinant His-FADD with a single N-linked GlcNAc specifically at Arg117 in the death domain in the presence of 1 mM UDP-GlcNAc, and this enzymatic activity is required to inhibit FasL-induced caspase-8 activation.",
+    "quantitative_or_control_evidence": "Intact protein LC-MS showed FADD = 28016.70 Da (12 ppm) shifted to FADD + GlcNAc = 28219.04 Da (19 ppm); CID spectrum localized HexNAc to FADD115-125 (LARELKVSEAK, M3+ = 482.9440, 0.83 ppm) at Arg117; confirmed by FADD R117A (abolished) vs. S122A (retained) and NleB1AAA catalytic mutant control (in vitro assay: 3 technical replicates; MS: 2 technical replicates).",
+    "section_locator": "Results, Figure 2a-d, pages 3, 20",
+    "data_accessions_or_code": [
+      "GenBank:CAS10779"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC3836246",
+      "file_path": "t3epedia/downloads/PMC3836246/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "unambiguously identified Arg117 as the site of N-GlcNAcylation",
+      "fields": {
+        "key_claim": {
+          "target_text": "unambiguously identified Arg117 as the site of N-GlcNAcylation",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "GST-NleB1",
+          "normalized": [
+            "NleB1"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "EPEC E2348/69",
+          "normalized": "Escherichia coli EPEC strain E2348/69",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "mass shift matching a single GlcNAc modification on FADD",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Intact protein LC-MS of His-FADD",
+          "normalized": [
+            "FADD (Arg117)"
+          ],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "NleB1 GlcNAc transferase activity was required",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3836246-C4",
+    "paper_id": "PMC3836246",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/nature12524",
+    "pmid": "24025841",
+    "pmcid": "PMC3836246",
+    "title": "A type III effector antagonises death receptor signalling during bacterial gut infection",
+    "authors": [
+      "Jaclyn S Pearson",
+      "Cristina Giogha",
+      "Sze Ying Ong",
+      "Catherine L Kennedy",
+      "Michelle Kelly",
+      "Keith S Robinson",
+      "Tania Wong",
+      "Ashley Mansell",
+      "Patrice Riedmaier",
+      "Clare VL Oates",
+      "Ali Zaid",
+      "Sabrina Mühlen",
+      "Valerie F Crepin",
+      "Olivier Marches",
+      "Ching-Seng Ang",
+      "Nicholas A Williamson",
+      "Lorraine A O’Reilly",
+      "Aleksandra Bankovacki",
+      "Ueli Nachbur",
+      "Giuseppe Infusini",
+      "Andrew I Webb",
+      "John Silke",
+      "Andreas Strasser",
+      "Gad Frankel",
+      "Elizabeth L Hartland"
+    ],
+    "journal": "Nature",
+    "pub_date": "2013-09-12",
+    "pub_year": 2013,
+    "effector_names": [
+      "NleB1",
+      "NleB2"
+    ],
+    "bacterial_species": "Escherichia coli EPEC strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "native host epithelial cell infection (HeLa cells)"
+    ],
+    "host_targets_or_substrates": [
+      "FAS DISC",
+      "caspase-8"
+    ],
+    "biochemical_activity_or_function": "T3SS-translocated NleB1 (distinct from paralogue NleB2) inhibits FasL- and TNF-induced caspase-8 activation, apoptosis, and canonical FAS DISC assembly in a GlcNAc transferase-dependent manner.",
+    "experimental_methods": [
+      "bacterial infection with deletion and complemented mutants (ΔescN, ΔnleB1, ΔnleB1/B2, pNleB1, pNleB2, pNleB1AAA)",
+      "immunoblotting",
+      "immunofluorescence microscopy",
+      "propidium iodide staining",
+      "FAS DISC co-immunoprecipitation"
+    ],
+    "key_claim": "During HeLa cell infection, T3SS-delivered NleB1 (but not NleB2 or catalytic mutant NleB1AAA) inhibits FasL- and TNF-induced caspase-8 activation, FasL-induced apoptosis measured by PI staining, and FasL-induced assembly of the FAS DISC complex.",
+    "quantitative_or_control_evidence": "Cleaved caspase-8 IF and PI staining each quantified from two independent experiments counting ~200 cells in triplicate (*P < 0.0001, one-way ANOVA); T3SS-deficient ΔescN, ΔnleB1, and ΔnleB1/B2 mutants failed to inhibit caspase-8 activation; complementing ΔnleB1/B2 with nleB1, but not nleB2, restored inhibition.",
+    "section_locator": "Results, Figures 2e-g and 3a-e, pages 3-4, 20-22",
+    "data_accessions_or_code": [
+      "GenBank:CAS10779",
+      "GenBank:CAS08589"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC3836246",
+      "file_path": "t3epedia/downloads/PMC3836246/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Complementation of the ΔnleB1/B2 mutant with nleB1 but not nleB2 restored the ability of EPEC to inhibit caspase-8 activation",
+      "fields": {
+        "key_claim": {
+          "target_text": "Complementation of the ΔnleB1/B2 mutant with nleB1 but not nleB2 restored the ability of EPEC to inhibit caspase-8 activation",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "ΔnleB1/B2 mutant with nleB1 but not nleB2",
+          "normalized": [
+            "NleB1",
+            "NleB2"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "EPEC E2348/69",
+          "normalized": "Escherichia coli EPEC strain E2348/69",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "from two independent experiments counting ~200 cells in triplicate",
+          "page_number": 20
+        },
+        "host_targets_or_substrates": {
+          "target_text": "inhibited FasL-induced DISC formation",
+          "normalized": [
+            "FAS DISC",
+            "caspase-8"
+          ],
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "required NleB1 GlcNAc transferase activity",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3836246-C5",
+    "paper_id": "PMC3836246",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/nature12524",
+    "pmid": "24025841",
+    "pmcid": "PMC3836246",
+    "title": "A type III effector antagonises death receptor signalling during bacterial gut infection",
+    "authors": [
+      "Jaclyn S Pearson",
+      "Cristina Giogha",
+      "Sze Ying Ong",
+      "Catherine L Kennedy",
+      "Michelle Kelly",
+      "Keith S Robinson",
+      "Tania Wong",
+      "Ashley Mansell",
+      "Patrice Riedmaier",
+      "Clare VL Oates",
+      "Ali Zaid",
+      "Sabrina Mühlen",
+      "Valerie F Crepin",
+      "Olivier Marches",
+      "Ching-Seng Ang",
+      "Nicholas A Williamson",
+      "Lorraine A O’Reilly",
+      "Aleksandra Bankovacki",
+      "Ueli Nachbur",
+      "Giuseppe Infusini",
+      "Andrew I Webb",
+      "John Silke",
+      "Andreas Strasser",
+      "Gad Frankel",
+      "Elizabeth L Hartland"
+    ],
+    "journal": "Nature",
+    "pub_date": "2013-09-12",
+    "pub_year": 2013,
+    "effector_names": [
+      "NleB"
+    ],
+    "bacterial_species": "Citrobacter rodentium strain ICC169",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "native host oral gavage infection (C57BL/6 WT, Faslpr/lpr, Fasgld/gld, and Bid−/− mice)"
+    ],
+    "host_targets_or_substrates": [
+      "FAS signalling pathway",
+      "caspase-8"
+    ],
+    "biochemical_activity_or_function": "Antagonizes FAS-mediated caspase-8 activation in colonic epithelial cells in vivo to promote gut colonization.",
+    "experimental_methods": [
+      "murine oral gavage infection",
+      "faecal CFU enumeration",
+      "diarrhoea severity scoring (0-4)",
+      "colonic immunofluorescence microscopy for cleaved caspase-8 and bacterial crypt penetration"
+    ],
+    "key_claim": "In C57BL/6 mice orally infected with Citrobacter rodentium ICC169, NleB suppresses colonic cleaved caspase-8 and is required for efficient colonization, whereas in FAS-deficient Faslpr/lpr mice the nleB mutant reverts to wild-type colonization and diarrhoea severity (unlike espI or espF mutant controls).",
+    "quantitative_or_control_evidence": "Oral inoculum 1 × 10^9 CFU (acute) or 1 × 10^8 CFU (resolving phase up to 33 days), >=5 mice/group; cleaved caspase-8 IF in colon sections *P = 0.0001 (CR vs ΔnleB, unpaired two-tailed t-test, 5 fields from 3 mice/group); acute faecal load CR vs ΔnleB: day 8 P = 0.0328, day 12 P = 0.0011 (Mann-Whitney U); Faslpr/lpr diarrhoea score day 8 and 12 P < 0.0001 (one-way ANOVA); espI and espF mutants retained colonization defects in Faslpr/lpr mice.",
+    "section_locator": "Results, Figure 4a-e, pages 4-5, 23-24",
+    "data_accessions_or_code": [
+      "GenBank:NC_013716.1"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC3836246",
+      "file_path": "t3epedia/downloads/PMC3836246/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Faslpr/lpr mice infected with the nleB mutant showed comparable levels of bacterial colonisation and severity of diarrhoea",
+      "fields": {
+        "key_claim": {
+          "target_text": "Faslpr/lpr mice infected with the nleB mutant showed comparable levels of bacterial colonisation and severity of diarrhoea",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "nleB mutant",
+          "normalized": [
+            "NleB"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "C. rodentium strain ICC169",
+          "normalized": "Citrobacter rodentium strain ICC169",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "*P = 0.0001, unpaired two tailed t-test",
+          "page_number": 23
+        },
+        "host_targets_or_substrates": {
+          "target_text": "significant numbers of cells were positive for cleaved caspase-8",
+          "normalized": [
+            "FAS signalling pathway",
+            "caspase-8"
+          ],
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "interfered with FAS-mediated apoptosis signalling during infection",
+          "page_number": 4
+        }
+      }
+    }
+  }
+]

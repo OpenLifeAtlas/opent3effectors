@@ -1,0 +1,793 @@
+[
+  {
+    "claim_id": "PMC4527748-C1",
+    "paper_id": "PMC4527748",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0135140",
+    "pmid": "26247360",
+    "pmcid": "PMC4527748",
+    "title": "The Bordetella Secreted Regulator BspR Is Translocated into the Nucleus of Host Cells via Its N-Terminal Moiety: Evaluation of Bacterial Effector Translocation by the Escherichia coli Type III Secretion System.",
+    "authors": [
+      "Akio Abe",
+      "Ryutaro Nishimura",
+      "Naomichi Tanaka",
+      "Jun Kurushima",
+      "Asaomi Kuwae"
+    ],
+    "journal": "PLOS ONE",
+    "pub_date": "2015-08-06",
+    "pub_year": 2015,
+    "effector_names": [
+      "BspR"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica strain S798 ΔbteA ΔcyaA",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "mammalian hosts (broad range of animals; immunocompromised Homo sapiens)"
+    ],
+    "assay_systems": [
+      "in vitro bacterial culture supernatant secretion assay",
+      "SDS-PAGE with CBB staining",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3SS-secreted transcriptional regulator whose N-terminal 54 aa harbor a secretion signal and N-terminal 100 aa negatively regulate T3SS protein production and secretion.",
+    "experimental_methods": [
+      "CyaA fusion truncation mapping",
+      "TCA precipitation",
+      "SDS-PAGE",
+      "immunoblotting"
+    ],
+    "key_claim": "In Bordetella bronchiseptica S798 ΔbteA ΔcyaA, BspR-CyaA fusions containing full-length BspR or the N-terminal 150 or 100 aa (but not 54 or 5 aa) repressed secretion of BopB, BopD, BopN, and Bsp22, while BspR-FL, -150, -100, and -54 (not -5) were secreted into culture supernatants.",
+    "quantitative_or_control_evidence": "Grown in SS medium containing 36 μM iron at 37°C for 18 h; BopB production was strongly reduced by pBspR-FL, pBspR-150, and pBspR-100 and partially reduced by pBspR-54, whereas pBspR-5 was neither detected nor repressive (Fig. 1A-B).",
+    "section_locator": "Results, Figure 1A-B, page 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC4527748-C1",
+      "paper_id": "PMC4527748",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4527748/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "Moreover, the N-terminal 100 aa residues of BspR was found to be involved in the negative regulation of T3SS (Fig 1).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Moreover, the N-terminal 100 aa residues of BspR was found to be involved in the negative regulation of T3SS (Fig 1).",
+          "page_number": 8,
+          "id": "prov-1-key_claim",
+          "box": {
+            "x": 0.3236,
+            "y": 0.8181,
+            "width": 0.5939,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.3814,
+              "y": 0.8181,
+              "width": 0.5361,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3236,
+              "y": 0.8344,
+              "width": 0.2337,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "BspR",
+          "normalized": [
+            "BspR"
+          ],
+          "page_number": 8,
+          "id": "prov-1-effector_names",
+          "box": {
+            "x": 0.3931,
+            "y": 0.4733,
+            "width": 0.0408,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.3931,
+              "y": 0.4733,
+              "width": 0.0408,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "B. bronchiseptica S798 ΔbteA ΔcyaA strain",
+          "normalized": "Bordetella bronchiseptica strain S798 ΔbteA ΔcyaA",
+          "page_number": 3,
+          "id": "prov-1-bacterial_species",
+          "box": {
+            "x": 0.3235,
+            "y": 0.6916,
+            "width": 0.2674,
+            "height": 0.058
+          },
+          "rects": [
+            {
+              "x": 0.4838,
+              "y": 0.6916,
+              "width": 0.1071,
+              "height": 0.0145
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7214,
+              "width": 0.0765,
+              "height": 0.0163
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7334,
+              "width": 0.0436,
+              "height": 0.0162
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "harboring pBspR-FL, pBspR-150, pBspR-100, and pBspR-54, but not pBspR-5 (Fig 1B).",
+          "page_number": 8,
+          "id": "prov-1-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.3236,
+            "y": 0.7688,
+            "width": 0.5709,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.3236,
+              "y": 0.7688,
+              "width": 0.5709,
+              "height": 0.0173
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4527748-C2",
+    "paper_id": "PMC4527748",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0135140",
+    "pmid": "26247360",
+    "pmcid": "PMC4527748",
+    "title": "The Bordetella Secreted Regulator BspR Is Translocated into the Nucleus of Host Cells via Its N-Terminal Moiety: Evaluation of Bacterial Effector Translocation by the Escherichia coli Type III Secretion System.",
+    "authors": [
+      "Akio Abe",
+      "Ryutaro Nishimura",
+      "Naomichi Tanaka",
+      "Jun Kurushima",
+      "Asaomi Kuwae"
+    ],
+    "journal": "PLOS ONE",
+    "pub_date": "2015-08-06",
+    "pub_year": 2015,
+    "effector_names": [
+      "BspR"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica strain S798",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "mammalian hosts (broad range of animals; immunocompromised Homo sapiens)"
+    ],
+    "assay_systems": [
+      "heterologous enteropathogenic Escherichia coli E2348/69 T3SS",
+      "HeLa cell infection",
+      "TEM-1 beta-lactamase CCF2/AM translocation assay",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Translocated into mammalian host cells in a T3SS- and EspB-translocon-dependent manner when expressed in EPEC.",
+    "experimental_methods": [
+      "TEM-1 beta-lactamase translocation assay",
+      "fluorescence microscopy",
+      "immunoblotting"
+    ],
+    "key_claim": "Using the heterologous enteropathogenic E. coli (EPEC) E2348/69 T3SS, BspR-TEM-1 was secreted into culture supernatants and translocated into HeLa cells in wild-type EPEC, secreted but not translocated in ΔespB, and neither secreted nor translocated in ΔT3SS (ΔescF).",
+    "quantitative_or_control_evidence": "HeLa cells infected at MOI 100 (30 min + 1 h with 1 mM IPTG); Map-TEM-1 served as positive translocation control and cytosolic chaperone CesT-TEM-1 as negative control (Fig. 2A-C). BspR-TEM-1 could not be assayed in B. bronchiseptica due to T3SS repression (S2 Fig).",
+    "section_locator": "Results, Figure 2A-C, page 10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC4527748-C2",
+      "paper_id": "PMC4527748",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4527748/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "The translocation of the BspR-TEM-1 fusion protein into the HeLa cells was detected for the EPEC wild-type strain, but not the T3SS-deficient mutant (Fig 2C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The translocation of the BspR-TEM-1 fusion protein into the HeLa cells was detected for the EPEC wild-type strain, but not the T3SS-deficient mutant (Fig 2C).",
+          "page_number": 10,
+          "id": "prov-2-key_claim",
+          "box": {
+            "x": 0.3235,
+            "y": 0.5106,
+            "width": 0.6203,
+            "height": 0.0501
+          },
+          "rects": [
+            {
+              "x": 0.7954,
+              "y": 0.5106,
+              "width": 0.1392,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.527,
+              "width": 0.6203,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.5434,
+              "width": 0.2885,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "BspR-TEM-1",
+          "normalized": [
+            "BspR"
+          ],
+          "page_number": 10,
+          "id": "prov-2-effector_names",
+          "box": {
+            "x": 0.3235,
+            "y": 0.5926,
+            "width": 0.0936,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.5926,
+              "width": 0.0936,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "B. bronchiseptica",
+          "normalized": "Bordetella bronchiseptica strain S798",
+          "page_number": 10,
+          "id": "prov-2-bacterial_species",
+          "box": {
+            "x": 0.6963,
+            "y": 0.5599,
+            "width": 0.1153,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.6963,
+              "y": 0.5599,
+              "width": 0.1153,
+              "height": 0.0172
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "BspR-TEM-1 was secreted into the supernatant but no longer translocated into host cells in a strain lacking the translocator EspB (Fig 2B).",
+          "page_number": 10,
+          "id": "prov-2-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.3235,
+            "y": 0.5926,
+            "width": 0.6068,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.5926,
+              "width": 0.6068,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.6091,
+              "width": 0.2962,
+              "height": 0.0173
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4527748-C3",
+    "paper_id": "PMC4527748",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0135140",
+    "pmid": "26247360",
+    "pmcid": "PMC4527748",
+    "title": "The Bordetella Secreted Regulator BspR Is Translocated into the Nucleus of Host Cells via Its N-Terminal Moiety: Evaluation of Bacterial Effector Translocation by the Escherichia coli Type III Secretion System.",
+    "authors": [
+      "Akio Abe",
+      "Ryutaro Nishimura",
+      "Naomichi Tanaka",
+      "Jun Kurushima",
+      "Asaomi Kuwae"
+    ],
+    "journal": "PLOS ONE",
+    "pub_date": "2015-08-06",
+    "pub_year": 2015,
+    "effector_names": [
+      "BspR"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica strain S798",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "mammalian hosts (broad range of animals; immunocompromised Homo sapiens)"
+    ],
+    "assay_systems": [
+      "heterologous enteropathogenic Escherichia coli E2348/69 T3SS",
+      "in vitro bacterial culture supernatant secretion assay",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "The N-terminal 54 amino acid residues of BspR are sufficient for T3SS-dependent extracellular secretion.",
+    "experimental_methods": [
+      "CyaA fusion truncation mapping",
+      "TCA precipitation",
+      "immunoblotting"
+    ],
+    "key_claim": "In enteropathogenic E. coli E2348/69, BspR-CyaA fusions R-FL, R-150, R-100, and R-54 (but not R-10 or R-5) were secreted into culture supernatants from wild-type EPEC but not ΔT3SS EPEC, establishing that the N-terminal 54 aa of BspR are sufficient for T3SS secretion.",
+    "quantitative_or_control_evidence": "All six CyaA fusion proteins (R-FL, R-150, R-100, R-54, R-10, R-5) showed comparable whole-cell lysate band intensities in WT and ΔT3SS EPEC, while only R-FL, R-150, R-100, and R-54 were detected in WT supernatants (Fig. 3B); EPEC T3SS secretion of EspA, EspB, and EspD was unaffected (S3 Fig).",
+    "section_locator": "Results, Figure 3A-B, pages 10-11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC4527748-C3",
+      "paper_id": "PMC4527748",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4527748/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "signals of BspR (R-FL) and the BspR truncated versions (R-150, R-100, and R-54) fused with CyaA were detected in the supernatant fractions prepared from the wild-type EPEC, but not from the ΔT3SS EPEC.",
+      "fields": {
+        "key_claim": {
+          "target_text": "signals of BspR (R-FL) and the BspR truncated versions (R-150, R-100, and R-54) fused with CyaA were detected in the supernatant fractions prepared from the wild-type EPEC, but not from the ΔT3SS EPEC.",
+          "page_number": 10,
+          "id": "prov-3-key_claim",
+          "box": {
+            "x": 0.3236,
+            "y": 0.8181,
+            "width": 0.5861,
+            "height": 0.0664
+          },
+          "rects": [
+            {
+              "x": 0.7974,
+              "y": 0.8181,
+              "width": 0.1047,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3236,
+              "y": 0.8344,
+              "width": 0.5766,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3236,
+              "y": 0.8508,
+              "width": 0.5861,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3236,
+              "y": 0.8658,
+              "width": 0.0949,
+              "height": 0.0187
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "BspR truncated versions (R-150, R-100, and R-54)",
+          "normalized": [
+            "BspR"
+          ],
+          "page_number": 10,
+          "id": "prov-3-effector_names",
+          "box": {
+            "x": 0.4236,
+            "y": 0.8344,
+            "width": 0.3314,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.4236,
+              "y": 0.8344,
+              "width": 0.3314,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "wild-type EPEC",
+          "normalized": "Bordetella bronchiseptica strain S798",
+          "page_number": 10,
+          "id": "prov-3-bacterial_species",
+          "box": {
+            "x": 0.4875,
+            "y": 0.8181,
+            "width": 0.1845,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.4875,
+              "y": 0.8181,
+              "width": 0.0679,
+              "height": 0.0172
+            },
+            {
+              "x": 0.6272,
+              "y": 0.8181,
+              "width": 0.0448,
+              "height": 0.0172
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the band intensities were similar between the wild-type and ΔT3SS EPEC strains.",
+          "page_number": 10,
+          "id": "prov-3-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.3235,
+            "y": 0.8016,
+            "width": 0.6182,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.8091,
+              "y": 0.8016,
+              "width": 0.1326,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8165,
+              "width": 0.3987,
+              "height": 0.0187
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4527748-C4",
+    "paper_id": "PMC4527748",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0135140",
+    "pmid": "26247360",
+    "pmcid": "PMC4527748",
+    "title": "The Bordetella Secreted Regulator BspR Is Translocated into the Nucleus of Host Cells via Its N-Terminal Moiety: Evaluation of Bacterial Effector Translocation by the Escherichia coli Type III Secretion System.",
+    "authors": [
+      "Akio Abe",
+      "Ryutaro Nishimura",
+      "Naomichi Tanaka",
+      "Jun Kurushima",
+      "Asaomi Kuwae"
+    ],
+    "journal": "PLOS ONE",
+    "pub_date": "2015-08-06",
+    "pub_year": 2015,
+    "effector_names": [
+      "BspR"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica strain S798",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "mammalian hosts (broad range of animals; immunocompromised Homo sapiens)"
+    ],
+    "assay_systems": [
+      "heterologous enteropathogenic Escherichia coli E2348/69 T3SS",
+      "HeLa cell infection",
+      "CyaA-based cAMP enzyme immunoassay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "The N-terminal 150 amino acid residues of BspR are sufficient for T3SS-dependent translocation into host cell cytosol.",
+    "experimental_methods": [
+      "CyaA-calmodulin translocation assay",
+      "cAMP enzyme immunoassay"
+    ],
+    "key_claim": "During HeLa cell infection with EPEC expressing BspR-CyaA fusions, elevated intracellular cAMP was detected only for pABB-BspR-FL and pABB-BspR-150 in wild-type EPEC (not R-100, R-54, R-10, R-5, or ΔT3SS controls), demonstrating that the N-terminal 150 aa of BspR are sufficient for T3SS-dependent translocation into host cells.",
+    "quantitative_or_control_evidence": "HeLa cells (4 x 10^4 cells/well) infected at MOI 100 for 3 h with 1 mM IPTG; means ± SD from 3 independent experiments (Fig. 3C). Visually in Fig. 3C, WT R-FL and R-150 exceeded 6000 fmol cAMP whereas shorter truncations and all ΔT3SS controls remained below ~700 fmol.",
+    "section_locator": "Results, Figure 3C, pages 11-12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC4527748-C4",
+      "paper_id": "PMC4527748",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4527748/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "Elevated cAMP levels were detected in the HeLa cell lysates infected with the wild-type EPEC harboring pABB-BspR-FL or pABB-BspR-150 (Fig 3C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Elevated cAMP levels were detected in the HeLa cell lysates infected with the wild-type EPEC harboring pABB-BspR-FL or pABB-BspR-150 (Fig 3C).",
+          "page_number": 11,
+          "id": "prov-4-key_claim",
+          "box": {
+            "x": 0.3235,
+            "y": 0.7957,
+            "width": 0.6042,
+            "height": 0.0501
+          },
+          "rects": [
+            {
+              "x": 0.7274,
+              "y": 0.7957,
+              "width": 0.18,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8121,
+              "width": 0.6042,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8285,
+              "width": 0.1931,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "pABB-BspR-FL or pABB-BspR-150",
+          "normalized": [
+            "BspR"
+          ],
+          "page_number": 11,
+          "id": "prov-4-effector_names",
+          "box": {
+            "x": 0.3235,
+            "y": 0.8121,
+            "width": 0.6042,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.8195,
+              "y": 0.8121,
+              "width": 0.1082,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8285,
+              "width": 0.1322,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "wild-type EPEC",
+          "normalized": "Bordetella bronchiseptica strain S798",
+          "page_number": 11,
+          "id": "prov-4-bacterial_species",
+          "box": {
+            "x": 0.6442,
+            "y": 0.8121,
+            "width": 0.1099,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.6442,
+              "y": 0.8121,
+              "width": 0.1099,
+              "height": 0.0172
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the translocation signal is included in the N-terminal 150 aa residues of BspR.",
+          "page_number": 11,
+          "id": "prov-4-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.3528,
+            "y": 0.8778,
+            "width": 0.5079,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.3528,
+              "y": 0.8778,
+              "width": 0.5079,
+              "height": 0.0172
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4527748-C5",
+    "paper_id": "PMC4527748",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0135140",
+    "pmid": "26247360",
+    "pmcid": "PMC4527748",
+    "title": "The Bordetella Secreted Regulator BspR Is Translocated into the Nucleus of Host Cells via Its N-Terminal Moiety: Evaluation of Bacterial Effector Translocation by the Escherichia coli Type III Secretion System.",
+    "authors": [
+      "Akio Abe",
+      "Ryutaro Nishimura",
+      "Naomichi Tanaka",
+      "Jun Kurushima",
+      "Asaomi Kuwae"
+    ],
+    "journal": "PLOS ONE",
+    "pub_date": "2015-08-06",
+    "pub_year": 2015,
+    "effector_names": [
+      "BspR"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica strain S798",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "mammalian hosts (broad range of animals; immunocompromised Homo sapiens)"
+    ],
+    "assay_systems": [
+      "COS-7 cell transfection",
+      "HeLa cell transfection",
+      "immunofluorescence microscopy",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "host cell nucleus"
+    ],
+    "biochemical_activity_or_function": "Nuclear localization mediated by the N-terminal 100 amino acid residues.",
+    "experimental_methods": [
+      "mammalian ectopic expression",
+      "anti-FLAG immunofluorescence",
+      "DAPI staining",
+      "immunoblotting"
+    ],
+    "key_claim": "Ectopically expressed full-length BspR-FLAG (aa 1–191) and its N-terminal half (pC-BspR-NT, aa 1–100), but not its C-terminal half (pC-BspR-CT, aa 101–191), localized to the nuclei of COS-7 and HeLa cells despite comparable expression levels.",
+    "quantitative_or_control_evidence": "100 cells scored per coverslip across 3 independent experiments (mean ± SD; p < 0.05 comparing FL and NT vs CT in COS-7 Fig. 4C and HeLa S4B Fig).",
+    "section_locator": "Results, Figure 4A-D, pages 13-14",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC4527748-C5",
+      "paper_id": "PMC4527748",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4527748/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "BspR has the ability to localize into the nucleus under the direction of its N-terminal 100 aa residues.",
+      "fields": {
+        "key_claim": {
+          "target_text": "BspR has the ability to localize into the nucleus under the direction of its N-terminal 100 aa residues.",
+          "page_number": 13,
+          "id": "prov-5-key_claim",
+          "box": {
+            "x": 0.3235,
+            "y": 0.3336,
+            "width": 0.619,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.3922,
+              "y": 0.3336,
+              "width": 0.5503,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.35,
+              "width": 0.1078,
+              "height": 0.0172
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "BspR",
+          "normalized": [
+            "BspR"
+          ],
+          "page_number": 13,
+          "id": "prov-5-effector_names",
+          "box": {
+            "x": 0.6337,
+            "y": 0.2187,
+            "width": 0.0408,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.6337,
+              "y": 0.2187,
+              "width": 0.0408,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "pC-BspR-FL",
+          "normalized": "Bordetella bronchiseptica strain S798",
+          "page_number": 13,
+          "id": "prov-5-bacterial_species",
+          "box": {
+            "x": 0.4057,
+            "y": 0.2351,
+            "width": 0.0977,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.4057,
+              "y": 0.2351,
+              "width": 0.0977,
+              "height": 0.0172
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The percentages were based on a count of 100 cells, and the values represent the means ± SD from three independent experiments. *, p < 0.05.",
+          "page_number": 14,
+          "id": "prov-5-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.3235,
+            "y": 0.7922,
+            "width": 0.5759,
+            "height": 0.0267
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.7922,
+              "width": 0.5759,
+              "height": 0.0147
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8044,
+              "width": 0.2205,
+              "height": 0.0145
+            }
+          ]
+        }
+      }
+    }
+  }
+]

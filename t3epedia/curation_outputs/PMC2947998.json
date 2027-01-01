@@ -1,0 +1,1015 @@
+[
+  {
+    "claim_id": "PMC2947998-C1",
+    "paper_id": "PMC2947998",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1001128",
+    "pmid": "20941356",
+    "pmcid": "PMC2947998",
+    "title": "Pathogenic Bacteria Target NEDD8-Conjugated Cullins to Hijack Host-Cell Signaling Pathways.",
+    "authors": [
+      "Grégory Jubelin",
+      "Frédéric Taieb",
+      "David M. Duda",
+      "Yun Hsu",
+      "Ascel Samba-Louaka",
+      "Rika Nobe",
+      "Marie Penary",
+      "Claude Watrin",
+      "Jean-Philippe Nougayrède",
+      "Brenda A. Schulman",
+      "C. Erec Stebbins",
+      "Eric Oswald"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-09-30",
+    "pub_year": 2010,
+    "effector_names": [
+      "Cif"
+    ],
+    "bacterial_species": "Escherichia coli serotype O103:H2 strain E22 (rabbit EPEC)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Oryctolagus cuniculus"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid screen",
+      "E. coli BL21(DE3) co-expression Ni-NTA pull-down",
+      "gel filtration chromatography",
+      "GST pull-down with HEK293T lysates",
+      "HeLa cell infection",
+      "TEM-1 CCF2/AM translocation assay"
+    ],
+    "host_targets_or_substrates": [
+      "NEDD8"
+    ],
+    "biochemical_activity_or_function": "Specifically binds the ubiquitin-like protein NEDD8 (but not ubiquitin) via a region requiring residues 70-85 (alpha4 helix), which is necessary for Cif-induced cell cycle arrest and p21/p27 accumulation.",
+    "experimental_methods": [
+      "yeast two-hybrid",
+      "Ni-NTA pull-down",
+      "gel filtration chromatography",
+      "GST pull-down",
+      "deletion mutagenesis",
+      "flow cytometry",
+      "fluorescence microscopy"
+    ],
+    "key_claim": "E. coli Cif specifically binds NEDD8 (and not ubiquitin) in yeast two-hybrid, Ni-NTA pull-down, gel filtration, and GST pull-down assays, and deleting alpha4 helix residues 70-85 (CifΔ70-85) abolishes NEDD8 binding, actin stress fibers, nuclear enlargement, cell cycle arrest, and p21/p27 accumulation without abolishing translocation.",
+    "quantitative_or_control_evidence": "NEDD8 was the sole common prey in both human placenta and colon cDNA library Y2H screens (highest confidence score with C109S mutant); ubiquitin failed to co-elute with His-Cif; GST-Cif(C109S) vs GST alone captured FLAG-NEDD8 from HEK293T lysates at 1:1 and 1:2.5 ratios (Fig. 1C); CifΔ70-85 still translocated (Fig. 2A, triplicate, MOI 25 wild-type sufficient for arrest) but lost cytopathic effects (Fig. 2B-C).",
+    "section_locator": "Results, Figures 1A-C and 2A-C, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC2947998-C1",
+      "paper_id": "PMC2947998",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2947998/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "In contrast to NEDD8, ubiquitin did not co-elute with His-Cif in the bacterial co-expression assay (Fig. 1A), demonstrating the specificity of Cif binding to NEDD8.",
+      "fields": {
+        "key_claim": {
+          "target_text": "In contrast to NEDD8, ubiquitin did not co-elute with His-Cif in the bacterial co-expression assay (Fig. 1A), demonstrating the specificity of Cif binding to NEDD8.",
+          "page_number": 2,
+          "id": "prov-1-key_claim",
+          "box": {
+            "x": 0.5114,
+            "y": 0.2207,
+            "width": 0.397,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.605,
+              "y": 0.2207,
+              "width": 0.3034,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.2339,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.2471,
+              "width": 0.3407,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "His-Cif",
+          "normalized": [
+            "Cif"
+          ],
+          "page_number": 2,
+          "id": "prov-1-effector_names",
+          "box": {
+            "x": 0.5114,
+            "y": 0.0883,
+            "width": 0.0512,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.0883,
+              "width": 0.0512,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "E. coli Cif",
+          "normalized": "Escherichia coli serotype O103:H2 strain E22 (rabbit EPEC)",
+          "page_number": 2,
+          "id": "prov-1-bacterial_species",
+          "box": {
+            "x": 0.6069,
+            "y": 0.5524,
+            "width": 0.0689,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.6069,
+              "y": 0.5524,
+              "width": 0.0689,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NEDD8",
+          "normalized": [
+            "NEDD8"
+          ],
+          "page_number": 2,
+          "id": "prov-1-host_targets_or_substrates",
+          "box": {
+            "x": 0.5114,
+            "y": 0.6187,
+            "width": 0.0562,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.6187,
+              "width": 0.0562,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the CifD70-85 mutant did not induce actin stress fibers, nucleus enlargement, cell cycle arrest, or p21 and p27 accumulation (Fig 2B–C).",
+          "page_number": 2,
+          "id": "prov-1-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.5114,
+            "y": 0.6318,
+            "width": 0.397,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.6515,
+              "y": 0.6318,
+              "width": 0.2569,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.645,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6583,
+              "width": 0.1672,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2947998-C2",
+    "paper_id": "PMC2947998",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1001128",
+    "pmid": "20941356",
+    "pmcid": "PMC2947998",
+    "title": "Pathogenic Bacteria Target NEDD8-Conjugated Cullins to Hijack Host-Cell Signaling Pathways.",
+    "authors": [
+      "Grégory Jubelin",
+      "Frédéric Taieb",
+      "David M. Duda",
+      "Yun Hsu",
+      "Ascel Samba-Louaka",
+      "Rika Nobe",
+      "Marie Penary",
+      "Claude Watrin",
+      "Jean-Philippe Nougayrède",
+      "Brenda A. Schulman",
+      "C. Erec Stebbins",
+      "Eric Oswald"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-09-30",
+    "pub_year": 2010,
+    "effector_names": [
+      "Cif",
+      "CifBp"
+    ],
+    "bacterial_species": "Escherichia coli serotype O103:H2 strain E22 (and Burkholderia pseudomallei Cif expressed in EPEC Δcif)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Oryctolagus cuniculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell infection",
+      "HeLa Tet-On GFP-Cif stable expression",
+      "IEC-6 rat intestinal epithelial cell infection",
+      "HCT116 human colon cell infection",
+      "confocal microscopy",
+      "subcellular fractionation",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "NEDD8"
+    ],
+    "biochemical_activity_or_function": "Localizes to the host cell nucleus with NEDD8 and induces rapid, sustained accumulation of ~80 kDa (73-81 kDa) nuclear NEDD8-conjugated proteins, dependent on catalytic Cys109 and residues 70-85.",
+    "experimental_methods": [
+      "confocal immunofluorescence microscopy",
+      "Tet-On inducible expression",
+      "cell fractionation",
+      "Western blot"
+    ],
+    "key_claim": "Cif accumulates in the host cell nucleus where it co-compartmentalizes with NEDD8, and both E. coli Cif and B. pseudomallei Cif induce rapid accumulation (0-24 h) of ~80 kDa nuclear NEDD8-conjugated proteins in HeLa, IEC-6, and HCT116 cells, requiring catalytic Cys109 and residues 70-85.",
+    "quantitative_or_control_evidence": "Accumulation of ~80 kDa (73-81 kDa bracket, Fig. 4D) neddylated proteins occurred immediately after infection (0 h) and persisted at 24 h in WT EPEC but not Δcif (Fig. 4A); nuclear fractionation confirmed nuclear enrichment (Fig. 4C); catalytic cysteine mutant (C109A) and Δ70-85 abolished accumulation (Fig. 4D).",
+    "section_locator": "Results, Figures 3A-C and 4A-D, pages 2-3 and 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC2947998-C2",
+      "paper_id": "PMC2947998",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2947998/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The Cif from B. pseudomallei, the most divergent xenolog of Cif, also induced accumulation of the 80 kDa neddylated proteins (Fig. 4D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The Cif from B. pseudomallei, the most divergent xenolog of Cif, also induced accumulation of the 80 kDa neddylated proteins (Fig. 4D).",
+          "page_number": 3,
+          "id": "prov-2-key_claim",
+          "box": {
+            "x": 0.5114,
+            "y": 0.5502,
+            "width": 0.3972,
+            "height": 0.0421
+          },
+          "rects": [
+            {
+              "x": 0.5705,
+              "y": 0.5502,
+              "width": 0.338,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5635,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5769,
+              "width": 0.1184,
+              "height": 0.0154
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Cif from B. pseudomallei",
+          "normalized": [
+            "Cif",
+            "CifBp"
+          ],
+          "page_number": 3,
+          "id": "prov-2-effector_names",
+          "box": {
+            "x": 0.5991,
+            "y": 0.5502,
+            "width": 0.1446,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5991,
+              "y": 0.5502,
+              "width": 0.1446,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "wild-type EPEC",
+          "normalized": "Escherichia coli serotype O103:H2 strain E22 (and Burkholderia pseudomallei Cif expressed in EPEC Δcif)",
+          "page_number": 6,
+          "id": "prov-2-bacterial_species",
+          "box": {
+            "x": 0.3296,
+            "y": 0.4987,
+            "width": 0.1589,
+            "height": 0.2268
+          },
+          "rects": [
+            {
+              "x": 0.3296,
+              "y": 0.4987,
+              "width": 0.0385,
+              "height": 0.0144
+            },
+            {
+              "x": 0.4278,
+              "y": 0.7101,
+              "width": 0.0608,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Accumulation of these neddylated proteins was detectable as soon as the end of infection (0 h) and was still observable 24 h post-infection.",
+          "page_number": 3,
+          "id": "prov-2-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.0915,
+            "y": 0.7546,
+            "width": 0.3971,
+            "height": 0.0421
+          },
+          "rects": [
+            {
+              "x": 0.347,
+              "y": 0.7546,
+              "width": 0.1416,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7679,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7813,
+              "width": 0.3057,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2947998-C3",
+    "paper_id": "PMC2947998",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1001128",
+    "pmid": "20941356",
+    "pmcid": "PMC2947998",
+    "title": "Pathogenic Bacteria Target NEDD8-Conjugated Cullins to Hijack Host-Cell Signaling Pathways.",
+    "authors": [
+      "Grégory Jubelin",
+      "Frédéric Taieb",
+      "David M. Duda",
+      "Yun Hsu",
+      "Ascel Samba-Louaka",
+      "Rika Nobe",
+      "Marie Penary",
+      "Claude Watrin",
+      "Jean-Philippe Nougayrède",
+      "Brenda A. Schulman",
+      "C. Erec Stebbins",
+      "Eric Oswald"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-09-30",
+    "pub_year": 2010,
+    "effector_names": [
+      "Cif",
+      "CifBp"
+    ],
+    "bacterial_species": "Escherichia coli serotype O103:H2 strain E22 (and Burkholderia pseudomallei Cif expressed in EPEC Δcif)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Oryctolagus cuniculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell infection",
+      "recombinant NEDP1 deneddylation assay",
+      "anti-His co-immunoprecipitation",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "CUL1",
+      "CUL2",
+      "CUL3",
+      "CUL4A",
+      "CUL4B",
+      "RBX1",
+      "NEDD8"
+    ],
+    "biochemical_activity_or_function": "Induces accumulation of NEDD8-conjugated cullins 1, 2, 3, 4A, and 4B and selectively binds the neddylated cullin-RBX1 subcomplexes lacking CAND1, Skp1, and Skp2.",
+    "experimental_methods": [
+      "enzymatic deneddylation control (NEDP1)",
+      "co-immunoprecipitation",
+      "Western blot"
+    ],
+    "key_claim": "Cif from E. coli and B. pseudomallei induces accumulation of NEDD8-conjugated CUL1, CUL2, CUL3, CUL4A, and CUL4B, and wild-type His-Cif co-immunoprecipitates exclusively the slower-migrating neddylated forms of these five cullins along with RBX1, but not CAND1, Skp1, or Skp2.",
+    "quantitative_or_control_evidence": "Recombinant NEDP1 treatment (0.5 μg, 10 min) eliminated the ~80 kDa slower-migrating cullin and anti-NEDD8 bands (Fig. 5B); only neddylated ~80 kDa cullins and RBX1 co-eluted with WT His-Cif, while C109A showed only weak CUL2/CUL4B signal at high load and Δ70-85/pBRSK showed none (Fig. 6A-C).",
+    "section_locator": "Results, Figures 5A-B and 6A-C, pages 3-4, 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC2947998-C3",
+      "paper_id": "PMC2947998",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2947998/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Following infection, the levels of neddylated forms of CUL1, 2, 3, 4A and 4B increased in presence of the wild-type Cif proteins from E. coli or from B. pseudomallei (Fig. 5A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Following infection, the levels of neddylated forms of CUL1, 2, 3, 4A and 4B increased in presence of the wild-type Cif proteins from E. coli or from B. pseudomallei (Fig. 5A).",
+          "page_number": 4,
+          "id": "prov-3-key_claim",
+          "box": {
+            "x": 0.0915,
+            "y": 0.6639,
+            "width": 0.3971,
+            "height": 0.0424
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.6639,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.6773,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.6908,
+              "width": 0.2435,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "wild-type Cif proteins",
+          "normalized": [
+            "Cif",
+            "CifBp"
+          ],
+          "page_number": 3,
+          "id": "prov-3-effector_names",
+          "box": {
+            "x": 0.2391,
+            "y": 0.4614,
+            "width": 0.1751,
+            "height": 0.4552
+          },
+          "rects": [
+            {
+              "x": 0.2391,
+              "y": 0.4614,
+              "width": 0.0515,
+              "height": 0.0143
+            },
+            {
+              "x": 0.3535,
+              "y": 0.7413,
+              "width": 0.0608,
+              "height": 0.0154
+            },
+            {
+              "x": 0.3061,
+              "y": 0.9012,
+              "width": 0.0264,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Cif protein from E. coli",
+          "normalized": "Escherichia coli serotype O103:H2 strain E22 (and Burkholderia pseudomallei Cif expressed in EPEC Δcif)",
+          "page_number": 4,
+          "id": "prov-3-bacterial_species",
+          "box": {
+            "x": 0.2267,
+            "y": 0.7934,
+            "width": 0.1467,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.2267,
+              "y": 0.7934,
+              "width": 0.1467,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "CUL1, 2, 3, 4A and 4B",
+          "normalized": [
+            "CUL1",
+            "CUL2",
+            "CUL3",
+            "CUL4A",
+            "CUL4B",
+            "RBX1",
+            "NEDD8"
+          ],
+          "page_number": 4,
+          "id": "prov-3-host_targets_or_substrates",
+          "box": {
+            "x": 0.0915,
+            "y": 0.6639,
+            "width": 0.3971,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.4098,
+              "y": 0.6639,
+              "width": 0.0788,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.6773,
+              "width": 0.0695,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "only the slowly-migrating neddylated forms of the cullins were recovered in the wild-type Cif eluates.",
+          "page_number": 4,
+          "id": "prov-3-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.5114,
+            "y": 0.5966,
+            "width": 0.397,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.6841,
+              "y": 0.5966,
+              "width": 0.2243,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6098,
+              "width": 0.397,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2947998-C4",
+    "paper_id": "PMC2947998",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1001128",
+    "pmid": "20941356",
+    "pmcid": "PMC2947998",
+    "title": "Pathogenic Bacteria Target NEDD8-Conjugated Cullins to Hijack Host-Cell Signaling Pathways.",
+    "authors": [
+      "Grégory Jubelin",
+      "Frédéric Taieb",
+      "David M. Duda",
+      "Yun Hsu",
+      "Ascel Samba-Louaka",
+      "Rika Nobe",
+      "Marie Penary",
+      "Claude Watrin",
+      "Jean-Philippe Nougayrède",
+      "Brenda A. Schulman",
+      "C. Erec Stebbins",
+      "Eric Oswald"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-09-30",
+    "pub_year": 2010,
+    "effector_names": [
+      "Cif"
+    ],
+    "bacterial_species": "Escherichia coli serotype O103:H2 strain E22 (recombinant purified His-Cif)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Oryctolagus cuniculus"
+    ],
+    "assay_systems": [
+      "in vitro reconstituted neddylated SCFFbw7 ubiquitylation assay",
+      "Western blot (anti-biotin)"
+    ],
+    "host_targets_or_substrates": [
+      "NEDD8-CUL1-Rbx1-Skp1-Fbw7ΔD (SCF^Fbw7)",
+      "Cyclin E phosphodegron peptide"
+    ],
+    "biochemical_activity_or_function": "Directly inhibits the ubiquitin ligase activity of a NEDD8-modified CUL1/SCF^Fbw7 complex in a preincubation- and catalytic-cysteine-dependent manner.",
+    "experimental_methods": [
+      "in vitro ubiquitylation assay",
+      "catalytic cysteine mutagenesis",
+      "titration and time-course kinetics",
+      "Western blot"
+    ],
+    "key_claim": "Preincubation of purified wild-type E. coli Cif (but not the catalytic Cys-to-Ala mutant) with NEDD8-modified SCFFbw7ΔD directly inhibited polyubiquitylation of a biotinylated cyclin E phosphodegron peptide in a concentration-dependent manner, with inhibition observable at substoichiometric Cif concentrations.",
+    "quantitative_or_control_evidence": "200 nM NEDD8-modified SCFFbw7ΔD, 5 μM cyclin E phosphopeptide, 20 min preincubation with 1 μM Cif (time course 1-30 min, Fig. 7A) or 1 h preincubation with 0.001, 0.01, 0.1, or 1 μM Cif (10 min reaction, Fig. 7B); inhibition visible at 0.1 μM WT Cif (below 200 nM CRL) and absent for CifC/A even at 1 μM.",
+    "section_locator": "Results, Figure 7A-B, pages 5 and 9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC2947998-C4",
+      "paper_id": "PMC2947998",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2947998/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "ubiquitylation of the cyclin E phosphopeptide was inhibited in a manner that depended on the putative Cif active site cysteine (Fig. 7A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "ubiquitylation of the cyclin E phosphopeptide was inhibited in a manner that depended on the putative Cif active site cysteine (Fig. 7A).",
+          "page_number": 5,
+          "id": "prov-4-key_claim",
+          "box": {
+            "x": 0.0915,
+            "y": 0.8473,
+            "width": 0.397,
+            "height": 0.0423
+          },
+          "rects": [
+            {
+              "x": 0.3999,
+              "y": 0.8473,
+              "width": 0.0887,
+              "height": 0.0154
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8607,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8741,
+              "width": 0.3648,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "wild-type Cif",
+          "normalized": [
+            "Cif"
+          ],
+          "page_number": 5,
+          "id": "prov-4-effector_names",
+          "box": {
+            "x": 0.6243,
+            "y": 0.6685,
+            "width": 0.0909,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.6243,
+              "y": 0.6685,
+              "width": 0.0909,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Cif",
+          "normalized": "Escherichia coli serotype O103:H2 strain E22 (recombinant purified His-Cif)",
+          "page_number": 5,
+          "id": "prov-4-bacterial_species",
+          "box": {
+            "x": 0.1757,
+            "y": 0.6685,
+            "width": 0.0264,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.1757,
+              "y": 0.6685,
+              "width": 0.0264,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "neddylated CRL",
+          "normalized": [
+            "NEDD8-CUL1-Rbx1-Skp1-Fbw7ΔD (SCF^Fbw7)",
+            "Cyclin E phosphodegron peptide"
+          ],
+          "page_number": 5,
+          "id": "prov-4-host_targets_or_substrates",
+          "box": {
+            "x": 0.5114,
+            "y": 0.6819,
+            "width": 0.108,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.6819,
+              "width": 0.108,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "some inhibition observed even when the concentration of wild-type Cif was lower than that of the neddylated CRL (Fig. 7B).",
+          "page_number": 5,
+          "id": "prov-4-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.5114,
+            "y": 0.655,
+            "width": 0.397,
+            "height": 0.0423
+          },
+          "rects": [
+            {
+              "x": 0.6354,
+              "y": 0.655,
+              "width": 0.2729,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6685,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6819,
+              "width": 0.1704,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2947998-C5",
+    "paper_id": "PMC2947998",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1001128",
+    "pmid": "20941356",
+    "pmcid": "PMC2947998",
+    "title": "Pathogenic Bacteria Target NEDD8-Conjugated Cullins to Hijack Host-Cell Signaling Pathways.",
+    "authors": [
+      "Grégory Jubelin",
+      "Frédéric Taieb",
+      "David M. Duda",
+      "Yun Hsu",
+      "Ascel Samba-Louaka",
+      "Rika Nobe",
+      "Marie Penary",
+      "Claude Watrin",
+      "Jean-Philippe Nougayrède",
+      "Brenda A. Schulman",
+      "C. Erec Stebbins",
+      "Eric Oswald"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-09-30",
+    "pub_year": 2010,
+    "effector_names": [
+      "Cif"
+    ],
+    "bacterial_species": "Escherichia coli serotype O103:H2 strain E22 (E22Δcif complemented with pCifwt or pCifC/A)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Oryctolagus cuniculus"
+    ],
+    "assay_systems": [
+      "HeLa cell infection",
+      "cycloheximide chase assay",
+      "immunoblotting with densitometry"
+    ],
+    "host_targets_or_substrates": [
+      "p21",
+      "p27",
+      "phospho-IκB",
+      "RhoA",
+      "Cdt1",
+      "β-catenin",
+      "Skp2"
+    ],
+    "biochemical_activity_or_function": "Stabilizes multiple CRL substrates and the substrate adaptor Skp2 in host cells in a catalytic-cysteine-dependent manner.",
+    "experimental_methods": [
+      "time-course infection",
+      "cycloheximide protein stability chase",
+      "Western blot",
+      "densitometry"
+    ],
+    "key_claim": "In HeLa cells infected with EPECΔcif expressing wild-type Cif (but not the C109A mutant), CRL substrates p21, p27, phospho-IκB, and RhoA accumulated over 2-24 h, and cycloheximide chase assays showed stabilization of Skp2, Cdt1, and β-catenin (while Skp1 remained unchanged).",
+    "quantitative_or_control_evidence": "Relative protein levels at 120 min cycloheximide (normalized to 0 min and actin, Fig. 8B) for pCifwt vs pCifC/A: Skp2 1.09 vs 0.28, Cdt1 0.79 vs 0.33, beta-catenin 0.68 vs 0.39, Skp1 0.94 vs 1.02.",
+    "section_locator": "Results, Figure 8A-B, pages 5-6 and 10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC2947998-C5",
+      "paper_id": "PMC2947998",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2947998/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Both Cdt1 and b-catenin appeared to be stabilized by wild-type Cif, but not the cysteine mutant (Fig. 8B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Both Cdt1 and b-catenin appeared to be stabilized by wild-type Cif, but not the cysteine mutant (Fig. 8B).",
+          "page_number": 6,
+          "id": "prov-5-key_claim",
+          "box": {
+            "x": 0.0915,
+            "y": 0.7095,
+            "width": 0.397,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.7095,
+              "width": 0.397,
+              "height": 0.016
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7235,
+              "width": 0.2584,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "wild-type Cif",
+          "normalized": [
+            "Cif"
+          ],
+          "page_number": 6,
+          "id": "prov-5-effector_names",
+          "box": {
+            "x": 0.4278,
+            "y": 0.7101,
+            "width": 0.0608,
+            "height": 0.0827
+          },
+          "rects": [
+            {
+              "x": 0.4278,
+              "y": 0.7101,
+              "width": 0.0608,
+              "height": 0.0154
+            },
+            {
+              "x": 0.4511,
+              "y": 0.7774,
+              "width": 0.0264,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "EPEC",
+          "normalized": "Escherichia coli serotype O103:H2 strain E22 (E22Δcif complemented with pCifwt or pCifC/A)",
+          "page_number": 5,
+          "id": "prov-5-bacterial_species",
+          "box": {
+            "x": 0.5114,
+            "y": 0.8741,
+            "width": 0.0436,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.8741,
+              "width": 0.0436,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "p21, p27 (CUL1-Skp2 substrates), phospho-IkB (a CUL1-bTrCP substrate) and RhoA (a CUL3-BACURD substrate)",
+          "normalized": [
+            "p21",
+            "p27",
+            "phospho-IκB",
+            "RhoA",
+            "Cdt1",
+            "β-catenin",
+            "Skp2"
+          ],
+          "page_number": 5,
+          "id": "prov-5-host_targets_or_substrates",
+          "box": {
+            "x": 0.5114,
+            "y": 0.8877,
+            "width": 0.3971,
+            "height": 0.0423
+          },
+          "rects": [
+            {
+              "x": 0.7563,
+              "y": 0.8877,
+              "width": 0.1521,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5114,
+              "y": 0.901,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.9145,
+              "width": 0.1861,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the half-life of Skp2 increased in the presence of wild-type Cif (Fig. 8B).",
+          "page_number": 6,
+          "id": "prov-5-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.0915,
+            "y": 0.7639,
+            "width": 0.3925,
+            "height": 0.029
+          },
+          "rects": [
+            {
+              "x": 0.1563,
+              "y": 0.7639,
+              "width": 0.3278,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7774,
+              "width": 0.1119,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  }
+]

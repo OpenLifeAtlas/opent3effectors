@@ -1,0 +1,371 @@
+[
+  {
+    "claim_id": "PMC5087710-C1",
+    "paper_id": "PMC5087710",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "swissprot_first_desc_effectors": ["avrRxo1"],
+    "doi": "10.1074/jbc.m116.751297",
+    "pmid": "27621317",
+    "pmcid": "PMC5087710",
+    "title": "3'-NADP and 3'-NAADP, Two Metabolites Formed by the Bacterial Type III Effector AvrRxo1.",
+    "authors": [
+      "Felix Schuebel",
+      "Andrea Rocker",
+      "Daniel Edelmann",
+      "Julia Schessner",
+      "Clara Brieke",
+      "Anton Meinhart"
+    ],
+    "journal": "Journal of Biological Chemistry",
+    "pub_date": "2016-09-12",
+    "pub_year": 2016,
+    "effector_names": ["AvrRxo1"],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["rice", "maize"],
+    "assay_systems": [
+      "in vitro anion exchange chromatography phosphotransferase assay",
+      "Escherichia coli BL21(DE3)-RIL recombinant protein expression"
+    ],
+    "host_targets_or_substrates": ["NAD", "NADH", "ATP", "ADP"],
+    "biochemical_activity_or_function": "Nucleotide phosphotransferase utilizing ATP or GTP as phosphate donor and selectively phosphorylating adenine-containing nucleotides (preferentially NAD over NADH, ADP, and ATP) rather than UNAG or guanine nucleotides, requiring catalytic Asp193.",
+    "experimental_methods": [
+      "Mono Q anion exchange chromatography",
+      "site-directed mutagenesis (D193N)",
+      "mass spectrometry"
+    ],
+    "key_claim": "In vitro anion-exchange phosphotransferase assays show that AvrRxo1 (delta-N88) produces only trace UNAG phosphorylation, instead using ATP or GTP as phosphate donor to selectively phosphorylate adenine-containing acceptors (ADP, ATP, and preferentially NAD over NADH) in a D193-dependent manner.",
+    "quantitative_or_control_evidence": "500 uM substrates incubated 5 h at 25 C with 120 nM AvrRxo1: ATP autophosphorylation yields pATP (m/zobs 586.0) and pADP (m/zobs 506.0); both abolished in catalytically impaired AvrRxo1(D193N) (Fig. S1); GTP alone yields no product whereas equimolar GTP+ADP yields GDP and pADP; equimolar NAD+NADH with limiting ATP yields nearly complete NAD phosphorylation with only minor NADH phosphorylation (Fig. 2F).",
+    "section_locator": "Results, Figure 2, pages 2-4",
+    "data_accessions_or_code": ["RefSeq:WP_014504815.1"],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC5087710",
+      "file_path": "t3epedia/downloads/PMC5087710/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Nearly all NAD was found to be phosphorylated by AvrRxo1, whereas only a minor fraction of NADH was phosphorylated (Fig. 2f).",
+      "fields": {
+        "key_claim": {
+          "target_text": "AvrRxo1 thus utilizes GTP as a phosphate donor but accepts neither GDP nor GTP as phosphate acceptors in contrast to ADP.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1",
+          "normalized": ["AvrRxo1"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola",
+          "normalized": "Xanthomonas oryzae pv. oryzicola",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "nicotinamide adenine dinucleotide (NAD) was quantitatively phosphorylated by AvrRxo1 after 5 h of incubation",
+          "normalized": ["NAD", "NADH", "ATP", "ADP"],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "neither of these products accumulated when the catalytically impaired AvrRxo1(D193N) variant was incubated with ATP",
+          "page_number": 3
+        },
+        "data_accessions_or_code": {
+          "target_text": "WP_014504815.1",
+          "normalized": ["RefSeq:WP_014504815.1"],
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5087710-C2",
+    "paper_id": "PMC5087710",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "swissprot_first_desc_effectors": ["avrRxo1"],
+    "doi": "10.1074/jbc.m116.751297",
+    "pmid": "27621317",
+    "pmcid": "PMC5087710",
+    "title": "3'-NADP and 3'-NAADP, Two Metabolites Formed by the Bacterial Type III Effector AvrRxo1.",
+    "authors": [
+      "Felix Schuebel",
+      "Andrea Rocker",
+      "Daniel Edelmann",
+      "Julia Schessner",
+      "Clara Brieke",
+      "Anton Meinhart"
+    ],
+    "journal": "Journal of Biological Chemistry",
+    "pub_date": "2016-09-12",
+    "pub_year": 2016,
+    "effector_names": ["AvrRxo1"],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["rice", "maize"],
+    "assay_systems": [
+      "Escherichia coli BL21(DE3)-RIL small metabolite extracts (SMEs)",
+      "anion exchange chromatography",
+      "ESI-MS/MS"
+    ],
+    "host_targets_or_substrates": ["intracellular NAD"],
+    "biochemical_activity_or_function": "In vivo phosphorylation of the adenosine moiety of NAD in living E. coli cells expressing active AvrRxo1.",
+    "experimental_methods": [
+      "small metabolite extraction and HPLC/anion exchange chromatography",
+      "electrospray ionization MS/MS (CID at -45 eV)"
+    ],
+    "key_claim": "Expression of active AvrRxo1 (delta-N88) in E. coli causes accumulation of phosphorylated NAD in small metabolite extracts that co-elutes with the in vitro enzymatic product and shares identical ESI-MS mass (m/z 742.1) and CID fragmentation, whereas untransformed and AvrRxo1(D193N)-expressing cells lack this metabolite.",
+    "quantitative_or_control_evidence": "In vivo SME product and in vitro product both exhibit m/z 742.1 and matching CID MS/MS fragments at -45 eV (620.0, 540.1, 506.0, 408.0 Da); absent in untransformed and AvrRxo1(D193N) control extracts (Figs. 3 and 4A-B).",
+    "section_locator": "Results, Figures 3 and 4A-B, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC5087710",
+      "file_path": "t3epedia/downloads/PMC5087710/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "We found that cells expressing active AvrRxo1 contained a significant amount of a single nucleotide species with similar retention time as the phosphorylated NAD standard produced in vitro.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Electrospray ionization mass spectrometry revealed identical masses for the accumulated small metabolite and the in vitro produced, phosphorylated NAD",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1",
+          "normalized": ["AvrRxo1"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola",
+          "normalized": "Xanthomonas oryzae pv. oryzicola",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "no such species could be detected in SMEs prepared from untransformed or AvrRxo1(D193N)-expressing cells",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5087710-C3",
+    "paper_id": "PMC5087710",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "swissprot_first_desc_effectors": ["avrRxo1"],
+    "doi": "10.1074/jbc.m116.751297",
+    "pmid": "27621317",
+    "pmcid": "PMC5087710",
+    "title": "3'-NADP and 3'-NAADP, Two Metabolites Formed by the Bacterial Type III Effector AvrRxo1.",
+    "authors": [
+      "Felix Schuebel",
+      "Andrea Rocker",
+      "Daniel Edelmann",
+      "Julia Schessner",
+      "Clara Brieke",
+      "Anton Meinhart"
+    ],
+    "journal": "Journal of Biological Chemistry",
+    "pub_date": "2016-09-12",
+    "pub_year": 2016,
+    "effector_names": ["AvrRxo1"],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["rice", "maize"],
+    "assay_systems": [
+      "in vitro Leuconostoc mesenteroides G6P-DH spectrophotometric assay",
+      "1D and 2D NMR spectroscopy (1H, 13C, 31P in D2O)"
+    ],
+    "host_targets_or_substrates": ["NAD (adenosine 3'-hydroxyl group)"],
+    "biochemical_activity_or_function": "Regioselective phosphorylation of the adenosine 3'-hydroxyl group of NAD to yield 3'-NADP rather than canonical 2'-NADP.",
+    "experimental_methods": [
+      "G6P-DH enzymatic isomer discrimination assay",
+      "1H-31P decoupled NMR spectroscopy",
+      "1H-1H COSY NMR"
+    ],
+    "key_claim": "G6P-DH enzyme assays and 1D/2D NMR (1H-31P decoupling and 1H-1H COSY) prove that AvrRxo1 phosphorylates the adenosine 3'-hydroxyl group of NAD to form 3'-NADP rather than canonical 2'-NADP.",
+    "quantitative_or_control_evidence": "Neither 200 uM in vitro nor 200 uM in vivo AvrRxo1 product stimulated G6P-DH activity, whereas 200 uM 2'-NADP positive control was rapidly reduced to 2'-NADPH (A340 increase, Fig. 4D); 1H-31P decoupling altered peak multiplicity of the adenosine 3'-proton (3'A) while the 2'-proton (2'A) remained unchanged (Fig. 4E); 31P NMR P-A3' shift = 0.15 ppm.",
+    "section_locator": "Results, Figure 4D-E, pages 4-5 and 11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC5087710",
+      "file_path": "t3epedia/downloads/PMC5087710/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "To our surprise, neither of the two compounds could be reduced by the enzyme (Fig. 4d), thereby strongly suggesting that AvrRxo1 catalyzes the formation of 3-NADP and not conventional 2-NADP.",
+      "fields": {
+        "key_claim": {
+          "target_text": "confirmed that the phosphate group transferred onto the NAD molecule by AvrRxo1 is located at the 3-hydroxyl group of the adenosine moiety.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1",
+          "normalized": ["AvrRxo1"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola",
+          "normalized": "Xanthomonas oryzae pv. oryzicola",
+          "page_number": 1
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "phosphorylation of the adenosine 3-hydroxyl group",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Neither addition of 200 M in vitro phosphorylated NAD (blue) nor addition of the in vivo product to 200 M (green) could stimulate G6P-DH activity.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5087710-C4",
+    "paper_id": "PMC5087710",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "swissprot_first_desc_effectors": ["avrRxo1"],
+    "doi": "10.1074/jbc.m116.751297",
+    "pmid": "27621317",
+    "pmcid": "PMC5087710",
+    "title": "3'-NADP and 3'-NAADP, Two Metabolites Formed by the Bacterial Type III Effector AvrRxo1.",
+    "authors": [
+      "Felix Schuebel",
+      "Andrea Rocker",
+      "Daniel Edelmann",
+      "Julia Schessner",
+      "Clara Brieke",
+      "Anton Meinhart"
+    ],
+    "journal": "Journal of Biological Chemistry",
+    "pub_date": "2016-09-12",
+    "pub_year": 2016,
+    "effector_names": ["AvrRxo1"],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["rice", "maize"],
+    "assay_systems": [
+      "in vitro coupled PK/LDH steady-state ATPase spectrophotometric assay"
+    ],
+    "host_targets_or_substrates": ["NAD", "NAAD", "ATP"],
+    "biochemical_activity_or_function": "High-efficiency 3'-NAD/NAAD kinase producing 3'-NADP and 3'-NAADP with comparable catalytic efficiencies, but inactive on the RNA dinucleotide analog UpA.",
+    "experimental_methods": [
+      "coupled PK/LDH burst/chase assay",
+      "Michaelis-Menten steady-state kinetics (triplicates)"
+    ],
+    "key_claim": "Steady-state kinetics show that AvrRxo1 phosphorylates both NAD and its biosynthetic precursor NAAD (producing 3'-NAADP) with high, comparable specificity constants (kcat/Km of 358 and 225 s-1 mM-1, respectively), whereas the structurally analogous dinucleotide UpA fails to stimulate detectable ADP production.",
+    "quantitative_or_control_evidence": "Table 1 (triplicates, 95% CI): ATP (at 4 mM NAD) kcat = 460 +/- 10 s-1, Km = 1.0 +/- 0.1 mM, kcat/Km = 460 s-1 mM-1; NAD (at 3 mM Mg2+-ATP) kcat = 430 +/- 10 s-1, Km = 1.2 +/- 0.1 mM, kcat/Km = 358 s-1 mM-1; ATP (at NAAD, single meas.) kcat = 340 +/- 20 s-1, Km = 1.0 +/- 0.1 mM; NAAD (at 3 mM Mg2+-ATP) kcat = 270 +/- 10 s-1, Km = 1.2 +/- 0.1 mM, kcat/Km = 225 s-1 mM-1; kbasal = 59 s-1; UpA = no detectable ADP burst (Fig. 5). Note: +/- and minus signs dropped in PDF text layer.",
+    "section_locator": "Results, Figures 5-6 and Table 1, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC5087710",
+      "file_path": "t3epedia/downloads/PMC5087710/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Hence, the specificity constants of AvrRxo1 for NAD and NAAD are comparable with values of 358 and 225 s 1 mM 1 , respectively.",
+      "fields": {
+        "key_claim": {
+          "target_text": "AvrRxo1 therefore phosphorylates NAD and NAAD with similar efficiency.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1",
+          "normalized": ["AvrRxo1"],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola",
+          "normalized": "Xanthomonas oryzae pv. oryzicola",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "AvrRxo1 phosphorylates NAD and NAAD",
+          "normalized": ["NAD", "NAAD", "ATP"],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "incubation with ATP and UpA did not lead to production of any detectable amounts of ADP prior to NADH addition",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5087710-C5",
+    "paper_id": "PMC5087710",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "swissprot_first_desc_effectors": ["avrRxo1"],
+    "doi": "10.1074/jbc.m116.751297",
+    "pmid": "27621317",
+    "pmcid": "PMC5087710",
+    "title": "3'-NADP and 3'-NAADP, Two Metabolites Formed by the Bacterial Type III Effector AvrRxo1.",
+    "authors": [
+      "Felix Schuebel",
+      "Andrea Rocker",
+      "Daniel Edelmann",
+      "Julia Schessner",
+      "Clara Brieke",
+      "Anton Meinhart"
+    ],
+    "journal": "Journal of Biological Chemistry",
+    "pub_date": "2016-09-12",
+    "pub_year": 2016,
+    "effector_names": ["AvrRxo1", "AvrRxo2"],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["rice", "maize"],
+    "assay_systems": [
+      "in vitro coupled PK/LDH steady-state ATPase spectrophotometric assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "AvrRxo2 (cognate bicistronic partner/immunity-like protein) acts as a potent mixed inhibitor of AvrRxo1 NAD kinase activity.",
+    "experimental_methods": [
+      "coupled PK/LDH steady-state inhibition kinetics"
+    ],
+    "key_claim": "The cognate bicistronic protein AvrRxo2 (98-aa isoform) is a potent mixed inhibitor of AvrRxo1 kinase activity, strongly lowering apparent kcat and raising apparent Km for NAD already at equimolar concentrations.",
+    "quantitative_or_control_evidence": "2.5 nM AvrRxo1 with 3 mM Mg2+-ATP titrated against 0, 2.5, 5.0, 7.5, and 12.5 nM AvrRxo2 (Fig. 7); equimolar (2.5 nM) AvrRxo2 strongly reduced apparent kcat while Km increased proportionally with AvrRxo2 concentration.",
+    "section_locator": "Results, Figure 7, pages 6-7",
+    "data_accessions_or_code": ["RefSeq:WP_041183485", "GenBank:AEQ98134"],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC5087710",
+      "file_path": "t3epedia/downloads/PMC5087710/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Using the spectroscopic ATPase assay, we found that the apparent kcat of AvrRxo1 for NAD was already strongly affected at equimolar concentrations of AvrRxo1 and AvrRxo2 (Fig. 7).",
+      "fields": {
+        "key_claim": {
+          "target_text": "showing that AvrRxo2 interferes as a mixed inhibitor with AvrRxo1 kinase activity.",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1 and AvrRxo2",
+          "normalized": ["AvrRxo1", "AvrRxo2"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola",
+          "normalized": "Xanthomonas oryzae pv. oryzicola",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "A constant 2.5 nM AvrRxo1 together with 3 mM Mg2-ATP was incubated with different concentrations of AvrRxo2: 0 (dark green diamonds), 2.5 (light green circles), 5.0 (light blue squares), 7.5 (dark blue triangles), and 12.5 nM (black crosses).",
+          "page_number": 7
+        },
+        "data_accessions_or_code": {
+          "target_text": "WP_041183485",
+          "normalized": ["RefSeq:WP_041183485", "GenBank:AEQ98134"],
+          "page_number": 9
+        }
+      }
+    }
+  }
+]

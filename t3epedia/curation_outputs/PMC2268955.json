@@ -1,0 +1,985 @@
+[
+  {
+    "claim_id": "PMC2268955-C1",
+    "paper_id": "PMC2268955",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1111/j.1365-2958.2008.06134.x",
+    "pmid": "18284579",
+    "pmcid": "PMC2268955",
+    "title": "SpvC is a Salmonella effector with phosphothreonine lyase activity on host mitogen-activated protein kinases.",
+    "authors": [
+      "Piotr Mazurkiewicz",
+      "Jerry Thomas",
+      "Jessica A. Thompson",
+      "Mei Liu",
+      "Laurence Arbibe",
+      "Philippe Sansonetti",
+      "David W. Holden"
+    ],
+    "journal": "Molecular Microbiology",
+    "pub_date": "2008-02-15",
+    "pub_year": 2008,
+    "effector_names": [
+      "SpvC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in vitro bacterial secretion assay (MgM-MES and LB)",
+      "J774 macrophage-like cell infection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3SS-secreted effector protein; secreted in vitro via SPI-2 (MgM-MES) or SPI-1 (LB, when overexpressed) and translocated into macrophage cytoplasm in a SPI-2 T3SS-dependent manner",
+    "experimental_methods": [
+      "chromosomal/plasmid 2HA epitope tagging",
+      "in vitro secretion immunoblotting",
+      "immunofluorescence microscopy",
+      "proteasome inhibition (MG132)"
+    ],
+    "key_claim": "SpvC-2HA expressed from the Salmonella virulence plasmid is secreted in vitro via the SPI-2 T3SS in MgM-MES medium (and via SPI-1 in LB when overexpressed), and its translocation into the cytoplasm of infected J774 macrophages requires a functional SPI-2 T3SS (ssaV) rather than SPI-1 (prgH).",
+    "quantitative_or_control_evidence": "In MgM-MES, SpvC-2HA and control translocon protein SseB were secreted by wild-type and prgH mutants but absent in ssaV mutants (Fig. 1A); in LB with pspvC, secretion depended on SPI-1 (Fig. 1B). At 16 h post-infection of J774 cells (with MG132 for the final 2 h), cytoplasmic SpvC-2HA was detected only with prgH (SPI-2-competent) and not ssaV or prgH ssaV mutants, without nuclear accumulation (Fig. 2A-B).",
+    "section_locator": "Results, Figures 1A-B and 2A-B, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2268955",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2268955/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "indicating that SpvC is secreted in a SPI-2 T3SS-dependent manner (Fig. 1A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "indicating that SpvC is secreted in a SPI-2 T3SS-dependent manner (Fig. 1A).",
+          "page_number": 2,
+          "box": {
+            "x": 0.5175,
+            "y": 0.7731,
+            "width": 0.389,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.6141,
+              "y": 0.7731,
+              "width": 0.2923,
+              "height": 0.0161
+            },
+            {
+              "x": 0.5175,
+              "y": 0.7884,
+              "width": 0.2499,
+              "height": 0.0159
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SpvC-2HA",
+          "normalized": [
+            "SpvC"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.7125,
+            "y": 0.7731,
+            "width": 0.0436,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.7125,
+              "y": 0.7731,
+              "width": 0.0436,
+              "height": 0.0159
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium strain 12023",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023",
+          "page_number": 3,
+          "box": {
+            "x": 0.6238,
+            "y": 0.7272,
+            "width": 0.1985,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.6238,
+              "y": 0.7272,
+              "width": 0.1985,
+              "height": 0.0159
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Only infection with the prgH mutant led to detectable SpvC-2HA in the cytoplasm of infected cells (Fig. 2A).",
+          "page_number": 3,
+          "box": {
+            "x": 0.5143,
+            "y": 0.5282,
+            "width": 0.389,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.5143,
+              "y": 0.5282,
+              "width": 0.3889,
+              "height": 0.016
+            },
+            {
+              "x": 0.5143,
+              "y": 0.5435,
+              "width": 0.389,
+              "height": 0.0159
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "it was absent from the surface of the tube containing the ssaV mutant strain",
+          "page_number": 2,
+          "box": {
+            "x": 0.5175,
+            "y": 0.7427,
+            "width": 0.391,
+            "height": 0.0463
+          },
+          "rects": [
+            {
+              "x": 0.8597,
+              "y": 0.7427,
+              "width": 0.0467,
+              "height": 0.0157
+            },
+            {
+              "x": 0.5175,
+              "y": 0.7579,
+              "width": 0.391,
+              "height": 0.016
+            },
+            {
+              "x": 0.5175,
+              "y": 0.7733,
+              "width": 0.0987,
+              "height": 0.0157
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2268955-C2",
+    "paper_id": "PMC2268955",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1111/j.1365-2958.2008.06134.x",
+    "pmid": "18284579",
+    "pmcid": "PMC2268955",
+    "title": "SpvC is a Salmonella effector with phosphothreonine lyase activity on host mitogen-activated protein kinases.",
+    "authors": [
+      "Piotr Mazurkiewicz",
+      "Jerry Thomas",
+      "Jessica A. Thompson",
+      "Mei Liu",
+      "Laurence Arbibe",
+      "Philippe Sansonetti",
+      "David W. Holden"
+    ],
+    "journal": "Molecular Microbiology",
+    "pub_date": "2008-02-15",
+    "pub_year": 2008,
+    "effector_names": [
+      "SpvC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "BALB/c mouse intraperitoneal competitive infection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Contributes to systemic virulence in mice via a SPI-2 T3SS-dependent pathway",
+    "experimental_methods": [
+      "targeted gene deletion",
+      "competitive index (CI) and cancelled-out index (COI) mouse infection"
+    ],
+    "key_claim": "Deletion of spvC attenuates systemic virulence of S. Typhimurium 12023 in BALB/c mice in a SPI-2 T3SS-dependent manner, producing additive attenuation with a SPI-1 (prgH) mutation but no significant additional attenuation in an ssaV mutant background.",
+    "quantitative_or_control_evidence": "96 h post intraperitoneal co-infection (5x10^4 cfu each, spleen recovery): CI of \u0394spvC vs STM0857 = 0.51 (SD 0.069); CI of \u0394spvC vs \u0394spvC pspvC = 0.33 (SD 0.085); COI of ssaV vs \u0394spvC ssaV differed significantly from WT vs \u0394spvC CI (P < 0.001, Fig. 3; plotted means ~0.32 for prgH vs \u0394spvC prgH and ~0.98 for ssaV vs \u0394spvC ssaV).",
+    "section_locator": "Results, Figure 3, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2268955",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2268955/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The competitive index (CI) of DspvC strain was 0.51 (SD  0.069) indicating an attenuation in virulence.",
+      "fields": {
+        "key_claim": {
+          "target_text": "The competitive index (CI) of DspvC strain was 0.51 (SD  0.069) indicating an attenuation in virulence.",
+          "page_number": 3,
+          "box": {
+            "x": 0.5143,
+            "y": 0.8188,
+            "width": 0.39,
+            "height": 0.0468
+          },
+          "rects": [
+            {
+              "x": 0.6568,
+              "y": 0.8188,
+              "width": 0.2475,
+              "height": 0.0164
+            },
+            {
+              "x": 0.5143,
+              "y": 0.8344,
+              "width": 0.3806,
+              "height": 0.0159
+            },
+            {
+              "x": 0.5662,
+              "y": 0.8498,
+              "width": 0.0151,
+              "height": 0.0157
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "spvC",
+          "normalized": [
+            "SpvC"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.1252,
+            "y": 0.7119,
+            "width": 0.078,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.1252,
+              "y": 0.7119,
+              "width": 0.078,
+              "height": 0.0159
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium strain 12023",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023",
+          "page_number": 3,
+          "box": {
+            "x": 0.6238,
+            "y": 0.7272,
+            "width": 0.1985,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.6238,
+              "y": 0.7272,
+              "width": 0.1985,
+              "height": 0.0159
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "This provides genetic evidence that the functions of ssaV and spvC are related (Fig. 3).",
+          "page_number": 4,
+          "box": {
+            "x": 0.0951,
+            "y": 0.605,
+            "width": 0.389,
+            "height": 0.0463
+          },
+          "rects": [
+            {
+              "x": 0.3862,
+              "y": 0.605,
+              "width": 0.0978,
+              "height": 0.0157
+            },
+            {
+              "x": 0.0951,
+              "y": 0.6201,
+              "width": 0.3889,
+              "height": 0.0161
+            },
+            {
+              "x": 0.0951,
+              "y": 0.6354,
+              "width": 0.1089,
+              "height": 0.0159
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the CI for DspvC was 0.33 (SD  0.085)",
+          "page_number": 3,
+          "box": {
+            "x": 0.5268,
+            "y": 0.8649,
+            "width": 0.3688,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.7535,
+              "y": 0.8649,
+              "width": 0.1421,
+              "height": 0.0159
+            },
+            {
+              "x": 0.5268,
+              "y": 0.8797,
+              "width": 0.1152,
+              "height": 0.0165
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2268955-C3",
+    "paper_id": "PMC2268955",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1111/j.1365-2958.2008.06134.x",
+    "pmid": "18284579",
+    "pmcid": "PMC2268955",
+    "title": "SpvC is a Salmonella effector with phosphothreonine lyase activity on host mitogen-activated protein kinases.",
+    "authors": [
+      "Piotr Mazurkiewicz",
+      "Jerry Thomas",
+      "Jessica A. Thompson",
+      "Mei Liu",
+      "Laurence Arbibe",
+      "Philippe Sansonetti",
+      "David W. Holden"
+    ],
+    "journal": "Molecular Microbiology",
+    "pub_date": "2008-02-15",
+    "pub_year": 2008,
+    "effector_names": [
+      "SpvC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "J774 macrophage-like cell infection"
+    ],
+    "host_targets_or_substrates": [
+      "Erk1/2"
+    ],
+    "biochemical_activity_or_function": "Prevents PMA-induced dual phosphorylation/activation of host MAPK Erk1/2 during intracellular infection in a SPI-2 T3SS-dependent manner",
+    "experimental_methods": [
+      "immunofluorescence microscopy",
+      "immunoblotting",
+      "Scion Image densitometry"
+    ],
+    "key_claim": "During infection of J774 macrophages, both SpvC and a functional SPI-2 T3SS (ssaV) are required to suppress PMA-induced dual phosphorylation of host Erk1/2.",
+    "quantitative_or_control_evidence": "Densitometry of Erk1 (44 kDa)/Erk2 (42 kDa) pERK bands in J774 lysates after 16 h infection and 15 min PMA stimulation (Fig. 4B): uninfected +PMA 100%, uninfected -PMA 17%, WT 49%, \u0394spvC 117%, complemented \u0394spvCpspvC 48%, ssaV 81%.",
+    "section_locator": "Results, Figure 4A-B, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2268955",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2268955/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "These results show that both SpvC and a functional SPI-2 T3SS are necessary for Erk inactivation.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These results show that both SpvC and a functional SPI-2 T3SS are necessary for Erk inactivation.",
+          "page_number": 4,
+          "box": {
+            "x": 0.5175,
+            "y": 0.253,
+            "width": 0.389,
+            "height": 0.0464
+          },
+          "rects": [
+            {
+              "x": 0.8578,
+              "y": 0.253,
+              "width": 0.0486,
+              "height": 0.0157
+            },
+            {
+              "x": 0.5175,
+              "y": 0.268,
+              "width": 0.3889,
+              "height": 0.0159
+            },
+            {
+              "x": 0.5175,
+              "y": 0.2834,
+              "width": 0.2373,
+              "height": 0.0159
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SpvC",
+          "normalized": [
+            "SpvC"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.0951,
+            "y": 0.8343,
+            "width": 0.0436,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.0951,
+              "y": 0.8343,
+              "width": 0.0436,
+              "height": 0.0159
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium strain 12023",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023",
+          "page_number": 3,
+          "box": {
+            "x": 0.6238,
+            "y": 0.7272,
+            "width": 0.1985,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.6238,
+              "y": 0.7272,
+              "width": 0.1985,
+              "height": 0.0159
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "host MAP kinase Erk1/2",
+          "normalized": [
+            "Erk1/2"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.0951,
+            "y": 0.8651,
+            "width": 0.1796,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.0951,
+              "y": 0.8651,
+              "width": 0.1796,
+              "height": 0.0157
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "strongly reduced Erk activation by PMA treatment.",
+          "page_number": 4,
+          "box": {
+            "x": 0.5175,
+            "y": 0.253,
+            "width": 0.3429,
+            "height": 0.0158
+          },
+          "rects": [
+            {
+              "x": 0.5175,
+              "y": 0.253,
+              "width": 0.3429,
+              "height": 0.0158
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Erk1 (44 kDa) and Erk2 (42 kDa). pErk bands were quantified using Scion Image software.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0919,
+            "y": 0.7207,
+            "width": 0.7962,
+            "height": 0.0257
+          },
+          "rects": [
+            {
+              "x": 0.662,
+              "y": 0.7207,
+              "width": 0.2261,
+              "height": 0.0141
+            },
+            {
+              "x": 0.0919,
+              "y": 0.7321,
+              "width": 0.2953,
+              "height": 0.0143
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2268955-C4",
+    "paper_id": "PMC2268955",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1111/j.1365-2958.2008.06134.x",
+    "pmid": "18284579",
+    "pmcid": "PMC2268955",
+    "title": "SpvC is a Salmonella effector with phosphothreonine lyase activity on host mitogen-activated protein kinases.",
+    "authors": [
+      "Piotr Mazurkiewicz",
+      "Jerry Thomas",
+      "Jessica A. Thompson",
+      "Mei Liu",
+      "Laurence Arbibe",
+      "Philippe Sansonetti",
+      "David W. Holden"
+    ],
+    "journal": "Molecular Microbiology",
+    "pub_date": "2008-02-15",
+    "pub_year": 2008,
+    "effector_names": [
+      "SpvC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in vitro biochemical assay with purified recombinant GST-SpvC"
+    ],
+    "host_targets_or_substrates": [
+      "pErk",
+      "pJNK"
+    ],
+    "biochemical_activity_or_function": "Selectively removes phosphate from the phosphothreonine (not phosphotyrosine) residue of the MAPK TEY motif in a vanadate-insensitive manner",
+    "experimental_methods": [
+      "recombinant protein purification",
+      "in vitro dephosphorylation assay",
+      "orthovanadate inhibition assay",
+      "phospho-amino-acid-specific immunoblotting"
+    ],
+    "key_claim": "Purified GST-SpvC inactivates pErk and pJNK in vitro, is insensitive to the tyrosine phosphatase inhibitor sodium orthovanadate (unlike MKP1), and eliminates phosphothreonine while sparing phosphotyrosine signal on dual-phosphorylated pErk.",
+    "quantitative_or_control_evidence": "100 ng pErk or pJNK incubated with 400 ng GST-SpvC, 30 U (1 ug) MKP1 control, or 400 ng GST negative control (Fig. 5A-B, 6A); 200 ng pErk with 200 ng GST-SpvC vs 1 ug MKP1 +/- sodium orthovanadate (Fig. 5C). MKP1 removed both pT and pY, whereas SpvC eliminated pT labeling and retained (and intensified) pY labeling (Fig. 6A).",
+    "section_locator": "Results, Figures 5A-C and 6A, pages 4-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2268955",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2268955/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "dephosphorylation of pErk by MKP1 was inhibited by addition of vanadate, but the activity of SpvC was not (Fig. 5C)",
+      "fields": {
+        "key_claim": {
+          "target_text": "dephosphorylation of pErk by MKP1 was inhibited by addition of vanadate, but the activity of SpvC was not (Fig. 5C)",
+          "page_number": 4,
+          "box": {
+            "x": 0.5175,
+            "y": 0.5742,
+            "width": 0.389,
+            "height": 0.0465
+          },
+          "rects": [
+            {
+              "x": 0.6567,
+              "y": 0.5742,
+              "width": 0.2497,
+              "height": 0.0159
+            },
+            {
+              "x": 0.5175,
+              "y": 0.5895,
+              "width": 0.389,
+              "height": 0.0159
+            },
+            {
+              "x": 0.5175,
+              "y": 0.6047,
+              "width": 0.1657,
+              "height": 0.0159
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "GST\u2013SpvC",
+          "normalized": [
+            "SpvC"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5175,
+            "y": 0.4976,
+            "width": 0.083,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.5175,
+              "y": 0.4976,
+              "width": 0.083,
+              "height": 0.0159
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium strain 12023",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023",
+          "page_number": 3,
+          "box": {
+            "x": 0.6238,
+            "y": 0.7272,
+            "width": 0.1985,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.6238,
+              "y": 0.7272,
+              "width": 0.1985,
+              "height": 0.0159
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Similar results were obtained when pJNK was incubated with MKP1 and GST\u2013SpvC (Fig. 5B).",
+          "normalized": [
+            "pErk",
+            "pJNK"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5175,
+            "y": 0.467,
+            "width": 0.389,
+            "height": 0.0466
+          },
+          "rects": [
+            {
+              "x": 0.7616,
+              "y": 0.467,
+              "width": 0.1448,
+              "height": 0.0159
+            },
+            {
+              "x": 0.5175,
+              "y": 0.4825,
+              "width": 0.389,
+              "height": 0.0157
+            },
+            {
+              "x": 0.5175,
+              "y": 0.4976,
+              "width": 0.1527,
+              "height": 0.0159
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "remained positive for phospho-tyrosine labelling.",
+          "page_number": 4,
+          "box": {
+            "x": 0.6809,
+            "y": 0.8803,
+            "width": 0.2205,
+            "height": 0.0158
+          },
+          "rects": [
+            {
+              "x": 0.6809,
+              "y": 0.8803,
+              "width": 0.2205,
+              "height": 0.0158
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "One hundred nanograms of pErk were incubated with 30 U (1 mg) of MAP-kinase phosphatase 1 (MKP1), 400 ng of GST\u2013SpvC, 400 ng of GST",
+          "page_number": 6,
+          "box": {
+            "x": 0.0951,
+            "y": 0.4821,
+            "width": 0.3561,
+            "height": 0.0372
+          },
+          "rects": [
+            {
+              "x": 0.1111,
+              "y": 0.4821,
+              "width": 0.34,
+              "height": 0.0141
+            },
+            {
+              "x": 0.0951,
+              "y": 0.4934,
+              "width": 0.3214,
+              "height": 0.0145
+            },
+            {
+              "x": 0.0951,
+              "y": 0.5051,
+              "width": 0.1611,
+              "height": 0.0143
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2268955-C5",
+    "paper_id": "PMC2268955",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1111/j.1365-2958.2008.06134.x",
+    "pmid": "18284579",
+    "pmcid": "PMC2268955",
+    "title": "SpvC is a Salmonella effector with phosphothreonine lyase activity on host mitogen-activated protein kinases.",
+    "authors": [
+      "Piotr Mazurkiewicz",
+      "Jerry Thomas",
+      "Jessica A. Thompson",
+      "Mei Liu",
+      "Laurence Arbibe",
+      "Philippe Sansonetti",
+      "David W. Holden"
+    ],
+    "journal": "Molecular Microbiology",
+    "pub_date": "2008-02-15",
+    "pub_year": 2008,
+    "effector_names": [
+      "SpvC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in vitro biochemical assay with recombinant SpvC-His and mass spectrometry"
+    ],
+    "host_targets_or_substrates": [
+      "Erk2 (TEY motif phosphothreonine)"
+    ],
+    "biochemical_activity_or_function": "Phosphothreonine lyase catalyzing beta-elimination of phosphoric acid (H3PO4, -98 Da) from the phosphothreonine in the MAPK TEY motif to form dehydrothreonine",
+    "experimental_methods": [
+      "MALDI-TOF mass spectrometry",
+      "MALDI-CID-MS/MS",
+      "LC-ES-MS/MS",
+      "in-gel tryptic digestion"
+    ],
+    "key_claim": "Mass spectrometry of both a synthetic Erk2(177-189) diphosphopeptide and full-length tryptic-digested pErk2 demonstrates that SpvC acts as a phosphothreonine lyase, eliminating H3PO4 (-98 Da) from the TEY motif phosphothreonine to generate dehydrothreonine while retaining phosphotyrosine.",
+    "quantitative_or_control_evidence": "Synthetic Erk2(177-189) [M+H]+ shifted from m/z 1669.8 (theoretical 1669.66) to m/z 1571.8 (\u039498 Da); MALDI-CID-MS/MS showed b7 m/z 754, y7 m/z 901, y7-y6 = 83 Da (dehydrothreonine vs 101 Da for Thr), b9 m/z 1126 and y5 m/z 689 (pY at Tyr-9). Full-length pErk2 tryptic peptide [M+3H]3+ at m/z 736.0 (expected [M+H]+ 2206) contained dehydrothreonine and pY (y5 m/z 689, y7 m/z 901).",
+    "section_locator": "Results, Figure 6B-E, pages 6-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2268955",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2268955/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "The monoisotopic [M + H]+ ion at m/z 1669.8 of the diphosphorylated peptide (theoretical m/z 1669.66) was replaced by a product at m/z 1571.8, which was consistent with the loss of phosphoric acid (H3PO4).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The monoisotopic [M + H]+ ion at m/z 1669.8 of the diphosphorylated peptide (theoretical m/z 1669.66) was replaced by a product at m/z 1571.8, which was consistent with the loss of phosphoric acid (H3PO4).",
+          "page_number": 6,
+          "box": {
+            "x": 0.5174,
+            "y": 0.1293,
+            "width": 0.389,
+            "height": 0.0781
+          },
+          "rects": [
+            {
+              "x": 0.677,
+              "y": 0.1293,
+              "width": 0.2294,
+              "height": 0.0169
+            },
+            {
+              "x": 0.5174,
+              "y": 0.1457,
+              "width": 0.389,
+              "height": 0.0159
+            },
+            {
+              "x": 0.5174,
+              "y": 0.161,
+              "width": 0.389,
+              "height": 0.016
+            },
+            {
+              "x": 0.5174,
+              "y": 0.1763,
+              "width": 0.3889,
+              "height": 0.0158
+            },
+            {
+              "x": 0.5174,
+              "y": 0.1916,
+              "width": 0.0639,
+              "height": 0.0159
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SpvC",
+          "normalized": [
+            "SpvC"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.8023,
+            "y": 0.7324,
+            "width": 0.041,
+            "height": 0.0141
+          },
+          "rects": [
+            {
+              "x": 0.8023,
+              "y": 0.7324,
+              "width": 0.041,
+              "height": 0.0141
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium strain 12023",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023",
+          "page_number": 3,
+          "box": {
+            "x": 0.6238,
+            "y": 0.7272,
+            "width": 0.1985,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.6238,
+              "y": 0.7272,
+              "width": 0.1985,
+              "height": 0.0159
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "synthetic Erk2 diphosphopeptide (DHTGFL-pT-E-pY-VATR)",
+          "normalized": [
+            "Erk2 (TEY motif phosphothreonine)"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.2646,
+            "y": 0.7325,
+            "width": 0.3376,
+            "height": 0.0141
+          },
+          "rects": [
+            {
+              "x": 0.2646,
+              "y": 0.7325,
+              "width": 0.3376,
+              "height": 0.0141
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "loss of phosphoric acid from threonine-7 of the Erk2(177\u2013189) peptide to form dehydrothreonine",
+          "page_number": 6,
+          "box": {
+            "x": 0.5174,
+            "y": 0.1916,
+            "width": 0.389,
+            "height": 0.0311
+          },
+          "rects": [
+            {
+              "x": 0.6102,
+              "y": 0.1916,
+              "width": 0.2962,
+              "height": 0.0158
+            },
+            {
+              "x": 0.5174,
+              "y": 0.2069,
+              "width": 0.358,
+              "height": 0.0159
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The mass difference of m/z 83 between the y6 and y7 ions is consistent with dehydrothreonine; threonine at this position would result in a mass difference of m/z 101.",
+          "page_number": 6,
+          "box": {
+            "x": 0.5174,
+            "y": 0.2989,
+            "width": 0.389,
+            "height": 0.031
+          },
+          "rects": [
+            {
+              "x": 0.7926,
+              "y": 0.2989,
+              "width": 0.1138,
+              "height": 0.0157
+            },
+            {
+              "x": 0.5174,
+              "y": 0.3141,
+              "width": 0.3889,
+              "height": 0.0158
+            }
+          ]
+        }
+      }
+    }
+  }
+]

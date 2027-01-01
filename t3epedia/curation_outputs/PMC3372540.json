@@ -1,0 +1,816 @@
+[
+  {
+    "claim_id": "PMC3372540-C1",
+    "paper_id": "PMC3372540",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0038925",
+    "pmid": "22701731",
+    "pmcid": "PMC3372540",
+    "title": "The Type III Secreted Protein BspR Regulates the Virulence Genes in Bordetella bronchiseptica",
+    "authors": [
+      "Jun Kurushima",
+      "Asaomi Kuwae",
+      "Akio Abe"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2012-06-11",
+    "pub_year": 2012,
+    "effector_names": [
+      "BspR"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica S798",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Canis lupus familiaris",
+      "Oryctolagus cuniculus",
+      "Sus scrofa"
+    ],
+    "assay_systems": [
+      "bacterial culture supernatant iTRAQ quantitative proteomics",
+      "immunoblotting of bacterial whole-cell lysates and supernatants"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "BvgAS-regulated, T3SS-dependent secreted regulatory protein encoded by BB1639 upstream of btrS",
+    "experimental_methods": [
+      "iTRAQ quantitative proteomics (LC-MS/MS)",
+      "immunoblotting (anti-BspR)",
+      "genetic deletion (ΔT3SS bscN mutant)"
+    ],
+    "key_claim": "BB1639 (designated BspR) is secreted into Bordetella bronchiseptica S798 culture supernatants in a T3SS-dependent and BvgAS-regulated manner, being detected in wild-type supernatant but absent from the ΔT3SS (bscN) mutant and MgSO4-modulated avirulent-phase cultures.",
+    "quantitative_or_control_evidence": "iTRAQ WT:ΔT3SS supernatant ratio for BB1639 = 3.85 (P < 0.01, t-test), compared with T3SS-dependent controls Bsp22 (7.94), BteA (7.52), BopB (5.88), BopD (5.52), BscF (5.03), and BopN (4.95), and T3SS-independent controls (0.72-1.70); intracellular BspR (~20 kDa) present in both WT and ΔT3SS whole-cell lysates.",
+    "section_locator": "Results, Figure 1C, Table 1, pages 2-4",
+    "data_accessions_or_code": [
+      "RefSeq:NP_888184",
+      "RefSeq:NP_880877",
+      "RefSeq:NP_884492"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC3372540",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3372540/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "the secretion of BspR into bacterial culture supernatants was only detected in the wild type strain and not in the DT3SS strain.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the secretion of BspR into bacterial culture supernatants was only detected in the wild type strain and not in the DT3SS strain.",
+          "page_number": 2,
+          "box": {
+            "x": 0.0915,
+            "y": 0.8212,
+            "width": 0.3971,
+            "height": 0.0421
+          },
+          "rects": [
+            {
+              "x": 0.3303,
+              "y": 0.8212,
+              "width": 0.1583,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8345,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8473,
+              "width": 0.2158,
+              "height": 0.016
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "BspR",
+          "normalized": [
+            "BspR"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.4232,
+            "y": 0.8212,
+            "width": 0.0387,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.4232,
+              "y": 0.8212,
+              "width": 0.0387,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "The wild-type strain used in this study was Bordetella bronchiseptica S798",
+          "normalized": "Bordetella bronchiseptica S798",
+          "page_number": 7,
+          "box": {
+            "x": 0.5114,
+            "y": 0.7677,
+            "width": 0.3971,
+            "height": 0.0288
+          },
+          "rects": [
+            {
+              "x": 0.526,
+              "y": 0.7677,
+              "width": 0.3825,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.781,
+              "width": 0.1127,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "BB1639 uncharacterized hypothetical protein unknown 3.85 ,0.01",
+          "page_number": 4,
+          "box": {
+            "x": 0.1014,
+            "y": 0.2702,
+            "width": 0.3633,
+            "height": 0.0239
+          },
+          "rects": [
+            {
+              "x": 0.1014,
+              "y": 0.2702,
+              "width": 0.3633,
+              "height": 0.0132
+            },
+            {
+              "x": 0.1546,
+              "y": 0.2809,
+              "width": 0.0415,
+              "height": 0.0132
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3372540-C2",
+    "paper_id": "PMC3372540",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0038925",
+    "pmid": "22701731",
+    "pmcid": "PMC3372540",
+    "title": "The Type III Secreted Protein BspR Regulates the Virulence Genes in Bordetella bronchiseptica",
+    "authors": [
+      "Jun Kurushima",
+      "Asaomi Kuwae",
+      "Akio Abe"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2012-06-11",
+    "pub_year": 2012,
+    "effector_names": [
+      "BspR"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica S798",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Canis lupus familiaris",
+      "Oryctolagus cuniculus",
+      "Sus scrofa"
+    ],
+    "assay_systems": [
+      "bacterial culture supernatant SDS-PAGE",
+      "immunoblotting of bacterial whole-cell lysates",
+      "qRT-PCR of bacterial mRNA"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Negative transcriptional regulator of T3SS effectors, translocators, and btrS sigma factor",
+    "experimental_methods": [
+      "gene deletion and plasmid complementation (ΔbspR, ΔbspR/pbspR)",
+      "SDS-PAGE with CBB staining",
+      "immunoblotting",
+      "quantitative RT-PCR"
+    ],
+    "key_claim": "Deletion of bspR causes hyper-secretion and intracellular accumulation of T3SS-associated proteins (BteA, BopB, BopD, BopN, Bsp22) and transcriptional upregulation of bsp22, bopN, bteA, and btrS mRNA, which are restored to wild-type levels by plasmid complementation (ΔbspR/pbspR).",
+    "quantitative_or_control_evidence": "qRT-PCR normalized to recA: bsp22, bopN, and bteA mRNA in ΔbspR ~8-fold greater than WT (mean ± SE, n = 3 independent experiments, ***, P < 0.001); MgSO4 (40 mM) avirulent-phase WT used as negative control.",
+    "section_locator": "Results, Figure 2A-C, pages 2 and 5",
+    "data_accessions_or_code": [
+      "RefSeq:NP_888184"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC3372540",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3372540/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "The relative amounts of bsp22, bopN, and bteA mRNA in the DbspR strain were approximately 8-fold greater than those in the wild-type strain.",
+      "fields": {
+        "key_claim": {
+          "target_text": "The relative amounts of bsp22, bopN, and bteA mRNA in the DbspR strain were approximately 8-fold greater than those in the wild-type strain.",
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.5136,
+            "width": 0.397,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.5703,
+              "y": 0.5136,
+              "width": 0.3381,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5264,
+              "width": 0.397,
+              "height": 0.016
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5402,
+              "width": 0.1303,
+              "height": 0.0154
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "BspR",
+          "normalized": [
+            "BspR"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.1153,
+            "width": 0.0399,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.1153,
+              "width": 0.0399,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "The wild-type strain used in this study was Bordetella bronchiseptica S798",
+          "normalized": "Bordetella bronchiseptica S798",
+          "page_number": 7,
+          "box": {
+            "x": 0.5114,
+            "y": 0.7677,
+            "width": 0.3971,
+            "height": 0.0288
+          },
+          "rects": [
+            {
+              "x": 0.526,
+              "y": 0.7677,
+              "width": 0.3825,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.781,
+              "width": 0.1127,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The values represent the means 6 SE from three independent experiments. ***, P,0.001.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0915,
+            "y": 0.5086,
+            "width": 0.8169,
+            "height": 0.0257
+          },
+          "rects": [
+            {
+              "x": 0.622,
+              "y": 0.5086,
+              "width": 0.2865,
+              "height": 0.0144
+            },
+            {
+              "x": 0.0915,
+              "y": 0.52,
+              "width": 0.2287,
+              "height": 0.0143
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3372540-C3",
+    "paper_id": "PMC3372540",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0038925",
+    "pmid": "22701731",
+    "pmcid": "PMC3372540",
+    "title": "The Type III Secreted Protein BspR Regulates the Virulence Genes in Bordetella bronchiseptica",
+    "authors": [
+      "Jun Kurushima",
+      "Asaomi Kuwae",
+      "Akio Abe"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2012-06-11",
+    "pub_year": 2012,
+    "effector_names": [
+      "BspR"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica S798",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Canis lupus familiaris",
+      "Oryctolagus cuniculus",
+      "Sus scrofa"
+    ],
+    "assay_systems": [
+      "L2 cell infection (MOI 20)",
+      "HeLa cell infection LDH cytotoxicity assay (MOI 10)",
+      "rabbit red blood cell hemolysis assay",
+      "C57BL/6J mouse intranasal infection model"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Required for in vivo virulence in mice while restraining T3SS-dependent cytotoxicity and hemolysis in vitro",
+    "experimental_methods": [
+      "Giemsa staining and light microscopy",
+      "LDH cytotoxicity assay",
+      "hemolysis assay",
+      "mouse survival assay (Kaplan-Meier, log-rank test)"
+    ],
+    "key_claim": "Although the ΔbspR mutant displays enhanced T3SS-dependent cytotoxicity toward L2 and HeLa cells and elevated hemolysis of rabbit red blood cells compared with wild-type and ΔbspR/pbspR strains, it is attenuated for virulence in intranasally infected C57BL/6J mice.",
+    "quantitative_or_control_evidence": "L2 cell detachment >90% (ΔbspR) vs 60-70% (WT and ΔbspR/pbspR); HeLa LDH release at 3 h ~30% for WT vs significantly higher for ΔbspR (n = 3, ***, P < 0.001); rabbit RBC hemolysis 85.5% (ΔbspR) vs 27.8% (WT) of Triton X-100 control (n = 3, *, P < 0.05); mouse survival (5×10^6 CFU/mouse, n = 4 per group, 8 days, *, P < 0.05 log-rank test): all ΔbspR-infected mice survived (text states 80% of WT-infected mice succumbed within 5 days; Kaplan-Meier curve shows 25% surviving).",
+    "section_locator": "Results, Figure 3A-D, pages 2-3 and 6",
+    "data_accessions_or_code": [
+      "RefSeq:NP_888184"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC3372540",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3372540/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The hemolytic activity of the wild-type strain was 27.8% of a Triton X-100- treated positive control. Again, the hemolytic activity of the DbspR strain was 85.5%, significantly higher than that of the wild-type strain.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Although 80% of mice infected with the wild-type strain succumbed within 5 days after infection, all mice infected with the DbspR strain survived.",
+          "page_number": 3,
+          "box": {
+            "x": 0.0915,
+            "y": 0.5684,
+            "width": 0.5561,
+            "height": 0.3616
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.5684,
+              "width": 0.1362,
+              "height": 0.016
+            },
+            {
+              "x": 0.1509,
+              "y": 0.9012,
+              "width": 0.3377,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.9145,
+              "width": 0.3971,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "BspR",
+          "normalized": [
+            "BspR"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.0915,
+            "y": 0.5287,
+            "width": 0.0579,
+            "height": 0.0143
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.5287,
+              "width": 0.0579,
+              "height": 0.0143
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "The wild-type strain used in this study was Bordetella bronchiseptica S798",
+          "normalized": "Bordetella bronchiseptica S798",
+          "page_number": 7,
+          "box": {
+            "x": 0.5114,
+            "y": 0.7677,
+            "width": 0.3971,
+            "height": 0.0288
+          },
+          "rects": [
+            {
+              "x": 0.526,
+              "y": 0.7677,
+              "width": 0.3825,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.781,
+              "width": 0.1127,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "C57BL/6J mice were infected intranasally (56106 CFU/mouse) with a wild-type or DbspR strain. The survival of the mice (n = 4 per group) was monitored for 8 days after infection.",
+          "page_number": 6,
+          "box": {
+            "x": 0.0915,
+            "y": 0.5698,
+            "width": 0.817,
+            "height": 0.0278
+          },
+          "rects": [
+            {
+              "x": 0.4245,
+              "y": 0.5698,
+              "width": 0.484,
+              "height": 0.0166
+            },
+            {
+              "x": 0.0915,
+              "y": 0.5832,
+              "width": 0.5059,
+              "height": 0.0144
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3372540-C4",
+    "paper_id": "PMC3372540",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0038925",
+    "pmid": "22701731",
+    "pmcid": "PMC3372540",
+    "title": "The Type III Secreted Protein BspR Regulates the Virulence Genes in Bordetella bronchiseptica",
+    "authors": [
+      "Jun Kurushima",
+      "Asaomi Kuwae",
+      "Akio Abe"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2012-06-11",
+    "pub_year": 2012,
+    "effector_names": [
+      "BspR"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica S798",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Canis lupus familiaris",
+      "Oryctolagus cuniculus",
+      "Sus scrofa"
+    ],
+    "assay_systems": [
+      "immunoblotting of bacterial whole-cell lysates and supernatants",
+      "qRT-PCR of bacterial mRNA",
+      "whole-cell lysate iTRAQ quantitative proteomics"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Positive/inverse global regulator required for expression of adhesins (FhaB, Prn) and adenylate cyclase toxin (CyaA) and global proteome homeostasis",
+    "experimental_methods": [
+      "immunoblotting (anti-FhaB, anti-Prn, anti-CyaA, anti-DNT)",
+      "quantitative RT-PCR",
+      "iTRAQ whole-cell lysate proteomics (LC-MS/MS)"
+    ],
+    "key_claim": "In contrast to its repression of T3SS genes, BspR is required for expression of filamentous hemagglutinin (FhaB), pertactin (Prn), and adenylate cyclase toxin (CyaA) — but not dermonecrotic toxin (DNT) — and globally alters the whole-cell proteome in Bordetella bronchiseptica.",
+    "quantitative_or_control_evidence": "FhaB, Prn, and CyaA bands completely disappear in ΔbspR whole-cell lysates and supernatants while restored in ΔbspR/pbspR; fhaB and prn mRNA levels reduced in ΔbspR (qRT-PCR, n = 3, *, P < 0.05; ***, P < 0.001); whole-cell iTRAQ ΔbspR:WT ratios (P < 0.05): BopN 16.60, BvgA 16.29, RdgC 30.48, Rho 28.58 increased; FabE 0.02, EctB 0.03, BipA 0.14, Prn 0.16 decreased.",
+    "section_locator": "Results, Figure 4A-B, Tables 2-3, pages 3-4 and 7-8",
+    "data_accessions_or_code": [
+      "RefSeq:NP_888184"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC3372540",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3372540/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Filamentous hemagglutinin (FhaB), pertactin (Prn), and CyaA were detected in both whole-cell lysates and bacterial supernatants of the wild-type strain or the DbspR/pbspR strain. However, these bands completely disappeared in the DbspR strain.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the relative amount of fhaB or prn mRNA in the DbspR strain was lower than that in the wild-type and DbspR/pbspR strains.",
+          "page_number": 4,
+          "box": {
+            "x": 0.0886,
+            "y": 0.5871,
+            "width": 0.4018,
+            "height": 0.0424
+          },
+          "rects": [
+            {
+              "x": 0.3452,
+              "y": 0.5871,
+              "width": 0.1452,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0886,
+              "y": 0.6,
+              "width": 0.4001,
+              "height": 0.016
+            },
+            {
+              "x": 0.0915,
+              "y": 0.6135,
+              "width": 0.2153,
+              "height": 0.016
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "BspR",
+          "normalized": [
+            "BspR"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.1459,
+            "y": 0.702,
+            "width": 0.0387,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.1459,
+              "y": 0.702,
+              "width": 0.0387,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "The wild-type strain used in this study was Bordetella bronchiseptica S798",
+          "normalized": "Bordetella bronchiseptica S798",
+          "page_number": 7,
+          "box": {
+            "x": 0.5114,
+            "y": 0.7677,
+            "width": 0.3971,
+            "height": 0.0288
+          },
+          "rects": [
+            {
+              "x": 0.526,
+              "y": 0.7677,
+              "width": 0.3825,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.781,
+              "width": 0.1127,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "BvgA transcriptional regulator 16.29",
+          "page_number": 8,
+          "box": {
+            "x": 0.1014,
+            "y": 0.3697,
+            "width": 0.3368,
+            "height": 0.0132
+          },
+          "rects": [
+            {
+              "x": 0.1014,
+              "y": 0.3697,
+              "width": 0.1991,
+              "height": 0.0132
+            },
+            {
+              "x": 0.4059,
+              "y": 0.3697,
+              "width": 0.0322,
+              "height": 0.0132
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3372540-C5",
+    "paper_id": "PMC3372540",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0038925",
+    "pmid": "22701731",
+    "pmcid": "PMC3372540",
+    "title": "The Type III Secreted Protein BspR Regulates the Virulence Genes in Bordetella bronchiseptica",
+    "authors": [
+      "Jun Kurushima",
+      "Asaomi Kuwae",
+      "Akio Abe"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2012-06-11",
+    "pub_year": 2012,
+    "effector_names": [
+      "BspR"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica S798",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Canis lupus familiaris",
+      "Oryctolagus cuniculus",
+      "Sus scrofa"
+    ],
+    "assay_systems": [
+      "bacterial culture supernatant SDS-PAGE under graded iron supplementation"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Mediates iron-responsive repression of T3SS protein secretion",
+    "experimental_methods": [
+      "iron titration growth assay (0, 36, 360 μM)",
+      "SDS-PAGE with CBB staining",
+      "genetic complementation"
+    ],
+    "key_claim": "Deletion of bspR abolishes iron-responsive repression of T3SS secretion, causing hyper-secretion of T3SS-associated proteins even at high iron concentrations (360 μM), whereas the wild-type and ΔbspR/pbspR strains suppress secretion as iron increases from 0 to 360 μM.",
+    "quantitative_or_control_evidence": "SS medium supplemented with 0, 36 (standard SS medium), or 360 μM iron; WT and ΔbspR/pbspR progressively reduce BteA, BopB, BopN, BopD, and Bsp22 secretion with increasing iron, while ΔbspR maintains hyper-secretion across all three iron concentrations.",
+    "section_locator": "Results, Figure 5, pages 4 and 7",
+    "data_accessions_or_code": [
+      "RefSeq:NP_888184"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC3372540",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3372540/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "the deletion of BspR completely abolished the iron-responsive regulation of the T3SS. The hyper-secretion of type III secreted proteins by the DbspR strain was detected even with high iron concentrations.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the deletion of BspR completely abolished the iron-responsive regulation of the T3SS. The hyper-secretion of type III secreted proteins by the DbspR strain was detected even with high iron concentrations.",
+          "page_number": 4,
+          "box": {
+            "x": 0.0915,
+            "y": 0.8606,
+            "width": 0.3971,
+            "height": 0.0559
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.8606,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8741,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.887,
+              "width": 0.3971,
+              "height": 0.016
+            },
+            {
+              "x": 0.0915,
+              "y": 0.9011,
+              "width": 0.0963,
+              "height": 0.0154
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "BspR",
+          "normalized": [
+            "BspR"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.174,
+            "y": 0.8606,
+            "width": 0.0387,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.174,
+              "y": 0.8606,
+              "width": 0.0387,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "The wild-type strain used in this study was Bordetella bronchiseptica S798",
+          "normalized": "Bordetella bronchiseptica S798",
+          "page_number": 7,
+          "box": {
+            "x": 0.5114,
+            "y": 0.7677,
+            "width": 0.3971,
+            "height": 0.0288
+          },
+          "rects": [
+            {
+              "x": 0.526,
+              "y": 0.7677,
+              "width": 0.3825,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.781,
+              "width": 0.1127,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "iron at a final concentration of 0, 36, or 360 mM.",
+          "page_number": 7,
+          "box": {
+            "x": 0.6687,
+            "y": 0.4822,
+            "width": 0.1946,
+            "height": 0.4211
+          },
+          "rects": [
+            {
+              "x": 0.6687,
+              "y": 0.4822,
+              "width": 0.1921,
+              "height": 0.0144
+            },
+            {
+              "x": 0.8456,
+              "y": 0.8745,
+              "width": 0.0176,
+              "height": 0.0154
+            },
+            {
+              "x": 0.7468,
+              "y": 0.8878,
+              "width": 0.0134,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "paper_id": "PMC9251433",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_field_counts": {},
+  "interaction_mode": "pathogen_plant",
+  "contribution_role": "first_description_effector",
+  "notes": "Curated 5 primary_experimental claims for Xanthomonas oryzae pv. oryzicola RS105 effector AvrRxo1 (reopening rice stomata, Y2H/BiFC/coIP binding to OsPDX1.2/OsPDX1.1/OsPDX1.3, ATP-dependent OsPDX1.2 degradation requiring K166/T167 but not D193, VB6 reduction in leaves/seeds, and downstream AO3/ABA-mediated stomatal immunity). Issue publication date on PDF p.12 is May 9, 2022 (selected_vors_deep.json pub_date 2022-04-14 kept). Minor discrepancies and PDF font-encoding artifacts noted: Fig 2G shows partial degradation for T167A (0.71 vs 1.0 MBP, 1.05 K166N, 0.33 WT, 0.08 D193A) though p.4 prose says T167A failed to degrade; Fig 1C plots lesion length (mm) though p.2 prose describes multiplication; Fig 2E covers 0-60 min vs Methods 2 h; Fig 3E is unreferenced inline on p.5; Fig 4H plots OsPDX1.2-RNAi though p.5 prose calls them OsPDX1-KO; Fig 4I omits RS105Da knockout control; Fig 4F RS105Da shows no asterisk vs H2O; Methods p.9 lists SD-His/-Leu/-Trp/-Ura vs Fig 2A caption Ade; p.5 uses OsPDX1-RNAi vs Fig 3 OsPDX1.2-RNAi; PDF glyph encoding maps delta->D (RS105Da), um->m (20 mm, 1 mM ABA/100 mM VB6), >=->R, <=->%, x->3."
+}

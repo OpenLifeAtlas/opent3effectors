@@ -1,0 +1,302 @@
+[
+  {
+    "claim_id": "PMC2637541-C1",
+    "paper_id": "PMC2637541",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pone.0004431",
+    "pmid": "19221593",
+    "pmcid": "PMC2637541",
+    "title": "Characterization of New Substrates Targeted By Yersinia Tyrosine Phosphatase YopH",
+    "authors": ["María Luisa de la Puerta", "Antonio G. Trinidad", "María del Carmen Rodríguez", "Jori Bogetz", "Mariano Sánchez Crespo", "Tomas Mustelin", "Andrés Alonso", "Yolanda Bayón"],
+    "journal": "PLoS ONE",
+    "pub_date": "2009-02-16",
+    "pub_year": 2009,
+    "effector_names": ["YopH"],
+    "bacterial_species": "Yersinia pestis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Rattus norvegicus"],
+    "assay_systems": ["HEK293 cell transient transfection", "pervanadate stimulation", "GST pull-down assay"],
+    "host_targets_or_substrates": ["Gab1", "Gab2", "Vav", "p85 (PI3K regulatory subunit)", "Fyb", "Lck"],
+    "biochemical_activity_or_function": "Substrate-trapping protein tyrosine phosphatase YopH D356A binds hematopoietic adaptor and signaling proteins Gab1, Gab2, Vav, p85, Fyb, and Lck",
+    "experimental_methods": ["GST-YopH D356A substrate-trapping pull-down", "Western blot (anti-HA, anti-Lck, anti-Vav)"],
+    "key_claim": "In pull-down assays from pervanadate-treated HEK293 cell lysates, the substrate-trapping mutant GST-YopH D356A binds Gab1, Gab2, Vav, and the PI3K regulatory subunit p85 (alongside known positive controls Fyb and Lck), but does not bind Fyn, Csk, Zap-70, Syk, Cbl, or Grb2.",
+    "quantitative_or_control_evidence": "Pull-downs performed with 2 or 5 µg GST-YopH D356A vs 5 µg GST negative control (Fig. 1A; total lysate = 10% input). Positive controls: Fyb and Lck. Negative interactors tested (data not shown): Fyn, Csk, Zap-70, Syk, Cbl, and Grb2. (Note: Fig. 1 legend contains typographical label 'D346A' referring to D356A.)",
+    "section_locator": "Results and Discussion, Figure 1A, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2637541",
+      "file_path": "t3epedia/downloads/PMC2637541/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "In our assays, GST-YopH D356A bound Fyb, Gab 1, Gab 2, Lck, Vav and p85 (Fig. 1 A), while it did not bind the rest of the proteins tested (data not shown).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In our assays, GST-YopH D356A bound Fyb, Gab 1, Gab 2, Lck, Vav and p85 (Fig. 1 A), while it did not bind the rest of the proteins tested (data not shown).",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "GST-YopH D356A",
+          "normalized": ["YopH"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia pestis",
+          "normalized": "Yersinia pestis",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "We used Fyb and Lck as positive controls in these assays",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "bound Fyb, Gab 1, Gab 2, Lck, Vav and p85",
+          "normalized": ["Gab1", "Gab2", "Vav", "p85 (PI3K regulatory subunit)", "Fyb", "Lck"],
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2637541-C2",
+    "paper_id": "PMC2637541",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pone.0004431",
+    "pmid": "19221593",
+    "pmcid": "PMC2637541",
+    "title": "Characterization of New Substrates Targeted By Yersinia Tyrosine Phosphatase YopH",
+    "authors": ["María Luisa de la Puerta", "Antonio G. Trinidad", "María del Carmen Rodríguez", "Jori Bogetz", "Mariano Sánchez Crespo", "Tomas Mustelin", "Andrés Alonso", "Yolanda Bayón"],
+    "journal": "PLoS ONE",
+    "pub_date": "2009-02-16",
+    "pub_year": 2009,
+    "effector_names": ["YopH"],
+    "bacterial_species": "Yersinia pestis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Rattus norvegicus"],
+    "assay_systems": ["HEK293 cell transient transfection", "pervanadate-treated vs untreated GST pull-down"],
+    "host_targets_or_substrates": ["Fyb", "Gab1", "Gab2", "p85", "Lck", "Vav"],
+    "biochemical_activity_or_function": "Phosphotyrosine-dependent recruitment of host signaling proteins to YopH D356A",
+    "experimental_methods": ["GST pull-down with/without pervanadate", "Western blot"],
+    "key_claim": "Interaction of GST-YopH D356A with Fyb, Gab1, Gab2, p85, Lck, and Vav is primarily detected when the target proteins are tyrosine-phosphorylated via pervanadate treatment, with only slight basal binding for Lck and Vav in untreated cells.",
+    "quantitative_or_control_evidence": "HEK293 cells left untreated (control) vs treated with pervanadate (PV), pulled down with 5 µg GST-YopH D356A vs 5 µg GST negative control (Fig. 1A/B; note text cites Fig. 1.B for PV+/PV- comparison).",
+    "section_locator": "Results and Discussion, Figure 1, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2637541",
+      "file_path": "t3epedia/downloads/PMC2637541/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "interaction between YopH DA (D356A) is mainly detected when proteins are phosphorylated on tyrosine. Only a slight interaction is observed in the case of two proteins, Lck and Vav, in absence of pervanadate",
+      "fields": {
+        "key_claim": {
+          "target_text": "interaction between YopH DA (D356A) is mainly detected when proteins are phosphorylated on tyrosine. Only a slight interaction is observed in the case of two proteins, Lck and Vav, in absence of pervanadate",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "YopH DA (D356A)",
+          "normalized": ["YopH"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia pestis",
+          "normalized": "Yersinia pestis",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "treated and left untreated with pervanadate",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Lck and Vav, in absence of pervanadate",
+          "normalized": ["Fyb", "Gab1", "Gab2", "p85", "Lck", "Vav"],
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2637541-C3",
+    "paper_id": "PMC2637541",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pone.0004431",
+    "pmid": "19221593",
+    "pmcid": "PMC2637541",
+    "title": "Characterization of New Substrates Targeted By Yersinia Tyrosine Phosphatase YopH",
+    "authors": ["María Luisa de la Puerta", "Antonio G. Trinidad", "María del Carmen Rodríguez", "Jori Bogetz", "Mariano Sánchez Crespo", "Tomas Mustelin", "Andrés Alonso", "Yolanda Bayón"],
+    "journal": "PLoS ONE",
+    "pub_date": "2009-02-16",
+    "pub_year": 2009,
+    "effector_names": ["YopH"],
+    "bacterial_species": "Yersinia pestis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Rattus norvegicus"],
+    "assay_systems": ["in vitro dephosphorylation assay", "HEK293T cell transfection and immunoprecipitation"],
+    "host_targets_or_substrates": ["p85", "Fyb", "Lck", "Gab1 (non-substrate binder)", "Gab2 (non-substrate binder)", "Vav (non-substrate binder)"],
+    "biochemical_activity_or_function": "Selective protein tyrosine phosphatase activity: dephosphorylates p85, Fyb, and Lck in vitro while sparing bound adaptors Gab1, Gab2, and Vav",
+    "experimental_methods": ["immunoprecipitation", "in vitro PTP dephosphorylation time-course", "anti-phosphotyrosine (4G10) Western blot"],
+    "key_claim": "In vitro dephosphorylation assays show that recombinant GST-YopH efficiently dephosphorylates the PI3K regulatory subunit p85 (comparable to Fyb) and more moderately dephosphorylates Lck within 1 to 15 minutes, whereas Gab1, Gab2, and Vav remain phosphorylated even after 60 minutes of incubation.",
+    "quantitative_or_control_evidence": "1 µg recombinant GST-YopH vs catalytically inactive GST-YopH D356A negative control at 4°C (Fig. 2A–B): HA-Gab1, HA-Gab2, and Vav assayed at 0, 15, 30, 60 min (D/A control at 60 min) showed no appreciable dephosphorylation; HA-Fyb, Lck, and HA-p85 assayed at 0, 1, 5, 15 min (D/A control at 15 min) showed strong p85 and Fyb dephosphorylation by 1–5 min and slower Lck dephosphorylation by 5–15 min.",
+    "section_locator": "Results and Discussion, Figure 2A-B, pages 2 and 4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2637541",
+      "file_path": "t3epedia/downloads/PMC2637541/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "Gab1, Gab2 and Vav were not dephosphorylated, even with incubations as long as 1 hour (Fig. 2A). On the other hand, as it has been shown before, Lck and Fyb were dephosphorylated [24,26], although in the case of Lck, with a lower efficiency. In this assay, we also detected p85 dephosphorylation by YopH, with almost the same efficiency than Fyb.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Gab1, Gab2 and Vav were not dephosphorylated, even with incubations as long as 1 hour (Fig. 2A). On the other hand, as it has been shown before, Lck and Fyb were dephosphorylated [24,26], although in the case of Lck, with a lower efficiency. In this assay, we also detected p85 dephosphorylation by YopH, with almost the same efficiency than Fyb.",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "dephosphorylation by YopH",
+          "normalized": ["YopH"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia pestis",
+          "normalized": "Yersinia pestis",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "using as control the inactive substrate trapping mutant GST-YopH D356A",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "detected p85 dephosphorylation by YopH",
+          "normalized": ["p85", "Fyb", "Lck", "Gab1 (non-substrate binder)", "Gab2 (non-substrate binder)", "Vav (non-substrate binder)"],
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2637541-C4",
+    "paper_id": "PMC2637541",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pone.0004431",
+    "pmid": "19221593",
+    "pmcid": "PMC2637541",
+    "title": "Characterization of New Substrates Targeted By Yersinia Tyrosine Phosphatase YopH",
+    "authors": ["María Luisa de la Puerta", "Antonio G. Trinidad", "María del Carmen Rodríguez", "Jori Bogetz", "Mariano Sánchez Crespo", "Tomas Mustelin", "Andrés Alonso", "Yolanda Bayón"],
+    "journal": "PLoS ONE",
+    "pub_date": "2009-02-16",
+    "pub_year": 2009,
+    "effector_names": ["YopH"],
+    "bacterial_species": "Yersinia pestis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Rattus norvegicus"],
+    "assay_systems": ["HEK293 cell transient transfection", "GST deletion-mutant pull-down assay"],
+    "host_targets_or_substrates": ["Fyb", "Gab1", "Gab2", "Lck", "p85", "Vav"],
+    "biochemical_activity_or_function": "Distinct YopH domain requirements (N129 substrate-binding domain, Pro-rich region [PRR], and PTP catalytic domain) mediate binding to three classes of host signaling proteins",
+    "experimental_methods": ["deletion mutagenesis", "GST pull-down", "Western blot"],
+    "key_claim": "Pull-down assays with GST-tagged YopH deletion mutants classify interacting proteins into three groups: Fyb binds both N129 and the isolated catalytic domain (C278); Gab1 and Gab2 bind N129 and the extended catalytic domain including the Pro-rich region (C339/C327); and Lck, p85, and Vav bind predominantly to the extended catalytic domain containing the PRR (C339/C327), with only slight binding to N220 and none to N129.",
+    "quantitative_or_control_evidence": "5 µg GST-YopH D/A, C327D/A (aa 129–468; called C339 in text), C278D/A (aa 193–468; called C277/C227 in text), N220 (aa 1–220), N129 (aa 1–129), and GST negative control probed against pervanadate-treated HEK293 lysates (Fig. 3A–B).",
+    "section_locator": "Results and Discussion, Figure 3A-B, pages 2 and 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2637541",
+      "file_path": "t3epedia/downloads/PMC2637541/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "the proteins that bind to YopH can be divided into three groups: i) proteins that interact with both the catalytic domain and the N129 domain (Fyb), ii) proteins that interact with the extended catalytic domain, which includes PRR domain and the N129 domain (Gab1 and Gab2), and iii) proteins that only bind to the extended catalytic domain C339 (Lck, p85, and Vav).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the proteins that bind to YopH can be divided into three groups: i) proteins that interact with both the catalytic domain and the N129 domain (Fyb), ii) proteins that interact with the extended catalytic domain, which includes PRR domain and the N129 domain (Gab1 and Gab2), and iii) proteins that only bind to the extended catalytic domain C339 (Lck, p85, and Vav).",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "bind to YopH",
+          "normalized": ["YopH"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia pestis",
+          "normalized": "Yersinia pestis",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "N129 (amino acids 1–129), N220 (amino acids 1–220), C339 (amino acids 129–468), and C277 (amino acids 193–468)",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "extended catalytic domain C339 (Lck, p85, and Vav)",
+          "normalized": ["Fyb", "Gab1", "Gab2", "Lck", "p85", "Vav"],
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2637541-C5",
+    "paper_id": "PMC2637541",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pone.0004431",
+    "pmid": "19221593",
+    "pmcid": "PMC2637541",
+    "title": "Characterization of New Substrates Targeted By Yersinia Tyrosine Phosphatase YopH",
+    "authors": ["María Luisa de la Puerta", "Antonio G. Trinidad", "María del Carmen Rodríguez", "Jori Bogetz", "Mariano Sánchez Crespo", "Tomas Mustelin", "Andrés Alonso", "Yolanda Bayón"],
+    "journal": "PLoS ONE",
+    "pub_date": "2009-02-16",
+    "pub_year": 2009,
+    "effector_names": ["YopH"],
+    "bacterial_species": "Yersinia pestis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Rattus norvegicus"],
+    "assay_systems": ["Jurkat T cell electroporation", "dual-luciferase transcriptional reporter assay (TCR+CD28 stimulation)"],
+    "host_targets_or_substrates": ["TCR signaling pathway (NFAT/AP-1, NF-κB, IL-2 promoter activation)"],
+    "biochemical_activity_or_function": "YopH PTP catalytic domain alone is sufficient to suppress TCR/CD28-mediated T-cell transcriptional activation upon overexpression",
+    "experimental_methods": ["electroporation", "dual-luciferase reporter assay", "anti-CD3/anti-CD28 stimulation", "unpaired Student's t-test"],
+    "key_claim": "Overexpression of the YopH PTP catalytic domain (C278) or extended catalytic domain (C339/C327) in Jurkat T cells inhibits TCR/CD28-driven NFAT/AP-1, NF-κB, and IL-2 promoter luciferase reporters to levels comparable to full-length YopH, whereas N-terminal constructs (N129 and N220) do not inhibit activation.",
+    "quantitative_or_control_evidence": "Triplicate determinations (mean ± SD, Fig. 4A–C; normalized to Renilla luciferase; 24 h post-transfection + 6 h anti-CD3/CD28 stimulation). Full-length YopH, YopH C327 (labeled C339 in text), and YopH C278 each significantly inhibited all three reporters (*** p < 0.0005 vs pEF5 empty vector): NFAT/AP-1 (~6.2-fold pEF5 -> ~1.0–2.4-fold), NF-κB (~32-fold -> ~3.8–7.0-fold), and IL-2 (~29-fold -> ~3.5–5.5-fold). N129 and N220 increased NFAT/AP-1 (N220 p < 0.05) and IL-2 (N129 p < 0.005, N220 p < 0.0005) while modestly lowering NF-κB.",
+    "section_locator": "Results and Discussion, Figure 4A-C, pages 2-3 and 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2637541",
+      "file_path": "t3epedia/downloads/PMC2637541/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "C-terminal domains C278, which contains the PTP domain, and C339, which contains the PTP domain and the Pro-rich sequence, inhibited the activation of the reporters with a potency similar to the one exerted by the whole protein.",
+      "fields": {
+        "key_claim": {
+          "target_text": "C-terminal domains C278, which contains the PTP domain, and C339, which contains the PTP domain and the Pro-rich sequence, inhibited the activation of the reporters with a potency similar to the one exerted by the whole protein.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "C278, which contains the PTP domain",
+          "normalized": ["YopH"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia pestis",
+          "normalized": "Yersinia pestis",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "from triplicate determinations",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NFAT/AP-1",
+          "normalized": ["TCR signaling pathway (NFAT/AP-1, NF-κB, IL-2 promoter activation)"],
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

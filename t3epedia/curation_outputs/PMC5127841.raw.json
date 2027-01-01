@@ -1,0 +1,367 @@
+[
+  {
+    "claim_id": "PMC5127841-C1",
+    "paper_id": "PMC5127841",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3389/fpls.2016.01796",
+    "pmid": "27965697",
+    "pmcid": "PMC5127841",
+    "title": "Non-host Resistance Induced by the Xanthomonas Effector XopQ Is Widespread within the Genus Nicotiana and Functionally Depends on EDS1.",
+    "authors": [
+      "Norman Adlung",
+      "Heike Prochaska",
+      "Sabine Thieme",
+      "Anne Banik",
+      "Doreen Blüher",
+      "Peter John",
+      "Oliver Nagel",
+      "Sebastian Schulze",
+      "Johannes Gantner",
+      "Carolin Delker",
+      "Johannes Stuttmann",
+      "Ulla Bonas"
+    ],
+    "journal": "Frontiers in Plant Science",
+    "pub_date": "2016-11-30",
+    "pub_year": 2016,
+    "effector_names": ["AvrBsT", "AvrRxv", "XopE1", "XopG", "XopL", "XopM", "XopQ"],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10 (AvrBs3 from strain 82-8; AvrBsT from strain 75-3)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Capsicum annuum", "Solanum lycopersicum"],
+    "assay_systems": ["Agrobacterium tumefaciens GV3101(pMP90)-mediated transient expression in 86 non-host Solanaceae lines (46 N. tabacum lines)", "immunoblot protein expression assay"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Systematic non-host effector recognition profiling showing diverse reaction patterns independent of effector family membership and high intraspecific conservation within Nicotiana tabacum",
+    "experimental_methods": ["Agrobacterium-mediated transient expression", "macroscopic cell death/chlorosis scoring (8 dpi)", "immunoblot analysis", "hierarchical cluster analysis"],
+    "key_claim": "Transient expression of 21 Xanthomonas campestris pv. vesicatoria T3Es across 86 non-host Solanaceae lines revealed that members of the same effector family do not cluster together in recognition patterns, while AvrBsT, AvrRxv, XopE1, XopG, XopL, XopM, and XopQ trigger consistent reactions in at least 43 of 46 Nicotiana tabacum lines.",
+    "quantitative_or_control_evidence": "Five plants per line, two leaves each (10 spots per strain; reactions scored if ≥7/10 spots matched over 8 dpi); GFP negative control triggered no visible reactions; 7 T3Es triggered reactions in ≥43/46 N. tabacum lines, whereas AvrBs1 (21/46), AvrBs2 (34/46), XopB (21/46), and XopS (34/46) were less conserved; 18 accessions confirmed across ≥2 additional independent experiments.",
+    "section_locator": "Results, Tables 1-3 and Figures 1-2, pages 3-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC5127841",
+      "file_path": "t3epedia/downloads/PMC5127841/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "AvrBsT, AvrRxv, XopE1, XopG, XopL, XopM, and XopQ triggered consistent reactions in all or most",
+      "fields": {
+        "key_claim": {
+          "target_text": "members of a given T3E family did not group together in hierarchical cluster analysis.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "AvrBsT, AvrRxv, XopE1, XopG, XopL, XopM, and XopQ",
+          "normalized": ["AvrBsT", "AvrRxv", "XopE1", "XopG", "XopL", "XopM", "XopQ"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Xcv strain 85-10",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10 (AvrBs3 from strain 82-8; AvrBsT from strain 75-3)",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "lines of the species N. tabacum (at least 43 out of 46 lines), suggesting a high conservation of putative corresponding R genes",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Expression of GFP did not trigger visible reactions, indicating that Agrobacterium itself was not recognized by any plant line.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5127841-C2",
+    "paper_id": "PMC5127841",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3389/fpls.2016.01796",
+    "pmid": "27965697",
+    "pmcid": "PMC5127841",
+    "title": "Non-host Resistance Induced by the Xanthomonas Effector XopQ Is Widespread within the Genus Nicotiana and Functionally Depends on EDS1.",
+    "authors": [
+      "Norman Adlung",
+      "Heike Prochaska",
+      "Sabine Thieme",
+      "Anne Banik",
+      "Doreen Blüher",
+      "Peter John",
+      "Oliver Nagel",
+      "Sebastian Schulze",
+      "Johannes Gantner",
+      "Carolin Delker",
+      "Johannes Stuttmann",
+      "Ulla Bonas"
+    ],
+    "journal": "Frontiers in Plant Science",
+    "pub_date": "2016-11-30",
+    "pub_year": 2016,
+    "effector_names": ["XopQ"],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Capsicum annuum", "Solanum lycopersicum"],
+    "assay_systems": ["Xcv 85-10, ΔxopQ, complemented ΔxopQ, and ΔhrcN leaf inoculation across 86 non-host Solanaceae lines", "Agrobacterium-mediated transient expression"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "XopQ acts as a host-range-limiting avirulence determinant specifically in the genus Nicotiana during Xcv non-host infection",
+    "experimental_methods": ["leaf bacterial infiltration (OD600 = 0.4)", "gene deletion and complementation (ΔxopQ, pBRM:xopQ)", "T3SS mutant control (ΔhrcN)", "macroscopic phenotype scoring (6 dpi)"],
+    "key_claim": "XopQ triggers necrotic or chlorotic reactions exclusively in Nicotiana species and acts as a major host-range determinant during Xcv 85-10 infection: deletion of xopQ causes weaker or absent non-host reactions on roughly two-thirds of tested accessions and yields water-soaked disease lesions on Nicotiana benthamiana and Nicotiana paniculata.",
+    "quantitative_or_control_evidence": "86 Solanaceae lines inoculated at OD600 = 0.4 (10 spots per strain, scored over 6 days, consistent on ≥7/10 spots); complemented ΔxopQ(pxopQ) restored wild-type chlorotic/cell death reactions; T3SS-deficient Xcv 85-10ΔhrcN never caused visible reactions.",
+    "section_locator": "Results, Figure 3, pages 5 and 9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC5127841",
+      "file_path": "t3epedia/downloads/PMC5127841/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "XopQ expression induced necrotic or chlorotic reactions exclusively in Nicotiana species",
+      "fields": {
+        "key_claim": {
+          "target_text": "XopQ expression induced necrotic or chlorotic reactions exclusively in Nicotiana species",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "XopQ",
+          "normalized": ["XopQ"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "wild-type strain Xcv 85-10",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "weaker or no reactions compared to the wild-type strain on approximately two-thirds of the accessions tested",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "showed water-soaked lesions after infection with Xcv 85-101xopQ",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5127841-C3",
+    "paper_id": "PMC5127841",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3389/fpls.2016.01796",
+    "pmid": "27965697",
+    "pmcid": "PMC5127841",
+    "title": "Non-host Resistance Induced by the Xanthomonas Effector XopQ Is Widespread within the Genus Nicotiana and Functionally Depends on EDS1.",
+    "authors": [
+      "Norman Adlung",
+      "Heike Prochaska",
+      "Sabine Thieme",
+      "Anne Banik",
+      "Doreen Blüher",
+      "Peter John",
+      "Oliver Nagel",
+      "Sebastian Schulze",
+      "Johannes Gantner",
+      "Carolin Delker",
+      "Johannes Stuttmann",
+      "Ulla Bonas"
+    ],
+    "journal": "Frontiers in Plant Science",
+    "pub_date": "2016-11-30",
+    "pub_year": 2016,
+    "effector_names": ["XopQ"],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Capsicum annuum", "Solanum lycopersicum"],
+    "assay_systems": ["in planta bacterial growth curves in five non-host Nicotiana species (N. benthamiana, N. tabacum, N. paniculata, N. clevelandii, N. rustica)"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "XopQ exerts avirulence activity restricting Xcv multiplication in leaves of diverse Nicotiana species",
+    "experimental_methods": ["low-inoculum leaf infiltration (OD600 = 0.0004)", "CFU growth curve quantification (0-10 dpi)", "two-sided t-test"],
+    "key_claim": "XopQ restricts in planta multiplication of Xcv 85-10 across all five tested Nicotiana species (N. benthamiana, N. tabacum, N. paniculata, N. clevelandii, and N. rustica), and the T3SS-deficient mutant Xcv 85-10ΔhrcN grows significantly better than wild-type Xcv 85-10 in N. benthamiana.",
+    "quantitative_or_control_evidence": "Bacterial multiplication monitored over 10 days (mean of 3 samples from 3 plants, two-sided t-test, P < 0.05; repeated at least twice); Xcv 85-10ΔxopQ grew significantly better than WT in all 5 species, and ectopic pBRM:xopQ restored growth restriction.",
+    "section_locator": "Results, Figure 4A-C, pages 5 and 10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC5127841",
+      "file_path": "t3epedia/downloads/PMC5127841/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Taken together, in all Nicotiana species analyzed, XopQ displays an avirulence activity triggering plant defenses and restricting the growth of Xcv in the leaf tissue.",
+      "fields": {
+        "key_claim": {
+          "target_text": "in all Nicotiana species analyzed, XopQ displays an avirulence activity triggering plant defenses and restricting the growth of Xcv in the leaf tissue.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "XopQ",
+          "normalized": ["XopQ"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Xcv 85-10",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Xcv 85-101hrcN multiplied significantly better in Nbent than Xcv 85-10",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Xcv 85-10 moderately multiplied in all plant lines, whereas Xcv 85-101xopQ grew significantly better.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5127841-C4",
+    "paper_id": "PMC5127841",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3389/fpls.2016.01796",
+    "pmid": "27965697",
+    "pmcid": "PMC5127841",
+    "title": "Non-host Resistance Induced by the Xanthomonas Effector XopQ Is Widespread within the Genus Nicotiana and Functionally Depends on EDS1.",
+    "authors": [
+      "Norman Adlung",
+      "Heike Prochaska",
+      "Sabine Thieme",
+      "Anne Banik",
+      "Doreen Blüher",
+      "Peter John",
+      "Oliver Nagel",
+      "Sebastian Schulze",
+      "Johannes Gantner",
+      "Carolin Delker",
+      "Johannes Stuttmann",
+      "Ulla Bonas"
+    ],
+    "journal": "Frontiers in Plant Science",
+    "pub_date": "2016-11-30",
+    "pub_year": 2016,
+    "effector_names": ["XopC"],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Capsicum annuum", "Solanum lycopersicum"],
+    "assay_systems": ["Solanum americanum (Same 1) leaf infiltration", "Agrobacterium-mediated transient expression in Solanaceae panel"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "XopC specifically triggers non-host reactions in genus Solanum lines and contributes to Xcv-induced cell death in Solanum americanum",
+    "experimental_methods": ["partial gene deletion (ΔxopC) and complementation (pBRM:xopC)", "leaf bacterial infiltration (OD600 = 0.4)", "ethanol leaf bleaching for cell death visualization (3 and 5 dpi)"],
+    "key_claim": "Transient expression of XopC triggers reactions exclusively in Solanum lines, and partial deletion of xopC in Xcv 85-10 weakens macroscopic non-host reactions in Solanum americanum (Same 1) in a manner complemented by ectopic pBRM:xopC, without altering visible reactions in Nicotiana benthamiana or Nicotiana tabacum.",
+    "quantitative_or_control_evidence": "Infiltrated at OD600 = 0.4 with empty vector, pBRM:xopC, and ΔhrcN controls; reactions documented at 3 dpi (EtOH-bleached) and 5 dpi; repeated twice with similar results.",
+    "section_locator": "Results, Figure 5, pages 5, 9, and 11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC5127841",
+      "file_path": "t3epedia/downloads/PMC5127841/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "In contrast to XopQ, transient expression of XopC exclusively induced plant reactions in lines of the genus Solanum",
+      "fields": {
+        "key_claim": {
+          "target_text": "In contrast to XopQ, transient expression of XopC exclusively induced plant reactions in lines of the genus Solanum",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "XopC",
+          "normalized": ["XopC"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Xcv 85-10",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The experiment was repeated twice with similar results.",
+          "page_number": 11
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Deletion of xopC did not affect visible reactions in N. benthamiana and N. tabacum to infection with Xcv",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5127841-C5",
+    "paper_id": "PMC5127841",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3389/fpls.2016.01796",
+    "pmid": "27965697",
+    "pmcid": "PMC5127841",
+    "title": "Non-host Resistance Induced by the Xanthomonas Effector XopQ Is Widespread within the Genus Nicotiana and Functionally Depends on EDS1.",
+    "authors": [
+      "Norman Adlung",
+      "Heike Prochaska",
+      "Sabine Thieme",
+      "Anne Banik",
+      "Doreen Blüher",
+      "Peter John",
+      "Oliver Nagel",
+      "Sebastian Schulze",
+      "Johannes Gantner",
+      "Carolin Delker",
+      "Johannes Stuttmann",
+      "Ulla Bonas"
+    ],
+    "journal": "Frontiers in Plant Science",
+    "pub_date": "2016-11-30",
+    "pub_year": 2016,
+    "effector_names": ["XopQ"],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Capsicum annuum", "Solanum lycopersicum"],
+    "assay_systems": ["Agrobacterium-mediated transient expression in Nicotiana benthamiana WT and Nbeds1a-1 mutant", "Xcv 85-10 and ΔxopQ infection and CFU growth curves in N. benthamiana WT and Nbeds1a-1"],
+    "host_targets_or_substrates": ["EDS1 (NbEDS1a)"],
+    "biochemical_activity_or_function": "XopQ recognition and non-host resistance against Xcv 85-10 in N. benthamiana strictly require EDS1, indicative of a TIR-type NLR immune receptor",
+    "experimental_methods": ["Cas9 knockout mutant (Nbeds1a-1)", "transient complementation (NbEDS1a)", "leaf infiltration (OD600 = 0.4)", "in planta growth curve (OD600 = 0.0004, 0-6 dpi)", "two-sided t-test"],
+    "key_claim": "In Nicotiana benthamiana, XopQ-induced chlorosis and non-host resistance to Xcv 85-10 require EDS1: the Nbeds1a-1 mutant abolishes XopQ chlorosis (leaving AvrBsT, AvrRxv, XopE1, XopJ, XopL, and XopM reactions unaltered), is complemented by transient NbEDS1a co-expression, and allows wild-type Xcv 85-10 and Xcv 85-10ΔxopQ to cause disease and grow equally well.",
+    "quantitative_or_control_evidence": "Bacterial multiplication monitored over 6 days (OD600 = 0.0004, n = 3 samples from 3 plants, two-sided t-test, P < 0.05; repeated at least twice); NbEDS1a complementation scored at 10 dpi and transient T3E panel at 7 dpi (OD600 = 0.8).",
+    "section_locator": "Results, Figure 6A-E, pages 9 and 11-12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC5127841",
+      "file_path": "t3epedia/downloads/PMC5127841/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "In eds1 plants, both Xcv strains caused disease and multiplied equally well (Figures 6D,E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In eds1 plants, both Xcv strains caused disease and multiplied equally well (Figures 6D,E).",
+          "page_number": 11
+        },
+        "effector_names": {
+          "target_text": "XopQ",
+          "normalized": ["XopQ"],
+          "page_number": 11
+        },
+        "bacterial_species": {
+          "target_text": "Xcv 85-10",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "plant reactions induced by AvrBsT, AvrRxv, XopE1, XopJ, XopL, and XopM were unaltered, indicating EDS1-independent recognition of these effectors",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "XopQ-induced chlorosis was abolished on eds1 mutant plants",
+          "normalized": ["EDS1 (NbEDS1a)"],
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "EDS1 is essential for the NHR of N. benthamiana against Xcv 85-10",
+          "page_number": 11
+        }
+      }
+    }
+  }
+]

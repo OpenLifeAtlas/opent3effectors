@@ -1,0 +1,410 @@
+[
+  {
+    "claim_id": "PMC3760130-C1",
+    "paper_id": "PMC3760130",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "swissprot_first_desc_effectors": ["avrBs3"],
+    "doi": "10.1107/s0907444913016429",
+    "pmid": "23999294",
+    "pmcid": "PMC3760130",
+    "title": "Structure of the AvrBs3-DNA complex provides new insights into the initial thymine-recognition mechanism.",
+    "authors": [
+      "Stefano Stella",
+      "Rafael Molina",
+      "Igor Yefimenko",
+      "Jesús Prieto",
+      "George Silva",
+      "Claudia Bertonati",
+      "Alexandre Juillerat",
+      "Phillippe Duchateau",
+      "Guillermo Montoya"
+    ],
+    "journal": "Acta Crystallographica Section D: Biological Crystallography",
+    "pub_date": "2013-08-15",
+    "pub_year": 2013,
+    "effector_names": ["AvrBs3"],
+    "bacterial_species": "Xanthomonas campestris",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["pepper"],
+    "assay_systems": [
+      "Escherichia coli BL21 recombinant protein expression",
+      "X-ray crystallography (SLS PXI-XS06 beamline)"
+    ],
+    "host_targets_or_substrates": ["pepper Bs3 promoter DNA (21 bp duplex)"],
+    "biochemical_activity_or_function": "Transcription activator-like effector (TALE) DNA-binding domain forming a superhelical 17.5-repeat assembly around the major groove of the target sense DNA strand with an electropositive Lys16 strip contacting the backbone and no contacts with the antisense strand.",
+    "experimental_methods": [
+      "X-ray crystallography",
+      "Ta6Br12 SAD phasing",
+      "molecular replacement"
+    ],
+    "key_claim": "The crystal structure of the modified AvrBs3 DNA-binding domain (residues 152-895) bound to a 21-bp pepper Bs3 target DNA duplex was solved at 2.55 A resolution (PDB: 2ypf), revealing 17.5 superhelical two-helix bundle repeats bound along the major groove with no protein contacts to the antisense strand.",
+    "quantitative_or_control_evidence": "Refined resolution 2.55 A (32.29-2.55 A, Rwork/Rfree = 0.24/0.29, 25764 reflections, Table 1); crystallized construct spans residues 152-895 (82 kDa) with electron density well defined from the first repeat to residue 830 and side chains visible from residue 230 onward; PDB: 2ypf.",
+    "section_locator": "Results and discussion Sections 3.1-3.2, Table 1, Figure 1, pages 3-6",
+    "data_accessions_or_code": ["PDB:2ypf"],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC3760130",
+      "file_path": "t3epedia/downloads/PMC3760130/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "The structure of the protein–DNA complex was solved by combining a Ta6Br12 SAD data set and a molecular-replacement solution (Table 1).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The superhelical arrangement of the 17.5 AvrBs3 repeats is intimately engaged in binding the major-groove nucleotides of the DNA molecule",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "AvrBs3",
+          "normalized": ["AvrBs3"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "AvrBs3 from Xantho\ufffemonas campestris",
+          "normalized": "Xanthomonas campestris",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "target sequence of the pepper Bs3 promoter",
+          "normalized": ["pepper Bs3 promoter DNA (21 bp duplex)"],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the antisense strand does not display contacts with the protein",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Rwork/Rfree 0.24/0.29",
+          "page_number": 3
+        },
+        "data_accessions_or_code": {
+          "target_text": "PDB Reference: AvrBs3–DNA complex, 2ypf",
+          "normalized": ["PDB:2ypf"],
+          "page_number": 1
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3760130-C2",
+    "paper_id": "PMC3760130",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "swissprot_first_desc_effectors": ["avrBs3"],
+    "doi": "10.1107/s0907444913016429",
+    "pmid": "23999294",
+    "pmcid": "PMC3760130",
+    "title": "Structure of the AvrBs3-DNA complex provides new insights into the initial thymine-recognition mechanism.",
+    "authors": [
+      "Stefano Stella",
+      "Rafael Molina",
+      "Igor Yefimenko",
+      "Jesús Prieto",
+      "George Silva",
+      "Claudia Bertonati",
+      "Alexandre Juillerat",
+      "Phillippe Duchateau",
+      "Guillermo Montoya"
+    ],
+    "journal": "Acta Crystallographica Section D: Biological Crystallography",
+    "pub_date": "2013-08-15",
+    "pub_year": 2013,
+    "effector_names": ["AvrBs3"],
+    "bacterial_species": "Xanthomonas campestris",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["pepper"],
+    "assay_systems": [
+      "Escherichia coli BL21 recombinant protein expression",
+      "X-ray crystallography (SLS PXI-XS06 beamline)"
+    ],
+    "host_targets_or_substrates": ["sense DNA strand bases (A1, C, A, T)"],
+    "biochemical_activity_or_function": "Base-specific DNA recognition mediated exclusively by RVD position 13 contacting the sense strand while position 12 stabilizes the RVD-containing loop, with the first HD RVD exhibiting promiscuous adenine recognition via hydrogen bonding.",
+    "experimental_methods": [
+      "X-ray crystallography",
+      "PISA protein-DNA interface analysis"
+    ],
+    "key_claim": "In AvrBs3, sequence-specific DNA contacts are made exclusively by RVD position 13 on the sense strand; the initial HD RVD recognizes A1 through a 3.01 A hydrogen bond from Asp301 to the base NH2 group, mirroring the 2.95-3.5 A hydrogen bonds formed by the remaining HD RVDs with cytosines, while His300 stabilizes the inter-repeat interface.",
+    "quantitative_or_control_evidence": "Seven HD RVDs observed: initial HD Asp301-A1 NH2 hydrogen bond length = 3.01 A; remaining HD Asp-cytosine NH2 hydrogen bonds range from 2.95 to 3.5 A; NI isoleucine and NG glycine main chain make nonpolar van der Waals contacts with adenine purine rings and thymine methyl groups (T18 contact barely observed due to disorder).",
+    "section_locator": "Results and discussion Section 3.3, Figure 2A, page 6",
+    "data_accessions_or_code": ["PDB:2ypf"],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC3760130",
+      "file_path": "t3epedia/downloads/PMC3760130/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "The sequence-specific contacts of TALE AvrBs3 with the DNA are exclusively made by the residue at position 13 in each RVD interacting with the corresponding base on the sense strand",
+      "fields": {
+        "key_claim": {
+          "target_text": "The HD RVD contacting A1 displays a hydrogen bond (3.01 A˚ ) between the side chain of Asp301 in the first RVD and the NH2 group of the base.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "AvrBs3",
+          "normalized": ["AvrBs3"],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "AvrBs3 from Xantho\ufffemonas campestris",
+          "normalized": "Xanthomonas campestris",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the corresponding base on the sense strand",
+          "normalized": ["sense DNA strand bases (A1, C, A, T)"],
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "stabilizing the interface between the first and the second repeats",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "hydrogen bonds ranging from 2.95 to 3.5 A˚ in length",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3760130-C3",
+    "paper_id": "PMC3760130",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "swissprot_first_desc_effectors": ["avrBs3"],
+    "doi": "10.1107/s0907444913016429",
+    "pmid": "23999294",
+    "pmcid": "PMC3760130",
+    "title": "Structure of the AvrBs3-DNA complex provides new insights into the initial thymine-recognition mechanism.",
+    "authors": [
+      "Stefano Stella",
+      "Rafael Molina",
+      "Igor Yefimenko",
+      "Jesús Prieto",
+      "George Silva",
+      "Claudia Bertonati",
+      "Alexandre Juillerat",
+      "Phillippe Duchateau",
+      "Guillermo Montoya"
+    ],
+    "journal": "Acta Crystallographica Section D: Biological Crystallography",
+    "pub_date": "2013-08-15",
+    "pub_year": 2013,
+    "effector_names": ["AvrBs3"],
+    "bacterial_species": "Xanthomonas campestris",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["pepper"],
+    "assay_systems": [
+      "Escherichia coli BL21 recombinant protein expression",
+      "X-ray crystallography (SLS PXI-XS06 beamline)"
+    ],
+    "host_targets_or_substrates": ["5' thymine at position 0 (T0) phosphate backbone and methyl group"],
+    "biochemical_activity_or_function": "Alternative N-terminal T0-engagement conformation via degenerate repeats -1 and 0 involving backbone hydrogen bonds and Arg236/Arg266 nonpolar van der Waals contacts rather than Trp232 positioning.",
+    "experimental_methods": [
+      "X-ray crystallography",
+      "structural superposition"
+    ],
+    "key_claim": "Two degenerate N-terminal repeats (-1 and 0; residues 225-254 and 255-288) in AvrBs3 engage the conserved 5' T0 nucleotide via backbone phosphate hydrogen bonds (Thr270, Gln305, Gly267 in text / Gly268 in Fig. 2b caption) and nonpolar van der Waals contacts from Arg236 and Arg266 with the T1 and T0 methyl groups, while conserved Trp232 is displaced four positions away from DNA compared with PthXo1 (PDB: 3ugm).",
+    "quantitative_or_control_evidence": "Degenerate repeats span residues 225-254 and 255-288; Arg266 and Arg236 occupy position 13; Trp232 is four positions away from the DNA; structural comparison against PthXo1 (PDB: 3ugm) and dHax3 (PDB: 3v6t); note minor residue-numbering discrepancy between page 7 text (Gly267) and Figure 2b caption (Gly268).",
+    "section_locator": "Results and discussion Section 3.4, Figure 2B-D, pages 5-8",
+    "data_accessions_or_code": ["PDB:2ypf"],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC3760130",
+      "file_path": "t3epedia/downloads/PMC3760130/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "The side chains of these residues converge near the adjacent T1 and T0 bases, contacting the methyl groups of these bases through van der Waals interactions.",
+      "fields": {
+        "key_claim": {
+          "target_text": "In contrast to PthXo1, the Trp232 in AvrBs3 is located four positions away from the DNA.",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "AvrBs3",
+          "normalized": ["AvrBs3"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "AvrBs3 from Xantho\ufffemonas campestris",
+          "normalized": "Xanthomonas campestris",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "surrounding the phosphate of T0",
+          "normalized": ["5' thymine at position 0 (T0) phosphate backbone and methyl group"],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The phosphate of the nucleotide interacts with Thr270, Gln305 and Gly268 through hydrogen bonds.",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "composed of residues 225–254 and 255–288, respectively.",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3760130-C4",
+    "paper_id": "PMC3760130",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "swissprot_first_desc_effectors": ["avrBs3"],
+    "doi": "10.1107/s0907444913016429",
+    "pmid": "23999294",
+    "pmcid": "PMC3760130",
+    "title": "Structure of the AvrBs3-DNA complex provides new insights into the initial thymine-recognition mechanism.",
+    "authors": [
+      "Stefano Stella",
+      "Rafael Molina",
+      "Igor Yefimenko",
+      "Jesús Prieto",
+      "George Silva",
+      "Claudia Bertonati",
+      "Alexandre Juillerat",
+      "Phillippe Duchateau",
+      "Guillermo Montoya"
+    ],
+    "journal": "Acta Crystallographica Section D: Biological Crystallography",
+    "pub_date": "2013-08-15",
+    "pub_year": 2013,
+    "effector_names": ["AvrBs3"],
+    "bacterial_species": "Xanthomonas campestris",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["pepper"],
+    "assay_systems": [
+      "in vitro fluorescence anisotropy (FA)",
+      "in vitro isothermal titration calorimetry (ITC)"
+    ],
+    "host_targets_or_substrates": ["Bs3 DNA duplex and T0-substituted variants (A0, C0, G0)"],
+    "biochemical_activity_or_function": "High-affinity, spontaneous, exothermic, ~1:1 specific DNA binding largely tolerant to substitution of the 5' T0 base by C0, A0, or G0 even in the presence of excess nonspecific competitor DNA.",
+    "experimental_methods": [
+      "fluorescence anisotropy",
+      "isothermal titration calorimetry",
+      "competitive DNA-binding assay"
+    ],
+    "key_claim": "In vitro fluorescence anisotropy and ITC measurements show that AvrBs3 binds wild-type 21-bp Bs3 T0 DNA specifically and exothermically with ~1:1 stoichiometry, retains comparable affinity for C0 and A0 variants, and shows only a ~4-fold weaker affinity for G0, with minimal perturbation by 24-bp nonspecific competitor DNA.",
+    "quantitative_or_control_evidence": "Fig. 3f (average of 4 independent experiments): Bs3 T0 FA Kd = 33.6 +/- 4.9 nM (+competitor: 36.5 +/- 5.6 nM), ITC Kd = 88 +/- 32.1 nM, n = 0.9 +/- 0.02, deltaH = -30.1 +/- 0.97 kcal mol-1 (body text p. 8 reports 33 nM and deltaH = -31.6 kcal mol-1; sign lost in PDF text extraction); Bs3 C0 FA Kd = 32.5 +/- 4.1 nM (+comp 28.4 +/- 3.9 nM); Bs3 A0 FA Kd = 61.6 +/- 6.1 nM (+comp 72.3 +/- 5.8 nM); Bs3 G0 FA Kd = 136.1 +/- 45 nM (+comp 140.2 +/- 48 nM, ITC Kd = 508 +/- 46.3 nM, +comp 629 +/- 58.8 nM).",
+    "section_locator": "Results and discussion Sections 3.5-3.6, Figure 3B-F, pages 7-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC3760130",
+      "file_path": "t3epedia/downloads/PMC3760130/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "TALE AvrBs3 binds Bs3 A0 and C0 with a similar Kd to the original T0.",
+      "fields": {
+        "key_claim": {
+          "target_text": "in vitro AvrBs3 can bind its target sequence including the C0,G0 and A0 mutations with an affinity similar to the wild-type DNA target.",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "AvrBs3",
+          "normalized": ["AvrBs3"],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "AvrBs3 from Xantho\ufffemonas campestris",
+          "normalized": "Xanthomonas campestris",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the Bs3 duplex oligonucleotide",
+          "normalized": ["Bs3 DNA duplex and T0-substituted variants (A0, C0, G0)"],
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the TALE AvrBs3 is able to bind its DNA target with high specificity in a spontaneous reaction",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Only G0 displayed an increase of fourfold",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3760130-C5",
+    "paper_id": "PMC3760130",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "swissprot_first_desc_effectors": ["avrBs3"],
+    "doi": "10.1107/s0907444913016429",
+    "pmid": "23999294",
+    "pmcid": "PMC3760130",
+    "title": "Structure of the AvrBs3-DNA complex provides new insights into the initial thymine-recognition mechanism.",
+    "authors": [
+      "Stefano Stella",
+      "Rafael Molina",
+      "Igor Yefimenko",
+      "Jesús Prieto",
+      "George Silva",
+      "Claudia Bertonati",
+      "Alexandre Juillerat",
+      "Phillippe Duchateau",
+      "Guillermo Montoya"
+    ],
+    "journal": "Acta Crystallographica Section D: Biological Crystallography",
+    "pub_date": "2013-08-15",
+    "pub_year": 2013,
+    "effector_names": ["AvrBs3"],
+    "bacterial_species": "Xanthomonas campestris",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["pepper"],
+    "assay_systems": [
+      "yeast single-strand annealing (SSA) lacZ reporter assay with AvrBs3-FokI TALEN"
+    ],
+    "host_targets_or_substrates": ["homodimeric Bs3 episomal target DNA (T0, A0, C0, G0)"],
+    "biochemical_activity_or_function": "In vivo DNA targeting by an engineered AvrBs3-FokI TALEN nuclease across all four nucleotides at position 0 (T0 > A0 ~ C0 > G0).",
+    "experimental_methods": [
+      "yeast mating TALEN screen",
+      "single-strand annealing (SSA) lacZ reporter assay",
+      "X-Gal quantification"
+    ],
+    "key_claim": "In an in vivo yeast single-strand annealing (SSA) reporter assay, an AvrBs3-FokI TALEN cleaved homodimeric Bs3 episomal targets carrying T0, A0, C0, or G0 above background, with T0 yielding the highest activity and G0 showing the largest reduction.",
+    "quantitative_or_control_evidence": "Three independent experiments (Fig. 4b, Afilter AU; background dashed line ~0.30 AU): T0 ~0.86 AU, A0 ~0.68 AU, C0 ~0.68 AU, G0 ~0.41 AU (bar heights read visually from Fig. 4b; all four exceed the background threshold).",
+    "section_locator": "Results and discussion Section 3.6, Figure 4A-B, pages 8-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC3760130",
+      "file_path": "t3epedia/downloads/PMC3760130/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "The assay showed that AvrBs3–FokI (TALEN) was able to target its site independently of the nucleotide at position 0.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Although the T0-containing target displays the higher activity (Fig. 4b), our results suggest that T0 substitution does not seem to exhibit a large effect in TALE binding and only the G0 target, with the bulkiest base, displayed a marked decrease in activity",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "AvrBs3–FokI",
+          "normalized": ["AvrBs3"],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "AvrBs3 from Xantho\ufffemonas campestris",
+          "normalized": "Xanthomonas campestris",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "The homodimeric Bs3 target sequence containing either T0,A0,C0 or G0",
+          "normalized": ["homodimeric Bs3 episomal target DNA (T0, A0, C0, G0)"],
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The obtained values are the average of three independent experiments.",
+          "page_number": 8
+        }
+      }
+    }
+  }
+]

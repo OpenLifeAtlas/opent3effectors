@@ -1,0 +1,405 @@
+[
+  {
+    "paper_id": "PMC6856769",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1111/mpp.12807",
+    "pmid": "31094082",
+    "pmcid": "PMC6856769",
+    "title": "Xanthomonas oryzae pv. oryzae XopQ protein suppresses rice immune responses through interaction with two 14-3-3 proteins but its phospho-null mutant induces rice immune responses and interacts with another 14-3-3 protein.",
+    "authors": [
+      "Sohini Deb",
+      "Mahesh K. Gupta",
+      "Hitendra K. Patel",
+      "Ramesh V. Sonti"
+    ],
+    "journal": "Molecular Plant Pathology",
+    "pub_date": "2019-05-15",
+    "pub_year": 2019,
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae strain BXO43",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "claim_id": "PMC6856769-C1",
+    "effector_names": [
+      "XopQ"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid",
+      "Nicotiana benthamiana transient expression (BiFC)"
+    ],
+    "host_targets_or_substrates": [
+      "Gf14f",
+      "Gf14g"
+    ],
+    "biochemical_activity_or_function": "Cytoplasmic physical interaction between XopQ and rice 14-3-3 isoforms Gf14f and Gf14g.",
+    "experimental_methods": [
+      "GAL4 yeast two-hybrid",
+      "immunoblot",
+      "BiFC",
+      "confocal microscopy"
+    ],
+    "key_claim": "Xanthomonas oryzae pv. oryzae XopQ specifically interacts with two of the eight rice 14-3-3 proteins, Gf14f and Gf14g, in yeast two-hybrid assays and in the cytoplasm of Nicotiana benthamiana cells.",
+    "quantitative_or_control_evidence": "Selected in yeast pJ694a on SD-ALTH + 1 mM 3-AT (30 C, 3 days); expression of the remaining six non-interacting rice 14-3-3 isoforms verified by western blot (Fig. S1). BiFC performed in N. benthamiana (8x10^8 CFU/mL AGL1, 48 hpi; n=3 independent experiments).",
+    "section_locator": "Results, Figure 1A-B and Figure S1, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6856769",
+      "file_path": "t3epedia/downloads/PMC6856769/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "showed a strong interaction of the XopQ protein with the 14-3-3 proteins Gf14f and Gf14g (Fig. 1A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the fluorescent protein signal was detected in the cytoplasm of the N. benthamiana cells in the interaction of XopQ wild-type (WT) with Gf14g and Gf14f (Fig. 1B)",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "XopQ",
+          "normalized": [
+            "XopQ"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "X. oryzae pv. oryzae",
+          "normalized": "Xanthomonas oryzae pv. oryzae strain BXO43",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Gf14f and Gf14g",
+          "normalized": [
+            "Gf14f",
+            "Gf14g"
+          ],
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Expression of the remaining six rice 14- 3-3 proteins in yeast was confirmed by western blotting",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC6856769",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1111/mpp.12807",
+    "pmid": "31094082",
+    "pmcid": "PMC6856769",
+    "title": "Xanthomonas oryzae pv. oryzae XopQ protein suppresses rice immune responses through interaction with two 14-3-3 proteins but its phospho-null mutant induces rice immune responses and interacts with another 14-3-3 protein.",
+    "authors": [
+      "Sohini Deb",
+      "Mahesh K. Gupta",
+      "Hitendra K. Patel",
+      "Ramesh V. Sonti"
+    ],
+    "journal": "Molecular Plant Pathology",
+    "pub_date": "2019-05-15",
+    "pub_year": 2019,
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae strain BXO43",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "claim_id": "PMC6856769-C2",
+    "effector_names": [
+      "XopQ"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid",
+      "Nicotiana benthamiana transient expression (BiFC)"
+    ],
+    "host_targets_or_substrates": [
+      "Gf14f",
+      "Gf14g"
+    ],
+    "biochemical_activity_or_function": "Requirement for serine-65 within motif-1 (62-RTQSLP-67) for XopQ interaction with rice Gf14f and Gf14g.",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "GAL4 yeast two-hybrid",
+      "BiFC",
+      "confocal microscopy",
+      "exudate immunoblot"
+    ],
+    "key_claim": "The phospho-null S65A mutation in XopQ's motif-1 14-3-3 binding site (62-RTQSLP-67) abolishes interaction with both rice Gf14f and Gf14g in yeast and in planta, whereas the phosphomimic S65D mutant retains both interactions.",
+    "quantitative_or_control_evidence": "In pJ694a Y2H (SD-ALTH + 1 mM 3-AT) and N. benthamiana BiFC (48 hpi; n=3 independent experiments), XopQS65A lost binding to both Gf14f and Gf14g while XopQS65D retained strong interaction; XopQS65A protein remained stably detectable in rice leaf exudates by anti-XopQ immunoblot (Fig. S2).",
+    "section_locator": "Results, Figure 2A-D and Figure S2, pages 2-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6856769",
+      "file_path": "t3epedia/downloads/PMC6856769/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "In planta, XopQS65A fails to interact with both Gf14f (Fig. 2C) and Gf14g (Fig. 2D), whereas cVFP::XopQS65D showed strong complementation of fluorescence",
+      "fields": {
+        "key_claim": {
+          "target_text": "In planta, XopQS65A fails to interact with both Gf14f (Fig. 2C) and Gf14g (Fig. 2D)",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "XopQS65A",
+          "normalized": [
+            "XopQ"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "X. oryzae pv. oryzae",
+          "normalized": "Xanthomonas oryzae pv. oryzae strain BXO43",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "both Gf14f (Fig. 2C) and Gf14g",
+          "normalized": [
+            "Gf14f",
+            "Gf14g"
+          ],
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Stability of the XopQ protein was not affected by the serine-65 to alanine mutation",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC6856769",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1111/mpp.12807",
+    "pmid": "31094082",
+    "pmcid": "PMC6856769",
+    "title": "Xanthomonas oryzae pv. oryzae XopQ protein suppresses rice immune responses through interaction with two 14-3-3 proteins but its phospho-null mutant induces rice immune responses and interacts with another 14-3-3 protein.",
+    "authors": [
+      "Sohini Deb",
+      "Mahesh K. Gupta",
+      "Hitendra K. Patel",
+      "Ramesh V. Sonti"
+    ],
+    "journal": "Molecular Plant Pathology",
+    "pub_date": "2019-05-15",
+    "pub_year": 2019,
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae quadruple mutant QM (delta-xopN delta-xopQ delta-xopX delta-xopZ; BXO43 background)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "claim_id": "PMC6856769-C3",
+    "effector_names": [
+      "XopQ"
+    ],
+    "assay_systems": [
+      "native host infection (rice TN-1 leaves and roots)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Motif-1 S65-dependent suppression of rice innate immune responses (callose deposition and DRA-PCD) by XopQ.",
+    "experimental_methods": [
+      "genetic complementation",
+      "aniline blue callose deposition assay",
+      "propidium iodide DRA-PCD confocal assay",
+      "ANOVA with Tukey-Kramer HSD"
+    ],
+    "key_claim": "In the X. oryzae pv. oryzae quadruple mutant (QM) background, wild-type XopQ, phosphomimic XopQS65D, and motif-2 mutant XopQT222A suppress rice callose deposition and root DRA-PCD, whereas phospho-null XopQS65A fails to suppress either immune response.",
+    "quantitative_or_control_evidence": "Callose deposits per leaf at 16 h (n=5 leaves, 3 repeats; Tukey-Kramer HSD P<0.05; Fig. 3A): MQ ~1.5 (a), BXO43 ~3 (a), QM ~13 (b), QM/pHM1 ~14 (b), QM/pHM1::XopQ ~3.5 (a), QM/pHM1::XopQ S65A ~19 (b), QM/pHM1::XopQ S65D ~2 (a), QM/pHM1::XopQ T222A ~3.5 (a). Five roots imaged per construct in DRA-PCD (Fig. 3C).",
+    "section_locator": "Results, Figure 3A-C, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6856769",
+      "file_path": "t3epedia/downloads/PMC6856769/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "the XopQS65A mutant is unable to suppress callose deposition when introduced into the QM strain (Fig. 3A, B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the XopQS65A mutant is unable to suppress callose deposition when introduced into the QM strain (Fig. 3A, B).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "XopQS65A",
+          "normalized": [
+            "XopQ"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "xopN xopQ xopX xopZ quadruple mutant (hereafter referred to as QM)",
+          "normalized": "Xanthomonas oryzae pv. oryzae quadruple mutant QM (delta-xopN delta-xopQ delta-xopX delta-xopZ; BXO43 background)",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The phosphomimic mutant XopQS65D suppressed callose deposition as effectively as the XopQWT protein",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC6856769",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1111/mpp.12807",
+    "pmid": "31094082",
+    "pmcid": "PMC6856769",
+    "title": "Xanthomonas oryzae pv. oryzae XopQ protein suppresses rice immune responses through interaction with two 14-3-3 proteins but its phospho-null mutant induces rice immune responses and interacts with another 14-3-3 protein.",
+    "authors": [
+      "Sohini Deb",
+      "Mahesh K. Gupta",
+      "Hitendra K. Patel",
+      "Ramesh V. Sonti"
+    ],
+    "journal": "Molecular Plant Pathology",
+    "pub_date": "2019-05-15",
+    "pub_year": 2019,
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae strain BXO43",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "claim_id": "PMC6856769-C4",
+    "effector_names": [
+      "XopQ"
+    ],
+    "assay_systems": [
+      "onion epidermal peel transient expression",
+      "Agrobacterium transient expression in rice TN-1",
+      "native host infection (rice BXO43 challenge)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Nuclear relocalization and dominant gain-of-function induction of rice immunity (DRA-PCD, callose deposition, and disease resistance) by phospho-null XopQS65A.",
+    "experimental_methods": [
+      "epifluorescence localization",
+      "propidium iodide DRA-PCD assay",
+      "callose deposition assay",
+      "pin-prick lesion length assay",
+      "ANOVA with Tukey-Kramer HSD"
+    ],
+    "key_claim": "XopQS65A shifts exclusively to the nucleus (versus nucleocytoplasmic XopQWT and mostly cytoplasmic XopQS65D/T222A) and dominantly induces rice DRA-PCD, callose deposition, and resistance to X. oryzae pv. oryzae BXO43 even when co-delivered with wild-type XopQ in BXO43.",
+    "quantitative_or_control_evidence": "Transient expression in rice (n=5, Tukey-Kramer P<0.05; Fig. 5B, D): callose ~25.5 (c) for XopQS65A vs ~10-11.5 (b) for WT/S65D/T222A and ~5 (a) for AGL1; 14 dpi BXO43 lesion length ~9 cm (c) for XopQS65A vs ~16-17 cm (b) for WT/S65D/T222A and ~21 cm (a) for AGL1. In WT BXO43 (Fig. 5F): callose ~10 (b) for pHM1::xopQS65A vs ~2.8-3.6 (a) for pHM1/pHM1::XopQ.",
+    "section_locator": "Results, Figures 4 and 5A-G, pages 5-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6856769",
+      "file_path": "t3epedia/downloads/PMC6856769/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "This suggests that the XopQS65A protein function is dominant over the WT XopQ function.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the eGFP::XopQS65A mutant localized only in the nucleus as no signal could be seen in the cytoplasm (Fig. 4).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "XopQS65A",
+          "normalized": [
+            "XopQ"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "BXO43 strains having the empty vector pHM1 or pHM1::xopQWT or pHM1::xopQS65A",
+          "normalized": "Xanthomonas oryzae pv. oryzae strain BXO43",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Callose deposition induced by the pHM1::xopQS65A mutant was also higher as compared to either pHM1 or",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC6856769",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1111/mpp.12807",
+    "pmid": "31094082",
+    "pmcid": "PMC6856769",
+    "title": "Xanthomonas oryzae pv. oryzae XopQ protein suppresses rice immune responses through interaction with two 14-3-3 proteins but its phospho-null mutant induces rice immune responses and interacts with another 14-3-3 protein.",
+    "authors": [
+      "Sohini Deb",
+      "Mahesh K. Gupta",
+      "Hitendra K. Patel",
+      "Ramesh V. Sonti"
+    ],
+    "journal": "Molecular Plant Pathology",
+    "pub_date": "2019-05-15",
+    "pub_year": 2019,
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae strain BXO43",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "claim_id": "PMC6856769-C5",
+    "effector_names": [
+      "XopQ"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid",
+      "Nicotiana benthamiana transient expression (BiFC)"
+    ],
+    "host_targets_or_substrates": [
+      "Gf14e"
+    ],
+    "biochemical_activity_or_function": "Gain-of-function interaction of phospho-null XopQS65A with rice 14-3-3 isoform Gf14e requiring motif-2 residue T222.",
+    "experimental_methods": [
+      "GAL4 yeast two-hybrid",
+      "site-directed mutagenesis",
+      "BiFC",
+      "confocal microscopy"
+    ],
+    "key_claim": "Unlike wild-type XopQ (negligible interaction), phospho-null XopQS65A exhibits strong interaction with the rice 14-3-3 protein Gf14e in yeast and in N. benthamiana BiFC, and this interaction is abolished by phosphomimic mutations (S65D or T222D) or the double mutation S65A-T222A.",
+    "quantitative_or_control_evidence": "In pJ694a Y2H (SD-ALTH + 1 mM 3-AT) and N. benthamiana BiFC (48 hpi; n=3 independent experiments), XopQS65A interacted strongly with Gf14e, XopQT222A showed weak interaction (clearer signal in BiFC than Y2H), and XopQS65D, XopQT222D, and XopQS65A-T222A showed no interaction (Fig. 6A-B).",
+    "section_locator": "Results, Figure 6A-B, pages 7 and 10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC6856769",
+      "file_path": "t3epedia/downloads/PMC6856769/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "14-3-3 protein, Gf14e, with which the XopQWT protein showed negligible interaction (Fig. 6A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "14-3-3 protein, Gf14e, with which the XopQWT protein showed negligible interaction (Fig. 6A).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "XopQS65A",
+          "normalized": [
+            "XopQ"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "X. oryzae pv. oryzae",
+          "normalized": "Xanthomonas oryzae pv. oryzae strain BXO43",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Gf14e",
+          "normalized": [
+            "Gf14e"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The XopQS65D and XopQT222D mutants failed to interact with the Gf14e protein",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

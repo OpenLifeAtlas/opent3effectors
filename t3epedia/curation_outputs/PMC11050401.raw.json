@@ -1,0 +1,344 @@
+[
+  {
+    "claim_id": "PMC11050401-C1",
+    "paper_id": "PMC11050401",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3390/genes15040499",
+    "pmid": "38674433",
+    "pmcid": "PMC11050401",
+    "title": "Proteomic Analysis of Lysine Acetylation and Succinylation to Investigate the Pathogenicity of Virulent Pseudomonas syringae pv. tomato DC3000 and Avirulent Line Pseudomonas syringae pv. tomato DC3000 avrRpm1 on Arabidopsis thaliana.",
+    "authors": [
+      "Yongqiang Ding",
+      "Yangxuan Liu",
+      "Kexin Yang",
+      "Yiran Zhao",
+      "Chun Wen",
+      "Yi Yang",
+      "Wei Zhang"
+    ],
+    "journal": "Genes",
+    "pub_date": "2024-04-16",
+    "pub_year": 2024,
+    "effector_names": [
+      "AvrRpm1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000 (virulent and avirulent avrRpm1 line)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 spray inoculation",
+      "LC-MS/MS lysine acetylome and succinylome profiling"
+    ],
+    "host_targets_or_substrates": [
+      "Arabidopsis thaliana lysine acetylome (1625 proteins, 3423 Kac sites)",
+      "Arabidopsis thaliana lysine succinylome (229 proteins, 527 Ksu sites)"
+    ],
+    "biochemical_activity_or_function": "Comparative host post-translational modification remodeling (lysine acetylation and succinylation) triggered by virulent Pst DC3000 versus avirulent AvrRpm1-expressing Pst DC3000",
+    "experimental_methods": [
+      "spray inoculation (OD600=0.2, ~1×10^8 cfu/mL)",
+      "EASY-nLC 1000 LC-MS/MS proteomics",
+      "mass error and peptide length QC"
+    ],
+    "key_claim": "LC-MS/MS profiling of Arabidopsis thaliana Col-0 leaves infected with virulent Pst DC3000 or avirulent Pst DC3000 avrRpm1 identifies 3423 lysine acetylation (Kac) sites across 1625 proteins and 527 lysine succinylation (Ksu) sites across 229 proteins.",
+    "quantitative_or_control_evidence": "3423 Kac sites on 1625 proteins (mass error within 6 ppm; 78.48% peptides 7–20 aa; 58% single-site, 18% two-site, max 22 sites) and 527 Ksu sites on 229 proteins (mass error below 4 ppm; 88.98% peptides 7–20 aa; 50% single-site, 19% two-site, 15% ≥3 sites).",
+    "section_locator": "Results 3.1, Figure 1A–B, pages 4–5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC11050401",
+      "file_path": "t3epedia/downloads/PMC11050401/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "3423 lysine acetylome (Kac) sites distributed across 1625 proteins (Figure 1A) and 527 lysine succinylation (Ksu) sites on 229 proteins (Figure 1B) were identified.",
+      "fields": {
+        "key_claim": {
+          "target_text": "3423 lysine acetylome (Kac) sites distributed across 1625 proteins (Figure 1A) and 527 lysine succinylation (Ksu) sites on 229 proteins (Figure 1B) were identified.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "Pst-avrRpm1",
+          "normalized": [
+            "AvrRpm1"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato DC3000 avrRpm1",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000 (virulent and avirulent avrRpm1 line)",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "78.48% of acetylated peptides and a remarkable 88.98% of succinylated peptides fell within this range",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "3423 lysine acetylome (Kac) sites distributed across 1625 proteins",
+          "normalized": [
+            "Arabidopsis thaliana lysine acetylome (1625 proteins, 3423 Kac sites)",
+            "Arabidopsis thaliana lysine succinylome (229 proteins, 527 Ksu sites)"
+          ],
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11050401-C2",
+    "paper_id": "PMC11050401",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3390/genes15040499",
+    "pmid": "38674433",
+    "pmcid": "PMC11050401",
+    "title": "Proteomic Analysis of Lysine Acetylation and Succinylation to Investigate the Pathogenicity of Virulent Pseudomonas syringae pv. tomato DC3000 and Avirulent Line Pseudomonas syringae pv. tomato DC3000 avrRpm1 on Arabidopsis thaliana.",
+    "authors": [
+      "Yongqiang Ding",
+      "Yangxuan Liu",
+      "Kexin Yang",
+      "Yiran Zhao",
+      "Chun Wen",
+      "Yi Yang",
+      "Wei Zhang"
+    ],
+    "journal": "Genes",
+    "pub_date": "2024-04-16",
+    "pub_year": 2024,
+    "effector_names": [
+      "AvrRpm1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000 (virulent and avirulent avrRpm1 line)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 spray inoculation",
+      "LC-MS/MS quantitative differential PTM profiling"
+    ],
+    "host_targets_or_substrates": [
+      "Arabidopsis thaliana Kac and Ksu modification sites"
+    ],
+    "biochemical_activity_or_function": "AvrRpm1-associated avirulent infection preferentially promotes global host lysine acetylation up-regulation relative to virulent Pst DC3000 and mock control",
+    "experimental_methods": [
+      "LC-MS/MS peptide intensity ratio quantification (>1.3-fold up, <1/1.3-fold down)"
+    ],
+    "key_claim": "At a 1.3-fold relative abundance threshold, infection with avirulent Pst-avrRpm1 drives a strong skew toward up-regulated host Kac sites versus mock control (approximately 4.5-fold; Fig. 2A shows 985 up vs 221 down) and versus virulent Pst DC3000 (prose: ~5-fold; Fig. 2A shows 1042 up vs 183 down), whereas DC3000/Con Kac counts are balanced (379 up vs 467 down); conversely, Ksu up-regulated sites exceed down-regulated sites twofold in DC3000/Con (Fig. 2B: 139 vs 67) with smaller asymmetry in rpm1/Con (126 vs 96) and rpm1/DC3000 (96 vs 108).",
+    "quantitative_or_control_evidence": "Threshold >1.3-fold (up) or <1/1.3 (down). Kac: DC3000/Con 379 up vs 467 down; rpm1/Con 985 up vs 221 down (~4.5-fold); rpm1/DC3000 1042 up vs 183 down (prose states ~5-fold). Ksu (Fig. 2B): DC3000/Con 139 up vs 67 down; rpm1/Con 126 up vs 96 down; rpm1/DC3000 96 up vs 108 down.",
+    "section_locator": "Results 3.1, Figure 2A–B, page 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC11050401",
+      "file_path": "t3epedia/downloads/PMC11050401/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Upon comparing the DC3000/Con samples, no significant disparity was observed in the counts of up-regulated Kac sites (379) versus down-regulated sites (467) (Figure 2A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the count of up-regulated Kac sites was markedly higher than that of the down-regulated sites, with approximately 4.5-fold and 5-fold differences, respectively (Figure 2A).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "Pst-avrRpm1",
+          "normalized": [
+            "AvrRpm1"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato DC3000 avrRpm1",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000 (virulent and avirulent avrRpm1 line)",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Ratios exceeding 1.3-fold were deemed indicative of significant up-regulation, while ratios less than 1/1.3 were considered to represent a significant down-regulation.",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "upon infection with Pst-avrRpm1, Arabidopsis plants tend towards an up-regulation of lysine acetylation.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11050401-C3",
+    "paper_id": "PMC11050401",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3390/genes15040499",
+    "pmid": "38674433",
+    "pmcid": "PMC11050401",
+    "title": "Proteomic Analysis of Lysine Acetylation and Succinylation to Investigate the Pathogenicity of Virulent Pseudomonas syringae pv. tomato DC3000 and Avirulent Line Pseudomonas syringae pv. tomato DC3000 avrRpm1 on Arabidopsis thaliana.",
+    "authors": [
+      "Yongqiang Ding",
+      "Yangxuan Liu",
+      "Kexin Yang",
+      "Yiran Zhao",
+      "Chun Wen",
+      "Yi Yang",
+      "Wei Zhang"
+    ],
+    "journal": "Genes",
+    "pub_date": "2024-04-16",
+    "pub_year": 2024,
+    "effector_names": [
+      "AvrRpm1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000 (virulent and avirulent avrRpm1 line)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 spray inoculation",
+      "LC-MS/MS motif-x and flanking-residue heatmap analysis"
+    ],
+    "host_targets_or_substrates": [
+      "Arabidopsis thaliana Kac and Ksu peptide sequence windows (K ± 10 residues)"
+    ],
+    "biochemical_activity_or_function": "Characterizes flanking sequence specificity distinguishing conserved lysine acetylation motifs from less sequence-specific lysine succinylation sites during Pst DC3000 and Pst-avrRpm1 infection",
+    "experimental_methods": [
+      "Motif-x / MOMO / MEME motif enrichment",
+      "Fisher's exact test z-score heatmap clustering"
+    ],
+    "key_claim": "Motif-x analysis identifies 21 conserved lysine acetylation motifs encompassing 2681 Kac sites (78.32% of all Kac sites), enriched for non-polar amino acids (A, L, P, V) at -1, polar/basic residues (N, S, T, H) at +1, and lysine at +1, +5, and +7, whereas Ksu flanking sequences show enrichment of A, G, K (plus P at +6 and T at -5).",
+    "quantitative_or_control_evidence": "21 conserved acetylation motifs covering 2681 Kac sites (78.32% of total Kac sites); amino acid enrichment spanning ±10 residues around Kac and Ksu sites (Fig. 3A–B).",
+    "section_locator": "Results 3.2, Figure 3A–B, page 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC11050401",
+      "file_path": "t3epedia/downloads/PMC11050401/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "This comprehensive analysis revealed 21 conserved acetylation motifs, encompassing 2681 acetylation modification sites, which accounted for a substantial 78.32% of the total Kac sites.",
+      "fields": {
+        "key_claim": {
+          "target_text": "This comprehensive analysis revealed 21 conserved acetylation motifs, encompassing 2681 acetylation modification sites, which accounted for a substantial 78.32% of the total Kac sites.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "Pst-avrRpm1",
+          "normalized": [
+            "AvrRpm1"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato DC3000 avrRpm1",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000 (virulent and avirulent avrRpm1 line)",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Lysine (K) demonstrated enrichment in the +1, +5, and +7 positions surrounding the acetylated lysine.",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11050401-C4",
+    "paper_id": "PMC11050401",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3390/genes15040499",
+    "pmid": "38674433",
+    "pmcid": "PMC11050401",
+    "title": "Proteomic Analysis of Lysine Acetylation and Succinylation to Investigate the Pathogenicity of Virulent Pseudomonas syringae pv. tomato DC3000 and Avirulent Line Pseudomonas syringae pv. tomato DC3000 avrRpm1 on Arabidopsis thaliana.",
+    "authors": [
+      "Yongqiang Ding",
+      "Yangxuan Liu",
+      "Kexin Yang",
+      "Yiran Zhao",
+      "Chun Wen",
+      "Yi Yang",
+      "Wei Zhang"
+    ],
+    "journal": "Genes",
+    "pub_date": "2024-04-16",
+    "pub_year": 2024,
+    "effector_names": [
+      "AvrRpm1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000 (virulent and avirulent avrRpm1 line)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 spray inoculation",
+      "DAVID 6.7 GO, KEGG, and protein domain enrichment analysis"
+    ],
+    "host_targets_or_substrates": [
+      "Lhcb1",
+      "Lhcb2",
+      "Lhcb5",
+      "Lhcb6",
+      "chlorophyll a/b binding protein domain",
+      "ribosomal subunits",
+      "glutathione S-transferase domains"
+    ],
+    "biochemical_activity_or_function": "Differentially acetylated and succinylated host proteins between Pst DC3000 and Pst-avrRpm1 infections converge on light-harvesting chlorophyll antenna proteins (photosystem II/LHCII) and bacterial defense/translation pathways",
+    "experimental_methods": [
+      "GO enrichment analysis (two-tailed Fisher's exact test, corrected p < 0.05)",
+      "KEGG pathway enrichment (ath00196)",
+      "protein domain enrichment"
+    ],
+    "key_claim": "In the DC3000/rpm1 comparison, differentially acetylated proteins are enriched in bacterial defense responses (Fig. 4A: -log10 p = 4.73), ribosomal biogenesis/structure, folate one-carbon pool, peroxisome, and GST domains, while both Kac and Ksu converge on KEGG photosynthesis-antenna proteins (ath00196; Fig. 5A -log10 p = 2.76, Fig. 5B 1.74) and the chlorophyll a/b binding domain, with lhcb1, lhcb2, lhcb5, and lhcb6 showing both Kac and Ksu down-regulation in DC3000 vs rpm1 (Fig. 7).",
+    "quantitative_or_control_evidence": "Two-tailed Fisher's exact test (corrected p < 0.05): Fig. 4A defense response to bacterium -log10 p = 4.73, cytosolic ribosome 11.39; Fig. 4B photosystem II 1.71; Fig. 5A ath00196 2.76, ath00670 2.15, ath04146 1.88; Fig. 5B ath00640 2.19, ath00260 1.81, ath00196 1.74, ath00630 1.66.",
+    "section_locator": "Results 3.3–3.5, Figures 4–7, pages 6–10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC11050401",
+      "file_path": "t3epedia/downloads/PMC11050401/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "Notably, lhcb1, lhcb2, lhcb5, and lhcb6 underwent both Kac and Ksu modifications, which demonstrated synergistic effects of these two PTMs in photosynthesis.",
+      "fields": {
+        "key_claim": {
+          "target_text": "The findings indicate that both Kac and Ksu modifications are enriched in the chlorophyll a/b binding protein domain, a key component of photosynthesis.",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "Pst-avrRpm1",
+          "normalized": [
+            "AvrRpm1"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato DC3000 avrRpm1",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000 (virulent and avirulent avrRpm1 line)",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Kac proteins exhibit significant enrichment in bacterial defense responses and ribosomal large subunit biogenesis within the Biological Process (BP) category (Figure 4A).",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "lhcb1, lhcb2, lhcb5, and lhcb6 underwent both Kac and Ksu modifications",
+          "normalized": [
+            "Lhcb1",
+            "Lhcb2",
+            "Lhcb5",
+            "Lhcb6"
+          ],
+          "page_number": 9
+        }
+      }
+    }
+  }
+]

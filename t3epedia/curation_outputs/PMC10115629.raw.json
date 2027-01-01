@@ -1,0 +1,382 @@
+[
+  {
+    "claim_id": "PMC10115629-C1",
+    "paper_id": "PMC10115629",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41586-023-05832-z",
+    "pmid": "36991122",
+    "pmcid": "PMC10115629",
+    "title": "Structural basis for GSDMB pore formation and its targeting by IpaH7.8.",
+    "authors": [
+      "Chengliang Wang",
+      "Sonia Shivcharan",
+      "Tian Tian",
+      "Skylar Wright",
+      "Danyang Ma",
+      "JengYih Chang",
+      "Kunpeng Li",
+      "Kangkang Song",
+      "Chen Xu",
+      "Vijay A. Rathinam",
+      "Jianbin Ruan"
+    ],
+    "journal": "Nature",
+    "pub_date": "2023-03-29",
+    "pub_year": 2023,
+    "effector_names": ["IpaH7.8"],
+    "bacterial_species": "Shigella flexneri",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["cryo-EM single-particle reconstruction", "in vitro ubiquitination assay", "HEK293T cell cotransfection"],
+    "host_targets_or_substrates": ["GSDMB"],
+    "biochemical_activity_or_function": "E3 ubiquitin ligase recognizing human GSDMB-N via a 9-LRR domain (patches I and II) to trigger ubiquitination and degradation",
+    "experimental_methods": ["cryo-EM", "site-directed mutagenesis", "in vitro ubiquitination assay", "immunoprecipitation", "immunoblotting"],
+    "key_claim": "Cryo-EM at 3.8 A resolution reveals a 1:1 complex in which six of nine LRR motifs of Shigella flexneri IpaH7.8 bind human GSDMB-N across ~1,826 A^2 via two patches (LRR7-9 engaging the alpha1-beta1' loop and LRR4-6 engaging beta3), and mutating key interface residues abolishes GSDMB ubiquitination in vitro and attenuates it in HEK293T cells.",
+    "quantitative_or_control_evidence": "GSDMB-IpaH7.8 cryo-EM overall resolution 3.8 A (113,959 particles, FSC 0.143; PDB:8EFP, EMD-28087); buried surface area ~1,826 A^2; 10 hydrogen bonds and salt bridges (R186-E15, R228-D21) in patch I; patch I/II mutants (R186E, H209G, R228D, R186E/R228D, F143S, F161G/I181G, Y165A/Y166A, Y165E/Y166E) largely or completely abolished ubiquitination (Fig. 2e-f, n=3).",
+    "section_locator": "Results, Figures 1a-c and 2a-f, pages 1-3; Data availability, page 11",
+    "data_accessions_or_code": ["PDB:8EFP", "EMDB:EMD-28087"],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC10115629",
+      "file_path": "t3epedia/downloads/PMC10115629/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 1,
+      "target_text": "The structure shows a 1:1 complex with the IpaH7.8-LRR domain binding to GSDMB-N (Fig. 1a,b).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The structure shows a 1:1 complex with the IpaH7.8-LRR domain binding to GSDMB-N (Fig. 1a,b).",
+          "page_number": 1
+        },
+        "effector_names": {
+          "target_text": "IpaH7.8-LRR",
+          "normalized": ["IpaH7.8"],
+          "page_number": 1
+        },
+        "bacterial_species": {
+          "target_text": "Shigella flexneri IpaH7.8",
+          "normalized": "Shigella flexneri",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GSDMB-N",
+          "normalized": ["GSDMB"],
+          "page_number": 1
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "all largely or completely abolish the ability of IpaH7.8 to ubiquitinate GSDMB (Fig. 2e).",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "total buried surface area of about 1,826 Å2 between the two proteins",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10115629-C2",
+    "paper_id": "PMC10115629",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41586-023-05832-z",
+    "pmid": "36991122",
+    "pmcid": "PMC10115629",
+    "title": "Structural basis for GSDMB pore formation and its targeting by IpaH7.8.",
+    "authors": [
+      "Chengliang Wang",
+      "Sonia Shivcharan",
+      "Tian Tian",
+      "Skylar Wright",
+      "Danyang Ma",
+      "JengYih Chang",
+      "Kunpeng Li",
+      "Kangkang Song",
+      "Chen Xu",
+      "Vijay A. Rathinam",
+      "Jianbin Ruan"
+    ],
+    "journal": "Nature",
+    "pub_date": "2023-03-29",
+    "pub_year": 2023,
+    "effector_names": ["IpaH7.8"],
+    "bacterial_species": "Shigella flexneri",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["in vitro isothermal titration calorimetry (ITC)", "analytical gel filtration chromatography"],
+    "host_targets_or_substrates": ["GSDMB", "human GSDMD"],
+    "biochemical_activity_or_function": "Species-selective binding to human GSDMB (submicromolar) and human GSDMD (low-tens micromolar), with no detectable binding to mouse GSDMD",
+    "experimental_methods": ["isothermal titration calorimetry (ITC)", "size-exclusion chromatography"],
+    "key_claim": "Label-free ITC and analytical gel filtration show that IpaH7.8 binds human GSDMB 46-fold more tightly than human GSDMD and does not detectably bind mouse GSDMD.",
+    "quantitative_or_control_evidence": "ITC (n=3, mean ± s.d., 20 °C): IpaH7.8-GSDMB Kd = 0.44 ± 0.03 μM; IpaH7.8-human GSDMD Kd = 20.4 ± 1.8 μM (46-fold lower affinity); mouse GSDMD showed no detectable binding (Extended Data Fig. 4a-c). Analytical gel filtration confirmed efficient comigration with GSDMB, partial with hGSDMD, and barely detectable with mGSDMD (Extended Data Fig. 4d-f).",
+    "section_locator": "Results, Extended Data Figure 4a-f, pages 2 and 16",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC10115629",
+      "file_path": "t3epedia/downloads/PMC10115629/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "IpaH7.8 showed a 46-fold lower affinity for human GSDMD (with a dissociation constant (Kd) of 20.4 ± 1.8 μM) than for GSDMB (Kd = 0.44 ± 0.03 μM) (Extended Data Fig. 4a,b).",
+      "fields": {
+        "key_claim": {
+          "target_text": "IpaH7.8 showed a 46-fold lower affinity for human GSDMD (with a dissociation constant (Kd) of 20.4 ± 1.8 μM) than for GSDMB (Kd = 0.44 ± 0.03 μM) (Extended Data Fig. 4a,b).",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "IpaH7.8",
+          "normalized": ["IpaH7.8"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Shigella flexneri IpaH7.8",
+          "normalized": "Shigella flexneri",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "human GSDMD",
+          "normalized": ["GSDMB", "human GSDMD"],
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "We therefore conclude that Shigella IpaH7.8 binds human but not mouse GSDMD.",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "no interaction was detected between IpaH7.8 and mouse GSDMD (Extended Data Fig. 4c).",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10115629-C3",
+    "paper_id": "PMC10115629",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41586-023-05832-z",
+    "pmid": "36991122",
+    "pmcid": "PMC10115629",
+    "title": "Structural basis for GSDMB pore formation and its targeting by IpaH7.8.",
+    "authors": [
+      "Chengliang Wang",
+      "Sonia Shivcharan",
+      "Tian Tian",
+      "Skylar Wright",
+      "Danyang Ma",
+      "JengYih Chang",
+      "Kunpeng Li",
+      "Kangkang Song",
+      "Chen Xu",
+      "Vijay A. Rathinam",
+      "Jianbin Ruan"
+    ],
+    "journal": "Nature",
+    "pub_date": "2023-03-29",
+    "pub_year": 2023,
+    "effector_names": ["IpaH7.8"],
+    "bacterial_species": "Shigella flexneri",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["in vitro ubiquitination assay", "analytical gel filtration chromatography"],
+    "host_targets_or_substrates": ["GSDMB", "human GSDMD", "mouse GSDMD (engineered motif)"],
+    "biochemical_activity_or_function": "Selectively recognizes a conserved three-negatively-charged-residue motif in the GSDM alpha1-beta1' loop (E15-D17-D21) rather than beta3 strand sequence",
+    "experimental_methods": ["site-directed mutagenesis", "domain/motif swapping", "in vitro ubiquitination assay", "size-exclusion chromatography"],
+    "key_claim": "A conserved three-acidic-residue motif in the alpha1-beta1' loop (E15MD17AGGD21 in GSDMB; E15LD17HGGD21 in hGSDMD) dictates substrate recognition by IpaH7.8: introducing mouse-like R20Ins or D17S/R20Ins mutations disrupts binding and ubiquitination, replacing the mouse GSDMD loop with the human/GSDMB motif rescues ubiquitination, and swapping beta3 strands has no effect.",
+    "quantitative_or_control_evidence": "Single (R20Ins) and double (D17S/R20Ins) mutations in GSDMB and hGSDMD abolished gel-filtration binding and compromised ubiquitination (Fig. 2g, Extended Data Fig. 4g-h); grafting D17HG or D17AG into mGSDMD rescued ubiquitination (Fig. 2h); beta3 mutations (F84R/I86G, I86G/L87G) and beta3 swaps among GSDMB, hGSDMD, and mGSDMD(D17HG) did not alter ubiquitination (Fig. 2i-j, Extended Data Fig. 4j; all n=3 independent experiments).",
+    "section_locator": "Results, Figure 2g-j, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC10115629",
+      "file_path": "t3epedia/downloads/PMC10115629/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "We therefore conclude that the three-negatively-charged-residue motif in the α1–β1’ loop is the structural determinant in GSDMs.",
+      "fields": {
+        "key_claim": {
+          "target_text": "We therefore conclude that the three-negatively-charged-residue motif in the α1–β1’ loop is the structural determinant in GSDMs.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "IpaH7.8",
+          "normalized": ["IpaH7.8"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Shigella flexneri IpaH7.8",
+          "normalized": "Shigella flexneri",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GSDMB, human GSDMD, and a mouse GSDMD mutant",
+          "normalized": ["GSDMB", "human GSDMD", "mouse GSDMD (engineered motif)"],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "replacement of the non-conserved α1–β1’ motif in mouse GSDMD with the corresponding GSDMB or human GSDMD residues rescued the ubiquitination of mouse GSDMD by IpaH7.8 (Fig. 2h).",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "swapping β3 strands among GSDMB, human GSDMD, and a mouse GSDMD mutant harbouring a rescue mutation (D17HG) did not affect their ubiquitination",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10115629-C4",
+    "paper_id": "PMC10115629",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41586-023-05832-z",
+    "pmid": "36991122",
+    "pmcid": "PMC10115629",
+    "title": "Structural basis for GSDMB pore formation and its targeting by IpaH7.8.",
+    "authors": [
+      "Chengliang Wang",
+      "Sonia Shivcharan",
+      "Tian Tian",
+      "Skylar Wright",
+      "Danyang Ma",
+      "JengYih Chang",
+      "Kunpeng Li",
+      "Kangkang Song",
+      "Chen Xu",
+      "Vijay A. Rathinam",
+      "Jianbin Ruan"
+    ],
+    "journal": "Nature",
+    "pub_date": "2023-03-29",
+    "pub_year": 2023,
+    "effector_names": ["IpaH7.8"],
+    "bacterial_species": "Shigella flexneri",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["in vitro cardiolipin liposome leakage and sedimentation assays", "in vitro E. coli DH5alpha killing assay"],
+    "host_targets_or_substrates": ["GSDMB"],
+    "biochemical_activity_or_function": "Directly inhibits GZMA-cleaved GSDMB membrane binding, pore formation, and antibacterial killing independently of E3 ubiquitin ligase activity",
+    "experimental_methods": ["6-FAM liposome leakage assay", "liposome sedimentation", "bacterial viability/CFU assay", "site-directed mutagenesis"],
+    "key_claim": "Direct binding of IpaH7.8 (including catalytically inactive C357A) inhibits GZMA-cleaved GSDMB binding to cardiolipin liposomes, blocks pore-induced leakage dose-dependently, and rescues E. coli DH5alpha from GSDMB-mediated killing, whereas non-binding mutants (Y165E/Y166E, R186E/R228D) fail to inhibit.",
+    "quantitative_or_control_evidence": "Liposome leakage IC50 = 1.46 ± 0.11 μM (3 technical replicates, Fig. 3b); C357A also attenuated leakage while Y165E/Y166E and R186E/R228D did not (Fig. 3a). In E. coli DH5alpha killing assays (n=3 independent experiments, one-way ANOVA/Tukey's), GZMA-cleaved GSDMB killed ~50% of bacteria and WT IpaH7.8 significantly rescued viability (Fig. 3c; reported P = 0.023, 0.0024, 0.00044, 0.00019), whereas YY and RR mutants did not.",
+    "section_locator": "Results, Figure 3a-c, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC10115629",
+      "file_path": "t3epedia/downloads/PMC10115629/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Concentration titration further demonstrated that IpaH7.8 inhibited the activity of GSDMB in a dose-dependent manner, with a half-maximal inhibitory concentration (IC50) of 1.46 ± 0.11 μM (Fig. 3b and Extended Data Fig. 5b).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Concentration titration further demonstrated that IpaH7.8 inhibited the activity of GSDMB in a dose-dependent manner, with a half-maximal inhibitory concentration (IC50) of 1.46 ± 0.11 μM (Fig. 3b and Extended Data Fig. 5b).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "IpaH7.8C357A",
+          "normalized": ["IpaH7.8"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Shigella flexneri IpaH7.8",
+          "normalized": "Shigella flexneri",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GZMA-cleaved GSDMB",
+          "normalized": ["GSDMB"],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "directly inhibited the binding of GSDMB-N to liposomes",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "about 50% of Escherichia coli DH5α was killed when exposed to GZMA-cleaved GSDMB",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10115629-C5",
+    "paper_id": "PMC10115629",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41586-023-05832-z",
+    "pmid": "36991122",
+    "pmcid": "PMC10115629",
+    "title": "Structural basis for GSDMB pore formation and its targeting by IpaH7.8.",
+    "authors": [
+      "Chengliang Wang",
+      "Sonia Shivcharan",
+      "Tian Tian",
+      "Skylar Wright",
+      "Danyang Ma",
+      "JengYih Chang",
+      "Kunpeng Li",
+      "Kangkang Song",
+      "Chen Xu",
+      "Vijay A. Rathinam",
+      "Jianbin Ruan"
+    ],
+    "journal": "Nature",
+    "pub_date": "2023-03-29",
+    "pub_year": 2023,
+    "effector_names": ["IpaH7.8"],
+    "bacterial_species": "Shigella flexneri",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["in vitro ubiquitination assay", "in vitro cardiolipin liposome leakage and sedimentation assays"],
+    "host_targets_or_substrates": ["GSDMB (K177, K190, K192)"],
+    "biochemical_activity_or_function": "Ubiquitinates GSDMB at transmembrane lysines K177, K190, and K192 to directly block liposome association and pore formation independently of proteasomal degradation",
+    "experimental_methods": ["lysine-to-arginine mutagenesis", "in vitro ubiquitination assay", "6-FAM liposome leakage assay", "liposome sedimentation"],
+    "key_claim": "Unlike human GSDMD, in vitro ubiquitination of GSDMB by IpaH7.8 directly abolishes its liposome association and pore-forming activity without proteasomal degradation, mediated specifically by ubiquitination of K177, K190, and K192.",
+    "quantitative_or_control_evidence": "Among allKR/single- or double-lysine constructs (K14, K43, K102, K177, K190/K192), only GSDMB-K177 and GSDMB-K190/K192 were ubiquitinated by IpaH7.8 and showed strongly attenuated 30-min CL-liposome leakage (Fig. 3g-h, n=3). Triple mutant GSDMB3R (K177R/K190R/K192R) was still ubiquitinated elsewhere yet retained pore-forming activity comparable to non-ubiquitinated GSDMB3R (Fig. 3i, Extended Data Fig. 5h).",
+    "section_locator": "Results, Figure 3d-i, page 4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC10115629",
+      "file_path": "t3epedia/downloads/PMC10115629/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "ubiquitinated GSDMB almost completely lost its ability to associate with liposomes, and its pore-forming activity to induce liposome leakage (Fig. 3d,e).",
+      "fields": {
+        "key_claim": {
+          "target_text": "ubiquitinated GSDMB almost completely lost its ability to associate with liposomes, and its pore-forming activity to induce liposome leakage (Fig. 3d,e).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "IpaH7.8",
+          "normalized": ["IpaH7.8"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Shigella flexneri IpaH7.8",
+          "normalized": "Shigella flexneri",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GSDMBK177 and GSDMBK190/K192",
+          "normalized": ["GSDMB (K177, K190, K192)"],
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "ubiquitination of GSMDB by IpaH7.8 at K177, K190 and K192 is sufficient to inhibit its pore-forming activity without the requirement for proteasomal degradation.",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "ubiquitinated GSDMB3R possessed pore-forming activity comparable to non-ubiquitinated (Fig. 3i).",
+          "page_number": 4
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,277 @@
+[
+  {
+    "claim_id": "PMC2738681-C1",
+    "paper_id": "PMC2738681",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1186/1471-2180-9-178",
+    "pmid": "19703315",
+    "pmcid": "PMC2738681",
+    "title": "Direct and negative regulation of the sycO-ypkA-ypoJ operon by cyclic AMP receptor protein (CRP) in Yersinia pestis",
+    "authors": ["Lingjun Zhan", "Lei Yang", "Lei Zhou", "Yingli Li", "He Gao", "Zhaobiao Guo", "Lianfeng Zhang", "Chuan Qin", "Dongsheng Zhou", "Ruifu Yang"],
+    "journal": "BMC Microbiology",
+    "pub_date": "2009-08-25",
+    "pub_year": 2009,
+    "effector_names": ["YpkA", "YopJ"],
+    "bacterial_species": "Yersinia pestis biovar Microtus strain 201",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus", "Rattus norvegicus"],
+    "assay_systems": ["in vitro bacterial culture (TMH-1mM cAMP, 26°C to 37°C)", "RT-PCR operon mapping"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Operon co-transcription of T3SS chaperone gene sycO with effector genes ypkA and yopJ on virulence plasmid pCD1",
+    "experimental_methods": ["RT-PCR across intergenic regions", "no-RT and blank PCR controls"],
+    "key_claim": "RT-PCR across the sycO-ypkA and ypkA-yopJ intergenic regions demonstrates that sycO, ypkA, and yopJ (pCD12, pCD13, and pCD14 in Y. pestis 91001) are transcribed as a single primary RNA operon on pCD1 in Y. pestis Microtus strain 201.",
+    "quantitative_or_control_evidence": "Intergenic primer pairs (sycO-ypkA and ypkA-yopJ, Table 1) amplified products from both genomic DNA and cDNA templates; negative controls without reverse transcriptase and blank controls without template produced no amplicon (Fig. 1).",
+    "section_locator": "Results, Figure 1, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2738681",
+      "file_path": "t3epedia/downloads/PMC2738681/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "were transcribed as a single primary RNA (Fig. 1), and thereby these three genes constituted a single operon in Y. pestis Microtus strain 201.",
+      "fields": {
+        "key_claim": {
+          "target_text": "were transcribed as a single primary RNA (Fig. 1), and thereby these three genes constituted a single operon in Y. pestis Microtus strain 201.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "the sycO, ypkA and yopJ genes",
+          "normalized": ["YpkA", "YopJ"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Y. pestis Microtus strain 201",
+          "normalized": "Yersinia pestis biovar Microtus strain 201",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "both negative and blank controls of RT-PCR gave no amplicon",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2738681-C2",
+    "paper_id": "PMC2738681",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1186/1471-2180-9-178",
+    "pmid": "19703315",
+    "pmcid": "PMC2738681",
+    "title": "Direct and negative regulation of the sycO-ypkA-ypoJ operon by cyclic AMP receptor protein (CRP) in Yersinia pestis",
+    "authors": ["Lingjun Zhan", "Lei Yang", "Lei Zhou", "Yingli Li", "He Gao", "Zhaobiao Guo", "Lianfeng Zhang", "Chuan Qin", "Dongsheng Zhou", "Ruifu Yang"],
+    "journal": "BMC Microbiology",
+    "pub_date": "2009-08-25",
+    "pub_year": 2009,
+    "effector_names": ["YpkA", "YopJ"],
+    "bacterial_species": "Yersinia pestis biovar Microtus strain 201 (WT and Δcrp)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus", "Rattus norvegicus"],
+    "assay_systems": ["in vitro bacterial culture (TMH-1mM cAMP, 37°C 3 h)", "real-time RT-PCR", "PsycO-lacZ plasmid reporter in Y. pestis"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "CRP negatively regulates transcription and promoter activity of the sycO-ypkA-yopJ effector operon",
+    "experimental_methods": ["quantitative real-time RT-PCR (16S rRNA normalized)", "beta-galactosidase LacZ reporter fusion", "plasmid copy-number qPCR normalization"],
+    "key_claim": "Deletion of crp in Y. pestis increases sycO, ypkA, and yopJ mRNA levels by more than 50-fold relative to wild type by real-time RT-PCR, and increases copy-number-normalized PsycO-lacZ promoter activity by 30.33-fold in TMH-1mM cAMP medium.",
+    "quantitative_or_control_evidence": "Real-time RT-PCR (3 independent cultures, triplicate PCR, 16S rRNA normalized, Fig. 2): mean log2 ratio (Δcrp/WT) was ~7.6 (sycO), ~7.2 (ypkA), and ~11.0 (yopJ) — all >50-fold up-regulated. PsycO-lacZ reporter (Table 2, triplicate): plasmid copy number fold change (Δcrp/WT) = 0.006, raw Miller units fold change = 0.182, normalized promoter activity fold change = 30.33.",
+    "section_locator": "Results, Figure 2 and Table 2, pages 3-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2738681",
+      "file_path": "t3epedia/downloads/PMC2738681/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "these three genes were up-regulated by more than 50 folds in the crp mutant in relative to the WT strain (Fig. 2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "these three genes were up-regulated by more than 50 folds in the crp mutant in relative to the WT strain (Fig. 2).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "sycO, ypkA and yopJ was repressed by CRP",
+          "normalized": ["YpkA", "YopJ"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "The wild-type (WT) Y. pestis strain 201",
+          "normalized": "Yersinia pestis biovar Microtus strain 201 (WT and Δcrp)",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "PsycO-lacZ 0.006 0.182 30.33",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2738681-C3",
+    "paper_id": "PMC2738681",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1186/1471-2180-9-178",
+    "pmid": "19703315",
+    "pmcid": "PMC2738681",
+    "title": "Direct and negative regulation of the sycO-ypkA-ypoJ operon by cyclic AMP receptor protein (CRP) in Yersinia pestis",
+    "authors": ["Lingjun Zhan", "Lei Yang", "Lei Zhou", "Yingli Li", "He Gao", "Zhaobiao Guo", "Lianfeng Zhang", "Chuan Qin", "Dongsheng Zhou", "Ruifu Yang"],
+    "journal": "BMC Microbiology",
+    "pub_date": "2009-08-25",
+    "pub_year": 2009,
+    "effector_names": ["YpkA", "YopJ"],
+    "bacterial_species": "Yersinia pestis biovar Microtus strain 201",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus", "Rattus norvegicus"],
+    "assay_systems": ["in vitro electrophoretic mobility shift assay (EMSA) with purified His-CRP"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Direct, cAMP-dependent, sequence-specific DNA binding of purified His-CRP to the sycO-ypkA-yopJ promoter region",
+    "experimental_methods": ["EMSA (4% polyacrylamide gel)", "unlabeled competitor probe control", "negative promoter controls (YPO0180, YPO1099)"],
+    "key_claim": "Purified His-CRP binds the sycO-ypkA-yopJ promoter-proximate DNA in a dose- and cAMP-dependent manner in EMSA, whereas negative-control upstream regions from YPO0180 and YPO1099 fail to shift even with 4 µg His-CRP.",
+    "quantitative_or_control_evidence": "Fig. 3a: increasing His-CRP (0, 50, 100, 200 ng) with 2 mmol cAMP (printed table unit) shifts the sycO probe; omitting cAMP (lane C1) or adding 4 pmol unlabeled cold probe (lane C2) abolishes the shift, while 4 pmol negative probe (lane C3) preserves it. Fig. 3b: YPO0180 (no predicted CRP site) and YPO1099 (pattern score 0.96 vs sycO score 8.57) show no complex up to 4 µg His-CRP.",
+    "section_locator": "Results, Figure 3a-b, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2738681",
+      "file_path": "t3epedia/downloads/PMC2738681/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "CRP could not bind to the target DNA in the absence of cAMP.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the cAMP-CRP complex bound to the sycO-ypkA-yopJ promoter region in a CRP dose-dependent manner (Fig. 3a). CRP could not bind to the target DNA in the absence of cAMP.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "sycO-ypkA-yopJ promoter region",
+          "normalized": ["YpkA", "YopJ"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Y. pestis Microtus strain 201",
+          "normalized": "Yersinia pestis biovar Microtus strain 201",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "YPO1099 upstream region gave an extremely low score value of 0.96 during the pattern matching analysis using the CRP consensus (sycO gave a score value of 8.57) [4]. Both of them gave negative EMSA result, even the CRP protein was increased to 4 μg",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2738681-C4",
+    "paper_id": "PMC2738681",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1186/1471-2180-9-178",
+    "pmid": "19703315",
+    "pmcid": "PMC2738681",
+    "title": "Direct and negative regulation of the sycO-ypkA-ypoJ operon by cyclic AMP receptor protein (CRP) in Yersinia pestis",
+    "authors": ["Lingjun Zhan", "Lei Yang", "Lei Zhou", "Yingli Li", "He Gao", "Zhaobiao Guo", "Lianfeng Zhang", "Chuan Qin", "Dongsheng Zhou", "Ruifu Yang"],
+    "journal": "BMC Microbiology",
+    "pub_date": "2009-08-25",
+    "pub_year": 2009,
+    "effector_names": ["YpkA", "YopJ"],
+    "bacterial_species": "Yersinia pestis biovar Microtus strain 201",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus", "Rattus norvegicus"],
+    "assay_systems": ["in vitro DNase I footprinting assay with purified His-CRP"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "CRP protects two distinct promoter DNA regions (sites 1 and 2) upstream of sycO-ypkA-yopJ, with only site 1 harboring a CRP box-like motif",
+    "experimental_methods": ["DNase I footprinting (coding and non-coding [γ-32P]-labeled 261 bp strands)", "Sanger sequencing ladder"],
+    "key_claim": "DNase I footprinting of both coding and non-coding strands reveals two distinct DNA regions (sites 1 and 2) protected dose-dependently by purified His-CRP within the sycO-ypkA-yopJ promoter, with only site 1 containing a CRP box-like sequence.",
+    "quantitative_or_control_evidence": "261 bp labeled coding and non-coding DNA probes incubated with 0, 500, 1000, 2000, and 3000 ng purified His-CRP (lanes 1–5, Fig. 4) alongside G/A/T/C Sanger ladders. Site 1 spans the predicted CRP box-like sequence near the sycO translational start (Fig. 4 and Fig. 6), whereas site 2 overlaps the transcription start site without a CRP box-like motif.",
+    "section_locator": "Results, Figure 4, pages 4 and 6; Discussion, page 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2738681",
+      "file_path": "t3epedia/downloads/PMC2738681/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "CRP protected two distinct DNA regions (sites 1 and 2) against DNase I digestion in a dose-dependent pattern. Only site 1 contained the CRP box-like sequence.",
+      "fields": {
+        "key_claim": {
+          "target_text": "CRP protected two distinct DNA regions (sites 1 and 2) against DNase I digestion in a dose-dependent pattern. Only site 1 contained the CRP box-like sequence.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "sycO-ypkA-yopJ",
+          "normalized": ["YpkA", "YopJ"],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Y. pestis biovar Microtus strain 201",
+          "normalized": "Yersinia pestis biovar Microtus strain 201",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "contained 0, 500, 1000, 2000 and 3000 ng, respectively",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2738681-C5",
+    "paper_id": "PMC2738681",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1186/1471-2180-9-178",
+    "pmid": "19703315",
+    "pmcid": "PMC2738681",
+    "title": "Direct and negative regulation of the sycO-ypkA-ypoJ operon by cyclic AMP receptor protein (CRP) in Yersinia pestis",
+    "authors": ["Lingjun Zhan", "Lei Yang", "Lei Zhou", "Yingli Li", "He Gao", "Zhaobiao Guo", "Lianfeng Zhang", "Chuan Qin", "Dongsheng Zhou", "Ruifu Yang"],
+    "journal": "BMC Microbiology",
+    "pub_date": "2009-08-25",
+    "pub_year": 2009,
+    "effector_names": ["YpkA", "YopJ"],
+    "bacterial_species": "Yersinia pestis biovar Microtus strain 201 (promoter conserved across Y. pestis, Y. pseudotuberculosis, and Y. enterocolitica)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus", "Rattus norvegicus"],
+    "assay_systems": ["primer extension assay (6% polyacrylamide/8M urea gel)", "comparative promoter sequence alignment"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Single CRP-repressed transcription start site and conserved -10/-35 core promoter organization driving sycO-ypkA-yopJ transcription across pathogenic Yersinia species",
+    "experimental_methods": ["primer extension analysis", "Sanger sequencing ladder", "multiple sequence alignment"],
+    "key_claim": "Primer extension identifies a single CRP-dependent transcription start site for the sycO-ypkA-yopJ operon with markedly higher transcript yield in the crp mutant than in wild-type Y. pestis, and alignment shows high conservation of the promoter-proximate region across Y. pestis biovars, Y. pseudotuberculosis IP32953, and Y. enterocolitica 8081.",
+    "quantitative_or_control_evidence": "Single primer extension product (Fig. 5, 6% polyacrylamide/8M urea gel, C/T/A/G ladder) maps to an adenine residue (Fig. 6) downstream of predicted -35 (GTGATA) and -10 (TTTAAT) elements. Sequence alignment spans 100 bp upstream to 50 bp downstream of the sycO start codon (150 bp total, Fig. 6) across KIM5, CO92, Antiqua, 91001, IP32953, and 8081.",
+    "section_locator": "Results, Figures 5 and 6, pages 6-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2738681",
+      "file_path": "t3epedia/downloads/PMC2738681/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "A single primer extension product was detected and thus a single CRP-dependent promoter was transcribed for sycO-ypkA-yopJ (Fig. 5). Compared to the WT, a much stronger primer extension product was detected in the crp.",
+      "fields": {
+        "key_claim": {
+          "target_text": "A single primer extension product was detected and thus a single CRP-dependent promoter was transcribed for sycO-ypkA-yopJ (Fig. 5). Compared to the WT, a much stronger primer extension product was detected in the crp.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "sycO-ypkA-yopJ (Fig. 5)",
+          "normalized": ["YpkA", "YopJ"],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis IP32953 and Y. enterocolitica 8081",
+          "normalized": "Yersinia pestis biovar Microtus strain 201 (promoter conserved across Y. pestis, Y. pseudotuberculosis, and Y. enterocolitica)",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "100 bp upstream to 50 bp downstream the start codon of sycO",
+          "page_number": 8
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,457 @@
+[
+  {
+    "claim_id": "PMC3878972-C1",
+    "paper_id": "PMC3878972",
+    "claim_type": "primary_experimental",
+    "contribution_role": "systems_resource",
+    "doi": "10.1186/1471-2164-14-859",
+    "pmid": "24314259",
+    "pmcid": "PMC3878972",
+    "title": "Repertoire, unified nomenclature and evolution of the Type III effector gene set in the Ralstonia solanacearum species complex.",
+    "authors": [
+      "Nemo Peeters",
+      "Sébastien Carrère",
+      "Maria Anisimova",
+      "Laure Plener",
+      "Anne-Claire Cazalé",
+      "Stephane Genin"
+    ],
+    "journal": "BMC Genomics",
+    "pub_date": "2013-12-06",
+    "pub_year": 2013,
+    "effector_names": [
+      "RipA1-RipA5",
+      "RipG1-RipG8",
+      "RipH1-RipH4",
+      "RipS1-RipS8",
+      "RipAM"
+    ],
+    "bacterial_species": "Ralstonia solanacearum species complex (11 reference strains: GMI1000, RS1000, CMR15, Psi07, BDB R229, R. syzygii R24, IPO1609, UW551, Molk2, Po82, CFBP2957)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Solanum tuberosum",
+      "Musa spp."
+    ],
+    "assay_systems": [
+      "comparative genomics and manual genome curation",
+      "hrpII box and N-terminal export pattern genome mining",
+      "RSSC-T3E web database"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Unified Rip nomenclature and curated pan-RSSC Type III effector repertoire cataloging 94 orthologous gene families and 16 hypothetical candidate T3E families, plus T3SS-dependent secretion validation entry for RipAM",
+    "experimental_methods": [
+      "BLASTP/TBLASTN homology search",
+      "PatScan hrpII box motif search",
+      "manual start-codon and pseudogene curation",
+      "orthology and synteny phylogenetic analysis",
+      "ScanYourGenome FrameD/OrthoMCL pipeline"
+    ],
+    "key_claim": "Manual curation and re-annotation of T3E genes across 11 sequenced RSSC strains representing all four phylotypes defined 94 Rip T3E gene families and 16 hypothetical T3E candidates, uncovering 20 new T3E genes and revising 34% of existing RSSC T3E gene annotations.",
+    "quantitative_or_control_evidence": "94 Rip T3E families; 16 hypothetical T3E candidates; 20 new T3E genes generating 42 new gene accessions; re-annotation of 34% of existing RSSC T3E genes affecting 39% of 841 GenBank entries; 48 to 75 total estimated T3E genes per strain across the 11 strains (Figure 1B).",
+    "section_locator": "Results and discussion, Figure 1, Table 1, pages 2-7 (PDF pages 3-8)",
+    "data_accessions_or_code": [
+      "https://iant.toulouse.inra.fr/T3E",
+      "RSc3272"
+    ],
+    "provenance": {
+      "id": "prov-PMC3878972-1",
+      "paper_id": "PMC3878972",
+      "file_path": "t3epedia/downloads/PMC3878972/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "re-annotation of 34% of the existing RSSC T3E genes.",
+      "fields": {
+        "key_claim": {
+          "target_text": "distribution of the 94 T3E gene families in the RSSC strains",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "RipAM RSc3272 Brg40 This work Additional file 3",
+          "normalized": [
+            "RipA1-RipA5",
+            "RipG1-RipG8",
+            "RipH1-RipH4",
+            "RipS1-RipS8",
+            "RipAM"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "eleven sequenced strains representative of the genetic diversity of the RSSC",
+          "normalized": "Ralstonia solanacearum species complex (11 reference strains: GMI1000, RS1000, CMR15, Psi07, BDB R229, R. syzygii R24, IPO1609, UW551, Molk2, Po82, CFBP2957)",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "affect 39% of the RSSC T3E dataset (841 individual",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "This search yielded 16 RSSC T3E candidates, for which",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3878972-C2",
+    "paper_id": "PMC3878972",
+    "claim_type": "primary_experimental",
+    "contribution_role": "systems_resource",
+    "doi": "10.1186/1471-2164-14-859",
+    "pmid": "24314259",
+    "pmcid": "PMC3878972",
+    "title": "Repertoire, unified nomenclature and evolution of the Type III effector gene set in the Ralstonia solanacearum species complex.",
+    "authors": [
+      "Nemo Peeters",
+      "Sébastien Carrère",
+      "Maria Anisimova",
+      "Laure Plener",
+      "Anne-Claire Cazalé",
+      "Stephane Genin"
+    ],
+    "journal": "BMC Genomics",
+    "pub_date": "2013-12-06",
+    "pub_year": 2013,
+    "effector_names": [
+      "RipAA",
+      "RipAJ",
+      "RipAT",
+      "RipAW",
+      "RipAP",
+      "RipD",
+      "RipG7",
+      "RipH3",
+      "RipS7"
+    ],
+    "bacterial_species": "Ralstonia solanacearum species complex (RSSC)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Solanum tuberosum",
+      "Musa spp."
+    ],
+    "assay_systems": [
+      "phylogenetic codon-substitution modeling",
+      "population recombination rate estimation"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Recurrent diversifying positive selection acting on 9 RSSC T3E gene families across species-complex ortholog alignments",
+    "experimental_methods": [
+      "ProGraphMSA multiple sequence alignment",
+      "CodonPhyML M0 tree inference",
+      "Markov codon-substitution LRTs (M1a vs M2a, M7 vs M8, M8a vs M8)",
+      "approximate-likelihood coalescent recombination test"
+    ],
+    "key_claim": "Across 75 of 93 Rip genes with more than three orthologs, nine Rip genes showed significant support for diversifying positive selection in all three likelihood ratio tests (note: Table 2 and Figure 3 list RipAP whereas body text on page 9 prints RipBD).",
+    "quantitative_or_control_evidence": "75 out of 93 Rip genes tested; 9 genes significant in 3/3 LRTs (e.g., RipG7: 10 strains, 2016 nt, M0 vs M3=561.6, M1a vs M2a=28.1, M7 vs M8=37.6, M8a vs M8=43.0, 7% sites ω=3.4; RipAP: 7 strains, 2400 nt, 2% sites ω=10.0; RipAJ: 11 strains, 7% sites ω=3.1; RipAW and RipG7 also showed recombination P=0.00).",
+    "section_locator": "Results and discussion, Table 2, pages 9-11 (PDF pages 10-12)",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC3878972-2",
+      "paper_id": "PMC3878972",
+      "file_path": "t3epedia/downloads/PMC3878972/main.pdf",
+      "source_type": "pdf_table",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "Table 2 Rip coding sequences under strong diversifying positive selection on the protein level",
+      "fields": {
+        "key_claim": {
+          "target_text": "75 out of 93 Rip genes",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "RipAP 7 2400 0 (0.22) 148.6 18.2 21.7 27.6",
+          "normalized": [
+            "RipAA",
+            "RipAJ",
+            "RipAT",
+            "RipAW",
+            "RipAP",
+            "RipD",
+            "RipG7",
+            "RipH3",
+            "RipS7"
+          ],
+          "page_number": 12
+        },
+        "bacterial_species": {
+          "target_text": "nine RSSC sequenced strains",
+          "normalized": "Ralstonia solanacearum species complex (RSSC)",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "RipG7 10 2016 10 (0.00) 561.6 28.1 37.6 43.0",
+          "page_number": 12
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "three out of three likelihood",
+          "page_number": 10
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3878972-C3",
+    "paper_id": "PMC3878972",
+    "claim_type": "primary_experimental",
+    "contribution_role": "systems_resource",
+    "doi": "10.1186/1471-2164-14-859",
+    "pmid": "24314259",
+    "pmcid": "PMC3878972",
+    "title": "Repertoire, unified nomenclature and evolution of the Type III effector gene set in the Ralstonia solanacearum species complex.",
+    "authors": [
+      "Nemo Peeters",
+      "Sébastien Carrère",
+      "Maria Anisimova",
+      "Laure Plener",
+      "Anne-Claire Cazalé",
+      "Stephane Genin"
+    ],
+    "journal": "BMC Genomics",
+    "pub_date": "2013-12-06",
+    "pub_year": 2013,
+    "effector_names": [
+      "RipAA",
+      "RipAJ",
+      "RipD",
+      "RipG7",
+      "RipH3"
+    ],
+    "bacterial_species": "Ralstonia solanacearum species complex (11 reference strains)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Solanum tuberosum",
+      "Musa spp."
+    ],
+    "assay_systems": [
+      "comparative pan-genome T3E repertoire analysis"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Conserved ancestral core T3E repertoire across all four RSSC phylotypes, overlapping with positively selected effector families",
+    "experimental_methods": [
+      "presence/absence comparative repertoire analysis across 11 genomes",
+      "three-way phylotype intersection analysis"
+    ],
+    "key_claim": "Comparative repertoire analysis across the 11 RSSC strains defined a core set of 22 Rip gene families present in all 11 strains and 32 Rip families conserved in at least 10 of 11 strains, including five of the nine strongly positively selected T3E families.",
+    "quantitative_or_control_evidence": "22 Rip families in 11/11 strains; 32 Rip families in 10/11 strains; 5/9 positively selected T3E families (RipAA, RipAJ, RipD, RipG7, RipH3 in Figure 3) belong to the 10/11 core set; tomato-isolated strains GMI1000, CFBP2957, and Psi07 share 47 of 100 T3E genes with 30 strain-specific (Figure 4A).",
+    "section_locator": "Results and discussion, Figure 3 and Figure 4A, pages 12-13 (PDF pages 13-14)",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC3878972-3",
+      "paper_id": "PMC3878972",
+      "file_path": "t3epedia/downloads/PMC3878972/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "22 Rip gene families are present in the 11 strains studied.",
+      "fields": {
+        "key_claim": {
+          "target_text": "22 Rip gene families are present in the 11 strains studied.",
+          "page_number": 13
+        },
+        "effector_names": {
+          "target_text": "5 out of 9 T3E genes families showing a strong signal of",
+          "normalized": [
+            "RipAA",
+            "RipAJ",
+            "RipD",
+            "RipG7",
+            "RipH3"
+          ],
+          "page_number": 13
+        },
+        "bacterial_species": {
+          "target_text": "11 RSSC genome sequences",
+          "normalized": "Ralstonia solanacearum species complex (11 reference strains)",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "number of gene families reaches 32",
+          "page_number": 13
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3878972-C4",
+    "paper_id": "PMC3878972",
+    "claim_type": "primary_experimental",
+    "contribution_role": "systems_resource",
+    "doi": "10.1186/1471-2164-14-859",
+    "pmid": "24314259",
+    "pmcid": "PMC3878972",
+    "title": "Repertoire, unified nomenclature and evolution of the Type III effector gene set in the Ralstonia solanacearum species complex.",
+    "authors": [
+      "Nemo Peeters",
+      "Sébastien Carrère",
+      "Maria Anisimova",
+      "Laure Plener",
+      "Anne-Claire Cazalé",
+      "Stephane Genin"
+    ],
+    "journal": "BMC Genomics",
+    "pub_date": "2013-12-06",
+    "pub_year": 2013,
+    "effector_names": [
+      "RipAR",
+      "RipAW",
+      "RipV1",
+      "RipV2",
+      "RipG1-RipG8",
+      "RipBG"
+    ],
+    "bacterial_species": "Ralstonia solanacearum species complex (RSSC)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Solanum tuberosum",
+      "Musa spp."
+    ],
+    "assay_systems": [
+      "protein domain and structural motif prediction"
+    ],
+    "host_targets_or_substrates": [
+      "host ubiquitination system (putative)"
+    ],
+    "biochemical_activity_or_function": "Putative C-terminal IpaH-like E3 ubiquitin ligase domain (12 predicted alpha-helices with conserved catalytic cysteine) identified in RipAR and RipAW",
+    "experimental_methods": [
+      "functional domain/motif search",
+      "secondary structure prediction and sequence alignment against Shigella flexneri IpaH"
+    ],
+    "key_claim": "Protein motif searches identified two previously unannotated RSSC T3Es, RipAR and RipAW, carrying a C-terminal domain structurally related to the Shigella flexneri IpaH E3 ubiquitin ligase domain, expanding the predicted ubiquitin-ligase T3E subset in R. solanacearum to 10 effectors.",
+    "quantitative_or_control_evidence": "2 newly identified putative IpaH-like effectors (RipAR, RipAW) with a predicted 12 alpha-helix C-terminal domain retaining a conserved cysteine residue; total of 10 putative ubiquitin-ligase T3Es when combined with RipV and RipG family members.",
+    "section_locator": "Results and discussion, pages 13-14 (PDF pages 14-15)",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC3878972-4",
+      "paper_id": "PMC3878972",
+      "file_path": "t3epedia/downloads/PMC3878972/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "target_text": "carrying a C-terminal domain structurally related to the Shigella flexneri IpaH ubiquitin ligase domain",
+      "fields": {
+        "key_claim": {
+          "target_text": "two T3E proteins, RipAR and RipAW",
+          "page_number": 14
+        },
+        "effector_names": {
+          "target_text": "RipAR and RipAW",
+          "normalized": [
+            "RipAR",
+            "RipAW",
+            "RipV1",
+            "RipV2",
+            "RipG1-RipG8",
+            "RipBG"
+          ],
+          "page_number": 14
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum potentially harbors a total of 10 T3E",
+          "normalized": "Ralstonia solanacearum species complex (RSSC)",
+          "page_number": 15
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "predicted structure consisting of 12 alpha-helices",
+          "page_number": 14
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "endowed with potential ubiquitin-ligase activity.",
+          "page_number": 15
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3878972-C5",
+    "paper_id": "PMC3878972",
+    "claim_type": "primary_experimental",
+    "contribution_role": "systems_resource",
+    "doi": "10.1186/1471-2164-14-859",
+    "pmid": "24314259",
+    "pmcid": "PMC3878972",
+    "title": "Repertoire, unified nomenclature and evolution of the Type III effector gene set in the Ralstonia solanacearum species complex.",
+    "authors": [
+      "Nemo Peeters",
+      "Sébastien Carrère",
+      "Maria Anisimova",
+      "Laure Plener",
+      "Anne-Claire Cazalé",
+      "Stephane Genin"
+    ],
+    "journal": "BMC Genomics",
+    "pub_date": "2013-12-06",
+    "pub_year": 2013,
+    "effector_names": [
+      "RipF1",
+      "RipF1_1",
+      "RipF1_2",
+      "RipF2"
+    ],
+    "bacterial_species": "Ralstonia solanacearum species complex (phylotypes 1, 2, 3, and 4)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Nicotiana tabacum"
+    ],
+    "assay_systems": [
+      "comparative genomics and maximum-likelihood phylogeny (PhyML)"
+    ],
+    "host_targets_or_substrates": [
+      "host cell membrane (T3SS translocon)"
+    ],
+    "biochemical_activity_or_function": "T3SS translocon protein family (formerly PopF1/PopF2) whose gene copy number and phylogenetic divergence discriminate RSSC phylotypes 1/3, 2, and 4",
+    "experimental_methods": [
+      "PhyML phylogenetic reconstruction (with Xanthomonas arboricola XopF outgroup)",
+      "comparative gene copy-number analysis across phylotypes"
+    ],
+    "key_claim": "Comparative phylogenetic analysis of the RipF T3SS translocon family revealed two RipF genes in phylotypes 1, 2, and 3 versus a single RipF1 gene in phylotype 4; phylotypes 1 and 3 carry closely related RipF1_1/RipF1_2 (formerly PopF1/PopF2), whereas phylotype 2 encodes a divergent second branch renamed RipF2.",
+    "quantitative_or_control_evidence": "Phylotypes 1, 2, and 3: 2 RipF genes; phylotype 4: 1 RipF gene (RipF1); XopF from Xanthomonas arboricola (GenBank: AFV80105) included as outgroup in Figure 5.",
+    "section_locator": "Results and discussion, Figure 5, page 14 (PDF page 15)",
+    "data_accessions_or_code": [
+      "GenBank:AFV80105"
+    ],
+    "provenance": {
+      "id": "prov-PMC3878972-5",
+      "paper_id": "PMC3878972",
+      "file_path": "t3epedia/downloads/PMC3878972/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "target_text": "Strains belonging to phylotypes 1, 2 and 3 possess two RipF",
+      "fields": {
+        "key_claim": {
+          "target_text": "Strains belonging to phylotypes 1, 2 and 3 possess two RipF",
+          "page_number": 15
+        },
+        "effector_names": {
+          "target_text": "GMI1000 PopF2 as RipF1_2 (PopF1 being RipF1_1)",
+          "normalized": [
+            "RipF1",
+            "RipF1_1",
+            "RipF1_2",
+            "RipF2"
+          ],
+          "page_number": 15
+        },
+        "bacterial_species": {
+          "target_text": "main phylotype groups of the RSSC",
+          "normalized": "Ralstonia solanacearum species complex (phylotypes 1, 2, 3, and 4)",
+          "page_number": 15
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "whereas RipF2 is proposed to designate the gene from",
+          "page_number": 15
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "are T3SS translocator",
+          "page_number": 15
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,499 @@
+[
+  {
+    "claim_id": "PMC13378167-C1",
+    "paper_id": "PMC13378167",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/plcell/koag204",
+    "pmid": "42413037",
+    "pmcid": "PMC13378167",
+    "title": "RIN4 fragments released by AvrRpt2 promote NDR1-dependent activation of RPS2.",
+    "authors": [
+      "Ahmed J. Afzal",
+      "Maheen Alam",
+      "Jianhua Huang",
+      "Moneeza Akbar Agha",
+      "Luis da Cunha",
+      "Muneeza Iqbal Rai",
+      "Jibran Tahir",
+      "Anmbreen Jamroze",
+      "He Zhao",
+      "Jonathan D. G. Jones",
+      "David Mackey"
+    ],
+    "journal": "The Plant Cell",
+    "pub_date": "2026-07-07",
+    "pub_year": 2026,
+    "effector_names": [
+      "AvrRpt2"
+    ],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "transgenic Arabidopsis thaliana dexamethasone-inducible expression",
+      "electrolyte leakage assay",
+      "trypan blue staining",
+      "anti-T7 immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "RIN4",
+      "RPS2"
+    ],
+    "biochemical_activity_or_function": "AvrRpt2-mimicking non-membrane-tethered RIN4 derivatives (CCC>AAA, 177delta211) trigger RPS2-dependent, RPM1-independent cell death even in the presence of native RIN4.",
+    "experimental_methods": [
+      "transgenic mutagenesis in Arabidopsis",
+      "electrolyte leakage",
+      "trypan blue staining",
+      "Western blotting"
+    ],
+    "key_claim": "Dexamethasone-inducible non-membrane-tethered RIN4 derivatives (CCC>AAA and 177delta211) elicited RPS2-dependent cell death in Arabidopsis Col-0 and rpm1-3 plants (8/9 and 6/6 independent lines, respectively) but in 0/12 lines lacking RPS2 (rps2-101C or rpm1rps2), despite native RIN4 presence.",
+    "quantitative_or_control_evidence": "CCC>AAA: 4/4 Col-0, 4/5 rpm1, 0/3 rps2, 0/2 rpm1rps2 lines; 177delta211: 4/4 Col-0, 2/2 rpm1, 0/4 rps2, 0/3 rpm1rps2 lines; electrolyte leakage n=9 (3 independent experiments x 3 technical replicates), 1-way ANOVA with Tukey test; 20 uM dex induction.",
+    "section_locator": "Results, Figure 1b-e, pages 3-4",
+    "data_accessions_or_code": [
+      "GenBank:L11355.1",
+      "TAIR:AT3G25070",
+      "TAIR:AT4G26090"
+    ],
+    "provenance": {
+      "id": "prov-PMC13378167-C1",
+      "paper_id": "PMC13378167",
+      "file_path": "t3epedia/downloads/PMC13378167/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "expression of CCC > AAA and177Δ211 in plants expressing RPS2 (Col-0 or rpm1) elicited cell death in 8 out of 9 and 6 out of 6 lines, respectively, whereas cell death was observed in none of the 12 lines in rps2 or rpm1rps2 (Fig. 1e).",
+      "fields": {
+        "key_claim": {
+          "target_text": "activation of cell death by non-membrane-tethered RIN4 derivatives is RPS2-dependent and is not suppressed by native RIN4.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "AvrRpt2",
+          "normalized": [
+            "AvrRpt2"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "8 out of 9 and 6 out of 6 lines, respectively, whereas cell death was observed in none of the 12 lines in rps2 or rpm1rps2",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RIN4 derivatives is RPS2-dependent",
+          "normalized": [
+            "RIN4",
+            "RPS2"
+          ],
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13378167-C2",
+    "paper_id": "PMC13378167",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/plcell/koag204",
+    "pmid": "42413037",
+    "pmcid": "PMC13378167",
+    "title": "RIN4 fragments released by AvrRpt2 promote NDR1-dependent activation of RPS2.",
+    "authors": [
+      "Ahmed J. Afzal",
+      "Maheen Alam",
+      "Jianhua Huang",
+      "Moneeza Akbar Agha",
+      "Luis da Cunha",
+      "Muneeza Iqbal Rai",
+      "Jibran Tahir",
+      "Anmbreen Jamroze",
+      "He Zhao",
+      "Jonathan D. G. Jones",
+      "David Mackey"
+    ],
+    "journal": "The Plant Cell",
+    "pub_date": "2026-07-07",
+    "pub_year": 2026,
+    "effector_names": [
+      "AvrRpt2"
+    ],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "transgenic Arabidopsis thaliana ndr1-1 mutant",
+      "Nicotiana benthamiana transient Agrobacterium-mediated expression",
+      "electrolyte leakage assay",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "RIN4",
+      "RPS2",
+      "NDR1"
+    ],
+    "biochemical_activity_or_function": "Cysteine protease requiring catalytic residue C122 to overcome RIN4FL suppression of RPS2 in an NDR1-modulated pathway.",
+    "experimental_methods": [
+      "Arabidopsis mutant genetics",
+      "agroinfiltration",
+      "catalytic site mutagenesis (C122A)",
+      "electrolyte leakage"
+    ],
+    "key_claim": "Cell death triggered by non-membrane-tethered RIN4 derivatives (CCC>AAA and 177delta211) failed in Arabidopsis ndr1-1 mutants (0/5 and 0/2 independent lines), and in N. benthamiana wild-type AvrRpt2:HA—but not catalytically inactive AvrRpt2C122A:HA—overcame Flag:RIN4FL suppression of RPS2:HA.",
+    "quantitative_or_control_evidence": "ndr1-1 lines exhibiting cell death: 0/5 for CCC>AAA and 0/2 for 177delta211 (Fig. 1e); electrolyte leakage n=9 at 72 HPI (Fig. 2b); AvrRpt2C122A:HA catalytic mutant control and Flag:RIN4FL suppression control (Fig. S4b).",
+    "section_locator": "Results, Figure 1e, Figure 2a-c, and Figure S4a-c, pages 3-5",
+    "data_accessions_or_code": [
+      "GenBank:L11355.1",
+      "TAIR:AT3G25070",
+      "TAIR:AT3G20600",
+      "TAIR:AT4G26090"
+    ],
+    "provenance": {
+      "id": "prov-PMC13378167-C2",
+      "paper_id": "PMC13378167",
+      "file_path": "t3epedia/downloads/PMC13378167/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "expression of AvrRpt2:HA, but not AvrRpt2C122A:HA, overcame the suppression and activated RPS2:HA (Fig. S4b).",
+      "fields": {
+        "key_claim": {
+          "target_text": "expression of AvrRpt2:HA, but not AvrRpt2C122A:HA, overcame the suppression and activated RPS2:HA (Fig. S4b).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "AvrRpt2:HA",
+          "normalized": [
+            "AvrRpt2"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "observed in 5 and 2 independent transgenic lines, respectively (Fig. 1e).",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Flag:RIN4FL, RPS2:HA, HA:NDR1",
+          "normalized": [
+            "RIN4",
+            "RPS2",
+            "NDR1"
+          ],
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13378167-C3",
+    "paper_id": "PMC13378167",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/plcell/koag204",
+    "pmid": "42413037",
+    "pmcid": "PMC13378167",
+    "title": "RIN4 fragments released by AvrRpt2 promote NDR1-dependent activation of RPS2.",
+    "authors": [
+      "Ahmed J. Afzal",
+      "Maheen Alam",
+      "Jianhua Huang",
+      "Moneeza Akbar Agha",
+      "Luis da Cunha",
+      "Muneeza Iqbal Rai",
+      "Jibran Tahir",
+      "Anmbreen Jamroze",
+      "He Zhao",
+      "Jonathan D. G. Jones",
+      "David Mackey"
+    ],
+    "journal": "The Plant Cell",
+    "pub_date": "2026-07-07",
+    "pub_year": 2026,
+    "effector_names": [
+      "AvrRpt2"
+    ],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient Agrobacterium-mediated expression",
+      "electrolyte leakage assay",
+      "anti-Flag immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "RIN4 ACP2 (aa 11-152)",
+      "RIN4 ACP3 (aa 153-211)",
+      "RPS2"
+    ],
+    "biochemical_activity_or_function": "AvrRpt2 cleavage generates contrasting RIN4 fragments: membrane-tethered ACP3 suppresses RPS2, whereas soluble ACP2 overcomes ACP3 suppression (but not intact C-NOI 142-211 or RIN4FL suppression) to activate RPS2.",
+    "experimental_methods": [
+      "agroinfiltration",
+      "electrolyte leakage",
+      "Western blotting"
+    ],
+    "key_claim": "In Nicotiana benthamiana, AvrRpt2-derived Flag:ACP3 suppressed RPS2:HA comparably to full-length RIN4, whereas Flag:ACP2 failed to suppress RPS2:HA and instead overcame Flag:ACP3 suppression—but not suppression by Flag:142-211 (intact C-NOI), YFP/mCherry:ACP3, or Flag:RIN4FL—to activate RPS2:HA.",
+    "quantitative_or_control_evidence": "RIN4 derivatives OD600=0.6, RPS2-HA OD600=0.04; electrolyte leakage at 96 HAI, n=9 (3 independent experiments x 3 technical replicates), 1-way ANOVA with Tukey test; EV and Flag:RIN4FL controls.",
+    "section_locator": "Results, Figure 4a-c and Figure S7a-c, pages 6 and 8",
+    "data_accessions_or_code": [
+      "GenBank:L11355.1",
+      "TAIR:AT3G25070",
+      "TAIR:AT4G26090"
+    ],
+    "provenance": {
+      "id": "prov-PMC13378167-C3",
+      "paper_id": "PMC13378167",
+      "file_path": "t3epedia/downloads/PMC13378167/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "coexpression of Flag:ACP2 overcame suppression by Flag:ACP3 and activated RSP2:HA.",
+      "fields": {
+        "key_claim": {
+          "target_text": "coexpression of Flag:ACP2 overcame suppression by Flag:ACP3 and activated RSP2:HA.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "AvrRpt2",
+          "normalized": [
+            "AvrRpt2"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "quantified by measuring electrolyte leakage at 96 HAI. Data were collected from 3 independent experiments with 3 technical replicates per treatment (n=9).",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Flag:ACP2 and/or Flag:ACP3 along with RPS2:HA",
+          "normalized": [
+            "RIN4 ACP2 (aa 11-152)",
+            "RIN4 ACP3 (aa 153-211)",
+            "RPS2"
+          ],
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13378167-C4",
+    "paper_id": "PMC13378167",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/plcell/koag204",
+    "pmid": "42413037",
+    "pmcid": "PMC13378167",
+    "title": "RIN4 fragments released by AvrRpt2 promote NDR1-dependent activation of RPS2.",
+    "authors": [
+      "Ahmed J. Afzal",
+      "Maheen Alam",
+      "Jianhua Huang",
+      "Moneeza Akbar Agha",
+      "Luis da Cunha",
+      "Muneeza Iqbal Rai",
+      "Jibran Tahir",
+      "Anmbreen Jamroze",
+      "He Zhao",
+      "Jonathan D. G. Jones",
+      "David Mackey"
+    ],
+    "journal": "The Plant Cell",
+    "pub_date": "2026-07-07",
+    "pub_year": 2026,
+    "effector_names": [
+      "AvrRpt2"
+    ],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient Agrobacterium-mediated expression",
+      "TurboID proximity labeling and streptavidin IP",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "RIN4 ACP2 (aa 11-152)",
+      "RIN4 ACP3 (aa 153-211)",
+      "RPS2",
+      "NDR1"
+    ],
+    "biochemical_activity_or_function": "AvrRpt2-released ACP2 is recruited into proximity of the RPS2-ACP3 complex in an NDR1-dependent manner.",
+    "experimental_methods": [
+      "TurboID proximity labeling",
+      "streptavidin immunoprecipitation",
+      "Western blotting"
+    ],
+    "key_claim": "In Nicotiana benthamiana TurboID proximity labeling assays, biotinylation of meGFP:ACP2 by estradiol-inducible RPS2:TurboID:V5 in the presence of mCherry:ACP3 was detected only when Flag:NDR1 was coexpressed, whereas neither Flag:NDR1 nor mCherry:ACP3 labeling was detected.",
+    "quantitative_or_control_evidence": "Each construct at OD600=0.5; BRI1:TurboID:V5 negative control; anti-strep IP immunoblots (anti-V5, anti-mCherry, anti-GFP, anti-Flag).",
+    "section_locator": "Results, Figure 4d, pages 6 and 8",
+    "data_accessions_or_code": [
+      "GenBank:L11355.1",
+      "TAIR:AT3G25070",
+      "TAIR:AT3G20600",
+      "TAIR:AT4G26090"
+    ],
+    "provenance": {
+      "id": "prov-PMC13378167-C4",
+      "paper_id": "PMC13378167",
+      "file_path": "t3epedia/downloads/PMC13378167/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "labeling of neither Flag:NDR1 nor mcherry:ACP3 was detected and labeling of meGFP:ACP2 was detected only in the presence of Flag:NDR1.",
+      "fields": {
+        "key_claim": {
+          "target_text": "labeling of neither Flag:NDR1 nor mcherry:ACP3 was detected and labeling of meGFP:ACP2 was detected only in the presence of Flag:NDR1.",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "AvrRpt2",
+          "normalized": [
+            "AvrRpt2"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "containing the indicated constructs (each at OD600=0.5).",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "meGFP:ACP2 and mCherry:ACP3, either with or without Flag:NDR1.",
+          "normalized": [
+            "RIN4 ACP2 (aa 11-152)",
+            "RIN4 ACP3 (aa 153-211)",
+            "RPS2",
+            "NDR1"
+          ],
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC13378167-C5",
+    "paper_id": "PMC13378167",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/plcell/koag204",
+    "pmid": "42413037",
+    "pmcid": "PMC13378167",
+    "title": "RIN4 fragments released by AvrRpt2 promote NDR1-dependent activation of RPS2.",
+    "authors": [
+      "Ahmed J. Afzal",
+      "Maheen Alam",
+      "Jianhua Huang",
+      "Moneeza Akbar Agha",
+      "Luis da Cunha",
+      "Muneeza Iqbal Rai",
+      "Jibran Tahir",
+      "Anmbreen Jamroze",
+      "He Zhao",
+      "Jonathan D. G. Jones",
+      "David Mackey"
+    ],
+    "journal": "The Plant Cell",
+    "pub_date": "2026-07-07",
+    "pub_year": 2026,
+    "effector_names": [
+      "AvrRpt2"
+    ],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient Agrobacterium-mediated expression",
+      "electrolyte leakage assay",
+      "anti-Flag immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "RIN4 ACP2 homologs (Arabidopsis, soybean, peach, potato)",
+      "RIN4 ACP3 homologs (Arabidopsis, soybean, peach, potato, rice)",
+      "RPS2"
+    ],
+    "biochemical_activity_or_function": "Species-matched compatibility between AvrRpt2-equivalent ACP2 and ACP3 fragments is required to relieve ACP3-mediated RPS2 suppression.",
+    "experimental_methods": [
+      "cross-species effector-fragment complementation",
+      "agroinfiltration",
+      "electrolyte leakage",
+      "Western blotting"
+    ],
+    "key_claim": "Flag:ACP3 fragments derived from soybean, peach, or potato—but not rice—suppressed Arabidopsis RPS2:HA in N. benthamiana, and YFP:AtACP2 failed to relieve that suppression, whereas matched YFP:ACP2 derivatives from the same plant species activated RPS2:HA.",
+    "quantitative_or_control_evidence": "Fig. 6a: OD600=1.0 RIN4 derivatives, OD600=0.05 RPS2-HA, 72 HAI, n=9; Fig. 6c: 96 HAI, n=12 (4 independent experiments x 3 technical replicates), 1-way ANOVA with Tukey test; EV and Flag:AtRIN4FL controls.",
+    "section_locator": "Results, Figure 6a-c and Figure S8, pages 9-10",
+    "data_accessions_or_code": [
+      "GenBank:L11355.1",
+      "TAIR:AT3G25070",
+      "TAIR:AT4G26090"
+    ],
+    "provenance": {
+      "id": "prov-PMC13378167-C5",
+      "paper_id": "PMC13378167",
+      "file_path": "t3epedia/downloads/PMC13378167/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "YFP:AtACP2 failed to activate RPS2:HA that was suppressed by the Flag:ACP3 derivatives from soybean, peach, or potato.",
+      "fields": {
+        "key_claim": {
+          "target_text": "RPS2:HA suppressed by these Flag:ACP3 derivatives was activated by the YFP:ACP2 derivatives from the corresponding plant species (Fig. 6c).",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "AvrRpt2",
+          "normalized": [
+            "AvrRpt2"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "4 independent experiments with 3 technical replicates per treatment (n=12).",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Flag:ACP3 derivatives from soybean, peach, or potato, but not rice",
+          "normalized": [
+            "RIN4 ACP2 homologs (Arabidopsis, soybean, peach, potato)",
+            "RIN4 ACP3 homologs (Arabidopsis, soybean, peach, potato, rice)",
+            "RPS2"
+          ],
+          "page_number": 9
+        }
+      }
+    }
+  }
+]

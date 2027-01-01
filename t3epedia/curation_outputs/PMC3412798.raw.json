@@ -1,0 +1,403 @@
+[
+  {
+    "paper_id": "PMC3412798",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0042633",
+    "pmid": "22880057",
+    "pmcid": "PMC3412798",
+    "title": "AvrRpm1 missense mutations weakly activate RPS2-mediated immune response in Arabidopsis thaliana.",
+    "authors": [
+      "Karen A. Cherkis",
+      "Brenda R. S. Temple",
+      "Eui-Hwan Chung",
+      "John Sondek",
+      "Jeffery L. Dangl"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2012-08-06",
+    "pub_year": 2012,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "claim_id": "PMC3412798-C1",
+    "effector_names": [
+      "AvrRpm1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. maculicola strain M6",
+    "assay_systems": [
+      "computational homology modeling"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Predicted PARP-1 catalytic domain fold harboring a putative His63-Tyr122-Asp185 catalytic triad.",
+    "experimental_methods": [
+      "tertiary structure homology modeling",
+      "multiple sequence alignment",
+      "Verify3D structural validation"
+    ],
+    "key_claim": "Homology modeling predicts that P. syringae pv. maculicola M6 AvrRpm1 (residues 49-203) adopts a poly(ADP-ribosyl) polymerase (PARP-1) catalytic domain fold conserving a putative H63-Y122-D185 catalytic triad.",
+    "quantitative_or_control_evidence": "Model spans residues 49-203 (70% of AvrRpm1, 16% of PARP-1) with normalized average Verify3D score of 0.26 (vs ~1.0 crystal structures, ~0.0 incorrect folds, >0.10 indicating validation); templates PDB IDs 1UK0, 1GS0, 1A26, 3GJW (printed as IUK0, IGS0 in text).",
+    "section_locator": "Results, Figure 1A-E, pages 3-5; Materials and Methods, page 2",
+    "data_accessions_or_code": [
+      "GenBank:AF359557.1",
+      "GenBank:AJ251482.1",
+      "GenBank:AAY35802.1",
+      "PDB:1UK0",
+      "PDB:1GS0",
+      "PDB:1A26",
+      "PDB:3GJW"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC3412798",
+      "file_path": "t3epedia/downloads/PMC3412798/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The normalized average Verify3D score for the all residues in the model was 0.26",
+      "fields": {
+        "key_claim": {
+          "target_text": "our homology model demonstrates that conservation with AvrRpm1 is limited to the catalytic domain.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "AvrRpm1",
+          "normalized": [
+            "AvrRpm1"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Psm M6, GEN BANK ID AF359557.1",
+          "normalized": "Pseudomonas syringae pv. maculicola strain M6",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The normalized average Verify3D score for the all residues in the model was 0.26",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC3412798",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0042633",
+    "pmid": "22880057",
+    "pmcid": "PMC3412798",
+    "title": "AvrRpm1 missense mutations weakly activate RPS2-mediated immune response in Arabidopsis thaliana.",
+    "authors": [
+      "Karen A. Cherkis",
+      "Brenda R. S. Temple",
+      "Eui-Hwan Chung",
+      "John Sondek",
+      "Jeffery L. Dangl"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2012-08-06",
+    "pub_year": 2012,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "claim_id": "PMC3412798-C2",
+    "effector_names": [
+      "AvrRpm1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "assay_systems": [
+      "native host infection"
+    ],
+    "host_targets_or_substrates": [
+      "RPM1"
+    ],
+    "biochemical_activity_or_function": "Putative catalytic triad residues H63, Y122, and D185 are required for RPM1-mediated HR induction, but dispensable for T3SS translocation.",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "electrolyte leakage assay",
+      "delta-79 AvrRpt2 T3SS translocation assay"
+    ],
+    "key_claim": "Missense mutations in the putative AvrRpm1 catalytic triad (H63A, Y122A, D185A) abolish RPM1-mediated HR electrolyte leakage in Arabidopsis Col-0 to levels comparable to the mislocalized G2A mutant, while retaining normal T3SS translocation as truncated AvrRpt2 fusions.",
+    "quantitative_or_control_evidence": "Col-0 leaves infiltrated at 5x10^7 cfu/mL Pto DC3000 showed compromised electrolyte leakage (~30-35 uS/cm^2 vs ~67-69 uS/cm^2 WT at 6-7 hpi; error bars 2xSEM). In rpm1 RPS2 leaves at 20 hpi, HR-positive/total counts for delta-79AvrRpt2 fusions were: EV 0/20, AvrRpt2 19/20, WT 20/20, G2A 20/20, H63A 20/20, Y122A 20/20, D185A 20/20, G2A D185A 19/20.",
+    "section_locator": "Results, Figure 2A-B, pages 3 and 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC3412798",
+      "file_path": "t3epedia/downloads/PMC3412798/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "We found that each of the missense mutations was compromised in their ability to trigger RPM1- mediated HR, comparable to a previously characterized loss of function, mislocalization mutant G2A",
+      "fields": {
+        "key_claim": {
+          "target_text": "We found that each of the missense mutations was compromised in their ability to trigger RPM1- mediated HR, comparable to a previously characterized loss of function, mislocalization mutant G2A",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "AvrRpm1",
+          "normalized": [
+            "AvrRpm1"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Pto DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RPM1",
+          "normalized": [
+            "RPM1"
+          ],
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Each of the missense mutations was translocated via the type III secretion system (Figure 2B)",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC3412798",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0042633",
+    "pmid": "22880057",
+    "pmcid": "PMC3412798",
+    "title": "AvrRpm1 missense mutations weakly activate RPS2-mediated immune response in Arabidopsis thaliana.",
+    "authors": [
+      "Karen A. Cherkis",
+      "Brenda R. S. Temple",
+      "Eui-Hwan Chung",
+      "John Sondek",
+      "Jeffery L. Dangl"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2012-08-06",
+    "pub_year": 2012,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "claim_id": "PMC3412798-C3",
+    "effector_names": [
+      "AvrRpm1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. maculicola strain M2 CR299",
+    "assay_systems": [
+      "native host infection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Loss of AvrRpm1 virulence contribution and membrane-localization-dependent gain of bacterial growth inhibition on rpm1 Arabidopsis.",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "bacterial growth assay",
+      "ANOVA with Tukey post-hoc test"
+    ],
+    "key_claim": "Complementing Psm M2 CR299 with putative catalytic triad mutants (H63A, Y122A, D185A) abolishes AvrRpm1 virulence on rpm1 Arabidopsis and inhibits bacterial growth even below empty-vector and G2A controls, in a manner dependent on plasma membrane localization (suppressed by G2A D185A).",
+    "quantitative_or_control_evidence": "Wild-type AvrRpm1 promoted at least 10-fold greater Psm M2 CR299 growth than CR299 or G2A (10^6 cfu/mL inoculum, day 3; ANOVA Tukey alpha=0.05: WT group A, (-) and G2A group B, H63A/D185A group D, Y122A group C; Fig. 3A). Double mutant G2A D185A restored growth equal to G2A (Fig. S3).",
+    "section_locator": "Results, Figure 3A and Figure S3, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC3412798",
+      "file_path": "t3epedia/downloads/PMC3412798/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Each of the putative AvrRpm1 catalytic triad missense mutations was also compromised for virulence mediated by AvrRpm1.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the expression of these putative catalytic triad mutants inhibited the growth of Psm M2 CR299 to a higher extent with respect to CR299 or to CR299 complemented with the localization AvrRpm1G2A mutant",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "AvrRpm1",
+          "normalized": [
+            "AvrRpm1"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv maculicola (Psm) strain M2 CR299",
+          "normalized": "Pseudomonas syringae pv. maculicola strain M2 CR299",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Psm M2 CR299 carrying a wild type copy of avrRpm1 in trans grew at least ten-fold more than either Psm M2 CR299, or an isogenic strain that can deliver the mislocalized AvrRpm1 G2A missense mutant",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC3412798",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0042633",
+    "pmid": "22880057",
+    "pmcid": "PMC3412798",
+    "title": "AvrRpm1 missense mutations weakly activate RPS2-mediated immune response in Arabidopsis thaliana.",
+    "authors": [
+      "Karen A. Cherkis",
+      "Brenda R. S. Temple",
+      "Eui-Hwan Chung",
+      "John Sondek",
+      "Jeffery L. Dangl"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2012-08-06",
+    "pub_year": 2012,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "claim_id": "PMC3412798-C4",
+    "effector_names": [
+      "AvrRpm1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. maculicola strain M2 CR299",
+    "assay_systems": [
+      "native host infection"
+    ],
+    "host_targets_or_substrates": [
+      "RPS2"
+    ],
+    "biochemical_activity_or_function": "Gain-of-function weak, RIN4-independent activation of the NLR receptor RPS2 restricting pathogen growth without macroscopic HR.",
+    "experimental_methods": [
+      "host mutant epistasis",
+      "bacterial growth assay",
+      "immunoblot"
+    ],
+    "key_claim": "Growth restriction of Psm M2 CR299 carrying AvrRpm1D185A on rpm1 Arabidopsis requires the NLR receptor RPS2 but not RIN4, indicating weak, HR-independent activation of RPS2.",
+    "quantitative_or_control_evidence": "On both rpm1 rps2 (Fig. 3B) and rpm1 rps2 rin4 (Fig. 3C) plants at 3 dpi (10^6 cfu/mL inoculum, ANOVA Tukey alpha=0.05), Psm CR299 expressing AvrRpm1D185A grew equivalently to (-), G2A, and G2A D185A (all group B), below WT (group A). Immunoblot confirmed stable accumulation of WT and mutant AvrRpm1 proteins (Fig. 3D).",
+    "section_locator": "Results, Figure 3B-D, page 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC3412798",
+      "file_path": "t3epedia/downloads/PMC3412798/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "the ability of AvrRpm1D185A expression to inhibit the growth of Psm M2 CR299 is due to weak activation of RPS2 that is insufficient to trigger macroscopic HR",
+      "fields": {
+        "key_claim": {
+          "target_text": "the ability of AvrRpm1D185A expression to inhibit the growth of Psm M2 CR299 is due to weak activation of RPS2 that is insufficient to trigger macroscopic HR",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "AvrRpm1D185A",
+          "normalized": [
+            "AvrRpm1"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Psm M2 CR299",
+          "normalized": "Pseudomonas syringae pv. maculicola strain M2 CR299",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RPS2",
+          "normalized": [
+            "RPS2"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "We observed the same growth patterns of Psm M2 CR299 expressing the AvrRpm1 missense alleles on susceptible rpm1 rps2 rin4 plants (Figure 3C).",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC3412798",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0042633",
+    "pmid": "22880057",
+    "pmcid": "PMC3412798",
+    "title": "AvrRpm1 missense mutations weakly activate RPS2-mediated immune response in Arabidopsis thaliana.",
+    "authors": [
+      "Karen A. Cherkis",
+      "Brenda R. S. Temple",
+      "Eui-Hwan Chung",
+      "John Sondek",
+      "Jeffery L. Dangl"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2012-08-06",
+    "pub_year": 2012,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "claim_id": "PMC3412798-C5",
+    "effector_names": [
+      "AvrRpm1",
+      "AvrRpt2"
+    ],
+    "bacterial_species": "Pseudomonas fluorescens Pf0 (carrying hrp/hrc cluster)",
+    "assay_systems": [
+      "heterologous T3SS delivery in Arabidopsis rpm1 rps2 leaves"
+    ],
+    "host_targets_or_substrates": [
+      "RIN4"
+    ],
+    "biochemical_activity_or_function": "AvrRpm1 missense alleles do not strongly block AvrRpt2 cysteine protease cleavage and clearance of RIN4 by 6 hpi.",
+    "experimental_methods": [
+      "heterologous T3SS co-delivery",
+      "immunoblot time course"
+    ],
+    "key_claim": "Co-delivery of wild-type AvrRpm1 or missense alleles (G2A, D185A, G2A D185A) with AvrRpt2 from Pseudomonas fluorescens Pf0 into rpm1 rps2 Arabidopsis leaves does not consistently block AvrRpt2-mediated cleavage and clearance of RIN4 by 6 h post-infiltration.",
+    "quantitative_or_control_evidence": "Pf0 strains infiltrated at 10^8 cfu/mL into 4-week-old rpm1 rps2 leaves; anti-RIN4 immunoblots at 0, 3, and 6 hpi showed RIN4 clearance across alleles by 6 hpi, with reproducible partial attenuation for WT, G2A, and D185A but not for double mutant G2A D185A (Fig. 4).",
+    "section_locator": "Results, Figure 4, page 7; Materials and Methods, page 3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC3412798",
+      "file_path": "t3epedia/downloads/PMC3412798/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Neither wild type AvrRpm1 nor the missense alleles consistently inhibited the cleavage and clearance of RIN4 by AvrRpt2 by 6 hours post-infection (Figure 4)",
+      "fields": {
+        "key_claim": {
+          "target_text": "Neither wild type AvrRpm1 nor the missense alleles consistently inhibited the cleavage and clearance of RIN4 by AvrRpt2 by 6 hours post-infection (Figure 4)",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "wild type AvrRpm1 nor the missense alleles consistently inhibited the cleavage and clearance of RIN4 by AvrRpt2",
+          "normalized": [
+            "AvrRpm1",
+            "AvrRpt2"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas fluorescens, a non-pathogen engineered to carry a competent type III secretion apparatus",
+          "normalized": "Pseudomonas fluorescens Pf0 (carrying hrp/hrc cluster)",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RIN4",
+          "normalized": [
+            "RIN4"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The double mutant AvrRpm1G2A D185A reproducibly lacked this ability.",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

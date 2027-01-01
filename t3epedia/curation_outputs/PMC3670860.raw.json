@@ -1,0 +1,364 @@
+[
+  {
+    "claim_id": "PMC3670860-C1",
+    "paper_id": "PMC3670860",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "swissprot_first_desc_effectors": ["dspE"],
+    "doi": "10.1371/journal.pone.0065534",
+    "pmid": "23755246",
+    "pmcid": "PMC3670860",
+    "title": "The type III secreted effector DspE is required early in solanum tuberosum leaf infection by Pectobacterium carotovorum to cause cell death, and requires Wx(3-6)D/E motifs.",
+    "authors": [
+      "Clifford S. Hogan",
+      "Beth M. Mole",
+      "Sarah R. Grant",
+      "David K. Willis",
+      "Amy O. Charkowski"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2013-06-03",
+    "pub_year": 2013,
+    "effector_names": ["DspE"],
+    "bacterial_species": "Pectobacterium carotovorum subsp. carotovorum strain WPP14",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum tuberosum"],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 leaf infiltration",
+      "confocal microscopy with pDFI::dspEproGFP reporter"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "HrpL-dependent transcriptional activation of the dspE effector promoter early during leaf infection.",
+    "experimental_methods": [
+      "Differential Fluorescence Induction (DFI) GFP promoter reporter",
+      "confocal laser scanning microscopy",
+      "hrpL mutant control"
+    ],
+    "key_claim": "In Arabidopsis thaliana Col-0 leaves infiltrated with Pectobacterium carotovorum WPP14 carrying a dspE promoter-gfp DFI reporter, fluorescence peaked at 7 hours post-infiltration and was completely absent at all sampled time points in a hrpL mutant, confirming native in planta HrpL-dependent dspE expression.",
+    "quantitative_or_control_evidence": "Time points sampled: 5 min, 30 min, 1 h, 3 h, and 7 hpi (peak at 7 hpi); controls included uninoculated leaves, untagged WPP14, WPP14 delta-hrpL(pDFI::dspEproGFP) negative control, and 200 mM arabinose-induced WPP14(pDFI::dspEproGFP) + pBAD::hrpL positive control (3 independent experiments, Fig. 1).",
+    "section_locator": "Results, Figure 1, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC3670860",
+      "file_path": "t3epedia/downloads/PMC3670860/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Wild-type P. carotovorum WPP14 carrying a Differential Fluorescent Induction (DFI) vector [26] with a dspE promoter-gfp fusion construct was infiltrated into Arabidopsis thaliana Col-0.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Leaves were visualized at 5 mins, 30 mins, 1 hour, 3 hours and 7 hours post infiltration, with peak fluorescence observed at 7 hours post infiltration.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "dspE",
+          "normalized": ["DspE"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "P. carotovorum subsp. carotovorum strain WPP14",
+          "normalized": "Pectobacterium carotovorum subsp. carotovorum strain WPP14",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "When the dspEpro-gfp fusion was carried in a hrpL mutant, we did not see fluorescence at any of the sampled time points",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3670860-C2",
+    "paper_id": "PMC3670860",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "swissprot_first_desc_effectors": ["dspE"],
+    "doi": "10.1371/journal.pone.0065534",
+    "pmid": "23755246",
+    "pmcid": "PMC3670860",
+    "title": "The type III secreted effector DspE is required early in solanum tuberosum leaf infection by Pectobacterium carotovorum to cause cell death, and requires Wx(3-6)D/E motifs.",
+    "authors": [
+      "Clifford S. Hogan",
+      "Beth M. Mole",
+      "Sarah R. Grant",
+      "David K. Willis",
+      "Amy O. Charkowski"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2013-06-03",
+    "pub_year": 2013,
+    "effector_names": ["DspE"],
+    "bacterial_species": "Pectobacterium carotovorum subsp. carotovorum strain WPP14",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum tuberosum"],
+    "assay_systems": [
+      "FACS-based Differential Fluorescence Induction (DFI) promoter-trap screen in P. carotovorum WPP14",
+      "qRT-PCR validation in WPP14 delta-hrpL with pBAD::hrpL"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Genome-wide promoter-trap identification of HrpL-regulated T3SS genes showing dspE as the sole detected T3SS effector gene in strain WPP14.",
+    "experimental_methods": [
+      "FACS promoter-trap screen (4 tandem sorts)",
+      "Sanger sequencing of DFI clones",
+      "qRT-PCR confirmation"
+    ],
+    "key_claim": "A 4-sort FACS-based DFI promoter-trap screen of P. carotovorum WPP14 followed by qRT-PCR validation confirmed 6 HrpL-regulated genomic regions (58% of ~2,600 sequenced clones), all within the T3SS gene cluster, with dspE as the only detected effector gene (329 clones, 19 independent inserts).",
+    "quantitative_or_control_evidence": "~66,000 library fragments; ~2,600 sequenced clones across 37 regions (17% arabinose-operon false positives discarded; 17 FACS-verified; 6 qRT-PCR-confirmed = 58% of clones). Table 1: hrpQ/J (784 clones/74 inserts), hrpA (5/2; p. 5 text prints 6), hrpF (6/2; p. 5 text prints 4), hrpW (149/16), hrpK (196/17), dspE (329/19). hrpN missed due to basal fluorescence >30%.",
+    "section_locator": "Results, Table 1, Figure 2, pages 3-6",
+    "data_accessions_or_code": ["GenBank:NZ_ABVT00000000"],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC3670860",
+      "file_path": "t3epedia/downloads/PMC3670860/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "dspE, the only previously identified effector protein, was represented in the screen 329 times.",
+      "fields": {
+        "key_claim": {
+          "target_text": "these all aligned to known HrpL-dependent genes and operons within the T3SS gene cluster (Table 1, Fig. 2).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "dspE",
+          "normalized": ["DspE"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "P. carotovorum subsp. carotovorum strain WPP14",
+          "normalized": "Pectobacterium carotovorum subsp. carotovorum strain WPP14",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Only 6 genome regions (representing 58% of the sequenced library clones)",
+          "page_number": 4
+        },
+        "data_accessions_or_code": {
+          "target_text": "GenBank accession NZ_ABVT00000000",
+          "normalized": ["GenBank:NZ_ABVT00000000"],
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3670860-C3",
+    "paper_id": "PMC3670860",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "swissprot_first_desc_effectors": ["dspE"],
+    "doi": "10.1371/journal.pone.0065534",
+    "pmid": "23755246",
+    "pmcid": "PMC3670860",
+    "title": "The type III secreted effector DspE is required early in solanum tuberosum leaf infection by Pectobacterium carotovorum to cause cell death, and requires Wx(3-6)D/E motifs.",
+    "authors": [
+      "Clifford S. Hogan",
+      "Beth M. Mole",
+      "Sarah R. Grant",
+      "David K. Willis",
+      "Amy O. Charkowski"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2013-06-03",
+    "pub_year": 2013,
+    "effector_names": ["DspE"],
+    "bacterial_species": "Pectobacterium carotovorum subsp. carotovorum strain WPP14",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum tuberosum"],
+    "assay_systems": [
+      "in planta leaf infiltration (Methods p. 3 & Results p. 5 report Nicotiana benthamiana; Fig. 3 caption reports Arabidopsis thaliana Col-0)",
+      "real-time RT-qPCR"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "HrpL sigma factor requirement for in planta transcription of dspE and hrpN during early leaf infection.",
+    "experimental_methods": [
+      "real-time RT-qPCR",
+      "hrpL deletion mutant comparison",
+      "BestKeeper reference gene normalization (recA, proC)"
+    ],
+    "key_claim": "During early leaf infection (5 hpi), in planta transcript levels of dspE and hrpN were reduced more than 59-fold in a P. carotovorum WPP14 hrpL mutant relative to wild type, reaching near the detection limit of real-time RT-qPCR.",
+    "quantitative_or_control_evidence": "3 biological replicates per condition, 3 technical replicates each; normalized to recA and proC (Fig. 3): mean RER in hrpL mutant vs WT calibrator = 0.017 for dspE (~58.8-fold drop) and 0.003 for hrpN (~333-fold drop), significant at 95% CI. Author caption discrepancy noted: Methods/Results specify N. benthamiana whereas Fig. 3 caption states A. thaliana Col-0 and bold title prints 'hrpL' instead of 'hrpN'.",
+    "section_locator": "Results, Figure 3, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC3670860",
+      "file_path": "t3epedia/downloads/PMC3670860/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Both genes were expressed in leaves and expression of both dspE and hrpN was reduced more than 59-fold in the DhrpL mutant at 5 hours post inoculation (Fig. 3).",
+      "fields": {
+        "key_claim": {
+          "target_text": "expression of both dspE and hrpN was reduced more than 59-fold in the DhrpL mutant at 5 hours post inoculation",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "dspE",
+          "normalized": ["DspE"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "P. carotovorum subsp. carotovorum strain WPP14",
+          "normalized": "Pectobacterium carotovorum subsp. carotovorum strain WPP14",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The mean relative expression ratio (RER) of the dspE and hrpN transcripts in the hrpL mutant was 0.017 and 0.003, respectively",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3670860-C4",
+    "paper_id": "PMC3670860",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "swissprot_first_desc_effectors": ["dspE"],
+    "doi": "10.1371/journal.pone.0065534",
+    "pmid": "23755246",
+    "pmcid": "PMC3670860",
+    "title": "The type III secreted effector DspE is required early in solanum tuberosum leaf infection by Pectobacterium carotovorum to cause cell death, and requires Wx(3-6)D/E motifs.",
+    "authors": [
+      "Clifford S. Hogan",
+      "Beth M. Mole",
+      "Sarah R. Grant",
+      "David K. Willis",
+      "Amy O. Charkowski"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2013-06-03",
+    "pub_year": 2013,
+    "effector_names": ["DspE"],
+    "bacterial_species": "Pectobacterium carotovorum subsp. carotovorum strain WPP14",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum tuberosum"],
+    "assay_systems": [
+      "Agrobacterium tumefaciens-mediated transient expression in Nicotiana benthamiana leaves",
+      "Agrobacterium tumefaciens-mediated transient expression in Solanum tuberosum leaves"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Sufficient to trigger HR-like necrotic host cell death when expressed heterologously in plant leaves, requiring both the N-terminal 330 aa and C-terminal 98 aa regions.",
+    "experimental_methods": [
+      "agroinfiltration transient expression",
+      "N- and C-terminal deletion mutagenesis"
+    ],
+    "key_claim": "Transient Agrobacterium-mediated expression of wild-type P. carotovorum DspE alone is sufficient to cause HR-like necrotic lesions in both Nicotiana benthamiana and Solanum tuberosum leaves by 48 hpi (accelerated to 1 dpi with P1/HC-Pro), whereas deleting either the N-terminal 330 aa or C-terminal 98 aa abolishes necrosis.",
+    "quantitative_or_control_evidence": "Wild-type dspE (pCH0002) produced necrosis at 48 hpi (1 dpi when co-expressed with TEV silencing suppressor P1/HC-Pro); N-terminal 330 aa and C-terminal 98 aa deletions failed to cause necrosis in N. benthamiana (and Fig. 4 S. tuberosum assay); each assay performed in triplicate and repeated >=3 times. Note: in planta DspE protein stability could not be immunodetected (data not shown).",
+    "section_locator": "Results, Figure 4, pages 5-6",
+    "data_accessions_or_code": ["RefSeq:ZP_03833468.1"],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC3670860",
+      "file_path": "t3epedia/downloads/PMC3670860/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Infiltration of Agrobacterium tumefaciens carrying the wild-type dspE clone (pCH0002) resulted in necrotic lesions that resembled the hypersensitive response (HR) in both N. benthamiana and S. tuberosum 48 hours post inoculation (Fig. 4).",
+      "fields": {
+        "key_claim": {
+          "target_text": "These data establish that DspE is sufficient for HR elicitation",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "DspE",
+          "normalized": ["DspE"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "P. carotovorum subsp. carotovorum strain WPP14",
+          "normalized": "Pectobacterium carotovorum subsp. carotovorum strain WPP14",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "these mutant proteins did not cause necrosis",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "We precisely deleted the N-terminal 330 amino acids and the C-terminal 98 amino acids from DspE.",
+          "page_number": 5
+        },
+        "data_accessions_or_code": {
+          "target_text": "ZP_03833468.1",
+          "normalized": ["RefSeq:ZP_03833468.1"],
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3670860-C5",
+    "paper_id": "PMC3670860",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "swissprot_first_desc_effectors": ["dspE"],
+    "doi": "10.1371/journal.pone.0065534",
+    "pmid": "23755246",
+    "pmcid": "PMC3670860",
+    "title": "The type III secreted effector DspE is required early in solanum tuberosum leaf infection by Pectobacterium carotovorum to cause cell death, and requires Wx(3-6)D/E motifs.",
+    "authors": [
+      "Clifford S. Hogan",
+      "Beth M. Mole",
+      "Sarah R. Grant",
+      "David K. Willis",
+      "Amy O. Charkowski"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2013-06-03",
+    "pub_year": 2013,
+    "effector_names": ["DspE"],
+    "bacterial_species": "Pectobacterium carotovorum subsp. carotovorum strain WPP14",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum tuberosum"],
+    "assay_systems": [
+      "Agrobacterium tumefaciens-mediated transient expression in Nicotiana benthamiana and Solanum tuberosum leaves",
+      "P1/HC-Pro co-expression enhancement assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Cell-death elicitation requires functionally redundant conserved Wx(3-6)D/E motifs (W464, W514, W660).",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "agroinfiltration transient expression",
+      "TEV P1/HC-Pro co-expression"
+    ],
+    "key_claim": "Three conserved Wx(3-6)D/E motifs in DspE (W464, W514, W660) act redundantly for host cell death: single W-to-A substitutions (w1, w2, w3) retain necrosis activity, whereas double (w12, w13, w23) and triple (w123) mutants fail to elicit necrosis (except attenuated w23 activity in 1 of 5 assays, consistently rescued to 2 dpi by P1/HC-Pro co-expression).",
+    "quantitative_or_control_evidence": "Single mutants DspE-w1 (W464A), DspE-w2 (W514A), DspE-w3 (W660A): cell death positive; double mutants w12, w13, and triple mutant w123: negative; w23: negative in 4/5 assays, attenuated in 1/5 assays (data not shown), consistently necrotic at 2 dpi with P1/HC-Pro (vs 1 dpi for WT DspE + P1/HC-Pro; 2 dpi for WT alone).",
+    "section_locator": "Results, Figures 4-5, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC3670860",
+      "file_path": "t3epedia/downloads/PMC3670860/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "However, the w12, w13, w23 and w123 mutants failed to induce necrosis (Fig. 4), though in one of five assays the w23 mutants would show attenuated leaf cell death (data not shown).",
+      "fields": {
+        "key_claim": {
+          "target_text": "all of the DspE mutants containing a single substitution retained cell-killing activity",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "DspE",
+          "normalized": ["DspE"],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "P. carotovorum subsp. carotovorum strain WPP14",
+          "normalized": "Pectobacterium carotovorum subsp. carotovorum strain WPP14",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Wx(3–6)D/E motifs are functionally redundant, but required for DspE mediated host cell death.",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Co-expression of w23 with HC-Pro caused necrosis to consistently appear two days post-inoculation",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

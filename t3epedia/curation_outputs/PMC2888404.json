@@ -1,0 +1,951 @@
+[
+  {
+    "claim_id": "PMC2888404-C1",
+    "paper_id": "PMC2888404",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1074/jbc.m110.126581",
+    "pmid": "20430892",
+    "pmcid": "PMC2888404",
+    "title": "The acetyltransferase activity of the bacterial toxin YopJ of Yersinia is activated by eukaryotic host cell inositol hexakisphosphate.",
+    "authors": [
+      "Rohit Mittal",
+      "Sew Yeu Peak-Chew",
+      "Robert S. Sade",
+      "Yvonne Vallis",
+      "Harvey T. McMahon"
+    ],
+    "journal": "Journal of Biological Chemistry",
+    "pub_date": "2010-04-29",
+    "pub_year": 2010,
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pestis / Yersinia pseudotuberculosis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in_vitro acetyltransferase assay",
+      "HeLa cell cytosol and acid extracts",
+      "Saccharomyces cerevisiae, Dictyostelium discoideum, and rat brain acid extracts",
+      "Escherichia coli acid extract"
+    ],
+    "host_targets_or_substrates": [
+      "MEK2",
+      "MEK1/2"
+    ],
+    "biochemical_activity_or_function": "Eukaryotic-specific heat-stable low-MW cofactor stimulates YopJ acetyltransferase activity toward MEK2 and autoacetylation",
+    "experimental_methods": [
+      "[14C]AcCoA autoradiography",
+      "Superdex 75 size-exclusion chromatography",
+      "heat/protease/nuclease/phosphatase stability tests",
+      "acid extraction"
+    ],
+    "key_claim": "Dialyzed HeLa cytosol and a heat-stable, low-molecular-weight (<12.4 kDa) acid-extracted factor present exclusively in eukaryotic extracts (S. cerevisiae, D. discoideum, HeLa, rat brain) but absent in E. coli strongly stimulate YopJ acetyltransferase activity toward MEK2 and YopJ autoacetylation.",
+    "quantitative_or_control_evidence": "Superdex S75 Fraction 52 eluted below the 12.4-kDa cytochrome c standard; cofactor activity survived heating at 95 °C for 30 min and protease/nuclease/phosphatase treatments; ubiquitin (8.5 kDa) did not stimulate YopJ; E. coli acid extract lacked activity (Fig. 2C, lane 4).",
+    "section_locator": "Results, Figures 1C and 2A-C, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2888404",
+      "license": "CC BY-NC",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2888404/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Indeed, inclusion of dialyzed HeLa cytosol resulted in a marked stimulation of the acetyltransferase activity of YopJ (Fig. 1C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Indeed, inclusion of dialyzed HeLa cytosol resulted in a marked stimulation of the acetyltransferase activity of YopJ (Fig. 1C).",
+          "page_number": 4,
+          "box": {
+            "x": 0.0786,
+            "y": 0.1206,
+            "width": 0.4311,
+            "height": 0.0469
+          },
+          "rects": [
+            {
+              "x": 0.095,
+              "y": 0.1206,
+              "width": 0.4146,
+              "height": 0.0169
+            },
+            {
+              "x": 0.0786,
+              "y": 0.1356,
+              "width": 0.4311,
+              "height": 0.017
+            },
+            {
+              "x": 0.0786,
+              "y": 0.1505,
+              "width": 0.0677,
+              "height": 0.017
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "YopJ",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.8176,
+            "y": 0.4916,
+            "width": 0.0319,
+            "height": 0.0144
+          },
+          "rects": [
+            {
+              "x": 0.8176,
+              "y": 0.4916,
+              "width": 0.0319,
+              "height": 0.0144
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "YopJ (from Y. pestis and Y. pseudotuberculosis",
+          "normalized": "Yersinia pestis / Yersinia pseudotuberculosis",
+          "page_number": 1,
+          "box": {
+            "x": 0.5394,
+            "y": 0.4586,
+            "width": 0.3257,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.5394,
+              "y": 0.4586,
+              "width": 0.3257,
+              "height": 0.017
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "acetylation of MEK",
+          "normalized": [
+            "MEK2",
+            "MEK1/2"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.6897,
+            "y": 0.4916,
+            "width": 0.0982,
+            "height": 0.0144
+          },
+          "rects": [
+            {
+              "x": 0.6897,
+              "y": 0.4916,
+              "width": 0.0982,
+              "height": 0.0144
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "stimulation of the acetyltransferase activity of YopJ",
+          "page_number": 4,
+          "box": {
+            "x": 0.1375,
+            "y": 0.1356,
+            "width": 0.3722,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.1375,
+              "y": 0.1356,
+              "width": 0.3722,
+              "height": 0.017
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "only the bacterial extract (lane 4) was devoid of cofactor",
+          "page_number": 4,
+          "box": {
+            "x": 0.597,
+            "y": 0.5025,
+            "width": 0.3083,
+            "height": 0.0144
+          },
+          "rects": [
+            {
+              "x": 0.597,
+              "y": 0.5025,
+              "width": 0.3083,
+              "height": 0.0144
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2888404-C2",
+    "paper_id": "PMC2888404",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1074/jbc.m110.126581",
+    "pmid": "20430892",
+    "pmcid": "PMC2888404",
+    "title": "The acetyltransferase activity of the bacterial toxin YopJ of Yersinia is activated by eukaryotic host cell inositol hexakisphosphate.",
+    "authors": [
+      "Rohit Mittal",
+      "Sew Yeu Peak-Chew",
+      "Robert S. Sade",
+      "Yvonne Vallis",
+      "Harvey T. McMahon"
+    ],
+    "journal": "Journal of Biological Chemistry",
+    "pub_date": "2010-04-29",
+    "pub_year": 2010,
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pestis / Yersinia pseudotuberculosis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell acid extract fractionation",
+      "MALDI-MS and MS/MS analysis",
+      "in_vitro acetyltransferase assay"
+    ],
+    "host_targets_or_substrates": [
+      "inositol hexakisphosphate (IP6)"
+    ],
+    "biochemical_activity_or_function": "Identification of host-cell inositol hexakisphosphate (IP6) as the YopJ-activating cofactor",
+    "experimental_methods": [
+      "AG1-X8 strong anion-exchange chromatography",
+      "negative-ion MALDI-TOF MS",
+      "MALDI-MS/MS LIFT fragmentation"
+    ],
+    "key_claim": "Anion-exchange purification of HeLa cell acid extract on AG1-X8 resin yields a predominant species of m/z 658.823 whose negative-ion MALDI-MS/MS fragmentation pattern matches commercial inositol hexakisphosphate (IP6).",
+    "quantitative_or_control_evidence": "Single major negative-ion peak at m/z 658.823 with MS/MS losses of H3PO4 and HPO3 and fragments corresponding to IP5 (m/z 578.9 Da) and IP4 (m/z 498.9 Da), matched against commercial IP6 standard acquired under identical conditions; cofactor activity active at 1:100 and 1:10 dilutions.",
+    "section_locator": "Results ('Isolation of the Cofactor and Its Identification as IP6'), Figure 3A-D, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2888404",
+      "license": "CC BY-NC",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2888404/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "MALDI-MS spectrum acquired in the reflectron negative ion mode revealed a prominent m/z peak of 658.823 Da.",
+      "fields": {
+        "key_claim": {
+          "target_text": "MALDI-MS spectrum acquired in the reflectron negative ion mode revealed a prominent m/z peak of 658.823 Da.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0786,
+            "y": 0.4827,
+            "width": 0.4315,
+            "height": 0.0253
+          },
+          "rects": [
+            {
+              "x": 0.0904,
+              "y": 0.4827,
+              "width": 0.4197,
+              "height": 0.0144
+            },
+            {
+              "x": 0.0786,
+              "y": 0.4934,
+              "width": 0.2204,
+              "height": 0.0145
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "YopJ",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.0786,
+            "y": 0.6259,
+            "width": 0.0397,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.0786,
+              "y": 0.6259,
+              "width": 0.0397,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "YopJ (from Y. pestis and Y. pseudotuberculosis",
+          "normalized": "Yersinia pestis / Yersinia pseudotuberculosis",
+          "page_number": 1,
+          "box": {
+            "x": 0.5394,
+            "y": 0.4586,
+            "width": 0.3257,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.5394,
+              "y": 0.4586,
+              "width": 0.3257,
+              "height": 0.017
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "expected for IP6",
+          "normalized": [
+            "inositol hexakisphosphate (IP6)"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.2186,
+            "y": 0.5151,
+            "width": 0.0977,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.2186,
+              "y": 0.5151,
+              "width": 0.0977,
+              "height": 0.0145
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "MS/MS fragmentation ion series obtained for an IP6 standard",
+          "page_number": 5,
+          "box": {
+            "x": 0.0786,
+            "y": 0.5151,
+            "width": 0.4314,
+            "height": 0.0269
+          },
+          "rects": [
+            {
+              "x": 0.3257,
+              "y": 0.5151,
+              "width": 0.1843,
+              "height": 0.0145
+            },
+            {
+              "x": 0.0786,
+              "y": 0.526,
+              "width": 0.167,
+              "height": 0.016
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "658.823 Da",
+          "page_number": 5,
+          "box": {
+            "x": 0.2256,
+            "y": 0.4938,
+            "width": 0.0734,
+            "height": 0.0142
+          },
+          "rects": [
+            {
+              "x": 0.2256,
+              "y": 0.4938,
+              "width": 0.0734,
+              "height": 0.0142
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2888404-C3",
+    "paper_id": "PMC2888404",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1074/jbc.m110.126581",
+    "pmid": "20430892",
+    "pmcid": "PMC2888404",
+    "title": "The acetyltransferase activity of the bacterial toxin YopJ of Yersinia is activated by eukaryotic host cell inositol hexakisphosphate.",
+    "authors": [
+      "Rohit Mittal",
+      "Sew Yeu Peak-Chew",
+      "Robert S. Sade",
+      "Yvonne Vallis",
+      "Harvey T. McMahon"
+    ],
+    "journal": "Journal of Biological Chemistry",
+    "pub_date": "2010-04-29",
+    "pub_year": 2010,
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pestis / Yersinia pseudotuberculosis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro biochemical acetyltransferase assay"
+    ],
+    "host_targets_or_substrates": [
+      "MEK2",
+      "inositol hexakisphosphate (IP6)"
+    ],
+    "biochemical_activity_or_function": "Phosphate-specific IP6-activated acetyltransferase catalysis on MEK2 activation loop",
+    "experimental_methods": [
+      "[14C]AcCoA autoradiography",
+      "phytase and alkaline phosphatase treatment",
+      "CST9122 modification-sensitive immunoblotting"
+    ],
+    "key_claim": "Pure IP6 (1-100 nM), but not IP3 or the charge-mimetic inositol hexakissulfate (IS6), stimulates YopJ to achieve near-complete acetylation of MEK2, and phytase (but not alkaline phosphatase) abolishes the cofactor activity of both pure IP6 and HeLa cell acid extract.",
+    "quantitative_or_control_evidence": "Dose series of 1, 10, and 100 nM IP3, IP6, and IS6 (Fig. 4A, lanes 5-7 active only for IP6); phytase vs alkaline phosphatase controls on IP6 and 1:100/1:10 HeLa acid extract (Fig. 4B); near-complete loss of anti-MEK CST9122 signal in 1 h with IP6 (Fig. 4C).",
+    "section_locator": "Results, Figure 4A-C, page 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2888404",
+      "license": "CC BY-NC",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2888404/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "IP3 and IS6 could not substitute for IP6 as cofactors of YopJ.",
+      "fields": {
+        "key_claim": {
+          "target_text": "IP3 and IS6 could not substitute for IP6 as cofactors of YopJ.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0786,
+            "y": 0.7784,
+            "width": 0.4323,
+            "height": 0.0321
+          },
+          "rects": [
+            {
+              "x": 0.1338,
+              "y": 0.7784,
+              "width": 0.377,
+              "height": 0.0186
+            },
+            {
+              "x": 0.0786,
+              "y": 0.794,
+              "width": 0.0435,
+              "height": 0.0166
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "YopJ",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.523,
+            "y": 0.6064,
+            "width": 0.0341,
+            "height": 0.0142
+          },
+          "rects": [
+            {
+              "x": 0.523,
+              "y": 0.6064,
+              "width": 0.0341,
+              "height": 0.0142
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "YopJ (from Y. pestis and Y. pseudotuberculosis",
+          "normalized": "Yersinia pestis / Yersinia pseudotuberculosis",
+          "page_number": 1,
+          "box": {
+            "x": 0.5394,
+            "y": 0.4586,
+            "width": 0.3257,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.5394,
+              "y": 0.4586,
+              "width": 0.3257,
+              "height": 0.017
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "MEK as substrate",
+          "normalized": [
+            "MEK2",
+            "inositol hexakisphosphate (IP6)"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.724,
+            "y": 0.563,
+            "width": 0.101,
+            "height": 0.0142
+          },
+          "rects": [
+            {
+              "x": 0.724,
+              "y": 0.563,
+              "width": 0.101,
+              "height": 0.0142
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "near complete acetylation of MEK",
+          "page_number": 5,
+          "box": {
+            "x": 0.6712,
+            "y": 0.487,
+            "width": 0.2014,
+            "height": 0.3851
+          },
+          "rects": [
+            {
+              "x": 0.6741,
+              "y": 0.487,
+              "width": 0.0322,
+              "height": 0.0142
+            },
+            {
+              "x": 0.6712,
+              "y": 0.8552,
+              "width": 0.2014,
+              "height": 0.0169
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "increasing doses (1, 10, and 100 nM) of IP3, IP6, and IS6",
+          "page_number": 5,
+          "box": {
+            "x": 0.5376,
+            "y": 0.4758,
+            "width": 0.3177,
+            "height": 0.0146
+          },
+          "rects": [
+            {
+              "x": 0.5376,
+              "y": 0.4758,
+              "width": 0.3177,
+              "height": 0.0146
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2888404-C4",
+    "paper_id": "PMC2888404",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1074/jbc.m110.126581",
+    "pmid": "20430892",
+    "pmcid": "PMC2888404",
+    "title": "The acetyltransferase activity of the bacterial toxin YopJ of Yersinia is activated by eukaryotic host cell inositol hexakisphosphate.",
+    "authors": [
+      "Rohit Mittal",
+      "Sew Yeu Peak-Chew",
+      "Robert S. Sade",
+      "Yvonne Vallis",
+      "Harvey T. McMahon"
+    ],
+    "journal": "Journal of Biological Chemistry",
+    "pub_date": "2010-04-29",
+    "pub_year": 2010,
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pestis / Yersinia pseudotuberculosis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae deletion strain acid extracts",
+      "in_vitro biochemical acetyltransferase assay"
+    ],
+    "host_targets_or_substrates": [
+      "MEK2",
+      "IP5",
+      "IP6"
+    ],
+    "biochemical_activity_or_function": "Activation of YopJ acetyltransferase by higher inositol polyphosphates (IP5/IP6) but not IP2/IP3",
+    "experimental_methods": [
+      "yeast genetic deletion panel",
+      "[14C]AcCoA acetyltransferase assay"
+    ],
+    "key_claim": "Testing S. cerevisiae inositol phosphate pathway deletion extracts shows that only ipmk-deficient yeast (accumulating IP2 and IP3) fail to activate YopJ, whereas extracts retaining IP5 (ipk1, ipk1 kcs1) or IP6 without pyrophosphates (kcs1) retain stimulatory activity.",
+    "quantitative_or_control_evidence": "Wild-type BY4741 and DDY1810, ipk1, ipk1 kcs1, and kcs1 extracts all stimulated YopJ, whereas ipmk extract (lane 6) did not; 100 nM IP6 served as positive control (lane 8); purified IP5 also activated YopJ (supplemental Fig. S3).",
+    "section_locator": "Results, Figure 5A, page 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2888404",
+      "license": "CC BY-NC",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2888404/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "We thus conclude that IP5 can also support the activation of YopJ.",
+      "fields": {
+        "key_claim": {
+          "target_text": "We thus conclude that IP5 can also support the activation of YopJ.",
+          "page_number": 6,
+          "box": {
+            "x": 0.523,
+            "y": 0.6458,
+            "width": 0.4323,
+            "height": 0.0319
+          },
+          "rects": [
+            {
+              "x": 0.5394,
+              "y": 0.6458,
+              "width": 0.4159,
+              "height": 0.0186
+            },
+            {
+              "x": 0.523,
+              "y": 0.6611,
+              "width": 0.0435,
+              "height": 0.0166
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "YopJ",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.6634,
+            "y": 0.4383,
+            "width": 0.0368,
+            "height": 0.0142
+          },
+          "rects": [
+            {
+              "x": 0.6634,
+              "y": 0.4383,
+              "width": 0.0368,
+              "height": 0.0142
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "YopJ (from Y. pestis and Y. pseudotuberculosis",
+          "normalized": "Yersinia pestis / Yersinia pseudotuberculosis",
+          "page_number": 1,
+          "box": {
+            "x": 0.5394,
+            "y": 0.4586,
+            "width": 0.3257,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.5394,
+              "y": 0.4586,
+              "width": 0.3257,
+              "height": 0.017
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "IP5 can also support the activation of YopJ",
+          "normalized": [
+            "MEK2",
+            "IP5",
+            "IP6"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.523,
+            "y": 0.6458,
+            "width": 0.4323,
+            "height": 0.0319
+          },
+          "rects": [
+            {
+              "x": 0.6974,
+              "y": 0.6458,
+              "width": 0.2579,
+              "height": 0.0186
+            },
+            {
+              "x": 0.523,
+              "y": 0.6611,
+              "width": 0.0435,
+              "height": 0.0166
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "lack IP6 but still contain IP5 was able to activate YopJ",
+          "page_number": 6,
+          "box": {
+            "x": 0.0786,
+            "y": 0.8559,
+            "width": 0.4311,
+            "height": 0.0319
+          },
+          "rects": [
+            {
+              "x": 0.2854,
+              "y": 0.8559,
+              "width": 0.2243,
+              "height": 0.0186
+            },
+            {
+              "x": 0.0786,
+              "y": 0.8712,
+              "width": 0.1549,
+              "height": 0.0166
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "100 nM IP6 is shown as a positive control (in lane 8)",
+          "page_number": 6,
+          "box": {
+            "x": 0.6094,
+            "y": 0.5032,
+            "width": 0.28,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.6094,
+              "y": 0.5032,
+              "width": 0.28,
+              "height": 0.0159
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2888404-C5",
+    "paper_id": "PMC2888404",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1074/jbc.m110.126581",
+    "pmid": "20430892",
+    "pmcid": "PMC2888404",
+    "title": "The acetyltransferase activity of the bacterial toxin YopJ of Yersinia is activated by eukaryotic host cell inositol hexakisphosphate.",
+    "authors": [
+      "Rohit Mittal",
+      "Sew Yeu Peak-Chew",
+      "Robert S. Sade",
+      "Yvonne Vallis",
+      "Harvey T. McMahon"
+    ],
+    "journal": "Journal of Biological Chemistry",
+    "pub_date": "2010-04-29",
+    "pub_year": 2010,
+    "effector_names": [
+      "AvrA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in_vitro biochemical autoacetylation assay",
+      "intrinsic tryptophan fluorescence spectroscopy",
+      "far-UV circular dichroism spectroscopy"
+    ],
+    "host_targets_or_substrates": [
+      "inositol hexakisphosphate (IP6)"
+    ],
+    "biochemical_activity_or_function": "IP6-stimulated acetyltransferase autoacetylation and IP6-induced alpha-helical conformational change",
+    "experimental_methods": [
+      "[14C]AcCoA autoacetylation assay",
+      "tryptophan fluorescence (ex 280 nm, em 330 nm)",
+      "far-UV CD spectroscopy (208/222 nm)"
+    ],
+    "key_claim": "IP6 (0-100 nM) stimulates autoacetylation of the Salmonella typhimurium YopJ homologue AvrA and induces a saturable conformational change marked by decreased Trp44 fluorescence and decreased far-UV CD ellipticity at 208 and 222 nm (increased alpha-helical content), which also occurs in catalytically inactive AvrA C172A.",
+    "quantitative_or_control_evidence": "AvrA (1 ug) autoacetylation stimulated across 0-100 nM IP6 (Fig. 5B); 10 uM IP6 caused saturable drop in Trp44 fluorescence (5.6 uM AvrA, Fig. 5C) and CD ellipticity at 222 nm (5 uM AvrA, Fig. 5D); AcCoA alone did not induce a conformational change; AvrA C172A retained the CD change (supplemental Fig. S4B).",
+    "section_locator": "Results ('IP6 Activates the Acetyltransferase Activity of AvrA and Causes Conformational Change in AvrA'), Figure 5B-D, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2888404",
+      "license": "CC BY-NC",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2888404/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "binding of IP6 resulted in an increase of total helicity of AvrA.",
+      "fields": {
+        "key_claim": {
+          "target_text": "binding of IP6 resulted in an increase of total helicity of AvrA.",
+          "page_number": 7,
+          "box": {
+            "x": 0.1156,
+            "y": 0.7483,
+            "width": 0.3897,
+            "height": 0.0318
+          },
+          "rects": [
+            {
+              "x": 0.2333,
+              "y": 0.7483,
+              "width": 0.2721,
+              "height": 0.0166
+            },
+            {
+              "x": 0.1156,
+              "y": 0.7636,
+              "width": 0.083,
+              "height": 0.0166
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrA",
+          "normalized": [
+            "AvrA"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.4619,
+            "y": 0.4888,
+            "width": 0.0477,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.4619,
+              "y": 0.4888,
+              "width": 0.0477,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "wild-type strain 12023 of S. typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023",
+          "page_number": 2,
+          "box": {
+            "x": 0.1414,
+            "y": 0.5362,
+            "width": 0.2861,
+            "height": 0.0169
+          },
+          "rects": [
+            {
+              "x": 0.1414,
+              "y": 0.5362,
+              "width": 0.2861,
+              "height": 0.0169
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "IP6",
+          "normalized": [
+            "inositol hexakisphosphate (IP6)"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.5336,
+            "y": 0.0292,
+            "width": 0.4205,
+            "height": 0.9036
+          },
+          "rects": [
+            {
+              "x": 0.5336,
+              "y": 0.0292,
+              "width": 0.4205,
+              "height": 0.9036
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "addition of IP6 resulted in a decrease in the intensity of emission of intrinsic tryptophan fluorescence",
+          "page_number": 7,
+          "box": {
+            "x": 0.0786,
+            "y": 0.5037,
+            "width": 0.4311,
+            "height": 0.0323
+          },
+          "rects": [
+            {
+              "x": 0.2084,
+              "y": 0.5037,
+              "width": 0.3012,
+              "height": 0.0186
+            },
+            {
+              "x": 0.0786,
+              "y": 0.519,
+              "width": 0.4112,
+              "height": 0.017
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "decrease in ellipticity at 208 nm and 222 nm",
+          "page_number": 7,
+          "box": {
+            "x": 0.0786,
+            "y": 0.6717,
+            "width": 0.3186,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.0786,
+              "y": 0.6717,
+              "width": 0.3186,
+              "height": 0.017
+            }
+          ]
+        }
+      }
+    }
+  }
+]

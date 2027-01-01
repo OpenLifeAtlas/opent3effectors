@@ -34,9 +34,7 @@ DATA_DIR = WORKSPACE_ROOT / "t3epedia" / "data"
 SEARCH_DIR = WORKSPACE_ROOT / "search_results"
 SOURCES_MD = WORKSPACE_ROOT / "t3epedia" / "SOURCES.md"
 
-YEARS = list(range(2018, 2027))
-WS_PREFIX = str(WORKSPACE_ROOT.resolve()) + "/"
-LEGACY_BIAS_RE = re.compile(r"\bteulet\b|\bschornack\b|\bt3e_research_atlas\b|\bt3e_refseq_pangenome\b", re.I)
+LEGACY_BIAS_RE = re.compile(r"\bteulet\b|\bt3e_research_atlas\b|\bt3e_refseq_pangenome\b", re.I)
 
 
 def make_relative(obj: Any) -> Any:
@@ -96,15 +94,20 @@ def check_claim_provenance(claim: dict[str, Any]) -> tuple[list[str], int]:
     return ungrounded, missing_box
 
 
+WS_PREFIX = str(WORKSPACE_ROOT.resolve()) + "/"
+
+
 def build_reference_summary(papers: list[dict[str, Any]]) -> str:
     lines: list[str] = []
-    lines.append("# T3Epedia Baseline Reference Summary (Phase 1 VoRs, 2018-2026)")
+    lines.append("# T3Epedia Baseline Reference Summary (Contribution-Based All-Era VoRs)")
     lines.append(f"Generated: {dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}")
     lines.append(f"Total curated peer-reviewed VoRs: {len(papers)}")
     total_claims = sum(len(p["claims"]) for p in papers)
     lines.append(f"Total provenance-verified atomic experimental claims: {total_claims}")
     years = collections.Counter(p["pub_year"] for p in papers if p.get("pub_year"))
-    lines.append("Year coverage: " + ", ".join(f"{y}={years.get(y, 0)}" for y in YEARS))
+    lines.append("Year coverage: " + ", ".join(f"{y}={years[y]}" for y in sorted(years.keys())))
+    roles = collections.Counter(p.get("contribution_role") or "modern_primary_research" for p in papers)
+    lines.append("Contribution roles: " + ", ".join(f"{k}={v}" for k, v in sorted(roles.items())))
     modes = collections.Counter(p["interaction_mode"] for p in papers)
     lines.append("Interaction modes: " + ", ".join(f"{k}={v}" for k, v in sorted(modes.items())))
     lines.append("")
@@ -187,6 +190,16 @@ def main() -> None:
     missing_box_fields = 0
     non_curated_papers: list[dict[str, Any]] = []
 
+    # Load deep discovery metadata map (for contribution_role & swissprot_first_desc_effectors)
+    deep_meta: dict[str, dict[str, Any]] = {}
+    deep_sel_path = DATA_DIR / "selected_vors_deep.json"
+    if deep_sel_path.is_file():
+        for dm in json.loads(deep_sel_path.read_text(encoding="utf-8")):
+            deep_meta[str(dm["paper_id"])] = dm
+
+    credit_path = DATA_DIR / "foundational_credit_index.json"
+    credit_index = json.loads(credit_path.read_text(encoding="utf-8")) if credit_path.is_file() else []
+
     for path in sorted(CURATION_DIR.glob("*.json")):
         name = path.name
         if (
@@ -239,6 +252,10 @@ def main() -> None:
         all_acc = sorted({a for c in clean_claims for a in (c.get("data_accessions_or_code") or []) if a})
         all_targets = sorted({t for c in clean_claims for t in (c.get("host_targets_or_substrates") or []) if t})
 
+        dm = deep_meta.get(paper_id) or {}
+        role = c0.get("contribution_role") or dm.get("contribution_role") or status_obj.get("contribution_role") or "modern_primary_research"
+        sp_efs = sorted({*(dm.get("swissprot_first_desc_effectors") or []), *(c0.get("swissprot_first_desc_effectors") or [])})
+
         paper_rec = {
             "paper_id": paper_id,
             "doi": norm_doi(c0.get("doi")),
@@ -250,6 +267,9 @@ def main() -> None:
             "journal": c0.get("journal") or "",
             "pub_date": c0.get("pub_date") or "",
             "pub_year": c0.get("pub_year"),
+            "contribution_role": role,
+            "swissprot_first_desc_effectors": sp_efs,
+            "cited_by_count": dm.get("cited_by_count"),
             "bacterial_species": c0.get("bacterial_species") or "",
             "interaction_mode": c0.get("interaction_mode") or "multi_kingdom_or_general",
             "native_hosts": all_hosts,
@@ -274,7 +294,9 @@ def main() -> None:
     # Audits
     by_year = collections.Counter(int(p["pub_year"]) for p in papers if p.get("pub_year"))
     by_mode = collections.Counter(p["interaction_mode"] for p in papers)
-    empty_years = [y for y in YEARS if by_year.get(y, 0) == 0]
+    by_role = collections.Counter(p.get("contribution_role") or "modern_primary_research" for p in papers)
+    min_y = min(by_year.keys(), default=0)
+    max_y = max(by_year.keys(), default=0)
     total_claims = sum(p["claims_count"] for p in papers)
 
     # Write outputs
@@ -318,7 +340,9 @@ def main() -> None:
 
     audit = {
         "generated_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
+        "selection_policy": "contribution_based_no_year_quotas",
         "curated_papers_total": len(papers),
+        "foundational_credit_index_total": len(credit_index),
         "total_verified_claims": total_claims,
         "claims_per_paper_range": [
             min((p["claims_count"] for p in papers), default=0),
@@ -326,14 +350,11 @@ def main() -> None:
         ],
         "status_counts": dict(sorted(status_counts.items())),
         "non_curated_papers": non_curated_papers,
-        "by_year": {str(y): by_year.get(y, 0) for y in YEARS},
+        "by_year": {str(y): by_year[y] for y in sorted(by_year.keys())},
+        "by_contribution_role": dict(sorted(by_role.items())),
         "by_interaction_mode": dict(sorted(by_mode.items())),
         "max_single_mode_share": round(max((v / len(papers) for v in by_mode.values()), default=0.0), 3),
-        "temporal_continuity": {
-            "window": [2018, 2026],
-            "empty_years": empty_years,
-            "zero_gaps": len(empty_years) == 0,
-        },
+        "year_span": [min_y, max_y],
         "provenance_gate": {
             "rejected_records": total_rejected,
             "ungrounded_field_counts": dict(ungrounded_field_counts),
@@ -347,8 +368,9 @@ def main() -> None:
     audit_path.write_text(json.dumps(audit, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     print("=== T3Epedia Build & Audit ===")
-    print(f"Curated VoRs: {len(papers)} | Verified claims: {total_claims}")
-    print(f"By year: {audit['by_year']} | Empty years: {empty_years}")
+    print(f"Curated VoRs: {len(papers)} | Verified claims: {total_claims} | Credit index (non-OA): {len(credit_index)}")
+    print(f"Year span: {min_y}..{max_y} | By role: {audit['by_contribution_role']}")
+    print(f"By year: {audit['by_year']}")
     print(f"By interaction_mode: {audit['by_interaction_mode']}")
     print(f"Provenance gate: rejected={total_rejected}, ungrounded={len(ungrounded_field_counts)}, missing_box={missing_box_fields}")
     print(f"Linters: abs_path_leaks={abs_path_leaks}, legacy_leaks={legacy_leaks}")

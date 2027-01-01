@@ -1,0 +1,461 @@
+[
+  {
+    "claim_id": "PMC2172230-C1",
+    "paper_id": "PMC2172230",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1083/jcb.200306032",
+    "pmid": "14757753",
+    "pmcid": "PMC2172230",
+    "title": "Clustering of Nck by a 12-residue Tir phosphopeptide is sufficient to trigger localized actin assembly",
+    "authors": [
+      "Kenneth G. Campellone",
+      "Susannah Rankin",
+      "Tony Pawson",
+      "Marc W. Kirschner",
+      "Donald J. Tipper",
+      "John M. Leong"
+    ],
+    "journal": "The Journal of Cell Biology",
+    "pub_date": "2004-02-02",
+    "pub_year": 2004,
+    "effector_names": [
+      "Tir"
+    ],
+    "bacterial_species": "Escherichia coli EPEC O127:H6 strain JPN15/pMAR7",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell transfection",
+      "HEp-2 cell transfection",
+      "EPECΔtir bacterial infection",
+      "E. coli K-12 MC1061 binding assay",
+      "immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "F-actin"
+    ],
+    "biochemical_activity_or_function": "Translocated plasma-membrane receptor for bacterial intimin whose COOH-terminal domain (lacking the NH2-terminal cytoplasmic region) is sufficient to complement tir-deficient EPEC for F-actin pedestal formation.",
+    "experimental_methods": [
+      "transient transfection",
+      "cell-binding assay",
+      "pedestal quantitation",
+      "immunofluorescence microscopy"
+    ],
+    "key_claim": "Ectopically expressed full-length Tir (TirFL) and NH2-terminally truncated membrane-targeted Tir (TirMC, aa 260-550) act as functional intimin receptors and complement EPECΔtir for actin pedestal formation in HeLa/HEp-2 cells without type III translocation or the Tir NH2-terminal cytoplasmic domain.",
+    "quantitative_or_control_evidence": "Intimin-expressing E. coli bound ~20% of TirFL-expressing and ~90% of TirMC-expressing HeLa cells vs 0.5% of mock-transfected cells (mean of 2 experiments, 200 cells each); upon EPECΔtir infection, 26.8% of TirFL-expressing and 89.5% of TirMC-expressing cells formed pedestals vs 99.2-99.7% for WT EPEC (triplicate samples of 200 cells each); EPECΔtirΔeae failed to induce pedestals.",
+    "section_locator": "Results, Figures 1C and 2A-C, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2172230",
+      "file_path": "t3epedia/downloads/PMC2172230/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "demonstrating that the NH2 terminus of Tir is not required for actin assembly",
+      "fields": {
+        "key_claim": {
+          "target_text": "demonstrating that the NH2 terminus of Tir is not required for actin assembly",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "TirFL and TirMC",
+          "normalized": [
+            "Tir"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "O127:H6 strain JPN15/ pMAR7",
+          "normalized": "Escherichia coli EPEC O127:H6 strain JPN15/pMAR7",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "27% of TirFL",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "actin pedestals were formed",
+          "normalized": [
+            "F-actin"
+          ],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "function as intimin receptors",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2172230-C2",
+    "paper_id": "PMC2172230",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1083/jcb.200306032",
+    "pmid": "14757753",
+    "pmcid": "PMC2172230",
+    "title": "Clustering of Nck by a 12-residue Tir phosphopeptide is sufficient to trigger localized actin assembly",
+    "authors": [
+      "Kenneth G. Campellone",
+      "Susannah Rankin",
+      "Tony Pawson",
+      "Marc W. Kirschner",
+      "Donald J. Tipper",
+      "John M. Leong"
+    ],
+    "journal": "The Journal of Cell Biology",
+    "pub_date": "2004-02-02",
+    "pub_year": 2004,
+    "effector_names": [
+      "Tir"
+    ],
+    "bacterial_species": "Escherichia coli EPEC O127:H6 strain JPN15/pMAR7",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell transfection",
+      "HEp-2 cell transfection",
+      "LEE-free E. coli K-12 MC1061 + pIntimin challenge",
+      "antibody + Staphylococcus aureus particle clustering assay",
+      "immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "F-actin"
+    ],
+    "biochemical_activity_or_function": "Clustering of the cytoplasmic COOH terminus of Tir beneath the plasma membrane is sufficient to trigger localized actin pedestal assembly independently of intimin engagement or any other EPEC effector.",
+    "experimental_methods": [
+      "transient transfection",
+      "antibody-mediated receptor clustering",
+      "time-course pedestal quantitation",
+      "immunofluorescence microscopy"
+    ],
+    "key_claim": "Clustering of TirMC beneath the plasma membrane via LEE-free E. coli K-12 expressing intimin, anti-TirM antibodies, or anti-HA antibodies plus S. aureus particles triggers actin pedestals with efficiency, kinetics, and morphology comparable to wild-type EPEC, demonstrating Tir is the sole EPEC effector required.",
+    "quantitative_or_control_evidence": "Percentage of bound particles generating pedestals on TirMC-expressing HeLa cells (mean ± SD, 3 experiments, 50 cells, 330-635 particles/50 cells): WT EPEC 80.6%, EPECΔtir+pTir 85.5%, EPECΔtir 76.2%, E. coli+pIntimin 71.6%, anti-TirM+S. aureus 97.0%, anti-HA+S. aureus 68.6%; pedestals appeared at 5 min and plateaued after 15 min (mean of 2 experiments, 200 cells); untreated anti-HA control formed no pedestals.",
+    "section_locator": "Results, Figures 3A-B and 4A-C, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2172230",
+      "file_path": "t3epedia/downloads/PMC2172230/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Tir is the only translocated EPEC effector required for actin pedestal formation",
+      "fields": {
+        "key_claim": {
+          "target_text": "Tir is the only translocated EPEC effector required for actin pedestal formation",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "TirMC",
+          "normalized": [
+            "Tir"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "O127:H6 strain JPN15/ pMAR7",
+          "normalized": "Escherichia coli EPEC O127:H6 strain JPN15/pMAR7",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "range of 330–635 particles was counted per 50 cells",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "triggered actin assembly into pedestals",
+          "normalized": [
+            "F-actin"
+          ],
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "clustering of the cytoplasmic COOH terminus of Tir beneath the plasma membrane is sufficient",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2172230-C3",
+    "paper_id": "PMC2172230",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1083/jcb.200306032",
+    "pmid": "14757753",
+    "pmcid": "PMC2172230",
+    "title": "Clustering of Nck by a 12-residue Tir phosphopeptide is sufficient to trigger localized actin assembly",
+    "authors": [
+      "Kenneth G. Campellone",
+      "Susannah Rankin",
+      "Tony Pawson",
+      "Marc W. Kirschner",
+      "Donald J. Tipper",
+      "John M. Leong"
+    ],
+    "journal": "The Journal of Cell Biology",
+    "pub_date": "2004-02-02",
+    "pub_year": 2004,
+    "effector_names": [
+      "Tir"
+    ],
+    "bacterial_species": "Escherichia coli EPEC O127:H6 strain JPN15/pMAR7",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell transfection",
+      "immunoprecipitation and immunoblotting",
+      "immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "Nck",
+      "N-WASP",
+      "Arp2/3 complex (Arp3)",
+      "α-actinin"
+    ],
+    "biochemical_activity_or_function": "Undergoes clustering-induced tyrosine phosphorylation at Y474 by host tyrosine kinases to recruit Nck, N-WASP, Arp2/3, and α-actinin to actin pedestals.",
+    "experimental_methods": [
+      "site-directed mutagenesis (Y474F)",
+      "anti-HA immunoprecipitation",
+      "antiphosphotyrosine immunoblotting",
+      "immunofluorescence microscopy"
+    ],
+    "key_claim": "Clustering of TirMC in the absence of other EPEC effectors triggers Tir tyrosine phosphorylation by host kinases and recruits Nck, N-WASP, the Arp2/3 complex, and α-actinin to pedestals, whereas the TirMC(Y474F) mutant fails to trigger actin assembly or recruit these proteins.",
+    "quantitative_or_control_evidence": "Immunofluorescence staining and anti-HA immunoprecipitation/anti-phosphotyrosine blot compared WT EPEC, EPECΔtir+pTir, TirMC, and surface-localized TirMC(Y474F) mutant control; unclustered Tir-expressing cells showed no detectable increase in phosphotyrosine staining.",
+    "section_locator": "Results, Figure 5A-B, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2172230",
+      "file_path": "t3epedia/downloads/PMC2172230/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Nck, N-WASP, and the Arp2/3 complex were recruited to sites of clustered TirMC",
+      "fields": {
+        "key_claim": {
+          "target_text": "Nck, N-WASP, and the Arp2/3 complex were recruited to sites of clustered TirMC",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "clustered TirMC",
+          "normalized": [
+            "Tir"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "O127:H6 strain JPN15/ pMAR7",
+          "normalized": "Escherichia coli EPEC O127:H6 strain JPN15/pMAR7",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "TirMC(Y474F) localizes to the cell surface",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Nck, N-WASP, and the Arp2/3 complex",
+          "normalized": [
+            "Nck",
+            "N-WASP",
+            "Arp2/3 complex (Arp3)",
+            "α-actinin"
+          ],
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "phosphorylated by mammalian tyrosine kinases in the absence of other EPEC effectors",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2172230-C4",
+    "paper_id": "PMC2172230",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1083/jcb.200306032",
+    "pmid": "14757753",
+    "pmcid": "PMC2172230",
+    "title": "Clustering of Nck by a 12-residue Tir phosphopeptide is sufficient to trigger localized actin assembly",
+    "authors": [
+      "Kenneth G. Campellone",
+      "Susannah Rankin",
+      "Tony Pawson",
+      "Marc W. Kirschner",
+      "Donald J. Tipper",
+      "John M. Leong"
+    ],
+    "journal": "The Journal of Cell Biology",
+    "pub_date": "2004-02-02",
+    "pub_year": 2004,
+    "effector_names": [
+      "Tir"
+    ],
+    "bacterial_species": "Escherichia coli EPEC O127:H6 strain JPN15/pMAR7",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Nck1/Nck2-deficient (Nck−/−) and Nck1-rescued (Nck+/−) mouse embryonic fibroblasts (MEFs)",
+      "antibody + S. aureus clustering assay",
+      "immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "Nck"
+    ],
+    "biochemical_activity_or_function": "Requires host adaptor protein Nck downstream of Tir tyrosine phosphorylation to drive localized actin pedestal assembly.",
+    "experimental_methods": [
+      "genetic knockout cell line assay (Nck−/− vs Nck+/− MEFs)",
+      "antibody-mediated clustering",
+      "immunofluorescence microscopy"
+    ],
+    "key_claim": "Clustered TirMC efficiently induces actin pedestals in Nck1-expressing MEFs but fails to do so in Nck1/Nck2-deficient MEFs, even though Tir tyrosine phosphorylation beneath sites of clustered Tir remains similar regardless of Nck presence.",
+    "quantitative_or_control_evidence": "Isogenic Nck1-rescued (Nck+/−) vs Nck1/Nck2 double-deficient (Nck−/−) MEFs challenged with anti-TirM/S. aureus or E. coli+pIntimin, with EPECΔtir+pTir as positive infection control; phosphotyrosine staining remained comparable in both genotypes.",
+    "section_locator": "Results, Figure 6A-B, page 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2172230",
+      "file_path": "t3epedia/downloads/PMC2172230/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "actin pedestals were efficiently generated after TirMC was clustered in the plasma membrane of mouse cells that expressed Nck, but not in Nck-deficient MEFs",
+      "fields": {
+        "key_claim": {
+          "target_text": "actin pedestals were efficiently generated after TirMC was clustered in the plasma membrane of mouse cells that expressed Nck, but not in Nck-deficient MEFs",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "TirMC was clustered",
+          "normalized": [
+            "Tir"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "O127:H6 strain JPN15/ pMAR7",
+          "normalized": "Escherichia coli EPEC O127:H6 strain JPN15/pMAR7",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "phosphotyrosine staining beneath sites of clustered Tir was similarly evident in the presence or absence of Nck",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Nck-deficient and isogenic Nck-proficient mouse embryonic fibroblasts",
+          "normalized": [
+            "Nck"
+          ],
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "directly examine a requirement for Nck",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2172230-C5",
+    "paper_id": "PMC2172230",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1083/jcb.200306032",
+    "pmid": "14757753",
+    "pmcid": "PMC2172230",
+    "title": "Clustering of Nck by a 12-residue Tir phosphopeptide is sufficient to trigger localized actin assembly",
+    "authors": [
+      "Kenneth G. Campellone",
+      "Susannah Rankin",
+      "Tony Pawson",
+      "Marc W. Kirschner",
+      "Donald J. Tipper",
+      "John M. Leong"
+    ],
+    "journal": "The Journal of Cell Biology",
+    "pub_date": "2004-02-02",
+    "pub_year": 2004,
+    "effector_names": [
+      "Tir"
+    ],
+    "bacterial_species": "Escherichia coli EPEC O127:H6 strain JPN15/pMAR7",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro cell-free Xenopus egg extract actin assembly assay",
+      "biotinylated peptide-streptavidin pull-down",
+      "immunodepletion and recombinant protein rescue"
+    ],
+    "host_targets_or_substrates": [
+      "Nck"
+    ],
+    "biochemical_activity_or_function": "Minimal tyrosine-phosphorylated 12-residue Tir peptide recruits Nck and is sufficient when clustered on beads to trigger localized F-actin tail assembly in vitro.",
+    "experimental_methods": [
+      "peptide-coated latex bead motility assay",
+      "streptavidin pull-down and anti-Nck immunoblotting",
+      "anti-Nck immunodepletion",
+      "recombinant GST-Nck rescue"
+    ],
+    "key_claim": "Latex beads coated with the phosphorylated 12-residue EPEC Tir peptide 12aa(+PO4) (QVPEEHIYDEVAADPG, phosphorylated at Y474) coprecipitate Nck and assemble robust actin tails in Xenopus egg extracts, whereas unphosphorylated 12aa and weakly binding 7aa(+PO4) do not, and tail assembly is reduced by Nck immunodepletion and restored by GST-Nck.",
+    "quantitative_or_control_evidence": "1-μm streptavidin latex beads in 5 mg/ml Xenopus egg extract with 10-20 μg/ml rhodamine actin (imaged at 20-25 min); two rounds of anti-Nck vs rabbit IgG control immunodepletion; rescue with 7 nM recombinant GST-Nck; crude extract lane equals 1/20 of bead-associated pull-down load.",
+    "section_locator": "Results, Figures 7A-B and 8, pages 6-7; Materials and Methods, page 9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2172230",
+      "file_path": "t3epedia/downloads/PMC2172230/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Robust actin tails assembled on these beads but not on beads coated with the nonphosphorylated form of the peptide",
+      "fields": {
+        "key_claim": {
+          "target_text": "Robust actin tails assembled on these beads but not on beads coated with the nonphosphorylated form of the peptide",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "Tir-derived phosphopeptide",
+          "normalized": [
+            "Tir"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "O127:H6 strain JPN15/ pMAR7",
+          "normalized": "Escherichia coli EPEC O127:H6 strain JPN15/pMAR7",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Crude Extract lane is equivalent to 1/20 of the amount of extract",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Nck from Xenopus extracts coprecipitated with beads",
+          "normalized": [
+            "Nck"
+          ],
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "addition of recombinant GST-Nck restored actin tail formation to Nck",
+          "page_number": 6
+        }
+      }
+    }
+  }
+]

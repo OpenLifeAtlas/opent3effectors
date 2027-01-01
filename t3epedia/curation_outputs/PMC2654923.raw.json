@@ -1,0 +1,506 @@
+[
+  {
+    "claim_id": "PMC2654923-C1",
+    "paper_id": "PMC2654923",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0004855",
+    "pmid": "19308257",
+    "pmcid": "PMC2654923",
+    "title": "Cycle Inhibiting Factors (CIFs) Are a Growing Family of Functional Cyclomodulins Present in Invertebrate and Mammal Bacterial Pathogens",
+    "authors": [
+      "Grégory Jubelin",
+      "Carolina Varela Chavez",
+      "Frédéric Taieb",
+      "Mark J. Banfield",
+      "Ascel Samba-Louaka",
+      "Rika Nobe",
+      "Jean-Philippe Nougayrède",
+      "Robert Zumbihl",
+      "Alain Givaudan",
+      "Jean-Michel Escoubas",
+      "Eric Oswald"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2009-03-24",
+    "pub_year": 2009,
+    "effector_names": [
+      "CifEc",
+      "CifYp",
+      "CifBp",
+      "CifPl",
+      "CifPa"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain YPIII; Burkholderia pseudomallei strain K96243; Photorhabdus luminescens strain TT01; Photorhabdus asymbiotica strain ATCC43949",
+    "interaction_mode": "multi_kingdom_or_general",
+    "native_hosts": [
+      "Homo sapiens",
+      "Insecta",
+      "Heterorhabditis (nematode)"
+    ],
+    "assay_systems": [
+      "in_silico comparative genomics and phylogenetic analysis (BLAST, ClustalW, Phylip, Artemis)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Divergent family of putative T3SS cyclomodulin enzymes sharing a strictly conserved Cys-His-Gln catalytic triad (C109/H165/Q185 in CifEc) encoded in horizontally acquired/rearranged loci.",
+    "experimental_methods": [
+      "BLAST sequence search",
+      "multiple sequence alignment (ClustalW)",
+      "Neighbour-Joining phylogenetics",
+      "structural mapping onto CifEc crystal structure"
+    ],
+    "key_claim": "Four divergent Cif homologs—CifYp (Ypk1971), CifBp (Bpss1385), CifPl (Plu2515), and CifPa (Pha4011)—are encoded in T3SS-bearing Yersinia, Burkholderia, and Photorhabdus genomes with lower GC content than their host genomes, yet strictly conserve the C109/H165/Q185 catalytic triad.",
+    "quantitative_or_control_evidence": "Amino acid identity/similarity vs CifEc (AAQ07241, 41% vs 50% GC): CifYp 56%/72% (43% vs 47% GC), CifBp 26%/45% (51% vs 68% GC), CifPl 23%/42% (33% vs 43% GC), CifPa 26%/46% (30% vs 42% GC); truncated marine metagenome fragment GOS5485515 51%/66% over first 159 residues.",
+    "section_locator": "Results, Table 1 and Figures 1-3, pages 2-5",
+    "data_accessions_or_code": [
+      "GenBank:AAQ07241",
+      "GenBank:ACA68260",
+      "GenBank:CAH38859",
+      "GenBank:CAE14889",
+      "GenBank:ECE73989"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2654923",
+      "file_path": "t3epedia/downloads/PMC2654923/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "other two residues that form this structural motif (H165 and Q185) are also fully conserved in all Cif homologs",
+      "fields": {
+        "key_claim": {
+          "target_text": "other two residues that form this structural motif (H165 and Q185) are also fully conserved in all Cif homologs",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "CifYp, CifBp, CifPl and CifPa",
+          "normalized": [
+            "CifEc",
+            "CifYp",
+            "CifBp",
+            "CifPl",
+            "CifPa"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "four bacterial species",
+          "normalized": "Yersinia pseudotuberculosis strain YPIII; Burkholderia pseudomallei strain K96243; Photorhabdus luminescens strain TT01; Photorhabdus asymbiotica strain ATCC43949",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "share 23 and 26% of identity with CifEc respectively",
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "acquisition of cif by horizontal gene transfer in all these bacterial species",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2654923-C2",
+    "paper_id": "PMC2654923",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0004855",
+    "pmid": "19308257",
+    "pmcid": "PMC2654923",
+    "title": "Cycle Inhibiting Factors (CIFs) Are a Growing Family of Functional Cyclomodulins Present in Invertebrate and Mammal Bacterial Pathogens",
+    "authors": [
+      "Grégory Jubelin",
+      "Carolina Varela Chavez",
+      "Frédéric Taieb",
+      "Mark J. Banfield",
+      "Ascel Samba-Louaka",
+      "Rika Nobe",
+      "Jean-Philippe Nougayrède",
+      "Robert Zumbihl",
+      "Alain Givaudan",
+      "Jean-Michel Escoubas",
+      "Eric Oswald"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2009-03-24",
+    "pub_year": 2009,
+    "effector_names": [
+      "CifBp"
+    ],
+    "bacterial_species": "Burkholderia pseudomallei strain K96243",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "heterologous EPEC E22Δcif bacterial infection of HeLa cells",
+      "TEM-1/CCF2-AM T3SS translocation assay",
+      "fluorescence microscopy",
+      "flow cytometry"
+    ],
+    "host_targets_or_substrates": [
+      "F-actin"
+    ],
+    "biochemical_activity_or_function": "Translocated via the heterologous EPEC T3SS in an EscN-dependent manner to induce cell distension, actin stress fibres, and G2 cell cycle arrest.",
+    "experimental_methods": [
+      "TEM-1 beta-lactamase CCF2/AM translocation assay",
+      "infection of G1/S-synchronized HeLa cells (MOI 100)",
+      "rhodamine-phalloidin/DAPI staining",
+      "propidium iodide flow cytometry"
+    ],
+    "key_claim": "CifBp from Burkholderia pseudomallei is translocated into HeLa cells by the EPEC E22Δcif T3SS (lost in an escN mutant) and induces cell distension, actin stress fibres, and G2 arrest (4N DNA accumulation) indistinguishable from CifEc.",
+    "quantitative_or_control_evidence": "TEM/CCF2 translocation assay performed in triplicate (450/520 nm ratio after 2.5 h infection) with TEM alone negative control and anti-TEM bacterial expression blot; G1/S-synchronized HeLa cells infected 90 min, analysed at 20 h (cell cycle) and 72 h (F-actin); escN T3SS ATPase mutant abolished both translocation and cytopathic phenotypes; CifPl-TEM, CifPa-TEM, and CifYp-TEM stayed at basal levels.",
+    "section_locator": "Results, Figure 4A-B, pages 4, 6",
+    "data_accessions_or_code": [
+      "GenBank:CAH38859"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2654923",
+      "file_path": "t3epedia/downloads/PMC2654923/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "CifBp also blocked cell cycle progression",
+      "fields": {
+        "key_claim": {
+          "target_text": "CifBp also blocked cell cycle progression",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "CifBp-TEM",
+          "normalized": [
+            "CifBp"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "B. pseudomallei strain K96243",
+          "normalized": "Burkholderia pseudomallei strain K96243",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Experiments were performed in triplicate and error bars represent standard errors of the mean",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "developed cell distension and actin stress fibres",
+          "normalized": [
+            "F-actin"
+          ],
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "confirming that translocation of CifBp-TEM by E22 strain is T3SS-dependent",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2654923-C3",
+    "paper_id": "PMC2654923",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0004855",
+    "pmid": "19308257",
+    "pmcid": "PMC2654923",
+    "title": "Cycle Inhibiting Factors (CIFs) Are a Growing Family of Functional Cyclomodulins Present in Invertebrate and Mammal Bacterial Pathogens",
+    "authors": [
+      "Grégory Jubelin",
+      "Carolina Varela Chavez",
+      "Frédéric Taieb",
+      "Mark J. Banfield",
+      "Ascel Samba-Louaka",
+      "Rika Nobe",
+      "Jean-Philippe Nougayrède",
+      "Robert Zumbihl",
+      "Alain Givaudan",
+      "Jean-Michel Escoubas",
+      "Eric Oswald"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2009-03-24",
+    "pub_year": 2009,
+    "effector_names": [
+      "CifEc",
+      "CifBp",
+      "CifPl",
+      "CifPa"
+    ],
+    "bacterial_species": "Burkholderia pseudomallei strain K96243; Photorhabdus luminescens strain TT01; Photorhabdus asymbiotica strain ATCC43949",
+    "interaction_mode": "multi_kingdom_or_general",
+    "native_hosts": [
+      "Homo sapiens",
+      "Insecta",
+      "Heterorhabditis (nematode)"
+    ],
+    "assay_systems": [
+      "purified recombinant protein BioPORTER lipid-mediated delivery into HeLa cells",
+      "fluorescence microscopy",
+      "flow cytometry"
+    ],
+    "host_targets_or_substrates": [
+      "F-actin"
+    ],
+    "biochemical_activity_or_function": "Purified CifBp, CifPl, and CifPa proteins are individually sufficient to cause cell enlargement, actin stress fibres, and G2 phase cell cycle arrest in human epithelial cells.",
+    "experimental_methods": [
+      "Ni-NTA recombinant protein purification",
+      "BioPORTER lipofection into G1/S-synchronized HeLa cells",
+      "rhodamine-phalloidin/DAPI staining",
+      "propidium iodide flow cytometry"
+    ],
+    "key_claim": "BioPORTER delivery of purified recombinant CifBp, CifPl, or CifPa into G1/S-synchronized HeLa cells induces cell enlargement, actin stress fibres, and G2 cell cycle arrest (4N DNA accumulation) similar to purified CifEc.",
+    "quantitative_or_control_evidence": "Percentage of cells with 4N DNA content 20 h post-treatment: CifEc 38%, CifBp 27%, CifPl 40%, CifPa 25% vs 10% for PBS+BioPORTER control.",
+    "section_locator": "Results, Figure 5, pages 4, 7",
+    "data_accessions_or_code": [
+      "GenBank:CAH38859",
+      "GenBank:CAE14889",
+      "GenBank:AAQ07241"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2654923",
+      "file_path": "t3epedia/downloads/PMC2654923/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Introduction of purified CifPl or CifPa into HeLa cells with BioPORTER also led to cell enlargement",
+      "fields": {
+        "key_claim": {
+          "target_text": "Introduction of purified CifPl or CifPa into HeLa cells with BioPORTER also led to cell enlargement",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "purified CifBp, CifPl and CifPa proteins",
+          "normalized": [
+            "CifEc",
+            "CifBp",
+            "CifPl",
+            "CifPa"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "P. luminescens strain TT01, P. asymbiotica strain ATCC43949",
+          "normalized": "Burkholderia pseudomallei strain K96243; Photorhabdus luminescens strain TT01; Photorhabdus asymbiotica strain ATCC43949",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "40 and 25% for CifPl and CifPa respectively versus 10% for PBS treated cells",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "actin stress fibres and cell accumulation in G2 phase (27%)",
+          "normalized": [
+            "F-actin"
+          ],
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "proteins alone are sufficient to induce the Cif-associated cytopathic effects",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2654923-C4",
+    "paper_id": "PMC2654923",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0004855",
+    "pmid": "19308257",
+    "pmcid": "PMC2654923",
+    "title": "Cycle Inhibiting Factors (CIFs) Are a Growing Family of Functional Cyclomodulins Present in Invertebrate and Mammal Bacterial Pathogens",
+    "authors": [
+      "Grégory Jubelin",
+      "Carolina Varela Chavez",
+      "Frédéric Taieb",
+      "Mark J. Banfield",
+      "Ascel Samba-Louaka",
+      "Rika Nobe",
+      "Jean-Philippe Nougayrède",
+      "Robert Zumbihl",
+      "Alain Givaudan",
+      "Jean-Michel Escoubas",
+      "Eric Oswald"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2009-03-24",
+    "pub_year": 2009,
+    "effector_names": [
+      "CifYp",
+      "CifEc"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain YPIII",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell transient transfection (GFP fusion)",
+      "flow cytometry"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Induces G1 phase cell cycle arrest in a manner strictly dependent on the conserved catalytic cysteine (C117 in CifYp, C109 in CifEc).",
+    "experimental_methods": [
+      "transient transfection (pTagGFP-C fusions)",
+      "site-directed mutagenesis (CifYp C117A, CifEc C109A)",
+      "propidium iodide flow cytometry (>=20,000 cells)"
+    ],
+    "key_claim": "Expression of GFP-CifYp in HeLa cells induces G1 phase cell cycle arrest (96% 2N DNA content among GFP+ cells, matching GFP-CifEc vs 82% for GFP alone), and substitution of the catalytic cysteine (CifYp C117A or CifEc C109A) abolishes this arrest.",
+    "quantitative_or_control_evidence": "Flow cytometry 48 h post-transfection (>=20,000 cells): GFP+ 2N/4N populations — GFP control 82%/18%, GFP-CifEc WT 96%/4%, GFP-CifEc C109A 80%/20%, GFP-CifYp WT 96%/4%, GFP-CifYp C117A 81%/19%.",
+    "section_locator": "Results, Figure 6, pages 7-8; Table 2, page 11",
+    "data_accessions_or_code": [
+      "GenBank:ACA68260",
+      "GenBank:AAQ07241"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2654923",
+      "file_path": "t3epedia/downloads/PMC2654923/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Expression of GFP-CifYp in HeLa cells also led to accumulation of GFP-positive cells with 2N DNA content",
+      "fields": {
+        "key_claim": {
+          "target_text": "Expression of GFP-CifYp in HeLa cells also led to accumulation of GFP-positive cells with 2N DNA content",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "GFP-CifEc or GFP-CifYp",
+          "normalized": [
+            "CifYp",
+            "CifEc"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Yersinia pseudotuberculosis strain YPIII",
+          "normalized": "Yersinia pseudotuberculosis strain YPIII",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "96% against 82% for cells expressing GFP alone",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "cell cycle was not arrested in contrast to cells producing the wild-type protein",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2654923-C5",
+    "paper_id": "PMC2654923",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0004855",
+    "pmid": "19308257",
+    "pmcid": "PMC2654923",
+    "title": "Cycle Inhibiting Factors (CIFs) Are a Growing Family of Functional Cyclomodulins Present in Invertebrate and Mammal Bacterial Pathogens",
+    "authors": [
+      "Grégory Jubelin",
+      "Carolina Varela Chavez",
+      "Frédéric Taieb",
+      "Mark J. Banfield",
+      "Ascel Samba-Louaka",
+      "Rika Nobe",
+      "Jean-Philippe Nougayrède",
+      "Robert Zumbihl",
+      "Alain Givaudan",
+      "Jean-Michel Escoubas",
+      "Eric Oswald"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2009-03-24",
+    "pub_year": 2009,
+    "effector_names": [
+      "CifEc",
+      "CifBp",
+      "CifPl",
+      "CifPa"
+    ],
+    "bacterial_species": "Burkholderia pseudomallei strain K96243; Photorhabdus luminescens strain TT01; Photorhabdus asymbiotica strain ATCC43949",
+    "interaction_mode": "multi_kingdom_or_general",
+    "native_hosts": [
+      "Homo sapiens",
+      "Insecta",
+      "Heterorhabditis (nematode)"
+    ],
+    "assay_systems": [
+      "purified recombinant protein BioPORTER delivery into HeLa cells",
+      "fluorescence microscopy",
+      "flow cytometry",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "p21 (p21waf1/cip1)",
+      "p27 (p27kip1)"
+    ],
+    "biochemical_activity_or_function": "Induces accumulation of cyclin-dependent kinase inhibitors p21 and p27, actin stress fibres, and G2 arrest in a catalytic cysteine-dependent manner.",
+    "experimental_methods": [
+      "site-directed mutagenesis (CifBp C90S, CifPl C128S, CifPa C123S)",
+      "BioPORTER protein delivery",
+      "flow cytometry",
+      "Western blot (anti-p21, anti-p27, anti-actin)"
+    ],
+    "key_claim": "WT CifBp, CifPl, and CifPa induce accumulation of CDK inhibitors p21 and p27, actin stress fibres, and G2 arrest in HeLa cells, whereas their conserved catalytic cysteine-to-serine variants (C90S, C128S, and C123S) abolish all three phenotypes.",
+    "quantitative_or_control_evidence": "Side-by-side WT vs cysteine-to-serine variants (CifBp C90S, CifPl C128S, CifPa C123S) and PBS negative control assayed at 20 h (4N DNA flow cytometry), 24 h (p21/p27 immunoblot with actin loading control), and 72 h (F-actin/DAPI microscopy).",
+    "section_locator": "Results, Figures 7A-B and 8, pages 7, 9-10",
+    "data_accessions_or_code": [
+      "GenBank:CAH38859",
+      "GenBank:CAE14889",
+      "GenBank:AAQ07241"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2654923",
+      "file_path": "t3epedia/downloads/PMC2654923/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "levels of p21 and p27 increase in the presence of wild-type CifBp, CifPl and CifPa",
+      "fields": {
+        "key_claim": {
+          "target_text": "levels of p21 and p27 increase in the presence of wild-type CifBp, CifPl and CifPa",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "CifBp, CifPl and CifPa (C90, C128 and C123 respectively)",
+          "normalized": [
+            "CifEc",
+            "CifBp",
+            "CifPl",
+            "CifPa"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "P. luminescens strain TT01, P. asymbiotica strain ATCC43949",
+          "normalized": "Burkholderia pseudomallei strain K96243; Photorhabdus luminescens strain TT01; Photorhabdus asymbiotica strain ATCC43949",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "CKIs levels were not affected when cells were treated with the cysteine variants",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "p21 and p27 accumulation in cells",
+          "normalized": [
+            "p21 (p21waf1/cip1)",
+            "p27 (p27kip1)"
+          ],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "conserved cysteine residue is critical for Cif activity",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

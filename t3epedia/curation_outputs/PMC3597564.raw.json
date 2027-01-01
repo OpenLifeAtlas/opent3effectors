@@ -1,0 +1,401 @@
+[
+  {
+    "claim_id": "PMC3597564-C1",
+    "paper_id": "PMC3597564",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0058937",
+    "pmid": "23516580",
+    "pmcid": "PMC3597564",
+    "title": "The E. coli effector protein NleF is a caspase inhibitor.",
+    "authors": [
+      "Sonja Blasche",
+      "Mario Mörtl",
+      "Holger Steuber",
+      "Gabriella Siszler",
+      "Shahista Nisa",
+      "Frank Schwarz",
+      "Inna Lavrik",
+      "Thomas M. A. Gronewold",
+      "Klaus Maskos",
+      "Michael S. Donnenberg",
+      "Dirk Ullmann",
+      "Peter Uetz",
+      "Manfred Kögl"
+    ],
+    "journal": "PLOS ONE",
+    "pub_date": "2013-03-14",
+    "pub_year": 2013,
+    "effector_names": ["NleF"],
+    "bacterial_species": "Escherichia coli O157:H7 strain Sakai",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": [
+      "yeast two-hybrid screen",
+      "HEK-293T LUMIER assay",
+      "surface acoustic wave resonance binding assay"
+    ],
+    "host_targets_or_substrates": ["caspase-4", "caspase-8", "caspase-9"],
+    "biochemical_activity_or_function": "Direct binding to human caspase-4, caspase-8, and caspase-9",
+    "experimental_methods": ["yeast two-hybrid", "LUMIER", "surface acoustic wave resonance"],
+    "key_claim": "EHEC O157:H7 strain Sakai effector NleF binds directly to human caspase-4, caspase-8, and caspase-9, binding immobilized caspase-9 with a dissociation constant (Kd) of ~39 nM.",
+    "quantitative_or_control_evidence": "Kd ~39 nM for caspase-9–NleF measured by surface acoustic wave resonance (5 replicates; Protein A negative control and JUN-FOS positive control in LUMIER); tested against caspases-1, -2, -3, -4, -6, -7, -8, -9, -10, and -14.",
+    "section_locator": "Results ('NleF Binds to Caspases'), Figure 1A-C, page 2",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC3597564",
+      "file_path": "t3epedia/downloads/PMC3597564/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "A test for interaction of NleF with caspases-1, -2, -3, -4, -6, -7, -8, -9, -10 and -14 led to the identification of caspase-4 and caspase-8 as additional binding partners (Fig. 1A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "A test for interaction of NleF with caspases-1, -2, -3, -4, -6, -7, -8, -9, -10 and -14 led to the identification of caspase-4 and caspase-8 as additional binding partners (Fig. 1A).",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "ECs1815 (nleF)",
+          "normalized": ["NleF"],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "E. coli O157:H7 str. Sakai",
+          "normalized": "Escherichia coli O157:H7 strain Sakai",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "caspase-4 and caspase-8 as additional binding partners",
+          "normalized": ["caspase-4", "caspase-8", "caspase-9"],
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "caspase-9 as a binding partner of NleF",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "dissociation constant of the Caspase9-NleF interaction by surface acoustic wave resonance (SAW) to be",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3597564-C2",
+    "paper_id": "PMC3597564",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0058937",
+    "pmid": "23516580",
+    "pmcid": "PMC3597564",
+    "title": "The E. coli effector protein NleF is a caspase inhibitor.",
+    "authors": [
+      "Sonja Blasche",
+      "Mario Mörtl",
+      "Holger Steuber",
+      "Gabriella Siszler",
+      "Shahista Nisa",
+      "Frank Schwarz",
+      "Inna Lavrik",
+      "Thomas M. A. Gronewold",
+      "Klaus Maskos",
+      "Michael S. Donnenberg",
+      "Dirk Ullmann",
+      "Peter Uetz",
+      "Manfred Kögl"
+    ],
+    "journal": "PLOS ONE",
+    "pub_date": "2013-03-14",
+    "pub_year": 2013,
+    "effector_names": ["NleF"],
+    "bacterial_species": "Escherichia coli O157:H7 strain Sakai",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": [
+      "in_vitro biochemical caspase activity assay",
+      "HeLa cell lysate assay"
+    ],
+    "host_targets_or_substrates": ["caspase-4", "caspase-8", "caspase-9"],
+    "biochemical_activity_or_function": "Dose-dependent catalytic inhibition of caspase-4, caspase-8, and caspase-9 protease activity",
+    "experimental_methods": ["fluorometric/luminescent caspase inhibition assay", "proteinase K control", "serial dilution IC50 titration"],
+    "key_claim": "Purified NleF inhibits the catalytic activity of human caspase-4, caspase-8, and caspase-9 in vitro in a dose-dependent manner (IC50 = 14 nM, 40 nM, and 83 nM, respectively) and inhibits caspase-9 activity in TRAIL-induced HeLa cell extracts.",
+    "quantitative_or_control_evidence": "IC50 of 14 nM (caspase-4, 200 nM enzyme), 40 nM (caspase-8, 68 nM enzyme), and 83 nM (caspase-9, 1.1 uM enzyme); inhibitory activity lost after proteinase K treatment; Z-VAD-FMK positive control; NleF (1-160) interaction-deficient fragment and Protein A negative controls in HeLa lysates.",
+    "section_locator": "Results ('NleF Inhibits Human Caspases-4, -8, and -9'), Figure 2A-F, page 2",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC3597564",
+      "file_path": "t3epedia/downloads/PMC3597564/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "IC-50 of NleF for inhibition of caspase-4, -8 and -9 were determined to be 14 nM, 40 nM and 83 nM (Fig. 2B–D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "IC-50 of NleF for inhibition of caspase-4, -8 and -9 were determined to be 14 nM, 40 nM and 83 nM (Fig. 2B–D).",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "NleF",
+          "normalized": ["NleF"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "E. coli O157:H7 str. Sakai",
+          "normalized": "Escherichia coli O157:H7 strain Sakai",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "purified caspase-4, -8, and -9",
+          "normalized": ["caspase-4", "caspase-8", "caspase-9"],
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "potent inhibition of all three caspases",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "14 nM, 40 nM and 83 nM",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3597564-C3",
+    "paper_id": "PMC3597564",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0058937",
+    "pmid": "23516580",
+    "pmcid": "PMC3597564",
+    "title": "The E. coli effector protein NleF is a caspase inhibitor.",
+    "authors": [
+      "Sonja Blasche",
+      "Mario Mörtl",
+      "Holger Steuber",
+      "Gabriella Siszler",
+      "Shahista Nisa",
+      "Frank Schwarz",
+      "Inna Lavrik",
+      "Thomas M. A. Gronewold",
+      "Klaus Maskos",
+      "Michael S. Donnenberg",
+      "Dirk Ullmann",
+      "Peter Uetz",
+      "Manfred Kögl"
+    ],
+    "journal": "PLOS ONE",
+    "pub_date": "2013-03-14",
+    "pub_year": 2013,
+    "effector_names": ["NleF"],
+    "bacterial_species": "Escherichia coli O157:H7 strain Sakai",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": [
+      "HeLa cell transient transfection",
+      "Caco-2 cell transient transfection"
+    ],
+    "host_targets_or_substrates": ["caspase-8", "caspase-9"],
+    "biochemical_activity_or_function": "Inhibition of extrinsic (TRAIL-induced) and intrinsic (staurosporine-induced) host cell apoptosis",
+    "experimental_methods": ["transient transfection", "annexin V-APC/PI flow cytometry"],
+    "key_claim": "Transient expression of YFP-NleF suppresses TRAIL-induced apoptosis in HeLa (6.5% vs 42.8% Protein A control) and Caco-2 (7.0% vs 25.2% control) cells and suppresses staurosporine-induced intrinsic apoptosis in HeLa cells (3.7% vs 49.9% control).",
+    "quantitative_or_control_evidence": "TRAIL-induced HeLa apoptosis: 6.5% (NleF) vs 42.8% (Protein A), 6.1% (XIAP), 13.4% (BCL2) across 3 independent experiments; Caco-2: 7.0% vs 25.2% (p<0.05); staurosporine-induced HeLa: 3.7% vs 49.9% (Protein A); inactive NleF (1-160) gave no significant reduction.",
+    "section_locator": "Results ('NleF Prevents the Induction of Apoptosis'), Figure 3A-D, page 2",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC3597564",
+      "file_path": "t3epedia/downloads/PMC3597564/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "HeLa cells expressing YFP-tagged NleF (6.5%) compared to cells expressing a Protein A control construct (42.8%).",
+      "fields": {
+        "key_claim": {
+          "target_text": "HeLa cells expressing YFP-tagged NleF (6.5%) compared to cells expressing a Protein A control construct (42.8%).",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "YFP-tagged NleF",
+          "normalized": ["NleF"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "E. coli O157:H7 str. Sakai",
+          "normalized": "Escherichia coli O157:H7 strain Sakai",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "competent to inhibit caspase-9-dependent apoptosis in HeLa cells",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Only 3.7% of HeLa cells expressing NleF underwent apoptosis, as compared to 49.9% expressing Protein A",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3597564-C4",
+    "paper_id": "PMC3597564",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0058937",
+    "pmid": "23516580",
+    "pmcid": "PMC3597564",
+    "title": "The E. coli effector protein NleF is a caspase inhibitor.",
+    "authors": [
+      "Sonja Blasche",
+      "Mario Mörtl",
+      "Holger Steuber",
+      "Gabriella Siszler",
+      "Shahista Nisa",
+      "Frank Schwarz",
+      "Inna Lavrik",
+      "Thomas M. A. Gronewold",
+      "Klaus Maskos",
+      "Michael S. Donnenberg",
+      "Dirk Ullmann",
+      "Peter Uetz",
+      "Manfred Kögl"
+    ],
+    "journal": "PLOS ONE",
+    "pub_date": "2013-03-14",
+    "pub_year": 2013,
+    "effector_names": ["NleF"],
+    "bacterial_species": "Escherichia coli O157:H7 strain Sakai",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["in_vitro recombinant protein co-crystallization"],
+    "host_targets_or_substrates": ["caspase-9"],
+    "biochemical_activity_or_function": "Active-site occlusion via insertion of C-terminal Gly189, Cys188, Gln187, and Leu186 into caspase-9 S1-S4 pockets",
+    "experimental_methods": ["X-ray crystallography", "co-purification", "molecular replacement"],
+    "key_claim": "The 3.49 A co-crystal structure of the caspase-9/NleF complex (PDB:3V3K) reveals NleF folds into a four-helix bundle and inserts its C-terminal four residues (Gly189, Cys188, Gln187, Leu186) into the S1, S2, S3, and S4 specificity pockets of both caspase-9 monomers.",
+    "quantitative_or_control_evidence": "3.49 A crystallographic resolution; buried interaction interface of 902 A^2 (caspase-9) and 1017 A^2 (NleF); MolProbity score 1.02 (100th percentile), Clashscore 0.25 (100th percentile); Dali Z-score <= 6.4; PDB:3V3K.",
+    "section_locator": "Results ('Structural Basis of Caspase Inhibition by NleF'), Figure 4A-F, page 2; Accession Numbers, page 10",
+    "data_accessions_or_code": ["PDB:3V3K"],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC3597564",
+      "file_path": "t3epedia/downloads/PMC3597564/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "The C-terminal amino acids Gly189, Cys188, Gln187 and Leu186 of NleF anchor the effector protein to the S1, S2, S3, and S4 pocket of the protease, respectively (Fig. 4C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The C-terminal amino acids Gly189, Cys188, Gln187 and Leu186 of NleF anchor the effector protein to the S1, S2, S3, and S4 pocket of the protease, respectively (Fig. 4C).",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "NleF",
+          "normalized": ["NleF"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "E. coli O157:H7 str. Sakai",
+          "normalized": "Escherichia coli O157:H7 strain Sakai",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "caspase-9",
+          "normalized": ["caspase-9"],
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "NleF folds into a four-helix bundle",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "determined its structure at a resolution of 3.49",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3597564-C5",
+    "paper_id": "PMC3597564",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0058937",
+    "pmid": "23516580",
+    "pmcid": "PMC3597564",
+    "title": "The E. coli effector protein NleF is a caspase inhibitor.",
+    "authors": [
+      "Sonja Blasche",
+      "Mario Mörtl",
+      "Holger Steuber",
+      "Gabriella Siszler",
+      "Shahista Nisa",
+      "Frank Schwarz",
+      "Inna Lavrik",
+      "Thomas M. A. Gronewold",
+      "Klaus Maskos",
+      "Michael S. Donnenberg",
+      "Dirk Ullmann",
+      "Peter Uetz",
+      "Manfred Kögl"
+    ],
+    "journal": "PLOS ONE",
+    "pub_date": "2013-03-14",
+    "pub_year": 2013,
+    "effector_names": ["NleF"],
+    "bacterial_species": "Enteropathogenic Escherichia coli (EPEC) strain E2348/69 and Escherichia coli O157:H7 strain Sakai",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": [
+      "HeLa cell infection with EPEC E2348/69",
+      "HEK-293T LUMIER assay",
+      "HeLa cell transient transfection"
+    ],
+    "host_targets_or_substrates": ["caspase-4", "caspase-8", "caspase-9"],
+    "biochemical_activity_or_function": "C-terminus-dependent caspase binding and inhibition of caspase-3/7 activation during EPEC infection",
+    "experimental_methods": ["lambda red gene deletion", "single-copy chromosomal complementation", "FLICA caspase-3/7 flow cytometry", "site-directed mutagenesis"],
+    "key_claim": "In HeLa cells infected with EPEC E2348/69 delta-nleF complemented in single copy, wild-type nleF significantly reduces downstream caspase-3/7 activation compared to an nleF allele lacking the last four C-terminal codons (p<0.02), and deleting the last four residues or adding one C-terminal alanine abolishes caspase binding and anti-apoptotic activity.",
+    "quantitative_or_control_evidence": "Two-tailed Wilcoxon test *p<0.02 comparing delta-nleF + nleF vs delta-nleF + nleF-4AA; no significant difference between WT EPEC and delta-nleF (complemented strains had higher nleF expression than WT, Fig. S6); staurosporine (5 uM) positive control.",
+    "section_locator": "Results ('Effect of NleF in an Infection Model', page 3; 'Validation of the Structural Model' and Figure 5, page 7)",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC3597564",
+      "file_path": "t3epedia/downloads/PMC3597564/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Deletion of the last four amino acids of the NleF carboxy-terminus or extension by a single amino acid reduced caspase binding and anti-apoptotic activity to background levels (Fig. 6A–D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Deletion of the last four amino acids of the NleF carboxy-terminus or extension by a single amino acid reduced caspase binding and anti-apoptotic activity to background levels (Fig. 6A–D).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "NleF",
+          "normalized": ["NleF"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "EPEC strain E2348/69",
+          "normalized": "Enteropathogenic Escherichia coli (EPEC) strain E2348/69 and Escherichia coli O157:H7 strain Sakai",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "caspase-9, and the Cys188Ala mutation variant and caspase-4 and -9",
+          "normalized": ["caspase-4", "caspase-8", "caspase-9"],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "caspase inhibition by NleF occurs by a novel type of inhibitory interaction of the carboxy-terminus of NleF and the active site of the caspase",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Significance was determined using the two-tailed Wilcoxon test",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

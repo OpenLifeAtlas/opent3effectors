@@ -1,11 +1,11 @@
-# T3Epedia Curation Instructions (Phase 1B)
+# T3Epedia Curation Instructions (Deep Contribution-Based Corpus)
 
 Operate strictly inside the `OpenT3Effectors/` workspace root (all paths in JSON outputs must remain relative to `OpenT3Effectors/`, e.g., `t3epedia/downloads/<paper_id>/main.pdf`). Never reference, import, or copy anything from outside this workspace root. Never reference legacy clustering frameworks or prior local exercises.
 
 ## Scope & Domain Rules
 - **Pan-T3SS Zero-Bias Scope:** Bacterial Type III secretion system (T3SS) effectors across ALL biological contexts are equally in scope: animal/human pathogens, plant pathogens, invertebrate/insect/marine/environmental pathogens, commensals, and mutualists/symbionts (including rhizobial Nops / InnB, *Sodalis*, *Photorhabdus*, *Hamiltonella*, etc.).
 - **Exclude:** Preprints, reviews/commentaries/perspectives/corrections, non-T3SS secretion systems (T1SS/T2SS/T4SS/T5SS/T6SS/T7SS/T9SS, OMVs alone), Gram-positive toxins, eukaryotic effectors, flagellar assembly proteins lacking non-flagellar effector translocation, pure basal-body/needle mechanics without effector biology, and pure in-silico unvalidated lists.
-- **Strictly VoR Modern Literature:** Every assigned paper is a peer-reviewed Version of Record from `2018-01-01`..`2026-12-30`.
+- **Contribution-Based All-Era VoR Literature (NO Year Quotas!):** Every assigned paper is a peer-reviewed Version of Record from **any publication year (`1985–2026`)**, selected strictly for its scientific contribution (foundational first-description of an effector, canonical NLR/ETI trail, structural/mechanistic paradigm, symbiosis/invertebrate breadth, or modern breakthrough). Preserve `contribution_role` and `swissprot_first_desc_effectors` when supplied in the assignment.
 
 ## Per-Paper End-to-End Workflow (Execute Sequentially, One Paper at a Time)
 1. **Verify Full-Text Download:**
@@ -71,6 +71,7 @@ Operate strictly inside the `OpenT3Effectors/` workspace root (all paths in JSON
     "claim_id": "<paper_id>-C1",
     "paper_id": "<paper_id>",
     "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
     "doi": "10.xxxx/...",
     "pmid": "12345678",
     "pmcid": "PMC1234567",

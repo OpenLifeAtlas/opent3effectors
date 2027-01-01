@@ -1,0 +1,314 @@
+[
+  {
+    "claim_id": "PMC8062453-C1",
+    "paper_id": "PMC8062453",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1038/s41598-021-88032-x",
+    "pmid": "33888770",
+    "pmcid": "PMC8062453",
+    "title": "Transcriptional profile of AvrRpt2EA-mediated resistance and susceptibility response to Erwinia amylovora in apple.",
+    "authors": [
+      "Susan Schröpfer",
+      "Isabelle Vogt",
+      "Giovanni Antonio Lodovico Broggini",
+      "Andreas Dahl",
+      "Klaus Richter",
+      "Magda-Viola Hanke",
+      "Henryk Flachowsky",
+      "Andreas Peil"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2021-04-22",
+    "pub_year": 2021,
+    "effector_names": [
+      "AvrRpt2EA"
+    ],
+    "bacterial_species": "Erwinia amylovora strain Ea1189",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Malus × robusta 5",
+      "Malus domestica"
+    ],
+    "assay_systems": [
+      "native host infection",
+      "RNA-seq"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Avirulence effector determining host transcriptional reprogramming and resistance (ETI) in Malus × robusta 5 versus susceptibility upon deletion.",
+    "experimental_methods": [
+      "bacterial leaf-tip inoculation",
+      "RNA-seq (Illumina HiSeq2000)",
+      "DESeq differential expression analysis"
+    ],
+    "key_claim": "Comparing the RNA-seq transcriptomes of Malus × robusta 5 challenged with wild-type Erwinia amylovora Ea1189 versus the avrRpt2EA deletion mutant ZYRKD3-1 at 2 and 48 hpi identified 211 significant DEGs (FDR < 10%), including 85 at 2 hpi, 106 at 48 hpi, and 20 at both time points.",
+    "quantitative_or_control_evidence": "364,572,150 total RNA-seq reads; ~50% mapped uniquely to Golden Delicious reference transcriptome (Table 1); 211 DEGs (Benjamini-Hochberg adjusted p < 0.1): resistant reaction (Ea1189) higher in 83 genes at 2 hpi and 77 at 48 hpi (20 at both); susceptible reaction (ZYRKD3-1) higher in 22 genes at 2 hpi and 49 at 48 hpi.",
+    "section_locator": "Results, Table 1, Figure 1, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC8062453-C1",
+      "paper_id": "PMC8062453",
+      "file_path": "t3epedia/downloads/PMC8062453/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The analyses led to the identification of 211 DEGs, of which 85 genes showed a significant differential expression at 2 hpi, 106 genes at 48 hpi and 20 genes at both time points (Table S1).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The analyses led to the identification of 211 DEGs, of which 85 genes showed a significant differential expression at 2 hpi, 106 genes at 48 hpi and 20 genes at both time points (Table S1).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "avrRpt2EA-deleted mutant strain",
+          "normalized": [
+            "AvrRpt2EA"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "wild type strain Ea1189",
+          "normalized": "Erwinia amylovora strain Ea1189",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "83 genes at 2 hpi and 77 genes at 48 hpi, thereof 20 genes at both time points. During the susceptible reaction after inoculation of Mr5 with the avrRpt2EA-deleted mutant strain, 22 genes showed a higher expression level at 2 hpi and 49 genes at 48 hpi.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8062453-C2",
+    "paper_id": "PMC8062453",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1038/s41598-021-88032-x",
+    "pmid": "33888770",
+    "pmcid": "PMC8062453",
+    "title": "Transcriptional profile of AvrRpt2EA-mediated resistance and susceptibility response to Erwinia amylovora in apple.",
+    "authors": [
+      "Susan Schröpfer",
+      "Isabelle Vogt",
+      "Giovanni Antonio Lodovico Broggini",
+      "Andreas Dahl",
+      "Klaus Richter",
+      "Magda-Viola Hanke",
+      "Henryk Flachowsky",
+      "Andreas Peil"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2021-04-22",
+    "pub_year": 2021,
+    "effector_names": [
+      "AvrRpt2EA"
+    ],
+    "bacterial_species": "Erwinia amylovora strain Ea1189",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Malus × robusta 5",
+      "Malus domestica"
+    ],
+    "assay_systems": [
+      "native host infection",
+      "RNA-seq"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Presence of AvrRpt2EA suppresses or prevents the heat-shock-like stress response (HSPs, HSFs, and BAG6) observed specifically during the susceptible infection lacking AvrRpt2EA.",
+    "experimental_methods": [
+      "bacterial leaf-tip inoculation",
+      "RNA-seq",
+      "MapMan BIN functional categorization"
+    ],
+    "key_claim": "During the susceptible reaction after inoculation with the avrRpt2EA deletion mutant ZYRKD3-1, 24 of 26 stress-BIN DEGs (including 21 putative HSP genes and HSP90.1, HSP101, HSP70, and HSP70b homologs) plus 4 heat-shock transcription factor (HSFA2/HSFA6B-like) genes showed increased expression predominantly at 48 hpi, whereas none of the DEGs elevated in the resistant reaction belonged to HSP or HSF families.",
+    "quantitative_or_control_evidence": "26 stress DEGs elevated in susceptible reaction; 24/26 associated with heat stress (21 putative HSPs; all but one at 48 hpi); 4 HSF genes (MDP0000243895, MDP0000489886, MDP0000119199, MDP0000925901) in Table 2; 0 HSP or HSF DEGs elevated in resistant reaction.",
+    "section_locator": "Results, Table 2, pages 3-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC8062453-C2",
+      "paper_id": "PMC8062453",
+      "file_path": "t3epedia/downloads/PMC8062453/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Twenty six DEGs with increased expression during a susceptible reaction after inoculation with the avrRpt2EA-deleted mutant strain are categorized as stress response genes. Surprisingly, most of these genes (24 out of 26) are associated to the response against the abiotic stressor heat (Tables 2 and S2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In contrast, during resistant response, none of the DEGs is associated with heat-shock proteins or heat-shock transcription factor family.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "avrRpt2EA-deleted mutant strain",
+          "normalized": [
+            "AvrRpt2EA"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "wild type strain Ea1189",
+          "normalized": "Erwinia amylovora strain Ea1189",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "most of these genes (24 out of 26) are associated to the response against the abiotic stressor heat (Tables 2 and S2).",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8062453-C3",
+    "paper_id": "PMC8062453",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1038/s41598-021-88032-x",
+    "pmid": "33888770",
+    "pmcid": "PMC8062453",
+    "title": "Transcriptional profile of AvrRpt2EA-mediated resistance and susceptibility response to Erwinia amylovora in apple.",
+    "authors": [
+      "Susan Schröpfer",
+      "Isabelle Vogt",
+      "Giovanni Antonio Lodovico Broggini",
+      "Andreas Dahl",
+      "Klaus Richter",
+      "Magda-Viola Hanke",
+      "Henryk Flachowsky",
+      "Andreas Peil"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2021-04-22",
+    "pub_year": 2021,
+    "effector_names": [
+      "AvrRpt2EA"
+    ],
+    "bacterial_species": "Erwinia amylovora strain Ea1189",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Malus × robusta 5",
+      "Malus domestica"
+    ],
+    "assay_systems": [
+      "native host infection",
+      "RNA-seq"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "AvrRpt2EA-mediated resistance specifically upregulates apple secondary-metabolism (terpenoid, flavonoid, lignin) genes, cytochrome P450 genes, and distinct hormone and transcription factor suites compared with the susceptible infection.",
+    "experimental_methods": [
+      "bacterial leaf-tip inoculation",
+      "RNA-seq",
+      "MapMan BIN functional categorization"
+    ],
+    "key_claim": "DEGs categorized in secondary metabolism (4 terpenoid including 3 AtTPS21 homologs, 1 lignin CCoAMT, and 1 flavonoid DFR homolog MDP0000440654) and 6 cytochrome P450 genes in the MISC BIN showed increased expression exclusively during the AvrRpt2EA-mediated resistant reaction.",
+    "quantitative_or_control_evidence": "Secondary metabolism BIN: 6 DEGs exclusively in resistant reaction (4 terpenoids, 1 lignin, 1 flavonoid MDP0000440654; Table 2 shows 3 TPS21, 1 ATTS1, 1 DFR, 1 CCoAMT); MISC BIN: 6 cytochrome P450 genes elevated only in resistant reaction; hormone BIN: 1 AtLOX2-like DEG in susceptible vs 5 DEGs (gibberellin, auxin, ethylene) in resistant reaction.",
+    "section_locator": "Results, Table 2, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC8062453-C3",
+      "paper_id": "PMC8062453",
+      "file_path": "t3epedia/downloads/PMC8062453/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "DEGs categorized within the BIN ‘secondary metabolism’ are only identified during resistant reaction and may be associated with terpenoids (4 DEGs), lignin biosynthesis (1 DEG) and flavonoids (1 DEG) (Table 2, Table S2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "DEGs categorized within the BIN ‘secondary metabolism’ are only identified during resistant reaction and may be associated with terpenoids (4 DEGs), lignin biosynthesis (1 DEG) and flavonoids (1 DEG) (Table 2, Table S2).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "AvrRpt2EA",
+          "normalized": [
+            "AvrRpt2EA"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "wild type strain Ea1189",
+          "normalized": "Erwinia amylovora strain Ea1189",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The prevalence of cytochrome P450 genes (6 DEGs) within the MISC group had increased expression levels only during resistant reaction.",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC8062453-C4",
+    "paper_id": "PMC8062453",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1038/s41598-021-88032-x",
+    "pmid": "33888770",
+    "pmcid": "PMC8062453",
+    "title": "Transcriptional profile of AvrRpt2EA-mediated resistance and susceptibility response to Erwinia amylovora in apple.",
+    "authors": [
+      "Susan Schröpfer",
+      "Isabelle Vogt",
+      "Giovanni Antonio Lodovico Broggini",
+      "Andreas Dahl",
+      "Klaus Richter",
+      "Magda-Viola Hanke",
+      "Henryk Flachowsky",
+      "Andreas Peil"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2021-04-22",
+    "pub_year": 2021,
+    "effector_names": [
+      "AvrRpt2EA"
+    ],
+    "bacterial_species": "Erwinia amylovora strain Ea1189",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Malus × robusta 5",
+      "Malus domestica"
+    ],
+    "assay_systems": [
+      "native host infection",
+      "BioMark HD high-throughput real-time qPCR"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "AvrRpt2EA-containing Ea1189 triggers time-resolved induction of 28 apple defense-candidate genes (including DFR, TPS21 homologs, Md2RIP, and MdSBP6) relative to non-inoculated controls.",
+    "experimental_methods": [
+      "bacterial leaf-tip inoculation",
+      "RT-PCR primer verification",
+      "BioMark HD Fluidigm 96.96 high-throughput real-time qPCR"
+    ],
+    "key_claim": "High-throughput real-time qPCR time-course profiling of 81 resistance-associated DEGs in Malus × robusta 5 inoculated with wild-type Ea1189 versus non-inoculated control across 1, 2, 4, 12, 24, and 48 hpi grouped genes into 28 induced genes (cluster A), 14 reduced genes (cluster B), and 39 genes with similar expression (cluster C).",
+    "quantitative_or_control_evidence": "81 verified primer pairs (out of 106 designed); 2 biological and 2 technical replicates; normalized to 4 reference genes (RNA-Polymerase, GAPDH, EF1α, Ubiquitin); cluster A (28 genes, sub-clusters A.1 and A.2 including 5 strongly induced genes: MDP0000364885, MDP0000232616, MDP0000668657, MDP0000139165, and MdSBP6 MDP0000262141), cluster B (14 genes), cluster C (39 genes).",
+    "section_locator": "Results, Figure 3, Figure 4, pages 6-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC8062453-C4",
+      "paper_id": "PMC8062453",
+      "file_path": "t3epedia/downloads/PMC8062453/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Three main clusters were characterized by genes with an induced (cluster A, 28 genes), a reduced (cluster B, 14 genes) and a similar (cluster C, 39 genes) gene expression as compared to the not-inoculated control",
+      "fields": {
+        "key_claim": {
+          "target_text": "Three main clusters were characterized by genes with an induced (cluster A, 28 genes), a reduced (cluster B, 14 genes) and a similar (cluster C, 39 genes) gene expression as compared to the not-inoculated control",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "AvrRpt2EA",
+          "normalized": [
+            "AvrRpt2EA"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "avirulent wild type strain Ea1189",
+          "normalized": "Erwinia amylovora strain Ea1189",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Finally, 81 primer pairs could be established for gene expression analysis.",
+          "page_number": 6
+        }
+      }
+    }
+  }
+]

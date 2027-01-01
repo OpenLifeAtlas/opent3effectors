@@ -1,0 +1,308 @@
+[
+  {
+    "claim_id": "PMC2195683-C1",
+    "paper_id": "PMC2195683",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1084/jem.190.9.1343",
+    "pmid": "10544205",
+    "pmcid": "PMC2195683",
+    "title": "Suppression of T and B lymphocyte activation by a Yersinia pseudotuberculosis virulence factor, yopH.",
+    "authors": [
+      "Tony Yao",
+      "Joan Mecsas",
+      "James I. Healy",
+      "Stanley Falkow",
+      "Yueh-hsiu Chien"
+    ],
+    "journal": "Journal of Experimental Medicine",
+    "pub_date": "1999-11-01",
+    "pub_year": 1999,
+    "effector_names": [
+      "YopH"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "murine MCC9 T cell hybridoma infection",
+      "murine CH27 B cell lymphoma APC infection",
+      "murine 5C.C7 TCR transgenic T cell line infection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Protein tyrosine phosphatase effector necessary to suppress antigen-specific T cell cytokine production (IL-2, IL-3, IL-4, IFN-γ) upon transient bacterial exposure.",
+    "experimental_methods": [
+      "in vitro bacterial exposure with gentamicin killing",
+      "Yop mutant panel screening (lcr, pYV-, yopH, yopE, yopO/yopJ)",
+      "sandwich ELISA (IL-2)",
+      "viability staining (propidium iodide, trypan blue)"
+    ],
+    "key_claim": "Transient 1-h exposure of murine MCC9 T cell hybridomas (or CH27 APCs) to wild-type, YopE-deficient, or YopO/YopJ-deficient Yersinia pseudotuberculosis—but not lcr, pYV-, or YopH-deficient mutants—dramatically suppresses antigen-specific IL-2 production without affecting cell viability.",
+    "quantitative_or_control_evidence": "MOI 10 for 1 h at 37°C followed by 100 μg/ml gentamicin; at least 3 independent experiments (Fig 1A-C); YopO/YopJ- and YopE-deficient mutants suppressed IL-2 similarly to wild-type, whereas YopH-, lcr-, and pYV-deficient mutants did not; similarly abolished IL-3, IL-4, and IFN-γ in 5C.C7 T cells with no significant change in cell viability.",
+    "section_locator": "Results, Figure 1, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC2195683-C1",
+      "paper_id": "PMC2195683",
+      "file_path": "t3epedia/downloads/PMC2195683/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "YopO/ YopJ- and YopE-deficient bacteria, but not YopH-deficient bacteria, were able to inhibit IL-2 production as efficiently as wild-type bacteria.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These results suggest that YopH is necessary for the inhibition of cytokine production in T cells.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "YopH-deficient bacteria",
+          "normalized": [
+            "YopH"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis",
+          "normalized": "Yersinia pseudotuberculosis",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "At least three independent experiments were conducted, and representative result is shown.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2195683-C2",
+    "paper_id": "PMC2195683",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1084/jem.190.9.1343",
+    "pmid": "10544205",
+    "pmcid": "PMC2195683",
+    "title": "Suppression of T and B lymphocyte activation by a Yersinia pseudotuberculosis virulence factor, yopH.",
+    "authors": [
+      "Tony Yao",
+      "Joan Mecsas",
+      "James I. Healy",
+      "Stanley Falkow",
+      "Yueh-hsiu Chien"
+    ],
+    "journal": "Journal of Experimental Medicine",
+    "pub_date": "1999-11-01",
+    "pub_year": 1999,
+    "effector_names": [
+      "YopH"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "murine MCC9 T cell hybridoma infection",
+      "murine 5C.C7 TCR transgenic T cell calcium flux assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Inhibits T cell antigen receptor signaling upstream of protein kinase C activation and intracellular calcium flux.",
+    "experimental_methods": [
+      "PMA/ionomycin bypass stimulation",
+      "sandwich ELISA (IL-2)",
+      "Fura-2 intracellular calcium flux assay"
+    ],
+    "key_claim": "YopH-mediated suppression of T cell IL-2 production is completely reversed by PMA and ionomycin stimulation and impairs antigen-induced calcium flux in 5C.C7 T cells, placing the block upstream of PKC activation and calcium mobilization.",
+    "quantitative_or_control_evidence": "MCC9 T cells exposed for 1 h to wild-type, pYV-, or YopH- Yersinia vs medium alone and stimulated overnight with PMA (25 ng/ml) plus ionomycin (1 μM) or 60 μg/ml plate-bound MCC/I-Ek (Fig 2); 5C.C7 T cells exposed at MOI 50 for 1 h showed YopH-dependent impairment of calcium flux.",
+    "section_locator": "Results, Figure 2, page 4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC2195683-C2",
+      "paper_id": "PMC2195683",
+      "file_path": "t3epedia/downloads/PMC2195683/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "the YopH inhibitory effect can be reversed by the addition of PMA/ionomycin, indicating that the YopH-mediated cytokine suppression was upstream of protein kinase C activation and calcium flux.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the YopH inhibitory effect can be reversed by the addition of PMA/ionomycin, indicating that the YopH-mediated cytokine suppression was upstream of protein kinase C activation and calcium flux.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "YopH",
+          "normalized": [
+            "YopH"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis",
+          "normalized": "Yersinia pseudotuberculosis",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the ability of Yersinia-exposed 5C.C7 T cells to flux calcium in response to antigen was impaired in a YopH-dependent manner",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2195683-C3",
+    "paper_id": "PMC2195683",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1084/jem.190.9.1343",
+    "pmid": "10544205",
+    "pmcid": "PMC2195683",
+    "title": "Suppression of T and B lymphocyte activation by a Yersinia pseudotuberculosis virulence factor, yopH.",
+    "authors": [
+      "Tony Yao",
+      "Joan Mecsas",
+      "James I. Healy",
+      "Stanley Falkow",
+      "Yueh-hsiu Chien"
+    ],
+    "journal": "Journal of Experimental Medicine",
+    "pub_date": "1999-11-01",
+    "pub_year": 1999,
+    "effector_names": [
+      "YopH"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "human Jurkat T cell line infection"
+    ],
+    "host_targets_or_substrates": [
+      "CD3ζ signaling complex proteins"
+    ],
+    "biochemical_activity_or_function": "Prevents or reverses early TCR-induced tyrosine phosphorylation of the antigen receptor signaling complex including CD3ζ.",
+    "experimental_methods": [
+      "in vitro bacterial exposure (MOI 50, 1 h)",
+      "anti-CD3 (OKT3) TCR cross-linking",
+      "anti-phosphotyrosine (4G10) Western blot",
+      "CD3ζ immunoprecipitation"
+    ],
+    "key_claim": "Exposure of human Jurkat T cells to wild-type or YopE-deficient Yersinia pseudotuberculosis—but not pYV- or YopH-deficient mutants—severely reduces or eliminates early TCR-induced tyrosine phosphorylation of signaling proteins including CD3ζ.",
+    "quantitative_or_control_evidence": "Jurkat T cells exposed at MOI 50 for 1 h at 37°C, stimulated with OKT3 (1:100) for 5 min; 1x10^6 cell equivalents immunoblotted with 4G10 antiphosphotyrosine and reprobed for β-actin loading control alongside anti-CD3ζ immunoprecipitates (Fig 3A-C).",
+    "section_locator": "Results, Figure 3, page 4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC2195683-C3",
+      "paper_id": "PMC2195683",
+      "file_path": "t3epedia/downloads/PMC2195683/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "were severely reduced or absent in T cells exposed to wild-type or YopE-deficient, but not pYV2 or YopH-deficient, mutant Yersinia compared with the sham-exposed T cells.",
+      "fields": {
+        "key_claim": {
+          "target_text": "were severely reduced or absent in T cells exposed to wild-type or YopE-deficient, but not pYV2 or YopH-deficient, mutant Yersinia compared with the sham-exposed T cells.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "YopH-deficient",
+          "normalized": [
+            "YopH"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis",
+          "normalized": "Yersinia pseudotuberculosis",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Blots were stripped and reprobed for actin.",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2195683-C4",
+    "paper_id": "PMC2195683",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1084/jem.190.9.1343",
+    "pmid": "10544205",
+    "pmcid": "PMC2195683",
+    "title": "Suppression of T and B lymphocyte activation by a Yersinia pseudotuberculosis virulence factor, yopH.",
+    "authors": [
+      "Tony Yao",
+      "Joan Mecsas",
+      "James I. Healy",
+      "Stanley Falkow",
+      "Yueh-hsiu Chien"
+    ],
+    "journal": "Journal of Experimental Medicine",
+    "pub_date": "1999-11-01",
+    "pub_year": 1999,
+    "effector_names": [
+      "YopH"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "primary murine MD4 anti-HEL Ig transgenic splenic B cell infection",
+      "primary murine C57BL/6 splenic B cell infection"
+    ],
+    "host_targets_or_substrates": [
+      "BCR signaling complex proteins"
+    ],
+    "biochemical_activity_or_function": "Inhibits early BCR-induced tyrosine phosphorylation and blocks antigen-triggered upregulation of B7.2 and CD69 on primary B lymphocytes.",
+    "experimental_methods": [
+      "in vitro bacterial exposure with gentamicin killing",
+      "anti-phosphotyrosine (4G10) Western blot (3, 10, 30 min)",
+      "flow cytometry (B220, B7.2, CD69, propidium iodide)"
+    ],
+    "key_claim": "Transient exposure of primary splenic B cells to wild-type—but not pYV- or YopH-deficient—Yersinia pseudotuberculosis inhibits BCR-triggered early tyrosine phosphorylation and drastically reduces surface upregulation of the costimulatory molecule B7.2 (and CD69) without reducing cell viability.",
+    "quantitative_or_control_evidence": "MD4 anti-HEL B cells (>98% B220+) exposed at MOI 50 for 1 h before 500 ng/ml HEL for 3, 10, and 30 min (Fig 4, actin loading control); for B7.2 FACS, MOI 20 for 1 h then 12 h stimulation with 500 ng/ml HEL (or 3 μg/ml anti-IgM on C57BL/6 B cells), >=3 independent experiments, PI-negative live cells showed no significant difference in viability (Fig 5).",
+    "section_locator": "Results, Figures 4-5, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC2195683-C4",
+      "paper_id": "PMC2195683",
+      "file_path": "t3epedia/downloads/PMC2195683/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "we found that exposure to wild-type Yersinia interfered with the induction of the early tyrosine phosphorylation signaling cascade in response to antigen receptor engagement in a YopH-dependent manner (Fig. 4).",
+      "fields": {
+        "key_claim": {
+          "target_text": "we found that exposure to wild-type Yersinia interfered with the induction of the early tyrosine phosphorylation signaling cascade in response to antigen receptor engagement in a YopH-dependent manner (Fig. 4).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "YopH-dependent manner",
+          "normalized": [
+            "YopH"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis",
+          "normalized": "Yersinia pseudotuberculosis",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "At least three independent experiments were conducted, and a representative plot is shown.",
+          "page_number": 5
+        }
+      }
+    }
+  }
+]

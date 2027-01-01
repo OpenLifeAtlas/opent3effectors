@@ -1,0 +1,1123 @@
+[
+  {
+    "claim_id": "PMC4110037-C1",
+    "paper_id": "PMC4110037",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.ppat.1004227",
+    "pmid": "25058029",
+    "pmcid": "PMC4110037",
+    "title": "Pto kinase binds two domains of AvrPtoB and its proximity to the effector E3 ligase determines if it evades degradation and activates plant immunity.",
+    "authors": [
+      "Johannes Mathieu",
+      "Simon Schwizer",
+      "Gregory B. Martin"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2014-07-24",
+    "pub_year": 2014,
+    "effector_names": [
+      "AvrPtoB"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Solanum pimpinellifolium"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid assay (Saccharomyces cerevisiae EGY48)"
+    ],
+    "host_targets_or_substrates": [
+      "Pto",
+      "Fen"
+    ],
+    "biochemical_activity_or_function": "Dual-domain host kinase binding: AvrPtoB binds Pto via both PID (aa 1-307) and FID (aa 307-387), whereas it binds Fen exclusively via FID",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "LexA yeast two-hybrid assay"
+    ],
+    "key_claim": "In yeast two-hybrid assays, tomato kinase Pto binds two distinct domains of AvrPtoB — both the N-terminal Pto-interacting domain (PID, aa 1-307) and the E3 ligase-proximal Fen-interacting domain (FID, aa 307-387) — whereas Fen binds exclusively to the FID.",
+    "quantitative_or_control_evidence": "F173A abolished Pto binding to AvrPtoB1-307 but not AvrPtoB1-387; G325A abolished Fen binding to AvrPtoB1-387 and abolished Pto binding only in the double mutant AvrPtoB1-387(F173A/G325A), while leaving Pto binding to PID intact.",
+    "section_locator": "Results, Figure 1A-B, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC4110037",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4110037/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "These findings indicate that Fen interaction with AvrPtoB is limited to the FID, whereas Pto has the ability to bind both the FID and the PID.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Fen interaction with AvrPtoB is limited to the FID, whereas Pto has the ability to bind both the FID and the PID.",
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.6007,
+            "width": 0.397,
+            "height": 0.0424
+          },
+          "rects": [
+            {
+              "x": 0.6444,
+              "y": 0.6007,
+              "width": 0.2639,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6142,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6277,
+              "width": 0.0347,
+              "height": 0.0154
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrPtoB",
+          "normalized": [
+            "AvrPtoB"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.5113,
+            "y": 0.1966,
+            "width": 0.0573,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5113,
+              "y": 0.1966,
+              "width": 0.0573,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato DC3000 (Pst)",
+          "normalized": "Pseudomonas syringae pv. tomato DC3000",
+          "page_number": 1,
+          "box": {
+            "x": 0.6979,
+            "y": 0.7158,
+            "width": 0.2077,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.6979,
+              "y": 0.7158,
+              "width": 0.2077,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the G325A substitution abolished the interaction of both Fen (no interaction of Fen with AvrPtoB1–387(G325A)) and Pto (no interaction of Pto with AvrPtoB1–387(F173A/G325A)) with the FID",
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.5334,
+            "width": 0.3988,
+            "height": 0.0559
+          },
+          "rects": [
+            {
+              "x": 0.5825,
+              "y": 0.5334,
+              "width": 0.3277,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5469,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5604,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5739,
+              "width": 0.0583,
+              "height": 0.0154
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "The closely related kinases, Pto and Fen, from Solanum pimpinellifolium",
+          "normalized": [
+            "Pto",
+            "Fen"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.5101,
+            "y": 0.2776,
+            "width": 0.3983,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.526,
+              "y": 0.2776,
+              "width": 0.3824,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5101,
+              "y": 0.2911,
+              "width": 0.0891,
+              "height": 0.0154
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Pto interacts with the Pto-interacting domain (PID) contained within amino acids 1–307 of the effector (AvrPtoB1–307), whereas Fen interacts exclusively with the Fen-interacting domain (FID) spanning amino acids 307–387",
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.3046,
+            "width": 0.397,
+            "height": 0.0558
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.3046,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.318,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.3315,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.345,
+              "width": 0.1919,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4110037-C2",
+    "paper_id": "PMC4110037",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.ppat.1004227",
+    "pmid": "25058029",
+    "pmcid": "PMC4110037",
+    "title": "Pto kinase binds two domains of AvrPtoB and its proximity to the effector E3 ligase determines if it evades degradation and activates plant immunity.",
+    "authors": [
+      "Johannes Mathieu",
+      "Simon Schwizer",
+      "Gregory B. Martin"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2014-07-24",
+    "pub_year": 2014,
+    "effector_names": [
+      "AvrPtoB"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Solanum pimpinellifolium"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid assay (Saccharomyces cerevisiae EGY48)",
+      "Western blot in yeast"
+    ],
+    "host_targets_or_substrates": [
+      "Pto",
+      "Fen"
+    ],
+    "biochemical_activity_or_function": "E3 ubiquitin ligase-mediated degradation of host kinases depends on proximity of the kinase-binding domain to the C-terminal U-box E3 ligase domain",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "fusion PCR",
+      "LexA yeast two-hybrid assay",
+      "Western blot"
+    ],
+    "key_claim": "In full-length AvrPtoB with an active E3 ligase, forcing Pto to bind exclusively to the E3-proximal FID (F173A) or fusing the PID (aa 121-200) directly adjacent to the E3 ligase domain (aa 388-533) causes loss of the Pto interaction in yeast, whereas E3 ligase inactivation (F479A/F525A/P533A) restores interaction.",
+    "quantitative_or_control_evidence": "E3-LOF substitutions (F479A/F525A/P533A) restored both Pto-FID and Pto-PID:E3-LOF interactions; Western blot confirmed PID fusion proteins were expressed at levels similar to wild-type AvrPtoB.",
+    "section_locator": "Results, Figures 1C and 2A-B, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC4110037",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4110037/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Significantly, this interaction was abrogated in the presence of an active E3 ligase domain, similar to what occurs when Fen or Pto bind the FID, indicating Pto is degraded when it binds a domain proximal to the E3 ligase domain.",
+      "fields": {
+        "key_claim": {
+          "target_text": "generating a synthetic protein in which the PID (amino acids 121–200) was fused directly to the E3 ligase domain (amino acids 388–533)",
+          "page_number": 3,
+          "box": {
+            "x": 0.0915,
+            "y": 0.7686,
+            "width": 0.3971,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.3487,
+              "y": 0.7686,
+              "width": 0.1399,
+              "height": 0.0154
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7818,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.795,
+              "width": 0.2844,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrPtoB",
+          "normalized": [
+            "AvrPtoB"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.7778,
+            "y": 0.7802,
+            "width": 0.1043,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.7778,
+              "y": 0.7802,
+              "width": 0.1043,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato DC3000 (Pst)",
+          "normalized": "Pseudomonas syringae pv. tomato DC3000",
+          "page_number": 1,
+          "box": {
+            "x": 0.6979,
+            "y": 0.7158,
+            "width": 0.2077,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.6979,
+              "y": 0.7158,
+              "width": 0.2077,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "an inactive E3 ligase (E3-LOF, having substitutions in the three E2-conjugating enzyme binding sites: F479A/F525A/P533A)",
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.7126,
+            "width": 0.3971,
+            "height": 0.0423
+          },
+          "rects": [
+            {
+              "x": 0.8873,
+              "y": 0.7126,
+              "width": 0.0212,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5114,
+              "y": 0.726,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.7395,
+              "width": 0.3971,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Pto is degraded when it binds a domain proximal to the E3 ligase domain.",
+          "normalized": [
+            "Pto",
+            "Fen"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.0916,
+            "y": 0.8481,
+            "width": 0.3971,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.4482,
+              "y": 0.8481,
+              "width": 0.0404,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0916,
+              "y": 0.8614,
+              "width": 0.397,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "if Pto was forced to bind exclusively to the FID by inclusion of the F173A substitution in the PID, this interaction was also masked by the E3 ligase activity",
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.8471,
+            "width": 0.3971,
+            "height": 0.0424
+          },
+          "rects": [
+            {
+              "x": 0.5934,
+              "y": 0.8471,
+              "width": 0.3151,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8606,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8741,
+              "width": 0.2331,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4110037-C3",
+    "paper_id": "PMC4110037",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.ppat.1004227",
+    "pmid": "25058029",
+    "pmcid": "PMC4110037",
+    "title": "Pto kinase binds two domains of AvrPtoB and its proximity to the effector E3 ligase determines if it evades degradation and activates plant immunity.",
+    "authors": [
+      "Johannes Mathieu",
+      "Simon Schwizer",
+      "Gregory B. Martin"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2014-07-24",
+    "pub_year": 2014,
+    "effector_names": [
+      "AvrPtoB"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato DC3000ΔavrPtoΔavrPtoB",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "native host tomato leaf infiltration (RG-PtoR, RG-prf3)",
+      "Nicotiana benthamiana Agrobacterium-mediated transient expression",
+      "Western blot in Prf-silenced N. benthamiana"
+    ],
+    "host_targets_or_substrates": [
+      "Pto",
+      "Prf"
+    ],
+    "biochemical_activity_or_function": "E3 ligase-dependent reduction of Pto abundance suppresses Pto/Prf-mediated ETI triggered via FID binding, whereas PID binding evades degradation to activate ETI",
+    "experimental_methods": [
+      "vacuum infiltration disease assay",
+      "Agrobacterium-mediated transient expression",
+      "virus-induced gene silencing (Prf)",
+      "Western blot"
+    ],
+    "key_claim": "Co-expression of tomato Pto and Prf with AvrPtoB(F173A/E3-LOF) triggers ETI-associated cell death in Nicotiana benthamiana and restores immunity in Rio Grande-PtoR tomato (requiring Prf), whereas active E3 ligase in AvrPtoB(F173A) reduces Pto abundance and suppresses cell death.",
+    "quantitative_or_control_evidence": "RG-prf3 tomato plants lacking Prf were susceptible to all strains; Western blot of Prf-silenced N. benthamiana leaves harvested 48 h post infiltration with YFP loading control showed decreased Pto abundance with WT AvrPtoB and AvrPtoB(F173A) but not E3-LOF variants; AvrPtoB1-307 with a C-terminal tag also triggered Prf-dependent cell death in N. benthamiana (Fig. S1).",
+    "section_locator": "Results, Figure 3A-C, pages 3-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC4110037",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4110037/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "co-expression of Pto and Prf with avrPtoB(F173A/E3-LOF) caused ETI-associated cell death in N. benthamiana and this response was suppressed by the presence of a functional E3 ligase in AvrPtoB(F173A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "co-expression of Pto and Prf with avrPtoB(F173A/E3-LOF) caused ETI-associated cell death in N. benthamiana and this response was suppressed by the presence of a functional E3 ligase in AvrPtoB(F173A).",
+          "page_number": 4,
+          "box": {
+            "x": 0.0915,
+            "y": 0.7662,
+            "width": 0.3971,
+            "height": 0.0559
+          },
+          "rects": [
+            {
+              "x": 0.2901,
+              "y": 0.7662,
+              "width": 0.1985,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7797,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7931,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8066,
+              "width": 0.2442,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrPtoB(F173A)",
+          "normalized": [
+            "AvrPtoB"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.0915,
+            "y": 0.7797,
+            "width": 0.1521,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.7797,
+              "width": 0.1521,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. tomato strain DC3000DavrPtoDavrPtoB",
+          "normalized": "Pseudomonas syringae pv. tomato DC3000ΔavrPtoΔavrPtoB",
+          "page_number": 5,
+          "box": {
+            "x": 0.0915,
+            "y": 0.8142,
+            "width": 0.817,
+            "height": 0.0256
+          },
+          "rects": [
+            {
+              "x": 0.7469,
+              "y": 0.8142,
+              "width": 0.1616,
+              "height": 0.0143
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8255,
+              "width": 0.1421,
+              "height": 0.0143
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Pto abundance was decreased in the presence of wild type AvrPtoB and AvrPtoB(F173A), but unaffected in the presence of the E3-LOF variants of AvrPtoB (Fig. 3C).",
+          "page_number": 4,
+          "box": {
+            "x": 0.0915,
+            "y": 0.8201,
+            "width": 0.3988,
+            "height": 0.0424
+          },
+          "rects": [
+            {
+              "x": 0.1978,
+              "y": 0.8201,
+              "width": 0.2926,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8336,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.847,
+              "width": 0.3363,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "A tomato line lacking Prf (RG-prf3) and therefore deficient in both Fen- and Pto-mediated immunity was susceptible to all strains",
+          "normalized": [
+            "Pto",
+            "Prf"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.5114,
+            "y": 0.8605,
+            "width": 0.3971,
+            "height": 0.0423
+          },
+          "rects": [
+            {
+              "x": 0.6451,
+              "y": 0.8605,
+              "width": 0.2632,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8739,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8873,
+              "width": 0.1474,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Pto can bind the FID and trigger ETI, but also that the E3 ligase domain can inhibit this Pto-mediated response just as it inhibits cell death activated by Fen binding to the FID.",
+          "page_number": 4,
+          "box": {
+            "x": 0.5114,
+            "y": 0.4694,
+            "width": 0.397,
+            "height": 0.0421
+          },
+          "rects": [
+            {
+              "x": 0.569,
+              "y": 0.4694,
+              "width": 0.3394,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.4828,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.4961,
+              "width": 0.339,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4110037-C4",
+    "paper_id": "PMC4110037",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.ppat.1004227",
+    "pmid": "25058029",
+    "pmcid": "PMC4110037",
+    "title": "Pto kinase binds two domains of AvrPtoB and its proximity to the effector E3 ligase determines if it evades degradation and activates plant immunity.",
+    "authors": [
+      "Johannes Mathieu",
+      "Simon Schwizer",
+      "Gregory B. Martin"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2014-07-24",
+    "pub_year": 2014,
+    "effector_names": [
+      "AvrPtoB"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato DC3000ΔavrPtoΔavrPtoB",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid assay (Saccharomyces cerevisiae EGY48)",
+      "in_vitro E3 ubiquitin ligase assay (E. coli-purified GST:AvrPtoB)",
+      "native host tomato leaf infiltration (RG-PtoR, RG-pto11, RG-prf3)"
+    ],
+    "host_targets_or_substrates": [
+      "Pto",
+      "Fen",
+      "ubiquitin"
+    ],
+    "biochemical_activity_or_function": "E3 ubiquitin ligase activity is retained by the non-phosphorylatable T450A mutant and suppressed only by phosphomimetic T450D; T450 phosphorylation is dispensable for Pto-mediated ETI in vivo",
+    "experimental_methods": [
+      "in vitro ubiquitination assay",
+      "Western blot (anti-ubiquitin P4D1)",
+      "LexA yeast two-hybrid assay",
+      "tomato vacuum infiltration assay"
+    ],
+    "key_claim": "Non-phosphorylatable AvrPtoB(T450A) retains E3 ubiquitin ligase activity in vitro, masks Fen interaction in yeast, suppresses Fen-mediated immunity in RG-pto11 tomato, and still activates Pto-mediated resistance in RG-PtoR tomato, demonstrating that T450 phosphorylation is not required for Pto-mediated ETI.",
+    "quantitative_or_control_evidence": "In vitro ubiquitination assay (1 μg GST:AvrPtoB, 50 nM UBE1, 100 nM UbcH5a, 2 h at 30°C) showed T450A had only slightly reduced activity whereas T450D completely lacked E3 ligase activity; all variants caused disease on RG-prf3, none caused disease on RG-PtoR, and T450A (like WT) caused disease on RG-pto11 whereas E3-LOF and T450D did not.",
+    "section_locator": "Results, Figure 4A-C, pages 4, 6-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC4110037",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4110037/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Taken together with our observation that RG-PtoR plants are able to recognize AvrPtoB(T450A), this demonstrates that Pto phosphorylation of T450 in AvrPtoB is dispensable for Pto-mediated ETI triggered by AvrPtoB.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Pto phosphorylation of T450 in AvrPtoB is dispensable for Pto-mediated ETI triggered by AvrPtoB.",
+          "page_number": 6,
+          "box": {
+            "x": 0.0915,
+            "y": 0.6979,
+            "width": 0.3988,
+            "height": 0.0286
+          },
+          "rects": [
+            {
+              "x": 0.3424,
+              "y": 0.6979,
+              "width": 0.148,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7111,
+              "width": 0.3971,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrPtoB(T450A)",
+          "normalized": [
+            "AvrPtoB"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.0915,
+            "y": 0.6979,
+            "width": 0.1101,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.6979,
+              "width": 0.1101,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. tomato strain DC3000DavrPtoDavrPtoB",
+          "normalized": "Pseudomonas syringae pv. tomato DC3000ΔavrPtoΔavrPtoB",
+          "page_number": 8,
+          "box": {
+            "x": 0.489,
+            "y": 0.1465,
+            "width": 0.2976,
+            "height": 0.0143
+          },
+          "rects": [
+            {
+              "x": 0.489,
+              "y": 0.1465,
+              "width": 0.2976,
+              "height": 0.0143
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "this effector variant had only slightly reduced E3 ligase activity compared to wild-type AvrPtoB, whereas AvrPtoB(T450D) completely lacked E3 ligase activity.",
+          "page_number": 6,
+          "box": {
+            "x": 0.0915,
+            "y": 0.1675,
+            "width": 0.3971,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.1675,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.1807,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.1939,
+              "width": 0.2219,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RG-pto11 plants were unable to recognize AvrPtoB(T450A), indicating this effector variant is still able to suppress Fen-mediated ETI",
+          "normalized": [
+            "Pto",
+            "Fen",
+            "ubiquitin"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.0915,
+            "y": 0.5788,
+            "width": 0.3971,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.38,
+              "y": 0.5788,
+              "width": 0.1086,
+              "height": 0.0154
+            },
+            {
+              "x": 0.0915,
+              "y": 0.5921,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.6053,
+              "width": 0.3048,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "AvrPtoB(T450A) was indistinguishable from wild-type AvrPtoB in that it interacted with Pto, but masked its interaction with Fen (Fig. 4A).",
+          "page_number": 4,
+          "box": {
+            "x": 0.5114,
+            "y": 0.8207,
+            "width": 0.3971,
+            "height": 0.0422
+          },
+          "rects": [
+            {
+              "x": 0.7746,
+              "y": 0.8207,
+              "width": 0.1338,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8341,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8474,
+              "width": 0.3335,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4110037-C5",
+    "paper_id": "PMC4110037",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.ppat.1004227",
+    "pmid": "25058029",
+    "pmcid": "PMC4110037",
+    "title": "Pto kinase binds two domains of AvrPtoB and its proximity to the effector E3 ligase determines if it evades degradation and activates plant immunity.",
+    "authors": [
+      "Johannes Mathieu",
+      "Simon Schwizer",
+      "Gregory B. Martin"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2014-07-24",
+    "pub_year": 2014,
+    "effector_names": [
+      "AvrPtoB"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Solanum pimpinellifolium"
+    ],
+    "assay_systems": [
+      "in_vitro kinase assay (E. coli-purified MBP fusions)",
+      "E. coli Pro-Q Diamond autophosphorylation assay",
+      "Nicotiana benthamiana Agrobacterium-mediated transient expression"
+    ],
+    "host_targets_or_substrates": [
+      "Pto",
+      "Fen",
+      "Prf"
+    ],
+    "biochemical_activity_or_function": "AvrPtoB recognition and evasion of E3 ligase degradation by Pto do not require Pto kinase activity, and Fen displays higher kinase activity than Pto under non-limiting Mn2+ conditions",
+    "experimental_methods": [
+      "in vitro kinase assay",
+      "Pro-Q Diamond phosphoprotein staining",
+      "Agrobacterium-mediated transient expression"
+    ],
+    "key_claim": "Kinase-inactive Pto(G50S) co-expressed with tomato Prf triggers ETI-associated cell death in Nicotiana benthamiana in response to wild-type AvrPtoB and AvrPtoB(F173A/E3-LOF) (but not AvrPtoB(F173A)), identically to wild-type Pto, demonstrating that Pto kinase activity is not required to resist AvrPtoB-mediated degradation.",
+    "quantitative_or_control_evidence": "At pH 6.8 with 10 mM MnCl2 (avoiding Tris-Mn2+ discoloration seen above pH 7.0), Fen showed higher kinase activity than Pto; Pro-Q staining in E. coli showed Fen autophosphorylation was approximately 2- to 4-fold higher than Pto, while Pto(G50S) showed little or no kinase activity in either assay.",
+    "section_locator": "Results, Figures 5A-B and 6, pages 6, 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC4110037",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4110037/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "demonstrating that Pto kinase activity is not required for Pto recalcitrance to AvrPtoB-mediated degradation.",
+      "fields": {
+        "key_claim": {
+          "target_text": "When co-expressed with tomato Prf, Pto(G50S) triggered ETI-associated cell death in response to AvrPtoB.",
+          "page_number": 8,
+          "box": {
+            "x": 0.0915,
+            "y": 0.3929,
+            "width": 0.3971,
+            "height": 0.0424
+          },
+          "rects": [
+            {
+              "x": 0.269,
+              "y": 0.3929,
+              "width": 0.2196,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.4064,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.4199,
+              "width": 0.061,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrPtoB",
+          "normalized": [
+            "AvrPtoB"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.1616,
+            "y": 0.3929,
+            "width": 0.0573,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.1616,
+              "y": 0.3929,
+              "width": 0.0573,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato DC3000 (Pst)",
+          "normalized": "Pseudomonas syringae pv. tomato DC3000",
+          "page_number": 1,
+          "box": {
+            "x": 0.6979,
+            "y": 0.7158,
+            "width": 0.2077,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.6979,
+              "y": 0.7158,
+              "width": 0.2077,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Fen autophosphorylation was approximately two- to four-fold higher than that of Pto.",
+          "page_number": 6,
+          "box": {
+            "x": 0.5114,
+            "y": 0.645,
+            "width": 0.397,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.5385,
+              "y": 0.645,
+              "width": 0.3698,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6582,
+              "width": 0.1468,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "we purified Pto(G50S) from E. coli and subjected it to an in vitro assay we found that it had little or no kinase activity (Fig. 5A)",
+          "normalized": [
+            "Pto",
+            "Fen",
+            "Prf"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.0915,
+            "y": 0.2985,
+            "width": 0.3971,
+            "height": 0.0424
+          },
+          "rects": [
+            {
+              "x": 0.2991,
+              "y": 0.2985,
+              "width": 0.1895,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.3119,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.3254,
+              "width": 0.1729,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "At pH 6.8 kinase activity of Fen was higher than that of Pto and this increased activity was dependent on the presence of Mn in the buffer (Fig. 5A).",
+          "page_number": 6,
+          "box": {
+            "x": 0.5114,
+            "y": 0.4195,
+            "width": 0.397,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.6332,
+              "y": 0.4195,
+              "width": 0.2752,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.4327,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.446,
+              "width": 0.2434,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  }
+]

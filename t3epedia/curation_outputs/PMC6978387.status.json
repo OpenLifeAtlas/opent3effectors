@@ -1,0 +1,11 @@
+{
+  "paper_id": "PMC6978387",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "missing_box_fields": 0,
+  "ungrounded_field_counts": {},
+  "interaction_mode": "pathogen_animal",
+  "contribution_role": "first_description_effector",
+  "notes": "Curated 5 primary_experimental claims for Citrobacter rodentium DBS100 NleB (with EHEC O111:NM R82F2 discovery MS and EPEC/Salmonella SseK1/2/3 ortholog comparisons; selected_vors_deep.json genus_hint='Salmonella' though primary system is C. rodentium DBS100). Intra-bacterial Arg-GlcNAcylation of GshB at R256 activates GshB (~1.5x in vitro/lysates) and promotes H2O2 resistance; PRIDE:PXD015752. Minor discrepancies/caveats noted: Fig 2A shows plasmid gshB(R256A) rescuing delta-gshB in H2O2 comparably to WT plasmid gshB (potential overexpression caveat); Fig 3C x-axis prints 'time (s)' instead of 'time (min)'; p.2/p.4 print '+' for '+/-' (and '1.0.+0.1'); Discussion p.4 cites 'Fig. S2B' for PDB 1GSA structure while Results p.4 assigns S2B to Salmonella growth; PDF p.9 prints 'Published: xx xx xxxx' (kept 2020-01-23 from selected_vors_deep.json)."
+}

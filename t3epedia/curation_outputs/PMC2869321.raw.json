@@ -1,0 +1,525 @@
+[
+  {
+    "claim_id": "PMC2869321-C1",
+    "paper_id": "PMC2869321",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1000898",
+    "pmid": "20485572",
+    "pmcid": "PMC2869321",
+    "title": "The Type III Effectors NleE and NleB from Enteropathogenic E. coli and OspZ from Shigella Block Nuclear Translocation of NF-κB p65",
+    "authors": [
+      "Hayley J. Newton",
+      "Jaclyn S. Pearson",
+      "Luminita Badea",
+      "Michelle Kelly",
+      "Mark Lucas",
+      "Gavan Holloway",
+      "Kylie M. Wagstaff",
+      "Michelle A. Dunstone",
+      "Joan Sloan",
+      "James C. Whisstock",
+      "James B. Kaper",
+      "Roy M. Robins-Browne",
+      "David A. Jans",
+      "Gad Frankel",
+      "Alan D. Phillips",
+      "Barbara S. Coulson",
+      "Elizabeth L. Hartland"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-05-13",
+    "pub_year": 2010,
+    "effector_names": [
+      "NleE"
+    ],
+    "bacterial_species": "Escherichia coli EPEC O127:H6 strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "native host epithelial cell infection (HeLa and Caco-2 intestinal epithelial cells)",
+      "immunofluorescence microscopy (FAS test)",
+      "ELISA",
+      "RT-qPCR"
+    ],
+    "host_targets_or_substrates": [
+      "NF-κB p65",
+      "IL-8 (IL8)"
+    ],
+    "biochemical_activity_or_function": "T3SS-delivered effector that blocks TNFα- and IL-1β-stimulated nuclear translocation of NF-κB p65 and suppresses IL-8 mRNA expression and protein secretion.",
+    "experimental_methods": [
+      "bacterial infection with deletion and complemented mutants (ΔescF, ΔespB, ΔnleE, ΔnleE(pNleE))",
+      "fluorescent actin staining (FAS) and anti-p65 immunofluorescence microscopy",
+      "IL-8 ELISA",
+      "reverse transcription qPCR"
+    ],
+    "key_claim": "During infection of HeLa and Caco-2 cells, T3SS-delivered NleE from EPEC E2348/69 inhibits TNFα- and IL-1β-stimulated NF-κB p65 nuclear translocation and suppresses IL-8 protein secretion and IL8 mRNA levels; ΔnleE loses this inhibition and complementation with pNleE restores wild-type activity.",
+    "quantitative_or_control_evidence": "p65 nuclear exclusion: mean ± SEM of 3 independent experiments in duplicate, >=100 FAS-positive cells/test (P < 0.05, one-way ANOVA vs E2348/69); IL-8 ELISA: 5 independent experiments in triplicate (P < 0.05, one-way ANOVA); IL8 RT-qPCR: 3 independent experiments in triplicate (P < 0.05, one-way ANOVA); ΔescF and ΔespB T3SS mutants served as negative controls.",
+    "section_locator": "Results, Figures 1A-B and 2A-C, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2869321",
+      "file_path": "t3epedia/downloads/PMC2869321/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "nleE mutant also showed greatly reduced inhibition of p65 nuclear transport",
+      "fields": {
+        "key_claim": {
+          "target_text": "nleE mutant also showed greatly reduced inhibition of p65 nuclear transport",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "levels of IL8 mRNA were suppressed by NleE expression",
+          "normalized": [
+            "NleE"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "wild type EPEC E2348/69",
+          "normalized": "Escherichia coli EPEC O127:H6 strain E2348/69",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "mean 6 SEM of 5 independent experiments carried out in triplicate",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "inhibited p65 transport to the nucleus",
+          "normalized": [
+            "NF-κB p65",
+            "IL-8 (IL8)"
+          ],
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "nleE mutant showed a diminished capacity to inhibit IL-8 production",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2869321-C2",
+    "paper_id": "PMC2869321",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1000898",
+    "pmid": "20485572",
+    "pmcid": "PMC2869321",
+    "title": "The Type III Effectors NleE and NleB from Enteropathogenic E. coli and OspZ from Shigella Block Nuclear Translocation of NF-κB p65",
+    "authors": [
+      "Hayley J. Newton",
+      "Jaclyn S. Pearson",
+      "Luminita Badea",
+      "Michelle Kelly",
+      "Mark Lucas",
+      "Gavan Holloway",
+      "Kylie M. Wagstaff",
+      "Michelle A. Dunstone",
+      "Joan Sloan",
+      "James C. Whisstock",
+      "James B. Kaper",
+      "Roy M. Robins-Browne",
+      "David A. Jans",
+      "Gad Frankel",
+      "Alan D. Phillips",
+      "Barbara S. Coulson",
+      "Elizabeth L. Hartland"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-05-13",
+    "pub_year": 2010,
+    "effector_names": [
+      "NleE"
+    ],
+    "bacterial_species": "Escherichia coli EPEC O127:H6 strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell transient transfection (pEGFP-C2 fusions)",
+      "immunofluorescence microscopy",
+      "dual-luciferase reporter assay"
+    ],
+    "host_targets_or_substrates": [
+      "NF-κB p65",
+      "c-Rel"
+    ],
+    "biochemical_activity_or_function": "Selectively blocks TNFα-induced nuclear translocation of NF-κB transcriptional activators p65 and c-Rel and suppresses NF-κB reporter activity without blocking p50, STAT1, or STAT2 nuclear import.",
+    "experimental_methods": [
+      "transient transfection",
+      "anti-p65/c-Rel/p50/STAT1/STAT2 immunofluorescence microscopy",
+      "dual-luciferase reporter assays (NF-κB-Luc, ISRE-Luc)"
+    ],
+    "key_claim": "Ectopically expressed GFP-NleE in HeLa cells is sufficient to block TNFα-induced nuclear translocation of p65 and c-Rel and suppress NF-κB-dependent luciferase activation, while sparing p50 nuclear localization and IFNα-stimulated STAT1/STAT2 nuclear translocation and ISRE-Luc activity.",
+    "quantitative_or_control_evidence": "p65/c-Rel/p50 and STAT1/2 nuclear exclusion: mean ± SEM of 3 independent experiments in duplicate, >=100 GFP-positive cells/test (p65/c-Rel P = 0.0005, unpaired two-tailed t-test vs GFP alone); NF-κB-Luc P < 0.05 (one-way ANOVA, triplicate wells); STAT1/2 ISRE-Luc P > 0.05 (3 independent experiments in triplicate).",
+    "section_locator": "Results, Figures 3A-D and 4A-C, pages 2-3, 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2869321",
+      "file_path": "t3epedia/downloads/PMC2869321/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "NleE blocked nuclear translocation of c-Rel in response to",
+      "fields": {
+        "key_claim": {
+          "target_text": "NleE blocked nuclear translocation of c-Rel in response to",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "GFP-NleE",
+          "normalized": [
+            "NleE"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "EPEC E2348/69",
+          "normalized": "Escherichia coli EPEC O127:H6 strain E2348/69",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "P = 0.0005 (unpaired, two-tailed t-test)",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "p50 nuclear localization was unaffected",
+          "normalized": [
+            "NF-κB p65",
+            "c-Rel"
+          ],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "NleE also had no impact on STAT1/2 activation using a ISRE-Luc luciferase reporter",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2869321-C3",
+    "paper_id": "PMC2869321",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1000898",
+    "pmid": "20485572",
+    "pmcid": "PMC2869321",
+    "title": "The Type III Effectors NleE and NleB from Enteropathogenic E. coli and OspZ from Shigella Block Nuclear Translocation of NF-κB p65",
+    "authors": [
+      "Hayley J. Newton",
+      "Jaclyn S. Pearson",
+      "Luminita Badea",
+      "Michelle Kelly",
+      "Mark Lucas",
+      "Gavan Holloway",
+      "Kylie M. Wagstaff",
+      "Michelle A. Dunstone",
+      "Joan Sloan",
+      "James C. Whisstock",
+      "James B. Kaper",
+      "Roy M. Robins-Browne",
+      "David A. Jans",
+      "Gad Frankel",
+      "Alan D. Phillips",
+      "Barbara S. Coulson",
+      "Elizabeth L. Hartland"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-05-13",
+    "pub_year": 2010,
+    "effector_names": [
+      "NleE",
+      "OspZ"
+    ],
+    "bacterial_species": "Escherichia coli EHEC O157:H7 strain EDL933; Citrobacter rodentium strain ICC169; Shigella boydii serotype 4 strain SBA1384; Shigella flexneri serotype 6 strain 0106164; Shigella flexneri serotype 2a strain 2104",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa cell transient transfection (GFP fusions)",
+      "dual-luciferase reporter assay",
+      "immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "NF-κB p65"
+    ],
+    "biochemical_activity_or_function": "Conserved NF-κB inhibition across full-length NleE and OspZ homologs requiring the C-terminal 36 amino acids (which are necessary but not sufficient).",
+    "experimental_methods": [
+      "heterologous homolog transient transfection",
+      "truncation mutagenesis (GFP-NleE1-188, GFP-NleE188-224)",
+      "NF-κB dual-luciferase reporter assay",
+      "anti-p65 immunofluorescence microscopy"
+    ],
+    "key_claim": "NleE from EHEC O157:H7 and C. rodentium and full-length OspZ from S. boydii and S. flexneri 6 inhibit NF-κB activation and p65 nuclear translocation in HeLa cells, whereas the naturally C-terminally truncated OspZ from S. flexneri 2a (missing 36 aa), GFP-NleE1-188, and GFP-NleE188-224 lack inhibitory activity.",
+    "quantitative_or_control_evidence": "NF-κB-Luc fold increase: mean ± SEM of 3 independent experiments performed in triplicate (P < 0.05, one-way ANOVA vs GFP-NleE stimulated with TNFα for 30 min); three additional clinical isolates of S. flexneri 2a all encoded truncated OspZ.",
+    "section_locator": "Results, Figure 5A-C, pages 3-4, 7; Table 1, page 14",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2869321",
+      "file_path": "t3epedia/downloads/PMC2869321/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "OspZ from S. flexneri serogroup 2a which carries a 36 amino acid truncation at the C-terminus",
+      "fields": {
+        "key_claim": {
+          "target_text": "OspZ from S. flexneri serogroup 2a which carries a 36 amino acid truncation at the C-terminus",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "GFP-NleE and GFP-OspZ",
+          "normalized": [
+            "NleE",
+            "OspZ"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "EHEC O157:H7 EDL933",
+          "normalized": "Escherichia coli EHEC O157:H7 strain EDL933; Citrobacter rodentium strain ICC169; Shigella boydii serotype 4 strain SBA1384; Shigella flexneri serotype 6 strain 0106164; Shigella flexneri serotype 2a strain 2104",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "GFP-NleE188-224 did not inhibit NF-kB activation",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "did not block p65 nuclear translocation",
+          "normalized": [
+            "NF-κB p65"
+          ],
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "full length OspZ from S. boydii and S. flexneri serogroup 6 inhibited NF-kB activation",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2869321-C4",
+    "paper_id": "PMC2869321",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1000898",
+    "pmid": "20485572",
+    "pmcid": "PMC2869321",
+    "title": "The Type III Effectors NleE and NleB from Enteropathogenic E. coli and OspZ from Shigella Block Nuclear Translocation of NF-κB p65",
+    "authors": [
+      "Hayley J. Newton",
+      "Jaclyn S. Pearson",
+      "Luminita Badea",
+      "Michelle Kelly",
+      "Mark Lucas",
+      "Gavan Holloway",
+      "Kylie M. Wagstaff",
+      "Michelle A. Dunstone",
+      "Joan Sloan",
+      "James C. Whisstock",
+      "James B. Kaper",
+      "Roy M. Robins-Browne",
+      "David A. Jans",
+      "Gad Frankel",
+      "Alan D. Phillips",
+      "Barbara S. Coulson",
+      "Elizabeth L. Hartland"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-05-13",
+    "pub_year": 2010,
+    "effector_names": [
+      "NleE",
+      "OspZ"
+    ],
+    "bacterial_species": "Escherichia coli EPEC O127:H6 strain E2348/69; Shigella flexneri serotype 6 strain 0106164",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell transient transfection",
+      "EPEC bacterial infection (T3SS delivery of NleE6A)",
+      "NF-κB dual-luciferase reporter assay",
+      "immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "NF-κB p65"
+    ],
+    "biochemical_activity_or_function": "Requires the conserved C-terminal six-residue IDSY(M/I)K motif (residues 209-214) within interchangeable C-terminal domains of NleE and OspZ to inhibit NF-κB activation.",
+    "experimental_methods": [
+      "C-terminal truncation and internal deletion mutagenesis",
+      "alanine scanning mutagenesis (NleE6A and single mutants I209A-K214A)",
+      "chimeric domain swapping (NleE-OspZcterm, OspZ-NleEcterm)",
+      "NF-κB dual-luciferase reporter assay"
+    ],
+    "key_claim": "The C-terminal six-amino-acid motif IDSY(M/I)K (residues 209-214) is essential for NF-κB inhibition by both EPEC NleE (IDSYMK) and S. flexneri 6 OspZ (IDSYIK): deletion or 6-alanine substitution (GFP-NleE6A and T3SS-delivered NleE6A) abolishes activity, single-residue alanine substitutions retain inhibition, and swapping the C-terminal ~40-46 residues yields functional chimeras.",
+    "quantitative_or_control_evidence": "Truncated NleE1-214 retained full activity while NleE1-208 was inactive; NF-κB-Luc assays are mean ± SEM of at least 3 independent experiments in triplicate (P < 0.05, one-way ANOVA vs WT GFP-NleE or GFP-OspZ); Jpred confirmed preserved alpha-helical prediction for NleE6A; anti-GFP blot verified comparable expression (Fig. S3).",
+    "section_locator": "Results, Figure 6A-E, pages 4-6, 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2869321",
+      "file_path": "t3epedia/downloads/PMC2869321/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "truncated NleE1-214, inhibited NF-kB activation to the same degree as full length NleE, truncated NleE1-208 was inactive",
+      "fields": {
+        "key_claim": {
+          "target_text": "truncated NleE1-214, inhibited NF-kB activation to the same degree as full length NleE, truncated NleE1-208 was inactive",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "NleE-OspZcterm and OspZ-NleEcterm",
+          "normalized": [
+            "NleE",
+            "OspZ"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "S. flexneri 0106164",
+          "normalized": "Escherichia coli EPEC O127:H6 strain E2348/69; Shigella flexneri serotype 6 strain 0106164",
+          "page_number": 14
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "mean 6 SEM of at least 3 independent experiments performed in triplicate",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NleE6A delivered by the T3SS during infection was also unable to inhibit p65 nuclear translocation",
+          "normalized": [
+            "NF-κB p65"
+          ],
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "motif IDSYMK was critical for NleE function",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2869321-C5",
+    "paper_id": "PMC2869321",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1000898",
+    "pmid": "20485572",
+    "pmcid": "PMC2869321",
+    "title": "The Type III Effectors NleE and NleB from Enteropathogenic E. coli and OspZ from Shigella Block Nuclear Translocation of NF-κB p65",
+    "authors": [
+      "Hayley J. Newton",
+      "Jaclyn S. Pearson",
+      "Luminita Badea",
+      "Michelle Kelly",
+      "Mark Lucas",
+      "Gavan Holloway",
+      "Kylie M. Wagstaff",
+      "Michelle A. Dunstone",
+      "Joan Sloan",
+      "James C. Whisstock",
+      "James B. Kaper",
+      "Roy M. Robins-Browne",
+      "David A. Jans",
+      "Gad Frankel",
+      "Alan D. Phillips",
+      "Barbara S. Coulson",
+      "Elizabeth L. Hartland"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-05-13",
+    "pub_year": 2010,
+    "effector_names": [
+      "NleB",
+      "NleE",
+      "OspZ"
+    ],
+    "bacterial_species": "Escherichia coli EPEC O127:H6 strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell transient transfection",
+      "EPEC ΔPP4/IE6 double island mutant infection",
+      "dual-luciferase reporter assay (NF-κB-Luc, AP-1-Luc)",
+      "immunofluorescence microscopy",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "NF-κB p65",
+      "IκBα"
+    ],
+    "biochemical_activity_or_function": "NleB selectively suppresses TNFα-induced (but not IL-1β-induced) NF-κB activation, p65 nuclear translocation, and IκB degradation, whereas NleE and OspZ suppress both TNFα and IL-1β pathways; neither NleE nor NleB blocks AP-1 activation.",
+    "experimental_methods": [
+      "transient transfection comparing NleE, NleB, NleH1, NleH2, and NleD",
+      "EPEC ΔPP4/IE6 double island deletion and complementation (pNleE, pNleB)",
+      "NF-κB-Luc and AP-1-Luc reporter assays",
+      "anti-IκBα immunoblotting (0-30 min time course)"
+    ],
+    "key_claim": "EPEC NleB inhibits TNFα-induced—but not IL-1β-induced—NF-κB activation, p65 nuclear translocation, and IκB degradation both when ectopically expressed and when T3SS-delivered by ΔPP4/IE6(pNleB), whereas NleE and full-length OspZ inhibit both TNFα and IL-1β responses; neither NleE nor NleB inhibits PMA-stimulated AP-1 activation.",
+    "quantitative_or_control_evidence": "NF-κB-Luc, IL-1β-Luc, and AP-1-Luc assays: mean ± SEM of at least 3 independent experiments in triplicate (TNFα/IL-1β P < 0.05; AP-1 P > 0.05, one-way ANOVA); p65 exclusion IF: 3 independent experiments in duplicate, >=100 cells/test (TNFα P < 0.0005, unpaired two-tailed t-test); NleD served as inactive effector control; IκB degradation blots used anti-p65 as loading control.",
+    "section_locator": "Results, Figures 7A-D, 8A-B, and 9A-C, pages 7, 9-13",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2869321",
+      "file_path": "t3epedia/downloads/PMC2869321/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "GFP-NleB had no effect on NF-kB activation stimulated by IL-1b",
+      "fields": {
+        "key_claim": {
+          "target_text": "GFP-NleB had no effect on NF-kB activation stimulated by IL-1b",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "GFP-NleE and GFP-OspZ inhibited IkB degradation",
+          "normalized": [
+            "NleB",
+            "NleE",
+            "OspZ"
+          ],
+          "page_number": 11
+        },
+        "bacterial_species": {
+          "target_text": "EPEC E2348/69",
+          "normalized": "Escherichia coli EPEC O127:H6 strain E2348/69",
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Neither NleE nor NleB inhibited AP-1 activation by phorbol 12-",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GFP-NleB inhibited IkB degradation in response to TNFa only",
+          "normalized": [
+            "NF-κB p65",
+            "IκBα"
+          ],
+          "page_number": 11
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "only NleE was effective in response to IL",
+          "page_number": 11
+        }
+      }
+    }
+  }
+]

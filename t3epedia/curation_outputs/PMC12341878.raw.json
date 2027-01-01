@@ -1,0 +1,454 @@
+[
+  {
+    "claim_id": "PMC12341878-C1",
+    "paper_id": "PMC12341878",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/ismejo/wraf145",
+    "pmid": "40632106",
+    "pmcid": "PMC12341878",
+    "title": "Endophytic commensal bacteria capitalize on the AvrPto-FER pathway to enhance proliferation during early stages of pathogen invasion.",
+    "authors": [
+      "Yi Zhang",
+      "Dan Hu",
+      "Hong-xia Sun",
+      "Jia Chen",
+      "Jia-hao Yang",
+      "Xin-mei Li",
+      "Xiu-shan Li",
+      "Yan Chen",
+      "Feng Yu"
+    ],
+    "journal": "The ISME Journal",
+    "pub_date": "2025-01-01",
+    "pub_year": 2025,
+    "effector_names": [
+      "AvrPto"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000 (and effectorless mutant DC3000Δ28E)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 gnotobiotic agar-plate spray inoculation",
+      "Arabidopsis mutant panel (fer-4, fls2, bak1-4)",
+      "16S rRNA amplicon sequencing (v5/v6, 799F/1193R)"
+    ],
+    "host_targets_or_substrates": [
+      "FER (FERONIA receptor kinase)"
+    ],
+    "biochemical_activity_or_function": "Effector-dependent early recruitment/proliferation of endophytic commensal bacteria via FER during Pst DC3000 invasion",
+    "experimental_methods": [
+      "synthetic commensal community CFU enumeration",
+      "selective antibiotic subtraction plating",
+      "16S rRNA amplicon sequencing (QIIME2/DADA2)"
+    ],
+    "key_claim": "Invasion of Arabidopsis thaliana Col-0 leaves by Pst DC3000 (or Psm ES4326) induces rapid (<24 h) proliferation of a 3-strain non-pathogenic endophytic community (Bacillus sp. C3, Micrococcus sp. C5, Blastomonas sp. C10) that alleviates chlorosis and slows Pst DC3000 growth; this response does not occur with effector-depleted DC3000Δ28E or Nitrobacter sp. C2, is lost in fer-4 (where basal endophytic load is ~10,000-fold higher), and remains intact in fls2 and bak1-4.",
+    "quantitative_or_control_evidence": "Col-0 commensal population rapidly proliferates <24 h after Pst DC3000/Psm ES4326 (10^6 CFU/mL) vs unaffected by DC3000Δ28E or Nitrobacter sp. C2 (Fig. 1D–E); Pst DC3000 ~100-fold/day attenuated by commensal pre-conditioning (Fig. 1F, P<0.001); fer-4 basal commensal load ~10,000× Col-0 with no pathogen response (Fig. 2B–C); 16S profiling (PRJCA038564/CRA025116) shows Alphaproteobacteria/Gammaproteobacteria increase and Firmicutes/Betaproteobacteria decrease in Col-0 vs minor shift in fer-4 (Fig. 2F).",
+    "section_locator": "Results, Figures 1A–F and 2A–F, pages 4–7",
+    "data_accessions_or_code": [
+      "BioProject:PRJCA038564",
+      "GSA:CRA025116",
+      "GenBase:CAA108190.1-CAA108211.1"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC12341878",
+      "file_path": "t3epedia/downloads/PMC12341878/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "fer-4 plants have lost the ability to recruit pre-existing commensal bacteria in response to pathogen invasion",
+      "fields": {
+        "key_claim": {
+          "target_text": "fer-4 plants have lost the ability to recruit pre-existing commensal bacteria in response to pathogen invasion",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "AvrPto",
+          "normalized": [
+            "AvrPto"
+          ],
+          "page_number": 1
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv.tomato DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000 (and effectorless mutant DC3000Δ28E)",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the growth of the commensal community was not significantly affected (Fig. 1E).",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "specifically relies on FER.",
+          "normalized": [
+            "FER (FERONIA receptor kinase)"
+          ],
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12341878-C2",
+    "paper_id": "PMC12341878",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/ismejo/wraf145",
+    "pmid": "40632106",
+    "pmcid": "PMC12341878",
+    "title": "Endophytic commensal bacteria capitalize on the AvrPto-FER pathway to enhance proliferation during early stages of pathogen invasion.",
+    "authors": [
+      "Yi Zhang",
+      "Dan Hu",
+      "Hong-xia Sun",
+      "Jia Chen",
+      "Jia-hao Yang",
+      "Xin-mei Li",
+      "Xiu-shan Li",
+      "Yan Chen",
+      "Feng Yu"
+    ],
+    "journal": "The ISME Journal",
+    "pub_date": "2025-01-01",
+    "pub_year": 2025,
+    "effector_names": [
+      "AvrPto"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "ColabFold structure prediction (28 effectors × FER)",
+      "Saccharomyces cerevisiae AH109 yeast two-hybrid",
+      "Nicotiana benthamiana luciferase complementation",
+      "in vitro GST pull-down",
+      "Arabidopsis pACTIN2::avrPto Co-IP"
+    ],
+    "host_targets_or_substrates": [
+      "FER-KD (FERONIA kinase domain, residues 518–816)"
+    ],
+    "biochemical_activity_or_function": "Direct physical interaction between AvrPto and the kinase domain of host receptor-like kinase FER",
+    "experimental_methods": [
+      "ColabFold modeling (AvrPto PDB:2QKW, FER-KD PDB:7XDV)",
+      "yeast two-hybrid (SD/-Leu-Trp-His)",
+      "split-luciferase complementation imaging",
+      "GST pull-down",
+      "anti-myc Co-IP"
+    ],
+    "key_claim": "Pst DC3000 reduces FER Y648 phosphorylation in Col-0 leaves compared to mock and effector-depleted DC3000Δ28E (Fig. 3A: 0.3 vs 1.0 and 0.8), and the effector AvrPto directly interacts with the FER kinase domain (FER-KD, residues 518–816), confirmed by ColabFold screening (12/28 effectors with pLDDT >70), yeast two-hybrid, Nicotiana benthamiana luciferase complementation, GST pull-down, and Co-IP in pACTIN2::avrPto Arabidopsis.",
+    "quantitative_or_control_evidence": "Fig. 3A anti-FERpY648 densitometry: Mock 1.0, Pst DC3000 0.3, DC3000Δ28E 0.8; 12/28 effectors scored pLDDT >70; Pto vs FER-KD RMSD 0.547 Å; interaction confirmed across Y2H (Fig. S5B), LCA (Fig. 3C), GST pull-down (Fig. 3D), and Co-IP (Fig. 3E).",
+    "section_locator": "Results ('AvrPto secreted by Pst DC3000 interacts with FER and inhibits its kinase activity'), Figure 3A–E, pages 7–8",
+    "data_accessions_or_code": [
+      "PDB:2QKW",
+      "PDB:7XDV"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC12341878",
+      "file_path": "t3epedia/downloads/PMC12341878/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Luciferase complementation assays in N. benthamiana confirmed that AvrPto interacts with FER (Fig. 3C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "AvrPto showed a strong interaction with FER (Fig. S5B).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "AvrPto",
+          "normalized": [
+            "AvrPto"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Pst DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "with a root mean square deviation of 0.547 Å (Fig. S5C).",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "AvrPto-GST and His-tagged FER-KD (Fig. 3D).",
+          "normalized": [
+            "FER-KD (FERONIA kinase domain, residues 518–816)"
+          ],
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12341878-C3",
+    "paper_id": "PMC12341878",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/ismejo/wraf145",
+    "pmid": "40632106",
+    "pmcid": "PMC12341878",
+    "title": "Endophytic commensal bacteria capitalize on the AvrPto-FER pathway to enhance proliferation during early stages of pathogen invasion.",
+    "authors": [
+      "Yi Zhang",
+      "Dan Hu",
+      "Hong-xia Sun",
+      "Jia Chen",
+      "Jia-hao Yang",
+      "Xin-mei Li",
+      "Xiu-shan Li",
+      "Yan Chen",
+      "Feng Yu"
+    ],
+    "journal": "The ISME Journal",
+    "pub_date": "2025-01-01",
+    "pub_year": 2025,
+    "effector_names": [
+      "AvrPto"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "in vitro FER-KD autophosphorylation assay",
+      "Arabidopsis pACTIN2::avrPto in vivo phosphorylation assay ± RALF1"
+    ],
+    "host_targets_or_substrates": [
+      "FER (Y648, S701 phosphorylation sites)",
+      "FER-KD"
+    ],
+    "biochemical_activity_or_function": "Dose-dependent kinase inhibition of FER autophosphorylation in vitro and suppression of basal and RALF1-induced FER phosphorylation in vivo",
+    "experimental_methods": [
+      "in vitro kinase assay (anti-pSer/Thr immunoblot)",
+      "in vivo phosphospecific immunoblotting (anti-FERpY648, anti-FERpS701)",
+      "200 nM RALF1 stimulation"
+    ],
+    "key_claim": "AvrPto inhibits FER kinase activity both in vitro—reducing FER-KD autophosphorylation in a dose-dependent manner (Fig. 3F densitometry: 1.0 down to 0.2 across 2–20 μM AvrPto)—and in vivo in pACTIN2::avrPto Arabidopsis seedlings, lowering Y648 and S701 phosphorylation even upon stimulation with 200 nM RALF1.",
+    "quantitative_or_control_evidence": "Fig. 3F anti-pSer/Thr densitometry: 0.0 (-ATP), 1.0 (+ATP, no AvrPto), 0.6, 0.5, 0.4, 0.3, 0.2 with increasing AvrPto (Methods: 2–20 μM). Fig. 3G in vivo: anti-FERpY648 Col-0 Mock 1.0 / RALF1 1.2 vs pACTIN2::avrPto Mock 0.5 / RALF1 0.5; anti-FERpS701 Col-0 Mock 1.0 / RALF1 1.2 vs pACTIN2::avrPto Mock 0.4 / RALF1 0.3 (n=3 independent experiments).",
+    "section_locator": "Results, Figure 3F–G, pages 7–8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC12341878",
+      "file_path": "t3epedia/downloads/PMC12341878/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "even when using the FER activator RALF1, a peptide known to trigger the phosphorylation of FER [56] (Fig. 3G).",
+      "fields": {
+        "key_claim": {
+          "target_text": "These results demonstrate that AvrPto inhibits the kinase activity of FER.",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "AvrPto",
+          "normalized": [
+            "AvrPto"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Pst DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The phosphorylation of Y648 and S701 of FER was detected in 7-day-old pACTIN2::avrPto seedlings.",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "FER-KD",
+          "normalized": [
+            "FER (Y648, S701 phosphorylation sites)",
+            "FER-KD"
+          ],
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12341878-C4",
+    "paper_id": "PMC12341878",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/ismejo/wraf145",
+    "pmid": "40632106",
+    "pmcid": "PMC12341878",
+    "title": "Endophytic commensal bacteria capitalize on the AvrPto-FER pathway to enhance proliferation during early stages of pathogen invasion.",
+    "authors": [
+      "Yi Zhang",
+      "Dan Hu",
+      "Hong-xia Sun",
+      "Jia Chen",
+      "Jia-hao Yang",
+      "Xin-mei Li",
+      "Xiu-shan Li",
+      "Yan Chen",
+      "Feng Yu"
+    ],
+    "journal": "The ISME Journal",
+    "pub_date": "2025-01-01",
+    "pub_year": 2025,
+    "effector_names": [
+      "AvrPto"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000 (ΔavrPto and D28E(avrPto))",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 leaf infiltration (in vivo FER phosphorylation)",
+      "Arabidopsis thaliana Col-0 agar-plate spray inoculation (commensal CFU assay)"
+    ],
+    "host_targets_or_substrates": [
+      "FER (Y648 phosphorylation)"
+    ],
+    "biochemical_activity_or_function": "AvrPto is required in Pst DC3000 to suppress host FER phosphorylation and trigger rapid proliferation of endophytic commensal bacteria",
+    "experimental_methods": [
+      "isogenic deletion (DC3000(ΔavrPto)) and effector re-introduction (D28E(avrPto))",
+      "anti-FERpY648 immunoblotting",
+      "commensal CFU quantification"
+    ],
+    "key_claim": "Deleting avrPto in Pst DC3000 (DC3000(ΔavrPto)) restores FER Y648 phosphorylation in Col-0 leaves relative to wild-type Pst DC3000 (Fig. 3H: 0.7 vs 0.4; mock 1.0), whereas re-introducing avrPto into effector-depleted D28E (D28E(avrPto)) lowers FER phosphorylation (0.6 vs 0.9 for DC3000Δ28E), and DC3000(ΔavrPto) triggers significantly less commensal proliferation than wild-type Pst DC3000 at 4 and 5 dpi.",
+    "quantitative_or_control_evidence": "Fig. 3H anti-FERpY648 densitometry: Mock 1.0, Pst DC3000 0.4, DC3000(ΔavrPto) 0.7, DC3000Δ28E 0.9, D28E(avrPto) 0.6. Fig. 3I: relative commensal levels significantly lower for DC3000(ΔavrPto) vs Pst DC3000 at 4 and 5 dpi (two-sided Student's t test, * P < 0.05; n=3 experiments).",
+    "section_locator": "Results, Figure 3H–I, pages 7–8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC12341878",
+      "file_path": "t3epedia/downloads/PMC12341878/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "higher level of FER phosphorylation, indicating that Pst DC3000 employs AvrPto to inhibit FER activation within the leaves (Fig. 3H).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the population of commensal bacteria was significantly decreased when the leaves were sprayed with DC3000(ΔavrPto) (Fig. 3I).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "DC3000(ΔavrPto)",
+          "normalized": [
+            "AvrPto"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Pst DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000 (ΔavrPto and D28E(avrPto))",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "FER is phosphorylated following treatment with DC3000(ΔavrPto) and D28E(avrPto)",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC12341878-C5",
+    "paper_id": "PMC12341878",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/ismejo/wraf145",
+    "pmid": "40632106",
+    "pmcid": "PMC12341878",
+    "title": "Endophytic commensal bacteria capitalize on the AvrPto-FER pathway to enhance proliferation during early stages of pathogen invasion.",
+    "authors": [
+      "Yi Zhang",
+      "Dan Hu",
+      "Hong-xia Sun",
+      "Jia Chen",
+      "Jia-hao Yang",
+      "Xin-mei Li",
+      "Xiu-shan Li",
+      "Yan Chen",
+      "Feng Yu"
+    ],
+    "journal": "The ISME Journal",
+    "pub_date": "2025-01-01",
+    "pub_year": 2025,
+    "effector_names": [
+      "AvrPto"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Arabidopsis pharmacological inhibitor assay (reversine, lavendustin A)",
+      "Arabidopsis genetic mutant panel (fer-4/FERP740A, fer-4/FERWT, pACTIN2::avrPto, fec, eds1-22, ripk/Ler, rbohD)"
+    ],
+    "host_targets_or_substrates": [
+      "FER",
+      "RIPK",
+      "RBOHD"
+    ],
+    "biochemical_activity_or_function": "AvrPto-mediated suppression of FER kinase activity and the PTI FER/RIPK–RBOHD signaling module permits early commensal proliferation",
+    "experimental_methods": [
+      "ATP-competitive FER inhibitor pretreatment (5 μM reversine, lavendustin A)",
+      "allosteric kinase-impaired FERP740A complementation test",
+      "commensal CFU proliferation assays (3–5 dpi)"
+    ],
+    "key_claim": "Early commensal proliferation in response to Pst DC3000 requires FER kinase activity (blunted by 5 μM reversine or lavendustin A, abolished in dimerization/kinase-impaired fer-4/FERP740A and constitutive pACTIN2::avrPto lines, restored in fer-4/FERWT) and operates via the PTI FER/RIPK–RBOHD module (abolished in fec and rbohD, partially reduced in ripk/Ler, intact in ETI mutant eds1-22).",
+    "quantitative_or_control_evidence": "Significant suppression at 4–5 dpi by reversine/lavendustin A (Fig. 4A, ** P<0.01, *** P<0.001), fer-4/FERP740A (Fig. 4B), and pACTIN2::avrPto (Fig. 4D); fec shows no response while eds1-22 responds (Fig. 5B, * P<0.05, *** P<0.001); ripk/Ler shows partial reduction (Fig. 5D, * P<0.05, ** P<0.01); rbohD abolishes response (Fig. 5F, *** P<0.001); n=3 biological replicates.",
+    "section_locator": "Results, Figures 4A–D and 5A–F, pages 7–10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC12341878",
+      "file_path": "t3epedia/downloads/PMC12341878/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "In the rbohD mutant, commensal bacteria did not respond to Pst DC3000 invasion (Fig. 5F), indicating that RBOHD is indeed required for this response.",
+      "fields": {
+        "key_claim": {
+          "target_text": "In the rbohD mutant, commensal bacteria did not respond to Pst DC3000 invasion (Fig. 5F)",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "pACTIN2::avrPto",
+          "normalized": [
+            "AvrPto"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Pst DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the commensal bacteria in fer-4/FERP740A plants showed no response to Pst DC3000, paralleling the response in fer-4 (Fig. 4B).",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the commensal bacteria in the fec mutant exhibited no significant reaction to Pst DC3000 invasion",
+          "normalized": [
+            "FER",
+            "RIPK",
+            "RBOHD"
+          ],
+          "page_number": 8
+        }
+      }
+    }
+  }
+]

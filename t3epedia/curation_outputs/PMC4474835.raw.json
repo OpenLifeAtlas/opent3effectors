@@ -1,0 +1,307 @@
+[
+  {
+    "claim_id": "PMC4474835-C1",
+    "paper_id": "PMC4474835",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1004945",
+    "pmid": "26090668",
+    "pmcid": "PMC4474835",
+    "title": "The Role of ExoS in Dissemination of Pseudomonas aeruginosa during Pneumonia.",
+    "authors": [
+      "Stephanie M. Rangel",
+      "Maureen H. Diaz",
+      "Claire A. Knoten",
+      "Angelica Zhang",
+      "Alan R. Hauser"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2015-06-19",
+    "pub_year": 2015,
+    "effector_names": ["ExoS"],
+    "bacterial_species": "Pseudomonas aeruginosa strain PA99 (PA99Sbla derivative)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["mouse model of acute pneumonia (BALB/c)", "flow cytometry with CCF2-AM reporter", "in situ TissueFAXS/TissueQuest lung section cytometry"],
+    "host_targets_or_substrates": ["neutrophils (Gr1+ CD11b+)", "type I pneumocytes (caveolin-1+)"],
+    "biochemical_activity_or_function": "Injected via the T3SS sequentially into phagocytes (mainly neutrophils) early during pneumonia and subsequently into alveolar type I pneumocytes.",
+    "experimental_methods": ["TEM-1 beta-lactamase CCF2-AM translocation assay", "flow cytometry", "in situ tissue cytometry", "immunofluorescence"],
+    "key_claim": "During acute pneumonia in BALB/c mice caused by P. aeruginosa PA99Sbla, ExoS is injected primarily into neutrophils/phagocytes early in infection (6-12 h) and increasingly into type I pneumocytes at 18 and 23 h post-infection, whereas type II pneumocytes are minimally injected.",
+    "quantitative_or_control_evidence": "By 24 h, approximately 15% of recovered lung neutrophils were ExoS-injected (flow cytometry, n=3 mice/time point, Fig. 1); in lung sections (>=8 sections from >=4 mice/condition, Fig. 2A), type I pneumocytes rose significantly from 12 h to 18 and 23 h (median ~40% of injected cells at 23 h) while phagocytes remained high and type II pneumocytes stayed near 0%.",
+    "section_locator": "Results, Figures 1 and 2A-B, pages 3-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC4474835-C1",
+      "paper_id": "PMC4474835",
+      "file_path": "t3epedia/downloads/PMC4474835/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "relatively few type I pneumocytes were injected at 12 hr post-infection, but this cell type became increasingly injected at 18 and 23 hr post-infection (Fig 2A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "relatively few type I pneumocytes were injected at 12 hr post-infection, but this cell type became increasingly injected at 18 and 23 hr post-infection (Fig 2A).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "ExoS",
+          "normalized": ["ExoS"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "PA99Sbla",
+          "normalized": "Pseudomonas aeruginosa strain PA99 (PA99Sbla derivative)",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "By 24 hr post-infection, approximately 15% of recovered neutrophils were injected with ExoS.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4474835-C2",
+    "paper_id": "PMC4474835",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1004945",
+    "pmid": "26090668",
+    "pmcid": "PMC4474835",
+    "title": "The Role of ExoS in Dissemination of Pseudomonas aeruginosa during Pneumonia.",
+    "authors": [
+      "Stephanie M. Rangel",
+      "Maureen H. Diaz",
+      "Claire A. Knoten",
+      "Angelica Zhang",
+      "Alan R. Hauser"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2015-06-19",
+    "pub_year": 2015,
+    "effector_names": ["ExoS"],
+    "bacterial_species": "Pseudomonas aeruginosa strain PA99 (PA99Sbla and catalytic mutant derivatives)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["mouse model of acute pneumonia (BALB/c)", "in situ TissueFAXS/TissueQuest lung section cytometry", "CCF2-AM beta-lactamase translocation assay"],
+    "host_targets_or_substrates": ["type I pneumocytes (caveolin-1+)"],
+    "biochemical_activity_or_function": "Forms expanding discrete clusters of injected type I pneumocytes (fields of cell injection, FOCI) dependent on its ADP-ribosyltransferase (ADPRT) activity.",
+    "experimental_methods": ["catalytic site mutagenesis (R146A, E379A/E381A)", "in situ TissueFAXS imaging", "area morphometry"],
+    "key_claim": "ExoS-injected type I pneumocytes cluster into discrete fields of cell injection (FOCI) that expand and coalesce from 12 to 23 h post-infection, and rapid FOCI expansion requires ExoS ADPRT activity (Glu379/Glu381).",
+    "quantitative_or_control_evidence": "FOCI area increased significantly from 12 h to 23 h in PA99Sbla-infected lungs (Fig. 4B); at matched lung CFUs at 23 h (S6 Fig), ADPRT-deficient PA99S(E379A/E381A)bla and PA99S(R146A/E379A/E381A)bla formed smaller, distinct FOCI (overall ANOVA P = 0.05; pairwise comparisons nonsignificant).",
+    "section_locator": "Results, Figures 3, 4A-C, and 5A-F, pages 5-7, 11-12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC4474835-C2",
+      "paper_id": "PMC4474835",
+      "file_path": "t3epedia/downloads/PMC4474835/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "These results indicate that the ADPRT activity of ExoS is necessary for the rapid expansion of FOCI during pneumonia.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These results indicate that the ADPRT activity of ExoS is necessary for the rapid expansion of FOCI during pneumonia.",
+          "page_number": 12
+        },
+        "effector_names": {
+          "target_text": "ExoS",
+          "normalized": ["ExoS"],
+          "page_number": 12
+        },
+        "bacterial_species": {
+          "target_text": "PA99S(E379A/E381A)bla",
+          "normalized": "Pseudomonas aeruginosa strain PA99 (PA99Sbla and catalytic mutant derivatives)",
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "For the 23 hr time point values, the overall ANOVA P = 0.05, but individual pairwise comparisons were not statistically significant.",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4474835-C3",
+    "paper_id": "PMC4474835",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1004945",
+    "pmid": "26090668",
+    "pmcid": "PMC4474835",
+    "title": "The Role of ExoS in Dissemination of Pseudomonas aeruginosa during Pneumonia.",
+    "authors": [
+      "Stephanie M. Rangel",
+      "Maureen H. Diaz",
+      "Claire A. Knoten",
+      "Angelica Zhang",
+      "Alan R. Hauser"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2015-06-19",
+    "pub_year": 2015,
+    "effector_names": ["ExoS", "ExoT"],
+    "bacterial_species": "Pseudomonas aeruginosa clinical isolate BL12 and laboratory strain PAK (and PAKΔexoS)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["mouse model of acute pneumonia (BALB/c)", "in situ TissueFAXS/TissueQuest lung section cytometry", "CCF2-AM beta-lactamase translocation assay"],
+    "host_targets_or_substrates": ["type I pneumocytes (caveolin-1+)"],
+    "biochemical_activity_or_function": "Active ExoS (but not ExoT alone) drives high-level type I pneumocyte injection and robust FOCI formation across P. aeruginosa strains.",
+    "experimental_methods": ["gene disruption (ΔexoS)", "neutral-site reporter complementation", "in situ TissueFAXS imaging"],
+    "key_claim": "Natural ExoS+ExoT+ P. aeruginosa strains BL12 and PAK form FOCI with >80% (BL12, 18 h) and ~80% (PAK, 23 h) of injected cells being type I pneumocytes, whereas PAKΔexoS secreting only ExoT injects significantly fewer type I pneumocytes and fails to form robust FOCI.",
+    "quantitative_or_control_evidence": "At least 6 lung sections from 3 mice/condition (Fig. 6A, 7A); PAK+S(R146A/E379A/E381A)bla (ExoS+, ExoT+) vs PAKΔS+S(R146A/E379A/E381A)bla (ExoT+ only) differed significantly at 23 h (p < 0.05; median ~80% vs ~20% type I pneumocytes, Fig. 7A).",
+    "section_locator": "Results, Figures 6A-B and 7A-C, pages 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC4474835-C3",
+      "paper_id": "PMC4474835",
+      "file_path": "t3epedia/downloads/PMC4474835/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "These findings indicate that ExoT by itself is not sufficient to cause robust formation of FOCI.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These findings indicate that ExoT by itself is not sufficient to cause robust formation of FOCI.",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "ExoS and ExoT",
+          "normalized": ["ExoS", "ExoT"],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "BL12",
+          "normalized": "Pseudomonas aeruginosa clinical isolate BL12 and laboratory strain PAK (and PAKΔexoS)",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "PAK likewise injected approximately 80% of type I pneumocytes by 23 hr (Fig 7A)",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4474835-C4",
+    "paper_id": "PMC4474835",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1004945",
+    "pmid": "26090668",
+    "pmcid": "PMC4474835",
+    "title": "The Role of ExoS in Dissemination of Pseudomonas aeruginosa during Pneumonia.",
+    "authors": [
+      "Stephanie M. Rangel",
+      "Maureen H. Diaz",
+      "Claire A. Knoten",
+      "Angelica Zhang",
+      "Alan R. Hauser"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2015-06-19",
+    "pub_year": 2015,
+    "effector_names": ["ExoS"],
+    "bacterial_species": "Pseudomonas aeruginosa strain PA99 (PA99Sbla and catalytic mutant derivatives)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["mouse model of acute pneumonia (BALB/c)", "in situ LIVE/DEAD viability staining with CCF2-AM", "confocal microscopy", "TissueFAXS/TissueQuest cytometry"],
+    "host_targets_or_substrates": ["type I pneumocytes (caveolin-1+)"],
+    "biochemical_activity_or_function": "Kills alveolar type I pneumocytes within FOCI during pneumonia in a manner primarily dependent on its ADPRT domain.",
+    "experimental_methods": ["catalytic site mutagenesis", "LIVE/DEAD membrane permeability staining", "confocal microscopy", "in situ cytometry"],
+    "key_claim": "ExoS-injected FOCI contain large numbers of dead type I pneumocytes, and death of injected cells (and specifically type I pneumocytes) requires the ADPRT domain of ExoS (Glu379/Glu381), with GAP activity playing a possible minor role.",
+    "quantitative_or_control_evidence": "At 23 h post-infection (>=5 lobes pooled from 3 mice/strain, Fig. 8B), dead cells were significantly enriched among injected vs uninjected cells for PA99Sbla (~41% vs ~5%, p < 0.05) and GAP-deficient PA99S(R146A)bla (~22% vs ~3%, p < 0.05), but not ADPRT-deficient PA99S(E379A/E381A)bla or double-mutant strains; confocal staining (3 sections from 3 mice, Fig. 9) confirmed dead cells were mainly caveolin-1+ type I pneumocytes for WT vs sparse Gr1+ phagocytes for ADPRT-.",
+    "section_locator": "Results, Figures 8A-C and 9A-D, pages 10-13",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC4474835-C4",
+      "paper_id": "PMC4474835",
+      "file_path": "t3epedia/downloads/PMC4474835/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "Together, these results indicate that the ADPRT domain of ExoS is responsible for the death of type I pneumocytes within FOCI during pneumonia.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Together, these results indicate that the ADPRT domain of ExoS is responsible for the death of type I pneumocytes within FOCI during pneumonia.",
+          "page_number": 13
+        },
+        "effector_names": {
+          "target_text": "ExoS",
+          "normalized": ["ExoS"],
+          "page_number": 13
+        },
+        "bacterial_species": {
+          "target_text": "PA99Sbla",
+          "normalized": "Pseudomonas aeruginosa strain PA99 (PA99Sbla and catalytic mutant derivatives)",
+          "page_number": 12
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data represent the average of at least 5 lobes pooled from 3 separate mice.",
+          "page_number": 11
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4474835-C5",
+    "paper_id": "PMC4474835",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1004945",
+    "pmid": "26090668",
+    "pmcid": "PMC4474835",
+    "title": "The Role of ExoS in Dissemination of Pseudomonas aeruginosa during Pneumonia.",
+    "authors": [
+      "Stephanie M. Rangel",
+      "Maureen H. Diaz",
+      "Claire A. Knoten",
+      "Angelica Zhang",
+      "Alan R. Hauser"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2015-06-19",
+    "pub_year": 2015,
+    "effector_names": ["ExoS"],
+    "bacterial_species": "Pseudomonas aeruginosa strain PA99 (PA99Sbla, PA99null, and catalytic mutant derivatives)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["mouse model of acute pneumonia (BALB/c)", "FITC-albumin pulmonary-vascular leakage assay", "cardiac puncture blood and liver CFU plating"],
+    "host_targets_or_substrates": ["pulmonary-vascular barrier"],
+    "biochemical_activity_or_function": "Disrupts the pulmonary-vascular barrier and drives bacterial dissemination from lungs to blood and liver during pneumonia via its ADPRT activity.",
+    "experimental_methods": ["FITC-albumin permeability assay", "isogenic effector deletion and catalytic mutagenesis", "dose-adjusted lung CFU matching", "blood and liver CFU enumeration"],
+    "key_claim": "At equivalent lung bacterial loads at 23 h post-infection, ExoS ADPRT activity drives increased pulmonary-vascular barrier leakage (plasma:BALF FITC-albumin ratio) and systemic dissemination of P. aeruginosa to the bloodstream and liver.",
+    "quantitative_or_control_evidence": "FITC-albumin plasma:BALF leakage (n>=3/condition, Fig. 10A-B): PA99Sbla 23 h vs 12 h p < 0.001; PA99Sbla and PA99S(R146A)bla vs ADPRT-deficient mutants and PBS p < 0.05. Blood dissemination (n>=10/strain, LOD 0.005 CFU/μl, Fig. 11A-B): PA99Sbla bacteremia rose from 8/16 (50%) at 12 h to 10/17 (58.8%) at 18 h and 22/27 (81.5%) at 23 h vs 5/10 (50%) for PA99S(E379A/E381A)bla at 23 h (p < 0.05 frequency; p < 0.01 CFU/ml). Liver CFU at 23 h (n=10/strain, LOD 50 CFU/liver, Fig. 11C): PA99Sbla > PA99S(E379A/E381A)bla (p < 0.05).",
+    "section_locator": "Results, Figures 10A-B and 11A-C, pages 13-15",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC4474835-C5",
+      "paper_id": "PMC4474835",
+      "file_path": "t3epedia/downloads/PMC4474835/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "target_text": "Higher bacterial CFU in the liver were observed following infection with PA99Sbla compared to ADPRT-deficient PA99S(E379A/E381A)bla (Fig 11C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Higher bacterial CFU in the liver were observed following infection with PA99Sbla compared to ADPRT-deficient PA99S(E379A/E381A)bla (Fig 11C).",
+          "page_number": 15
+        },
+        "effector_names": {
+          "target_text": "ExoS",
+          "normalized": ["ExoS"],
+          "page_number": 15
+        },
+        "bacterial_species": {
+          "target_text": "PA99Sbla",
+          "normalized": "Pseudomonas aeruginosa strain PA99 (PA99Sbla, PA99null, and catalytic mutant derivatives)",
+          "page_number": 15
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "at 23 hr post-infection, greater amounts of FITC-albumin were detected in the blood of PA99Sbla-infected mice compared to PA99null-infected mice",
+          "page_number": 13
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,470 @@
+[
+  {
+    "claim_id": "PMC4239114-C1",
+    "paper_id": "PMC4239114",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1004522",
+    "pmid": "25412445",
+    "pmcid": "PMC4239114",
+    "title": "Structure and Specificity of the Bacterial Cysteine Methyltransferase Effector NleE Suggests a Novel Substrate in Human DNA Repair Pathway",
+    "authors": [
+      "Qing Yao",
+      "Li Zhang",
+      "Xiaobo Wan",
+      "Jing Chen",
+      "Liyan Hu",
+      "Xiaojun Ding",
+      "Lin Li",
+      "Jayashree Karar",
+      "Hongzhuang Peng",
+      "She Chen",
+      "Niu Huang",
+      "Frank J. Rauscher III",
+      "Feng Shao"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2014-11-20",
+    "pub_year": 2014,
+    "effector_names": [
+      "NleE"
+    ],
+    "bacterial_species": "Enteropathogenic Escherichia coli (EPEC) 2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293T cell transfection and back-methylation assay",
+      "HEK293T infection with WT and ΔnleE EPEC"
+    ],
+    "host_targets_or_substrates": [
+      "TAB2",
+      "TAB3"
+    ],
+    "biochemical_activity_or_function": "SAM-dependent cysteine methyltransferase specifically methylating Cys673 of TAB2-NZF (Cys692 of TAB3-NZF) during infection",
+    "experimental_methods": [
+      "3H-SAM back-methylation assay",
+      "immunoprecipitation",
+      "tandem mass spectrometry (extracted ion chromatograms)"
+    ],
+    "key_claim": "During EPEC infection of 293T cells, NleE specifically methylates Cys673 in the NZF domain of TAB2 (absent in ΔnleE and restored by complementation), whereas the homologous cysteines in LUBAC subunits HOIL-1L and Sharpin are not methylated.",
+    "quantitative_or_control_evidence": "Back-methylation with 3H-SAM blocked by prior co-expression of WT NleE (vs empty vector and NleEΔ6 209IDSYMK214 deletion control); LC-MS/MS extracted ion chromatograms detect Cys673-methylated TAB2 peptide in WT EPEC and ΔnleE+NleE infections but not ΔnleE, and detect only unmethylated HOIL-1L-V195R and Sharpin-S346R peptides (Figure 1A-D).",
+    "section_locator": "Results, Figure 1A-D, pages 2-3",
+    "data_accessions_or_code": [
+      "PDB:4R29"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC4239114",
+      "file_path": "t3epedia/downloads/PMC4239114/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "the HOIL-1L and Sharpin-derived tryptic peptides bearing the cysteine corresponding to Cys673 in TAB2 were not methylated even when the infection was performed with the NleE-proficient EPEC strain",
+      "fields": {
+        "key_claim": {
+          "target_text": "Complementation of DnleE strain with NleE expressed from a high-copy plasmid resulted in complete methylation of Cys673 (Figure 1B).",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "NleE",
+          "normalized": [
+            "NleE"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "EPEC 2348/69 strain",
+          "normalized": "Enteropathogenic Escherichia coli (EPEC) 2348/69",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TAB2/3",
+          "normalized": [
+            "TAB2",
+            "TAB3"
+          ],
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "NleED6, NleE mutant with deletion of 209IDSYMK214.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4239114-C2",
+    "paper_id": "PMC4239114",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1004522",
+    "pmid": "25412445",
+    "pmcid": "PMC4239114",
+    "title": "Structure and Specificity of the Bacterial Cysteine Methyltransferase Effector NleE Suggests a Novel Substrate in Human DNA Repair Pathway",
+    "authors": [
+      "Qing Yao",
+      "Li Zhang",
+      "Xiaobo Wan",
+      "Jing Chen",
+      "Liyan Hu",
+      "Xiaojun Ding",
+      "Lin Li",
+      "Jayashree Karar",
+      "Hongzhuang Peng",
+      "She Chen",
+      "Niu Huang",
+      "Frank J. Rauscher III",
+      "Feng Shao"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2014-11-20",
+    "pub_year": 2014,
+    "effector_names": [
+      "NleE"
+    ],
+    "bacterial_species": "Enteropathogenic Escherichia coli (EPEC) 2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro X-ray crystallography (NleE K181A-SAM complex)",
+      "in_vitro gel filtration chromatography"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Novel SAM-dependent methyltransferase fold binding SAM in a deep cavity with a distinct cofactor conformation",
+    "experimental_methods": [
+      "Se-Met SAD X-ray crystallography",
+      "size-exclusion chromatography",
+      "structural superposition"
+    ],
+    "key_claim": "The 2.3 Å crystal structure of the NleE (K181A)-SAM complex (PDB: 4R29) defines a novel α/β doubly wound methyltransferase fold (monomeric in solution) distinct from Classes I-V, cradling SAM in a deep cavity with unique adenosine and methionine dihedral angles.",
+    "quantitative_or_control_evidence": "Space group C2, 2.6 Å Se-Met SAD phased and refined to 2.3 Å resolution (residues 21-220 modeled; 4 molecules/ASU, monomer by gel filtration); SAM buries 2,374 Å² (76% of total surface area, 24% exposed); SAM dihedrals C4'-C1'-N9-C4 = 60° (vs ~135° Class I, ~180° Class II-V) and O4'-C4'-C5'-Sδ = 160° (vs ~180° Class I, ~-90° Class II-IV, ~80° Class V) (Figures 2 and 4D).",
+    "section_locator": "Results, Figures 2 and 4, pages 2-4, 6, and 11",
+    "data_accessions_or_code": [
+      "PDB:4R29"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC4239114",
+      "file_path": "t3epedia/downloads/PMC4239114/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "The SAM molecule fits snugly into the cavity (Figure 2B), which buries 2374 A˚ 2 solvent accessible surface area, corresponding to 76% of the total surface area of SAM and leaving the rest of 24% exposing to the solvent.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Remarkably, the overall architecture of NleE does not resemble any of the five families (Figure 4A), thus representing a completely novel class of methyltransferases.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "NleE",
+          "normalized": [
+            "NleE"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "EPEC 2348/69 strain",
+          "normalized": "Enteropathogenic Escherichia coli (EPEC) 2348/69",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "A model obtained from 2.6- A˚ diffraction data collected on the selenomethionine (Se-Met) protein was further refined and a final resolution of 2.3 A˚ was achieved (Table S1).",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4239114-C3",
+    "paper_id": "PMC4239114",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1004522",
+    "pmid": "25412445",
+    "pmcid": "PMC4239114",
+    "title": "Structure and Specificity of the Bacterial Cysteine Methyltransferase Effector NleE Suggests a Novel Substrate in Human DNA Repair Pathway",
+    "authors": [
+      "Qing Yao",
+      "Li Zhang",
+      "Xiaobo Wan",
+      "Jing Chen",
+      "Liyan Hu",
+      "Xiaojun Ding",
+      "Lin Li",
+      "Jayashree Karar",
+      "Hongzhuang Peng",
+      "She Chen",
+      "Niu Huang",
+      "Frank J. Rauscher III",
+      "Feng Shao"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2014-11-20",
+    "pub_year": 2014,
+    "effector_names": [
+      "NleE"
+    ],
+    "bacterial_species": "Enteropathogenic Escherichia coli (EPEC) 2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro GST-TAB2-NZF methylation assay",
+      "HEK293T NF-κB luciferase reporter assay",
+      "HEK293T infection with EPEC ΔnleE complemented with NleE-R107A"
+    ],
+    "host_targets_or_substrates": [
+      "TAB2",
+      "TAB3"
+    ],
+    "biochemical_activity_or_function": "SAM-binding pocket coordination by Arg107 (critical), Glu191, and Tyr212 required for cysteine methyltransferase catalysis and NF-κB suppression",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "native-PAGE mobility shift",
+      "3H-SAM radiolabeling",
+      "luciferase reporter assay",
+      "tandem mass spectrometry"
+    ],
+    "key_claim": "Arg107, Glu191, and Tyr212 coordinate SAM in NleE; alanine substitution of each abolishes in vitro methylation of TAB2-NZF without exogenous SAM, exogenous SAM (0.8 mM) restores E191A and Y212A but not R107A or NleEΔ6, and R107A fails to restore TAB2 methylation during ΔnleE EPEC infection.",
+    "quantitative_or_control_evidence": "Polar bond distances to SAM (Figure 2C): Arg107 = 2.5 Å and 2.8 Å, Glu191 = 2.5 Å; in vitro 3H-SAM transfer abolished by R107A and impaired by E191A/Y212A; native-PAGE assay with 0.8 mM exogenous SAM rescues E191A and Y212A to WT levels while R107A and NleEΔ6 remain inactive; EPEC ΔnleE+NleE-R107A fails to methylate Flag-TAB2 by LC-MS/MS (Figure 3A-D).",
+    "section_locator": "Results, Figures 2C and 3A-D, pages 2-5",
+    "data_accessions_or_code": [
+      "PDB:4R29"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC4239114",
+      "file_path": "t3epedia/downloads/PMC4239114/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "When exogenous SAM was added, NleE-E191A and Y212A showed activity equal to wild-type NleE, whereas NleE-R107A and NleED6 remained completely inactive (Figure 3A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the NleE-R107A mutant, when complemented into EPEC DnleE strain, failed to restore methylation of TAB2 in bacteria infected cells (Figure 3D).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "NleE",
+          "normalized": [
+            "NleE"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "EPEC 2348/69 strain",
+          "normalized": "Enteropathogenic Escherichia coli (EPEC) 2348/69",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TAB2",
+          "normalized": [
+            "TAB2",
+            "TAB3"
+          ],
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "When exogenous SAM was added, NleE-E191A and Y212A showed activity equal to wild-type NleE, whereas NleE-R107A and NleED6 remained completely inactive (Figure 3A).",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4239114-C4",
+    "paper_id": "PMC4239114",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1004522",
+    "pmid": "25412445",
+    "pmcid": "PMC4239114",
+    "title": "Structure and Specificity of the Bacterial Cysteine Methyltransferase Effector NleE Suggests a Novel Substrate in Human DNA Repair Pathway",
+    "authors": [
+      "Qing Yao",
+      "Li Zhang",
+      "Xiaobo Wan",
+      "Jing Chen",
+      "Liyan Hu",
+      "Xiaojun Ding",
+      "Lin Li",
+      "Jayashree Karar",
+      "Hongzhuang Peng",
+      "She Chen",
+      "Niu Huang",
+      "Frank J. Rauscher III",
+      "Feng Shao"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2014-11-20",
+    "pub_year": 2014,
+    "effector_names": [
+      "NleE"
+    ],
+    "bacterial_species": "Enteropathogenic Escherichia coli (EPEC) 2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae AH109 yeast two-hybrid assay",
+      "HEK293T cell transfection and co-immunoprecipitation"
+    ],
+    "host_targets_or_substrates": [
+      "TAB3"
+    ],
+    "biochemical_activity_or_function": "Substrate docking interaction between NleE and an N-terminal region (residues 52-194) of TAB3 outside the NZF domain",
+    "experimental_methods": [
+      "deletion mapping",
+      "yeast two-hybrid assay",
+      "co-immunoprecipitation",
+      "chimeric domain swap assay"
+    ],
+    "key_claim": "An N-terminal region of TAB3 (residues 52-194) is the minimal fragment sufficient for binding NleE in both yeast two-hybrid and 293T co-immunoprecipitation assays, whereas the isolated TAB3 NZF domain alone does not bind efficiently.",
+    "quantitative_or_control_evidence": "Progressive N- and C-terminal truncations of TAB3ΔNZF identify residues 52-194 as the minimal NleE-interacting fragment in yeast AH109 and 293T Flag-IP; replacing TAB3-NZF with NleE-resistant ZRANB2-NZF did not confer methylation (Figure 6A-C, Figures S4-S5).",
+    "section_locator": "Results, Figure 6A-C, pages 4 and 8",
+    "data_accessions_or_code": [
+      "PDB:4R29"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC4239114",
+      "file_path": "t3epedia/downloads/PMC4239114/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Co-immunoprecipitation assay in transfected 293T confirmed that residues 52–194 of TAB3, in contrast to the NZF alone, were competent in efficient binding to NleE (Figure 6C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "residues 52–194 as the minimal fragment sufficient for binding to NleE in the yeast two-hybrid interaction assay (Figure 6A and 6B, and Figure S4).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "NleE",
+          "normalized": [
+            "NleE"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "EPEC 2348/69 strain",
+          "normalized": "Enteropathogenic Escherichia coli (EPEC) 2348/69",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TAB3",
+          "normalized": [
+            "TAB3"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Co-immunoprecipitation assay in transfected 293T confirmed that residues 52–194 of TAB3, in contrast to the NZF alone, were competent in efficient binding to NleE (Figure 6C).",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4239114-C5",
+    "paper_id": "PMC4239114",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1004522",
+    "pmid": "25412445",
+    "pmcid": "PMC4239114",
+    "title": "Structure and Specificity of the Bacterial Cysteine Methyltransferase Effector NleE Suggests a Novel Substrate in Human DNA Repair Pathway",
+    "authors": [
+      "Qing Yao",
+      "Li Zhang",
+      "Xiaobo Wan",
+      "Jing Chen",
+      "Liyan Hu",
+      "Xiaojun Ding",
+      "Lin Li",
+      "Jayashree Karar",
+      "Hongzhuang Peng",
+      "She Chen",
+      "Niu Huang",
+      "Frank J. Rauscher III",
+      "Feng Shao"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2014-11-20",
+    "pub_year": 2014,
+    "effector_names": [
+      "NleE"
+    ],
+    "bacterial_species": "Enteropathogenic Escherichia coli (EPEC) 2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro zinc-finger panel methylation assay",
+      "in_vitro ubiquitin-chain pull-down assay",
+      "HEK293T cell transfection and EPEC infection assays"
+    ],
+    "host_targets_or_substrates": [
+      "ZRANB3",
+      "Vps36"
+    ],
+    "biochemical_activity_or_function": "Cysteine methylation of ZRANB3-NZF Cys630 abolishing binding to K48, K63, and linear tetra-ubiquitin chains",
+    "experimental_methods": [
+      "3H-SAM methylation profiling (>50 zinc fingers)",
+      "Glu-C and trypsin LC-MS/MS",
+      "polyubiquitin pull-down assay",
+      "EPEC infection with ΔnleE and R107A complementation"
+    ],
+    "key_claim": "Profiling >50 zinc fingers identifies human DNA-repair protein ZRANB3 (and yeast Vps36) as an NleE substrate: NleE methylates Cys630 of ZRANB3-NZF and abolishes binding of ZRANB3-NZF and full-length ZRANB3 to K48-, K63-, and linear tetra-ubiquitin chains both in vitro and during EPEC infection in an Arg107-dependent manner.",
+    "quantitative_or_control_evidence": "Over 50 Zn fingers profiled including all 13 NZF C4 fingers (positive: TAB2/3, Vps36, ZRANB3; negative: Npl4, Sharpin, HOIP, HOIL-1L, Trabid-NZF1/2/3, ZRANB2-NZF); LC-MS/MS of Flag-ZRANB3 peptide AKAQLTTPAFPVEGWQCSLCTYINNSELPYCE detects unmethylated (m/z 1249.9089) vs Cys630-methylated (m/z 1235.5729) doubly charged ions; methylation abolished in ΔnleE and ΔnleE+pNleE-R107A (Figure 7A-G).",
+    "section_locator": "Results, Figure 7A-G, pages 4-5 and 9-10",
+    "data_accessions_or_code": [
+      "PDB:4R29"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC4239114",
+      "file_path": "t3epedia/downloads/PMC4239114/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "NleE efficiently methylated the NZF domain of ZRANB3 with similar efficiency to that of the NZF domains of TAB2/3 and yeast Vps36 (Figure 7A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In EPEC-infected cells, the majority of Flag-ZRANB3 appeared to be methylated in an NleE-dependent manner (Figure 7F).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "NleE",
+          "normalized": [
+            "NleE"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "EPEC 2348/69 strain",
+          "normalized": "Enteropathogenic Escherichia coli (EPEC) 2348/69",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "ZRANB3",
+          "normalized": [
+            "ZRANB3",
+            "Vps36"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Tandem mass spectrometry analysis identified the second cysteine in ZRANB3 (Cys630) being the methylation site",
+          "page_number": 4
+        }
+      }
+    }
+  }
+]

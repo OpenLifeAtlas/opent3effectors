@@ -1,0 +1,409 @@
+[
+  {
+    "claim_id": "PMC3784402-C1",
+    "paper_id": "PMC3784402",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0075867",
+    "pmid": "24086651",
+    "pmcid": "PMC3784402",
+    "title": "Cell wall degrading enzyme induced rice innate immune responses are suppressed by the type 3 secretion system effectors XopN, XopQ, XopX and XopZ of Xanthomonas oryzae pv. oryzae.",
+    "authors": [
+      "Dipanwita Sinha",
+      "Mahesh Kumar Gupta",
+      "Hitendra Kumar Patel",
+      "Ashish Ranjan",
+      "Ramesh V. Sonti"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2013-09-26",
+    "pub_year": 2013,
+    "effector_names": [
+      "XopN"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae strain BXO1 (rif-2 derivative)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Agrobacterium-mediated transient gene transfer (EHA105/pUbi-xopN)",
+      "Oryza sativa cv. Taichung Native-1 root PCD assay",
+      "Oryza sativa cv. Taichung Native-1 leaf callose assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Suppresses DAMP/cell wall degrading enzyme (LipA)-induced programmed cell death and callose deposition in rice",
+    "experimental_methods": [
+      "confocal microscopy (propidium iodide internalization)",
+      "epifluorescence microscopy (aniline blue callose staining)",
+      "RT-PCR"
+    ],
+    "key_claim": "Agrobacterium-mediated transient expression of X. oryzae pv. oryzae xopN suppresses purified LipA-induced programmed cell death in rice roots and callose deposition in rice leaves, whereas empty-vector Agrobacterium does not.",
+    "quantitative_or_control_evidence": "Callose deposits per 0.60 mm2 leaf area across 3 experiments (ExpI-III, >=5 leaves/treatment, 2-3 fields/leaf, Student's two-tailed t test, P < 0.05; Fig. 1I): Buffer (~5, ~8, ~13), LipA (~99, ~129, ~153), LipA+XopN (~8, ~7, ~24), and LipA+empty vector (~122, ~147, ~105). Expression verified by 123 bp RT-PCR product (Fig. S1A). Note: Fig. 1 legend duplicates 'WT Xoo = wild type X. oryzae pv. oryzae.' though WT Xoo is not plotted.",
+    "section_locator": "Results, Figure 1A-I, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC3784402",
+      "file_path": "t3epedia/downloads/PMC3784402/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "transient transfer of the xopN gene of X. oryzae pv. oryzae suppresses callose deposition that is induced by treatment with cell wall degrading enzyme (LipA) in rice leaves.",
+      "fields": {
+        "key_claim": {
+          "target_text": "transient transfer of the xopN gene of X. oryzae pv. oryzae suppresses callose deposition that is induced by treatment with cell wall degrading enzyme (LipA) in rice leaves.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "the xopN gene of Xanthomonas oryzae pv. oryzae suppresses LipA induced programmed cell death",
+          "normalized": [
+            "XopN"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "BXO1 wild type; Indian isolate",
+          "normalized": "Xanthomonas oryzae pv. oryzae strain BXO1 (rif-2 derivative)",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data were collected from at least five leaves per treatment in each experiment (three experiments indicated as ExpI, ExpII and ExpIII)",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Statistically significant differences at P < 0.05 (Student’s two-tailed t test for independent means) were obtained from leaves infiltrated with EHA105/pUbi-xopN along with LipA as compared to leaves treated with LipA alone.",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3784402-C2",
+    "paper_id": "PMC3784402",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0075867",
+    "pmid": "24086651",
+    "pmcid": "PMC3784402",
+    "title": "Cell wall degrading enzyme induced rice innate immune responses are suppressed by the type 3 secretion system effectors XopN, XopQ, XopX and XopZ of Xanthomonas oryzae pv. oryzae.",
+    "authors": [
+      "Dipanwita Sinha",
+      "Mahesh Kumar Gupta",
+      "Hitendra Kumar Patel",
+      "Ashish Ranjan",
+      "Ramesh V. Sonti"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2013-09-26",
+    "pub_year": 2013,
+    "effector_names": [
+      "XopN"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae strain BXO1 (rif-2 derivative)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "native host infection (Oryza sativa cv. Taichung Native-1 roots and leaves)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Functionally redundant with other T3SS effectors in suppressing LipA-induced rice innate immunity",
+    "experimental_methods": [
+      "homologous plasmid integration mutagenesis (xopN::pK18mob)",
+      "confocal microscopy (PI staining)",
+      "epifluorescence microscopy (callose staining)"
+    ],
+    "key_claim": "A xopN gene-disruption mutant of X. oryzae pv. oryzae retains the ability to suppress LipA-induced programmed cell death in rice roots and callose deposition in rice leaves, comparable to wild-type bacteria.",
+    "quantitative_or_control_evidence": "Callose deposits per 0.60 mm2 leaf area across 3 experiments (ExpI-III, >=5 leaves/treatment, 2-3 fields/leaf, P < 0.05 vs LipA alone; Fig. 2I): Buffer (~9, ~14, ~10), LipA (~154, ~182, ~166), LipA+xopN- (~31, ~25, ~23), and LipA+WT Xoo (~39, ~20, ~26).",
+    "section_locator": "Results, Figure 2A-I, pages 3 and 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC3784402",
+      "file_path": "t3epedia/downloads/PMC3784402/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "mutant is proficient in suppression of LipA induced callose deposition in rice leaves (Figure 2I).",
+      "fields": {
+        "key_claim": {
+          "target_text": "mutant is proficient in suppression of LipA induced callose deposition in rice leaves (Figure 2I).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "A xopN gene disruption mutant of X. oryzae pv. oryzae",
+          "normalized": [
+            "XopN"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "BXO1 wild type; Indian isolate",
+          "normalized": "Xanthomonas oryzae pv. oryzae strain BXO1 (rif-2 derivative)",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Statistically significant differences at P < 0.05 (Student’s two-tailed t test for independent means) were observed in values obtained from leaves infiltrated with xopN- mutant (or wild type) along with LipA as compared to leaves infiltrated with LipA alone.",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "A xopN- mutant of Xanthomonas oryzae pv. oryzae is proficient in suppression of LipA induced cell death in rice roots and callose deposition in rice leaves.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3784402-C3",
+    "paper_id": "PMC3784402",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0075867",
+    "pmid": "24086651",
+    "pmcid": "PMC3784402",
+    "title": "Cell wall degrading enzyme induced rice innate immune responses are suppressed by the type 3 secretion system effectors XopN, XopQ, XopX and XopZ of Xanthomonas oryzae pv. oryzae.",
+    "authors": [
+      "Dipanwita Sinha",
+      "Mahesh Kumar Gupta",
+      "Hitendra Kumar Patel",
+      "Ashish Ranjan",
+      "Ramesh V. Sonti"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2013-09-26",
+    "pub_year": 2013,
+    "effector_names": [
+      "XopQ",
+      "XopX",
+      "XopZ"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae strain BXO1 (rif-2 derivative)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Agrobacterium-mediated estradiol-inducible transient transfer (EHA105/pMDC7)",
+      "Oryza sativa cv. Taichung Native-1 root PCD assay",
+      "Oryza sativa cv. Taichung Native-1 leaf callose assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Inducible expression of XopQ, XopX, or XopZ suppresses LipA-induced programmed cell death and callose deposition in rice",
+    "experimental_methods": [
+      "17-beta-estradiol-inducible transient expression (pMDC7)",
+      "confocal microscopy (PI staining)",
+      "epifluorescence microscopy (callose staining)",
+      "RT-PCR"
+    ],
+    "key_claim": "Among 15 screened non-TAL T3SS effectors of X. oryzae pv. oryzae, 17-beta-estradiol-induced transient expression of xopQ, xopX, or xopZ suppresses LipA-induced PCD in rice roots and callose deposition in rice leaves, whereas the remaining 12 effectors (xopF, xopK, xopP, xopR, xopT, xopU, xopV, xopW, xopY, xopAA, xopAB, avrBs2) do not.",
+    "quantitative_or_control_evidence": "Callose deposits per 0.60 mm2 leaf area across 3 experiments (ExpI-III, >=5 leaves/treatment, 2-3 fields/leaf, P < 0.05 +Est vs -Est; Fig. 4I): Buffer+Est (~24, ~9, ~10), LipA+Est (~147, ~192, ~142), XopQ +Est (~72, ~45, ~34) vs -Est (~160, ~179, ~138), XopX +Est (~77, ~46, ~42) vs -Est (~143, ~167, ~117), XopZ +Est (~58, ~39, ~33) vs -Est (~161, ~88, ~118). Note: Fig. S1B legend repeats forward primer names instead of RTF/RTR pairs.",
+    "section_locator": "Results, Figure 3A-H and Figure 4A-I, pages 3 and 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC3784402",
+      "file_path": "t3epedia/downloads/PMC3784402/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Only XopQ, XopX and XopZ appear to function as suppressors of LipA induced PCD in rice roots.",
+      "fields": {
+        "key_claim": {
+          "target_text": "This indicates that induction of expression of xopQ, xopX or xopZ genes is sufficient for suppression of LipA induced PCD.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "xopQ, xopX or xopZ",
+          "normalized": [
+            "XopQ",
+            "XopX",
+            "XopZ"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "BXO1 wild type; Indian isolate",
+          "normalized": "Xanthomonas oryzae pv. oryzae strain BXO1 (rif-2 derivative)",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Statistically significant differences at P < 0.05 (Student’s two-tailed t test for independent means) were obtained from leaves co-infiltrated with LipA and EHA105 containing pMDC7-xopQ, pMDC7-xopX or pMDC7-xopZ in the presence of Est as compared to the absence of Est.",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "These data indicated that xopX, xopQ or xopZ genes were able to suppress LipA induced callose deposition in rice leaves.",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3784402-C4",
+    "paper_id": "PMC3784402",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0075867",
+    "pmid": "24086651",
+    "pmcid": "PMC3784402",
+    "title": "Cell wall degrading enzyme induced rice innate immune responses are suppressed by the type 3 secretion system effectors XopN, XopQ, XopX and XopZ of Xanthomonas oryzae pv. oryzae.",
+    "authors": [
+      "Dipanwita Sinha",
+      "Mahesh Kumar Gupta",
+      "Hitendra Kumar Patel",
+      "Ashish Ranjan",
+      "Ramesh V. Sonti"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2013-09-26",
+    "pub_year": 2013,
+    "effector_names": [
+      "XopN",
+      "XopQ",
+      "XopX",
+      "XopZ"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae strain BXO1 (rif-2 derivative)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "native host infection (Oryza sativa cv. Taichung Native-1 leaves and roots)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Collectively required for T3SS-mediated suppression of rice callose deposition and root programmed cell death",
+    "experimental_methods": [
+      "combinatorial in-frame deletion and plasmid-integration mutagenesis",
+      "epifluorescence microscopy (callose staining)",
+      "confocal microscopy (PI staining)",
+      "plasmid complementation (xopN+)"
+    ],
+    "key_claim": "A xopN- xopQ- xopX- xopZ- quadruple mutant of X. oryzae pv. oryzae induces callose deposition in rice leaves (and PCD in rice roots) to the same extent as a T3S- (hrpB6::bla) mutant, whereas single, double, and triple mutants induce WT-like callose levels and xopN complementation lowers quadruple-mutant callose to triple-mutant levels.",
+    "quantitative_or_control_evidence": "Callose deposits per 0.60 mm2 leaf area across 3 experiments (ExpI-III, >=5 leaves/treatment, 2-3 fields/leaf, P < 0.05; Fig. 5E): Water (~27, ~28, ~20), WT Xoo (~55, ~60, ~41), quadruple mutant (~158, ~151, ~105), and T3S- mutant (~158, ~116, ~95); quadruple vs T3S- not significantly different. Note: prose states WT Xoo is 'no different' from water, although Fig. 5E bars are ~2x higher without a reported Water-vs-WT statistical test.",
+    "section_locator": "Results, Figure 5A-E, pages 6 and 8-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC3784402",
+      "file_path": "t3epedia/downloads/PMC3784402/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "induces innate immune responses such as callose deposition and PCD to the same extent as a T3S- mutant strain of X. oryzae pv. oryzae.",
+      "fields": {
+        "key_claim": {
+          "target_text": "induces innate immune responses such as callose deposition and PCD to the same extent as a T3S- mutant strain of X. oryzae pv. oryzae.",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "defective in all four of the xopN, xopQ, xopX and xopZ genes",
+          "normalized": [
+            "XopN",
+            "XopQ",
+            "XopX",
+            "XopZ"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "BXO1 wild type; Indian isolate",
+          "normalized": "Xanthomonas oryzae pv. oryzae strain BXO1 (rif-2 derivative)",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "These differences were not observed in leaves infiltrated with xopN- xopQ- xopX- xopZ- quadruple mutant as compared to leaves treated with T3S- mutant.",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "These data demonstrate that multiple T3S effectors are required for full suppression of rice immune responses.",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3784402-C5",
+    "paper_id": "PMC3784402",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0075867",
+    "pmid": "24086651",
+    "pmcid": "PMC3784402",
+    "title": "Cell wall degrading enzyme induced rice innate immune responses are suppressed by the type 3 secretion system effectors XopN, XopQ, XopX and XopZ of Xanthomonas oryzae pv. oryzae.",
+    "authors": [
+      "Dipanwita Sinha",
+      "Mahesh Kumar Gupta",
+      "Hitendra Kumar Patel",
+      "Ashish Ranjan",
+      "Ramesh V. Sonti"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2013-09-26",
+    "pub_year": 2013,
+    "effector_names": [
+      "XopN",
+      "XopQ",
+      "XopX",
+      "XopZ"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae strain BXO1 (rif-2 derivative)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "native host infection (Oryza sativa cv. Taichung Native-1 leaf-clip inoculation)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Individual and additive virulence contributions promoting bacterial blight lesion expansion on rice",
+    "experimental_methods": [
+      "in-frame deletion and plasmid-integration mutagenesis",
+      "pHM1 trans complementation",
+      "leaf-clip virulence assay (7 DAI lesion length)"
+    ],
+    "key_claim": "Individual mutations in xopN, xopQ, xopX, or xopZ each significantly reduce lesion length on susceptible rice cv. TN-1 (partially or substantially restored by complementation in trans), and the xopN- xopX- double mutant causes significantly shorter lesions than either single mutant.",
+    "quantitative_or_control_evidence": "7 DAI lesion lengths (cm, >=10 leaves/strain, Student's two-tailed t test P < 0.05 with multiple-comparison correction; Fig. 6A-B): panel A WT ~5.8, xopN- ~2.7, xopN-/xopN+ ~4.0, xopN-/pHM1 ~2.8, xopX- ~2.4, xopX-/xopX+ ~3.2, xopX-/pHM1 ~1.9, xopN- xopX- ~1.3; panel B WT ~3.9, xopQ- ~1.9, xopQ-/xopQ+ ~2.2, xopQ-/pHM1 ~1.6, xopZ- ~2.4, xopZ-/xopZ+ ~3.1, xopZ-/pHM1 ~2.1.",
+    "section_locator": "Results, Figure 6A-B, pages 9-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC3784402",
+      "file_path": "t3epedia/downloads/PMC3784402/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "mutations in either xopQ or xopZ cause a partial virulence deficiency on rice (Figure 6B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "double mutant strain were significantly reduced compared to the lesions produced by either xopN- mutant or xopX- mutant strains (Figure 6A).",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "Mutations in xopN, xopQ, xopX and xopZ genes affect virulence",
+          "normalized": [
+            "XopN",
+            "XopQ",
+            "XopX",
+            "XopZ"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "BXO1 wild type; Indian isolate",
+          "normalized": "Xanthomonas oryzae pv. oryzae strain BXO1 (rif-2 derivative)",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Error bars indicate the standard deviation of readings from at least 10 inoculated leaves.",
+          "page_number": 10
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "All compared values are significantly different at P < 0.05 level.",
+          "page_number": 10
+        }
+      }
+    }
+  }
+]

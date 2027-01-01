@@ -1,0 +1,392 @@
+[
+  {
+    "paper_id": "PMC5684485",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3389/fmicb.2017.02180",
+    "pmid": "29170655",
+    "pmcid": "PMC5684485",
+    "title": "The TAL Effector AvrBs3 from Xanthomonas campestris pv. vesicatoria Contains Multiple Export Signals and Can Enter Plant Cells in the Absence of the Type III Secretion Translocon.",
+    "authors": [
+      "Felix Scheibner",
+      "Sylvestre Marillonnet",
+      "Daniela Büttner"
+    ],
+    "journal": "Frontiers in Microbiology",
+    "pub_date": "2017-11-09",
+    "pub_year": 2017,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "claim_id": "PMC5684485-C1",
+    "effector_names": [
+      "AvrBs3"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85* (derivative of 85-10)",
+    "assay_systems": [
+      "in vitro T3S secretion assay",
+      "native host infection (pepper ECW-30R and ECW-10R)"
+    ],
+    "host_targets_or_substrates": [
+      "Bs3"
+    ],
+    "biochemical_activity_or_function": "Distinct N-terminal T3S secretion signal (aa 1-10) and in vivo translocation signal (aa 1-50) of TAL effector AvrBs3.",
+    "experimental_methods": [
+      "in vitro T3S secretion assay",
+      "immunoblot analysis",
+      "HR translocation reporter assay"
+    ],
+    "key_claim": "The N-terminal 10 amino acids of AvrBs3 direct in vitro T3S secretion of the AvrBs3delta2 reporter in both Xcv 85* and 85*delta-hpaB, whereas the N-terminal 50 amino acids are required for T3SS-dependent translocation triggering Bs3-specific HR in ECW-30R pepper.",
+    "quantitative_or_control_evidence": "HrcJ and HrpB1 remained strictly in cell extracts (no lysis) in secretion assays (n=3, repeated twice); in ECW-30R pepper at 3 dpi (4x10^8 CFU/mL), aa 1-50 induced HR in 85* but not in T3S-deficient 85*delta-hrcV, while aa 1-10, 1-20, 1-30, and 1-40 failed to induce HR in 85* despite stable protein synthesis and intact AvrBs1 HR on ECW-10R.",
+    "section_locator": "Results, Figure 1A-C, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC5684485",
+      "file_path": "t3epedia/downloads/PMC5684485/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "the N-terminal 10–30 amino acids of AvrBs3 target AvrBs312 for secretion, even in the absence of the T3S chaperone HpaB.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the N-terminal 50 amino acids contain a functional translocation signal (Figure 1B).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "AvrBs3",
+          "normalized": [
+            "AvrBs3"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "X. campestris pv. vesicatoria strain 85∗ , which is a derivative of the wild-type strain 85-10",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85* (derivative of 85-10)",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Bs3-specific HR",
+          "normalized": [
+            "Bs3"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Both proteins were only detected in cell extracts of strains 85∗ and 85∗1hpaB, suggesting that no cell lysis had occurred (Figure 1A).",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC5684485",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3389/fmicb.2017.02180",
+    "pmid": "29170655",
+    "pmcid": "PMC5684485",
+    "title": "The TAL Effector AvrBs3 from Xanthomonas campestris pv. vesicatoria Contains Multiple Export Signals and Can Enter Plant Cells in the Absence of the Type III Secretion Translocon.",
+    "authors": [
+      "Felix Scheibner",
+      "Sylvestre Marillonnet",
+      "Daniela Büttner"
+    ],
+    "journal": "Frontiers in Microbiology",
+    "pub_date": "2017-11-09",
+    "pub_year": 2017,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "claim_id": "PMC5684485-C2",
+    "effector_names": [
+      "AvrBs3"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strains 85* and 85-10",
+    "assay_systems": [
+      "native host infection (pepper ECW-30R)",
+      "Agrobacterium-mediated transient expression control in pepper"
+    ],
+    "host_targets_or_substrates": [
+      "Bs3"
+    ],
+    "biochemical_activity_or_function": "Minimal translocation signal in AvrBs3 aa 1-30 functioning in the absence of T3S chaperone HpaB.",
+    "experimental_methods": [
+      "HR translocation reporter assay",
+      "Agrobacterium transient expression",
+      "immunoblot analysis"
+    ],
+    "key_claim": "The N-terminal 30 amino acids of AvrBs3 contain a minimal translocation signal that directs T3SS-dependent translocation of AvrBs3delta2 in hpaB deletion mutants (85*delta-hpaB and 85-10delta-hpaB), whereas translocation of AvrBs3_1-50-AvrBs3delta2 is reduced without HpaB.",
+    "quantitative_or_control_evidence": "HR was induced in ECW-30R at 3 dpi by aa 1-30 and 1-40 fusions in 85*delta-hpaB (and 85-10delta-hpaB, Fig. S1) but abolished in 85*delta-hpaBdelta-hrcV and absent in 85*; aa 1-10 and 1-20 fusions remained inactive in 85*delta-hpaB yet triggered Bs3-specific HR when expressed directly via A. tumefaciens GV2260 (8x10^8 CFU/mL, 4 dpi).",
+    "section_locator": "Results, Figure 2A-C and Figure S1, pages 6-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC5684485",
+      "file_path": "t3epedia/downloads/PMC5684485/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "the N-terminal 30 amino acids of AvrBs3 contain a translocation signal which is recognized in hpaB deletion mutants",
+      "fields": {
+        "key_claim": {
+          "target_text": "the N-terminal 30 amino acids of AvrBs3 contain a translocation signal which is recognized in hpaB deletion mutants",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "AvrBs3",
+          "normalized": [
+            "AvrBs3"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "hrpG wild-type strain 85- 101hpaB",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strains 85* and 85-10",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "translocation of AvrBs31−50-AvrBs312 was significantly reduced in strain 85∗1hpaB (Figure 2A)",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Bs3-specific HR",
+          "normalized": [
+            "Bs3"
+          ],
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC5684485",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3389/fmicb.2017.02180",
+    "pmid": "29170655",
+    "pmcid": "PMC5684485",
+    "title": "The TAL Effector AvrBs3 from Xanthomonas campestris pv. vesicatoria Contains Multiple Export Signals and Can Enter Plant Cells in the Absence of the Type III Secretion Translocon.",
+    "authors": [
+      "Felix Scheibner",
+      "Sylvestre Marillonnet",
+      "Daniela Büttner"
+    ],
+    "journal": "Frontiers in Microbiology",
+    "pub_date": "2017-11-09",
+    "pub_year": 2017,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "claim_id": "PMC5684485-C3",
+    "effector_names": [
+      "AvrBs3"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strains 85*, 85-10, and 82*",
+    "assay_systems": [
+      "native host infection (pepper ECW-30R and ECW-10R)"
+    ],
+    "host_targets_or_substrates": [
+      "Bs3"
+    ],
+    "biochemical_activity_or_function": "Secondary export/translocation-promoting signal between amino acids 64 and 152 of AvrBs3 acting independently of HpaB.",
+    "experimental_methods": [
+      "HR translocation reporter assay",
+      "deletion/fusion mutagenesis",
+      "immunoblot analysis"
+    ],
+    "key_claim": "Full-length AvrBs3 is translocated independently of HpaB (in 85*delta-hpaB, 85-10delta-hpaB, and native 82*delta-hpaB), and residues 64-152 contain a signal that enables even the N-terminal 10 or 30 aa to translocate AvrBs3deltaN63 in both 85* and 85*delta-hpaB.",
+    "quantitative_or_control_evidence": "XopJ_1-155-AvrBs3delta2 and XopJ_1-155-AvrBs3deltaN63 produced indistinguishable HR intensities at 10^8 and 10^7 CFU/mL (3 dpi; Fig. 3A), ruling out transcriptional activity differences; AvrBs3_1-10- and AvrBs3_1-30-AvrBs3deltaN63 both induced HR in ECW-30R at 2 dpi (10^8 CFU/mL) in 85* and 85*delta-hpaB (Fig. 3C).",
+    "section_locator": "Results, Figures 2D and 3A-C, pages 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC5684485",
+      "file_path": "t3epedia/downloads/PMC5684485/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "the region between amino acids 64 and 152 of AvrBs3 contains a signal which promotes translocation even in the absence of HpaB.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the region between amino acids 64 and 152 of AvrBs3 contains a signal which promotes translocation even in the absence of HpaB.",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "AvrBs3",
+          "normalized": [
+            "AvrBs3"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "strain 82∗1hpaB, which is a derivative of strain 82-8",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strains 85*, 85-10, and 82*",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "no differences in the HR intensities were detected, even when bacteria were infiltrated at lower optical densities (Figure 3A).",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC5684485",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3389/fmicb.2017.02180",
+    "pmid": "29170655",
+    "pmcid": "PMC5684485",
+    "title": "The TAL Effector AvrBs3 from Xanthomonas campestris pv. vesicatoria Contains Multiple Export Signals and Can Enter Plant Cells in the Absence of the Type III Secretion Translocon.",
+    "authors": [
+      "Felix Scheibner",
+      "Sylvestre Marillonnet",
+      "Daniela Büttner"
+    ],
+    "journal": "Frontiers in Microbiology",
+    "pub_date": "2017-11-09",
+    "pub_year": 2017,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "claim_id": "PMC5684485-C4",
+    "effector_names": [
+      "AvrBs3"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strains 85* and 82-8",
+    "assay_systems": [
+      "native host infection (pepper ECW-30R)"
+    ],
+    "host_targets_or_substrates": [
+      "Bs3"
+    ],
+    "biochemical_activity_or_function": "HrpF-translocon-independent (but T3S pilus- and ATPase-dependent) entry of AvrBs3 into pepper host cells activating Bs3 transcription.",
+    "experimental_methods": [
+      "host leaf browning assay",
+      "semiquantitative RT-PCR",
+      "immunoblot analysis"
+    ],
+    "key_claim": "AvrBs3 enters ECW-30R pepper cells independently of the predicted T3S translocon protein HrpF (and XopA), triggering leaf browning and reduced Bs3 transcript induction, whereas entry is strictly abolished in T3S pilus (hrpE) and ATPase/core (hrcN/hrcV) mutants.",
+    "quantitative_or_control_evidence": "Semiquantitative RT-PCR (8 hpi, cycles 23-41; EF1alpha control) detected Bs3 transcript strongly from cycle 26-29 in 85*, at reduced levels (cycles 35-41) in 85*delta-hrpF, and not at all through cycle 41 in 85*delta-hrcN (Fig. 4B). Native avrBs3 in 82-8delta-hrpF also induced browning and Bs3 mRNA (unlike 82-8delta-hrcV; Fig. S2).",
+    "section_locator": "Results, Figure 4A-B and Figure S2, pages 9 and 11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC5684485",
+      "file_path": "t3epedia/downloads/PMC5684485/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "Reduced amounts of the Bs3 transcript were detected in leaf material infected with the hrpF deletion mutant",
+      "fields": {
+        "key_claim": {
+          "target_text": "AvrBs3 entered the plant cells in the absence of the translocon protein HrpF and induced the expression of Bs3, albeit in reduced amounts (Figure 4B).",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "AvrBs3",
+          "normalized": [
+            "AvrBs3"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "strain 82-81hrpF, which contains the hrpG wild-type gene and naturally expresses avrBs3",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strains 85* and 82-8",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Bs3",
+          "normalized": [
+            "Bs3"
+          ],
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The Bs3 transcript was amplified from leaf tissue infected with strain 85∗ ectopically expressing avrBs3 but not from tissue infected with the corresponding hrcN deletion mutant (Figure 4B).",
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC5684485",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3389/fmicb.2017.02180",
+    "pmid": "29170655",
+    "pmcid": "PMC5684485",
+    "title": "The TAL Effector AvrBs3 from Xanthomonas campestris pv. vesicatoria Contains Multiple Export Signals and Can Enter Plant Cells in the Absence of the Type III Secretion Translocon.",
+    "authors": [
+      "Felix Scheibner",
+      "Sylvestre Marillonnet",
+      "Daniela Büttner"
+    ],
+    "journal": "Frontiers in Microbiology",
+    "pub_date": "2017-11-09",
+    "pub_year": 2017,
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "claim_id": "PMC5684485-C5",
+    "effector_names": [
+      "AvrBs3",
+      "dTALE-2"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strains 85* and 85-10",
+    "assay_systems": [
+      "transgenic Nicotiana benthamiana (Bs3 HR assay and GFP fluorescence translocation assay)"
+    ],
+    "host_targets_or_substrates": [
+      "Bs3"
+    ],
+    "biochemical_activity_or_function": "T3SS-dependent, HrpF-independent delivery of AvrBs3 and dTALE-2 into non-host N. benthamiana cells requiring N-terminal translocation signals.",
+    "experimental_methods": [
+      "non-host HR assay",
+      "GFP fluorescence translocation reporter assay",
+      "immunoblot analysis"
+    ],
+    "key_claim": "AvrBs3 triggers macroscopic Bs3-dependent HR and dTALE-2 induces GFP fluorescence in transgenic N. benthamiana when delivered by hrpF (and hrpF xopA) deletion mutants, requiring the T3S pilus/ATPase (hrpE/hrcN) and the N-terminal translocation signal (aa 1-50 in WT/hrpF; aa 1-30 in hpaB/hrpF hpaB).",
+    "quantitative_or_control_evidence": "Infiltrated at 8x10^8 CFU/mL (Fig. 5A, 8 dpi; Fig. 6A-B, 7 and 11 dpi) or 5x10^8 CFU/mL (Fig. 5B, 6 dpi; Fig. 5C, 13 dpi): GFP fluorescence persisted in 85*delta-hrpF, 85*delta-hrpFdelta-xopA, 85-10delta-hrpF, and (reduced) in T2S-deficient 85-10delta-hrpFdelta-xpsDdelta-xcsD (10 dpi), but was absent in delta-hrpE, delta-hrcN, and dTALE-2deltaN controls.",
+    "section_locator": "Results, Figures 5A-D and 6A-B, pages 9-13",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC5684485",
+      "file_path": "t3epedia/downloads/PMC5684485/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "dTALE-2 can enter the plant cell in a translocon-independent manner.",
+      "fields": {
+        "key_claim": {
+          "target_text": "AvrBs31−50-dTALE-21N induced GFP fluorescence when analyzed in strains 85∗ , 85∗1hpaB and 85∗1hrpF (Figure 6B).",
+          "page_number": 11
+        },
+        "effector_names": {
+          "target_text": "AvrBs31−50-dTALE-21N",
+          "normalized": [
+            "AvrBs3",
+            "dTALE-2"
+          ],
+          "page_number": 11
+        },
+        "bacterial_species": {
+          "target_text": "X. campestris pv. vesicatoria strains ectopically expressing dTALE-2",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strains 85* and 85-10",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "no fluorescence was detectable after infiltration of the T3S-deficient strain 85∗1hrpE (Figure 5B).",
+          "page_number": 9
+        }
+      }
+    }
+  }
+]

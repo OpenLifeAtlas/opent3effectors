@@ -1,0 +1,967 @@
+[
+  {
+    "claim_id": "PMC6978387-C1",
+    "paper_id": "PMC6978387",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41598-020-58062-y",
+    "pmid": "31974499",
+    "pmcid": "PMC6978387",
+    "title": "An intra-bacterial activity for a T3SS effector.",
+    "authors": [
+      "Samir ElQaidi",
+      "Nichollas E. Scott",
+      "Michael P. Hays",
+      "Brian V. Geisbrecht",
+      "Shelby Watkins",
+      "Philip R. Hardwidge"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2020-01-23",
+    "pub_year": 2020,
+    "effector_names": [
+      "NleB",
+      "NleB1"
+    ],
+    "bacterial_species": "Citrobacter rodentium strain DBS100; Escherichia coli O111:NM strain R82F2",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293T cell infection with EHEC O111:NM R82F2",
+      "C. rodentium endogenous expression (in vivo)",
+      "in vitro recombinant glycosylation assay"
+    ],
+    "host_targets_or_substrates": [
+      "GshB"
+    ],
+    "biochemical_activity_or_function": "Intra-bacterial arginine N-acetylglucosamine (Arg-GlcNAc) glycosylation of bacterial glutathione synthetase GshB exclusively at residue R256",
+    "experimental_methods": [
+      "anti-Arg-GlcNAc affinity enrichment LC-MS/MS",
+      "EThcD fragmentation proteomics",
+      "in vitro glycosylation assay",
+      "Western blot"
+    ],
+    "key_claim": "Mass spectrometry after HEK293T infection with EHEC O111:NM R82F2 and follow-up in vivo and in vitro assays with C. rodentium DBS100 establish that the T3SS effector NleB/NleB1 glycosylates bacterial glutathione synthetase (GshB) exclusively on arginine R256 inside the bacterium, with no secretion or supernatant glycosylation of GshB detected.",
+    "quantitative_or_control_evidence": "GshB R256 was the most abundant Arg-GlcNAcylated peptide enriched after EHEC infection (PRIDE:PXD015752, Supp. Table 1; occupancy ~5% noted in Discussion); C. rodentium in vivo and in vitro MS confirmed R256 modification (-log10 p-value 1.77 and 2.78, absent in GshB(R256A)); EThcD localized GlcNAc to R256 (precursor m/z 433.9257, +3, 9/9 bonds, MaxQuant score 103.31, Fig 1B). FADD served as positive control and NleB(AAA) as negative control (Fig 1C).",
+    "section_locator": "Results, Figure 1A-D, pages 2-3; Methods page 9",
+    "data_accessions_or_code": [
+      "PRIDE:PXD015752"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6978387",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6978387/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "NleB glycosylated the WT, but not the R256A GshB mutant",
+      "fields": {
+        "key_claim": {
+          "target_text": "NleB glycosylated the WT, but not the R256A GshB mutant",
+          "page_number": 2,
+          "box": {
+            "x": 0.3434,
+            "y": 0.4674,
+            "width": 0.367,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3434,
+              "y": 0.4674,
+              "width": 0.367,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NleB",
+          "normalized": [
+            "NleB",
+            "NleB1"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.2581,
+            "y": 0.7741,
+            "width": 0.0333,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2581,
+              "y": 0.7741,
+              "width": 0.0333,
+              "height": 0.0208
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "C. rodentium DBS100",
+          "normalized": "Citrobacter rodentium strain DBS100; Escherichia coli O111:NM strain R82F2",
+          "page_number": 7,
+          "box": {
+            "x": 0.2633,
+            "y": 0.355,
+            "width": 0.1078,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2633,
+              "y": 0.355,
+              "width": 0.1078,
+              "height": 0.0173
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "glutathione synthetase (GshB) on arginine residue R256",
+          "normalized": [
+            "GshB"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.4817,
+            "y": 0.2884,
+            "width": 0.3432,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.4817,
+              "y": 0.2884,
+              "width": 0.3432,
+              "height": 0.0206
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "-log10(p-value) of 1.77 and 2.78 from in vivo and in vitro assays respectively",
+          "page_number": 2,
+          "box": {
+            "x": 0.3155,
+            "y": 0.3777,
+            "width": 0.4782,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.3155,
+              "y": 0.3777,
+              "width": 0.4782,
+              "height": 0.0208
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "NleB glycosylation of GshB occurred within the bacterium",
+          "page_number": 2,
+          "box": {
+            "x": 0.2581,
+            "y": 0.5441,
+            "width": 0.6768,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.7019,
+              "y": 0.5441,
+              "width": 0.2331,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.5568,
+              "width": 0.1367,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6978387-C2",
+    "paper_id": "PMC6978387",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41598-020-58062-y",
+    "pmid": "31974499",
+    "pmcid": "PMC6978387",
+    "title": "An intra-bacterial activity for a T3SS effector.",
+    "authors": [
+      "Samir ElQaidi",
+      "Nichollas E. Scott",
+      "Michael P. Hays",
+      "Brian V. Geisbrecht",
+      "Shelby Watkins",
+      "Philip R. Hardwidge"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2020-01-23",
+    "pub_year": 2020,
+    "effector_names": [
+      "NleB"
+    ],
+    "bacterial_species": "Citrobacter rodentium strain DBS100",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Citrobacter rodentium liquid culture H2O2 oxidative stress growth assay"
+    ],
+    "host_targets_or_substrates": [
+      "GshB"
+    ],
+    "biochemical_activity_or_function": "Promotes bacterial survival and growth under H2O2 oxidative stress in a manner requiring NleB glycosyltransferase activity",
+    "experimental_methods": [
+      "lambda red gene deletion",
+      "genetic complementation",
+      "bacterial growth curve assay"
+    ],
+    "key_claim": "Deleting either nleB or gshB causes a significant growth defect in C. rodentium DBS100 exposed to 2.4 mM H2O2 (with no defect in unstressed media), and the nleB deletion is complemented by plasmid-encoded wild-type nleB but not catalytically inactive nleB(DAD221-223/AAA), whereas plasmid-expressed gshB(R256A) shows no growth defect.",
+    "quantitative_or_control_evidence": "LB cultures (50 mL) challenged with 2.4 mM H2O2 at OD600=0.3 were monitored for 10-16 h at 37 C (Fig 2A-B); delta-nleB, delta-gshB, and delta-nleB/pnleB(AAA) lagged severely in +H2O2 while delta-nleB/pnleB, delta-gshB/pgshB, and delta-gshB/pgshB(R256A) grew similarly to WT (non-linear regression + Dunn's test, p<0.05).",
+    "section_locator": "Results, Figure 2A-B, pages 2, 4; Methods page 9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6978387",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6978387/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "Both the nleB and gshB mutants had a significant growth defect in the presence of H2O2",
+      "fields": {
+        "key_claim": {
+          "target_text": "Both the nleB and gshB mutants had a significant growth defect in the presence of H2O2",
+          "page_number": 2,
+          "box": {
+            "x": 0.2581,
+            "y": 0.7614,
+            "width": 0.677,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.876,
+              "y": 0.7614,
+              "width": 0.0591,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.7741,
+              "width": 0.4794,
+              "height": 0.0216
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "nleB",
+          "normalized": [
+            "NleB"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.2581,
+            "y": 0.7741,
+            "width": 0.0333,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2581,
+              "y": 0.7741,
+              "width": 0.0333,
+              "height": 0.0208
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "C. rodentium DBS100",
+          "normalized": "Citrobacter rodentium strain DBS100",
+          "page_number": 7,
+          "box": {
+            "x": 0.2633,
+            "y": 0.355,
+            "width": 0.1078,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2633,
+              "y": 0.355,
+              "width": 0.1078,
+              "height": 0.0173
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "gshB",
+          "normalized": [
+            "GshB"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.3135,
+            "y": 0.7741,
+            "width": 0.0354,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.3135,
+              "y": 0.7741,
+              "width": 0.0354,
+              "height": 0.0208
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "2.4mM H2O2",
+          "page_number": 4,
+          "box": {
+            "x": 0.4049,
+            "y": 0.3628,
+            "width": 0.0913,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.4049,
+              "y": 0.3628,
+              "width": 0.0913,
+              "height": 0.0206
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "complemented by expressing WT nleB on a plasmid, but not by expressing the inactive nleB(AAA) mutant",
+          "page_number": 2,
+          "box": {
+            "x": 0.2581,
+            "y": 0.787,
+            "width": 0.677,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.7273,
+              "y": 0.787,
+              "width": 0.2077,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.7996,
+              "width": 0.4558,
+              "height": 0.0208
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6978387-C3",
+    "paper_id": "PMC6978387",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41598-020-58062-y",
+    "pmid": "31974499",
+    "pmcid": "PMC6978387",
+    "title": "An intra-bacterial activity for a T3SS effector.",
+    "authors": [
+      "Samir ElQaidi",
+      "Nichollas E. Scott",
+      "Michael P. Hays",
+      "Brian V. Geisbrecht",
+      "Shelby Watkins",
+      "Philip R. Hardwidge"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2020-01-23",
+    "pub_year": 2020,
+    "effector_names": [
+      "NleB"
+    ],
+    "bacterial_species": "Citrobacter rodentium strain DBS100",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "C. rodentium cell lysate GST/CDNB glutathione assay",
+      "C. rodentium liquid culture GSH rescue assay"
+    ],
+    "host_targets_or_substrates": [
+      "GshB"
+    ],
+    "biochemical_activity_or_function": "Increases intracellular bacterial glutathione (GSH) synthesis, partially rescuing peroxide sensitivity",
+    "experimental_methods": [
+      "GST/CDNB colorimetric GSH assay",
+      "exogenous GSH chemical complementation"
+    ],
+    "key_claim": "Lysates of wild-type C. rodentium DBS100 produce significantly more glutathione (GSH) than nleB mutant lysates both with and without 2.4 mM H2O2 stress, and adding 5.0 mM exogenous GSH partially restores nleB mutant growth in 2.4 mM H2O2.",
+    "quantitative_or_control_evidence": "GSH production rates measured with 1 mM CDNB and 1 uM GST (OD340 every 20 s for 10 min) were 3.4 +/- 0.9 pmoles/s in WT vs 2.3 +/- 0.6 pmoles/s in nleB mutant (Fig 3A-B, linear regression p<0.05; gshB mutant near baseline); exogenous 5.0 mM GSH partially rescued delta-nleB growth in 2.4 mM H2O2 (Fig 3C).",
+    "section_locator": "Results, Figure 3A-C, pages 2-3, 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6978387",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6978387/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "The WT strain produced significantly more GSH (3.4+0.9 pmoles/s) than did the nleB mutant (2.3+0.6 pmoles/s), irrespective of the presence of H2O2",
+      "fields": {
+        "key_claim": {
+          "target_text": "The WT strain produced significantly more GSH (3.4+0.9 pmoles/s) than did the nleB mutant (2.3+0.6 pmoles/s), irrespective of the presence of H2O2",
+          "page_number": 2,
+          "box": {
+            "x": 0.2581,
+            "y": 0.9021,
+            "width": 0.677,
+            "height": 0.0343
+          },
+          "rects": [
+            {
+              "x": 0.5695,
+              "y": 0.9021,
+              "width": 0.3656,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.9147,
+              "width": 0.5818,
+              "height": 0.0216
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "nleB",
+          "normalized": [
+            "NleB"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.2594,
+            "y": 0.2237,
+            "width": 0.0415,
+            "height": 0.0203
+          },
+          "rects": [
+            {
+              "x": 0.2594,
+              "y": 0.2237,
+              "width": 0.0415,
+              "height": 0.0203
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "C. rodentium DBS100",
+          "normalized": "Citrobacter rodentium strain DBS100",
+          "page_number": 7,
+          "box": {
+            "x": 0.2633,
+            "y": 0.355,
+            "width": 0.1078,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2633,
+              "y": 0.355,
+              "width": 0.1078,
+              "height": 0.0173
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GshB",
+          "normalized": [
+            "GshB"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.393,
+            "y": 0.2237,
+            "width": 0.0506,
+            "height": 0.0203
+          },
+          "rects": [
+            {
+              "x": 0.393,
+              "y": 0.2237,
+              "width": 0.0506,
+              "height": 0.0203
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "3.4+0.9 pmoles/s",
+          "page_number": 2,
+          "box": {
+            "x": 0.2581,
+            "y": 0.9021,
+            "width": 0.677,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.8703,
+              "y": 0.9021,
+              "width": 0.0648,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.9149,
+              "width": 0.0677,
+              "height": 0.0206
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "partial restoration of the growth of the nleB mutant in the presence of H2O2",
+          "page_number": 3,
+          "box": {
+            "x": 0.2581,
+            "y": 0.9062,
+            "width": 0.677,
+            "height": 0.0344
+          },
+          "rects": [
+            {
+              "x": 0.571,
+              "y": 0.9062,
+              "width": 0.3641,
+              "height": 0.0208
+            },
+            {
+              "x": 0.2581,
+              "y": 0.9191,
+              "width": 0.1121,
+              "height": 0.0215
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6978387-C4",
+    "paper_id": "PMC6978387",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41598-020-58062-y",
+    "pmid": "31974499",
+    "pmcid": "PMC6978387",
+    "title": "An intra-bacterial activity for a T3SS effector.",
+    "authors": [
+      "Samir ElQaidi",
+      "Nichollas E. Scott",
+      "Michael P. Hays",
+      "Brian V. Geisbrecht",
+      "Shelby Watkins",
+      "Philip R. Hardwidge"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2020-01-23",
+    "pub_year": 2020,
+    "effector_names": [
+      "NleB"
+    ],
+    "bacterial_species": "Citrobacter rodentium strain DBS100",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "E. coli BL21(DE3) co-expression and Ni-NTA purification",
+      "in vitro reconstituted GshA/GshB/GST GSH synthesis assay"
+    ],
+    "host_targets_or_substrates": [
+      "GshB"
+    ],
+    "biochemical_activity_or_function": "Directly activates GshB enzymatic activity via R256 Arg-GlcNAcylation in vitro",
+    "experimental_methods": [
+      "recombinant protein co-expression and purification",
+      "Western blot",
+      "in vitro coupled GSH synthesis assay"
+    ],
+    "key_claim": "In reconstituted in vitro GSH synthesis assays, recombinant GshB purified after co-expression with wild-type NleB in E. coli BL21(DE3) (confirmed R256-GlcNAcylated) is significantly more active than GshB co-expressed with inactive NleB(AAA), whereas NleB does not enhance GSH production by GshB(R256A).",
+    "quantitative_or_control_evidence": "GshB purified from WT NleB co-expression produced GSH at 1.5 +/- 0.1 pmoles/s vs 1.0 +/- 0.1 pmoles/s from NleB(AAA) co-expression (50 nM GshB, 1 uM GshA, 100 nM GST, 1 mM CDNB; Fig 4C, linear regression p<0.05); GshB(R256A) showed no enhancement by WT NleB vs NleB(AAA), and post-purification in vitro glycosylation gave similar results (Fig S1).",
+    "section_locator": "Results, Figure 4A-C, Fig S1, pages 4, 6; Methods page 9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6978387",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6978387/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "The GshB enzyme purified from the WT NleB co-expression strain was significantly more active than the GshB enzyme purified from the NleB(AAA) co-expression strain (1.5+0.1 vs. 1.0.+0.1 pmoles/s)",
+      "fields": {
+        "key_claim": {
+          "target_text": "The GshB enzyme purified from the WT NleB co-expression strain was significantly more active than the GshB enzyme purified from the NleB(AAA) co-expression strain (1.5+0.1 vs. 1.0.+0.1 pmoles/s)",
+          "page_number": 4,
+          "box": {
+            "x": 0.2581,
+            "y": 0.4839,
+            "width": 0.6771,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.2581,
+              "y": 0.4839,
+              "width": 0.6771,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.4967,
+              "width": 0.558,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "NleB",
+          "normalized": [
+            "NleB"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.506,
+            "y": 0.4839,
+            "width": 0.0373,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.506,
+              "y": 0.4839,
+              "width": 0.0373,
+              "height": 0.0206
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "C. rodentium DBS100",
+          "normalized": "Citrobacter rodentium strain DBS100",
+          "page_number": 7,
+          "box": {
+            "x": 0.2633,
+            "y": 0.355,
+            "width": 0.1078,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2633,
+              "y": 0.355,
+              "width": 0.1078,
+              "height": 0.0173
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GshB",
+          "normalized": [
+            "GshB"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.284,
+            "y": 0.4839,
+            "width": 0.0401,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.284,
+              "y": 0.4839,
+              "width": 0.0401,
+              "height": 0.0206
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "1.5+0.1 vs. 1.0.+0.1 pmoles/s",
+          "page_number": 4,
+          "box": {
+            "x": 0.6135,
+            "y": 0.4967,
+            "width": 0.2026,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6135,
+              "y": 0.4967,
+              "width": 0.2026,
+              "height": 0.0206
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "NleB had no impact on GSH production catalyzed by GshB(R256A)",
+          "page_number": 4,
+          "box": {
+            "x": 0.2581,
+            "y": 0.4967,
+            "width": 0.677,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.8722,
+              "y": 0.4967,
+              "width": 0.0628,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.5095,
+              "width": 0.353,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6978387-C5",
+    "paper_id": "PMC6978387",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41598-020-58062-y",
+    "pmid": "31974499",
+    "pmcid": "PMC6978387",
+    "title": "An intra-bacterial activity for a T3SS effector.",
+    "authors": [
+      "Samir ElQaidi",
+      "Nichollas E. Scott",
+      "Michael P. Hays",
+      "Brian V. Geisbrecht",
+      "Shelby Watkins",
+      "Philip R. Hardwidge"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2020-01-23",
+    "pub_year": 2020,
+    "effector_names": [
+      "NleB",
+      "NleB1",
+      "NleB2",
+      "SseK1",
+      "SseK2",
+      "SseK3"
+    ],
+    "bacterial_species": "Citrobacter rodentium strain DBS100; Salmonella enterica; EHEC; EPEC",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Salmonella enterica in vivo GshB glycosylation and H2O2 growth assays",
+      "in vitro recombinant ortholog glycosylation assay",
+      "C. rodentium cesT mutant in vivo assay"
+    ],
+    "host_targets_or_substrates": [
+      "GshB"
+    ],
+    "biochemical_activity_or_function": "Ortholog specificity of Arg-GlcNAcylation toward bacterial GshB (active in NleB/NleB1/SseK1 in vitro, absent in NleB2/SseK2/SseK3) and CesT-independence of C. rodentium NleB",
+    "experimental_methods": [
+      "in vivo glycosylation immunoblot",
+      "in vitro glycosylation assay",
+      "bacterial H2O2 growth curve assay",
+      "affinity chromatography"
+    ],
+    "key_claim": "Salmonella enterica did not detectably glycosylate GshB in vivo and combinatorial sseK1/K2/K3 deletion mutants showed no growth defect in 12.0 mM H2O2; in vitro, EHEC NleB1, EPEC NleB1, and Salmonella SseK1 (but not NleB2, SseK2, or SseK3) glycosylated GshB, and C. rodentium NleB activity was unaffected by cesT deletion.",
+    "quantitative_or_control_evidence": "Salmonella WT and all single/double/triple sseK1/K2/K3 mutants (Table 1) showed no phenotype in 12.0 mM H2O2 (5x the C. rodentium concentration; Fig S2B); in vitro assays used 200 nM effector orthologs with 1 uM GshB and 1 mM UDP-GlcNAc for 2 h at RT (Fig S2C); no CesT-NleB interaction was observed by affinity chromatography (data not shown).",
+    "section_locator": "Results, Fig S2A-C, page 4; Table 1 page 7; Methods page 9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC6978387",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6978387/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "EHEC NleB1, EPEC NleB1, and Salmonella SseK1 all glycosylated GshB, whereas NleB2, SseK2, and SseK3 did not",
+      "fields": {
+        "key_claim": {
+          "target_text": "EHEC NleB1, EPEC NleB1, and Salmonella SseK1 all glycosylated GshB, whereas NleB2, SseK2, and SseK3 did not",
+          "page_number": 4,
+          "box": {
+            "x": 0.2581,
+            "y": 0.6756,
+            "width": 0.677,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.7621,
+              "y": 0.6756,
+              "width": 0.173,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.6883,
+              "width": 0.5184,
+              "height": 0.0208
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "EHEC NleB1, EPEC NleB1, and Salmonella SseK1",
+          "normalized": [
+            "NleB",
+            "NleB1",
+            "NleB2",
+            "SseK1",
+            "SseK2",
+            "SseK3"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.2581,
+            "y": 0.6756,
+            "width": 0.677,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.7621,
+              "y": 0.6756,
+              "width": 0.173,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.6883,
+              "width": 0.1366,
+              "height": 0.0208
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "C. rodentium DBS100",
+          "normalized": "Citrobacter rodentium strain DBS100; Salmonella enterica; EHEC; EPEC",
+          "page_number": 7,
+          "box": {
+            "x": 0.2633,
+            "y": 0.355,
+            "width": 0.1078,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2633,
+              "y": 0.355,
+              "width": 0.1078,
+              "height": 0.0173
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GshB",
+          "normalized": [
+            "GshB"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.7584,
+            "y": 0.6629,
+            "width": 0.0405,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.7584,
+              "y": 0.6629,
+              "width": 0.0405,
+              "height": 0.0206
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "sseK1/K2/K3 mutants to 12.0 mM H2O2, a concentration 5-times greater than that used for C. rodentium experiments",
+          "page_number": 4,
+          "box": {
+            "x": 0.2581,
+            "y": 0.586,
+            "width": 0.677,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.458,
+              "y": 0.586,
+              "width": 0.4771,
+              "height": 0.0208
+            },
+            {
+              "x": 0.2581,
+              "y": 0.5988,
+              "width": 0.2405,
+              "height": 0.0208
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "NleB activity appears to be independent of CesT",
+          "page_number": 4,
+          "box": {
+            "x": 0.2581,
+            "y": 0.7779,
+            "width": 0.677,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.8977,
+              "y": 0.7779,
+              "width": 0.0373,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.7907,
+              "width": 0.2641,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  }
+]

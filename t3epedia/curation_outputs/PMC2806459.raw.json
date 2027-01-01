@@ -1,0 +1,509 @@
+[
+  {
+    "claim_id": "PMC2806459-C1",
+    "paper_id": "PMC2806459",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1084/jem.20090494",
+    "pmid": "20008527",
+    "pmcid": "PMC2806459",
+    "title": "Bordetella evades the host immune system by inducing IL-10 through a type III effector, BopN",
+    "authors": [
+      "Kanna Nagamatsu",
+      "Asaomi Kuwae",
+      "Tadashi Konaka",
+      "Shigenori Nagai",
+      "Sei Yoshida",
+      "Masahiro Eguchi",
+      "Mineo Watanabe",
+      "Hitomi Mimuro",
+      "Shigeo Koyasu",
+      "Akio Abe"
+    ],
+    "journal": "Journal of Experimental Medicine",
+    "pub_date": "2009-12-14",
+    "pub_year": 2009,
+    "effector_names": [
+      "BopN",
+      "BopC"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica strain S798",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Canis lupus familiaris",
+      "Sus scrofa",
+      "Oryctolagus cuniculus",
+      "Cavia porcellus"
+    ],
+    "assay_systems": [
+      "mouse DC2.4 dendritic cell line infection",
+      "mouse bone marrow-derived dendritic cell (BMDC) infection",
+      "cytochalasin D phagocytosis inhibition assay",
+      "qRT-PCR and ELISA"
+    ],
+    "host_targets_or_substrates": [
+      "IL-10"
+    ],
+    "biochemical_activity_or_function": "T3SS effector BopN (but not BopC) drives upregulation of anti-inflammatory IL-10 mRNA and protein in dendritic cells independently of phagocytosis.",
+    "experimental_methods": [
+      "isogenic deletion and complementation",
+      "qRT-PCR (comparative Ct, normalized to beta-actin)",
+      "ELISA",
+      "cytochalasin D treatment (1 µM)"
+    ],
+    "key_claim": "In DC2.4 cells and primary mouse BMDCs, wild-type Bordetella bronchiseptica S798 and a BopC mutant induced significantly higher IL-10 mRNA and protein than ΔBopN or ΔT3SS mutants; complementation with pBopN restored IL-10 induction, and inhibiting phagocytosis with 1 µM cytochalasin D did not affect BopN-dependent IL-10 mRNA upregulation.",
+    "quantitative_or_control_evidence": "qRT-PCR and ELISA (means ± SE, n=3 independent experiments, * P < 0.05) comparing WT, ΔBopC, ΔBopN/pBopN vs ΔBopN and ΔT3SS, with and without 1 µM cytochalasin D (Fig. 1A-D).",
+    "section_locator": "Results, The BopN effector is involved in the up-regulation of IL-10, Figure 1A-D, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2806459",
+      "file_path": "t3epedia/downloads/PMC2806459/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "Collectively, these results suggest that the IL-10 up-regulation depends on BopN function and is independent of phagocytosis.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Collectively, these results suggest that the IL-10 up-regulation depends on BopN function and is independent of phagocytosis.",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "indicating that BopN, but not BopC, is involved in IL-10 up-regulation.",
+          "normalized": [
+            "BopN",
+            "BopC"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "The WT strain used in this study was B. bronchiseptica S798",
+          "normalized": "Bordetella bronchiseptica strain S798",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The values are means ± SE from three independent experiments. *, P < 0.05.",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the amount of IL-10 in the culture medium was determined by ELISA.",
+          "normalized": [
+            "IL-10"
+          ],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the IL-10 up-regulation depends on BopN function and is independent of phagocytosis.",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2806459-C2",
+    "paper_id": "PMC2806459",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1084/jem.20090494",
+    "pmid": "20008527",
+    "pmcid": "PMC2806459",
+    "title": "Bordetella evades the host immune system by inducing IL-10 through a type III effector, BopN",
+    "authors": [
+      "Kanna Nagamatsu",
+      "Asaomi Kuwae",
+      "Tadashi Konaka",
+      "Shigenori Nagai",
+      "Sei Yoshida",
+      "Masahiro Eguchi",
+      "Mineo Watanabe",
+      "Hitomi Mimuro",
+      "Shigeo Koyasu",
+      "Akio Abe"
+    ],
+    "journal": "Journal of Experimental Medicine",
+    "pub_date": "2009-12-14",
+    "pub_year": 2009,
+    "effector_names": [
+      "BopN"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica strain S798",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Canis lupus familiaris",
+      "Sus scrofa",
+      "Oryctolagus cuniculus",
+      "Cavia porcellus"
+    ],
+    "assay_systems": [
+      "C57BL/6J mouse intranasal infection",
+      "lung CFU plating",
+      "FACS immune cell profiling",
+      "H&E lung histopathology"
+    ],
+    "host_targets_or_substrates": [
+      "neutrophil infiltration into pulmonary alveoli"
+    ],
+    "biochemical_activity_or_function": "Essential virulence factor required for lethality, persistent lower-respiratory colonization, and suppression of neutrophil infiltration into pulmonary alveoli.",
+    "experimental_methods": [
+      "mouse survival assay (log-rank test)",
+      "CFU enumeration on Bordet-Gengou agar",
+      "flow cytometry (Gr-1, CD11b, CD11c)",
+      "histopathology (H&E)"
+    ],
+    "key_claim": "Intranasal infection of C57BL/6J mice with 5 × 10^6 CFU of WT B. bronchiseptica killed all mice by day 5 (n=27/group), whereas all ΔBopN- and ΔT3SS-infected mice survived (P < 0.0001); at 5 × 10^5 CFU, loss of BopN prevented persistent colonization after day 14 and increased alveolar neutrophil infiltration to 52 ± 8 cells/100 µm² versus 4 ± 2 (WT), 2 ± 1 (ΔT3SS), and 1 ± 1 (uninfected).",
+    "quantitative_or_control_evidence": "5 × 10^6 CFU survival: WT 0/27 vs ΔBopN 27/27 and ΔT3SS 27/27 (*** P < 0.0001, log-rank test, Fig. 2A); alveolar neutrophils at 5 × 10^5 CFU day 2: ΔBopN 52 ± 8 vs WT 4 ± 2, ΔT3SS 2 ± 1, uninfected 1 ± 1 cells/100 µm² (Fig. 2G).",
+    "section_locator": "Results, BopN is an essential virulence factor, Figure 2A-G, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2806459",
+      "file_path": "t3epedia/downloads/PMC2806459/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "52 ± 8 cells/100 µm2;",
+      "fields": {
+        "key_claim": {
+          "target_text": "suppressing neutrophil infiltration into the pulmonary alveoli and bronchiolus",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "the BopN effector is an essential virulence factor.",
+          "normalized": [
+            "BopN"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "The WT strain used in this study was B. bronchiseptica S798",
+          "normalized": "Bordetella bronchiseptica strain S798",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "52 ± 8 cells/100 µm2;",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "suppressing neutrophil infiltration into the pulmonary alveoli and bronchiolus",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2806459-C3",
+    "paper_id": "PMC2806459",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1084/jem.20090494",
+    "pmid": "20008527",
+    "pmcid": "PMC2806459",
+    "title": "Bordetella evades the host immune system by inducing IL-10 through a type III effector, BopN",
+    "authors": [
+      "Kanna Nagamatsu",
+      "Asaomi Kuwae",
+      "Tadashi Konaka",
+      "Shigenori Nagai",
+      "Sei Yoshida",
+      "Masahiro Eguchi",
+      "Mineo Watanabe",
+      "Hitomi Mimuro",
+      "Shigeo Koyasu",
+      "Akio Abe"
+    ],
+    "journal": "Journal of Experimental Medicine",
+    "pub_date": "2009-12-14",
+    "pub_year": 2009,
+    "effector_names": [
+      "BopN"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica strain S798",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Canis lupus familiaris",
+      "Sus scrofa",
+      "Oryctolagus cuniculus",
+      "Cavia porcellus"
+    ],
+    "assay_systems": [
+      "C57BL/6J wild-type and IL-10-/- mouse intranasal infection",
+      "lung homogenate ELISA",
+      "CFU plating",
+      "successive lethal-challenge survival assay"
+    ],
+    "host_targets_or_substrates": [
+      "IL-10",
+      "IFN-gamma"
+    ],
+    "biochemical_activity_or_function": "In vivo immune evasion via BopN-driven IL-10 induction and consequent suppression of IFN-gamma production; preinfection with avirulent ΔBopN protects mice against subsequent lethal WT challenge.",
+    "experimental_methods": [
+      "genetic epistasis infection in IL-10-/- mice",
+      "ELISA (IL-10 and IFN-gamma)",
+      "CFU enumeration",
+      "successive infection challenge"
+    ],
+    "key_claim": "In C57BL/6J mice, WT B. bronchiseptica induced higher lung IL-10 and lower IFN-gamma than ΔBopN or ΔT3SS on days 2 and 5 and colonized more efficiently than ΔBopN, whereas in IL-10-/- mice WT and ΔBopN showed no significant difference in lung bacterial load or high IFN-gamma production on day 2; moreover, intranasal preinfection with ΔBopN protected 24 of 27 mice against a subsequent lethal WT dose (vs 0/27 mock-preinfected, P < 0.005).",
+    "quantitative_or_control_evidence": "IL-10-/- mice (n=3/group, day 2): no significant difference between WT and ΔBopN in colonization or IFN-gamma (Fig. 4C-D); successive infection (n=27/group, 5 × 10^5 ΔBopN then 9 × 10^5 WT): 24/27 survived vs 0/27 PBS mock (**, P < 0.005, log-rank test, Fig. 6A).",
+    "section_locator": "Results, Up-regulation of IL-10 benefits Bordetella / Preinfection with ΔBopN allows mice to survive a lethal dose of Bordetella, Figures 4A-D and 6A-D, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2806459",
+      "file_path": "t3epedia/downloads/PMC2806459/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "This genetic evidence indicates that the major in vivo target of BopN is indeed the regulation of IL-10 production",
+      "fields": {
+        "key_claim": {
+          "target_text": "This genetic evidence indicates that the major in vivo target of BopN is indeed the regulation of IL-10 production",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "major in vivo target of BopN",
+          "normalized": [
+            "BopN"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "The WT strain used in this study was B. bronchiseptica S798",
+          "normalized": "Bordetella bronchiseptica strain S798",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "survived the WT infection.",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "regulation of IL-10 production",
+          "normalized": [
+            "IL-10",
+            "IFN-gamma"
+          ],
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "leading to the inhibition of IFN-",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2806459-C4",
+    "paper_id": "PMC2806459",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1084/jem.20090494",
+    "pmid": "20008527",
+    "pmcid": "PMC2806459",
+    "title": "Bordetella evades the host immune system by inducing IL-10 through a type III effector, BopN",
+    "authors": [
+      "Kanna Nagamatsu",
+      "Asaomi Kuwae",
+      "Tadashi Konaka",
+      "Shigenori Nagai",
+      "Sei Yoshida",
+      "Masahiro Eguchi",
+      "Mineo Watanabe",
+      "Hitomi Mimuro",
+      "Shigeo Koyasu",
+      "Akio Abe"
+    ],
+    "journal": "Journal of Experimental Medicine",
+    "pub_date": "2009-12-14",
+    "pub_year": 2009,
+    "effector_names": [
+      "BopN"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica strain S798",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Canis lupus familiaris",
+      "Sus scrofa",
+      "Oryctolagus cuniculus",
+      "Cavia porcellus"
+    ],
+    "assay_systems": [
+      "mouse DC2.4 dendritic cell line infection",
+      "IL-10-/- BMDC infection",
+      "pharmacological MAPK inhibitor assay (U0126, SB203580)",
+      "phospho-MAPK immunoblotting and Bio-Plex transcription factor profiling"
+    ],
+    "host_targets_or_substrates": [
+      "p38 MAPK",
+      "ERK1/2",
+      "JNK",
+      "MEK1/2",
+      "MKK3/MKK6",
+      "AP-1",
+      "CREB"
+    ],
+    "biochemical_activity_or_function": "Downregulation (dephosphorylation) of host MAPKK (MEK1/2, MKK3/MKK6) and MAPK (p38, ERK1/2, JNK) cascades and downstream AP-1/CREB activation independently of IL-10 feedback; ERK inhibition specifically phenocopies BopN-driven IL-10 mRNA induction.",
+    "experimental_methods": [
+      "phospho-specific Western blot and ImageJ densitometry",
+      "immunofluorescence microscopy (phospho-ERK1/2)",
+      "U0126 (10 µM) and SB203580 (50 µM) inhibitor treatment",
+      "Multiplex transcription factor profiling (Bio-Plex)"
+    ],
+    "key_claim": "BopN reduced phosphorylation of p38, ERK1/2, JNK, MEK1/2, and MKK3/MKK6 and lowered AP-1 and CREB activation in DC2.4 cells (occurring even in IL-10-/- BMDCs); pharmacological blockade of MEK1/2/ERK with 10 µM U0126—but not p38 blockade with 50 µM SB203580—significantly elevated IL-10 mRNA in ΔBopN-infected DC2.4 cells.",
+    "quantitative_or_control_evidence": "30 min post-infection phosphoblots (n=3, Fig. 7A-D); U0126 (10 µM) significantly increased IL-10 mRNA in ΔBopN-infected DC2.4 cells whereas SB203580 (50 µM) did not (* P < 0.05, Fig. 7C); Bio-Plex showed significantly lower AP-1 and CREB activation in WT vs ΔBopN (Fig. 7E); IL-10-/- BMDCs retained MAPK downregulation (Fig. S4).",
+    "section_locator": "Results, BopN regulates the mitogen-activated protein kinase (MAPK) signaling pathways, Figure 7A-E and Figures S2, S4, pages 7-8, 11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2806459",
+      "file_path": "t3epedia/downloads/PMC2806459/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "Collectively, BopN down-regulates both MAPK kinase and MAPK signaling pathways.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Collectively, BopN down-regulates both MAPK kinase and MAPK signaling pathways.",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "down-regulation of MAPK signaling by BopN",
+          "normalized": [
+            "BopN"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "The WT strain used in this study was B. bronchiseptica S798",
+          "normalized": "Bordetella bronchiseptica strain S798",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "were treated with the specific MEK1/2 inhibitor U0126",
+          "page_number": 8
+        },
+        "host_targets_or_substrates": {
+          "target_text": "The level of AP-1 and CREB activation in DC2.4 cells was significantly reduced",
+          "normalized": [
+            "p38 MAPK",
+            "ERK1/2",
+            "JNK",
+            "MEK1/2",
+            "MKK3/MKK6",
+            "AP-1",
+            "CREB"
+          ],
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The amounts of phospho-MEK1/2 and phospho-MKK3/MKK6 in DC2.4 cells infected with WT were lower",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2806459-C5",
+    "paper_id": "PMC2806459",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1084/jem.20090494",
+    "pmid": "20008527",
+    "pmcid": "PMC2806459",
+    "title": "Bordetella evades the host immune system by inducing IL-10 through a type III effector, BopN",
+    "authors": [
+      "Kanna Nagamatsu",
+      "Asaomi Kuwae",
+      "Tadashi Konaka",
+      "Shigenori Nagai",
+      "Sei Yoshida",
+      "Masahiro Eguchi",
+      "Mineo Watanabe",
+      "Hitomi Mimuro",
+      "Shigeo Koyasu",
+      "Akio Abe"
+    ],
+    "journal": "Journal of Experimental Medicine",
+    "pub_date": "2009-12-14",
+    "pub_year": 2009,
+    "effector_names": [
+      "BopN"
+    ],
+    "bacterial_species": "Bordetella bronchiseptica strain S798",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Canis lupus familiaris",
+      "Sus scrofa",
+      "Oryctolagus cuniculus",
+      "Cavia porcellus"
+    ],
+    "assay_systems": [
+      "Cos7 mammalian cell transfection (pBopN-FL, pBopN-NT, pBopN-CT)",
+      "RAW264.7 mouse macrophage transfection",
+      "subcellular fractionation and immunofluorescence microscopy",
+      "qRT-PCR"
+    ],
+    "host_targets_or_substrates": [
+      "NF-kappaB p65",
+      "NF-kappaB p50",
+      "ERK2",
+      "p38 MAPK",
+      "IL-10"
+    ],
+    "biochemical_activity_or_function": "Autonomously translocates into host nuclei via its N-terminal half (aa 1-182), blocks NF-kappaB p65 nuclear translocation (requiring aa 182-365) while promoting NF-kappaB p50 nuclear translocation without preventing IkappaBalpha degradation, and alone suppresses LPS-induced MAPK phosphorylation and activates IL-10 transcription.",
+    "experimental_methods": [
+      "heterologous expression of Myc-tagged BopN-FL (aa 1-365), BopN-NT (aa 1-182), BopN-CT (aa 182-365)",
+      "immunofluorescence microscopy",
+      "nuclear/cytosolic fractionation immunoblot",
+      "ImageJ densitometry and qRT-PCR"
+    ],
+    "key_claim": "Ectopically expressed BopN translocated autonomously into host nuclei via its N-terminal half (aa 1–182), required its C-terminal half (aa 182–365) to fully block NF-kappaB p65 nuclear translocation while promoting NF-kappaB p50 nuclear entry in Cos7 cells, and in RAW264.7 macrophages alone reduced LPS-induced phospho-ERK2 and phospho-p38 while significantly increasing IL-10 mRNA.",
+    "quantitative_or_control_evidence": "Truncations pBopN-FL (aa 1-365), pBopN-NT (aa 1-182), pBopN-CT (aa 182-365) tested in Cos7 cells vs empty vector pcDNA3.1/His(-)A (Fig. 9A-C); RAW264.7 phospho-ERK2/total and phospho-p38/total densitometry and IL-10 mRNA qRT-PCR (means ± SE, n=3, * P < 0.05, Fig. 9D-E).",
+    "section_locator": "Results, BopN alone modulates nuclear NF-kappaB subunit compartmentalization and down-regulates MAPK signaling, Figure 9A-E, pages 10-11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2806459",
+      "file_path": "t3epedia/downloads/PMC2806459/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "These results clearly indicate that BopN alone has an ability to induce IL-10 production by down-regulation of the MAPK signaling pathways.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These results clearly indicate that BopN alone has an ability to induce IL-10 production by down-regulation of the MAPK signaling pathways.",
+          "page_number": 11
+        },
+        "effector_names": {
+          "target_text": "pBopN-FL into RAW264.7 cells",
+          "normalized": [
+            "BopN"
+          ],
+          "page_number": 11
+        },
+        "bacterial_species": {
+          "target_text": "The WT strain used in this study was B. bronchiseptica S798",
+          "normalized": "Bordetella bronchiseptica strain S798",
+          "page_number": 13
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the level of IL-10 mRNA was significantly increased by introduction of pBopN-FL into RAW264.7 cells",
+          "page_number": 11
+        },
+        "host_targets_or_substrates": {
+          "target_text": "phospho-ERK2 and phospho-p38 in RAW264.7 were increased by LPS stimulation.",
+          "normalized": [
+            "NF-kappaB p65",
+            "NF-kappaB p50",
+            "ERK2",
+            "p38 MAPK",
+            "IL-10"
+          ],
+          "page_number": 11
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "N-terminal half (aa 1–182) of BopN was sufficient for the translocation of BopN into the nucleus",
+          "page_number": 10
+        }
+      }
+    }
+  }
+]

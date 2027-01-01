@@ -1,0 +1,347 @@
+[
+  {
+    "claim_id": "PMC2788067-C1",
+    "paper_id": "PMC2788067",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1111/j.1462-5822.2009.01361.x",
+    "pmid": "19650828",
+    "pmcid": "PMC2788067",
+    "title": "The Bordetella type III secretion system effector BteA contains a conserved N-terminal motif that guides bacterial virulence factors to lipid rafts.",
+    "authors": [
+      "Christopher T. French",
+      "Ekaterina M. Panina",
+      "Sylvia H. Yeh",
+      "Natasha Griffith",
+      "Diego G. Arambula",
+      "Jeff F. Miller"
+    ],
+    "journal": "Cellular Microbiology",
+    "pub_date": "2009-07-24",
+    "pub_year": 2009,
+    "effector_names": ["BteA"],
+    "bacterial_species": "Bordetella bronchiseptica strain RB50; Bordetella pertussis strain Tohama 1; Bordetella parapertussis strain 12822",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Rattus norvegicus", "Mus musculus"],
+    "assay_systems": ["HeLa cell infection", "L2 cell infection", "MLE-12 cell infection", "LDH release cytotoxicity assay"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Functionally conserved T3SS effector inducing rapid cytotoxicity in mammalian epithelial cells across Bordetella species",
+    "experimental_methods": ["genetic complementation", "LDH release cytotoxicity assay", "sequence conservation comparison"],
+    "key_claim": "bteA alleles from Bordetella pertussis Tohama 1 and Bordetella parapertussis 12822 functionally complement a ΔbteA mutant of Bordetella bronchiseptica RB50, restoring cytotoxicity in L2, HeLa, and MLE12 epithelial cells.",
+    "quantitative_or_control_evidence": "Compared with B. bronchiseptica RB50, BteA shares 98% (B. pertussis) and 96% (B. parapertussis) amino acid identity (BtcA shares 100% and 98%); cytotoxicity was measured by LDH release 1 h post infection at MOI 50:1 versus ΔbteA and vector-alone (pvec) controls.",
+    "section_locator": "Results, Figure 1A-B, page 2",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2788067",
+      "file_path": "t3epedia/downloads/PMC2788067/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "These results demonstrate that the BteA effector proteins encoded by Bordetella species are functionally conserved.",
+      "fields": {
+        "key_claim": {
+          "target_text": "bteA alleles from B. pertussis and B. parapertussis were able to complement a DbteA derivative of B. bronchiseptica strain RB50.",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "BteA",
+          "normalized": ["BteA"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "B. bronchiseptica RB50 (pbteABb), B. pertussis Tohama 1 (pbteABp), or B. parapertussis 12822 (pbteABpp)",
+          "normalized": "Bordetella bronchiseptica strain RB50; Bordetella pertussis strain Tohama 1; Bordetella parapertussis strain 12822",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Cytotoxicity was measured by LDH release assays performed 1 h post infection at a multiplicity of infection of 50:1.",
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Cytotoxicity against rat lung epithelial (L2), human epithelial (HeLa) and mouse lung epithelial (MLE12) cells was restored",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2788067-C2",
+    "paper_id": "PMC2788067",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1111/j.1462-5822.2009.01361.x",
+    "pmid": "19650828",
+    "pmcid": "PMC2788067",
+    "title": "The Bordetella type III secretion system effector BteA contains a conserved N-terminal motif that guides bacterial virulence factors to lipid rafts.",
+    "authors": [
+      "Christopher T. French",
+      "Ekaterina M. Panina",
+      "Sylvia H. Yeh",
+      "Natasha Griffith",
+      "Diego G. Arambula",
+      "Jeff F. Miller"
+    ],
+    "journal": "Cellular Microbiology",
+    "pub_date": "2009-07-24",
+    "pub_year": 2009,
+    "effector_names": ["BteA"],
+    "bacterial_species": "Bordetella bronchiseptica strain RB50",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Rattus norvegicus", "Mus musculus"],
+    "assay_systems": ["HeLa cell transfection", "LDH release cytotoxicity assay", "fluorescence microscopy", "Western blot of bacterial extracts and supernatants"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "C-terminal 14 amino acids (residues 645-658) are required for full mammalian cell cytotoxicity while dispensable for SDS-insoluble high-molecular-weight multimer formation",
+    "experimental_methods": ["C-terminal truncation mutagenesis", "EGFP fusion transfection", "LDH release assay", "Western blot"],
+    "key_claim": "Deleting the C-terminal 14 amino acids of BteA (BteA644-EGFP) markedly reduces cytotoxicity in transfected HeLa cells relative to BteA652-EGFP and full-length BteA658-EGFP, yet preserves BteA self-association into SDS-insoluble high-molecular-weight complexes.",
+    "quantitative_or_control_evidence": "LDH release measured 21 h post transfection relative to untagged wild-type BteA; BteA652-EGFP retained full cytotoxicity whereas BteA644-EGFP had markedly reduced LDH release; high-molecular-weight complexes of BteA658-FLAG and BteA644-FLAG were observed in whole-cell extracts and supernatants (representative of three independent experiments; untagged BteA negative control).",
+    "section_locator": "Results, Figure 2A-C, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2788067",
+      "file_path": "t3epedia/downloads/PMC2788067/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The markedly reduced LDH release following transfection with BteA644-EGFP indicates that the last 14 aa of BteA are critical for full cytotoxicity.",
+      "fields": {
+        "key_claim": {
+          "target_text": "The markedly reduced LDH release following transfection with BteA644-EGFP indicates that the last 14 aa of BteA are critical for full cytotoxicity.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "BteA",
+          "normalized": ["BteA"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "a DbteA derivative of B. bronchiseptica strain RB50",
+          "normalized": "Bordetella bronchiseptica strain RB50",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "cytotoxicity was measured 21 h later by LDH release assays. Cytotoxicity measurements are expressed relative to untagged, wild-type BteA.",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "BteA644 retains this ability to form SDS-insoluble high-molecular-weight species",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2788067-C3",
+    "paper_id": "PMC2788067",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1111/j.1462-5822.2009.01361.x",
+    "pmid": "19650828",
+    "pmcid": "PMC2788067",
+    "title": "The Bordetella type III secretion system effector BteA contains a conserved N-terminal motif that guides bacterial virulence factors to lipid rafts.",
+    "authors": [
+      "Christopher T. French",
+      "Ekaterina M. Panina",
+      "Sylvia H. Yeh",
+      "Natasha Griffith",
+      "Diego G. Arambula",
+      "Jeff F. Miller"
+    ],
+    "journal": "Cellular Microbiology",
+    "pub_date": "2009-07-24",
+    "pub_year": 2009,
+    "effector_names": ["BteA"],
+    "bacterial_species": "Bordetella bronchiseptica strain RB50",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Rattus norvegicus", "Mus musculus"],
+    "assay_systems": ["HeLa cell transfection", "confocal microscopy", "Triton X-100 sucrose gradient DRM fractionation", "bacterial two-hybrid assay", "LDH release cytotoxicity assay"],
+    "host_targets_or_substrates": ["GM1 ganglioside-enriched lipid rafts", "ezrin", "cortical actin", "caveolin-1 (DRM fraction marker)"],
+    "biochemical_activity_or_function": "N-terminal 130-aa lipid raft targeting (LRT) domain directs BteA to GM1/ezrin-rich lipid rafts and detergent-resistant membranes and mediates binding to the class I chaperone BtcA",
+    "experimental_methods": ["deletion mutagenesis", "confocal microscopy", "DRM fractionation", "Western blot", "bacterial two-hybrid assay", "LDH release assay"],
+    "key_claim": "The N-terminal 130-amino-acid LRT domain of BteA is necessary and sufficient both to target EGFP fusions to GM1-enriched lipid rafts and low-density detergent-resistant membranes and to mediate interaction with the BtcA chaperone in a bacterial two-hybrid system, although it is not required for cytotoxicity upon transfection.",
+    "quantitative_or_control_evidence": "BteA130-EGFP localized to GM1-positive rafts and DRM fractions identically to BteA644-EGFP, whereas the first 30 aa failed to direct membrane targeting and BteA131-644-EGFP failed to colocalize with GM1 and remained exclusively in Triton X-100-soluble dense fractions; BteA131-658-EGFP retained high cytotoxicity at 21 h; bacterial two-hybrid β-galactosidase activity (Miller units) compared against empty pBT and pTRG vector controls.",
+    "section_locator": "Results, Figures 3, 5A-E, and 6, pages 3, 5-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2788067",
+      "file_path": "t3epedia/downloads/PMC2788067/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Taken together, our results show that the N-terminus of BteA is multifunctional, mediating chaperone interactions and directing the localization of BteA to lipid raft microdomains in eukaryotic cells.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the 130 aa LRT domain is both necessary and sufficient for this interaction.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "BteA",
+          "normalized": ["BteA"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "B. bronchiseptica",
+          "normalized": "Bordetella bronchiseptica strain RB50",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the first 30 aa of BteA was unable to direct EGFP to membrane sites (data not shown).",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "BteA130-EGFP localized to GM1-positive lipid rafts in a manner indistinguishable from BteA644-EGFP",
+          "normalized": ["GM1 ganglioside-enriched lipid rafts", "ezrin", "cortical actin", "caveolin-1 (DRM fraction marker)"],
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "fusion constructs containing the BteA LRT domain (BteA644- and BteA130-EGFP) were abundant in the low-density Triton X-100-insoluble DRM fractions",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2788067-C4",
+    "paper_id": "PMC2788067",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1111/j.1462-5822.2009.01361.x",
+    "pmid": "19650828",
+    "pmcid": "PMC2788067",
+    "title": "The Bordetella type III secretion system effector BteA contains a conserved N-terminal motif that guides bacterial virulence factors to lipid rafts.",
+    "authors": [
+      "Christopher T. French",
+      "Ekaterina M. Panina",
+      "Sylvia H. Yeh",
+      "Natasha Griffith",
+      "Diego G. Arambula",
+      "Jeff F. Miller"
+    ],
+    "journal": "Cellular Microbiology",
+    "pub_date": "2009-07-24",
+    "pub_year": 2009,
+    "effector_names": ["BteA"],
+    "bacterial_species": "Bordetella bronchiseptica strain RB50",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Rattus norvegicus", "Mus musculus"],
+    "assay_systems": ["HeLa cell infection", "confocal microscopy", "CFU bacterial attachment assay", "LDH release cytotoxicity assay"],
+    "host_targets_or_substrates": ["GM1 ganglioside-enriched lipid rafts"],
+    "biochemical_activity_or_function": "Translocated BteA associates with the cytoplasmic face of host GM1-enriched lipid rafts at bacterial attachment sites, and lipid raft cholesterol integrity is required for T3SS-induced cytotoxicity",
+    "experimental_methods": ["T3SS translocation immunofluorescence", "confocal XZ scanning", "deletion mutagenesis (ΔbscN, ΔbopB)", "MBCD cholesterol depletion", "CFU counting", "LDH release assay"],
+    "key_claim": "During HeLa cell infection, T3SS-translocated BteA644-HA associates with the cytoplasmic face of GM1-positive lipid rafts at sites of Bordetella bronchiseptica RB50 attachment (requiring BscN and BopB), and mild cholesterol depletion with 2.5 mM MBCD after attachment reduces T3SS-induced cytotoxicity to background levels without detaching adherent bacteria.",
+    "quantitative_or_control_evidence": "Translocated BteA644-HA was undetectable without Triton X-100 permeabilization or in ΔbscN or ΔbopB mutants; 2.5 mM MBCD for 30 min after 15 min infection produced no significant difference in CFU attachment versus untreated controls, and reduced cytotoxicity at 2 h to background levels (three independent experiments, Student's t-test P < 0.001).",
+    "section_locator": "Results, Figures 7, 8A-C, and 9A-C, pages 7-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2788067",
+      "file_path": "t3epedia/downloads/PMC2788067/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "These data demonstrate that translocated BteA associates with the cytoplasmic face of lipid rafts that serve as attachment sites for Bordetella, and suggest that BteA acts locally following bacterial attachment.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These data demonstrate that translocated BteA associates with the cytoplasmic face of lipid rafts that serve as attachment sites for Bordetella",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "BteA",
+          "normalized": ["BteA"],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "B. bronchiseptica strain RB50",
+          "normalized": "Bordetella bronchiseptica strain RB50",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "cytotoxicity was reduced to background levels in cells subjected to mild treatment with MBCD.",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "colocalized with GM1-positive lipid rafts",
+          "normalized": ["GM1 ganglioside-enriched lipid rafts"],
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Deletions in loci encoding the BscN ATPase (RB50 DbscN), or the BopB translocon component (RB50 DbopB), eliminated the ability to detect raft-associated BteA644-HA",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2788067-C5",
+    "paper_id": "PMC2788067",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1111/j.1462-5822.2009.01361.x",
+    "pmid": "19650828",
+    "pmcid": "PMC2788067",
+    "title": "The Bordetella type III secretion system effector BteA contains a conserved N-terminal motif that guides bacterial virulence factors to lipid rafts.",
+    "authors": [
+      "Christopher T. French",
+      "Ekaterina M. Panina",
+      "Sylvia H. Yeh",
+      "Natasha Griffith",
+      "Diego G. Arambula",
+      "Jeff F. Miller"
+    ],
+    "journal": "Cellular Microbiology",
+    "pub_date": "2009-07-24",
+    "pub_year": 2009,
+    "effector_names": ["Plu4750", "Plu3217"],
+    "bacterial_species": "Photorhabdus luminescens subsp. luminescens (ATCC)",
+    "interaction_mode": "pathogen_invertebrate",
+    "native_hosts": ["insects (entomopathogenic nematode symbiont)"],
+    "assay_systems": ["HeLa cell transfection", "confocal microscopy"],
+    "host_targets_or_substrates": ["ezrin-rich lipid rafts", "GM1 ganglioside"],
+    "biochemical_activity_or_function": "Conserved LRT domains direct heterologous bacterial virulence proteins (predicted T3SS effector Plu4750 and RTX-type toxin Plu3217) to ezrin- and GM1-rich lipid raft microdomains",
+    "experimental_methods": ["iterative PSI-BLAST homology search", "EGFP fusion transfection", "confocal microscopy"],
+    "key_claim": "Homologous LRT domains from the Photorhabdus luminescens predicted T3SS effector Plu4750 (codons 1-132) and RTX-type toxin Plu3217 (codons 1808-1907), as well as full-length Plu4750 (codons 1-316), target EGFP fusion proteins to ezrin- and GM1-rich lipid raft sites in transfected HeLa cells.",
+    "quantitative_or_control_evidence": "PSI-BLAST identified 6 homologues in P. luminescens (2 T3SS effectors, 4 RTX-type toxins) and 2 others in Vibrio splendidus and Photorhabdus asymbiotica; single Z-section confocal images representative of at least three independent experiments.",
+    "section_locator": "Results, Figures 4A-B and 10A-C, pages 3, 6, 9, 11-12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2788067",
+      "file_path": "t3epedia/downloads/PMC2788067/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "As predicted, both LRT sequences localized the EGFP fusion constructs to ezrin-rich sites, despite their presence in otherwise unrelated proteins (Fig. 10A–C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Moreover, the same localization pattern was observed when full-length Plu4750 was fused to EGFP, confirming that the LRT motif functions as predicted in the context of the entire protein (Fig. 10C).",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "Plu4750) and the other an RTX toxin (Plu3217)",
+          "normalized": ["Plu4750", "Plu3217"],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "P. luminescens sp. luminescens (ATCC)",
+          "normalized": "Photorhabdus luminescens subsp. luminescens (ATCC)",
+          "page_number": 12
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "LRT domains from Plu4750 (codons 1–132), Plu3217 (codons 1808–1907) and the full-length Plu4750 protein (codons 1–316)",
+          "page_number": 12
+        },
+        "host_targets_or_substrates": {
+          "target_text": "both LRT sequences localized the EGFP fusion constructs to ezrin-rich sites",
+          "normalized": ["ezrin-rich lipid rafts", "GM1 ganglioside"],
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the N-terminal LRT motif of BteA defines a newly identified family of localization domains that target diverse bacterial proteins to membrane rafts in eukaryotic cells.",
+          "page_number": 9
+        }
+      }
+    }
+  }
+]

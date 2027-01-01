@@ -1,0 +1,337 @@
+[
+  {
+    "claim_id": "PMC3355095-C1",
+    "paper_id": "PMC3355095",
+    "claim_type": "primary_experimental",
+    "contribution_role": "symbiosis_nodulation",
+    "doi": "10.1371/journal.ppat.1002707",
+    "pmid": "22615567",
+    "pmcid": "PMC3355095",
+    "title": "Functional Analysis of NopM, a Novel E3 Ubiquitin Ligase (NEL) Domain Effector of Rhizobium sp. Strain NGR234",
+    "authors": [
+      "Da-Wei Xin",
+      "Sha Liao",
+      "Zhi-Ping Xie",
+      "Dagmar R. Hann",
+      "Lea Steinle",
+      "Thomas Boller",
+      "Christian Staehelin"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2012-05-17",
+    "pub_year": 2012,
+    "effector_names": ["NopM"],
+    "bacterial_species": "Rhizobium sp. strain NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Lablab purpureus", "Phaseolus vulgaris", "Flemingia congesta"],
+    "assay_systems": ["in_vitro ubiquitination assay", "E. coli recombinant protein purification"],
+    "host_targets_or_substrates": ["ubiquitin"],
+    "biochemical_activity_or_function": "E3 ubiquitin ligase (NEL domain) catalyzing polyubiquitin chain formation dependent on catalytic residue C338, without autoubiquitination.",
+    "experimental_methods": ["Ni-NTA affinity purification", "SDS-PAGE", "in vitro ubiquitination assay", "immunoblot", "site-directed mutagenesis"],
+    "key_claim": "Purified His-tagged NopM exhibits E3 ubiquitin ligase activity in vitro, catalyzing formation of polyubiquitin chains (27, 45, and 63 kD multiples of 9 kD HA-ubiquitin) with E1 and UbcH5B, whereas the catalytic mutant NopM-C338A is inactive and NopM is not autoubiquitinated.",
+    "quantitative_or_control_evidence": "Ladder of ubiquitinated proteins from 24 to >200 kD with discrete 27 kD, 45 kD, and 63 kD bands (multiples of 9 kD HA-ubiquitin); absent with NopM-C338A or when E1, UbcH5B, or HA-ubiquitin were omitted; anti-NopM detected only the 65 kD His-NopM band (no higher-MW autoubiquitinated bands); 1 h at 37°C.",
+    "section_locator": "Results, Figure 1A-B, pages 2-3",
+    "data_accessions_or_code": ["GenBank:AAB91674"],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC3355095",
+      "file_path": "t3epedia/downloads/PMC3355095/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Taken together, these findings show that NopM is an E3 ubiquitin ligase and that the mutant protein NopM-C338A lacks this enzyme activity.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Taken together, these findings show that NopM is an E3 ubiquitin ligase and that the mutant protein NopM-C338A lacks this enzyme activity.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "NopM",
+          "normalized": ["NopM"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Rhizobium sp. NGR234",
+          "normalized": "Rhizobium sp. strain NGR234",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "45 kD and 63 kD bands) were multiples of the size of HA",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "itself was not autoubiquitinated",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3355095-C2",
+    "paper_id": "PMC3355095",
+    "claim_type": "primary_experimental",
+    "contribution_role": "symbiosis_nodulation",
+    "doi": "10.1371/journal.ppat.1002707",
+    "pmid": "22615567",
+    "pmcid": "PMC3355095",
+    "title": "Functional Analysis of NopM, a Novel E3 Ubiquitin Ligase (NEL) Domain Effector of Rhizobium sp. Strain NGR234",
+    "authors": [
+      "Da-Wei Xin",
+      "Sha Liao",
+      "Zhi-Ping Xie",
+      "Dagmar R. Hann",
+      "Lea Steinle",
+      "Thomas Boller",
+      "Christian Staehelin"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2012-05-17",
+    "pub_year": 2012,
+    "effector_names": ["NopM"],
+    "bacterial_species": "Rhizobium sp. strain NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Lablab purpureus", "Phaseolus vulgaris", "Flemingia congesta"],
+    "assay_systems": ["native host nodulation assay", "apigenin-induced secretion immunoblot"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3SS-secreted symbiotic effector promoting nodulation on Lablab purpureus in a C338-dependent manner; dispensable on Phaseolus vulgaris and Flemingia congesta.",
+    "experimental_methods": ["gene knock-out mutagenesis", "point mutagenesis", "complementation", "secretion immunoblot", "nodulation assay"],
+    "key_claim": "Enzymatically active NopM is required for optimal nodulation of Lablab purpureus by Rhizobium sp. NGR234, as both the knockout mutant NGRΩnopM and the catalytic mutant NGRnopM(C338A) formed significantly fewer nodules than wild type while plasmid complementation restored nodulation.",
+    "quantitative_or_control_evidence": "NGR234 induced about 5–6 nodules per plant vs 1–2 nodules per plant for NGRΩnopM and similarly reduced nodulation for NGRnopM(C338A) on L. purpureus cv. Chaojibiandou (n = 70 plants total, 14 plants per strain, 35 dpi; Kruskal-Wallis rank sum test, P<0.01); NopM and NopM-C338A were both secreted into apigenin-induced supernatants, absent in NGRΩnopM and T3SS-deficient NGRΩrhcN, and restored by pFAJ-nopM; no obvious differences on Phaseolus vulgaris cv. Yudou No 1 or Flemingia congesta.",
+    "section_locator": "Results, Figure 2B-C, pages 3-4",
+    "data_accessions_or_code": ["GenBank:AAB91674"],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC3355095",
+      "file_path": "t3epedia/downloads/PMC3355095/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "indicating that the C338 residue is essential for the nodule-promoting effect of NopM.",
+      "fields": {
+        "key_claim": {
+          "target_text": "indicating that the C338 residue is essential for the nodule-promoting effect of NopM.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "NopM",
+          "normalized": ["NopM"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Rhizobium sp. NGR234",
+          "normalized": "Rhizobium sp. strain NGR234",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "induced about 5–6 nodules per plant under the tested growth conditions.",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "nodulation of L. purpureus",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3355095-C3",
+    "paper_id": "PMC3355095",
+    "claim_type": "primary_experimental",
+    "contribution_role": "symbiosis_nodulation",
+    "doi": "10.1371/journal.ppat.1002707",
+    "pmid": "22615567",
+    "pmcid": "PMC3355095",
+    "title": "Functional Analysis of NopM, a Novel E3 Ubiquitin Ligase (NEL) Domain Effector of Rhizobium sp. Strain NGR234",
+    "authors": [
+      "Da-Wei Xin",
+      "Sha Liao",
+      "Zhi-Ping Xie",
+      "Dagmar R. Hann",
+      "Lea Steinle",
+      "Thomas Boller",
+      "Christian Staehelin"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2012-05-17",
+    "pub_year": 2012,
+    "effector_names": ["NopM"],
+    "bacterial_species": "Rhizobium sp. strain NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Lablab purpureus", "Phaseolus vulgaris", "Flemingia congesta"],
+    "assay_systems": ["Saccharomyces cerevisiae heterologous expression (W303-1A and SY2227)"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Inhibits eukaryotic MAP kinase mating pheromone signaling (α-factor and STE4-induced) in yeast in a C338-dependent manner.",
+    "experimental_methods": ["heterologous yeast expression", "immunoblot", "mating pheromone halo assay", "STE4 growth arrest suppression assay"],
+    "key_claim": "Expression of wild-type NopM, but not catalytically inactive NopM-C338A, inhibits α-factor-induced growth arrest and STE4-induced mating pheromone MAP kinase signaling in Saccharomyces cerevisiae.",
+    "quantitative_or_control_evidence": "In W303-1A (MATa), galactose-induced pESC-nopM prevented halo formation upon exposure to α-factor (10 µg per disk in Fig. 3B caption; 8 µg noted in Methods p. 8), whereas pESC-nopM(C338A) and empty vector pESC-leu formed halos; in SY2227, pESC-nopM restored normal growth on SD/galactose (STE4-inducing) plates, whereas pESC-nopM(C338A) and pESC-leu grew poorly; 60.5 kD NopM and NopM-C338A bands confirmed by anti-NopM immunoblot.",
+    "section_locator": "Results, Figure 3A-C, pages 4-5",
+    "data_accessions_or_code": ["GenBank:AAB91674"],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC3355095",
+      "file_path": "t3epedia/downloads/PMC3355095/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Hence, NopM, but not NopM-C338A, inhibited STE4-induced mating pheromone signaling.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Hence, NopM, but not NopM-C338A, inhibited STE4-induced mating pheromone signaling.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "NopM",
+          "normalized": ["NopM"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "NGR234",
+          "normalized": "Rhizobium sp. strain NGR234",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Using the same assay, NopM-C338A did not inhibit mating pheromone response signaling (Figure 3B).",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "interfered with the mating pheromone signaling pathway",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3355095-C4",
+    "paper_id": "PMC3355095",
+    "claim_type": "primary_experimental",
+    "contribution_role": "symbiosis_nodulation",
+    "doi": "10.1371/journal.ppat.1002707",
+    "pmid": "22615567",
+    "pmcid": "PMC3355095",
+    "title": "Functional Analysis of NopM, a Novel E3 Ubiquitin Ligase (NEL) Domain Effector of Rhizobium sp. Strain NGR234",
+    "authors": [
+      "Da-Wei Xin",
+      "Sha Liao",
+      "Zhi-Ping Xie",
+      "Dagmar R. Hann",
+      "Lea Steinle",
+      "Thomas Boller",
+      "Christian Staehelin"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2012-05-17",
+    "pub_year": 2012,
+    "effector_names": ["NopM"],
+    "bacterial_species": "Rhizobium sp. strain NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Lablab purpureus", "Phaseolus vulgaris", "Flemingia congesta"],
+    "assay_systems": ["Nicotiana benthamiana transient expression (Agrobacterium infiltration)", "luminol-HRP ROS assay"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Suppresses MAMP (flg22)-triggered reactive oxygen species (ROS) burst in plants in an E3 ubiquitin ligase activity (C338)-dependent manner without causing cell death.",
+    "experimental_methods": ["Agrobacterium-mediated transient expression", "trypan blue staining", "chemiluminescent ROS assay", "immunoblot"],
+    "key_claim": "Transient expression of NopM in Nicotiana benthamiana nearly completely abolishes the flg22-induced ROS burst in a C338-dependent manner without triggering a hypersensitive reaction or visible cell death.",
+    "quantitative_or_control_evidence": "4 independent time series (12 leaf disks total, 1 µM flg22): NopM vs empty vector one-way ANOVA P = 0.002; NopM vs NopM-C338A one-way ANOVA P = 0.008; NopM-C338A vs empty vector p = 0.24; no HR at 2 dpi and no trypan blue staining at 5 dpi (unlike positive control P. syringae pv. tomato DC3000 HopQ1).",
+    "section_locator": "Results, Figure 4A-B, page 5",
+    "data_accessions_or_code": ["GenBank:AAB91674"],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC3355095",
+      "file_path": "t3epedia/downloads/PMC3355095/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "the flg22-induced ROS burst was nearly completely abolished in leaf disks expressing NopM",
+      "fields": {
+        "key_claim": {
+          "target_text": "the flg22-induced ROS burst was nearly completely abolished in leaf disks expressing NopM",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "NopM",
+          "normalized": ["NopM"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Rhizobium sp. strain NGR234",
+          "normalized": "Rhizobium sp. strain NGR234",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "one-way ANOVA, P = 0.002). In disks expressing NopM-C338A, however, the ROS burst in response to flg22 was similar to empty vector controls (p = 0.24).",
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "ROS suppression depends on the ubiquitin E3 ligase activity of NopM",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3355095-C5",
+    "paper_id": "PMC3355095",
+    "claim_type": "primary_experimental",
+    "contribution_role": "symbiosis_nodulation",
+    "doi": "10.1371/journal.ppat.1002707",
+    "pmid": "22615567",
+    "pmcid": "PMC3355095",
+    "title": "Functional Analysis of NopM, a Novel E3 Ubiquitin Ligase (NEL) Domain Effector of Rhizobium sp. Strain NGR234",
+    "authors": [
+      "Da-Wei Xin",
+      "Sha Liao",
+      "Zhi-Ping Xie",
+      "Dagmar R. Hann",
+      "Lea Steinle",
+      "Thomas Boller",
+      "Christian Staehelin"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2012-05-17",
+    "pub_year": 2012,
+    "effector_names": ["NopM"],
+    "bacterial_species": "Rhizobium sp. strain NGR234",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": ["Lablab purpureus", "Phaseolus vulgaris", "Flemingia congesta"],
+    "assay_systems": ["Nicotiana benthamiana transient expression (Agrobacterium infiltration)", "qRT-PCR", "phospho-MAPK immunoblot"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Enhances flg22-induced NbCyp71d20 defense gene expression independently of E3 ubiquitin ligase activity (C338) and does not block flg22-induced SIPK/WIPK MAPK activation; mildly elevates basal NbAcre31 expression.",
+    "experimental_methods": ["Agrobacterium-mediated transient expression", "qRT-PCR", "anti-p42/44-phospho-ERK immunoblot"],
+    "key_claim": "In Nicotiana benthamiana, NopM promotes flg22-induced expression of the defense gene NbCyp71d20 independently of its E3 ubiquitin ligase activity (both NopM and NopM-C338A exceed empty vector controls), slightly elevates basal NbAcre31 transcripts, and does not block flg22-induced SIPK/WIPK MAP kinase activation.",
+    "quantitative_or_control_evidence": "3 biological and 3 technical qRT-PCR replicates (30 min after 1 µM flg22 or mock): without flg22, NopM elevated NbAcre31 (one-way ANOVA, p = 0.03) but not NbCyp71d20 (p = 0.08); with flg22, both NopM and NopM-C338A significantly boosted NbCyp71d20 above empty vector; 15 min flg22 activated SIPK/WIPK in EV, NopM, and NopM-C338A leaves.",
+    "section_locator": "Results, Figure 4C-D, pages 6-7",
+    "data_accessions_or_code": ["GenBank:AAB91674"],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC3355095",
+      "file_path": "t3epedia/downloads/PMC3355095/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Thus, NopM promoted flg22-induced NbCyp71d20 expression independently of its E3 ubiquitin ligase activity.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Thus, NopM promoted flg22-induced NbCyp71d20 expression independently of its E3 ubiquitin ligase activity.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "NopM",
+          "normalized": ["NopM"],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Rhizobium sp. strain NGR234",
+          "normalized": "Rhizobium sp. strain NGR234",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "slightly elevated transcript levels of NbAcre31 (one-way ANOVA, p = 0.03), but not of NbCyp71d20 (p = 0.08).",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "NopM did not block flg22-induced MAP kinase signaling",
+          "page_number": 6
+        }
+      }
+    }
+  }
+]

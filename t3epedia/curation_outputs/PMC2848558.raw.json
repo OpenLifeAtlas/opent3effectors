@@ -1,0 +1,427 @@
+[
+  {
+    "claim_id": "PMC2848558-C1",
+    "paper_id": "PMC2848558",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pgen.1000894",
+    "pmid": "20368970",
+    "pmcid": "PMC2848558",
+    "title": "Allele-specific virulence attenuation of the Pseudomonas syringae HopZ1a type III effector via the Arabidopsis ZAR1 resistance protein.",
+    "authors": [
+      "Jennifer D. Lewis",
+      "Ronald Wu",
+      "David S. Guttman",
+      "Darrell Desveaux"
+    ],
+    "journal": "PLoS Genetics",
+    "pub_date": "2010-04-01",
+    "pub_year": 2010,
+    "effector_names": [
+      "HopZ1a",
+      "AvrRpt2",
+      "AvrRps4"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. syringae A2 (delivered via Pseudomonas syringae pv. tomato DC3000)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana signaling mutant leaf infiltration",
+      "macroscopic HR assay",
+      "in planta bacterial growth assay"
+    ],
+    "host_targets_or_substrates": [
+      "Arabidopsis ETI signaling components (independent of SGT1a, SGT1b, NDR1, RAR1, EDS1, PAD4, RBOHD/F, EDS16, EDM2)"
+    ],
+    "biochemical_activity_or_function": "Triggers effector-triggered immunity (HR and 2.0-3.0 log bacterial growth restriction) independently of canonical CC-NLR and TIR-NLR signaling genes",
+    "experimental_methods": [
+      "syringe infiltration HR assay (5x10^7 cfu/ml)",
+      "in planta bacterial growth curve (1x10^5 cfu/ml, Day 0 and Day 3)",
+      "single and double mutant genetic panel (Table 1)"
+    ],
+    "key_claim": "HopZ1a-induced HR and immunity in Arabidopsis (2.0-3.0 log growth reduction) are independent of SGT1a, SGT1b, NDR1, RAR1, EDS1, PAD4, RBOHD/F, EDS16 (SID2/ICS1), EDM2, and the double mutants eds1 sid2 and ndr1 eds1, whereas AvrRpt2 and AvrRps4 resistance were abrogated in ndr1 rar1 and eds1, respectively.",
+    "quantitative_or_control_evidence": "2.0-3.0 log growth reduction across sgt1a, sgt1b, ndr1rar1, eds1, pad4; 4.5-5.0 logs typical low growth in rbohD/F; 2.0-2.5 log reduction in eds16; partial impairment only in nahG (~1.5 log more growth, patchy HR in 52% of leaves); n=10 samples per growth assay, >=3 independent repeats (* P < 0.01).",
+    "section_locator": "Results, Table 1, Figure 1A-I, pages 2-3, 5",
+    "data_accessions_or_code": [
+      "TAIR:At3g50950"
+    ],
+    "provenance": {
+      "id": "prov-PMC2848558-1",
+      "paper_id": "PMC2848558",
+      "file_path": "t3epedia/downloads/PMC2848558/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "HopZ1a caused a 2.0–3.0 log reduction in growth",
+      "fields": {
+        "key_claim": {
+          "target_text": "SGT1a, SGT1b, NDR1, RAR1, EDS1, PAD4, RBOHD/F, EDS16 or EDM2",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "AvrRpt2 and AvrRps4 resistance was abrogated",
+          "normalized": [
+            "HopZ1a",
+            "AvrRpt2",
+            "AvrRps4"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. syringae A2",
+          "normalized": "Pseudomonas syringae pv. syringae A2 (delivered via Pseudomonas syringae pv. tomato DC3000)",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "HopZ1a caused a 2.0–3.0 log reduction in growth",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2848558-C2",
+    "paper_id": "PMC2848558",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pgen.1000894",
+    "pmid": "20368970",
+    "pmcid": "PMC2848558",
+    "title": "Allele-specific virulence attenuation of the Pseudomonas syringae HopZ1a type III effector via the Arabidopsis ZAR1 resistance protein.",
+    "authors": [
+      "Jennifer D. Lewis",
+      "Ronald Wu",
+      "David S. Guttman",
+      "Darrell Desveaux"
+    ],
+    "journal": "PLoS Genetics",
+    "pub_date": "2010-04-01",
+    "pub_year": 2010,
+    "effector_names": [
+      "HopZ1a"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. syringae A2 (native) and Pseudomonas syringae pv. tomato DC3000 (delivery strain)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 T-DNA insertion mutant screen (ARTIC)",
+      "macroscopic HR assay",
+      "chimeric AvrRpt2 translocation reporter assay"
+    ],
+    "host_targets_or_substrates": [
+      "ZAR1 (At3g50950)"
+    ],
+    "biochemical_activity_or_function": "Recognized specifically by the Arabidopsis CC-NBS-LRR resistance protein ZAR1 (At3g50950) to trigger HR",
+    "experimental_methods": [
+      "reverse genetic screen (ARTIC collection, 166/170 R genes)",
+      "T-DNA insertion sequencing and genotyping (5 independent alleles)",
+      "syringe infiltration HR assay (5x10^7 cfu/ml)",
+      "HopZ1a-AvrRpt2Δ1-79 translocation fusion assay"
+    ],
+    "key_claim": "Screening the ARTIC T-DNA insertion collection (166 of 170 Arabidopsis R genes) identified zar1-1 (SALK_013297) and four additional independent alleles disrupting At3g50950 (ZAR1) that abolish HopZ1a-induced HR from both PtoDC3000(hopZ1a) and native PsyA2 without impairing HopZ1a translocation or AvrRpt2-triggered HR.",
+    "quantitative_or_control_evidence": "166/170 R genes represented in ARTIC (118 Salk, 13 Sail, 1 WiscDsLox homozygous; 17 Salk, 7 Sail heterozygous); 5 independent alleles zar1-1 (SALK_013297), zar1-2 (SALK_091754), zar1-3 (SALK_033548), zar1-4 (SALK_046916), zar1-5 (SALK_009040); translocation confirmed via HopZ1a-AvrRpt2Δ1-79 fusion triggering HR in Col-0 and zar1-1 (Fig. S2); native PsyA2 HR abolished in zar1-1 (Fig. S3).",
+    "section_locator": "Results, Figure 2A-C, pages 3, 5-6, 9",
+    "data_accessions_or_code": [
+      "TAIR:At3g50950",
+      "SALK_013297",
+      "SALK_091754",
+      "SALK_033548",
+      "SALK_046916",
+      "SALK_009040"
+    ],
+    "provenance": {
+      "id": "prov-PMC2848558-2",
+      "paper_id": "PMC2848558",
+      "file_path": "t3epedia/downloads/PMC2848558/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "One line, SALK_013297 (hereafter referred to as zar1-1)",
+      "fields": {
+        "key_claim": {
+          "target_text": "One line, SALK_013297 (hereafter referred to as zar1-1)",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "PtoDC3000(hopZ1a)",
+          "normalized": [
+            "HopZ1a"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. syringae strain A2 (PsyA2)",
+          "normalized": "Pseudomonas syringae pv. syringae A2 (native) and Pseudomonas syringae pv. tomato DC3000 (delivery strain)",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "T-DNA or transposon insertions were available for 166/170 R genes.",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "At3g50950",
+          "normalized": [
+            "ZAR1 (At3g50950)"
+          ],
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2848558-C3",
+    "paper_id": "PMC2848558",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pgen.1000894",
+    "pmid": "20368970",
+    "pmcid": "PMC2848558",
+    "title": "Allele-specific virulence attenuation of the Pseudomonas syringae HopZ1a type III effector via the Arabidopsis ZAR1 resistance protein.",
+    "authors": [
+      "Jennifer D. Lewis",
+      "Ronald Wu",
+      "David S. Guttman",
+      "Darrell Desveaux"
+    ],
+    "journal": "PLoS Genetics",
+    "pub_date": "2010-04-01",
+    "pub_year": 2010,
+    "effector_names": [
+      "HopZ1a",
+      "AvrRpt2"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato DC3000 (carrying hopZ1a from PsyA2)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 and zar1-1 leaf infiltration",
+      "trypan blue cell death staining",
+      "electrolyte leakage conductivity assay",
+      "in planta bacterial growth assay"
+    ],
+    "host_targets_or_substrates": [
+      "ZAR1 (At3g50950)"
+    ],
+    "biochemical_activity_or_function": "ZAR1 is required for HopZ1a-triggered cell death, ion leakage, and growth restriction in Arabidopsis (and in zar1-1 HopZ1a confers a slight growth advantage)",
+    "experimental_methods": [
+      "trypan blue staining (5x10^7 cfu/ml)",
+      "electrolyte leakage assay (2x10^7 cfu/ml, n=6)",
+      "bacterial growth curve (1x10^5 cfu/ml, n=10, >=3 repeats)"
+    ],
+    "key_claim": "In zar1-1 Arabidopsis plants, HopZ1a-triggered trypan blue cell death staining, electrolyte leakage (which doubled relative to empty vector in Col-0 at 16 hpi), and restriction of PtoDC3000(hopZ1a) bacterial growth were abolished, whereas AvrRpt2-mediated HR and resistance were preserved.",
+    "quantitative_or_control_evidence": "Conductivity at 16 hpi (n=6, two-tailed homoschedastic t-test, P < 0.01): 2x increase in Col-0 with PtoDC3000(hopZ1a) or PtoDC3000(avrRpt2) vs Ev, abolished for HopZ1a in zar1-1; bacterial growth (Day 3, n=10, >=3 repeats): PtoDC3000(hopZ1a) grew slightly but significantly better than Ev in zar1-1.",
+    "section_locator": "Results, Figure 3A-C, pages 5, 7",
+    "data_accessions_or_code": [
+      "TAIR:At3g50950",
+      "SALK_013297"
+    ],
+    "provenance": {
+      "id": "prov-PMC2848558-3",
+      "paper_id": "PMC2848558",
+      "file_path": "t3epedia/downloads/PMC2848558/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "HopZ1a-induced immunity was lost in zar1-1 plants.",
+      "fields": {
+        "key_claim": {
+          "target_text": "HopZ1a-induced immunity was lost in zar1-1 plants.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "PtoDC3000(hopZ1a) or PtoDC3000(avrRpt2)",
+          "normalized": [
+            "HopZ1a",
+            "AvrRpt2"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "PtoDC3000",
+          "normalized": "Pseudomonas syringae pv. tomato DC3000 (carrying hopZ1a from PsyA2)",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "increased conductivity by twice as much as PtoDC3000(Ev) at 16 hours post-infection",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "ZAR1 R protein specifically recognizes HopZ1a in Arabidopsis",
+          "normalized": [
+            "ZAR1 (At3g50950)"
+          ],
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2848558-C4",
+    "paper_id": "PMC2848558",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pgen.1000894",
+    "pmid": "20368970",
+    "pmcid": "PMC2848558",
+    "title": "Allele-specific virulence attenuation of the Pseudomonas syringae HopZ1a type III effector via the Arabidopsis ZAR1 resistance protein.",
+    "authors": [
+      "Jennifer D. Lewis",
+      "Ronald Wu",
+      "David S. Guttman",
+      "Darrell Desveaux"
+    ],
+    "journal": "PLoS Genetics",
+    "pub_date": "2010-04-01",
+    "pub_year": 2010,
+    "effector_names": [
+      "HopZ1a"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. cilantro 0788-9 (delivering hopZ1a from PsyA2)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana Col-0 and zar1-1 leaf infiltration",
+      "in planta bacterial growth assay"
+    ],
+    "host_targets_or_substrates": [
+      "ZAR1 (At3g50950)"
+    ],
+    "biochemical_activity_or_function": "Catalytic-cysteine (C216)-dependent virulence function promoting in planta bacterial proliferation when ZAR1 recognition is absent",
+    "experimental_methods": [
+      "in planta bacterial growth assay (1x10^5 cfu/ml, Day 0 and Day 3, n=10, >=3 repeats)",
+      "catalytic triad mutant analysis (HopZ1aC216A)"
+    ],
+    "key_claim": "In Arabidopsis zar1-1 plants lacking ZAR1, HopZ1a delivered by non-host strain P. syringae pv. cilantro 0788-9 promoted a significant 0.5-0.75 log increase in bacterial growth at day 3 compared to empty vector, whereas the catalytic mutant HopZ1aC216A did not enhance growth.",
+    "quantitative_or_control_evidence": "Day 3 bacterial counts (1x10^5 cfu/ml inoculum, n=10 samples, >=3 repeats, two-tailed homoschedastic t-test P < 0.01): 0.5-0.75 log increase for Pci0788-9(hopZ1a) vs Pci0788-9(Ev) in zar1-1; Pci0788-9(hopZ1aC/A) equal to Ev; no growth difference in Col-0.",
+    "section_locator": "Results, Figure 4, pages 5, 8",
+    "data_accessions_or_code": [
+      "TAIR:At3g50950",
+      "SALK_013297"
+    ],
+    "provenance": {
+      "id": "prov-PMC2848558-4",
+      "paper_id": "PMC2848558",
+      "file_path": "t3epedia/downloads/PMC2848558/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "0.5–0.75 log increase in growth compared to Pci0788-9(Ev)",
+      "fields": {
+        "key_claim": {
+          "target_text": "0.5–0.75 log increase in growth compared to Pci0788-9(Ev)",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "Pci0788-9(hopZ1aC/A)",
+          "normalized": [
+            "HopZ1a"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "P. syringae pv. cilantro 0788-9",
+          "normalized": "Pseudomonas syringae pv. cilantro 0788-9 (delivering hopZ1a from PsyA2)",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "grows to the same level as the vector control Pci0788-9(Ev)",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2848558-C5",
+    "paper_id": "PMC2848558",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pgen.1000894",
+    "pmid": "20368970",
+    "pmcid": "PMC2848558",
+    "title": "Allele-specific virulence attenuation of the Pseudomonas syringae HopZ1a type III effector via the Arabidopsis ZAR1 resistance protein.",
+    "authors": [
+      "Jennifer D. Lewis",
+      "Ronald Wu",
+      "David S. Guttman",
+      "Darrell Desveaux"
+    ],
+    "journal": "PLoS Genetics",
+    "pub_date": "2010-04-01",
+    "pub_year": 2010,
+    "effector_names": [
+      "HopZ1b",
+      "HopZ1a"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato DC3000 (effector delivery strain)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "dexamethasone-inducible transgenic Arabidopsis thaliana Col-0",
+      "Arabidopsis thaliana Col-0 and zar1-1 leaf infiltration HR assay",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "distinct non-ZAR1 Arabidopsis R protein (putative)"
+    ],
+    "biochemical_activity_or_function": "HopZ1b triggers a catalytic-cysteine (C212)-dependent HR in Arabidopsis independently of ZAR1, demonstrating allele-specific recognition of HopZ1a by ZAR1",
+    "experimental_methods": [
+      "dexamethasone-inducible transgenic expression (30 μM dex)",
+      "catalytic triad mutant analysis (HopZ1bC212A)",
+      "anti-HA immunoblotting",
+      "syringe infiltration HR assay (5x10^7 cfu/ml)"
+    ],
+    "key_claim": "HopZ1b (72% amino acid identical to HopZ1a) triggered a catalytic-cysteine (C212)-dependent whole-plant HR in transgenic Arabidopsis and induced leaf HR at comparable frequencies in Col-0 (26%) and zar1-1 (23%), demonstrating that ZAR1 confers allele-specific recognition of HopZ1a and does not recognize HopZ1b.",
+    "quantitative_or_control_evidence": "HopZ1a vs HopZ1b: 75% nucleotide / 72% amino acid identity; 2 independent HopZ1b transgenic lines showed whole-plant HR within 24-48 h of 30 μM dexamethasone whereas HopZ1bC212A showed no HR (protein confirmed by blot, 42.4 kDa); PtoDC3000(hopZ1b) HR in 26% of Col-0 leaves vs 23% of zar1-1 leaves (compared to 100% vs 0% for HopZ1a).",
+    "section_locator": "Results, Figure 6A-C, pages 6-7, 10",
+    "data_accessions_or_code": [
+      "TAIR:At3g50950",
+      "SALK_013297"
+    ],
+    "provenance": {
+      "id": "prov-PMC2848558-5",
+      "paper_id": "PMC2848558",
+      "file_path": "t3epedia/downloads/PMC2848558/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "26% of Col-0 leaves and 23% of zar1-1 leaves developed an HR",
+      "fields": {
+        "key_claim": {
+          "target_text": "HopZ1b recognition is not mediated by ZAR1",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "HopZ1a and HopZ1b are 75% identical",
+          "normalized": [
+            "HopZ1b",
+            "HopZ1a"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "PtoDC3000(hopZ1b)",
+          "normalized": "Pseudomonas syringae pv. tomato DC3000 (effector delivery strain)",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "26% of Col-0 leaves and 23% of zar1-1 leaves developed an HR",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "HopZ1bC212A did not induce an HR",
+          "page_number": 6
+        }
+      }
+    }
+  }
+]

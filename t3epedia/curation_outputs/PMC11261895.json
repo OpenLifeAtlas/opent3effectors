@@ -1,0 +1,810 @@
+[
+  {
+    "claim_id": "PMC11261895-C1",
+    "paper_id": "PMC11261895",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1099/mgen.0.001261",
+    "pmid": "38860878",
+    "pmcid": "PMC11261895",
+    "title": "Prevalence and diversity of TAL effector-like proteins in fungal endosymbiotic Mycetohabitans spp.",
+    "authors": [
+      "Sara C. D. Carpenter",
+      "Adam J. Bogdanove",
+      "Bhuwan Abbot",
+      "Jason E. Stajich",
+      "Jessie K. Uehling",
+      "Brian Lovett",
+      "Matt T. Kasson",
+      "Morgan E. Carter"
+    ],
+    "journal": "Microbial Genomics",
+    "pub_date": "2024-06-11",
+    "pub_year": 2024,
+    "effector_names": [
+      "Btl"
+    ],
+    "bacterial_species": "Mycetohabitans spp. (M. rhizoxinica B1, B12, B47, B49; M. endofungorum B3, B5, B13, B14, B60; Mycetohabitans sp. B46)",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Rhizopus microsporus"
+    ],
+    "assay_systems": [
+      "PacBio long-read whole-genome sequencing",
+      "anvi'o comparative pangenome analysis"
+    ],
+    "host_targets_or_substrates": [
+      "fungal nuclear DNA (predicted modular targets)"
+    ],
+    "biochemical_activity_or_function": "Burkholderia TAL-like (Btl) T3SS effectors encoding repetitive DNA-binding domains; pangenome clustering across ten endosymbiont genomes revealed a conserved single gene cluster with strain-specific paralogue counts.",
+    "experimental_methods": [
+      "PacBio Sequel I and RSII long-read whole-genome sequencing",
+      "SMRTLink de novo assembly",
+      "BUSCO completeness assessment",
+      "anvi'o pangenome analysis"
+    ],
+    "key_claim": "Across ten PacBio/reference Mycetohabitans genomes (29,051 genes in 4,591 gene clusters), 24 putative btl genes grouped into a single gene cluster with a combined homogeneity index of 0.73, present in all strains except M. endofungorum B5 and reaching a maximum of four paralogues in B1, B12, and B14.",
+    "quantitative_or_control_evidence": "29,051 genes in 4,591 gene clusters; 1,731 single-copy core gene clusters; 24 putative btl genes; maximum of 4 paralogues (B1, B12, B14); combined geometric and functional homogeneity index of 0.73; BUSCO completeness 99.1-99.4% for six closed assemblies and 98.2% for B46.",
+    "section_locator": "Results, Genomic relationships and species of the sequenced strains, Figure 1b, page 8",
+    "data_accessions_or_code": [
+      "CP062168-CP062181",
+      "CP132741-CP132745",
+      "JADBGL000000000"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC11261895",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11261895/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "We identified 24 putative btl genes within the pangenome. These were distributed across all strains except B5 and included a maximum of four paralogues, found in B1, B12 and B14.",
+      "fields": {
+        "key_claim": {
+          "target_text": "We identified 24 putative btl genes within the pangenome. These were distributed across all strains except B5 and included a maximum of four paralogues, found in B1, B12 and B14.",
+          "page_number": 8,
+          "box": {
+            "x": 0.0728,
+            "y": 0.6657,
+            "width": 0.8544,
+            "height": 0.0372
+          },
+          "rects": [
+            {
+              "x": 0.5338,
+              "y": 0.6657,
+              "width": 0.3934,
+              "height": 0.0225
+            },
+            {
+              "x": 0.0728,
+              "y": 0.6805,
+              "width": 0.8544,
+              "height": 0.0224
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "24 putative btl genes",
+          "normalized": [
+            "Btl"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.627,
+            "y": 0.6657,
+            "width": 0.1421,
+            "height": 0.0225
+          },
+          "rects": [
+            {
+              "x": 0.627,
+              "y": 0.6657,
+              "width": 0.1421,
+              "height": 0.0225
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "the ten Mycetohabitans genomes",
+          "normalized": "Mycetohabitans spp. (M. rhizoxinica B1, B12, B47, B49; M. endofungorum B3, B5, B13, B14, B60; Mycetohabitans sp. B46)",
+          "page_number": 8,
+          "box": {
+            "x": 0.2807,
+            "y": 0.6216,
+            "width": 0.221,
+            "height": 0.0225
+          },
+          "rects": [
+            {
+              "x": 0.2807,
+              "y": 0.6216,
+              "width": 0.221,
+              "height": 0.0225
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The pangenome contained 29051 genes within 4591 gene clusters.",
+          "page_number": 8,
+          "box": {
+            "x": 0.3975,
+            "y": 0.6364,
+            "width": 0.4473,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.3975,
+              "y": 0.6364,
+              "width": 0.4473,
+              "height": 0.0224
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "combined (geometric and functional) homogeneity index of 0.73",
+          "page_number": 8,
+          "box": {
+            "x": 0.0728,
+            "y": 0.6952,
+            "width": 0.8559,
+            "height": 0.0371
+          },
+          "rects": [
+            {
+              "x": 0.5133,
+              "y": 0.6952,
+              "width": 0.4154,
+              "height": 0.0224
+            },
+            {
+              "x": 0.0728,
+              "y": 0.7099,
+              "width": 0.0386,
+              "height": 0.0224
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11261895-C2",
+    "paper_id": "PMC11261895",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1099/mgen.0.001261",
+    "pmid": "38860878",
+    "pmcid": "PMC11261895",
+    "title": "Prevalence and diversity of TAL effector-like proteins in fungal endosymbiotic Mycetohabitans spp.",
+    "authors": [
+      "Sara C. D. Carpenter",
+      "Adam J. Bogdanove",
+      "Bhuwan Abbot",
+      "Jason E. Stajich",
+      "Jessie K. Uehling",
+      "Brian Lovett",
+      "Matt T. Kasson",
+      "Morgan E. Carter"
+    ],
+    "journal": "Microbial Genomics",
+    "pub_date": "2024-06-11",
+    "pub_year": 2024,
+    "effector_names": [
+      "Btl"
+    ],
+    "bacterial_species": "Mycetohabitans endofungorum strain B60 and newly sequenced Mycetohabitans spp. strains",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Rhizopus microsporus"
+    ],
+    "assay_systems": [
+      "PacBio long-read whole-genome sequencing",
+      "promoter motif inspection",
+      "in silico T3SS signal prediction (EffectiveDB)"
+    ],
+    "host_targets_or_substrates": [
+      "hrpII box promoter element (TTCG-N16-TTCG)"
+    ],
+    "biochemical_activity_or_function": "Co-regulation with the T3SS via an upstream hrpII box element; transposase disruption removes the hrpII box and 5' coding end in the chromosomal 8-repeat btl gene of M. endofungorum B60.",
+    "experimental_methods": [
+      "PacBio long-read genome assembly",
+      "upstream promoter motif search",
+      "EffectiveDB T3SS signal prediction"
+    ],
+    "key_claim": "Intact btl genes in the newly sequenced Mycetohabitans strains harbour an upstream hrpII box motif (TTCG-N16-TTCG) despite lacking computationally predicted N-terminal T3SS signals, except the chromosomal eight-repeat btl gene in M. endofungorum B60 (from NRRL 5560), whose promoter hrpII element and 5' ORF end are interrupted by a transposase ORF.",
+    "quantitative_or_control_evidence": "hrpII consensus TTCG-N16-TTCG located ~200 bp upstream of start codon; B60 chromosomal 8-repeat btl interrupted by transposase ORF.",
+    "section_locator": "Results, Btl protein diversity across the ten strains, page 9 (citing Table S2)",
+    "data_accessions_or_code": [
+      "CP062168-CP062170"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC11261895",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11261895/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "The intact btl genes in our newly sequenced strains likewise harbour the element at this location (Table S2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The intact btl genes in our newly sequenced strains likewise harbour the element at this location (Table S2).",
+          "page_number": 9,
+          "box": {
+            "x": 0.148,
+            "y": 0.498,
+            "width": 0.7246,
+            "height": 0.0225
+          },
+          "rects": [
+            {
+              "x": 0.148,
+              "y": 0.498,
+              "width": 0.7246,
+              "height": 0.0225
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "intact btl genes",
+          "normalized": [
+            "Btl"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.177,
+            "y": 0.498,
+            "width": 0.1073,
+            "height": 0.0225
+          },
+          "rects": [
+            {
+              "x": 0.177,
+              "y": 0.498,
+              "width": 0.1073,
+              "height": 0.0225
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "strain B60, from fungal accession NRRL 5560",
+          "normalized": "Mycetohabitans endofungorum strain B60 and newly sequenced Mycetohabitans spp. strains",
+          "page_number": 9,
+          "box": {
+            "x": 0.6042,
+            "y": 0.5583,
+            "width": 0.323,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.6042,
+              "y": 0.5583,
+              "width": 0.323,
+              "height": 0.0224
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "This gene lacks the hrpII element due to an interruption of the putative promoter region and 5′ end of the btl ORF by a transposase ORF",
+          "page_number": 9,
+          "box": {
+            "x": 0.0728,
+            "y": 0.5727,
+            "width": 0.8547,
+            "height": 0.0381
+          },
+          "rects": [
+            {
+              "x": 0.1476,
+              "y": 0.5727,
+              "width": 0.7799,
+              "height": 0.0253
+            },
+            {
+              "x": 0.0728,
+              "y": 0.5884,
+              "width": 0.1338,
+              "height": 0.0224
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11261895-C3",
+    "paper_id": "PMC11261895",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1099/mgen.0.001261",
+    "pmid": "38860878",
+    "pmcid": "PMC11261895",
+    "title": "Prevalence and diversity of TAL effector-like proteins in fungal endosymbiotic Mycetohabitans spp.",
+    "authors": [
+      "Sara C. D. Carpenter",
+      "Adam J. Bogdanove",
+      "Bhuwan Abbot",
+      "Jason E. Stajich",
+      "Jessie K. Uehling",
+      "Brian Lovett",
+      "Matt T. Kasson",
+      "Morgan E. Carter"
+    ],
+    "journal": "Microbial Genomics",
+    "pub_date": "2024-06-11",
+    "pub_year": 2024,
+    "effector_names": [
+      "Btl21-47",
+      "Btl18-47",
+      "Btl13-47"
+    ],
+    "bacterial_species": "Mycetohabitans rhizoxinica strain B47 (from NRRL 5547)",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Rhizopus microsporus"
+    ],
+    "assay_systems": [
+      "PacBio long-read whole-genome sequencing",
+      "short-read fungal-bacterial metagenome assembly (ZygoLife MAG)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Benchmarking recovery of repetitive btl T3SS effector genes from short-read metagenome-assembled genomes (MAGs) versus closed long-read PacBio genomes.",
+    "experimental_methods": [
+      "PacBio Sequel I long-read sequencing",
+      "SPAdes metagenome assembly and Autometa binning",
+      "tblastn and Geneious annotation"
+    ],
+    "key_claim": "In M. rhizoxinica strain B47 (NRRL 5547), the closed PacBio genome contained three intact btl genes, whereas the short-read ZygoLife MAG split them across five contigs—capturing full-length btl21-47 on one contig and terminal fragments of btl18-47 and btl13-47 on four others—missing central repeats but matching intact long-read translations outside those gaps; neither btl fragment of B46 was recovered from its MAG.",
+    "quantitative_or_control_evidence": "3 intact btl genes in complete B47 PacBio genome vs 5 MAG contigs (1 full-length btl21-47 + 4 terminal fragments of btl18-47/btl13-47); 0 of 2 btl fragments recovered for B46 (NRRL 5546) in ZygoLife MAG.",
+    "section_locator": "Results, Hologenomic sequences vs. long-read bacterial genome assemblies, page 10",
+    "data_accessions_or_code": [
+      "CP062173-CP062174",
+      "JADBGL000000000",
+      "BK063803-BK063866"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC11261895",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11261895/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "We identified three intact btl genes in the complete B47 genome. Five different contigs from the B47 MAG contain btl homologous sequences: one contains the full-length btl21-47, and the four others contain the 5′ or 3′ end of btl18-47 or btl13-47",
+      "fields": {
+        "key_claim": {
+          "target_text": "one contains the full-length btl21-47, and the four others contain the 5′ or 3′ end of btl18-47 or btl13-47",
+          "page_number": 10,
+          "box": {
+            "x": 0.2343,
+            "y": 0.257,
+            "width": 0.6929,
+            "height": 0.023
+          },
+          "rects": [
+            {
+              "x": 0.2343,
+              "y": 0.257,
+              "width": 0.6929,
+              "height": 0.023
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "btl21-47, and the four others contain the 5′ or 3′ end of btl18-47 or btl13-47",
+          "normalized": [
+            "Btl21-47",
+            "Btl18-47",
+            "Btl13-47"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.4214,
+            "y": 0.257,
+            "width": 0.5058,
+            "height": 0.023
+          },
+          "rects": [
+            {
+              "x": 0.4214,
+              "y": 0.257,
+              "width": 0.5058,
+              "height": 0.023
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "The Mrh strain associated with accession NRRL 5547, hereafter referred to as strain B47",
+          "normalized": "Mycetohabitans rhizoxinica strain B47 (from NRRL 5547)",
+          "page_number": 10,
+          "box": {
+            "x": 0.0728,
+            "y": 0.2136,
+            "width": 0.5848,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.0728,
+              "y": 0.2136,
+              "width": 0.5848,
+              "height": 0.0224
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "We identified three intact btl genes in the complete B47 genome. Five different contigs from the B47 MAG",
+          "page_number": 10,
+          "box": {
+            "x": 0.1396,
+            "y": 0.2428,
+            "width": 0.7126,
+            "height": 0.0225
+          },
+          "rects": [
+            {
+              "x": 0.1396,
+              "y": 0.2428,
+              "width": 0.7126,
+              "height": 0.0225
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11261895-C4",
+    "paper_id": "PMC11261895",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1099/mgen.0.001261",
+    "pmid": "38860878",
+    "pmcid": "PMC11261895",
+    "title": "Prevalence and diversity of TAL effector-like proteins in fungal endosymbiotic Mycetohabitans spp.",
+    "authors": [
+      "Sara C. D. Carpenter",
+      "Adam J. Bogdanove",
+      "Bhuwan Abbot",
+      "Jason E. Stajich",
+      "Jessie K. Uehling",
+      "Brian Lovett",
+      "Matt T. Kasson",
+      "Morgan E. Carter"
+    ],
+    "journal": "Microbial Genomics",
+    "pub_date": "2024-06-11",
+    "pub_year": 2024,
+    "effector_names": [
+      "Btl",
+      "Btl19-13",
+      "Btl7-1"
+    ],
+    "bacterial_species": "Mycetohabitans rhizoxinica and Mycetohabitans endofungorum strains (94 btl genes/fragments across PacBio, ZygoLife MAG, and NCBI sets)",
+    "interaction_mode": "symbiont_mutualist",
+    "native_hosts": [
+      "Rhizopus microsporus",
+      "Rhizopus oryzae",
+      "Rhizopus americanus",
+      "Apophysomyces sp."
+    ],
+    "assay_systems": [
+      "PacBio long-read genome assemblies",
+      "ZygoLife short-read fungal-bacterial metagenomes",
+      "NCBI public assemblies",
+      "maximum likelihood phylogenetics and RVD motif extraction"
+    ],
+    "host_targets_or_substrates": [
+      "repeat variable diresidue (RVD)-specified DNA sequences"
+    ],
+    "biochemical_activity_or_function": "Phylogenetic partitioning of intact Btl effectors into six clades (I-VI) with distinct RVD conservation, repeat-number variation, and key motif variants.",
+    "experimental_methods": [
+      "MUSCLE alignment",
+      "MEGA X maximum likelihood phylogeny (1,000 bootstraps)",
+      "custom R script Btl RVD Finder"
+    ],
+    "key_claim": "Maximum likelihood phylogenetic analysis of 46 intact Btl proteins (excluding incomplete sequences from the 94 total btl genes/fragments) resolved six clades (I-VI): Clades I, IV, and V showed high conservation of RVD sequences, repeat numbers, and motifs, whereas Clades II (8-20 repeats) and III (9-15 repeats) were more variable, Clade V contained only ZygoLife MAG sequences with a CD first-repeat RVD, and Clade VI comprised shorter proteins (7-11 repeats) with unique motif variants.",
+    "quantitative_or_control_evidence": "94 total btl genes/fragments; 46 intact Btl protein sequences; 6 clades (I-VI); 1,000 bootstraps; Clade II: 8-20 repeats; Clade III: 9-15 repeats; Clade VI: 7-11 repeats.",
+    "section_locator": "Results, Btl protein diversity in M. rhizoxinica relative to M. endofungorum strains, Figures 3-4, page 10",
+    "data_accessions_or_code": [
+      "BK063803-BK063866",
+      "GitHub:cartercharlotte/BtlDiversity"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC11261895",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11261895/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "RVD sequences, repeat number and key motifs are highly conserved within Clades I, IV and V, with proteins often exhibiting only RVD polymorphism and at only one or two repeats.",
+      "fields": {
+        "key_claim": {
+          "target_text": "RVD sequences, repeat number and key motifs are highly conserved within Clades I, IV and V, with proteins often exhibiting only RVD polymorphism and at only one or two repeats.",
+          "page_number": 10,
+          "box": {
+            "x": 0.0728,
+            "y": 0.7212,
+            "width": 0.8543,
+            "height": 0.0371
+          },
+          "rects": [
+            {
+              "x": 0.0728,
+              "y": 0.7212,
+              "width": 0.8543,
+              "height": 0.0224
+            },
+            {
+              "x": 0.0728,
+              "y": 0.7359,
+              "width": 0.3774,
+              "height": 0.0224
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Btl19-13",
+          "normalized": [
+            "Btl",
+            "Btl19-13",
+            "Btl7-1"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.0728,
+            "y": 0.7506,
+            "width": 0.0642,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.0728,
+              "y": 0.7506,
+              "width": 0.0642,
+              "height": 0.0224
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "the total number of btl genes or fragments identified increased to 94",
+          "normalized": "Mycetohabitans rhizoxinica and Mycetohabitans endofungorum strains (94 btl genes/fragments across PacBio, ZygoLife MAG, and NCBI sets)",
+          "page_number": 10,
+          "box": {
+            "x": 0.3882,
+            "y": 0.1616,
+            "width": 0.4613,
+            "height": 0.0225
+          },
+          "rects": [
+            {
+              "x": 0.3882,
+              "y": 0.1616,
+              "width": 0.4613,
+              "height": 0.0225
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "leaving a total of 46 sequences",
+          "page_number": 10,
+          "box": {
+            "x": 0.4729,
+            "y": 0.5964,
+            "width": 0.2099,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.4729,
+              "y": 0.5964,
+              "width": 0.2099,
+              "height": 0.0224
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC11261895-C5",
+    "paper_id": "PMC11261895",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1099/mgen.0.001261",
+    "pmid": "38860878",
+    "pmcid": "PMC11261895",
+    "title": "Prevalence and diversity of TAL effector-like proteins in fungal endosymbiotic Mycetohabitans spp.",
+    "authors": [
+      "Sara C. D. Carpenter",
+      "Adam J. Bogdanove",
+      "Bhuwan Abbot",
+      "Jason E. Stajich",
+      "Jessie K. Uehling",
+      "Brian Lovett",
+      "Matt T. Kasson",
+      "Morgan E. Carter"
+    ],
+    "journal": "Microbial Genomics",
+    "pub_date": "2024-06-11",
+    "pub_year": 2024,
+    "effector_names": [
+      "Btl",
+      "AvrBs3",
+      "AvrBs4",
+      "PthXo1",
+      "AvrXa10",
+      "PthA",
+      "RipTAL",
+      "Brg11",
+      "MOrTL1",
+      "MOrTL2"
+    ],
+    "bacterial_species": "Mycetohabitans spp., Xanthomonas spp., Ralstonia solanacearum",
+    "interaction_mode": "multi_kingdom_or_general",
+    "native_hosts": [
+      "Rhizopus spp.",
+      "Apophysomyces sp.",
+      "Oryza sativa",
+      "Capsicum annuum",
+      "Solanum lycopersicum",
+      "Citrus spp."
+    ],
+    "assay_systems": [
+      "maximum likelihood amino acid phylogeny",
+      "DisTAL repeat-backbone alignment"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Comparative evolutionary analysis of TAL effector-family proteins demonstrating distinct clustering and greater repeat-backbone degeneracy in Mycetohabitans Btl proteins relative to Xanthomonas TALEs and Ralstonia RipTALs.",
+    "experimental_methods": [
+      "MUSCLE multiple sequence alignment",
+      "MEGA X maximum likelihood phylogeny (1,000 bootstraps)",
+      "QueTAL DisTAL analysis"
+    ],
+    "key_claim": "In a maximum likelihood phylogeny of 25 representative TAL effector-family proteins (1,000 bootstrap replicates), Mycetohabitans Btl proteins clustered distinctly from closely related Xanthomonas TALEs and Ralstonia RipTALs; one marine MorTL sequence grouped closer to Btl proteins than to TALEs and RipTALs, while Mycoplasma E-protein fragments clustered on a separate branch.",
+    "quantitative_or_control_evidence": "25 protein sequences aligned with MUSCLE; 1,000 bootstrap replicates in MEGA X (nodes >50% labelled in Fig. 6a); separate DisTAL analysis confirmed longer average Btl branch lengths indicating higher repeat-backbone degeneracy.",
+    "section_locator": "Results, Btl proteins form a distinct but variable clade of TAL effectors, Figure 6a-b, pages 12 and 14",
+    "data_accessions_or_code": [
+      "P14727.2",
+      "CAA48680.1",
+      "WP_041182630.1",
+      "Q56830.1",
+      "ACZ62653.1",
+      "CTQ57112.1",
+      "CTQ57109.1",
+      "CTQ57110.1",
+      "Q8XYE3.1",
+      "ECG96326.1"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC11261895",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC11261895/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "As shown in Fig. 6(a), Btl proteins cluster distinctly from TAL effectors and RipTALs, which form two closely related clades.",
+      "fields": {
+        "key_claim": {
+          "target_text": "As shown in Fig. 6(a), Btl proteins cluster distinctly from TAL effectors and RipTALs, which form two closely related clades.",
+          "page_number": 12,
+          "box": {
+            "x": 0.0728,
+            "y": 0.8755,
+            "width": 0.8543,
+            "height": 0.0371
+          },
+          "rects": [
+            {
+              "x": 0.5131,
+              "y": 0.8755,
+              "width": 0.414,
+              "height": 0.0224
+            },
+            {
+              "x": 0.0728,
+              "y": 0.8902,
+              "width": 0.411,
+              "height": 0.0224
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Btl proteins cluster distinctly from TAL effectors and RipTALs",
+          "normalized": [
+            "Btl",
+            "AvrBs3",
+            "AvrBs4",
+            "PthXo1",
+            "AvrXa10",
+            "PthA",
+            "RipTAL",
+            "Brg11",
+            "MOrTL1",
+            "MOrTL2"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.0728,
+            "y": 0.8755,
+            "width": 0.8543,
+            "height": 0.0371
+          },
+          "rects": [
+            {
+              "x": 0.6604,
+              "y": 0.8755,
+              "width": 0.2668,
+              "height": 0.0224
+            },
+            {
+              "x": 0.0728,
+              "y": 0.8902,
+              "width": 0.1579,
+              "height": 0.0224
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "euvesicatoria (Xe), Xanthomonas citri (Xc) and Xanthomonas translucens pv. undulosa (Xtu)",
+          "normalized": "Mycetohabitans spp., Xanthomonas spp., Ralstonia solanacearum",
+          "page_number": 12,
+          "box": {
+            "x": 0.0728,
+            "y": 0.8459,
+            "width": 0.6214,
+            "height": 0.0225
+          },
+          "rects": [
+            {
+              "x": 0.0728,
+              "y": 0.8459,
+              "width": 0.6214,
+              "height": 0.0225
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "One of the MorTL sequences groups more closely with Btl proteins than with the TALE and RipTAL groups.",
+          "page_number": 12,
+          "box": {
+            "x": 0.0728,
+            "y": 0.8902,
+            "width": 0.8545,
+            "height": 0.0371
+          },
+          "rects": [
+            {
+              "x": 0.4802,
+              "y": 0.8902,
+              "width": 0.4471,
+              "height": 0.0224
+            },
+            {
+              "x": 0.0728,
+              "y": 0.9049,
+              "width": 0.2829,
+              "height": 0.0224
+            }
+          ]
+        }
+      }
+    }
+  }
+]

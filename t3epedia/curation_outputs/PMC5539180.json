@@ -1,0 +1,831 @@
+[
+  {
+    "claim_id": "PMC5539180-C1",
+    "paper_id": "PMC5539180",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3389/fpls.2017.01330",
+    "pmid": "28824668",
+    "pmcid": "PMC5539180",
+    "title": "A Conserved EAR Motif Is Required for Avirulence and Stability of the Ralstonia solanacearum Effector PopP2 In Planta",
+    "authors": [
+      "C\u00e9cile Segonzac",
+      "Toby E. Newman",
+      "Sera Choi",
+      "Jay Jayaraman",
+      "Du Seok Choi",
+      "Ga Young Jung",
+      "Heejung Cho",
+      "Young Kee Lee",
+      "Kee Hoon Sohn"
+    ],
+    "journal": "Frontiers in Plant Science",
+    "pub_date": "2017-08-02",
+    "pub_year": 2017,
+    "effector_names": [
+      "PopP2",
+      "PopP2Pe_1",
+      "PopP2Pe_2",
+      "PopP2Pe_13"
+    ],
+    "bacterial_species": "Ralstonia solanacearum (Korean field isolates and reference strain GMI1000)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "PCR screening of field isolates",
+      "amplicon sequencing (amino acids 149-488)",
+      "sequence conservation analysis"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Acetyltransferase effector carrying a conserved putative LxLxLxL EAR motif (amino acids 323-329)",
+    "experimental_methods": [
+      "PCR amplification",
+      "DNA sequencing",
+      "multiple sequence comparison against GMI1000"
+    ],
+    "key_claim": "Across 20 Korean Ralstonia solanacearum field isolates from wilted pepper and tomato, popP2 was present in 17 strains with only three polymorphic alleles (PopP2Pe_2, PopP2Pe_1, and truncated PopP2Pe_13), and a putative LxLxLxL EAR motif at amino acids 323-329 adjacent to catalytic C321 was fully conserved across all sequenced variants.",
+    "quantitative_or_control_evidence": "popP2 detected in 17/20 isolates (absent in Pe_4, Pe_57, To_52); PopP2Pe_2 (4 non-synonymous SNPs) in 11/17 strains, PopP2Pe_1 (6 non-synonymous SNPs) in 5/17 strains, PopP2Pe_13 (4 non-synonymous SNPs plus frameshift premature stop E241*) in 1/17 strains.",
+    "section_locator": "Results, Table 1, Figure 1, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC5539180",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5539180/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "PopP2 possesses an additional fourth leucine residue (LxLxLxL) at amino acids 323\u2013329, which is almost adjacent to C321, one of the three conserved catalytic residues, H260, D279, and C321",
+      "fields": {
+        "key_claim": {
+          "target_text": "PopP2 possesses an additional fourth leucine residue (LxLxLxL) at amino acids 323\u2013329, which is almost adjacent to C321, one of the three conserved catalytic residues, H260, D279, and C321",
+          "page_number": 4,
+          "box": {
+            "x": 0.5068,
+            "y": 0.6933,
+            "width": 0.4227,
+            "height": 0.0612
+          },
+          "rects": [
+            {
+              "x": 0.8791,
+              "y": 0.6933,
+              "width": 0.0489,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5068,
+              "y": 0.708,
+              "width": 0.4212,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5068,
+              "y": 0.7227,
+              "width": 0.4227,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5068,
+              "y": 0.7374,
+              "width": 0.4212,
+              "height": 0.0171
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "PopP2",
+          "normalized": [
+            "PopP2",
+            "PopP2Pe_1",
+            "PopP2Pe_2",
+            "PopP2Pe_13"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.8441,
+            "y": 0.0356,
+            "width": 0.0414,
+            "height": 0.0134
+          },
+          "rects": [
+            {
+              "x": 0.8441,
+              "y": 0.0356,
+              "width": 0.0414,
+              "height": 0.0134
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum strains",
+          "normalized": "Ralstonia solanacearum (Korean field isolates and reference strain GMI1000)",
+          "page_number": 3,
+          "box": {
+            "x": 0.6616,
+            "y": 0.4094,
+            "width": 0.1635,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.6616,
+              "y": 0.4094,
+              "width": 0.1635,
+              "height": 0.0171
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "confirm the presence of popP2 in 17 of the 20 R. solanacearum strains (Table 1).",
+          "page_number": 3,
+          "box": {
+            "x": 0.5057,
+            "y": 0.3947,
+            "width": 0.4237,
+            "height": 0.0318
+          },
+          "rects": [
+            {
+              "x": 0.7655,
+              "y": 0.3947,
+              "width": 0.1639,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5057,
+              "y": 0.4094,
+              "width": 0.3907,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5539180-C2",
+    "paper_id": "PMC5539180",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3389/fpls.2017.01330",
+    "pmid": "28824668",
+    "pmcid": "PMC5539180",
+    "title": "A Conserved EAR Motif Is Required for Avirulence and Stability of the Ralstonia solanacearum Effector PopP2 In Planta",
+    "authors": [
+      "C\u00e9cile Segonzac",
+      "Toby E. Newman",
+      "Sera Choi",
+      "Jay Jayaraman",
+      "Du Seok Choi",
+      "Ga Young Jung",
+      "Heejung Cho",
+      "Young Kee Lee",
+      "Kee Hoon Sohn"
+    ],
+    "journal": "Frontiers in Plant Science",
+    "pub_date": "2017-08-02",
+    "pub_year": 2017,
+    "effector_names": [
+      "PopP2Pe_1",
+      "PopP2Pe_2",
+      "PopP2Pe_13"
+    ],
+    "bacterial_species": "Ralstonia solanacearum (strains Pe_1, Pe_2, Pe_13)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "Pseudomonas syringae pv. tomato DC3000 T3SS delivery into Arabidopsis thaliana Ws-2",
+      "Agrobacterium-mediated co-expression with RPS4 and RRS1-R in Nicotiana tabacum",
+      "Agrobacterium-mediated transient expression and anti-GFP immunoblotting in Nicotiana benthamiana"
+    ],
+    "host_targets_or_substrates": [
+      "RPS4",
+      "RRS1-R"
+    ],
+    "biochemical_activity_or_function": "Avirulence effector recognition by paired NLR immune receptors RPS4/RRS1-R",
+    "experimental_methods": [
+      "hypersensitive response assay",
+      "agroinfiltration",
+      "immunoblotting"
+    ],
+    "key_claim": "Natural variants PopP2Pe_1 and PopP2Pe_2 triggered strong RPS4/RRS1-R-dependent HR in Arabidopsis Ws-2 and PCD in tobacco despite carrying 4 to 6 non-synonymous SNPs, whereas the truncated PopP2Pe_13 allele lost avirulence activity despite accumulating to comparable protein levels in Nicotiana benthamiana.",
+    "quantitative_or_control_evidence": "Conducted 3 times with similar results; HR photographed at 1 dpi in Arabidopsis Ws-2 (Pto DC3000 OD600 = 0.1) and PCD at 3 dpi in N. tabacum (co-expressed with RPS4 and RRS1-R); Ponceau S loading control confirmed equal accumulation of all three YFP-tagged variants.",
+    "section_locator": "Results, Only One of the Newly Identified PopP2 Variants Loses Avirulence Function In Planta, Figure 2A-C, page 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC5539180",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5539180/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "AvrRps4N:PopP2Pe_1 and AvrRps4N:PopP2Pe_2 variants triggered a strong HR (Figure 2A). Conversely, the truncated AvrRps4N:PopP2Pe_13 could not trigger HR in Arabidopsis.",
+      "fields": {
+        "key_claim": {
+          "target_text": "AvrRps4N:PopP2Pe_1 and AvrRps4N:PopP2Pe_2 variants triggered a strong HR (Figure 2A). Conversely, the truncated AvrRps4N:PopP2Pe_13 could not trigger HR in Arabidopsis.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0722,
+            "y": 0.7518,
+            "width": 0.4212,
+            "height": 0.0488
+          },
+          "rects": [
+            {
+              "x": 0.0722,
+              "y": 0.7518,
+              "width": 0.4212,
+              "height": 0.0194
+            },
+            {
+              "x": 0.0722,
+              "y": 0.7688,
+              "width": 0.4212,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0722,
+              "y": 0.7812,
+              "width": 0.3889,
+              "height": 0.0194
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "PopP2Pe_1 and PopP2Pe_2",
+          "normalized": [
+            "PopP2Pe_1",
+            "PopP2Pe_2",
+            "PopP2Pe_13"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.1458,
+            "y": 0.566,
+            "width": 0.142,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.1458,
+              "y": 0.566,
+              "width": 0.142,
+              "height": 0.0151
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum strains",
+          "normalized": "Ralstonia solanacearum (strains Pe_1, Pe_2, Pe_13)",
+          "page_number": 3,
+          "box": {
+            "x": 0.3326,
+            "y": 0.8129,
+            "width": 0.1608,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.3326,
+              "y": 0.8129,
+              "width": 0.1608,
+              "height": 0.0171
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "This experiment was conducted three times with similar results.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0827,
+            "y": 0.592,
+            "width": 0.8311,
+            "height": 0.0255
+          },
+          "rects": [
+            {
+              "x": 0.6272,
+              "y": 0.592,
+              "width": 0.2866,
+              "height": 0.0134
+            },
+            {
+              "x": 0.0827,
+              "y": 0.6041,
+              "width": 0.0429,
+              "height": 0.0134
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RPS4 and RRS1-R",
+          "normalized": [
+            "RPS4",
+            "RRS1-R"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.4619,
+            "y": 0.6041,
+            "width": 0.1035,
+            "height": 0.0134
+          },
+          "rects": [
+            {
+              "x": 0.4619,
+              "y": 0.6041,
+              "width": 0.1035,
+              "height": 0.0134
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5539180-C3",
+    "paper_id": "PMC5539180",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3389/fpls.2017.01330",
+    "pmid": "28824668",
+    "pmcid": "PMC5539180",
+    "title": "A Conserved EAR Motif Is Required for Avirulence and Stability of the Ralstonia solanacearum Effector PopP2 In Planta",
+    "authors": [
+      "C\u00e9cile Segonzac",
+      "Toby E. Newman",
+      "Sera Choi",
+      "Jay Jayaraman",
+      "Du Seok Choi",
+      "Ga Young Jung",
+      "Heejung Cho",
+      "Young Kee Lee",
+      "Kee Hoon Sohn"
+    ],
+    "journal": "Frontiers in Plant Science",
+    "pub_date": "2017-08-02",
+    "pub_year": 2017,
+    "effector_names": [
+      "PopP2"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "Pseudomonas fluorescens Pf0-1(T3S) delivery into Arabidopsis thaliana Ws-2 and Col-0",
+      "Pseudomonas syringae pv. tomato DC3000 bacterial growth assay in Arabidopsis thaliana Ws-2"
+    ],
+    "host_targets_or_substrates": [
+      "RPS4",
+      "RRS1-R"
+    ],
+    "biochemical_activity_or_function": "EAR motif-dependent avirulence elicitation of RPS4/RRS1-mediated ETI in Arabidopsis",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "HR assay",
+      "ion leakage conductivity assay",
+      "qRT-PCR",
+      "in planta bacterial growth assay"
+    ],
+    "key_claim": "Disrupting the conserved PopP2 EAR motif (PopP2LAAL) abolished HR elicitation, reduced ion leakage to catalytic-mutant PopP2C321A levels, impaired PR1/PBS3/FMO1/SARD1 defense gene induction, and abolished Pto DC3000 growth restriction in Arabidopsis Ws-2; C-terminal fusion of synthetic EAR motif SRDX (but not mutated srdx) partially restored all avirulence readouts.",
+    "quantitative_or_control_evidence": "Ion leakage n = 6; bacterial growth at 4 dpi n = 5 (C321A and LAAL P < 0.001, LAAL-SRDX P < 0.01 vs WT PopP2); 8 hpi relative gene expression (3 independent experiments, mock = 1): PR1 WT 892 vs LAAL 132 vs LAAL-SRDX 481; PBS3 WT 425 vs LAAL 89 vs LAAL-SRDX 220; FMO1 WT 12515 vs LAAL 700 vs LAAL-SRDX 4364; SARD1 WT 34 vs LAAL 12 vs LAAL-SRDX 25.",
+    "section_locator": "Results, The Conserved EAR Motif Is Required for PopP2 Avirulence Activity in Arabidopsis, Figure 3A-D, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC5539180",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5539180/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "the PopP2LAAL variant with a disrupted EAR motif also failed to elicit HR in Ws-2.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the PopP2LAAL variant with a disrupted EAR motif also failed to elicit HR in Ws-2.",
+          "page_number": 6,
+          "box": {
+            "x": 0.0722,
+            "y": 0.3697,
+            "width": 0.4212,
+            "height": 0.0341
+          },
+          "rects": [
+            {
+              "x": 0.0722,
+              "y": 0.3697,
+              "width": 0.4212,
+              "height": 0.0194
+            },
+            {
+              "x": 0.0722,
+              "y": 0.3867,
+              "width": 0.1222,
+              "height": 0.0171
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "PopP2LAAL",
+          "normalized": [
+            "PopP2"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.0965,
+            "y": 0.3697,
+            "width": 0.0788,
+            "height": 0.0194
+          },
+          "rects": [
+            {
+              "x": 0.0965,
+              "y": 0.3697,
+              "width": 0.0788,
+              "height": 0.0194
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 10,
+          "box": {
+            "x": 0.3144,
+            "y": 0.3426,
+            "width": 0.179,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.3144,
+              "y": 0.3426,
+              "width": 0.179,
+              "height": 0.0171
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data are shown as mean colony-forming units (cfu).cm\u22122 \u00b1 SE (n = 5).",
+          "page_number": 7,
+          "box": {
+            "x": 0.1384,
+            "y": 0.7442,
+            "width": 0.3648,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.1384,
+              "y": 0.7442,
+              "width": 0.3648,
+              "height": 0.0152
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RPS4/RRS1-mediated HR",
+          "normalized": [
+            "RPS4",
+            "RRS1-R"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.2158,
+            "y": 0.4014,
+            "width": 0.1779,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.2158,
+              "y": 0.4014,
+              "width": 0.1779,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5539180-C4",
+    "paper_id": "PMC5539180",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3389/fpls.2017.01330",
+    "pmid": "28824668",
+    "pmcid": "PMC5539180",
+    "title": "A Conserved EAR Motif Is Required for Avirulence and Stability of the Ralstonia solanacearum Effector PopP2 In Planta",
+    "authors": [
+      "C\u00e9cile Segonzac",
+      "Toby E. Newman",
+      "Sera Choi",
+      "Jay Jayaraman",
+      "Du Seok Choi",
+      "Ga Young Jung",
+      "Heejung Cho",
+      "Young Kee Lee",
+      "Kee Hoon Sohn"
+    ],
+    "journal": "Frontiers in Plant Science",
+    "pub_date": "2017-08-02",
+    "pub_year": 2017,
+    "effector_names": [
+      "PopP2"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "Pseudomonas fluorescens Pf0-1(T3S) PTI suppression challenge assay with Pto DC3000 in Nicotiana benthamiana"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "EAR motif-dependent suppression of host pattern-triggered immunity (PTI)",
+    "experimental_methods": [
+      "PTI suppression challenge assay",
+      "site-directed mutagenesis"
+    ],
+    "key_claim": "Disrupting the PopP2 EAR motif (PopP2LAAL) abolished Pf0-1(T3S)-delivered PTI suppression in Nicotiana benthamiana, and C-terminal fusion of the synthetic EAR motif SRDX (but not mutated srdx) partially restored PTI suppression.",
+    "quantitative_or_control_evidence": "Positive control Pf0-1(T3S)(PopP2) enabled cell death by subsequent Pto DC3000 infiltration, whereas EV, PopP2C321A, and PopP2LAAL resulted in no cell death; PopP2LAAL-SRDX partially restored cell death while PopP2LAAL-srdx had no effect (Supplementary Figure 4).",
+    "section_locator": "Results, The Conserved EAR Motif Is Required for PopP2-Mediated PTI Suppression, page 6 (Supplementary Figure 4)",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC5539180",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5539180/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "unable to suppress host PTI, as demonstrated by the lack of cell death induction by subsequent Pto DC3000 infiltration",
+      "fields": {
+        "key_claim": {
+          "target_text": "unable to suppress host PTI, as demonstrated by the lack of cell death induction by subsequent Pto DC3000 infiltration",
+          "page_number": 6,
+          "box": {
+            "x": 0.5068,
+            "y": 0.5991,
+            "width": 0.4227,
+            "height": 0.0318
+          },
+          "rects": [
+            {
+              "x": 0.5068,
+              "y": 0.5991,
+              "width": 0.4227,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5068,
+              "y": 0.6138,
+              "width": 0.4212,
+              "height": 0.0172
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "PopP2LAAL",
+          "normalized": [
+            "PopP2"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.5068,
+            "y": 0.5844,
+            "width": 0.0907,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.5068,
+              "y": 0.5844,
+              "width": 0.0907,
+              "height": 0.0171
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 10,
+          "box": {
+            "x": 0.3144,
+            "y": 0.3426,
+            "width": 0.179,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.3144,
+              "y": 0.3426,
+              "width": 0.179,
+              "height": 0.0171
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Fusion of the artificial EAR motif, SRDX, partially restored the PTI suppression ability of PopP2, whereas fusion of the mutated version, srdx, had no effect",
+          "page_number": 6,
+          "box": {
+            "x": 0.5068,
+            "y": 0.6579,
+            "width": 0.4212,
+            "height": 0.0465
+          },
+          "rects": [
+            {
+              "x": 0.6382,
+              "y": 0.6579,
+              "width": 0.2898,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5068,
+              "y": 0.6726,
+              "width": 0.4212,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5068,
+              "y": 0.6873,
+              "width": 0.3152,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5539180-C5",
+    "paper_id": "PMC5539180",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.3389/fpls.2017.01330",
+    "pmid": "28824668",
+    "pmcid": "PMC5539180",
+    "title": "A Conserved EAR Motif Is Required for Avirulence and Stability of the Ralstonia solanacearum Effector PopP2 In Planta",
+    "authors": [
+      "C\u00e9cile Segonzac",
+      "Toby E. Newman",
+      "Sera Choi",
+      "Jay Jayaraman",
+      "Du Seok Choi",
+      "Ga Young Jung",
+      "Heejung Cho",
+      "Young Kee Lee",
+      "Kee Hoon Sohn"
+    ],
+    "journal": "Frontiers in Plant Science",
+    "pub_date": "2017-08-02",
+    "pub_year": 2017,
+    "effector_names": [
+      "PopP2"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Solanum lycopersicum",
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "Agrobacterium-mediated transient expression and anti-GFP immunoblotting in Nicotiana benthamiana"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "EAR motif-dependent effector protein stability and accumulation in plant cells",
+    "experimental_methods": [
+      "agroinfiltration",
+      "anti-GFP immunoblotting",
+      "Ponceau S loading control"
+    ],
+    "key_claim": "Disrupting the PopP2 EAR motif (PopP2LAAL) strongly reduced YFP-tagged PopP2 protein accumulation in Nicotiana benthamiana compared with wild-type and PopP2C321A, and fusion of the synthetic EAR motif SRDX restored accumulation to wild-type levels whereas the mutated srdx motif did not.",
+    "quantitative_or_control_evidence": "PopP2WT and PopP2C321A accumulated to similar levels, PopP2LAAL showed strongly reduced band intensity, PopP2LAAL-SRDX restored WT accumulation, and PopP2LAAL-srdx remained reduced; equal loading verified by Ponceau S staining.",
+    "section_locator": "Results, The EAR Motif Is Required for PopP2 Stability In Planta, Figure 4B, page 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC5539180",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC5539180/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "Surprisingly, PopP2LAAL protein accumulation was significantly lower as indicated by the low intensity band on the blot (Figure 4B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Surprisingly, PopP2LAAL protein accumulation was significantly lower as indicated by the low intensity band on the blot (Figure 4B).",
+          "page_number": 8,
+          "box": {
+            "x": 0.0722,
+            "y": 0.5799,
+            "width": 0.4215,
+            "height": 0.0488
+          },
+          "rects": [
+            {
+              "x": 0.0722,
+              "y": 0.5799,
+              "width": 0.4215,
+              "height": 0.0194
+            },
+            {
+              "x": 0.0722,
+              "y": 0.5968,
+              "width": 0.4212,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0722,
+              "y": 0.6115,
+              "width": 0.0897,
+              "height": 0.0171
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "PopP2LAAL",
+          "normalized": [
+            "PopP2"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.1587,
+            "y": 0.5799,
+            "width": 0.0788,
+            "height": 0.0194
+          },
+          "rects": [
+            {
+              "x": 0.1587,
+              "y": 0.5799,
+              "width": 0.0788,
+              "height": 0.0194
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "R. solanacearum GMI1000",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 10,
+          "box": {
+            "x": 0.3144,
+            "y": 0.3426,
+            "width": 0.179,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.3144,
+              "y": 0.3426,
+              "width": 0.179,
+              "height": 0.0171
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "restored the protein level to the WT level",
+          "page_number": 8,
+          "box": {
+            "x": 0.0722,
+            "y": 0.6262,
+            "width": 0.2661,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.0722,
+              "y": 0.6262,
+              "width": 0.2661,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,423 @@
+[
+  {
+    "claim_id": "PMC5225938-C1",
+    "paper_id": "PMC5225938",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1080/15592324.2016.1257456",
+    "pmid": "27830985",
+    "pmcid": "PMC5225938",
+    "title": "Teaching an old dog new tricks: Suppressing activation of specific mitogen-activated kinases as a potential virulence function of the bacterial AvrRpt2 effector protein.",
+    "authors": [
+      "Lennart Eschen-Lippold",
+      "Dierk Scheel",
+      "Justin Lee"
+    ],
+    "journal": "Plant Signaling & Behavior",
+    "pub_date": "2016-12-01",
+    "pub_year": 2016,
+    "effector_names": [
+      "AvrRpt2",
+      "PstAvrRpt2"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana mesophyll protoplast transient expression",
+      "flg22 elicitation assay",
+      "immunoblotting (anti-pTEpY, anti-RIN4, anti-HA)"
+    ],
+    "host_targets_or_substrates": [
+      "RIN4",
+      "MPK4",
+      "MPK11"
+    ],
+    "biochemical_activity_or_function": "Cysteine protease requiring its N-terminal 1-119 region for RIN4 cleavage and suppression of flg22-induced MPK4/11 activation.",
+    "experimental_methods": [
+      "deletion mutagenesis",
+      "Gateway cloning",
+      "protoplast transient expression",
+      "Western blotting"
+    ],
+    "key_claim": "Deleting the N-terminal 1-119 amino acids of Pseudomonas syringae pv. tomato AvrRpt2 abolished both suppression of flg22-induced MPK4/11 activation and RIN4 cleavage in Arabidopsis protoplasts, phenocopying the catalytic triad mutant H208A.",
+    "quantitative_or_control_evidence": "100 nM flg22 for 15 min; catalytic triad mutant H208A control; Amido black Rubisco loading control; similar results obtained in 3 independent experiments.",
+    "section_locator": "Main text and Figure 2, page 3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC5225938-C1",
+      "paper_id": "PMC5225938",
+      "file_path": "t3epedia/downloads/PMC5225938/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "failed to suppress MPK4/11 activation and did not cleave RIN4 (Fig. 2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Like the catalytic triad mutant (H208A), the truncated Pst-D1– 119 mutant (i.e., the equivalent of the CfAvrRpt2) failed to suppress MPK4/11 activation and did not cleave RIN4 (Fig. 2).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "PstAvrRpt2",
+          "normalized": [
+            "AvrRpt2",
+            "PstAvrRpt2"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato",
+          "normalized": "Pseudomonas syringae pv. tomato",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "treated with 100 nM flg22 (flagellin peptide) for 15 min.",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "MPK4/11 activation and did not cleave RIN4",
+          "normalized": [
+            "RIN4",
+            "MPK4",
+            "MPK11"
+          ],
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5225938-C2",
+    "paper_id": "PMC5225938",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1080/15592324.2016.1257456",
+    "pmid": "27830985",
+    "pmcid": "PMC5225938",
+    "title": "Teaching an old dog new tricks: Suppressing activation of specific mitogen-activated kinases as a potential virulence function of the bacterial AvrRpt2 effector protein.",
+    "authors": [
+      "Lennart Eschen-Lippold",
+      "Dierk Scheel",
+      "Justin Lee"
+    ],
+    "journal": "Plant Signaling & Behavior",
+    "pub_date": "2016-12-01",
+    "pub_year": 2016,
+    "effector_names": [
+      "AaAvrRpt2",
+      "Pst-Aa"
+    ],
+    "bacterial_species": "Acidovorax avenae subsp. avenae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Avena sativa"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana mesophyll protoplast transient expression",
+      "flg22 elicitation assay",
+      "immunoblotting (anti-pTEpY, anti-RIN4, anti-HA)"
+    ],
+    "host_targets_or_substrates": [
+      "RIN4",
+      "MPK4",
+      "MPK11"
+    ],
+    "biochemical_activity_or_function": "Putative truncated AvrRpt2 homolog lacking detectable auto-processing, RIN4 cleavage, or MPK4/11 suppression activity even when fused to the PstAvrRpt2 N-terminus.",
+    "experimental_methods": [
+      "domain-swap fusion cloning",
+      "protoplast transient expression",
+      "Western blotting"
+    ],
+    "key_claim": "Neither the Acidovorax avenae subsp. avenae putative AvrRpt2 homolog (AaAvrRpt2) nor its PstAvrRpt2 N-terminal fusion (Pst-Aa) suppressed MPK4/11 activation or cleaved RIN4, and Pst-Aa failed to auto-process despite containing the PstAvrRpt2 self-cleavage site.",
+    "quantitative_or_control_evidence": "100 nM flg22 for 15 min; PstAvrRpt2 WT and H208A controls; no auto-cleavage band on anti-HA blot; 3 independent experiments.",
+    "section_locator": "Main text and Figure 2, page 3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC5225938-C2",
+      "paper_id": "PMC5225938",
+      "file_path": "t3epedia/downloads/PMC5225938/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "the Pst-Aa fusion protein failed to auto-process despite carrying a PstAvrRpt2 self-cleavage site",
+      "fields": {
+        "key_claim": {
+          "target_text": "the Pst-Aa fusion protein failed to auto-process despite carrying a PstAvrRpt2 self-cleavage site (see a-HA blot in Fig. 2).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "AaAvrRpt2",
+          "normalized": [
+            "AaAvrRpt2",
+            "Pst-Aa"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Acidovorax avenae subsp. avenae",
+          "normalized": "Acidovorax avenae subsp. avenae",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Similar results obtained in 3 independent experiments.",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "failed to auto-process despite carrying a PstAvrRpt2 self-cleavage site",
+          "normalized": "Putative truncated AvrRpt2 homolog lacking detectable auto-processing, RIN4 cleavage, or MPK4/11 suppression activity even when fused to the PstAvrRpt2 N-terminus.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5225938-C3",
+    "paper_id": "PMC5225938",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1080/15592324.2016.1257456",
+    "pmid": "27830985",
+    "pmcid": "PMC5225938",
+    "title": "Teaching an old dog new tricks: Suppressing activation of specific mitogen-activated kinases as a potential virulence function of the bacterial AvrRpt2 effector protein.",
+    "authors": [
+      "Lennart Eschen-Lippold",
+      "Dierk Scheel",
+      "Justin Lee"
+    ],
+    "journal": "Plant Signaling & Behavior",
+    "pub_date": "2016-12-01",
+    "pub_year": 2016,
+    "effector_names": [
+      "BpAvrRpt2",
+      "Pst-Bp"
+    ],
+    "bacterial_species": "Burkholderia pyrrocinia",
+    "interaction_mode": "commensal_environmental",
+    "native_hosts": [],
+    "assay_systems": [
+      "Arabidopsis thaliana mesophyll protoplast transient expression",
+      "flg22 elicitation assay",
+      "immunoblotting (anti-pTEpY, anti-RIN4, anti-HA)"
+    ],
+    "host_targets_or_substrates": [
+      "MPK4",
+      "MPK11"
+    ],
+    "biochemical_activity_or_function": "Functional cysteine protease that suppresses flg22-induced MPK4/11 activation independently of RIN4 cleavage; N-terminal swap with PstAvrRpt2(1-120) abolishes MPK4/11 suppression.",
+    "experimental_methods": [
+      "domain-swap fusion cloning",
+      "protoplast transient expression",
+      "Western blotting"
+    ],
+    "key_claim": "Burkholderia pyrrocinia BpAvrRpt2 suppressed PAMP-induced MPK4/11 activation without cleaving RIN4, whereas the Pst-Bp N-terminal fusion lost MPK4/11 suppression despite undergoing partial auto-cleavage confirming protease activity.",
+    "quantitative_or_control_evidence": "100 nM flg22 for 15 min; Pst-Bp double bands on anti-HA blot indicate partial auto-cleavage; weak BpAvrRpt2 expression marked by asterisk in Fig. 2; 3 independent experiments.",
+    "section_locator": "Main text and Figure 2, page 3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC5225938-C3",
+      "paper_id": "PMC5225938",
+      "file_path": "t3epedia/downloads/PMC5225938/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "BpAvrRpt2 suppressed PAMP-induced MPK4/11 activation, while interestingly, the Pst-Bp fusion protein lost this ability.",
+      "fields": {
+        "key_claim": {
+          "target_text": "BpAvrRpt2 suppressed PAMP-induced MPK4/11 activation, while interestingly, the Pst-Bp fusion protein lost this ability.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "BpAvrRpt2",
+          "normalized": [
+            "BpAvrRpt2",
+            "Pst-Bp"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Burkholderia pyrrocinia",
+          "normalized": "Burkholderia pyrrocinia",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "double bands in Pst-Bp and Pst-Cf represent the partially auto-cleaved proteins and precursors.",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "MPK4/11 activation",
+          "normalized": [
+            "MPK4",
+            "MPK11"
+          ],
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5225938-C4",
+    "paper_id": "PMC5225938",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1080/15592324.2016.1257456",
+    "pmid": "27830985",
+    "pmcid": "PMC5225938",
+    "title": "Teaching an old dog new tricks: Suppressing activation of specific mitogen-activated kinases as a potential virulence function of the bacterial AvrRpt2 effector protein.",
+    "authors": [
+      "Lennart Eschen-Lippold",
+      "Dierk Scheel",
+      "Justin Lee"
+    ],
+    "journal": "Plant Signaling & Behavior",
+    "pub_date": "2016-12-01",
+    "pub_year": 2016,
+    "effector_names": [
+      "CfAvrRpt2",
+      "Pst-Cf"
+    ],
+    "bacterial_species": "Collimonas fungivorans",
+    "interaction_mode": "commensal_environmental",
+    "native_hosts": [
+      "soil fungi"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana mesophyll protoplast transient expression",
+      "flg22 elicitation assay",
+      "immunoblotting (anti-pTEpY, anti-RIN4, anti-HA)"
+    ],
+    "host_targets_or_substrates": [
+      "RIN4"
+    ],
+    "biochemical_activity_or_function": "Truncated AvrRpt2 homolog that gains partial auto-cleavage and weak RIN4 cleavage when fused to the PstAvrRpt2 N-terminus (1-120), without suppressing MPK4/11 activation.",
+    "experimental_methods": [
+      "domain-swap fusion cloning",
+      "protoplast transient expression",
+      "Western blotting"
+    ],
+    "key_claim": "Replacing the missing N-terminus of Collimonas fungivorans CfAvrRpt2 with PstAvrRpt2(1-120) yielded partial auto-cleavage and weak RIN4 cleavage in Arabidopsis protoplasts, while both CfAvrRpt2 and Pst-Cf failed to suppress flg22-induced MPK4/11 activation.",
+    "quantitative_or_control_evidence": "61% sequence identity of CfAvrRpt2 to PstAvrRpt2 (vs 27% for AaAvrRpt2 and ~30% for BpAvrRpt2); 100 nM flg22 for 15 min; Pst-Cf double band on anti-HA blot; 3 independent experiments.",
+    "section_locator": "Main text and Figure 2, page 3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC5225938-C4",
+      "paper_id": "PMC5225938",
+      "file_path": "t3epedia/downloads/PMC5225938/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Notably, the Pst-Cf fusion protein weakly cleaved RIN4, although the original CfAvrRpt2 apparently failed to do so.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Notably, the Pst-Cf fusion protein weakly cleaved RIN4, although the original CfAvrRpt2 apparently failed to do so.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "CfAvrRpt2",
+          "normalized": [
+            "CfAvrRpt2",
+            "Pst-Cf"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Collimonas fungivorans",
+          "normalized": "Collimonas fungivorans",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "higher sequence identity of CfAvrRpt2 (61%) to PstAvrRpt2 compared to AaAvrRpt2 (27%)",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "weakly cleaved RIN4",
+          "normalized": [
+            "RIN4"
+          ],
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5225938-C5",
+    "paper_id": "PMC5225938",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1080/15592324.2016.1257456",
+    "pmid": "27830985",
+    "pmcid": "PMC5225938",
+    "title": "Teaching an old dog new tricks: Suppressing activation of specific mitogen-activated kinases as a potential virulence function of the bacterial AvrRpt2 effector protein.",
+    "authors": [
+      "Lennart Eschen-Lippold",
+      "Dierk Scheel",
+      "Justin Lee"
+    ],
+    "journal": "Plant Signaling & Behavior",
+    "pub_date": "2016-12-01",
+    "pub_year": 2016,
+    "effector_names": [
+      "PstAvrRpt2",
+      "AaAvrRpt2",
+      "BpAvrRpt2",
+      "CfAvrRpt2"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato",
+    "interaction_mode": "multi_kingdom_or_general",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "in_silico homology modeling (Phyre2)",
+      "in_silico ligand pocket prediction (Fpocket)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Comparative homology modeling predicts a two-subdomain peptidase fold with distinct predicted ligand-binding pocket locations and extra helices in truncated homologs.",
+    "experimental_methods": [
+      "multiple sequence alignment (Clustal Omega)",
+      "homology modeling (Phyre2)",
+      "ligand pocket prediction (Fpocket)"
+    ],
+    "key_claim": "Phyre2 homology models based on Streptococcus mutans comA (template c3k8uA, >99% confidence) place the predicted ligand-binding pocket of AaAvrRpt2 in the C-terminal subdomain, unlike other AvrRpt2 homologs, and predict an extra N-terminal helix G15-S23 in BpAvrRpt2.",
+    "quantitative_or_control_evidence": ">99% Phyre2 confidence scores; template c3k8uA; PstAvrRpt2 modeled region H109-A245.",
+    "section_locator": "Figure 1B-C, page 2 and main text, page 3",
+    "data_accessions_or_code": [
+      "PDB:3K8U"
+    ],
+    "provenance": {
+      "id": "prov-PMC5225938-C5",
+      "paper_id": "PMC5225938",
+      "file_path": "t3epedia/downloads/PMC5225938/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "the predicted ligand binding pocket resides in the C-terminal sub-domain (Fig. 1C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "unlike all the other AvrRpt2 homologs, the predicted ligand binding pocket resides in the C-terminal sub-domain (Fig. 1C).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "AaAvrRpt2",
+          "normalized": [
+            "PstAvrRpt2",
+            "AaAvrRpt2",
+            "BpAvrRpt2",
+            "CfAvrRpt2"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato",
+          "normalized": "Pseudomonas syringae pv. tomato",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "(template: c3k8uA). Models were generated with Phyre2 20 (>99 % confidence scores)",
+          "page_number": 2
+        }
+      }
+    }
+  }
+]

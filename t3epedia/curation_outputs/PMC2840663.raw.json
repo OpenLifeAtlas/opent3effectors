@@ -1,0 +1,401 @@
+[
+  {
+    "paper_id": "PMC2840663",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1007/s00425-010-1105-1",
+    "pmid": "20140739",
+    "pmcid": "PMC2840663",
+    "title": "A chemical screen for suppressors of the avrRpm1-RPM1-dependent hypersensitive cell death response in Arabidopsis thaliana.",
+    "authors": [
+      "Mario Serrano",
+      "David A. Hubert",
+      "Jeffery L. Dangl",
+      "Paul Schulze-Lefert",
+      "Erich Kombrink"
+    ],
+    "journal": "Planta",
+    "pub_date": "2010-02-07",
+    "pub_year": 2010,
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "transgenic Arabidopsis thaliana hydroponic seedling assay (steroid-inducible effector expression)"
+    ],
+    "claim_id": "PMC2840663-C1",
+    "effector_names": [
+      "AvrRpm1"
+    ],
+    "host_targets_or_substrates": [
+      "RPM1"
+    ],
+    "biochemical_activity_or_function": "Suppression of steroid-inducible AvrRpm1-RPM1-dependent cell death by the natural trichothecene mycotoxin 4,15-diacetoxyscirpenol (DAS / AN7-F10).",
+    "experimental_methods": [
+      "high-throughput chemical library screen",
+      "hydroponic seedling necrosis assay",
+      "PubChem structure identification"
+    ],
+    "key_claim": "Screening 6,800 natural compounds in hydroponic ED::avrRpm1 Arabidopsis seedlings identified a single robust suppressor, AN7-F10 (4,15-diacetoxyscirpenol, DAS), which blocked both ED- and DEX-inducible AvrRpm1-RPM1-dependent necrosis at 10 uM within 24 h.",
+    "quantitative_or_control_evidence": "1 hit out of 6,800 natural compounds (0.015% hit rate) at 10 uM compound and 10 uM ED or DEX, scored visually at 24 h post-treatment in 10-day-old seedlings.",
+    "section_locator": "Results, Figure 1a, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2840663",
+      "file_path": "t3epedia/downloads/PMC2840663/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Only one compound (AN7-F10) was identified that robustly blocked the HR response (Fig. 1a).",
+      "fields": {
+        "key_claim": {
+          "target_text": "AN7-F10 treatment caused a similar cell death inhibition in the presence of DEX, demonstrating that AN7-F10-mediated survival of the plants is independent of the inducible gene expression system used (Fig. 1a).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "avrRpm1",
+          "normalized": [
+            "AvrRpm1"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RPM1",
+          "normalized": [
+            "RPM1"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "corresponds to a low hit rate of 0.015% at stringent screening conditions.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC2840663",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1007/s00425-010-1105-1",
+    "pmid": "20140739",
+    "pmcid": "PMC2840663",
+    "title": "A chemical screen for suppressors of the avrRpm1-RPM1-dependent hypersensitive cell death response in Arabidopsis thaliana.",
+    "authors": [
+      "Mario Serrano",
+      "David A. Hubert",
+      "Jeffery L. Dangl",
+      "Paul Schulze-Lefert",
+      "Erich Kombrink"
+    ],
+    "journal": "Planta",
+    "pub_date": "2010-02-07",
+    "pub_year": 2010,
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "transgenic Arabidopsis thaliana hydroponic seedling assay (steroid-inducible effector expression)"
+    ],
+    "claim_id": "PMC2840663-C2",
+    "effector_names": [
+      "AvrRpm1"
+    ],
+    "host_targets_or_substrates": [
+      "RPM1"
+    ],
+    "biochemical_activity_or_function": "Translational blockade of de novo AvrRpm1 protein synthesis by DAS prevents RPM1 disappearance while leaving avrRpm1 transcript largely intact.",
+    "experimental_methods": [
+      "immunoblot analysis",
+      "RT-PCR"
+    ],
+    "key_claim": "Treatment with 10 uM AN7-F10/DAS abolishes detectable de novo AvrRpm1 protein accumulation and prevents ED-induced RPM1 degradation in Arabidopsis seedlings, while avrRpm1 mRNA accumulation is only slightly affected.",
+    "quantitative_or_control_evidence": "In control seedlings, AvrRpm1 protein appeared at 4 h and rose strongly by 8 h while RPM1 declined to nearly undetectable levels between 6 and 8 h after ED addition; both events were abolished by 10 uM AN7-F10 with only slight change in avrRpm1 RT-PCR signal (ACTIN2 control; n=2 independent experiments).",
+    "section_locator": "Results, Figure 1b-c, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2840663",
+      "file_path": "t3epedia/downloads/PMC2840663/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "neither AvrRpm1 accumulation nor RPM1 degradation were detectable, indicating that AN7- F10 may interfere with AvrRpm1 expression (Fig. 1b, right panel).",
+      "fields": {
+        "key_claim": {
+          "target_text": "ED/DEX-induced accumulation of avrRpm1 transcript was only slightly affected by AN7-F10, suggesting that the compound may selectively impair translation (Fig. 1c).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "AvrRpm1",
+          "normalized": [
+            "AvrRpm1"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RPM1",
+          "normalized": [
+            "RPM1"
+          ],
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "RPM1 amounts declined with a delay to nearly undetectable levels between 6 and 8 h after ED addition (Fig. 1b, left panel).",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC2840663",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1007/s00425-010-1105-1",
+    "pmid": "20140739",
+    "pmcid": "PMC2840663",
+    "title": "A chemical screen for suppressors of the avrRpm1-RPM1-dependent hypersensitive cell death response in Arabidopsis thaliana.",
+    "authors": [
+      "Mario Serrano",
+      "David A. Hubert",
+      "Jeffery L. Dangl",
+      "Paul Schulze-Lefert",
+      "Erich Kombrink"
+    ],
+    "journal": "Planta",
+    "pub_date": "2010-02-07",
+    "pub_year": 2010,
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "transgenic Arabidopsis thaliana hydroponic seedling assay (steroid-inducible effector expression)"
+    ],
+    "claim_id": "PMC2840663-C3",
+    "effector_names": [
+      "AvrRpm1"
+    ],
+    "host_targets_or_substrates": [
+      "RPM1"
+    ],
+    "biochemical_activity_or_function": "Differential potency of type A trichothecenes DAS and NEO in suppressing AvrRpm1 translation and RPM1-dependent necrosis.",
+    "experimental_methods": [
+      "time-course necrosis assay",
+      "immunoblot analysis",
+      "GUS reporter IC50 assay"
+    ],
+    "key_claim": "Compared with DAS and cycloheximide (which block AvrRpm1 accumulation and delay necrosis for at least 48 h at 10 uM), the related type A trichothecene neosolaniol (NEO, AN2-F4) only partially inhibits necrosis at 24 h and allows reduced AvrRpm1 protein buildup by 24 h.",
+    "quantitative_or_control_evidence": "In flg22-induced WRKY29p::GUS Arabidopsis seedlings (1 uM flg22, 4 h; n=4 independent samples), IC50 values were 50 nM for DAS and 237 nM for NEO; at 10 uM in DEX::avrRpm1 seedlings, NEO-treated 24 h AvrRpm1 protein resembled 8 h control levels.",
+    "section_locator": "Results, Figures 2b and 3a-b, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2840663",
+      "file_path": "t3epedia/downloads/PMC2840663/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "DAS and CHX (each at 10 lM) completely abolished DEX-induced AvrRpm1 accumulation",
+      "fields": {
+        "key_claim": {
+          "target_text": "was retained at a reduced level after 24 h that corresponded approximately to the AvrRpm1 amount seen at 8 h in the absence of this compound",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "AvrRpm1",
+          "normalized": [
+            "AvrRpm1"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RPM1",
+          "normalized": [
+            "RPM1"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "we observed marked differences in the IC50 values for DAS (50 nM) and NEO (237 nM) (Fig. 2b).",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC2840663",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1007/s00425-010-1105-1",
+    "pmid": "20140739",
+    "pmcid": "PMC2840663",
+    "title": "A chemical screen for suppressors of the avrRpm1-RPM1-dependent hypersensitive cell death response in Arabidopsis thaliana.",
+    "authors": [
+      "Mario Serrano",
+      "David A. Hubert",
+      "Jeffery L. Dangl",
+      "Paul Schulze-Lefert",
+      "Erich Kombrink"
+    ],
+    "journal": "Planta",
+    "pub_date": "2010-02-07",
+    "pub_year": 2010,
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "transgenic Arabidopsis thaliana hydroponic seedling assay (steroid-inducible effector expression)"
+    ],
+    "claim_id": "PMC2840663-C4",
+    "effector_names": [
+      "AvrRpm1"
+    ],
+    "host_targets_or_substrates": [
+      "RPM1",
+      "HSP70"
+    ],
+    "biochemical_activity_or_function": "Trichothecene-specific apparent stabilization/hyper-accumulation of RPM1 (distinct from cycloheximide) and promoter-context-dependent RPM1 steady-state dynamics.",
+    "experimental_methods": [
+      "immunoblot analysis",
+      "densitometric comparison"
+    ],
+    "key_claim": "Unlike cycloheximide, both DAS and NEO (10 uM) induce a 2- to 3-fold apparent hyper-accumulation of RPM1 (and a smaller increase in HSP70) in Arabidopsis seedlings, while DEX-induced AvrRpm1 buildup causes only slight RPM1 reduction by 24 h.",
+    "quantitative_or_control_evidence": "Quantitative signal intensities showed 2- to 3-fold higher RPM1 amounts in DAS- and NEO-treated plants vs untreated controls in both Fig. 1b and Fig. 3b; CHX did not cause this RPM1 increase (Fig. 3b).",
+    "section_locator": "Results, Figures 1b and 3b, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2840663",
+      "file_path": "t3epedia/downloads/PMC2840663/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "both DAS and NEO-treated plants again showed a 2- to 3-fold increase in RPM1 amounts in comparison to control plants",
+      "fields": {
+        "key_claim": {
+          "target_text": "both DAS and NEO-treated plants again showed a 2- to 3-fold increase in RPM1 amounts in comparison to control plants",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "AvrRpm1",
+          "normalized": [
+            "AvrRpm1"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RPM1 amounts in comparison to control plants, while HSP70",
+          "normalized": [
+            "RPM1",
+            "HSP70"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Of note, this increase was not observed in CHX-treated plants (Fig. 3b)",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "paper_id": "PMC2840663",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1007/s00425-010-1105-1",
+    "pmid": "20140739",
+    "pmcid": "PMC2840663",
+    "title": "A chemical screen for suppressors of the avrRpm1-RPM1-dependent hypersensitive cell death response in Arabidopsis thaliana.",
+    "authors": [
+      "Mario Serrano",
+      "David A. Hubert",
+      "Jeffery L. Dangl",
+      "Paul Schulze-Lefert",
+      "Erich Kombrink"
+    ],
+    "journal": "Planta",
+    "pub_date": "2010-02-07",
+    "pub_year": 2010,
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "transgenic Arabidopsis thaliana hydroponic seedling assay (steroid-inducible effector expression)"
+    ],
+    "claim_id": "PMC2840663-C5",
+    "effector_names": [
+      "AvrRps4"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "General translational inhibition blocking conditional in planta accumulation of the unrelated T3SS effector AvrRps4.",
+    "experimental_methods": [
+      "immunoblot analysis"
+    ],
+    "key_claim": "DAS, NEO, and CHX (10 uM each) block conditional DEX-induced in planta accumulation of the P. syringae effector AvrRps4 in Arabidopsis with the same relative pattern observed for AvrRpm1.",
+    "quantitative_or_control_evidence": "Anti-HA immunoblots of DEX::AvrRps4-HA seedlings at 0, 4, 8, and 24 h showed strong suppression by DAS and CHX and partial/delayed accumulation under NEO, mirroring AvrRpm1 (Fig. 3b).",
+    "section_locator": "Results, Figure 3b, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2840663",
+      "file_path": "t3epedia/downloads/PMC2840663/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Thus, the trichothecene mycotoxins, DAS and NEO, seem to act as general inhibitors of translation, similar to CHX.",
+      "fields": {
+        "key_claim": {
+          "target_text": "identical to those for AvrRpm1 accumulation (Fig. 3b).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "AvrRps4",
+          "normalized": [
+            "AvrRps4"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the accumulation patterns of the encoded effector in the absence and presence of the translational inhibitors DAS, NEO and CHX, were virtually",
+          "page_number": 6
+        }
+      }
+    }
+  }
+]

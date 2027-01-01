@@ -1,0 +1,995 @@
+[
+  {
+    "claim_id": "PMC2621354-C1",
+    "paper_id": "PMC2621354",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1000271",
+    "pmid": "19165331",
+    "pmcid": "PMC2621354",
+    "title": "The IpaC Carboxyterminal Effector Domain Mediates Src-Dependent Actin Polymerization during Shigella Invasion of Epithelial Cells",
+    "authors": [
+      "Joëlle Mounier",
+      "Michel R. Popoff",
+      "Jost Enninga",
+      "Margaret C. Frame",
+      "Philippe J. Sansonetti",
+      "Guy Tran Van Nhieu"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2009-01-23",
+    "pub_year": 2009,
+    "effector_names": [
+      "IpaC"
+    ],
+    "bacterial_species": "Shigella flexneri serotype 5 strain M90T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell infection",
+      "Src/Fyn/Yes-deficient SYF mouse fibroblast transfection and infection",
+      "live-cell time-lapse fluorescence microscopy",
+      "immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "Src tyrosine kinase",
+      "cortactin"
+    ],
+    "biochemical_activity_or_function": "Early recruitment and transient activation (pY416) of host Src tyrosine kinase at bacterial–host contact sites, driving Src-dependent cortactin phosphorylation and actin foci formation.",
+    "experimental_methods": [
+      "time-lapse fluorescence microscopy",
+      "immunofluorescence staining (anti-pY416, rhodamine-phalloidin)",
+      "anti-phosphotyrosine Western blot",
+      "PP2 pharmacological inhibition"
+    ],
+    "key_claim": "During Shigella flexneri M90T invasion of HeLa cells, Src-GFP was recruited early at intimate bacterial–cell contact sites before ruffle formation in 68% of entry foci (22 foci, n=3) and was transiently activated (anti-pY416 positive); in Src/Fyn/Yes-deficient SYF cells, Src-GFP—but not Fyn-GFP—increased actin foci frequency threefold and was recruited to contact sites in 73.0 ± 6.6% of cells (vs 3.6 ± 1.3% for Fyn-GFP).",
+    "quantitative_or_control_evidence": "Src-GFP early contact recruitment: 68% (22 foci, n=3); SYF cell Src-GFP recruitment: 73.0 ± 6.6% SEM (100 cells, n=3) vs Fyn-GFP: 3.6 ± 1.3% SEM (584 cells, n=3); 3-fold increase in actin foci frequency with Src-GFP vs no significant increase with Fyn-GFP; PDF text layer encodes '±' as '6'.",
+    "section_locator": "Results, Src is recruited early during Shigella invasion, Figure 1A-C and Figures S1-S2, page 2",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2621354",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2621354/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "observed in the majority of foci analyzed (68%, 22 foci, n = 3).",
+      "fields": {
+        "key_claim": {
+          "target_text": "observed in the majority of foci analyzed (68%, 22 foci, n = 3).",
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.1281,
+            "width": 0.3792,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.1281,
+              "width": 0.3792,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "IpaC",
+          "normalized": [
+            "IpaC"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.4482,
+            "y": 0.6887,
+            "width": 0.0404,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.4482,
+              "y": 0.6887,
+              "width": 0.0404,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "M90T was used as a wild-type invasive strain of Shigella flexneri serotype 5.",
+          "normalized": "Shigella flexneri serotype 5 strain M90T",
+          "page_number": 11,
+          "box": {
+            "x": 0.0915,
+            "y": 0.8614,
+            "width": 0.3976,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.1062,
+              "y": 0.8614,
+              "width": 0.383,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8748,
+              "width": 0.0734,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "three-fold increase in the frequency of actin foci formation",
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.486,
+            "width": 0.3971,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.595,
+              "y": 0.486,
+              "width": 0.3135,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.4993,
+              "width": 0.0648,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Src activation at entry sites",
+          "normalized": [
+            "Src tyrosine kinase",
+            "cortactin"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.2075,
+            "width": 0.397,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.8827,
+              "y": 0.2075,
+              "width": 0.0257,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.2208,
+              "width": 0.1377,
+              "height": 0.0154
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "transient Src-dependent tyrosyl phosphorylation of the cytoskeletal protein cortactin",
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.287,
+            "width": 0.3971,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.624,
+              "y": 0.287,
+              "width": 0.2845,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.3002,
+              "width": 0.229,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2621354-C2",
+    "paper_id": "PMC2621354",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1000271",
+    "pmid": "19165331",
+    "pmcid": "PMC2621354",
+    "title": "The IpaC Carboxyterminal Effector Domain Mediates Src-Dependent Actin Polymerization during Shigella Invasion of Epithelial Cells",
+    "authors": [
+      "Joëlle Mounier",
+      "Michel R. Popoff",
+      "Jost Enninga",
+      "Margaret C. Frame",
+      "Philippe J. Sansonetti",
+      "Guy Tran Van Nhieu"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2009-01-23",
+    "pub_year": 2009,
+    "effector_names": [
+      "IpaC",
+      "IpaB",
+      "IpaA",
+      "IpgB1",
+      "IpgB2",
+      "IpgD"
+    ],
+    "bacterial_species": "Shigella flexneri serotype 5 strain M90T (and isogenic mxiD, ipaA, ipgB1, ipgB2, ipgD, ipaB, ipaC mutants)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell infection",
+      "deconvolved fluorescence microscopy",
+      "anti-phosphotyrosine Western blot"
+    ],
+    "host_targets_or_substrates": [
+      "Src tyrosine kinase",
+      "cortactin"
+    ],
+    "biochemical_activity_or_function": "Translocator components IpaB and IpaC—not the translocated early-invasion effectors IpaA, IpgB1, IpgB2, or IpgD—are required for Src recruitment and cortactin tyrosine phosphorylation.",
+    "experimental_methods": [
+      "isogenic mutant infection assays",
+      "Src-GFP immunofluorescence microscopy",
+      "anti-phosphotyrosine immunoblotting"
+    ],
+    "key_claim": "Shigella mutants lacking the translocated T3SS effectors IpaA, IpgB1, IpgB2, or IpgD still recruited Src at entry sites and induced wild-type-like tyrosine phosphorylation of 80 kDa cortactin, whereas mutants in the translocator components IpaB or IpaC failed to recruit Src and the ipaC mutant (like T3S-defective mxiD) failed to induce tyrosine phosphorylation.",
+    "quantitative_or_control_evidence": "Wild-type M90T, ipaA, ipgB1, ipgB2, and ipgD mutants induced WT-like phosphotyrosine patterns (including 80 kDa cortactin); ipaB and ipaC mutants failed to induce Src recruitment; T3S-defective mxiD negative control showed no induction.",
+    "section_locator": "Results, T3S 'early invasion' injected effectors are dispensable for Src recruitment and activation during Shigella invasion, Figure 3A-B and Figure S4, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2621354",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2621354/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Shigella mutants for IpaA, IpgB2, and IpgD were fully proficient at recruiting Src at bacterial entry sites (Figure S4). In contrast, the translocator component mutants of IpaB or IpaC failed to induce Src at bacterial contact sites",
+      "fields": {
+        "key_claim": {
+          "target_text": "Collectively, these results indicate that T3S translocated effectors of invasion are dispensable for Src recruitment and activation during Shigella invasion.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0915,
+            "y": 0.7382,
+            "width": 0.397,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.1439,
+              "y": 0.7382,
+              "width": 0.3447,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7515,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7647,
+              "width": 0.2092,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Shigella mutants for IpaA, IpgB2, and IpgD",
+          "normalized": [
+            "IpaC",
+            "IpaB",
+            "IpaA",
+            "IpgB1",
+            "IpgB2",
+            "IpgD"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.6291,
+            "y": 0.8614,
+            "width": 0.2793,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.6291,
+              "y": 0.8614,
+              "width": 0.2793,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "M90T was used as a wild-type invasive strain of Shigella flexneri serotype 5.",
+          "normalized": "Shigella flexneri serotype 5 strain M90T (and isogenic mxiD, ipaA, ipgB1, ipgB2, ipgD, ipaB, ipaC mutants)",
+          "page_number": 11,
+          "box": {
+            "x": 0.0915,
+            "y": 0.8614,
+            "width": 0.3976,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.1062,
+              "y": 0.8614,
+              "width": 0.383,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8748,
+              "width": 0.0734,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "In contrast, the translocator component mutants of IpaB or IpaC failed to induce Src at bacterial contact sites",
+          "page_number": 4,
+          "box": {
+            "x": 0.5114,
+            "y": 0.888,
+            "width": 0.397,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.5393,
+              "y": 0.888,
+              "width": 0.3691,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.9012,
+              "width": 0.3213,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "phosphorylation of the 80 kDa cortactin protein",
+          "normalized": [
+            "Src tyrosine kinase",
+            "cortactin"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.1445,
+            "y": 0.6987,
+            "width": 0.2436,
+            "height": 0.0286
+          },
+          "rects": [
+            {
+              "x": 0.1445,
+              "y": 0.6987,
+              "width": 0.1059,
+              "height": 0.0154
+            },
+            {
+              "x": 0.1697,
+              "y": 0.7118,
+              "width": 0.2184,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2621354-C3",
+    "paper_id": "PMC2621354",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1000271",
+    "pmid": "19165331",
+    "pmcid": "PMC2621354",
+    "title": "The IpaC Carboxyterminal Effector Domain Mediates Src-Dependent Actin Polymerization during Shigella Invasion of Epithelial Cells",
+    "authors": [
+      "Joëlle Mounier",
+      "Michel R. Popoff",
+      "Jost Enninga",
+      "Margaret C. Frame",
+      "Philippe J. Sansonetti",
+      "Guy Tran Van Nhieu"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2009-01-23",
+    "pub_year": 2009,
+    "effector_names": [
+      "IpaC"
+    ],
+    "bacterial_species": "Shigella flexneri serotype 5 strain M90T (ipaC/pC351, ipaC/pC1, SF126)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "horse blood erythrocyte contact hemolysis assay",
+      "HeLa epithelial cell infection and Triton X-100 translocation assay",
+      "gentamicin protection invasion assay"
+    ],
+    "host_targets_or_substrates": [
+      "cortactin",
+      "Src tyrosine kinase"
+    ],
+    "biochemical_activity_or_function": "Separating T3SS translocon pore formation from signalling: the IpaC carboxyterminal effector domain (targeted by C351 insertion) is specifically required for Src recruitment, cortactin phosphorylation, actin foci, and bacterial invasion.",
+    "experimental_methods": [
+      "insertional and deletion mutagenesis",
+      "contact hemolysis assay",
+      "immunoprecipitation and Western blot translocation assay",
+      "gentamicin invasion assay",
+      "immunofluorescence microscopy"
+    ],
+    "key_claim": "An 11-residue C3 epitope insertion at residue 351 in the IpaC carboxyterminal effector domain (ipaC/pC351) preserved high contact hemolysis (88.7 ± 2.2% vs 93.0 ± 6.7% for ipaC/pC1) and translocated higher levels of IpaB and IpgD than the invasion-proficient polar mutant SF126, yet abolished actin foci formation (0.0/cell), bacterial invasion (0.25 ± 0.04% vs 47.7 ± 1.56% for ipaC/pC1 and 100% for M90T), cortactin phosphorylation, and Src recruitment.",
+    "quantitative_or_control_evidence": "Table 1 visually verified: M90T 96.0 ± 3.2% hemolysis, 1.2 foci/cell, 100% invasion; mxiD 5.0 ± 0.3%, 0.0, 0.09 ± 0.02%; ipaC 16.5 ± 5.7%, 0.0, 0.21 ± 0.08%; ipaC/pC1 93.0 ± 6.7%, 0.4, 47.7 ± 1.56%; ipaC/pC57 95.5 ± 5.0%, 1.1, 34 ± 9.80%; ipaC/pC351 88.7 ± 2.2%, 0.0, 0.25 ± 0.04%; ipaC/pC300 49.2 ± 3.7%, 0.1, 0.25 ± 0.05%. (PDF text layer renders '±' as '6'.)",
+    "section_locator": "Results, Effects of IpaC mutations / The C351 insertion impairs signaling, Figures 5-6 and Table 1, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2621354",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2621354/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "IpaB and IpgD were translocated at levels that were even higher in the ipaC/pC351 strain than in the invasive proficient strain SF126",
+      "fields": {
+        "key_claim": {
+          "target_text": "IpaB and IpgD were translocated at levels that were even higher in the ipaC/pC351 strain than in the invasive proficient strain SF126",
+          "page_number": 6,
+          "box": {
+            "x": 0.5114,
+            "y": 0.821,
+            "width": 0.3971,
+            "height": 0.0421
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.821,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8343,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8476,
+              "width": 0.0451,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "IpaC",
+          "normalized": [
+            "IpaC"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.5114,
+            "y": 0.7541,
+            "width": 0.0801,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.7541,
+              "width": 0.0801,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "the ipaC/pC351 strain",
+          "normalized": "Shigella flexneri serotype 5 strain M90T (ipaC/pC351, ipaC/pC1, SF126)",
+          "page_number": 6,
+          "box": {
+            "x": 0.5293,
+            "y": 0.8343,
+            "width": 0.145,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5293,
+              "y": 0.8343,
+              "width": 0.145,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "ipaC/pC351 + 88.762.2 0.0 0.2560.04",
+          "page_number": 7,
+          "box": {
+            "x": 0.1014,
+            "y": 0.3433,
+            "width": 0.6641,
+            "height": 0.0132
+          },
+          "rects": [
+            {
+              "x": 0.1014,
+              "y": 0.3433,
+              "width": 0.0623,
+              "height": 0.0132
+            },
+            {
+              "x": 0.3575,
+              "y": 0.3433,
+              "width": 0.0499,
+              "height": 0.0132
+            },
+            {
+              "x": 0.5577,
+              "y": 0.3433,
+              "width": 0.0205,
+              "height": 0.0132
+            },
+            {
+              "x": 0.7098,
+              "y": 0.3433,
+              "width": 0.0557,
+              "height": 0.0132
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "direct role for the carboxyterminal domain of IpaC in signaling leading to bacterial uptake",
+          "page_number": 7,
+          "box": {
+            "x": 0.1519,
+            "y": 0.7248,
+            "width": 0.3367,
+            "height": 0.0286
+          },
+          "rects": [
+            {
+              "x": 0.3177,
+              "y": 0.7248,
+              "width": 0.1189,
+              "height": 0.0155
+            },
+            {
+              "x": 0.1519,
+              "y": 0.738,
+              "width": 0.3367,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2621354-C4",
+    "paper_id": "PMC2621354",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1000271",
+    "pmid": "19165331",
+    "pmcid": "PMC2621354",
+    "title": "The IpaC Carboxyterminal Effector Domain Mediates Src-Dependent Actin Polymerization during Shigella Invasion of Epithelial Cells",
+    "authors": [
+      "Joëlle Mounier",
+      "Michel R. Popoff",
+      "Jost Enninga",
+      "Margaret C. Frame",
+      "Philippe J. Sansonetti",
+      "Guy Tran Van Nhieu"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2009-01-23",
+    "pub_year": 2009,
+    "effector_names": [
+      "IpaB",
+      "IpaC",
+      "IpaA"
+    ],
+    "bacterial_species": "Shigella flexneri serotype 5 strain M90T (expressing A3F1 reporter)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell infection with latrunculin treatment",
+      "in vitro Congo Red secretion assay",
+      "immunoprecipitation and anti-FLAG immunofluorescence"
+    ],
+    "host_targets_or_substrates": [
+      "F-actin"
+    ],
+    "biochemical_activity_or_function": "Positive feedback loop in which host actin polymerization amplifies T3SS effector translocation into epithelial cells.",
+    "experimental_methods": [
+      "latrunculin actin inhibition",
+      "Congo Red T3SS induction",
+      "A3F1 (IpaA-3xFLAG) reporter translocation assay",
+      "anti-FLAG immunofluorescence microscopy"
+    ],
+    "key_claim": "Pharmacological inhibition of actin polymerization with latrunculin reduced host-cell translocation of IpaB, IpaC, and the IpaA-triple-FLAG reporter (A3F1) from ipaC/pC1 to levels comparable to ipaC/pC351 without affecting bacterial IpaB/IpaC expression or in vitro Congo Red secretion, and restricted A3F1 staining to discrete spots contacting bacteria.",
+    "quantitative_or_control_evidence": "Control experiments confirmed latrunculin had no effect on IpaB/IpaC expression or in vitro secretion; A3F1 translocation was decreased in ipaC/pC351 pA3F1 and in latrunculin-treated ipaC/pC1 pA3F1 relative to untreated WT/pA3F1 and ipaC/pC1 pA3F1 (Figs. 5, 7A-B).",
+    "section_locator": "Results, The actin polymerization inhibitor Latrunculin B inhibits the translocation of Shigella type III effectors, Figures 5 and 7A-B, page 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2621354",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2621354/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "latrunculin treatment significantly reduced translocation of IpaB and IpaC in the Shigella ipaC/pC1 strain, down to levels that were comparable to those observed in ipaC/pC351.",
+      "fields": {
+        "key_claim": {
+          "target_text": "latrunculin treatment significantly reduced translocation of IpaB and IpaC in the Shigella ipaC/pC1 strain, down to levels that were comparable to those observed in ipaC/pC351.",
+          "page_number": 7,
+          "box": {
+            "x": 0.0915,
+            "y": 0.8616,
+            "width": 0.397,
+            "height": 0.0551
+          },
+          "rects": [
+            {
+              "x": 0.4178,
+              "y": 0.8616,
+              "width": 0.0707,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8748,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.888,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.9012,
+              "width": 0.2334,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "translocation of IpaB and IpaC",
+          "normalized": [
+            "IpaB",
+            "IpaC",
+            "IpaA"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.2796,
+            "y": 0.8748,
+            "width": 0.1931,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.2796,
+              "y": 0.8748,
+              "width": 0.1931,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Shigella ipaC/pC1 strain",
+          "normalized": "Shigella flexneri serotype 5 strain M90T (expressing A3F1 reporter)",
+          "page_number": 7,
+          "box": {
+            "x": 0.1147,
+            "y": 0.888,
+            "width": 0.1492,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.1147,
+              "y": 0.888,
+              "width": 0.1492,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "latrunculin treatment had no effects on IpaB and IpaC expression levels or their in vitro secretion",
+          "page_number": 7,
+          "box": {
+            "x": 0.0915,
+            "y": 0.6055,
+            "width": 0.6071,
+            "height": 0.3245
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.6055,
+              "width": 0.1873,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.9145,
+              "width": 0.3971,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "actin polymerization during bacterial invasion is required for efficient T3S translocation",
+          "page_number": 7,
+          "box": {
+            "x": 0.5114,
+            "y": 0.8473,
+            "width": 0.397,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.6835,
+              "y": 0.8473,
+              "width": 0.2248,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8608,
+              "width": 0.3033,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2621354-C5",
+    "paper_id": "PMC2621354",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1000271",
+    "pmid": "19165331",
+    "pmcid": "PMC2621354",
+    "title": "The IpaC Carboxyterminal Effector Domain Mediates Src-Dependent Actin Polymerization during Shigella Invasion of Epithelial Cells",
+    "authors": [
+      "Joëlle Mounier",
+      "Michel R. Popoff",
+      "Jost Enninga",
+      "Margaret C. Frame",
+      "Philippe J. Sansonetti",
+      "Guy Tran Van Nhieu"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2009-01-23",
+    "pub_year": 2009,
+    "effector_names": [
+      "IpaC"
+    ],
+    "bacterial_species": "Shigella flexneri serotype 5 strain M90T (IpaC residues 291-363 fused to Clostridium perfringens Iota Ia E380A)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Clostridium perfringens Iota Ib/Ia* protein delivery into HeLa cells",
+      "immunofluorescence microscopy (F-actin, anti-pY416, cortactin)",
+      "PP2 Src inhibitor assay"
+    ],
+    "host_targets_or_substrates": [
+      "Src tyrosine kinase",
+      "cortactin",
+      "F-actin"
+    ],
+    "biochemical_activity_or_function": "The isolated IpaC carboxyterminal effector domain (residues 291-363) is sufficient to induce Src-dependent membrane ruffles and bacterial entry-focus-like actin structures enriched in activated Src (pY416) and cortactin.",
+    "experimental_methods": [
+      "recombinant His-tagged fusion protein delivery (IbIaC vs IbIa and IbIaC351)",
+      "Src-GFP transfection",
+      "immunofluorescence microscopy",
+      "PP2 inhibition (10 µM)"
+    ],
+    "key_claim": "Cytosolic delivery of IpaC carboxyterminal residues 291–363 fused to catalytically inactive Iota Ia (E380A; IbIaC) into HeLa cells induced raised actin foci in 17.0 ± 1.0% of cells (vs none with IbIa, 300 cells, n=3, or IbIaC351, 395 cells, n=3) and large Src-GFP/pY416/cortactin-enriched ruffles in 49.6 ± 15.9% of Src-GFP-transfected cells (vs 6.6 ± 2.1% with IbIa), which dropped to 13 ± 4.3% upon PP2 inhibition.",
+    "quantitative_or_control_evidence": "Actin foci: 17.0 ± 1.0% (IbIaC) vs 0 (IbIa, 300 cells, n=3) and 0 (IbIaC351, 395 cells, n=3); Ruffles in Src-GFP cells: 49.6 ± 15.9% (IbIaC) vs 6.6 ± 2.1% (IbIa) vs 13 ± 4.3% (IbIaC + 10 µM PP2; >=300 cells, n=3 in Fig. 9C). PDF text layer renders '±' as '6' and 'µM' as 'mM'.",
+    "section_locator": "Results, The IpaC carboxyterminal effector domain induces Src-dependent actin polymerization, Figures 8A-B, 9A-C, and S6-S7, page 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2621354",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2621354/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "effector domain of IpaC is sufficient to induce Src-dependent actin ruffles.",
+      "fields": {
+        "key_claim": {
+          "target_text": "effector domain of IpaC is sufficient to induce Src-dependent actin ruffles.",
+          "page_number": 8,
+          "box": {
+            "x": 0.5114,
+            "y": 0.6637,
+            "width": 0.3971,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.6637,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6772,
+              "width": 0.0816,
+              "height": 0.0154
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "carboxyterminal residues 291–363 containing the C351 insertion",
+          "normalized": [
+            "IpaC"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.5114,
+            "y": 0.3293,
+            "width": 0.3971,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.3293,
+              "width": 0.3971,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "M90T was used as a wild-type invasive strain of Shigella flexneri serotype 5.",
+          "normalized": "Shigella flexneri serotype 5 strain M90T (IpaC residues 291-363 fused to Clostridium perfringens Iota Ia E380A)",
+          "page_number": 11,
+          "box": {
+            "x": 0.0915,
+            "y": 0.8614,
+            "width": 0.3976,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.1062,
+              "y": 0.8614,
+              "width": 0.383,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8748,
+              "width": 0.0734,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "compared to 49.6615.9% of IbIaC treated cells with ruffles",
+          "page_number": 8,
+          "box": {
+            "x": 0.5114,
+            "y": 0.5968,
+            "width": 0.3971,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.5968,
+              "width": 0.3971,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "enriched in activated Src as indicated by staining with the anti-pY416 antibody",
+          "normalized": [
+            "Src tyrosine kinase",
+            "cortactin",
+            "F-actin"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.5114,
+            "y": 0.5433,
+            "width": 0.397,
+            "height": 0.0288
+          },
+          "rects": [
+            {
+              "x": 0.6416,
+              "y": 0.5433,
+              "width": 0.2668,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5567,
+              "width": 0.2385,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "effector domain of IpaC is sufficient to induce Src-dependent actin ruffles.",
+          "page_number": 8,
+          "box": {
+            "x": 0.5114,
+            "y": 0.6637,
+            "width": 0.3971,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.6637,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6772,
+              "width": 0.0816,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,504 @@
+[
+  {
+    "claim_id": "PMC5135138-C1",
+    "paper_id": "PMC5135138",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1006035",
+    "pmid": "27911947",
+    "pmcid": "PMC5135138",
+    "title": "The Yersinia pestis Effector YopM Inhibits Pyrin Inflammasome Activation.",
+    "authors": [
+      "Dmitry Ratner",
+      "M. Pontus A. Orning",
+      "Megan K. Proulx",
+      "Donghai Wang",
+      "Mikhail A. Gavrilin",
+      "Mark D. Wewers",
+      "Emad S. Alnemri",
+      "Peter F. Johnson",
+      "Bettina Lee",
+      "Joan Mecsas",
+      "Nobuhiko Kayagaki",
+      "Jon D. Goguen",
+      "Egil Lien"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2016-12-02",
+    "pub_year": 2016,
+    "effector_names": [
+      "YopM",
+      "YopE"
+    ],
+    "bacterial_species": "Yersinia pestis strain KIM5",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "LPS-primed murine BMDM infection",
+      "ELISA (IL-1β, IL-18, TNFα)",
+      "Western blot (caspase-1, IL-1β)",
+      "LDH release assay"
+    ],
+    "host_targets_or_substrates": [
+      "Pyrin",
+      "Asc",
+      "caspase-1"
+    ],
+    "biochemical_activity_or_function": "Inhibits YopE-triggered Pyrin-Asc-caspase-1 inflammasome signaling, IL-1β/IL-18 release, and pyroptosis",
+    "experimental_methods": [
+      "isogenic mutant panel",
+      "knockout BMDM profiling",
+      "ELISA",
+      "Western blot",
+      "LDH release assay"
+    ],
+    "key_claim": "YopM suppresses a YopE-triggered, Pyrin-, Asc-, and caspase-1-dependent inflammasome pathway mediating IL-1β, IL-18, and LDH release in LPS-primed murine BMDMs independently of NLRP3, NLRC4, caspase-11, NLRP12, RIP3, or caspase-8, without appreciably altering TNFα.",
+    "quantitative_or_control_evidence": "ELISA/Western/LDH assays in WT vs Pyrin KO, Asc KO, NLRP3 KO, NLRC4 KO, and caspase-11 KO BMDMs (6 h p.i., MOI 10, triplicate wells, >=3 experiments); TNFα unaffected in Pyrin KO (Fig. 2C); p20 caspase-1 and mature IL-1β reduced in Pyrin KO (Fig. 2D).",
+    "section_locator": "Results ('YopM inhibits the Pyrin inflammasome, which is activated by YopE'), Figures 1A–E and 2A–E, pages 3–6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC5135138",
+      "file_path": "t3epedia/downloads/PMC5135138/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "we found that the IL-1β and IL-18 induction inhibited by YopM is fully dependent on Pyrin, and appears to be triggered by YopE (Fig 2A and 2B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "we found that the IL-1β and IL-18 induction inhibited by YopM is fully dependent on Pyrin, and appears to be triggered by YopE (Fig 2A and 2B).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "YopM is fully dependent on Pyrin, and appears to be triggered by YopE",
+          "normalized": [
+            "YopM",
+            "YopE"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Y. pestis KIM5",
+          "normalized": "Yersinia pestis strain KIM5",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "we observed no decrease of IL-1β in cells lacking NLRP3, NLRC4, or caspase-11 compared to wild-type cells",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "fully dependent on Pyrin",
+          "normalized": [
+            "Pyrin",
+            "Asc",
+            "caspase-1"
+          ],
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5135138-C2",
+    "paper_id": "PMC5135138",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1006035",
+    "pmid": "27911947",
+    "pmcid": "PMC5135138",
+    "title": "The Yersinia pestis Effector YopM Inhibits Pyrin Inflammasome Activation.",
+    "authors": [
+      "Dmitry Ratner",
+      "M. Pontus A. Orning",
+      "Megan K. Proulx",
+      "Donghai Wang",
+      "Mikhail A. Gavrilin",
+      "Mark D. Wewers",
+      "Emad S. Alnemri",
+      "Peter F. Johnson",
+      "Bettina Lee",
+      "Joan Mecsas",
+      "Nobuhiko Kayagaki",
+      "Jon D. Goguen",
+      "Egil Lien"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2016-12-02",
+    "pub_year": 2016,
+    "effector_names": [
+      "YopM",
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pestis strain KIM1001",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "murine genetic knockout model (WT, Asc KO, Pyrin KO, NLRP3 KO, IL-18 KO, caspase-1/11 KO)"
+    ],
+    "host_targets_or_substrates": [
+      "Pyrin",
+      "Asc",
+      "IL-18",
+      "caspase-1/11"
+    ],
+    "biochemical_activity_or_function": "In vivo suppression of Pyrin-Asc-caspase-1-dependent host restriction of the ΔYopM/J mutant",
+    "experimental_methods": [
+      "Kaplan-Meier survival analysis",
+      "log-rank test"
+    ],
+    "key_claim": "In vivo attenuation of the ΔYopM/J double mutant depends on Asc, Pyrin, IL-18, and caspase-1/11, but not on NLRP3, reversing fully in Pyrin-deficient mice.",
+    "quantitative_or_control_evidence": "Fig. 1F (WT n=11, NLRP3 KO n=11, IL-18 KO n=6, Asc KO n=14); Fig. 2G (WT n=12, Pyrin KO n=10, NLRP3 KO n=7, IL-18 KO n=8, p<0.0001); Fig. 2H (WT n=9, Pyrin KO n=10, caspase-1/11 KO n=8, p<0.0001); 21-day monitoring across 2 independent experiments.",
+    "section_locator": "Results, Figures 1F and 2G–H, pages 4–6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC5135138",
+      "file_path": "t3epedia/downloads/PMC5135138/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "the attenuation of this Y. pestis strain lacking YopM, apparent in wild-type C57Bl/6 mice, could be completely reversed in Pyrin KO mice.",
+      "fields": {
+        "key_claim": {
+          "target_text": "could be completely reversed in Pyrin KO mice.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "Y. pestis KIM1001 ΔYopM/J",
+          "normalized": [
+            "YopM",
+            "YopJ"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Y. pestis KIM1001",
+          "normalized": "Yersinia pestis strain KIM1001",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "dependent upon Asc but not NLRP3 (Fig 1F)",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "similar to caspase-1/11 deficient mice (Fig 2H).",
+          "normalized": [
+            "Pyrin",
+            "Asc",
+            "IL-18",
+            "caspase-1/11"
+          ],
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5135138-C3",
+    "paper_id": "PMC5135138",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1006035",
+    "pmid": "27911947",
+    "pmcid": "PMC5135138",
+    "title": "The Yersinia pestis Effector YopM Inhibits Pyrin Inflammasome Activation.",
+    "authors": [
+      "Dmitry Ratner",
+      "M. Pontus A. Orning",
+      "Megan K. Proulx",
+      "Donghai Wang",
+      "Mikhail A. Gavrilin",
+      "Mark D. Wewers",
+      "Emad S. Alnemri",
+      "Peter F. Johnson",
+      "Bettina Lee",
+      "Joan Mecsas",
+      "Nobuhiko Kayagaki",
+      "Jon D. Goguen",
+      "Egil Lien"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2016-12-02",
+    "pub_year": 2016,
+    "effector_names": [
+      "YopK",
+      "YopM",
+      "YopE"
+    ],
+    "bacterial_species": "Yersinia pestis strain KIM5 ΔT3SSe",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "LPS-primed murine BMDM infection",
+      "allelic-exchange effector reconstitution on pCD1",
+      "ELISA (IL-1β)",
+      "LDH release assay"
+    ],
+    "host_targets_or_substrates": [
+      "NLRP3",
+      "NLRC4",
+      "Pyrin"
+    ],
+    "biochemical_activity_or_function": "Differential inflammasome specificity: YopK blocks needle/translocon-driven NLRP3/NLRC4 activation whereas YopM specifically blocks YopE-driven Pyrin activation",
+    "experimental_methods": [
+      "allelic-exchange reconstitution in ΔT3SSe",
+      "ELISA",
+      "LDH release assay"
+    ],
+    "key_claim": "On the effector-null ΔT3SSe background, YopK (but not YopM) blocks NLRP3/NLRC4-dependent IL-1β release and cell death triggered by the T3SS apparatus, whereas introducing YopE into ΔT3SSe+YopK shifts IL-1β induction to a Pyrin-dependent pathway unaffected by YopK and suppressed by YopM.",
+    "quantitative_or_control_evidence": "ΔT3SSe+YopM induces similar IL-1β to ΔT3SSe; KIM5 ΔYopK IL-1β is abolished in NLRP3/NLRC4 KO but retained in Pyrin KO (Fig. 3F–G); ΔT3SSe+YopK+YopE IL-1β becomes Pyrin-dependent (Fig. 3B, E–F); triplicate wells, >=3 experiments.",
+    "section_locator": "Results ('YopK, but not YopM, keeps NLRP3 and NLRC4 activation by the Y. pestis needle/translocon in check'), Figure 3A–G, pages 7–8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC5135138",
+      "file_path": "t3epedia/downloads/PMC5135138/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "ΔT3SSe + YopM had similar IL-1β induction as the ΔT3SSe (Fig 3A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the IL-1β release became essentially independent of NLRP3/NLRC4 (Fig 3B) but fully dependent upon Pyrin (Fig 3E and 3F).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "YopK and YopE",
+          "normalized": [
+            "YopK",
+            "YopM",
+            "YopE"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Y. pestis needle/translocon",
+          "normalized": "Yersinia pestis strain KIM5 ΔT3SSe",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "This IL-1β production in response to infection with KIM5 ΔYopK was eliminated in NLRP3/NLRC4 deficient cells, but was independent of Pyrin (Fig 3F and 3G).",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "NLRP3/NLRC4",
+          "normalized": [
+            "NLRP3",
+            "NLRC4",
+            "Pyrin"
+          ],
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5135138-C4",
+    "paper_id": "PMC5135138",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1006035",
+    "pmid": "27911947",
+    "pmcid": "PMC5135138",
+    "title": "The Yersinia pestis Effector YopM Inhibits Pyrin Inflammasome Activation.",
+    "authors": [
+      "Dmitry Ratner",
+      "M. Pontus A. Orning",
+      "Megan K. Proulx",
+      "Donghai Wang",
+      "Mikhail A. Gavrilin",
+      "Mark D. Wewers",
+      "Emad S. Alnemri",
+      "Peter F. Johnson",
+      "Bettina Lee",
+      "Joan Mecsas",
+      "Nobuhiko Kayagaki",
+      "Jon D. Goguen",
+      "Egil Lien"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2016-12-02",
+    "pub_year": 2016,
+    "effector_names": [
+      "YopM"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain IP2666",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "LPS-primed murine BMDM infection",
+      "YopM LRR-deletion and C-terminal mutagenesis reconstitution",
+      "ELISA (IL-1β)",
+      "Western blot (caspase-1)"
+    ],
+    "host_targets_or_substrates": [
+      "Pyrin",
+      "RSK1",
+      "PKN1"
+    ],
+    "biochemical_activity_or_function": "C-terminal tail of YopM (last three amino acids, overlapping RSK1/PKN1 binding region) is required for Pyrin inflammasome inhibition",
+    "experimental_methods": [
+      "LRR deletion series (Δ6–7 to Δ14–15, ΔC)",
+      "triple-alanine C-terminal substitutions (recM C7, recM C8)",
+      "ELISA",
+      "Western blot"
+    ],
+    "key_claim": "In Yersinia pseudotuberculosis IP2666 ΔYopM reconstituted with YopM variants, the C-terminus of YopM—specifically the final three C-terminal amino acids mutated in recM C8—is essential to suppress Pyrin-mediated IL-1β release and caspase-1 cleavage.",
+    "quantitative_or_control_evidence": "Fig. 4A–B (MOI 10, 6 h p.i., triplicate wells, 2 independent experiments); recM C8 restores IL-1β to ~ΔM level and fails to suppress caspase-1 p20 cleavage in WT BMDMs (absent in Pyrin KO).",
+    "section_locator": "Results ('Pyrin is in a complex with YopM and RSK1, PKN1 kinases'), Figure 4A–B, pages 8–9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC5135138",
+      "file_path": "t3epedia/downloads/PMC5135138/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "we determined that the C-terminus of YopM is needed to inhibit Pyrin-mediated IL-1β release and caspase-1 processing (Fig 4A and 4B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the C-terminus of YopM is needed to inhibit Pyrin-mediated IL-1β release and caspase-1 processing (Fig 4A and 4B).",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "recM C8",
+          "normalized": [
+            "YopM"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "Y pseudotuberculosis IP2666 strain",
+          "normalized": "Yersinia pseudotuberculosis strain IP2666",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "alanine substitutions of only the last three C-terminal YopM amino acids in the recM C8 strain essentially prevented the ability of YopM to block IL-1β production (Fig 4A).",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "interaction with RSK1 kinase",
+          "normalized": [
+            "Pyrin",
+            "RSK1",
+            "PKN1"
+          ],
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5135138-C5",
+    "paper_id": "PMC5135138",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1006035",
+    "pmid": "27911947",
+    "pmcid": "PMC5135138",
+    "title": "The Yersinia pestis Effector YopM Inhibits Pyrin Inflammasome Activation.",
+    "authors": [
+      "Dmitry Ratner",
+      "M. Pontus A. Orning",
+      "Megan K. Proulx",
+      "Donghai Wang",
+      "Mikhail A. Gavrilin",
+      "Mark D. Wewers",
+      "Emad S. Alnemri",
+      "Peter F. Johnson",
+      "Bettina Lee",
+      "Joan Mecsas",
+      "Nobuhiko Kayagaki",
+      "Jon D. Goguen",
+      "Egil Lien"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2016-12-02",
+    "pub_year": 2016,
+    "effector_names": [
+      "YopM"
+    ],
+    "bacterial_species": "Yersinia pestis strain KIM5",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "primary human PBMC infection",
+      "Vitamin D3-differentiated human THP-1 YFP-Pyrin cell infection and co-IP",
+      "murine BMDM co-IP",
+      "HEK293T Asc-YFP transient transfection"
+    ],
+    "host_targets_or_substrates": [
+      "RSK1",
+      "PKN1",
+      "Pyrin",
+      "IQGAP1"
+    ],
+    "biochemical_activity_or_function": "Forms a complex with RSK1, PKN1, Pyrin, and IQGAP1 and selectively inhibits Pyrin-driven (not NLRP3-driven) Asc inflammasome speck assembly in human cells",
+    "experimental_methods": [
+      "anti-YopM co-immunoprecipitation",
+      "Western blot",
+      "Asc-YFP speck microscopy quantification",
+      "ELISA (IL-1β)"
+    ],
+    "key_claim": "YopM suppresses IL-1β secretion in primary human PBMCs and YFP-Pyrin THP-1 cells, co-immunoprecipitates with RSK1, PKN1, Pyrin, and IQGAP1 in THP-1 YFP-Pyrin cells and mouse BMDMs, and when expressed alone in HEK293T Asc-YFP cells reduces Pyrin-induced (but not NLRP3-induced) Asc speck formation.",
+    "quantitative_or_control_evidence": "Fig. 5A–B (MOI 10, 6 h p.i., triplicate wells, >=3 experiments); Fig. 5C–D (co-IP at 3 h p.i., MOI 10); Fig. 6A–B (triplicate fields, >=3 experiments; Pyrin Asc speckles reduced ~11.5 to ~1.5 per 100 cells, ** p<0.01; NLRP3 ~82 vs ~80 ns).",
+    "section_locator": "Results ('Pyrin is in a complex with YopM and RSK1, PKN1 kinases'), Figures 5A–D and 6A–B, pages 9–11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC5135138",
+      "file_path": "t3epedia/downloads/PMC5135138/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "YopM interacts with a complex containing Rsk1, PKN1, Pyrin and Iqgap1 (Fig 5C and 5D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "YopM interacts with a complex containing Rsk1, PKN1, Pyrin and Iqgap1 (Fig 5C and 5D).",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "YopM",
+          "normalized": [
+            "YopM"
+          ],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "Y. pestis",
+          "normalized": "Yersinia pestis strain KIM5",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The expression of NLRP3 also triggered the formation of Asc-speckles, but was not affected by the co-expression of YopM (Fig 6B)",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Rsk1, PKN1, Pyrin and Iqgap1",
+          "normalized": [
+            "RSK1",
+            "PKN1",
+            "Pyrin",
+            "IQGAP1"
+          ],
+          "page_number": 10
+        }
+      }
+    }
+  }
+]

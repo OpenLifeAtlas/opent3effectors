@@ -1,0 +1,373 @@
+[
+  {
+    "claim_id": "PMC1797620-C1",
+    "paper_id": "PMC1797620",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.0030021",
+    "pmid": "17305427",
+    "pmcid": "PMC1797620",
+    "title": "Yeast functional genomic screens lead to identification of a role for a bacterial effector in innate immunity regulation.",
+    "authors": [
+      "Roger W. Kramer",
+      "Naomi L. Slagowski",
+      "Ngozi A. Eze",
+      "Kara S. Giddings",
+      "Monica F. Morrison",
+      "Keri A. Siggers",
+      "Michael N. Starnbach",
+      "Cammie F. Lesser"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2007-02-16",
+    "pub_year": 2007,
+    "effector_names": ["OspF"],
+    "bacterial_species": "Shigella flexneri serotype 2a strain 2457T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["Saccharomyces cerevisiae haploid deletion collection screen"],
+    "host_targets_or_substrates": ["cell wall integrity (CWI) pathway", "chitin biosynthesis"],
+    "biochemical_activity_or_function": "Genetic hypersensitivity and synthetic-lethal congruence linking OspF to the yeast CWI MAPK and chitin biosynthesis pathways",
+    "experimental_methods": [
+      "genome-wide yeast deletion screen",
+      "FuncAssociate GO enrichment",
+      "synthetic-lethal congruence hypergeometric analysis"
+    ],
+    "key_claim": "Genome-wide screening of 4,773 viable S. cerevisiae haploid deletion strains identified 83 genes specifically hypersensitive to GFP-OspF expression, which show statistically significant synthetic-lethal congruence with chitin biosynthesis and CWI MAPK pathway genes (including slt2, bck1, mid2, and rlm1).",
+    "quantitative_or_control_evidence": "4,773 strains screened (77% of ~6,200 yeast ORFs; up to 8 biological replicates vs GFP-only control); 98 initial hits narrowed to 83 after excluding 2 dubious ORFs, 3 galactose-metabolism genes, and 10 ribosomal proteins; 25 GO terms enriched (p < 0.001); congruence Bonferroni cutoff alpha = 2.187e-5 (e.g., skt5 14/48 p=2.2e-12, slt2 14/92 p=2.6e-8, rlm1 3/3 p=1.5e-5).",
+    "section_locator": "Results, Figures 1-2 and Table 1, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC1797620",
+      "file_path": "t3epedia/downloads/PMC1797620/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Almost all of the genes that are congruent to OspF encode proteins involved in either the cell wall integrity (CWI) pathway or chitin biosynthesis, both of which are related to cell wall biogenesis (Table 1)",
+      "fields": {
+        "key_claim": {
+          "target_text": "Almost all of the genes that are congruent to OspF encode proteins involved in either the cell wall integrity (CWI) pathway or chitin biosynthesis, both of which are related to cell wall biogenesis (Table 1)",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "OspF",
+          "normalized": ["OspF"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "2457T S. flexneri serotype 2a",
+          "normalized": "Shigella flexneri serotype 2a strain 2457T",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "cell wall integrity (CWI) pathway or chitin biosynthesis",
+          "normalized": ["cell wall integrity (CWI) pathway", "chitin biosynthesis"],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "congruent to OspF",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The deletion collection includes 4,773 strains covering 77%",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC1797620-C2",
+    "paper_id": "PMC1797620",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.0030021",
+    "pmid": "17305427",
+    "pmcid": "PMC1797620",
+    "title": "Yeast functional genomic screens lead to identification of a role for a bacterial effector in innate immunity regulation.",
+    "authors": [
+      "Roger W. Kramer",
+      "Naomi L. Slagowski",
+      "Ngozi A. Eze",
+      "Kara S. Giddings",
+      "Monica F. Morrison",
+      "Keri A. Siggers",
+      "Michael N. Starnbach",
+      "Cammie F. Lesser"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2007-02-16",
+    "pub_year": 2007,
+    "effector_names": ["OspF"],
+    "bacterial_species": "Shigella flexneri serotype 2a strain 2457T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["Saccharomyces cerevisiae heterologous expression"],
+    "host_targets_or_substrates": ["RLM1-regulated CWI pathway transcription"],
+    "biochemical_activity_or_function": "Inhibition of yeast CWI pathway transcriptional signaling (reversed RLM1 target regulation and repressed RLM1-lacZ reporter)",
+    "experimental_methods": [
+      "Affymetrix Yeast S98 GeneChip microarray profiling",
+      "RLM1-lacZ beta-galactosidase reporter assay"
+    ],
+    "key_claim": "In wild-type S. cerevisiae, OspF expression alters 19 genes >2-fold (3 h post induction) including reversed regulation of RLM1 targets (CWP1 -2.0, PRM5 -1.2, FIT2 +1.9 log2 ratio), and inhibits both basal and heat-shock-induced activity of an RLM1-regulated lacZ reporter.",
+    "quantitative_or_control_evidence": "Triplicate Affymetrix GeneChip profiling vs empty vector (3 h galactose induction): CWP1 log2Ratio = -2.0, SAG1 = -2.0, PRM5 = -1.2, FIT3 = +1.8, FIT2 = +1.9 (Table 2); GFP-OspF vs GFP control inhibited RLM1-lacZ reporter at ~23 °C and after 1 h 39 °C heat shock (Figure 3A).",
+    "section_locator": "Results ('OspF Alters mRNA Levels...' and 'OspF Inhibits Signaling of the CWI Pathway'), Table 2 and Figure 3A, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC1797620",
+      "file_path": "t3epedia/downloads/PMC1797620/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "GFP-OspF inhibits basal levels of expression of this CWI pathway reporter and inhibits activation of the CWI pathway in response to heat shock (Figure 3A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "GFP-OspF inhibits basal levels of expression of this CWI pathway reporter and inhibits activation of the CWI pathway in response to heat shock (Figure 3A).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "GFP-OspF",
+          "normalized": ["OspF"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "2457T S. flexneri serotype 2a",
+          "normalized": "Shigella flexneri serotype 2a strain 2457T",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RLM1-regulated transcription",
+          "normalized": ["RLM1-regulated CWI pathway transcription"],
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "inhibits activation of the CWI pathway",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "only 19 genes regulated greater than 2-fold (Table 2) 3 h after the induction of OspF expression.",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC1797620-C3",
+    "paper_id": "PMC1797620",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.0030021",
+    "pmid": "17305427",
+    "pmcid": "PMC1797620",
+    "title": "Yeast functional genomic screens lead to identification of a role for a bacterial effector in innate immunity regulation.",
+    "authors": [
+      "Roger W. Kramer",
+      "Naomi L. Slagowski",
+      "Ngozi A. Eze",
+      "Kara S. Giddings",
+      "Monica F. Morrison",
+      "Keri A. Siggers",
+      "Michael N. Starnbach",
+      "Cammie F. Lesser"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2007-02-16",
+    "pub_year": 2007,
+    "effector_names": ["OspF"],
+    "bacterial_species": "Shigella flexneri serotype 2a strain 2457T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["Saccharomyces cerevisiae heterologous expression"],
+    "host_targets_or_substrates": ["Slt2", "Hog1", "Kss1", "Fus3"],
+    "biochemical_activity_or_function": "Broad inhibition of yeast MAPK phosphorylation without altering total MAPK protein levels",
+    "experimental_methods": ["phospho-specific MAPK immunoblotting (anti-phospho-p42/44, anti-phospho-p38)", "anti-PSTAIRE loading control"],
+    "key_claim": "OspF expression in S. cerevisiae inhibits phosphorylation of the CWI MAPK Slt2 upon heat or hypoosmotic shock without altering total Slt2 levels, and also impairs phosphorylation of three additional yeast MAPKs: Hog1, Kss1, and Fus3.",
+    "quantitative_or_control_evidence": "Conducted at least in triplicate with similar results; empty vector control; anti-PSTAIRE (CDC28/PHO85) loading control; stress stimuli: heat shock (39 °C, 30 min), hypoosmotic shock (1:10 water), alpha-factor (200 nM, 15 min), and NaCl (400 mM, 5 min).",
+    "section_locator": "Results ('OspF Inhibits Yeast MAPK Phosphorylation' and 'OspF Inhibits Phosphorylation of Additional Yeast MAPKs'), Figure 3C, page 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC1797620",
+      "file_path": "t3epedia/downloads/PMC1797620/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "we observed that OspF expression also impaired phosphorylation of three additional yeast MAPKs: Hog1, Kss1, and Fus3 (Figure 3C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "we observed that OspF expression also impaired phosphorylation of three additional yeast MAPKs: Hog1, Kss1, and Fus3 (Figure 3C).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "OspF",
+          "normalized": ["OspF"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "2457T S. flexneri serotype 2a",
+          "normalized": "Shigella flexneri serotype 2a strain 2457T",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Hog1, Kss1, and Fus3",
+          "normalized": ["Slt2", "Hog1", "Kss1", "Fus3"],
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "inhibited phosphorylation of SLT2 in response to both of these conditions, but did not alter total SLT2 levels",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Each experiment was conducted at least in triplicate with similar results.",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC1797620-C4",
+    "paper_id": "PMC1797620",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.0030021",
+    "pmid": "17305427",
+    "pmcid": "PMC1797620",
+    "title": "Yeast functional genomic screens lead to identification of a role for a bacterial effector in innate immunity regulation.",
+    "authors": [
+      "Roger W. Kramer",
+      "Naomi L. Slagowski",
+      "Ngozi A. Eze",
+      "Kara S. Giddings",
+      "Monica F. Morrison",
+      "Keri A. Siggers",
+      "Michael N. Starnbach",
+      "Cammie F. Lesser"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2007-02-16",
+    "pub_year": 2007,
+    "effector_names": ["OspF"],
+    "bacterial_species": "Shigella flexneri serotype 2a strain 2457T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["HeLa cell native host infection (MOI 10:1, 1 h)"],
+    "host_targets_or_substrates": ["ERK", "p38"],
+    "biochemical_activity_or_function": "Selective inhibition of mammalian ERK and p38 MAPK phosphorylation downstream of activated MAPKKs (sparing SAP/JNK)",
+    "experimental_methods": [
+      "bacterial gene deletion and low-copy plasmid complementation",
+      "1:1 coinfection assay",
+      "phospho-MAPK and phospho-MAPKK immunoblotting"
+    ],
+    "key_claim": "During HeLa cell infection with Shigella flexneri 2457T, OspF inhibits endogenous as well as EGF-stimulated ERK and sorbitol-stimulated p38 phosphorylation (without altering total MAPK levels or inhibiting SAP/JNK), accompanied by accumulation of full-length phosphorylated upstream MAPKKs.",
+    "quantitative_or_control_evidence": "Wild-type vs delta-ospF vs delta-ospF/pOspF complement (MOI 10:1, 1 h) and 1:1 mixed infection (MOI 5:1 + 5:1); exogenous stimuli: 50 ng/ml EGF (ERK), 0.4 M sorbitol (p38), anisomycin positive control; conducted at least in triplicate; delta-ospF showed no invasion defect.",
+    "section_locator": "Results ('OspF Inhibits Mammalian MAPK Signaling Pathway' and 'OspF Inhibits MAPK Downstream of the MAPKKK'), Figures 4A-C and 5, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC1797620",
+      "file_path": "t3epedia/downloads/PMC1797620/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "While this inhibition is nonspecific in yeast, the signaling of the mammalian SAP/JNK pathway appeared to be unaffected by the presence of OspF.",
+      "fields": {
+        "key_claim": {
+          "target_text": "While this inhibition is nonspecific in yeast, the signaling of the mammalian SAP/JNK pathway appeared to be unaffected by the presence of OspF.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "OspF",
+          "normalized": ["OspF"],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "S. flexneri 2457T serotype 2a.",
+          "normalized": "Shigella flexneri serotype 2a strain 2457T",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "ERK and p38 phosphorylation",
+          "normalized": ["ERK", "p38"],
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "accumulation of phosphorylated MAPKKs (Figure 5)",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "50 ng/ml EGF or 0.4 M sorbitol to activate ERK and p38 signaling",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC1797620-C5",
+    "paper_id": "PMC1797620",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.0030021",
+    "pmid": "17305427",
+    "pmcid": "PMC1797620",
+    "title": "Yeast functional genomic screens lead to identification of a role for a bacterial effector in innate immunity regulation.",
+    "authors": [
+      "Roger W. Kramer",
+      "Naomi L. Slagowski",
+      "Ngozi A. Eze",
+      "Kara S. Giddings",
+      "Monica F. Morrison",
+      "Keri A. Siggers",
+      "Michael N. Starnbach",
+      "Cammie F. Lesser"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2007-02-16",
+    "pub_year": 2007,
+    "effector_names": ["OspF"],
+    "bacterial_species": "Shigella flexneri serotype 2a strain 2457T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["C57BL/6 mouse intranasal lung infection model"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Attenuation of host innate immune inflammatory response (neutrophil infiltration, edema, hemorrhage) in vivo",
+    "experimental_methods": ["intranasal mouse lung infection", "H&E histopathology"],
+    "key_claim": "In the mouse lung infection model at 24 h post infection, delta-ospF Shigella flexneri triggers a markedly more aggressive innate immune response than wild-type bacteria—characterized by increased polymorphic neutrophil infiltration, visible edema, hemorrhage, and destruction of lung architecture—despite having no defect in host cell invasion or cell-to-cell spread.",
+    "quantitative_or_control_evidence": "C57BL/6 mice (6-8 wk old) infected intranasally with ~5e7 CFU in 20 uL PBS; PBS mock-infection control and wild-type vs delta-ospF comparison at 24 h post infection (Figure 6).",
+    "section_locator": "Results ('OspF Attenuates the Host Innate Immune Response to Shigella Infection'), Figure 6, page 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC1797620",
+      "file_path": "t3epedia/downloads/PMC1797620/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Furthermore, the visible edema and hemorrhage resulted in considerable destruction of the lung architecture (Figure 6).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Furthermore, the visible edema and hemorrhage resulted in considerable destruction of the lung architecture (Figure 6).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "OspF",
+          "normalized": ["OspF"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "S. flexneri 2457T serotype 2a.",
+          "normalized": "Shigella flexneri serotype 2a strain 2457T",
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "presence of OspF attenuates the host innate immune response.",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "24 h after infection with wild-type or DospF Shigella or injection with equivalent volume of phosphate buffered saline.",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

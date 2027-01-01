@@ -1,0 +1,442 @@
+[
+  {
+    "claim_id": "PMC3002990-C1",
+    "paper_id": "PMC3002990",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1001231",
+    "pmid": "21187904",
+    "pmcid": "PMC3002990",
+    "title": "NleC, a type III secretion protease, compromises NF-κB activation by targeting p65/RelA.",
+    "authors": [
+      "Hilo Yen",
+      "Tadasuke Ooka",
+      "Atsushi Iguchi",
+      "Tetsuya Hayashi",
+      "Nakaba Sugimoto",
+      "Toru Tobe"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-12-16",
+    "pub_year": 2010,
+    "effector_names": [
+      "NleC",
+      "NleE"
+    ],
+    "bacterial_species": "Escherichia coli O157:H7 strain Sakai (EHEC) and O127:H6 strain E2348/69 (EPEC)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell infection (reconstituted E. coli K12 TOB02 carrying EPEC B171-8 LEE/bfp)",
+      "HeLa cell infection (EPEC E2348/69 stepwise deletion mutant TOE-A4)",
+      "IL-8 ELISA",
+      "NF-kappaB SEAP/luciferase reporter assay"
+    ],
+    "host_targets_or_substrates": [
+      "NF-kappaB signaling pathway"
+    ],
+    "biochemical_activity_or_function": "T3SS-secreted non-LEE effector that suppresses host TLR/IL-1beta-driven NF-kappaB activation and IL-8 cytokine secretion",
+    "experimental_methods": [
+      "gain-of-function reconstituted T3SS effector screen",
+      "loss-of-function pathogenicity-island deletion series",
+      "IL-8 ELISA",
+      "NF-kappaB SEAP/luciferase reporter assay"
+    ],
+    "key_claim": "Gain-of-function screening of 15 conserved non-LEE effectors in reconstituted E. coli TOB02 identifies NleC (ECs0847) and NleE as suppressors of heat-killed E. coli (HKE)-stimulated IL-8 secretion and NF-kappaB reporter activation in HeLa cells, and plasmid-borne nleC complements the EPEC TOE-A4 mutant (lacking nine non-LEE effectors) to near wild-type NF-kappaB suppression.",
+    "quantitative_or_control_evidence": "TOB02/nleC-HA and TOB02/nleE-HA significantly reduce HKE-induced IL-8 secretion (triplicate, repeated three times, Student's t-test p < 0.05 vs TOB02/HA; Figure 2A-B); EPEC TOE-A4 loses NF-kappaB suppression to T3SS-defective delta-escF levels (~180-fold vs ~75-fold WT), restored by A4/nleC or A4/nleE (p < 0.05 vs A4; Figure 2C-D).",
+    "section_locator": "Results, Figure 2A-D, pages 3-4",
+    "data_accessions_or_code": [
+      "RefSeq:NC_002695"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC3002990",
+      "file_path": "t3epedia/downloads/PMC3002990/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "we identified NleC and NleE as effectors that could greatly decrease IL-8 secretion by the host cells (Fig. 2A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "TOE-A4/nleC restored the suppression of the host NF-kB activity to a level near that achieved with TOE-A4/nleE or wild type (Fig. 2D).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "NleC and NleE",
+          "normalized": [
+            "NleC",
+            "NleE"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "EHEC Sakai chromosomal DNA (Accession No. NC_002695)",
+          "normalized": "Escherichia coli O157:H7 strain Sakai (EHEC) and O127:H6 strain E2348/69 (EPEC)",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "All experiments were performed in triplicate and repeated three times.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3002990-C2",
+    "paper_id": "PMC3002990",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1001231",
+    "pmid": "21187904",
+    "pmcid": "PMC3002990",
+    "title": "NleC, a type III secretion protease, compromises NF-κB activation by targeting p65/RelA.",
+    "authors": [
+      "Hilo Yen",
+      "Tadasuke Ooka",
+      "Atsushi Iguchi",
+      "Tetsuya Hayashi",
+      "Nakaba Sugimoto",
+      "Toru Tobe"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-12-16",
+    "pub_year": 2010,
+    "effector_names": [
+      "NleC"
+    ],
+    "bacterial_species": "Escherichia coli O157:H7 strain Sakai (EHEC)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell transfection (eGFP-NleC)",
+      "HeLa cell infection (TOB02/nleC-HA and EHEC O157:H7/nleC-HA)",
+      "NF-kappaB SEAP/luciferase reporter assay",
+      "confocal immunofluorescence microscopy",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "p65 (RelA)"
+    ],
+    "biochemical_activity_or_function": "Acts independently of other bacterial effectors in the host cytoplasm to deplete total and phosphorylated p65 (RelA) by producing a C-terminal fragment (p65-C) subsequently degraded by the proteasome",
+    "experimental_methods": [
+      "mammalian transfection",
+      "confocal immunofluorescence",
+      "immunoblotting (anti-p65 N-term and C-term antibodies)",
+      "proteasome inhibition (MG132, lactacystin)"
+    ],
+    "key_claim": "Ectopically expressed eGFP-NleC suppresses HKE-stimulated NF-kappaB activation in HeLa cells without other bacterial factors, and T3SS-delivered NleC-HA localizes predominantly to the cytoplasm where it decreases total and phospho-p65 levels and generates a smaller C-terminal p65 fragment (p65-C) that accumulates upon proteasome inhibition (MG132 or lactacystin).",
+    "quantitative_or_control_evidence": "eGFP-NleC significantly reduces HKE-stimulated NF-kappaB SEAP/luciferase activity vs empty vector (p < 0.05; Figure 3A); p65 N-term signal drops even under MG132 whereas C-term antibody reveals a TOB02/nleC-HA-specific smaller p65-C fragment that accumulates with MG132 or lactacystin (Figures 3C-D, S5).",
+    "section_locator": "Results, Figure 3A-D and Figures S4-S5, pages 4-5",
+    "data_accessions_or_code": [
+      "RefSeq:NC_002695"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC3002990",
+      "file_path": "t3epedia/downloads/PMC3002990/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "the eGFP-NleC-expressing HeLa cells showed markedly lower NF-kB activation.",
+      "fields": {
+        "key_claim": {
+          "target_text": "we noticed a smaller fragment in addition to the full-length p65 that was specific to the TOB02/",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "eGFP-NleC",
+          "normalized": [
+            "NleC"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "EHEC Sakai chromosomal DNA (Accession No. NC_002695)",
+          "normalized": "Escherichia coli O157:H7 strain Sakai (EHEC)",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the amount of total p65 as well as the phospho- (active) p65 was lower",
+          "normalized": [
+            "p65 (RelA)"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "treatment with MG132 or lactacystin resulted in an accumulation of this smaller fragment (Fig. S5).",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3002990-C3",
+    "paper_id": "PMC3002990",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1001231",
+    "pmid": "21187904",
+    "pmcid": "PMC3002990",
+    "title": "NleC, a type III secretion protease, compromises NF-κB activation by targeting p65/RelA.",
+    "authors": [
+      "Hilo Yen",
+      "Tadasuke Ooka",
+      "Atsushi Iguchi",
+      "Tetsuya Hayashi",
+      "Nakaba Sugimoto",
+      "Toru Tobe"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-12-16",
+    "pub_year": 2010,
+    "effector_names": [
+      "NleC"
+    ],
+    "bacterial_species": "Escherichia coli O157:H7 strain Sakai (EHEC)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "N-terminal Edman amino acid sequencing of p65-C",
+      "HeLa cell infection with pan-caspase inhibitor (z-VAD-fmk)",
+      "in vitro biochemical cleavage assay (HeLa lysate and purified recombinant GST-NleC + purified p65)"
+    ],
+    "host_targets_or_substrates": [
+      "p65 (RelA)"
+    ],
+    "biochemical_activity_or_function": "Endopeptidase that directly cleaves NF-kappaB p65 (RelA) between amino acids 10 and 11 at its N-terminus without requiring host co-factors or caspase-3",
+    "experimental_methods": [
+      "N-terminal amino acid sequencing",
+      "pharmacological caspase inhibition (z-VAD-fmk)",
+      "in vitro protease cleavage assay",
+      "immunoblotting"
+    ],
+    "key_claim": "N-terminal sequencing shows that p65-C begins at residue 11 of full-length p65 (cleavage between residues 10 and 11), independent of caspase-3 (z-VAD-fmk), and purified GST-NleC directly cleaves both endogenous p65 in HeLa lysates and purified recombinant p65 in vitro without host co-factors.",
+    "quantitative_or_control_evidence": "First four N-terminal residues of extracted p65-C match positions 11-14 of full-length p65; z-VAD-fmk does not block p65-C formation (Figure S6); 0.3 nM GST-NleC (vs GST control) cleaves 50 nM purified p65 at 25 C for 8 h (Figures 4A-B, Materials and Methods p. 11).",
+    "section_locator": "Results, Figure 4A-B, page 5; Materials and Methods, page 11",
+    "data_accessions_or_code": [
+      "RefSeq:NC_002695"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC3002990",
+      "file_path": "t3epedia/downloads/PMC3002990/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "the cleavage occurs between the 10th and 11th amino acid of p65.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the GST-NleC-containing mixture had less p65, and p65-C was readily detected (Fig. 4B).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "GST-NleC",
+          "normalized": [
+            "NleC"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "EHEC Sakai chromosomal DNA (Accession No. NC_002695)",
+          "normalized": "Escherichia coli O157:H7 strain Sakai (EHEC)",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "purified p65",
+          "normalized": [
+            "p65 (RelA)"
+          ],
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "p65 (50 nM) was mixed with GST (0.3 nM), GST-NleC (0.3 nM), or GST-NleCmut (0.3 nM)",
+          "page_number": 11
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3002990-C4",
+    "paper_id": "PMC3002990",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1001231",
+    "pmid": "21187904",
+    "pmcid": "PMC3002990",
+    "title": "NleC, a type III secretion protease, compromises NF-κB activation by targeting p65/RelA.",
+    "authors": [
+      "Hilo Yen",
+      "Tadasuke Ooka",
+      "Atsushi Iguchi",
+      "Tetsuya Hayashi",
+      "Nakaba Sugimoto",
+      "Toru Tobe"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-12-16",
+    "pub_year": 2010,
+    "effector_names": [
+      "NleC"
+    ],
+    "bacterial_species": "Escherichia coli O157:H7 strain Sakai (EHEC)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in vitro biochemical cleavage assay (purified GST-NleC / H187Y mutant + purified p65, +/- 10 mM EDTA)",
+      "HeLa cell infection (TOB02/nleCmut-HA)",
+      "NF-kappaB SEAP/luciferase reporter assay"
+    ],
+    "host_targets_or_substrates": [
+      "p65 (RelA)"
+    ],
+    "biochemical_activity_or_function": "Zinc metalloprotease requiring its consensus 183-HEIIH-187 (HExxH) motif and divalent metal ions for p65 cleavage and NF-kappaB suppression",
+    "experimental_methods": [
+      "site-directed mutagenesis (H187Y)",
+      "EDTA metal chelation assay",
+      "in vitro protease cleavage assay",
+      "NF-kappaB SEAP/luciferase reporter assay"
+    ],
+    "key_claim": "Mutating the second histidine of the consensus HExxH zinc-protease motif (183-HEIIH-187) to tyrosine (H187Y, NleCmut) or adding 10 mM EDTA abolishes GST-NleC cleavage of purified p65 in vitro, and TOB02/nleCmut-HA fails to suppress HKE-stimulated NF-kappaB activation in HeLa cells.",
+    "quantitative_or_control_evidence": "Wild-type GST-NleC (0.3 nM) generates p65-C from 50 nM p65, whereas GST-NleCmut (H187Y) yields no cleavage and 10 mM EDTA strongly blocks wild-type cleavage (Figure 4C-D); TOB02/nleC-HA significantly inhibits NF-kappaB reporter activity (p < 0.05) while TOB02/nleCmut-HA matches empty-vector TOB02/HA levels (Figure 4E).",
+    "section_locator": "Results, Figure 4C-E, pages 5-6",
+    "data_accessions_or_code": [
+      "RefSeq:NC_002695"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC3002990",
+      "file_path": "t3epedia/downloads/PMC3002990/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "although GST-NleC produced p65-C, GST-NleCmut did not.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the HEIIH region of NleC is a zinc protease domain necessary for cleaving p65 and suppressing the host NF-kB activity.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "GST-NleCmut",
+          "normalized": [
+            "NleC"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "EHEC Sakai chromosomal DNA (Accession No. NC_002695)",
+          "normalized": "Escherichia coli O157:H7 strain Sakai (EHEC)",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "p65-C",
+          "normalized": [
+            "p65 (RelA)"
+          ],
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "10 mM EDTA greatly impeded the function of GST-NleC",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3002990-C5",
+    "paper_id": "PMC3002990",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1001231",
+    "pmid": "21187904",
+    "pmcid": "PMC3002990",
+    "title": "NleC, a type III secretion protease, compromises NF-κB activation by targeting p65/RelA.",
+    "authors": [
+      "Hilo Yen",
+      "Tadasuke Ooka",
+      "Atsushi Iguchi",
+      "Tetsuya Hayashi",
+      "Nakaba Sugimoto",
+      "Toru Tobe"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-12-16",
+    "pub_year": 2010,
+    "effector_names": [
+      "NleC",
+      "NleE"
+    ],
+    "bacterial_species": "Escherichia coli O127:H6 strain E2348/69 (EPEC) and O157:H7 strain Sakai (EHEC)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "native host-derived cell infection (HeLa cells with EPEC E2348/69 and EHEC O157:H7 Sakai isogenic mutants)",
+      "cytoplasmic/nuclear fractionation immunoblotting",
+      "IL-8 ELISA"
+    ],
+    "host_targets_or_substrates": [
+      "p65 (RelA)"
+    ],
+    "biochemical_activity_or_function": "NleC and NleE cooperate in native EPEC and EHEC to account for nearly all T3SS-dependent suppression of HKE-induced IL-8 secretion, with NleC protease activity (dependent on H187) essential for complementation",
+    "experimental_methods": [
+      "in-frame chromosomal gene deletion",
+      "plasmid complementation",
+      "subcellular fractionation and immunoblotting",
+      "IL-8 ELISA"
+    ],
+    "key_claim": "In native EPEC E2348/69 and EHEC O157:H7 Sakai infections of HeLa cells, wild-type EPEC reduces cytoplasmic p65 relative to delta-nleC, and double-mutant delta-nleC delta-nleE strains lose nearly all suppression of HKE-stimulated IL-8 secretion—matching T3SS-defective controls (delta-escF and delta-escD)—while nleCwt but not catalytically inactive nleCmut (H187Y) restores suppression in EHEC delta-nleC delta-nleE.",
+    "quantitative_or_control_evidence": "EHEC delta-nleC and both EPEC/EHEC delta-nleE single mutants significantly elevate IL-8 vs WT (*p < 0.05; Figure 5B); delta-nleC delta-nleE IL-8 secretion is not significantly different from T3SS-defective delta-escF (EPEC) or delta-escD (EHEC) (p > 0.05; Figure 5B); nleCwt plasmid restores IL-8 suppression in EHEC delta-nleC delta-nleE (*p < 0.05) whereas nleCmut does not (Figure 5C).",
+    "section_locator": "Results, Figure 5A-C and Figure S7, pages 6-7",
+    "data_accessions_or_code": [
+      "RefSeq:NC_002695"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC3002990",
+      "file_path": "t3epedia/downloads/PMC3002990/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "the level of the IL-8 response exhibited by host cells infected with the compound mutant was comparable to that of cells infected by the T3SS defective mutant (DescF of EPEC and DescD of EHEC).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The introduction of the nleCwt but not nleCmut expression plasmid into the DnleC DnleE mutant effectively restored the inhibition of IL-8 secretion",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "NleE and NleC",
+          "normalized": [
+            "NleC",
+            "NleE"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "from EPEC strain E2348/69",
+          "normalized": "Escherichia coli O127:H6 strain E2348/69 (EPEC) and O157:H7 strain Sakai (EHEC)",
+          "page_number": 10
+        },
+        "host_targets_or_substrates": {
+          "target_text": "reduction in cytoplasmic p65 in the WT-infected cells compared to cells infected with the DnleC mutant strain",
+          "normalized": [
+            "p65 (RelA)"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values of DnleC DnleE double KO mutant are not significantly different from DT3SS",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

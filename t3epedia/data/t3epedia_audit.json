@@ -1,48 +1,197 @@
 {
-  "generated_at_utc": "2026-12-31T00:06:17.321913+00:00",
-  "curated_papers_total": 98,
-  "total_verified_claims": 482,
+  "generated_at_utc": "2027-01-01T17:42:49.717540+00:00",
+  "selection_policy": "contribution_based_no_year_quotas",
+  "curated_papers_total": 193,
+  "foundational_credit_index_total": 368,
+  "total_verified_claims": 952,
   "claims_per_paper_range": [
     4,
     5
   ],
   "status_counts": {
-    "curated": 98,
-    "excluded_fulltext": 1
+    "curated": 193,
+    "excluded_fulltext": 26
   },
   "non_curated_papers": [
     {
       "paper_id": "PMC13556937",
       "status": "excluded_fulltext",
       "notes": "Excluded after full-text review: non-T3SS secretion system (mycobacterial ESX-1 / Type VII secretion system, T7SS). The paper characterizes mycobacterial ESX-1 effector EspF (Gene ID: 886172) as a scaffold bridging TRIM25 to NLRP3; it appears to have entered the animal_shigella stratum via a gene-name collision with EPEC T3SS effector EspF and a single Discussion citation to Shigella T3SS effector IpaH4.5 (Wang et al., 2020, ref [31]). Zero primary T3SS effector experiments. (Gold OA, CC BY, pmc_s3; Figshare 10.6084/m9.figshare.31143826.)"
+    },
+    {
+      "paper_id": "PMC2422844",
+      "status": "excluded_fulltext",
+      "notes": "Excluded on full-text scope check: Differential fluorescence induction (DFI) promoter-trap screen in Photorhabdus luminescens TT01 identifying 29 promoters (27 validated in vitro, 24 in vivo in Galleria mellonella) encoding metabolic enzymes, antibiotic synthesis/resistance factors, DNA-modifying enzymes, and non-T3SS toxin candidates (tccC1/plu4167, plu1645, plu2400, plu4122). The paper does not investigate a T3SS or any bacterial T3SS effector; the sole mention of type III secretion is a Background remark that control toxin gene mcf2 shares a domain with Pseudomonas syringae HrmA (and Ref. 20 title), with mcf2 tested only as a control promoter fusion (0.9-fold in vitro, fluorescent in vivo)."
+    },
+    {
+      "paper_id": "PMC2640253",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review of all 5 pages (Parry & Salmon, 1998, Emerging Infectious Diseases 4(4):657-661, oa=diamond, source=pmc_s3). This Dispatch is a population-based public-health epidemiology surveillance study quantifying secondary household transmission of Shiga toxin-producing E. coli O157 (STEC O157) in Wales (4%-15% among contacts of 83 index case-patients). It does not mention, test, or characterize any Type III secretion system or T3SS effector protein."
+    },
+    {
+      "paper_id": "PMC2717986",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review: comparative genomics / complete genome sequencing study of Photorhabdus asymbiotica ATCC43949 vs P. luminescens TT01 (BMC Genomics 2009, 10:302). T3SS mentions (novel T3SS2 island pau03443-pau03474, lopU pau01043, sopB pau01919, absence of lopT) are strictly in-silico homology annotations without experimental translocation, mutant, or biochemical validation of any T3SS effector. Wet-lab experiments assay only plasmid carriage (pPAU1), 2D-gel supernatant temperature shifts (YP1042-like and Ail-like proteins, not T3SS effectors), wild-type GFP-Pa macrophage invasion vs insect hemocyte adherence, and growth in human serum. Other toxins discussed (Tc complexes, PVCs, Mcf1/2, PirAB) are non-T3SS virulence factors."
+    },
+    {
+      "paper_id": "PMC2806823",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review: comparative genomics and evolutionary analysis sequencing E. coli O55:H7 strain CB9615 (CP001846) plus growth-phase metabolic 2-DE proteomics. T3SS effector content is only a pure in-silico BLAST survey (Table S12; 56/62/35 effectors) with no primary experimental assay of any effector; SwissProt tag \"tir\" is not experimentally studied (only mentioned once in passing as \"Tir cytoskeleton coupling protein\" for EspFu/TccP on p. 8)."
+    },
+    {
+      "paper_id": "PMC2839346",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text scope check (15 pp, Genome Biol. Evol. 2010, Losada et al., doi:10.1093/gbe/evq003): comparative genomics and genome-reduction evolution study of 7 Burkholderia mallei and 8 B. pseudomallei genomes (pan-genome, IS407A rearrangements, rrn operons, fliP disruption, dN/dS, SNP/indel phylogeny). Despite Swiss-Prot metadata tagging bipC/bopA/bopE, none of those effector names (nor 'effector', 'T3SS', or 'Bsa') appear anywhere in the main text. The sole mention of type III secretion (p. 11) cites prior studies (Nierman et al. 2004; Ulrich & DeShazer 2004; Schutzer et al. 2008) noting avirulent strain SAVP1 lost the entire animal TTSS gene complex in variable cluster P, stating 'Because of its obvious virulence deficiency, no further analysis was done on this strain.' Zero experimental or benchmarked T3SS effector biology."
+    },
+    {
+      "paper_id": "PMC3091717",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review (Ogier et al., 2010, BMC Genomics 11:568, CC BY/gold/pmc_s3): comparative genomics study using RGPFinder/Prophinder to classify regions of genomic plasticity (RGPs) and modular units across Photorhabdus luminescens TT01, P. asymbiotica ATCC43949, Xenorhabdus nematophila ATCC19061, and X. bovienii SS-2004, with multiplex PCR boundary mapping of four non-T3SS deletion loci (D, E, F, I) in variant TT01a. Zero T3SS effector experiments or discovery; T3SS loci (GI85_PL and GI25_PA) are mentioned only briefly on p. 5 citing prior studies [35,36,40,59-61]."
+    },
+    {
+      "paper_id": "PMC3311065",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review of all 11 pages (De Vooght et al., 2012, Microbial Cell Factories 11:23, doi:10.1186/1475-2859-11-23, license=CC BY, oa_status=gold, download_source=pmc_s3). Paratransgenesis bioengineering study expressing an exogenous camelid anti-trypanosome Nanobody (Nb_An33) in Sodalis glossinidius using two secretion signals: (1) Erwinia carotovora pelB leader peptide (Sec-dependent Type II pathway; successfully exported Nb_An33 to periplasm and supernatant) and (2) S. glossinidius flagellin FliC promoter/5'-UTR/N-terminal 70 aa (flagellar secretion signal; failed completely to export the fusion from the cytoplasm in both E. coli and S. glossinidius). No natural bacterial T3SS effector protein is studied; excluded under non-T3SS/T2SS and flagellar-only protein rules."
+    },
+    {
+      "paper_id": "PMC3432469",
+      "status": "excluded_fulltext",
+      "notes": "Excluded on full-text scope check: synthetic genome-editing biotechnology study (Watanabe et al., Nat Commun 2012) using engineered zinc-finger nucleases (ZFNs) and custom TAL effector nucleases (TALENs, Cellectis Bioresearch) to knock out eGFP and endogenous laccase2 (Gb'lac2) in the cricket Gryllus bimaculatus. Does not investigate natural bacterial T3SS effector biology, secretion, translocation, or host-microbe interactions (false-positive keyword match on 'TAL effector')."
+    },
+    {
+      "paper_id": "PMC3440396",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review (Thanwisai et al., 2012, PLoS ONE 7(9):e43835, CC BY/gold/pmc_s3): environmental soil survey and recA/28S/ITS phylogenetic diversity study of Xenorhabdus (n=69) and Photorhabdus (n=57) spp. and their entomopathogenic nematode hosts across 159 sites in Thailand. Zero experimental or sequence characterization of T3SS or Type III effectors (Discussion briefly mentions secondary metabolites, lumicins, Mcf, Tc, and PirAB toxins only as background)."
+    },
+    {
+      "paper_id": "PMC3570776",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review (false positive keyword match on 'TAL effector nucleases'/TALENs). Mashimo et al. (2013, Scientific Reports 3:1253) is a mammalian genome-editing methods paper testing synthetic engineered Tyr-TALENs and TALEN-NC (FokI fusions from Golden Gate kit) coinjected with rat/human Exonuclease 1 (Exo1) in HEK293T SSA assays, Rat-1 fibroblasts, and DA rat zygotes to knock out the albino (Tyr) gene. Zero bacterial T3SS effectors, secretion biology, or Xanthomonas host-pathogen interactions are studied (Xanthomonas is mentioned once in Introduction background)."
+    },
+    {
+      "paper_id": "PMC3675059",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review: agricultural food-safety surveillance and culture-isolation methodology study for O157 and non-O157 STEC from 13,668 California leafy-greens region samples (fecal, plant, soil, water, sediment). PCR screening of effector genes (ent/espL2, espK, espN, nleA, nleB, nleE, nleH1-2) is used only to document culture bias across media (Fig. 6); no T3SS effector biology, translocation, or mechanism is investigated."
+    },
+    {
+      "paper_id": "PMC3789794",
+      "status": "excluded_fulltext",
+      "notes": "Excluded on full-text scope review: Christian et al. (2013) G3 3:1697-1705 is a synthetic plant genome-editing biotechnology paper using engineered TALEN (TALE-FokI nuclease) constructs delivered by Agrobacterium floral dip to mutagenize Arabidopsis thaliana genes (ADH1, TT4, MAPKKK1, DSK2B, NATA2, GLL22). No natural bacterial T3SS effector biology, translocation, virulence, or immunity is investigated."
+    },
+    {
+      "paper_id": "PMC3814329",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review: flagellar-regulator study characterizing FliZ-mediated global transcriptional regulation and single-cell bimodality in Xenorhabdus nematophila F1 (47 flagellar genes, hemolysins XaxAB/XhlAB, protease PrtA, Tc toxin XptA1, xenocoumacin, Pax cluster, T6SS). No non-flagellar T3SS effector proteins are investigated; T3SS is mentioned only for the flagellar hook-basal body and prior Salmonella SPI1 background."
+    },
+    {
+      "paper_id": "PMC4079199",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review of all 19 pages (Ogier et al., 2014, Genome Biology and Evolution 6(6):1495-1513, doi:10.1093/gbe/evu119, oa=gold, source=pmc_s3, license=CC BY). This is a comparative genomics and insect virulence study of Xenorhabdus poinarii (strain G6) and X. doucetiae (strain FRM16) compared to X. nematophila ATCC19061 and X. bovienii SS-2004. As explicitly stated in Results (p. 9 / p. 1503), 'Unlike the genomes of genus Photorhabdus, Xenorhabdus genomes have no genes encoding a T3SS'. Non-T3SS systems and toxins (T1SS, T4SS, T5SS/XhlA-B, T6SS, XaxAB, PirAB, Mcf, Tc, Txp40, NRPS/PKS, TA systems) are analyzed; the only mention of T3SS effectors is a single Discussion citation to Ralstonia solanacearum IPO1609 (Gonzalez et al., 2011). Note: page 7 Results refers to 'putative effectors of host interactions' meaning XhlA, RtxA, MrxA, rhabduscin, extracellular enzymes, and xenorhabdicin — none are T3SS effectors."
+    },
+    {
+      "paper_id": "PMC4230353",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review (no bacterial T3SS effector investigated; false-positive match on 'Sodalis' + 'effector molecule'). De Vooght et al. (2014, Microbial Cell Factories 13:156) is a paratransgenesis study expressing a camelid anti-trypanosome nanobody (Nb_An46) fused to FliC (flagellar) and pelB (Sec/periplasmic) secretion signals (pFliCpelBNb46fliC) in Sodalis glossinidius inside Glossina morsitans morsitans. No native bacterial T3SS effector is characterized; T3SS is mentioned only once in the Discussion citing Toh et al. (2006) regarding invA1/invA2 and fliC/motA transcript upregulation."
+    },
+    {
+      "paper_id": "PMC4542124",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review: non-T3SS system (T1SS). Ruffner et al. (2015, BMC Genomics 16:609) screens plant-associated Pseudomonas spp. for the FitD insecticidal toxin gene (fitABCDEFGH cluster), tests Galleria mellonella injection mortality correlation across Fit+ vs Fit- strains, and conducts comparative genomics/phylogenetics of FitD and Photorhabdus/Xenorhabdus Mcf1/Mcf2/Mcf3 homologs. The paper explicitly identifies fitABCE as components of a type I secretion system (T1SS; p. 2) with similarity to the RTX toxin transporter adjacent to mcf2 (p. 5), and does not investigate any T3SS or T3SS effector (T3SS appears only in reference #78)."
+    },
+    {
+      "paper_id": "PMC4971723",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review: pure comparative genomics and secondary metabolite BGC genome mining study (Tobias et al., 2016, BMC Genomics 17:537). Sequences two Photorhabdus isolates (PB45.5, PB68.1) and compares seven Photorhabdus genomes for core CDS, KEGG pathways, antiSMASH BGCs (NRPS/PKS/siderophores/rhabduscin/etc.), TCS, and cell-cell signals. T3SS is mentioned only in one short Discussion paragraph (p. 6) summarizing in-silico presence/absence of structural genes (sctC, sctV, sctP, sctE) across genome assemblies, with zero experimental T3SS or T3SS effector assays."
+    },
+    {
+      "paper_id": "PMC5709968",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review: Xenorhabdus innexi lacks a Type III secretion system (no homologs to Salmonella enterica T3S genes; pages 7 and 20). Study characterizes nematode colonization, attenuated insect virulence, draft genome, T1SS/MARTX, T5SS/TPS, T6SS/Rhs, and an NRPS/PKS hybrid cluster encoding the lipopeptide mosquitocidal toxin Xlt."
+    },
+    {
+      "paper_id": "PMC5729840",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review (Sochova et al., 2017, PeerJ 5:e4099, CC BY/gold/pmc_s3): phylogenetic study of Hippoboscidae (louse fly) hosts (16S/EF/COI + 4 mitogenomes) and their Arsenophonus, Sodalis, and Wolbachia endosymbionts (16S rRNA and Wolbachia MLST). Zero experimental or sequence characterization of T3SS or effectors; T3SS is mentioned only once in the Discussion (p. 13) citing prior literature (Dale et al., 2001; Wilkes et al., 2010; Chrudimsky et al., 2012; Oakeson et al., 2014)."
+    },
+    {
+      "paper_id": "PMC5841374",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review: comparative genomics, PacBio base modification/methylome profiling, and global in vitro RNA-seq of four Acyrthosiphon pisum-associated Hamiltonella defensa strains (A2C, AS3, NY26, ZA17) plus reannotation of 5AT and comparison to draft Bemisia tabaci MED/MEAM1 genomes (Chevignon et al., 2018, Genome Biol. Evol. 10(3):786-802). SPI-1/SPI-2 T3SS loci and homologs of putative T3SS effectors (ssaE, ssaB, exoY-1/2, yopJ, aexT-1/2, nleD, yopT-1/2, yopH, RHS protein-1/2) are reported strictly as in-silico genome annotations (p. 11, Fig. 4/p. 10) with no experimental secretion, translocation, mutagenesis, biochemical, or effector-specific transcriptomic/functional assays; the paper instead focuses on MGE-driven rearrangements, plasmids (including T1SS/RTX and TC-like hdp loci), prophages/APSEs, and RM/DNA methylation motifs. Note: Discussion (p. 13) notes that prior APSE3 transfer confers parasitoid protection to A2C despite its 15-kb SPI-2 deletion."
+    },
+    {
+      "paper_id": "PMC6251102",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review: paratransgenesis study comparing introduction routes (adult thoracic injection, blood meal, third-instar larval injection) of chromosomally GFP-tagged Sodalis glossinidius in Glossina morsitans morsitans. No T3SS effector is experimentally investigated; T3SS is mentioned only in Discussion citing prior Dale et al. 2001 work on invC (page 6, ref 11)."
+    },
+    {
+      "paper_id": "PMC6748792",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review (Vlisidou et al., 2019, eLife 8:e46259, CC BY/gold/pmc_s3): non-T3SS secretion/delivery system. Studies Photorhabdus Virulence Cassettes (PVCs), specifically PaATCC43949 PVCpnf and its payload toxin Pnf (PAU_03332, RhoA/Rac1 transglutaminase/deamidase). PVCs are freely released phage tailocin-like / eCIS contractile nanosyringes homologous to bacteriophage T4 tails, Serratia AFP, and T6SS—explicitly contrasted with contact-dependent Types III, IV, and VI secretion systems."
+    },
+    {
+      "paper_id": "PMC7240654",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review of all 19 pages (Garriga et al., 2020, Insects 11(4):210, doi:10.3390/insects11040210, oa=gold, source=pmc_s3, license=CC BY). This insect immunology study evaluates humoral (proPO/phenoloxidase, lysozyme, <30 kDa AMP-range Tricine-PAGE bands and antibacterial activity) and cellular (phagocytosis, encapsulation, hemocyte counts) immune responses of Drosophila suzukii larvae to infection with Steinernema carpocapsae and Xenorhabdus nematophila. It never mentions T3SS or any bacterial Type III effector protein (the word 'effector' refers only to insect host immune effector mechanisms). Note: genus Xenorhabdus lacks a T3SS."
+    },
+    {
+      "paper_id": "PMC8226273",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review of all 13 pages (Tlaskal et al., 2021, Frontiers in Microbiology 12:668644, doi:10.3389/fmicb.2021.668644, oa=gold, source=pmc_s3, license=CC BY). This study isolates and describes free-living deadwood-associated Sodalis ligni sp. nov. (strain dw23T) and Sodalis sp. strain dw96 via growth on beech wood, Biolog/enzyme assays, pangenome/CAZyme/ANI analysis, deadwood metagenome/metatranscriptome mapping, and nifHDK nitrogenase phylogenetics. It does not identify, name, test, or experimentally characterize any T3SS effector protein. The only T3SS mentions are one Results sentence noting 'wood-associated strains contained type III secretion system components' (p. 5) and one speculative Discussion sentence (p. 8)."
+    },
+    {
+      "paper_id": "PMC8343143",
+      "status": "excluded_fulltext",
+      "notes": "Excluded after full-text review of all 20 pages (Geiger et al., 2021, Frontiers in Plant Science 12:678976, doi:10.3389/fpls.2021.678976, oa=gold, source=pmc_s3, license=CC BY). Classic homonym false positive: 'ExoS' here is the Sinorhizobium meliloti integral-membrane histidine kinase sensor of the ExoR/ExoS/ChvI two-component regulatory system (controlling succinoglycan biosynthesis and flagellar motility when phosphatidylcholine is absent from the membrane), NOT the Pseudomonas aeruginosa T3SS effector ExoS. The paper does not mention or investigate any T3SS or Type III effector protein (only T2SS, T4SS/T4BSS, and T6SS are mentioned)."
     }
   ],
   "by_year": {
-    "2018": 11,
-    "2019": 11,
-    "2020": 11,
-    "2021": 11,
-    "2022": 11,
-    "2023": 11,
-    "2024": 11,
-    "2025": 11,
-    "2026": 10
+    "1999": 2,
+    "2001": 1,
+    "2003": 1,
+    "2004": 1,
+    "2005": 1,
+    "2007": 3,
+    "2008": 7,
+    "2009": 9,
+    "2010": 8,
+    "2011": 2,
+    "2012": 6,
+    "2013": 10,
+    "2014": 5,
+    "2015": 7,
+    "2016": 7,
+    "2017": 6,
+    "2018": 14,
+    "2019": 14,
+    "2020": 12,
+    "2021": 12,
+    "2022": 13,
+    "2023": 15,
+    "2024": 14,
+    "2025": 12,
+    "2026": 11
+  },
+  "by_contribution_role": {
+    "first_description_effector": 36,
+    "immunity_nlr_trail": 22,
+    "mechanism_enzymology": 29,
+    "modern_primary_research": 98,
+    "structure_complex": 4,
+    "symbiosis_nodulation": 2,
+    "systems_resource": 2
   },
   "by_interaction_mode": {
-    "pathogen_animal": 46,
+    "multi_kingdom_or_general": 2,
+    "pathogen_animal": 100,
     "pathogen_invertebrate": 1,
-    "pathogen_plant": 36,
-    "symbiont_mutualist": 15
+    "pathogen_plant": 72,
+    "symbiont_mutualist": 18
   },
-  "max_single_mode_share": 0.469,
-  "temporal_continuity": {
-    "window": [
-      2018,
-      2026
-    ],
-    "empty_years": [],
-    "zero_gaps": true
-  },
+  "max_single_mode_share": 0.518,
+  "year_span": [
+    1999,
+    2026
+  ],
   "provenance_gate": {
     "rejected_records": 0,
     "ungrounded_field_counts": {},

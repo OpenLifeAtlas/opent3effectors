@@ -1,0 +1,1022 @@
+[
+  {
+    "claim_id": "PMC6145893-C1",
+    "paper_id": "PMC6145893",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41598-018-32491-2",
+    "pmid": "30232373",
+    "pmcid": "PMC6145893",
+    "title": "Pseudomonas aeruginosa ExoS Induces Intrinsic Apoptosis in Target Host Cells in a Manner That is Dependent on its GAP Domain Activity",
+    "authors": [
+      "Amber Kaminski",
+      "Kajal H. Gupta",
+      "Josef W. Goldufsky",
+      "HaWon Lee",
+      "Vineet Gupta",
+      "Sasha H. Shafikhani"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2018-09-19",
+    "pub_year": 2018,
+    "effector_names": [
+      "ExoS"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa strain PA103ΔUΔT",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell bacterial infection",
+      "HeLa cell transient transfection (pIRES2-EGFP)"
+    ],
+    "host_targets_or_substrates": [
+      "mitochondria",
+      "cytochrome c"
+    ],
+    "biochemical_activity_or_function": "GAP-domain-dependent mitochondrial outer-membrane disruption and cytosolic cytochrome c release",
+    "experimental_methods": [
+      "immunofluorescence microscopy",
+      "Columbus automated mitochondrial quantification",
+      "subcellular fractionation",
+      "immunoblotting"
+    ],
+    "key_claim": "In HeLa cells, ExoS-induced mitochondrial disruption and cytosolic cytochrome c release require and are driven by its GAP domain activity (both during 5 h PA103 infection and 20 h transient transfection with full-length G+A- or truncated G+ ExoS), whereas ADPRT-only (G-A+), double-mutant (G-A-), and T3SS-deficient (pscJ) controls retain intact punctate mitochondria.",
+    "quantitative_or_control_evidence": "MOI of 10, 5 h infection; intact globular mitochondria quantified from 5 random fields (****p<0.0001 vs Mock, One-way ANOVA); immunoblotting repeated at least 3 times with GAPDH (cytosolic) and Cox IV (mitochondrial) controls.",
+    "section_locator": "Results, Figure 1A-D, Figures S1-S2, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6145893",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6145893/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "HeLa cells infected with ExoS or ExoS (G+A−)- expressing P. aeruginosa strains contained substantially higher levels of cytochrome c in their cytosolic fractions than those infected with strains lacking GAP domain activity (Fig. 1D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "HeLa cells infected with ExoS or ExoS (G+A−)- expressing P. aeruginosa strains contained substantially higher levels of cytochrome c in their cytosolic fractions than those infected with strains lacking GAP domain activity (Fig. 1D).",
+          "page_number": 2,
+          "box": {
+            "x": 0.2581,
+            "y": 0.7871,
+            "width": 0.6783,
+            "height": 0.0462
+          },
+          "rects": [
+            {
+              "x": 0.8667,
+              "y": 0.7871,
+              "width": 0.0684,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.7997,
+              "width": 0.6783,
+              "height": 0.0208
+            },
+            {
+              "x": 0.2581,
+              "y": 0.8125,
+              "width": 0.677,
+              "height": 0.0208
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "ExoS or ExoS (G+A−)",
+          "normalized": [
+            "ExoS"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.3435,
+            "y": 0.7998,
+            "width": 0.1475,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3435,
+              "y": 0.7998,
+              "width": 0.1475,
+              "height": 0.0206
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "P. aeruginosa strains",
+          "normalized": "Pseudomonas aeruginosa strain PA103ΔUΔT",
+          "page_number": 2,
+          "box": {
+            "x": 0.5573,
+            "y": 0.7997,
+            "width": 0.1324,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.5573,
+              "y": 0.7997,
+              "width": 0.1324,
+              "height": 0.0208
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "cytochrome c",
+          "normalized": [
+            "mitochondria",
+            "cytochrome c"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.2581,
+            "y": 0.8125,
+            "width": 0.0876,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2581,
+              "y": 0.8125,
+              "width": 0.0876,
+              "height": 0.0208
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "disruption of mitochondrial membrane and release of cytochrome c into target host cell cytosol by ExoS is primarily due to its GAP domain activity.",
+          "page_number": 2,
+          "box": {
+            "x": 0.2581,
+            "y": 0.8252,
+            "width": 0.6769,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.4092,
+              "y": 0.8252,
+              "width": 0.5258,
+              "height": 0.0208
+            },
+            {
+              "x": 0.2581,
+              "y": 0.8382,
+              "width": 0.3634,
+              "height": 0.0206
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Results were tabulated from 5 random fields, compared to Mock, and presented as the Mean±SD (****p<0.0001, One-way ANOVA).",
+          "page_number": 3,
+          "box": {
+            "x": 0.2581,
+            "y": 0.8273,
+            "width": 0.6325,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.3007,
+              "y": 0.8273,
+              "width": 0.5899,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.8401,
+              "width": 0.2299,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6145893-C2",
+    "paper_id": "PMC6145893",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41598-018-32491-2",
+    "pmid": "30232373",
+    "pmcid": "PMC6145893",
+    "title": "Pseudomonas aeruginosa ExoS Induces Intrinsic Apoptosis in Target Host Cells in a Manner That is Dependent on its GAP Domain Activity",
+    "authors": [
+      "Amber Kaminski",
+      "Kajal H. Gupta",
+      "Josef W. Goldufsky",
+      "HaWon Lee",
+      "Vineet Gupta",
+      "Sasha H. Shafikhani"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2018-09-19",
+    "pub_year": 2018,
+    "effector_names": [
+      "ExoS"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa strain PA103ΔUΔT",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell bacterial infection"
+    ],
+    "host_targets_or_substrates": [
+      "Bax",
+      "Bim (BimL, BimEL, BimS)"
+    ],
+    "biochemical_activity_or_function": "Upregulation and mitochondrial enrichment of pro-apoptotic Bcl-2 family proteins Bax and Bim without altering Bcl-2 or Bcl-XL",
+    "experimental_methods": [
+      "immunofluorescence microscopy",
+      "subcellular fractionation",
+      "immunoblotting"
+    ],
+    "key_claim": "Infection of HeLa cells with ExoS/GAP-expressing PA103 (G+A-) for 5 h significantly upregulates Bax (forming rare globular mitochondrial structures) and increases mitochondrial levels of Bax and all three Bim isoforms (BimL, BimEL, BimS), without changing anti-apoptotic Bcl-2 or Bcl-XL levels.",
+    "quantitative_or_control_evidence": "MOI of 10, 5 h infection; Bax MFI measured from 10 random fields (***p<0.001, One-way ANOVA vs Mock and T3SS mutant pscJ); Western blots repeated at least 3 times with GAPDH and Cox IV controls.",
+    "section_locator": "Results, Figure 2A-C, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6145893",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6145893/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "infection with ∆U∆T/ExoS (G+A−) led to increased levels of Bax and the three isoforms of Bim (BimL, BimEL, and BimS, which can all induce apoptosis45,46), in the mitochondrial fraction of infected HeLa cells (Fig. 2C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "infection with ∆U∆T/ExoS (G+A−) led to increased levels of Bax and the three isoforms of Bim (BimL, BimEL, and BimS, which can all induce apoptosis45,46), in the mitochondrial fraction of infected HeLa cells (Fig. 2C).",
+          "page_number": 4,
+          "box": {
+            "x": 0.2581,
+            "y": 0.5969,
+            "width": 0.677,
+            "height": 0.047
+          },
+          "rects": [
+            {
+              "x": 0.5384,
+              "y": 0.5969,
+              "width": 0.3967,
+              "height": 0.0225
+            },
+            {
+              "x": 0.2581,
+              "y": 0.6105,
+              "width": 0.6087,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2897,
+              "y": 0.6232,
+              "width": 0.2473,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "ExoS (G+A−)",
+          "normalized": [
+            "ExoS"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.7071,
+            "y": 0.4699,
+            "width": 0.1757,
+            "height": 0.1485
+          },
+          "rects": [
+            {
+              "x": 0.7397,
+              "y": 0.4699,
+              "width": 0.1431,
+              "height": 0.0206
+            },
+            {
+              "x": 0.7071,
+              "y": 0.5977,
+              "width": 0.0537,
+              "height": 0.0206
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "P. aeruginosa strains",
+          "normalized": "Pseudomonas aeruginosa strain PA103ΔUΔT",
+          "page_number": 2,
+          "box": {
+            "x": 0.2581,
+            "y": 0.6463,
+            "width": 0.1284,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2581,
+              "y": 0.6463,
+              "width": 0.1284,
+              "height": 0.0208
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Bax and the three isoforms of Bim (BimL, BimEL, and BimS",
+          "normalized": [
+            "Bax",
+            "Bim (BimL, BimEL, BimS)"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.2581,
+            "y": 0.5977,
+            "width": 0.677,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.9056,
+              "y": 0.5977,
+              "width": 0.0296,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.6105,
+              "width": 0.3498,
+              "height": 0.0206
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "In contrast, ExoS/GAP did not impact Bcl-XL or Bcl-2 levels in the mitochondrial fraction.",
+          "page_number": 4,
+          "box": {
+            "x": 0.2581,
+            "y": 0.6232,
+            "width": 0.677,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.5335,
+              "y": 0.6232,
+              "width": 0.4016,
+              "height": 0.0215
+            },
+            {
+              "x": 0.2581,
+              "y": 0.636,
+              "width": 0.1482,
+              "height": 0.0206
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Bax expression was assessed by determining the mean fluorescent intensity (MFI) from 10 random fields and are presented as the Mean±SD (***p<0.001, One-way ANOVA",
+          "page_number": 5,
+          "box": {
+            "x": 0.2581,
+            "y": 0.7259,
+            "width": 0.6625,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.3931,
+              "y": 0.7259,
+              "width": 0.5274,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.7387,
+              "width": 0.5311,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6145893-C3",
+    "paper_id": "PMC6145893",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41598-018-32491-2",
+    "pmid": "30232373",
+    "pmcid": "PMC6145893",
+    "title": "Pseudomonas aeruginosa ExoS Induces Intrinsic Apoptosis in Target Host Cells in a Manner That is Dependent on its GAP Domain Activity",
+    "authors": [
+      "Amber Kaminski",
+      "Kajal H. Gupta",
+      "Josef W. Goldufsky",
+      "HaWon Lee",
+      "Vineet Gupta",
+      "Sasha H. Shafikhani"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2018-09-19",
+    "pub_year": 2018,
+    "effector_names": [
+      "ExoS"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa strain PA103ΔUΔT",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell bacterial infection",
+      "HeLa cell transient transfection (pIRES2-EGFP)"
+    ],
+    "host_targets_or_substrates": [
+      "caspase-9",
+      "caspase-3"
+    ],
+    "biochemical_activity_or_function": "GAP-domain-dependent cleavage and activation of initiator caspase-9 (p37/p35) and executioner caspase-3",
+    "experimental_methods": [
+      "immunoblotting",
+      "immunofluorescence microscopy"
+    ],
+    "key_claim": "Intoxication with functional ExoS/GAP — either by 5 h infection with PA103 ΔUΔT/ExoS (G+A-) or by 20 h transfection with full-length pExoS (G+A-) or truncated pExoS (G+) — activates initiator caspase-9 (cleaved to p37 and p35) and executioner caspase-3, whereas Mock, pscJ, pGFP, and inactive GAP mutants do not.",
+    "quantitative_or_control_evidence": "MOI of 10, 5 h infection and 20 h transfection; pro-caspase-9 cleaved into p37 and p35 active forms; Western blots repeated at least 3 times with GAPDH loading control.",
+    "section_locator": "Results, Figures 3A-B and 4A-B, pages 4, 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6145893",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6145893/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Pro-caspase-9 was cleaved into its two active forms (p37 and p35) in cells infected with ΔUΔT/ExoS (G+A−) but not in untreated cells or cells infected with pscJ (Fig. 3A)",
+      "fields": {
+        "key_claim": {
+          "target_text": "Pro-caspase-9 was cleaved into its two active forms (p37 and p35) in cells infected with ΔUΔT/ExoS (G+A−) but not in untreated cells or cells infected with pscJ (Fig. 3A)",
+          "page_number": 4,
+          "box": {
+            "x": 0.2581,
+            "y": 0.7408,
+            "width": 0.677,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.3639,
+              "y": 0.7408,
+              "width": 0.5712,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.7535,
+              "width": 0.4566,
+              "height": 0.0208
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "ExoS (G+A−)",
+          "normalized": [
+            "ExoS"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5288,
+            "y": 0.4947,
+            "width": 0.1619,
+            "height": 0.3563
+          },
+          "rects": [
+            {
+              "x": 0.6058,
+              "y": 0.4947,
+              "width": 0.0848,
+              "height": 0.0225
+            },
+            {
+              "x": 0.5288,
+              "y": 0.8303,
+              "width": 0.0539,
+              "height": 0.0206
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "P. aeruginosa strains",
+          "normalized": "Pseudomonas aeruginosa strain PA103ΔUΔT",
+          "page_number": 2,
+          "box": {
+            "x": 0.2581,
+            "y": 0.6463,
+            "width": 0.1284,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2581,
+              "y": 0.6463,
+              "width": 0.1284,
+              "height": 0.0208
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "activate initiator caspase-9 and executioner caspase-3.",
+          "normalized": [
+            "caspase-9",
+            "caspase-3"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.2734,
+            "y": 0.9198,
+            "width": 0.3298,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2734,
+              "y": 0.9198,
+              "width": 0.3298,
+              "height": 0.0206
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "we found caspase-3 to become activated in cells that were intoxicated with full length or truncated functional GAP domain of ExoS, but not when they were untreated or intoxicated with inactive forms of ExoS/GAP (Fig. 4).",
+          "page_number": 4,
+          "box": {
+            "x": 0.2581,
+            "y": 0.8814,
+            "width": 0.6771,
+            "height": 0.0462
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.8814,
+              "width": 0.4241,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.8942,
+              "width": 0.6771,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.907,
+              "width": 0.2585,
+              "height": 0.0206
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Each experiment was repeated at least 3 times and a representative blot of each is shown",
+          "page_number": 6,
+          "box": {
+            "x": 0.2581,
+            "y": 0.5815,
+            "width": 0.6703,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.4989,
+              "y": 0.5815,
+              "width": 0.4295,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.5943,
+              "width": 0.1134,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6145893-C4",
+    "paper_id": "PMC6145893",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41598-018-32491-2",
+    "pmid": "30232373",
+    "pmcid": "PMC6145893",
+    "title": "Pseudomonas aeruginosa ExoS Induces Intrinsic Apoptosis in Target Host Cells in a Manner That is Dependent on its GAP Domain Activity",
+    "authors": [
+      "Amber Kaminski",
+      "Kajal H. Gupta",
+      "Josef W. Goldufsky",
+      "HaWon Lee",
+      "Vineet Gupta",
+      "Sasha H. Shafikhani"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2018-09-19",
+    "pub_year": 2018,
+    "effector_names": [
+      "ExoS"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa strain PA103ΔUΔT",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell bacterial infection",
+      "HeLa cell transient transfection (pIRES2-EGFP)"
+    ],
+    "host_targets_or_substrates": [
+      "caspase-9",
+      "caspase-3"
+    ],
+    "biochemical_activity_or_function": "Caspase-9- and caspase-3-dependent intrinsic apoptotic cell death",
+    "experimental_methods": [
+      "time-lapse immunofluorescence videomicroscopy (PI uptake)",
+      "chemical caspase inhibition (Z-LEHD-FMK, Z-DEVD-FMK)"
+    ],
+    "key_claim": "ExoS/GAP triggers intrinsic apoptotic cytotoxicity starting ~12 h and peaking at 18-20 h post-infection (and upon transfection with pExoS (G+A-) or pExoS (G+)), which is substantially blocked by caspase-9 (Z-LEHD-FMK) and caspase-3 (Z-DEVD-FMK) specific inhibitors.",
+    "quantitative_or_control_evidence": "60 uM Z-LEHD-FMK or 60 uM Z-DEVD-FMK; images collected every 15 min for 20 h (n=3 independent experiments, One-way ANOVA); transfection cell death compared to pExoS (G-A-), pExoS (G-), and pGFP (*p<0.01, Student's t-test).",
+    "section_locator": "Results, Figures 5A-B and 6A-B, Methods, pages 6-9, 12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6145893",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6145893/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "pre-treatment with caspase-9 or caspase-3 specific inhibitors substantially protected against ExoS/GAP-induced cytotoxicity in HeLa cells (Fig. 5, Movie S1C,D)",
+      "fields": {
+        "key_claim": {
+          "target_text": "pre-treatment with caspase-9 or caspase-3 specific inhibitors substantially protected against ExoS/GAP-induced cytotoxicity in HeLa cells (Fig. 5, Movie S1C,D)",
+          "page_number": 6,
+          "box": {
+            "x": 0.2581,
+            "y": 0.8175,
+            "width": 0.6771,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.3371,
+              "y": 0.8175,
+              "width": 0.5981,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.8303,
+              "width": 0.3827,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "ExoS/GAP-expressing P. aeruginosa strain",
+          "normalized": [
+            "ExoS"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.3497,
+            "y": 0.7918,
+            "width": 0.2701,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.3497,
+              "y": 0.7918,
+              "width": 0.2701,
+              "height": 0.0208
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "P. aeruginosa strain",
+          "normalized": "Pseudomonas aeruginosa strain PA103ΔUΔT",
+          "page_number": 6,
+          "box": {
+            "x": 0.49,
+            "y": 0.7918,
+            "width": 0.1298,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.49,
+              "y": 0.7918,
+              "width": 0.1298,
+              "height": 0.0208
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Z-LEHD-FMK (caspase-9 specific inhibitor) or Z-DEVD-FMK (caspase-3 specific inhibitor)",
+          "normalized": [
+            "caspase-9",
+            "caspase-3"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.2581,
+            "y": 0.7408,
+            "width": 0.6772,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.5241,
+              "y": 0.7408,
+              "width": 0.4112,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.7536,
+              "width": 0.1989,
+              "height": 0.0206
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "ExoS/GAP-induced cytotoxicity is dependent on caspase-9 activity (Fig. 6A,B, Movie S2E,F).",
+          "page_number": 7,
+          "box": {
+            "x": 0.2581,
+            "y": 0.7555,
+            "width": 0.6773,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.7375,
+              "y": 0.7555,
+              "width": 0.1979,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.7683,
+              "width": 0.3619,
+              "height": 0.0206
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "significant cytotoxicity which began ~12h after infection and peaked at 18–20h post-infection (Fig. 5, Movie S1A,B).",
+          "page_number": 6,
+          "box": {
+            "x": 0.2872,
+            "y": 0.8047,
+            "width": 0.648,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2872,
+              "y": 0.8047,
+              "width": 0.648,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6145893-C5",
+    "paper_id": "PMC6145893",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41598-018-32491-2",
+    "pmid": "30232373",
+    "pmcid": "PMC6145893",
+    "title": "Pseudomonas aeruginosa ExoS Induces Intrinsic Apoptosis in Target Host Cells in a Manner That is Dependent on its GAP Domain Activity",
+    "authors": [
+      "Amber Kaminski",
+      "Kajal H. Gupta",
+      "Josef W. Goldufsky",
+      "HaWon Lee",
+      "Vineet Gupta",
+      "Sasha H. Shafikhani"
+    ],
+    "journal": "Scientific Reports",
+    "pub_date": "2018-09-19",
+    "pub_year": 2018,
+    "effector_names": [
+      "ExoS"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa strains PA103ΔUΔT and PAKΔSΔT",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell bacterial infection (PA103 and native exoS PAK backgrounds)"
+    ],
+    "host_targets_or_substrates": [
+      "mitochondria",
+      "cytochrome c"
+    ],
+    "biochemical_activity_or_function": "Additive late-phase GAP-domain cytotoxicity (15-20 h) complementing early ADPRT-domain cytotoxicity (<=10 h)",
+    "experimental_methods": [
+      "time-lapse immunofluorescence videomicroscopy (PI uptake)",
+      "subcellular fractionation",
+      "immunoblotting"
+    ],
+    "key_claim": "In both surrogate PA103ΔUΔT and native exoS-encoding PAKΔSΔT strains, full-length ExoS induces greater total cytotoxicity than either domain alone; 5 h cytotoxicity represents only 17.9% (PA103) and 18.3% (PAK) of peak 20 h cell death, with ADPRT dominating early (<=10 h) and GAP dominating late (15-20 h) and driving cytosolic cytochrome c release in PAK.",
+    "quantitative_or_control_evidence": "5 h vs 20 h total ExoS cytotoxicity: 17.9% in PA103 and 18.3% in PAK (n=3 independent experiments, One-way ANOVA); double mutant (G-A-) and T3SS mutant (pscJ) produced minimal cytotoxicity in both backgrounds.",
+    "section_locator": "Results, Figures 7A-B and 8A-C, pages 8-11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC6145893",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6145893/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "ExoS-induced cytotoxicity at the 5h timepoint (the timepoint at which ExoS-induced cytotoxicity was assessed in prior studies28,29), only accounted for 17.9% of total ExoS-induced cell death which occurred maximally at the 20h timepoint after infection (Fig. 7B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "ExoS-induced cytotoxicity at the 5h timepoint (the timepoint at which ExoS-induced cytotoxicity was assessed in prior studies28,29), only accounted for 17.9% of total ExoS-induced cell death which occurred maximally at the 20h timepoint after infection (Fig. 7B).",
+          "page_number": 8,
+          "box": {
+            "x": 0.2581,
+            "y": 0.6731,
+            "width": 0.6772,
+            "height": 0.0462
+          },
+          "rects": [
+            {
+              "x": 0.5083,
+              "y": 0.6731,
+              "width": 0.4268,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.6859,
+              "width": 0.6772,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.6987,
+              "width": 0.4735,
+              "height": 0.0206
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "ExoS",
+          "normalized": [
+            "ExoS"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.5499,
+            "y": 0.7805,
+            "width": 0.0445,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5499,
+              "y": 0.7805,
+              "width": 0.0445,
+              "height": 0.0206
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "PAK strains",
+          "normalized": "Pseudomonas aeruginosa strains PA103ΔUΔT and PAKΔSΔT",
+          "page_number": 8,
+          "box": {
+            "x": 0.646,
+            "y": 0.8929,
+            "width": 0.0812,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.646,
+              "y": 0.8929,
+              "width": 0.0812,
+              "height": 0.0206
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "cytochrome c",
+          "normalized": [
+            "mitochondria",
+            "cytochrome c"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.5059,
+            "y": 0.742,
+            "width": 0.0868,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.5059,
+              "y": 0.742,
+              "width": 0.0868,
+              "height": 0.0208
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "ExoS/ADPRT-induced cytotoxicity was significantly higher than the GAP-induced cytotoxicity at earlier timepoints within the first 10h post-infection, while the ExoS/GAP domain activity caused significantly more cytotoxicity than the ADPRT domain at later timepoints (15–20 h post infection)",
+          "page_number": 8,
+          "box": {
+            "x": 0.2581,
+            "y": 0.7114,
+            "width": 0.677,
+            "height": 0.0462
+          },
+          "rects": [
+            {
+              "x": 0.2581,
+              "y": 0.7114,
+              "width": 0.677,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.7242,
+              "width": 0.6768,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.737,
+              "width": 0.3289,
+              "height": 0.0206
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "ExoS-induced cytotoxicity at the 5h timepoint accounted for only 18.3% of total cytotoxicity associated with ExoS which reached its maximum at 18–20h post-infection (Fig. 8A,B).",
+          "page_number": 9,
+          "box": {
+            "x": 0.2581,
+            "y": 0.7932,
+            "width": 0.6769,
+            "height": 0.0334
+          },
+          "rects": [
+            {
+              "x": 0.2581,
+              "y": 0.7932,
+              "width": 0.6769,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2581,
+              "y": 0.806,
+              "width": 0.4085,
+              "height": 0.0206
+            }
+          ]
+        }
+      }
+    }
+  }
+]

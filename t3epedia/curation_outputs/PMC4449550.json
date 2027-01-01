@@ -1,0 +1,876 @@
+[
+  {
+    "claim_id": "PMC4449550-C1",
+    "paper_id": "PMC4449550",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/jxb/erv147",
+    "pmid": "25873668",
+    "pmcid": "PMC4449550",
+    "title": "Pepper aldehyde dehydrogenase CaALDH1 interacts with Xanthomonas effector AvrBsT and promotes effector-triggered cell death and defence responses.",
+    "authors": [
+      "Nak Hyun Kim",
+      "Byung Kook Hwang"
+    ],
+    "journal": "Journal of Experimental Botany",
+    "pub_date": "2015-04-06",
+    "pub_year": 2015,
+    "effector_names": [
+      "AvrBsT"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid",
+      "Nicotiana benthamiana transient expression"
+    ],
+    "host_targets_or_substrates": [
+      "CaALDH1"
+    ],
+    "biochemical_activity_or_function": "Cytoplasmic physical interaction between T3SS effector AvrBsT and pepper aldehyde dehydrogenase CaALDH1.",
+    "experimental_methods": [
+      "yeast two-hybrid screening",
+      "reciprocal yeast two-hybrid",
+      "co-immunoprecipitation",
+      "BiFC",
+      "confocal microscopy",
+      "immunoblot"
+    ],
+    "key_claim": "Xanthomonas campestris pv. vesicatoria effector AvrBsT physically interacts with pepper aldehyde dehydrogenase CaALDH1 in yeast and in the cytoplasm of Nicotiana benthamiana leaves.",
+    "quantitative_or_control_evidence": "Reciprocal AD-AvrBsT/BD-CaALDH1 and BD-AvrBsT/AD-CaALDH1 pairs grew on SD-AHLT selection media (~50,000 yeast colonies screened); Lam/p53 with SV40-T negative/positive controls; bZIP63:YFP nuclear positive control; co-IP and BiFC confirmed cytoplasmic (non-nuclear) interaction.",
+    "section_locator": "Results, Figure 1A-D, pages 4-5; Materials and methods, page 3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC4449550",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4449550/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "the co-IP analysis indicated that CaALDH1:HA physically interacted with AvrBsT:cMyc in planta.",
+      "fields": {
+        "key_claim": {
+          "target_text": "CaALDH1 and AvrBsT interact with each other in the plant cytoplasm.",
+          "page_number": 4,
+          "box": {
+            "x": 0.556,
+            "y": 0.7915,
+            "width": 0.4368,
+            "height": 0.0355
+          },
+          "rects": [
+            {
+              "x": 0.9057,
+              "y": 0.7915,
+              "width": 0.0871,
+              "height": 0.0201
+            },
+            {
+              "x": 0.556,
+              "y": 0.8069,
+              "width": 0.4368,
+              "height": 0.0201
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrBsT",
+          "normalized": [
+            "AvrBsT"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5876,
+            "y": 0.8069,
+            "width": 0.0615,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.5876,
+              "y": 0.8069,
+              "width": 0.0615,
+              "height": 0.0201
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas campestris pv. vesicatoria (Xcv)",
+          "normalized": "Xanthomonas campestris pv. vesicatoria",
+          "page_number": 2,
+          "box": {
+            "x": 0.1226,
+            "y": 0.405,
+            "width": 0.3225,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.1226,
+              "y": 0.405,
+              "width": 0.3225,
+              "height": 0.0201
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "CaALDH1",
+          "normalized": [
+            "CaALDH1"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.9057,
+            "y": 0.7915,
+            "width": 0.0871,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.9057,
+              "y": 0.7915,
+              "width": 0.0871,
+              "height": 0.0201
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "AD-AvrBsT and BD- CaALDH1 interacted with each other and grew on selection media, as did BD-AvrBsT and AD-CaALDH1",
+          "page_number": 4,
+          "box": {
+            "x": 0.556,
+            "y": 0.4668,
+            "width": 0.4367,
+            "height": 0.0355
+          },
+          "rects": [
+            {
+              "x": 0.556,
+              "y": 0.4668,
+              "width": 0.4367,
+              "height": 0.0201
+            },
+            {
+              "x": 0.556,
+              "y": 0.4823,
+              "width": 0.2801,
+              "height": 0.0201
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4449550-C2",
+    "paper_id": "PMC4449550",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/jxb/erv147",
+    "pmid": "25873668",
+    "pmcid": "PMC4449550",
+    "title": "Pepper aldehyde dehydrogenase CaALDH1 interacts with Xanthomonas effector AvrBsT and promotes effector-triggered cell death and defence responses.",
+    "authors": [
+      "Nak Hyun Kim",
+      "Byung Kook Hwang"
+    ],
+    "journal": "Journal of Experimental Botany",
+    "pub_date": "2015-04-06",
+    "pub_year": 2015,
+    "effector_names": [
+      "AvrBsT"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain Ds1 (avrBsT)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "native host infection"
+    ],
+    "host_targets_or_substrates": [
+      "CaALDH1"
+    ],
+    "biochemical_activity_or_function": "AvrBsT-dependent transcriptional induction of host CaALDH1 during incompatible infection of pepper leaves.",
+    "experimental_methods": [
+      "RNA gel blot analysis",
+      "pathogen infiltration"
+    ],
+    "key_claim": "CaALDH1 transcript expression in pepper leaves is specifically and strongly induced during incompatible infection with avirulent Xcv Ds1 (avrBsT), from 5 to 25 h post-inoculation, but is undetectable during mock or virulent Xcv Ds1 (EV) infection.",
+    "quantitative_or_control_evidence": "Expression distinctly increased at 5 h and remained elevated through 25 h post-inoculation with Xcv Ds1 (avrBsT), versus undetectable signal in mock (10 mM MgCl2) and virulent Ds1 (EV) controls across 1-25 h; rRNA loading control.",
+    "section_locator": "Results, Figure 2, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC4449550",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4449550/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "CaALDH1 expression was strongly induced in pepper leaves during avirulent Xcv Ds1 (avrBsT) infection",
+      "fields": {
+        "key_claim": {
+          "target_text": "CaALDH1 expression was strongly induced in pepper leaves during avirulent Xcv Ds1 (avrBsT) infection",
+          "page_number": 5,
+          "box": {
+            "x": 0.5522,
+            "y": 0.0743,
+            "width": 0.4368,
+            "height": 0.0356
+          },
+          "rects": [
+            {
+              "x": 0.5897,
+              "y": 0.0743,
+              "width": 0.3994,
+              "height": 0.0201
+            },
+            {
+              "x": 0.5522,
+              "y": 0.0897,
+              "width": 0.3923,
+              "height": 0.0201
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "avrBsT",
+          "normalized": [
+            "AvrBsT"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.9314,
+            "y": 0.1672,
+            "width": 0.0591,
+            "height": 0.02
+          },
+          "rects": [
+            {
+              "x": 0.9314,
+              "y": 0.1672,
+              "width": 0.0591,
+              "height": 0.02
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "avirulent Xcv Ds1 (avrBsT)",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain Ds1 (avrBsT)",
+          "page_number": 5,
+          "box": {
+            "x": 0.6212,
+            "y": 0.167,
+            "width": 0.2045,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.6212,
+              "y": 0.167,
+              "width": 0.2045,
+              "height": 0.0201
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "CaALDH1",
+          "normalized": [
+            "CaALDH1"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.5897,
+            "y": 0.0744,
+            "width": 0.0853,
+            "height": 0.02
+          },
+          "rects": [
+            {
+              "x": 0.5897,
+              "y": 0.0744,
+              "width": 0.0853,
+              "height": 0.02
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "CaALDH1 expression distinctly increased 5h after inoculation, and the high expression level was maintained up to 25h after",
+          "page_number": 5,
+          "box": {
+            "x": 0.5522,
+            "y": 0.1208,
+            "width": 0.4368,
+            "height": 0.0508
+          },
+          "rects": [
+            {
+              "x": 0.9036,
+              "y": 0.1208,
+              "width": 0.0853,
+              "height": 0.02
+            },
+            {
+              "x": 0.5522,
+              "y": 0.1361,
+              "width": 0.4368,
+              "height": 0.0201
+            },
+            {
+              "x": 0.5522,
+              "y": 0.1516,
+              "width": 0.375,
+              "height": 0.0201
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4449550-C3",
+    "paper_id": "PMC4449550",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/jxb/erv147",
+    "pmid": "25873668",
+    "pmcid": "PMC4449550",
+    "title": "Pepper aldehyde dehydrogenase CaALDH1 interacts with Xanthomonas effector AvrBsT and promotes effector-triggered cell death and defence responses.",
+    "authors": [
+      "Nak Hyun Kim",
+      "Byung Kook Hwang"
+    ],
+    "journal": "Journal of Experimental Botany",
+    "pub_date": "2015-04-06",
+    "pub_year": 2015,
+    "effector_names": [
+      "AvrBsT"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression"
+    ],
+    "host_targets_or_substrates": [
+      "CaALDH1"
+    ],
+    "biochemical_activity_or_function": "CaALDH1 catalytic activity specifically promotes AvrBsT-triggered hypersensitive cell death (but not Bax-triggered cell death) in N. benthamiana.",
+    "experimental_methods": [
+      "Agrobacterium-mediated transient expression",
+      "site-directed mutagenesis",
+      "electrolyte leakage assay",
+      "immunoblot"
+    ],
+    "key_claim": "Transient co-expression of wild-type CaALDH1 with low-titer avrBsT (OD600=0.05) strongly accelerates cell death and electrolyte leakage in N. benthamiana leaves, whereas catalytically inactive CaALDH1-E267A or CaALDH1-C301A mutants and co-expression with Bax (OD600=0.05) do not.",
+    "quantitative_or_control_evidence": "Co-infiltration at OD600=0.05/0.05 yielded elevated cell death score (~2 vs <1 for avrBsT alone, ~3 for avrBsT OD600=0.2; LSD P<0.05, n=3 independent experiments) and high electrolyte leakage at 24 and 48 hai; E267A/C301A mutants and CaALDH1/Bax stayed low; immunoblots verified expression of all constructs.",
+    "section_locator": "Results, Figure 4A-C, pages 5-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC4449550",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4449550/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Co-expression of avrBsT or Bax with CaALDH1-E267A or CaALDH1-C301A (inactive mutations of CaALDH1) did not produce severe cell death",
+      "fields": {
+        "key_claim": {
+          "target_text": "leaf tissues co-expressing CaALDH1 with avrBsT, but not with Bax, at the low titers (OD600=0.05) exhibited high levels of electrolyte leakage",
+          "page_number": 6,
+          "box": {
+            "x": 0.1059,
+            "y": 0.696,
+            "width": 0.4368,
+            "height": 0.051
+          },
+          "rects": [
+            {
+              "x": 0.3504,
+              "y": 0.696,
+              "width": 0.1922,
+              "height": 0.0201
+            },
+            {
+              "x": 0.1059,
+              "y": 0.7114,
+              "width": 0.4367,
+              "height": 0.0201
+            },
+            {
+              "x": 0.1059,
+              "y": 0.7269,
+              "width": 0.4368,
+              "height": 0.0201
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "avrBsT",
+          "normalized": [
+            "AvrBsT"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.3875,
+            "y": 0.5106,
+            "width": 0.0591,
+            "height": 0.02
+          },
+          "rects": [
+            {
+              "x": 0.3875,
+              "y": 0.5106,
+              "width": 0.0591,
+              "height": 0.02
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas campestris pv. vesicatoria (Xcv)",
+          "normalized": "Xanthomonas campestris pv. vesicatoria",
+          "page_number": 2,
+          "box": {
+            "x": 0.1226,
+            "y": 0.405,
+            "width": 0.3225,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.1226,
+              "y": 0.405,
+              "width": 0.3225,
+              "height": 0.0201
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "CaALDH1",
+          "normalized": [
+            "CaALDH1"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.885,
+            "y": 0.4963,
+            "width": 0.0853,
+            "height": 0.02
+          },
+          "rects": [
+            {
+              "x": 0.885,
+              "y": 0.4963,
+              "width": 0.0853,
+              "height": 0.02
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Co-expression of avrBsT or Bax with CaALDH1-E267A or CaALDH1-C301A (inactive mutations of CaALDH1) did not produce severe cell death",
+          "page_number": 6,
+          "box": {
+            "x": 0.1059,
+            "y": 0.5104,
+            "width": 0.4368,
+            "height": 0.051
+          },
+          "rects": [
+            {
+              "x": 0.2557,
+              "y": 0.5104,
+              "width": 0.287,
+              "height": 0.0201
+            },
+            {
+              "x": 0.1059,
+              "y": 0.5259,
+              "width": 0.4368,
+              "height": 0.0201
+            },
+            {
+              "x": 0.1059,
+              "y": 0.5414,
+              "width": 0.3437,
+              "height": 0.0201
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4449550-C4",
+    "paper_id": "PMC4449550",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/jxb/erv147",
+    "pmid": "25873668",
+    "pmcid": "PMC4449550",
+    "title": "Pepper aldehyde dehydrogenase CaALDH1 interacts with Xanthomonas effector AvrBsT and promotes effector-triggered cell death and defence responses.",
+    "authors": [
+      "Nak Hyun Kim",
+      "Byung Kook Hwang"
+    ],
+    "journal": "Journal of Experimental Botany",
+    "pub_date": "2015-04-06",
+    "pub_year": 2015,
+    "effector_names": [
+      "AvrBsT"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana transient expression",
+      "in planta crude extract enzyme assay"
+    ],
+    "host_targets_or_substrates": [
+      "CaALDH1",
+      "acetaldehyde"
+    ],
+    "biochemical_activity_or_function": "NAD+-dependent aldehyde dehydrogenase activity of CaALDH1 assayed on acetaldehyde substrate in N. benthamiana leaf extracts.",
+    "experimental_methods": [
+      "Agrobacterium-mediated transient expression",
+      "aldehyde dehydrogenase fluorescence activity assay",
+      "site-directed mutagenesis"
+    ],
+    "key_claim": "Transient CaALDH1 expression increases ALDH activity 3-fold in N. benthamiana leaves, and co-expression of CaALDH1 with low-titer avrBsT (OD600=0.05) elevates ALDH activity 2-fold at 24 h post-infiltration, whereas inactive CaALDH1-E267A or CaALDH1-C301A mutants do not increase ALDH activity.",
+    "quantitative_or_control_evidence": "At 24 hai vs empty vector: CaALDH1 (OD600=0.2) 3-fold increase; avrBsT+CaALDH1 (OD600=0.05 each) 2-fold increase (comparable to avrBsT OD600=0.2); E267A and C301A co-expressions with avrBsT did not affect ALDH activity.",
+    "section_locator": "Results, Figure 5A-B, pages 6 and 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC4449550",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4449550/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "avrBsT and CaALDH1 co-expression (OD600=0.05) caused a 2-fold increase in ALDH activity 24h after agroinfiltration",
+      "fields": {
+        "key_claim": {
+          "target_text": "avrBsT and CaALDH1 co-expression (OD600=0.05) caused a 2-fold increase in ALDH activity 24h after agroinfiltration",
+          "page_number": 6,
+          "box": {
+            "x": 0.556,
+            "y": 0.357,
+            "width": 0.4368,
+            "height": 0.051
+          },
+          "rects": [
+            {
+              "x": 0.7151,
+              "y": 0.357,
+              "width": 0.2777,
+              "height": 0.0201
+            },
+            {
+              "x": 0.556,
+              "y": 0.3725,
+              "width": 0.4368,
+              "height": 0.0201
+            },
+            {
+              "x": 0.556,
+              "y": 0.3879,
+              "width": 0.1919,
+              "height": 0.0201
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "avrBsT",
+          "normalized": [
+            "AvrBsT"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.8187,
+            "y": 0.249,
+            "width": 0.0591,
+            "height": 0.02
+          },
+          "rects": [
+            {
+              "x": 0.8187,
+              "y": 0.249,
+              "width": 0.0591,
+              "height": 0.02
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas campestris pv. vesicatoria (Xcv)",
+          "normalized": "Xanthomonas campestris pv. vesicatoria",
+          "page_number": 2,
+          "box": {
+            "x": 0.1226,
+            "y": 0.405,
+            "width": 0.3225,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.1226,
+              "y": 0.405,
+              "width": 0.3225,
+              "height": 0.0201
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "acetaldehyde",
+          "normalized": [
+            "acetaldehyde"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.7293,
+            "y": 0.6538,
+            "width": 0.0958,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.7293,
+              "y": 0.6538,
+              "width": 0.0958,
+              "height": 0.0201
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "caused a 3-fold increase in ALDH activity compared to that of the empty vector control 24h after",
+          "page_number": 6,
+          "box": {
+            "x": 0.556,
+            "y": 0.2952,
+            "width": 0.4368,
+            "height": 0.0355
+          },
+          "rects": [
+            {
+              "x": 0.6602,
+              "y": 0.2952,
+              "width": 0.3326,
+              "height": 0.0201
+            },
+            {
+              "x": 0.556,
+              "y": 0.3106,
+              "width": 0.3957,
+              "height": 0.0201
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4449550-C5",
+    "paper_id": "PMC4449550",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/jxb/erv147",
+    "pmid": "25873668",
+    "pmcid": "PMC4449550",
+    "title": "Pepper aldehyde dehydrogenase CaALDH1 interacts with Xanthomonas effector AvrBsT and promotes effector-triggered cell death and defence responses.",
+    "authors": [
+      "Nak Hyun Kim",
+      "Byung Kook Hwang"
+    ],
+    "journal": "Journal of Experimental Botany",
+    "pub_date": "2015-04-06",
+    "pub_year": 2015,
+    "effector_names": [
+      "AvrBsT"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain Ds1 (avrBsT)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "native host infection",
+      "virus-induced gene silencing (TRV-VIGS)"
+    ],
+    "host_targets_or_substrates": [
+      "CaALDH1"
+    ],
+    "biochemical_activity_or_function": "Required host factor for AvrBsT-triggered HR cell death, H2O2 burst, SA-dependent defence gene expression, and resistance to Xcv in pepper.",
+    "experimental_methods": [
+      "TRV-VIGS",
+      "bacterial growth assay",
+      "DAB staining",
+      "xylenol orange H2O2 assay",
+      "trypan blue staining",
+      "electrolyte leakage assay",
+      "ALDH activity assay",
+      "qRT-PCR"
+    ],
+    "key_claim": "TRV-VIGS silencing of CaALDH1 in pepper impairs AvrBsT-mediated resistance, increasing avirulent Xcv Ds1 (avrBsT) growth approximately 7-fold at 3 days post-inoculation and significantly reducing HR cell death, electrolyte leakage, H2O2 accumulation, ALDH activity, and CaPR1/CaPR10 (but not CaDEF1) induction.",
+    "quantitative_or_control_evidence": "Avirulent Xcv Ds1 (avrBsT) bacterial growth was ~7-fold higher in TRV:CaALDH1 vs TRV:00 pepper leaves at 3 dai (t-test P<0.05; n=3 independent experiments, 4 replicates each); significant reductions in H2O2, electrolyte leakage, ALDH activity (6-24 hpi), and CaPR1/CaPR10 transcripts.",
+    "section_locator": "Results, Figures 6-8, pages 6-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC4449550",
+      "license": "CC BY",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4449550/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Avirulent Xcv Ds1 (avrBsT) growth in CaALDH1-silenced leaves was approximately 7-fold higher than that in non-silenced (TRV:00) leaves three days after inoculation",
+      "fields": {
+        "key_claim": {
+          "target_text": "Avirulent Xcv Ds1 (avrBsT) growth in CaALDH1-silenced leaves was approximately 7-fold higher than that in non-silenced (TRV:00) leaves three days after inoculation",
+          "page_number": 7,
+          "box": {
+            "x": 0.1021,
+            "y": 0.7891,
+            "width": 0.4368,
+            "height": 0.0664
+          },
+          "rects": [
+            {
+              "x": 0.3384,
+              "y": 0.7891,
+              "width": 0.2005,
+              "height": 0.0201
+            },
+            {
+              "x": 0.1021,
+              "y": 0.8046,
+              "width": 0.4367,
+              "height": 0.0201
+            },
+            {
+              "x": 0.1021,
+              "y": 0.8201,
+              "width": 0.4368,
+              "height": 0.0201
+            },
+            {
+              "x": 0.1021,
+              "y": 0.8355,
+              "width": 0.1607,
+              "height": 0.0201
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "avrBsT",
+          "normalized": [
+            "AvrBsT"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.4701,
+            "y": 0.7891,
+            "width": 0.0687,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.4701,
+              "y": 0.7891,
+              "width": 0.0687,
+              "height": 0.0201
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Avirulent Xcv Ds1 (avrBsT)",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain Ds1 (avrBsT)",
+          "page_number": 7,
+          "box": {
+            "x": 0.3384,
+            "y": 0.7891,
+            "width": 0.2005,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.3384,
+              "y": 0.7891,
+              "width": 0.2005,
+              "height": 0.0201
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "CaALDH1",
+          "normalized": [
+            "CaALDH1"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.2023,
+            "y": 0.6724,
+            "width": 0.0647,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.6724,
+              "width": 0.0647,
+              "height": 0.0172
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "approximately 7-fold higher than that in non-silenced (TRV:00) leaves three days after inoculation",
+          "page_number": 7,
+          "box": {
+            "x": 0.1021,
+            "y": 0.8046,
+            "width": 0.4368,
+            "height": 0.051
+          },
+          "rects": [
+            {
+              "x": 0.431,
+              "y": 0.8046,
+              "width": 0.1078,
+              "height": 0.0201
+            },
+            {
+              "x": 0.1021,
+              "y": 0.8201,
+              "width": 0.4368,
+              "height": 0.0201
+            },
+            {
+              "x": 0.1021,
+              "y": 0.8355,
+              "width": 0.1607,
+              "height": 0.0201
+            }
+          ]
+        }
+      }
+    }
+  }
+]

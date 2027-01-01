@@ -1,0 +1,889 @@
+[
+  {
+    "claim_id": "PMC3338577-C1",
+    "paper_id": "PMC3338577",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0036019",
+    "pmid": "22563435",
+    "pmcid": "PMC3338577",
+    "title": "YopJ-Induced Caspase-1 Activation in Yersinia-Infected Macrophages: Independent of Apoptosis, Linked to Necrosis, Dispensable for Innate Host Defense",
+    "authors": [
+      "Ying Zheng",
+      "Sarit Lilo",
+      "Patricio Mena",
+      "James B. Bliska"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2012-04-26",
+    "pub_year": 2012,
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pestis KIM5",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Rattus norvegicus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "primary murine bone marrow-derived macrophage (BMDM) infection (MOI 10)",
+      "Bax/Bak double-knockout C57BL/6 BMDMs",
+      "pharmacological caspase-8 inhibition (Z-IETD)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Induces macrophage cell death and IL-1β secretion independently of caspase-3/7, PARP cleavage, caspase-8, and mitochondrial Bax/Bak apoptosis signaling",
+    "experimental_methods": [
+      "Caspase-Glo 3/7 assay",
+      "PARP immunoblotting",
+      "LDH release assay",
+      "IL-1β ELISA",
+      "inhibitor assay (40 μM Z-IETD)"
+    ],
+    "key_claim": "During low-MOI infection of murine BMDMs with Yersinia pestis KIM5, YopJKIM-induced cell death and IL-1β secretion occur without significant caspase-3/7 activation or PARP cleavage and are unaffected by Bax/Bak deficiency or caspase-8 inhibition with Z-IETD.",
+    "quantitative_or_control_evidence": "Three independent experiments each; caspase-3/7 activity at 4, 8, 12, and 24 h not significantly different from uninfected or YopJC172A controls (two-way ANOVA); 86 kDa cleaved PARP detected in 1 μM staurosporine control but absent in KIM5 lysates; no significant difference in LDH or IL-1β between Bax−/−Bak−/− and Bax+/−Bak+/− BMDMs at 24 h; 40 μM Z-IETD blocked LPS/MG-132 control death but did not reduce KIM5 LDH or IL-1β at 8 or 24 h.",
+    "section_locator": "Results, Figures 1-3, pages 3-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC3338577",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3338577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "IETD treatment did not significantly reduce macrophage death or IL-1b secretion after 8 or 24 hours of infection with KIM5 (Figure 3A and B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "IETD treatment did not significantly reduce macrophage death or IL-1b secretion after 8 or 24 hours of infection with KIM5 (Figure 3A and B).",
+          "page_number": 3,
+          "box": {
+            "x": 0.5114,
+            "y": 0.6799,
+            "width": 0.3988,
+            "height": 0.0425
+          },
+          "rects": [
+            {
+              "x": 0.6188,
+              "y": 0.6799,
+              "width": 0.2896,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6929,
+              "width": 0.3988,
+              "height": 0.016
+            },
+            {
+              "x": 0.5114,
+              "y": 0.7069,
+              "width": 0.2627,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "YopJKIM",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5114,
+            "y": 0.6969,
+            "width": 0.1108,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.6969,
+              "width": 0.1108,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "The Y. pestis strains used in this study, KIM5 and KIM5 expressing YopJC172A",
+          "normalized": "Yersinia pestis KIM5",
+          "page_number": 12,
+          "box": {
+            "x": 0.0916,
+            "y": 0.2507,
+            "width": 0.3971,
+            "height": 0.029
+          },
+          "rects": [
+            {
+              "x": 0.1062,
+              "y": 0.2507,
+              "width": 0.3825,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0916,
+              "y": 0.2643,
+              "width": 0.1387,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The 86 kDa cleaved PARP (c-PARP) fragment was not detected lysates of KIM5-infected cells, but it was seen in staurosporin-treated cell lysates (Figure 1B).",
+          "page_number": 3,
+          "box": {
+            "x": 0.0915,
+            "y": 0.5653,
+            "width": 0.3971,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.3161,
+              "y": 0.5653,
+              "width": 0.1726,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.5785,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.5918,
+              "width": 0.397,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3338577-C2",
+    "paper_id": "PMC3338577",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0036019",
+    "pmid": "22563435",
+    "pmcid": "PMC3338577",
+    "title": "YopJ-Induced Caspase-1 Activation in Yersinia-Infected Macrophages: Independent of Apoptosis, Linked to Necrosis, Dispensable for Innate Host Defense",
+    "authors": [
+      "Ying Zheng",
+      "Sarit Lilo",
+      "Patricio Mena",
+      "James B. Bliska"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2012-04-26",
+    "pub_year": 2012,
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pestis KIM5",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Rattus norvegicus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "primary murine BMDM infection (MOI 10)",
+      "fluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "caspase-1",
+      "HMGB1"
+    ],
+    "biochemical_activity_or_function": "Triggers necrotic macrophage death with HMGB1 release and co-localized active caspase-1 staining requiring YopJ catalytic residue Cys172",
+    "experimental_methods": [
+      "Annexin V/propidium iodide staining",
+      "HMGB1 immunoblotting",
+      "FAM-YVAD-FMK active caspase-1 and PI fluorescence microscopy"
+    ],
+    "key_claim": "KIM5-infected macrophages display necrotic membrane-permeability features including increasing Annexin V/PI double positivity and catalytic-activity-dependent HMGB1 release, and active caspase-1 co-localizes with PI-positive necrotic macrophages.",
+    "quantitative_or_control_evidence": "Annexin V single-positive cells ~11% (8 h) declining to 8% (12 h), Annexin V/PI double-positive cells ~13% (8 h) increasing to 17% (12 h), n = 3 independent experiments; HMGB1 released into 24 h supernatants with WT YopJKIM but not catalytically inactive YopJC172A; at 9 h, percentages of active caspase-1+, PI+, and double-positive BMDMs were not significantly different (~100-300 cells/field, 3 fields, n = 3).",
+    "section_locator": "Results, Figures 4-6, pages 4 and 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC3338577",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3338577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "HMGB1 was released from macrophages infected with Y. pestis expressing YopJKIM but not YopJC172A (lanes 3 and 4, respectively).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The percentages of KIM5-infected macrophages that were caspase-1 positive, PI positive and double positive were not significantly different (Figure 6B)",
+          "page_number": 4,
+          "box": {
+            "x": 0.5114,
+            "y": 0.1018,
+            "width": 0.3972,
+            "height": 0.0554
+          },
+          "rects": [
+            {
+              "x": 0.8777,
+              "y": 0.1018,
+              "width": 0.0307,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5114,
+              "y": 0.1151,
+              "width": 0.3972,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.1284,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.1418,
+              "width": 0.1328,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "YopJKIM",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5114,
+            "y": 0.6969,
+            "width": 0.1108,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.6969,
+              "width": 0.1108,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "The Y. pestis strains used in this study, KIM5 and KIM5 expressing YopJC172A",
+          "normalized": "Yersinia pestis KIM5",
+          "page_number": 12,
+          "box": {
+            "x": 0.0916,
+            "y": 0.2507,
+            "width": 0.3971,
+            "height": 0.029
+          },
+          "rects": [
+            {
+              "x": 0.1062,
+              "y": 0.2507,
+              "width": 0.3825,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0916,
+              "y": 0.2643,
+              "width": 0.1387,
+              "height": 0.0154
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "HMGB1",
+          "normalized": [
+            "caspase-1",
+            "HMGB1"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.1829,
+            "y": 0.6924,
+            "width": 0.0594,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.1829,
+              "y": 0.6924,
+              "width": 0.0594,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The number of Annexin V single positive cells (,11% at 8 hr) declined slightly to 8% of total by 12 hr post infection. The double positive population (,13% at 8 hr) increased with time to reach 17% of total by 12 hr (Figure 4).",
+          "page_number": 4,
+          "box": {
+            "x": 0.0915,
+            "y": 0.6111,
+            "width": 0.3971,
+            "height": 0.0559
+          },
+          "rects": [
+            {
+              "x": 0.1378,
+              "y": 0.6111,
+              "width": 0.3509,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.6246,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.6381,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.6516,
+              "width": 0.2413,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3338577-C3",
+    "paper_id": "PMC3338577",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0036019",
+    "pmid": "22563435",
+    "pmcid": "PMC3338577",
+    "title": "YopJ-Induced Caspase-1 Activation in Yersinia-Infected Macrophages: Independent of Apoptosis, Linked to Necrosis, Dispensable for Innate Host Defense",
+    "authors": [
+      "Ying Zheng",
+      "Sarit Lilo",
+      "Patricio Mena",
+      "James B. Bliska"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2012-04-26",
+    "pub_year": 2012,
+    "effector_names": [
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pestis KIM5",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Rattus norvegicus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "primary murine BMDM infection (MOI 10)",
+      "pharmacological inhibitor assays"
+    ],
+    "host_targets_or_substrates": [
+      "cathepsin B",
+      "caspase-1"
+    ],
+    "biochemical_activity_or_function": "Activates caspase-1 and IL-1β secretion via a cathepsin B-sensitive pathway independent of RIP1 kinase and ROS",
+    "experimental_methods": [
+      "pharmacological inhibition (necrostatin-1, DPI, NAC, E64d, CA-074-Me)",
+      "IL-1β ELISA",
+      "LDH release assay",
+      "FAM-YVAD-FMK microscopy"
+    ],
+    "key_claim": "In KIM5-infected macrophages, RIP1 inhibition (necrostatin-1) and ROS inhibition (DPI, NAC) are dispensable for cell death and 24 h IL-1β secretion, whereas cathepsin inhibitors E64d and CA-074-Me significantly reduce caspase-1 activation and IL-1β secretion without reducing cytotoxicity.",
+    "quantitative_or_control_evidence": "30 μM necrostatin-1 did not reduce LDH at 8 or 24 h (reduced IL-1β only at 8 h, P < 0.01); 10 μM DPI or 10 mM NAC inhibited LPS/ATP control pyroptosis but did not reduce KIM5 LDH or IL-1β; 25 μM E64d or 25 μM CA-074-Me significantly reduced 24 h IL-1β secretion (P < 0.01, one-way ANOVA, n = 3) with no reduction in LDH release.",
+    "section_locator": "Results, Figures 7-9, pages 4 and 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC3338577",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3338577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "E64d and CA-074-Me blocked caspase-1 activation (Figure 9C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Necrostatin-1 did not significantly reduce cell death at either time point in KIM5-infected macrophages (Figure 7A).",
+          "page_number": 4,
+          "box": {
+            "x": 0.5114,
+            "y": 0.3461,
+            "width": 0.397,
+            "height": 0.0288
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.3461,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.3594,
+              "width": 0.2934,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "YopJKIM",
+          "normalized": [
+            "YopJ"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5114,
+            "y": 0.6969,
+            "width": 0.1108,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.6969,
+              "width": 0.1108,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "The Y. pestis strains used in this study, KIM5 and KIM5 expressing YopJC172A",
+          "normalized": "Yersinia pestis KIM5",
+          "page_number": 12,
+          "box": {
+            "x": 0.0916,
+            "y": 0.2507,
+            "width": 0.3971,
+            "height": 0.029
+          },
+          "rects": [
+            {
+              "x": 0.1062,
+              "y": 0.2507,
+              "width": 0.3825,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0916,
+              "y": 0.2643,
+              "width": 0.1387,
+              "height": 0.0154
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "cathepsin B",
+          "normalized": [
+            "cathepsin B",
+            "caspase-1"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.6297,
+            "y": 0.9012,
+            "width": 0.0764,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.6297,
+              "y": 0.9012,
+              "width": 0.0764,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "P,0.01 as determined by one way ANOVA as compared to infection in absence of inhibitor",
+          "page_number": 10,
+          "box": {
+            "x": 0.185,
+            "y": 0.6509,
+            "width": 0.5077,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.185,
+              "y": 0.6509,
+              "width": 0.5077,
+              "height": 0.0145
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3338577-C4",
+    "paper_id": "PMC3338577",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0036019",
+    "pmid": "22563435",
+    "pmcid": "PMC3338577",
+    "title": "YopJ-Induced Caspase-1 Activation in Yersinia-Infected Macrophages: Independent of Apoptosis, Linked to Necrosis, Dispensable for Innate Host Defense",
+    "authors": [
+      "Ying Zheng",
+      "Sarit Lilo",
+      "Patricio Mena",
+      "James B. Bliska"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2012-04-26",
+    "pub_year": 2012,
+    "effector_names": [
+      "YopJ",
+      "YopP"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis IP2666ΔyopJ (IP26)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Rattus norvegicus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "primary murine BMDM infection with plasmid-complemented Y. pseudotuberculosis IP26"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Isoform-dependent magnitude of macrophage cytotoxicity and IL-1β release requiring catalytic residue Cys172",
+    "experimental_methods": [
+      "plasmid complementation (pACYC184 isoforms)",
+      "IL-1β ELISA",
+      "LDH release assay"
+    ],
+    "key_claim": "Ectopic expression of YopJ/YopP isoforms in Yersinia pseudotuberculosis IP26 (ΔyopJ) produces matched rank-order macrophage cytotoxicity and IL-1β release (YopP > YopJKIM > YopJYPTB), both abolished by the catalytic-site mutation YopPC172A or empty vector.",
+    "quantitative_or_control_evidence": "24 h post-infection BMDM assays (n = 3 independent experiments, one-way ANOVA vs pACYC empty vector): YopP reached ~430 pg/ml IL-1β (***, P < 0.001) and ~38% LDH release (**, P < 0.01), exceeding YopJKIM, YopJYPTB, and YopPC172A controls.",
+    "section_locator": "Results, Figure 10A-B, pages 5-6 and 11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC3338577",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3338577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "In ranking the different isoforms YopP had the highest cytotoxicity, YopJYPTB the lowest killing effect, and YopJKIM was intermediate.",
+      "fields": {
+        "key_claim": {
+          "target_text": "IL-1b release followed the same order YopP.YopJKIM.YopJYPTB.",
+          "page_number": 6,
+          "box": {
+            "x": 0.0915,
+            "y": 0.4192,
+            "width": 0.3971,
+            "height": 0.0293
+          },
+          "rects": [
+            {
+              "x": 0.3256,
+              "y": 0.4192,
+              "width": 0.163,
+              "height": 0.016
+            },
+            {
+              "x": 0.0915,
+              "y": 0.4331,
+              "width": 0.2503,
+              "height": 0.0154
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "YopP",
+          "normalized": [
+            "YopJ",
+            "YopP"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.0915,
+            "y": 0.4064,
+            "width": 0.0396,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.4064,
+              "width": 0.0396,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis strain IP2666DyopJ (termed as IP26)",
+          "normalized": "Yersinia pseudotuberculosis IP2666ΔyopJ (IP26)",
+          "page_number": 12,
+          "box": {
+            "x": 0.0915,
+            "y": 0.3583,
+            "width": 0.398,
+            "height": 0.029
+          },
+          "rects": [
+            {
+              "x": 0.2501,
+              "y": 0.3583,
+              "width": 0.2394,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.3718,
+              "width": 0.114,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Results shown are the averages from three independent experiments. Error bars represent standard deviations (ww, P,0.01; www, P,0.001 as determined by one way ANOVA as compared to pACYC condition).",
+          "page_number": 11,
+          "box": {
+            "x": 0.0915,
+            "y": 0.5923,
+            "width": 0.3971,
+            "height": 0.0258
+          },
+          "rects": [
+            {
+              "x": 0.289,
+              "y": 0.5923,
+              "width": 0.1997,
+              "height": 0.0145
+            },
+            {
+              "x": 0.0915,
+              "y": 0.6037,
+              "width": 0.2946,
+              "height": 0.0144
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3338577-C5",
+    "paper_id": "PMC3338577",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.pone.0036019",
+    "pmid": "22563435",
+    "pmcid": "PMC3338577",
+    "title": "YopJ-Induced Caspase-1 Activation in Yersinia-Infected Macrophages: Independent of Apoptosis, Linked to Necrosis, Dispensable for Innate Host Defense",
+    "authors": [
+      "Ying Zheng",
+      "Sarit Lilo",
+      "Patricio Mena",
+      "James B. Bliska"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2012-04-26",
+    "pub_year": 2012,
+    "effector_names": [
+      "YopJ",
+      "YopP"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis IP2666ΔyopJ (IP26)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Rattus norvegicus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Casp1+/+ and Casp1−/− C57BL/6J mouse orogastric infection model"
+    ],
+    "host_targets_or_substrates": [
+      "caspase-1"
+    ],
+    "biochemical_activity_or_function": "Enhanced YopP-driven host survival during oral Yersinia challenge does not require host caspase-1",
+    "experimental_methods": [
+      "orogastric mouse survival assay (21 days)",
+      "log-rank test"
+    ],
+    "key_claim": "Both wild-type (Casp1+/+) and Casp1−/− C57BL/6J mice exhibit enhanced survival when infected orogastrically with Yersinia pseudotuberculosis IP26 expressing YopP compared with YopJYPTB, demonstrating that caspase-1 is dispensable for innate host protection against the more cytotoxic YopP strain.",
+    "quantitative_or_control_evidence": "Orogastric challenge with 1×10^9 CFU pooled from 2 independent experiments, monitored 21 days: YopJYPTB WT (n = 13), YopP WT (n = 13), YopJYPTB Casp1−/− (n = 9), YopP Casp1−/− (n = 11); pooled by strain ignoring genotype, YopP survival significantly higher than YopJYPTB (P < 0.01, log-rank test).",
+    "section_locator": "Results, Figure 11A-B, pages 6 and 11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC3338577",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3338577/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Casp12/2 mice also showed enhanced survival following challenge with YopP-expressing Y. pseudotuberculosis, indicating that caspase-1 is dispensable for the increased innate immune response to Yersinia with enhanced cytotoxicity.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Casp12/2 mice also showed enhanced survival following challenge with YopP-expressing Y. pseudotuberculosis, indicating that caspase-1 is dispensable for the increased innate immune response to Yersinia with enhanced cytotoxicity.",
+          "page_number": 6,
+          "box": {
+            "x": 0.0915,
+            "y": 0.6746,
+            "width": 0.3972,
+            "height": 0.0714
+          },
+          "rects": [
+            {
+              "x": 0.4208,
+              "y": 0.6746,
+              "width": 0.0678,
+              "height": 0.0181
+            },
+            {
+              "x": 0.0915,
+              "y": 0.6906,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7039,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7172,
+              "width": 0.3972,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7306,
+              "width": 0.18,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "YopP",
+          "normalized": [
+            "YopJ",
+            "YopP"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.0915,
+            "y": 0.704,
+            "width": 0.1051,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.704,
+              "width": 0.1051,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis strain IP2666DyopJ (termed as IP26)",
+          "normalized": "Yersinia pseudotuberculosis IP2666ΔyopJ (IP26)",
+          "page_number": 12,
+          "box": {
+            "x": 0.0915,
+            "y": 0.3583,
+            "width": 0.398,
+            "height": 0.029
+          },
+          "rects": [
+            {
+              "x": 0.2501,
+              "y": 0.3583,
+              "width": 0.2394,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.3718,
+              "width": 0.114,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "caspase-1",
+          "normalized": [
+            "caspase-1"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.411,
+            "y": 0.704,
+            "width": 0.0622,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.411,
+              "y": 0.704,
+              "width": 0.0622,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the survival of mice infected with Y. pseudotuberculosis expressing YopP was significantly higher than the mice infected with bacteria expressing YopJYPTB (P,0.01).",
+          "page_number": 6,
+          "box": {
+            "x": 0.5114,
+            "y": 0.3266,
+            "width": 0.3973,
+            "height": 0.0424
+          },
+          "rects": [
+            {
+              "x": 0.5929,
+              "y": 0.3266,
+              "width": 0.3157,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.3401,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.3511,
+              "width": 0.2747,
+              "height": 0.0179
+            }
+          ]
+        }
+      }
+    }
+  }
+]

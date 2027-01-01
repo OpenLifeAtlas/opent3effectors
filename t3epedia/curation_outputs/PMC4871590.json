@@ -1,0 +1,1175 @@
+[
+  {
+    "claim_id": "PMC4871590-C1",
+    "paper_id": "PMC4871590",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1005609",
+    "pmid": "27191168",
+    "pmcid": "PMC4871590",
+    "title": "Direct and Indirect Targeting of PP2A by Conserved Bacterial Type-III Effector Proteins",
+    "authors": [
+      "Lin Jin",
+      "Jong Hyun Ham",
+      "Rosemary Hage",
+      "Wanying Zhao",
+      "Jaricelis Soto-Hernández",
+      "Sang Yeol Lee",
+      "Seung-Mann Paek",
+      "Min Gab Kim",
+      "Charles Boone",
+      "David L. Coplin",
+      "David Mackey"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2016-05-18",
+    "pub_year": 2016,
+    "effector_names": [
+      "WtsE"
+    ],
+    "bacterial_species": "Pantoea stewartii subsp. stewartii",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Zea mays"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae yeast-two-hybrid assay"
+    ],
+    "host_targets_or_substrates": [
+      "WIP1 (maize PP2A B' regulatory subunit)",
+      "WIP2 (maize PP2A B' regulatory subunit)",
+      "WIP3 (maize LRR-RLK)",
+      "WIP4 (maize LRR-RLK)",
+      "WIP5 (maize LRR-RLK)"
+    ],
+    "biochemical_activity_or_function": "Direct protein-protein interaction between the N-terminal half of WtsE and host PP2A B' regulatory subunits and LRR-RLK kinase domains",
+    "experimental_methods": [
+      "yeast-two-hybrid library screening",
+      "directed yeast-two-hybrid confirmation"
+    ],
+    "key_claim": "The non-lethal N-terminal fragment of WtsE (aa 1-964) directly interacts in yeast-two-hybrid assays with two maize PP2A B' regulatory subunits (WIP1 and WIP2) and the kinase domains of three maize LRR-RLKs (WIP3, WIP4, and WIP5).",
+    "quantitative_or_control_evidence": "WIP1 (cDNA clones N1-1, N1-3; NM_001153392), WIP2 (N1-8, N1-9; NM_001155502), and WIP3-WIP5 (34%-59% similarity to apple DIPM1-4) were confirmed in directed Y2H assays relative to empty vector controls (3 biological replicates).",
+    "section_locator": "Results, Table 1, Figure 1A, S1A Fig, pages 4-6",
+    "data_accessions_or_code": [
+      "GenBank:NM_001153392",
+      "GenBank:NM_001155502",
+      "GenBank:AAG01467.2"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC4871590",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4871590/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "The interactions of WtsE-N’ with two maize PP2A B’ proteins (WIP1 and WIP2) and with three LRR-receptor kinases (WIP3, WIP4, and WIP5) have been confirmed by directed yeast-two hybrid assays (Fig 1A and S1A Fig).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The interactions of WtsE-N’ with two maize PP2A B’ proteins (WIP1 and WIP2) and with three LRR-receptor kinases (WIP3, WIP4, and WIP5) have been confirmed by directed yeast-two hybrid assays (Fig 1A and S1A Fig).",
+          "page_number": 5,
+          "box": {
+            "x": 0.3236,
+            "y": 0.8375,
+            "width": 0.6023,
+            "height": 0.0516
+          },
+          "rects": [
+            {
+              "x": 0.3672,
+              "y": 0.8375,
+              "width": 0.5587,
+              "height": 0.0187
+            },
+            {
+              "x": 0.3236,
+              "y": 0.8554,
+              "width": 0.6019,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3236,
+              "y": 0.8718,
+              "width": 0.3025,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "WtsE-N’",
+          "normalized": [
+            "WtsE"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.4934,
+            "y": 0.8375,
+            "width": 0.0639,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.4934,
+              "y": 0.8375,
+              "width": 0.0639,
+              "height": 0.0187
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pantoea stewartii subsp. stewartii",
+          "normalized": "Pantoea stewartii subsp. stewartii",
+          "page_number": 1,
+          "box": {
+            "x": 0.4606,
+            "y": 0.6269,
+            "width": 0.2364,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.4606,
+              "y": 0.6269,
+              "width": 0.2364,
+              "height": 0.0163
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "WIP1 and WIP2",
+          "normalized": [
+            "WIP1 (maize PP2A B' regulatory subunit)",
+            "WIP2 (maize PP2A B' regulatory subunit)",
+            "WIP3 (maize LRR-RLK)",
+            "WIP4 (maize LRR-RLK)",
+            "WIP5 (maize LRR-RLK)"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.7716,
+            "y": 0.839,
+            "width": 0.1261,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.7716,
+              "y": 0.839,
+              "width": 0.1261,
+              "height": 0.0172
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "protein phosphatase 2A B’ regulatory subunits and ii) kinase domains of leucine-rich repeat receptor like kinases (LRR-RLKs) that interacted with the N-terminal half of WtsE",
+          "page_number": 4,
+          "box": {
+            "x": 0.3235,
+            "y": 0.7837,
+            "width": 0.6172,
+            "height": 0.0516
+          },
+          "rects": [
+            {
+              "x": 0.6927,
+              "y": 0.7837,
+              "width": 0.2481,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8016,
+              "width": 0.603,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8181,
+              "width": 0.2894,
+              "height": 0.0172
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "WIP3, 4, and 5 each share protein sequence similarities with the four DIPMs ranging from 34% to 59% (Table 1).",
+          "page_number": 19,
+          "box": {
+            "x": 0.436,
+            "y": 0.1774,
+            "width": 0.4906,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.4393,
+              "y": 0.1774,
+              "width": 0.1524,
+              "height": 0.0172
+            },
+            {
+              "x": 0.7297,
+              "y": 0.1774,
+              "width": 0.1969,
+              "height": 0.0172
+            },
+            {
+              "x": 0.436,
+              "y": 0.1938,
+              "width": 0.3002,
+              "height": 0.0173
+            }
+          ]
+        },
+        "data_accessions_or_code": {
+          "target_text": "WtsE (AAG01467.2)",
+          "normalized": [
+            "GenBank:NM_001153392",
+            "GenBank:NM_001155502",
+            "GenBank:AAG01467.2"
+          ],
+          "page_number": 25,
+          "box": {
+            "x": 0.7729,
+            "y": 0.3318,
+            "width": 0.1456,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.7729,
+              "y": 0.3318,
+              "width": 0.1456,
+              "height": 0.0172
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4871590-C2",
+    "paper_id": "PMC4871590",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1005609",
+    "pmid": "27191168",
+    "pmcid": "PMC4871590",
+    "title": "Direct and Indirect Targeting of PP2A by Conserved Bacterial Type-III Effector Proteins",
+    "authors": [
+      "Lin Jin",
+      "Jong Hyun Ham",
+      "Rosemary Hage",
+      "Wanying Zhao",
+      "Jaricelis Soto-Hernández",
+      "Sang Yeol Lee",
+      "Seung-Mann Paek",
+      "Min Gab Kim",
+      "Charles Boone",
+      "David L. Coplin",
+      "David Mackey"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2016-05-18",
+    "pub_year": 2016,
+    "effector_names": [
+      "WtsE"
+    ],
+    "bacterial_species": "Pantoea stewartii subsp. stewartii",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Zea mays"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae synthetic genetic array (SGA) screen",
+      "yeast deletion growth dilution assay"
+    ],
+    "host_targets_or_substrates": [
+      "PP2A (yeast PPH21, RTS1, PPM1, RRD2)",
+      "sphingolipid biosynthesis pathway"
+    ],
+    "biochemical_activity_or_function": "PP2A- and sphingolipid-dependent eukaryotic cell growth arrest by full-length WtsE",
+    "experimental_methods": [
+      "synthetic genetic array (SGA) screening",
+      "targeted gene deletion",
+      "metabolite rescue assay"
+    ],
+    "key_claim": "In a Saccharomyces cerevisiae synthetic genetic array screen of ~5,000 deletion mutants, loss of four PP2A-related genes (ppm1, rts1, rrd2, pph21) or eight sphingolipid biosynthesis genes suppressed full-length WtsE-induced growth arrest, confirmed by targeted RTS1 deletion and 15 uM PHS/DHS rescue.",
+    "quantitative_or_control_evidence": "Normalized colony size differences (Ctrl mean - Expt mean) for PP2A hits were -1.283027 (PPM1), -0.648948 (RTS1), -0.555954 (RRD2), and -0.553447 (PPH21); supplementation with 15 uM phytosphingosine (PHS) or dihydrosphingosine (DHS) partially restored growth.",
+    "section_locator": "Results, Figure 1B, Table 2, S1B Fig, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC4871590",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4871590/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Among those that allowed better growth of the WtsE-expressing yeast strains were mutations of four genes related to PP2A (ppm1, rts1, rrd2 and pph21, Table 2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Among those that allowed better growth of the WtsE-expressing yeast strains were mutations of four genes related to PP2A (ppm1, rts1, rrd2 and pph21, Table 2).",
+          "page_number": 6,
+          "box": {
+            "x": 0.3235,
+            "y": 0.714,
+            "width": 0.607,
+            "height": 0.0501
+          },
+          "rects": [
+            {
+              "x": 0.8748,
+              "y": 0.714,
+              "width": 0.0557,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7304,
+              "width": 0.6035,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7468,
+              "width": 0.3948,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "WtsE",
+          "normalized": [
+            "WtsE"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.5763,
+            "y": 0.7304,
+            "width": 0.1166,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.5763,
+              "y": 0.7304,
+              "width": 0.1166,
+              "height": 0.0173
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pantoea stewartii subsp. stewartii",
+          "normalized": "Pantoea stewartii subsp. stewartii",
+          "page_number": 1,
+          "box": {
+            "x": 0.4606,
+            "y": 0.6269,
+            "width": 0.2364,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.4606,
+              "y": 0.6269,
+              "width": 0.2364,
+              "height": 0.0163
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "eight of the mutants that better tolerated WtsE expression had mutations in the sphingolipid biosynthetic pathway, including fen1, itr1, skn1, ipt1, gda1, sur1, sur2, and lag1 (Table 2).",
+          "normalized": [
+            "PP2A (yeast PPH21, RTS1, PPM1, RRD2)",
+            "sphingolipid biosynthesis pathway"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.3235,
+            "y": 0.5641,
+            "width": 0.6137,
+            "height": 0.0501
+          },
+          "rects": [
+            {
+              "x": 0.6549,
+              "y": 0.5641,
+              "width": 0.268,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3236,
+              "y": 0.5805,
+              "width": 0.6137,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.5969,
+              "width": 0.3036,
+              "height": 0.0173
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The role of RTS1 in mediating WtsE-induced growth arrest was confirmed by targeted deletion of RTS1 in wild-type and WtsE-expressing yeast strains (Fig 1B).",
+          "page_number": 6,
+          "box": {
+            "x": 0.3235,
+            "y": 0.7961,
+            "width": 0.5995,
+            "height": 0.0501
+          },
+          "rects": [
+            {
+              "x": 0.79,
+              "y": 0.7961,
+              "width": 0.1331,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8125,
+              "width": 0.5934,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8289,
+              "width": 0.3183,
+              "height": 0.0173
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "YDR435C PPM1* C-terminal protein carboxyl methyltransferase activity -1.283027",
+          "page_number": 7,
+          "box": {
+            "x": 0.0556,
+            "y": 0.1485,
+            "width": 0.8011,
+            "height": 0.017
+          },
+          "rects": [
+            {
+              "x": 0.0556,
+              "y": 0.1485,
+              "width": 0.5369,
+              "height": 0.017
+            },
+            {
+              "x": 0.7919,
+              "y": 0.1507,
+              "width": 0.0648,
+              "height": 0.0145
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4871590-C3",
+    "paper_id": "PMC4871590",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1005609",
+    "pmid": "27191168",
+    "pmcid": "PMC4871590",
+    "title": "Direct and Indirect Targeting of PP2A by Conserved Bacterial Type-III Effector Proteins",
+    "authors": [
+      "Lin Jin",
+      "Jong Hyun Ham",
+      "Rosemary Hage",
+      "Wanying Zhao",
+      "Jaricelis Soto-Hernández",
+      "Sang Yeol Lee",
+      "Seung-Mann Paek",
+      "Min Gab Kim",
+      "Charles Boone",
+      "David L. Coplin",
+      "David Mackey"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2016-05-18",
+    "pub_year": 2016,
+    "effector_names": [
+      "WtsE"
+    ],
+    "bacterial_species": "Pantoea stewartii subsp. stewartii",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Zea mays"
+    ],
+    "assay_systems": [
+      "Zea mays cv. Seneca Horizon seedling vacuum-infiltration",
+      "in vitro bacterial T3SS secretion assay"
+    ],
+    "host_targets_or_substrates": [
+      "PP2A"
+    ],
+    "biochemical_activity_or_function": "Cantharidin-sensitive virulence induction of host cell death and coumaroyl-amino acid conjugate accumulation",
+    "experimental_methods": [
+      "chemical inhibition (cantharidin)",
+      "electrolyte leakage assay",
+      "LC-MS/MS metabolite profiling",
+      "immunoblotting (secretion assay)",
+      "bacterial CFU counting"
+    ],
+    "key_claim": "Co-infiltration of the PP2A inhibitor cantharidin (5, 15, or 50 uM) dose-dependently suppresses WtsE-dependent necrosis, electrolyte leakage, and coumaroyl-tyramine/coumaroyl-tryptamine accumulation in maize seedlings without affecting WtsE production, secretion, or short-term Pnss growth.",
+    "quantitative_or_control_evidence": "Maize seedlings infiltrated with 10^9 CFU/mL Pnss WT or wtsE mutant (DM5101) plus 0, 5, 15, or 50 uM cantharidin (3 biological replicates; one-way ANOVA, Tukey P<0.05); 50 uM cantharidin did not significantly alter viable Pnss counts at 20 hai or WtsE secretion in hrp-inducing medium.",
+    "section_locator": "Results, Figure 2A-E, pages 7-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC4871590",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4871590/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "it inhibited, in a dose-dependent manner, the WtsE-dependent necrotic symptoms induced by wild-type Pnss (Fig 2A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "it inhibited, in a dose-dependent manner, the WtsE-dependent necrotic symptoms induced by wild-type Pnss (Fig 2A).",
+          "page_number": 7,
+          "box": {
+            "x": 0.3595,
+            "y": 0.7688,
+            "width": 0.5218,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.4123,
+              "y": 0.7688,
+              "width": 0.469,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3595,
+              "y": 0.7852,
+              "width": 0.2367,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "WtsE-dependent",
+          "normalized": [
+            "WtsE"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.7082,
+            "y": 0.7688,
+            "width": 0.1169,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.7082,
+              "y": 0.7688,
+              "width": 0.1169,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "wild-type Pantoea stewartii subsp. stewartii (Pnss WT)",
+          "normalized": "Pantoea stewartii subsp. stewartii",
+          "page_number": 8,
+          "box": {
+            "x": 0.2823,
+            "y": 0.7125,
+            "width": 0.3118,
+            "height": 0.0147
+          },
+          "rects": [
+            {
+              "x": 0.2823,
+              "y": 0.7125,
+              "width": 0.3118,
+              "height": 0.0147
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "cantharidin, which is a toxin known to inhibit PP2A",
+          "normalized": [
+            "PP2A"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.427,
+            "y": 0.7032,
+            "width": 0.3441,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.427,
+              "y": 0.7032,
+              "width": 0.3441,
+              "height": 0.0172
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "accumulation of both compounds was inhibited by cantharidin in a dose-dependent manner (Fig 2C).",
+          "page_number": 9,
+          "box": {
+            "x": 0.3516,
+            "y": 0.1672,
+            "width": 0.5394,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.6376,
+              "y": 0.1672,
+              "width": 0.2535,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3516,
+              "y": 0.1835,
+              "width": 0.3517,
+              "height": 0.0173
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The presence of 50 μM cantharidin did not significantly affect the number of viable Pnss cells 20 hai into maize seedlings (Fig 2E).",
+          "page_number": 9,
+          "box": {
+            "x": 0.3235,
+            "y": 0.3303,
+            "width": 0.611,
+            "height": 0.0347
+          },
+          "rects": [
+            {
+              "x": 0.4314,
+              "y": 0.3303,
+              "width": 0.5031,
+              "height": 0.0184
+            },
+            {
+              "x": 0.3235,
+              "y": 0.3477,
+              "width": 0.3445,
+              "height": 0.0173
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4871590-C4",
+    "paper_id": "PMC4871590",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1005609",
+    "pmid": "27191168",
+    "pmcid": "PMC4871590",
+    "title": "Direct and Indirect Targeting of PP2A by Conserved Bacterial Type-III Effector Proteins",
+    "authors": [
+      "Lin Jin",
+      "Jong Hyun Ham",
+      "Rosemary Hage",
+      "Wanying Zhao",
+      "Jaricelis Soto-Hernández",
+      "Sang Yeol Lee",
+      "Seung-Mann Paek",
+      "Min Gab Kim",
+      "Charles Boone",
+      "David L. Coplin",
+      "David Mackey"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2016-05-18",
+    "pub_year": 2016,
+    "effector_names": [
+      "AvrE1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana Agrobacterium transient expression",
+      "Arabidopsis thaliana Col-0 bacterial infection"
+    ],
+    "host_targets_or_substrates": [
+      "Arabidopsis PP2A B'alpha",
+      "Arabidopsis PP2A B'beta",
+      "Arabidopsis PP2A B'xi",
+      "Arabidopsis PP2A B'iota",
+      "maize WIP1",
+      "maize WIP2"
+    ],
+    "biochemical_activity_or_function": "In planta association with specific host PP2A B' regulatory subunits (conserved across Arabidopsis and maize)",
+    "experimental_methods": [
+      "reciprocal co-immunoprecipitation",
+      "bimolecular fluorescence complementation (BiFC)",
+      "qRT-PCR"
+    ],
+    "key_claim": "Non-lethal AvrE1 fragments — most strongly AvrE1-C' (aa 889-1795) — specifically associate with Arabidopsis PP2A B'alpha, B'beta, B'xi, and B'iota as well as maize WIP1 and WIP2 in N. benthamiana co-IP and BiFC assays, and Pto DC3000 induces B'alpha and B'beta transcripts in a T3SS-dependent manner.",
+    "quantitative_or_control_evidence": "3 biological replicates of reciprocal co-IP and BiFC in N. benthamiana; negative control HA-RIN4 did not co-IP with any GFP-PP2A B' subunit and AvrE1-C' did not bind B'eta or free GFP; qRT-PCR at 9 hai (10^8 CFU/ml) showed B'alpha and B'beta induction by Pto DC3000 vs hrcC- mutant (P<0.01, n=3).",
+    "section_locator": "Results, Figures 3B and 4A-D, S4 Fig, pages 9-13",
+    "data_accessions_or_code": [
+      "GenBank:NP_791204.1"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC4871590",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4871590/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "AvrE1-C’ fragment strongly and reproducibly associated with Arabidopsis PP2A B’α, β, and ξ, but not with B’η or free GFP.",
+      "fields": {
+        "key_claim": {
+          "target_text": "AvrE1-C’ fragment strongly and reproducibly associated with Arabidopsis PP2A B’α, β, and ξ, but not with B’η or free GFP.",
+          "page_number": 12,
+          "box": {
+            "x": 0.3235,
+            "y": 0.4283,
+            "width": 0.5909,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.7005,
+              "y": 0.4283,
+              "width": 0.214,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3235,
+              "y": 0.4447,
+              "width": 0.5856,
+              "height": 0.0188
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrE1-C’",
+          "normalized": [
+            "AvrE1"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.7948,
+            "y": 0.7909,
+            "width": 0.0971,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.7948,
+              "y": 0.7909,
+              "width": 0.0971,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pto DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 9,
+          "box": {
+            "x": 0.4437,
+            "y": 0.7359,
+            "width": 0.0858,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.4437,
+              "y": 0.7359,
+              "width": 0.0858,
+              "height": 0.0172
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "AvrE1-C’-HA strongly, and AvrE1-N’-HA more weakly, associated with both WIP1 and WIP2 (Fig 4D).",
+          "normalized": [
+            "Arabidopsis PP2A B'alpha",
+            "Arabidopsis PP2A B'beta",
+            "Arabidopsis PP2A B'xi",
+            "Arabidopsis PP2A B'iota",
+            "maize WIP1",
+            "maize WIP2"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.3235,
+            "y": 0.7909,
+            "width": 0.581,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.7948,
+              "y": 0.7909,
+              "width": 0.0971,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8073,
+              "width": 0.581,
+              "height": 0.0173
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Pto DC3000 infection induces expression of B’α and β but not any of the other B’ subunits (Fig 3B)",
+          "page_number": 9,
+          "box": {
+            "x": 0.3235,
+            "y": 0.7344,
+            "width": 0.5937,
+            "height": 0.0353
+          },
+          "rects": [
+            {
+              "x": 0.4437,
+              "y": 0.7344,
+              "width": 0.4735,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7509,
+              "width": 0.1762,
+              "height": 0.0188
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "HA-RIN4 did not interact detectably with free GFP or with any of the GFP-fused PP2A B’ proteins tested in GFP-pull down",
+          "page_number": 12,
+          "box": {
+            "x": 0.3235,
+            "y": 0.5939,
+            "width": 0.6036,
+            "height": 0.0501
+          },
+          "rects": [
+            {
+              "x": 0.7533,
+              "y": 0.5939,
+              "width": 0.1738,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.6088,
+              "width": 0.5882,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3235,
+              "y": 0.6268,
+              "width": 0.0465,
+              "height": 0.0172
+            }
+          ]
+        },
+        "data_accessions_or_code": {
+          "target_text": "AvrE1 (NP_791204.1)",
+          "normalized": [
+            "GenBank:NP_791204.1"
+          ],
+          "page_number": 25,
+          "box": {
+            "x": 0.6213,
+            "y": 0.3318,
+            "width": 0.1546,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.6213,
+              "y": 0.3318,
+              "width": 0.1546,
+              "height": 0.0172
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4871590-C5",
+    "paper_id": "PMC4871590",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1005609",
+    "pmid": "27191168",
+    "pmcid": "PMC4871590",
+    "title": "Direct and Indirect Targeting of PP2A by Conserved Bacterial Type-III Effector Proteins",
+    "authors": [
+      "Lin Jin",
+      "Jong Hyun Ham",
+      "Rosemary Hage",
+      "Wanying Zhao",
+      "Jaricelis Soto-Hernández",
+      "Sang Yeol Lee",
+      "Seung-Mann Paek",
+      "Min Gab Kim",
+      "Charles Boone",
+      "David L. Coplin",
+      "David Mackey"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2016-05-18",
+    "pub_year": 2016,
+    "effector_names": [
+      "AvrE1",
+      "HopM1"
+    ],
+    "bacterial_species": "Pseudomonas syringae pv. tomato strain DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Arabidopsis thaliana T-DNA mutant bacterial infection",
+      "Nicotiana benthamiana Agrobacterium transient expression"
+    ],
+    "host_targets_or_substrates": [
+      "PP2A A subunits (RCN1, A2/A3)",
+      "PP2A B'alpha",
+      "PP2A B'beta"
+    ],
+    "biochemical_activity_or_function": "Promotion of bacterial growth and callose suppression requiring host PP2A B'alpha and B'beta (indirect transcriptional induction by HopM1)",
+    "experimental_methods": [
+      "bacterial growth assay (CFU)",
+      "callose deposition staining",
+      "transgenic genetic complementation",
+      "co-immunoprecipitation",
+      "qRT-PCR"
+    ],
+    "key_claim": "In Arabidopsis, AvrE1 requires PP2A A subunits (rcn1-6, a2a3) and B'alpha/B'beta to promote Pto delta-CEL growth and specifically requires B'alpha to suppress callose deposition, whereas HopM1 requires rcn1-6, B'alpha, and B'beta for growth promotion indirectly by inducing B'alpha and B'beta transcripts rather than binding or degrading them.",
+    "quantitative_or_control_evidence": "Bacterial growth assays at 4 dpi (10^5 CFU/ml; n=3-6 biological replicates, Tukey P<0.05) and callose assays at 16 hai (10^8 CFU/ml; n=3-5, Student's t-test P<0.01); B'alpha/B'beta complementation lines restored virulence; HopM1 showed no co-IP or degradation of B'alpha, beta, iota, or eta.",
+    "section_locator": "Results, Figure 5A-B, S9-S10 Figs, pages 14-16",
+    "data_accessions_or_code": [
+      "GenBank:NP_791204.1",
+      "GenBank:NP_791202.1"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC4871590",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4871590/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "target_text": "AvrE1, expressed by the ΔCEL+AvrE1 strain, failed to restore the growth of Pto ΔCEL in rcn1-6, a2a3, and B’ α and β mutant plants.",
+      "fields": {
+        "key_claim": {
+          "target_text": "AvrE1, expressed by the ΔCEL+AvrE1 strain, failed to restore the growth of Pto ΔCEL in rcn1-6, a2a3, and B’ α and β mutant plants.",
+          "page_number": 14,
+          "box": {
+            "x": 0.3235,
+            "y": 0.4061,
+            "width": 0.6195,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.5158,
+              "y": 0.4061,
+              "width": 0.4273,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3235,
+              "y": 0.4225,
+              "width": 0.4357,
+              "height": 0.0188
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrE1 and HopM1",
+          "normalized": [
+            "AvrE1",
+            "HopM1"
+          ],
+          "page_number": 14,
+          "box": {
+            "x": 0.6507,
+            "y": 0.4061,
+            "width": 0.1737,
+            "height": 0.1665
+          },
+          "rects": [
+            {
+              "x": 0.6746,
+              "y": 0.4061,
+              "width": 0.0959,
+              "height": 0.0187
+            },
+            {
+              "x": 0.7934,
+              "y": 0.4405,
+              "width": 0.031,
+              "height": 0.0172
+            },
+            {
+              "x": 0.6507,
+              "y": 0.5554,
+              "width": 0.0768,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pto DC3000",
+          "normalized": "Pseudomonas syringae pv. tomato strain DC3000",
+          "page_number": 14,
+          "box": {
+            "x": 0.5547,
+            "y": 0.3749,
+            "width": 0.0857,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.5547,
+              "y": 0.3749,
+              "width": 0.0857,
+              "height": 0.0172
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "AvrE1 required B’α subunit, specifically, to fully suppress Pto-induced callose deposition",
+          "normalized": [
+            "PP2A A subunits (RCN1, A2/A3)",
+            "PP2A B'alpha",
+            "PP2A B'beta"
+          ],
+          "page_number": 14,
+          "box": {
+            "x": 0.3235,
+            "y": 0.8016,
+            "width": 0.5999,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.8752,
+              "y": 0.8016,
+              "width": 0.0482,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8165,
+              "width": 0.5332,
+              "height": 0.0188
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Pto ΔCEL failed to induce the transcripts of B’α and β subunits and induction of these transcripts was restored when ΔCEL expressed HopM1 (S10C Fig).",
+          "page_number": 16,
+          "box": {
+            "x": 0.3236,
+            "y": 0.2086,
+            "width": 0.6195,
+            "height": 0.0516
+          },
+          "rects": [
+            {
+              "x": 0.7457,
+              "y": 0.2086,
+              "width": 0.1974,
+              "height": 0.0187
+            },
+            {
+              "x": 0.3236,
+              "y": 0.2251,
+              "width": 0.6033,
+              "height": 0.0187
+            },
+            {
+              "x": 0.3236,
+              "y": 0.243,
+              "width": 0.2009,
+              "height": 0.0172
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "co-immunoprecipitation of the His-tagged HopM1 protein was not detected with any of these PP2A B’ proteins (S10B Fig).",
+          "page_number": 16,
+          "box": {
+            "x": 0.3236,
+            "y": 0.1281,
+            "width": 0.6003,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.7161,
+              "y": 0.1281,
+              "width": 0.2077,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3236,
+              "y": 0.143,
+              "width": 0.5977,
+              "height": 0.0188
+            }
+          ]
+        },
+        "data_accessions_or_code": {
+          "target_text": "HopM1 (NP_791202.1)",
+          "normalized": [
+            "GenBank:NP_791204.1",
+            "GenBank:NP_791202.1"
+          ],
+          "page_number": 25,
+          "box": {
+            "x": 0.3236,
+            "y": 0.3483,
+            "width": 0.1643,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.3236,
+              "y": 0.3483,
+              "width": 0.1643,
+              "height": 0.0172
+            }
+          ]
+        }
+      }
+    }
+  }
+]

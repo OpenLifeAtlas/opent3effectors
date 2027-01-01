@@ -1,0 +1,807 @@
+[
+  {
+    "claim_id": "PMC2211553-C1",
+    "paper_id": "PMC2211553",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.0040009",
+    "pmid": "18208325",
+    "pmcid": "PMC2211553",
+    "title": "A Functional Genomic Yeast Screen to Identify Pathogenic Bacterial Proteins",
+    "authors": [
+      "Naomi L. Slagowski",
+      "Roger W. Kramer",
+      "Monica F. Morrison",
+      "Joshua LaBaer",
+      "Cammie F. Lesser"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2008-01-18",
+    "pub_year": 2008,
+    "effector_names": [
+      "IpaJ",
+      "VirA",
+      "IcsB",
+      "IpgB2",
+      "IpgD",
+      "OspC1",
+      "OspF",
+      "IpgB1",
+      "OspD3"
+    ],
+    "bacterial_species": "Shigella flexneri serotype 2a strain 2457T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae S288C (BY4741) 96-well liquid growth assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Severe or intermediate eukaryotic growth inhibition upon GAL10-driven expression in yeast",
+    "experimental_methods": [
+      "96-well microscale yeast growth assay (OD600 at 48 h)",
+      "low-copy CEN and high-copy 2μ GFP-fusion expression"
+    ],
+    "key_claim": "In a quantitative Saccharomyces cerevisiae growth screen of Shigella flexneri virulence-plasmid proteins, IpaJ (previously uncharacterized for secretion) completely inhibited yeast growth at both low and high copy number alongside known translocated effectors VirA, IcsB, IpgB2, and IpgD (plus non-translocated toxin MvpT), while OspC1, OspF, IpgB1, and OspD3 (plus ParA) caused intermediate inhibition at low copy number.",
+    "quantitative_or_control_evidence": "OD600 at t = 48 h across 22 independent yeast cultures per protein vs GFP control (p < 0.001, Wilcoxon two-sample test with Bonferroni correction); GFP-IpaJ median corrected OD600 ≈ 0.0 under both CEN and 2μ conditions (Figure 1).",
+    "section_locator": "Results/Discussion, Figure 1, Tables 1-2, pages 3-4",
+    "data_accessions_or_code": [
+      "GenBank:gi:31983523"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2211553",
+      "license": "cc-by",
+      "oa_status": "gold",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC2211553/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Expression of six Shigella proteins completely inhibited yeast growth under all conditions tested.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Expression of four additional translocated proteins (OspC1, OspF, IpgB1 and OspD3) and one non-translocated protein (ParA) conferred intermediate inhibitory growth phenotypes when expressed at low-levels in yeast.",
+          "page_number": 3,
+          "box": {
+            "x": 0.5119,
+            "y": 0.7262,
+            "width": 0.4157,
+            "height": 0.0739
+          },
+          "rects": [
+            {
+              "x": 0.6711,
+              "y": 0.7262,
+              "width": 0.2107,
+              "height": 0.0157
+            },
+            {
+              "x": 0.5664,
+              "y": 0.7408,
+              "width": 0.3612,
+              "height": 0.0158
+            },
+            {
+              "x": 0.5119,
+              "y": 0.7553,
+              "width": 0.4157,
+              "height": 0.0158
+            },
+            {
+              "x": 0.5119,
+              "y": 0.7697,
+              "width": 0.4157,
+              "height": 0.0158
+            },
+            {
+              "x": 0.5119,
+              "y": 0.7843,
+              "width": 0.0601,
+              "height": 0.0158
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "IpaJ",
+          "normalized": [
+            "IpaJ",
+            "VirA",
+            "IcsB",
+            "IpgB2",
+            "IpgD",
+            "OspC1",
+            "OspF",
+            "IpgB1",
+            "OspD3"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.6248,
+            "y": 0.7262,
+            "width": 0.0462,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.6248,
+              "y": 0.7262,
+              "width": 0.0462,
+              "height": 0.0157
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "2457T Shigella flexneri serotype 2a.",
+          "normalized": "Shigella flexneri serotype 2a strain 2457T",
+          "page_number": 10,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3349,
+            "width": 0.2084,
+            "height": 0.0146
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3349,
+              "width": 0.2084,
+              "height": 0.0146
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Each box-and-whisker plot summarizes the OD600 measurements of 22 independent yeast cultures expressing the same bacterial protein at t ¼ 48 h.",
+          "page_number": 4,
+          "box": {
+            "x": 0.0724,
+            "y": 0.6147,
+            "width": 0.8552,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.0724,
+              "y": 0.6147,
+              "width": 0.8552,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2211553-C2",
+    "paper_id": "PMC2211553",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.0040009",
+    "pmid": "18208325",
+    "pmcid": "PMC2211553",
+    "title": "A Functional Genomic Yeast Screen to Identify Pathogenic Bacterial Proteins",
+    "authors": [
+      "Naomi L. Slagowski",
+      "Roger W. Kramer",
+      "Monica F. Morrison",
+      "Joshua LaBaer",
+      "Cammie F. Lesser"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2008-01-18",
+    "pub_year": 2008,
+    "effector_names": [
+      "IpaJ"
+    ],
+    "bacterial_species": "Shigella flexneri serotype 2a strain 2457T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Congo red-induced bacterial culture secretion assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Novel T3SS-secreted protein substrate of Shigella flexneri induced by Congo red",
+    "experimental_methods": [
+      "3x FLAG epitope tagging (pAM238 low-copy plasmid)",
+      "Congo red secretion induction (10 μM)",
+      "TCA precipitation and anti-FLAG Western blot"
+    ],
+    "key_claim": "IpaJ-FLAG expressed from its endogenous promoter is secreted into the culture supernatant of wild-type Shigella flexneri 2457T only upon Congo red induction and is not secreted by the T3SS-defective BS547 (mxiM1) mutant.",
+    "quantitative_or_control_evidence": "Wild-type vs BS547 (mxiM1, MxiM::aphA-3) whole-cell pellet and culture supernatant fractions with/without 10 μM Congo red (30 min at 37 °C); IpaJ-FLAG detected in pellet across conditions but in supernatant exclusively in WT + Congo red (Figure 5A). Note: text states secretion appeared ~100 times lower than IpgB1 or OspF (data not shown).",
+    "section_locator": "Results/Discussion, Figure 5A, pages 8-10",
+    "data_accessions_or_code": [
+      "GenBank:gi:31983523"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2211553",
+      "license": "cc-by",
+      "oa_status": "gold",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC2211553/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "IpaJ is only detected by western blot analyses in the supernatants of wild-type Shigella after the addition of Congo red, a TTSS inducer, to the media [51].",
+      "fields": {
+        "key_claim": {
+          "target_text": "IpaJ is only detected by western blot analyses in the supernatants of wild-type Shigella after the addition of Congo red, a TTSS inducer, to the media [51].",
+          "page_number": 8,
+          "box": {
+            "x": 0.0724,
+            "y": 0.8729,
+            "width": 0.4169,
+            "height": 0.0438
+          },
+          "rects": [
+            {
+              "x": 0.1494,
+              "y": 0.8729,
+              "width": 0.3387,
+              "height": 0.0158
+            },
+            {
+              "x": 0.0724,
+              "y": 0.887,
+              "width": 0.4169,
+              "height": 0.0158
+            },
+            {
+              "x": 0.0724,
+              "y": 0.9011,
+              "width": 0.3277,
+              "height": 0.0157
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "IpaJ",
+          "normalized": [
+            "IpaJ"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.0724,
+            "y": 0.7589,
+            "width": 0.0347,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.0724,
+              "y": 0.7589,
+              "width": 0.0347,
+              "height": 0.0168
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "BS547 (MxiM::aphA-3) [50] 2457T Shigella flexneri serotype 2a.",
+          "normalized": "Shigella flexneri serotype 2a strain 2457T",
+          "page_number": 10,
+          "box": {
+            "x": 0.0994,
+            "y": 0.3342,
+            "width": 0.3675,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.0994,
+              "y": 0.3342,
+              "width": 0.3675,
+              "height": 0.0153
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Wild-type and BS547 (mxiM1) [50] Shigella, a TTSS-defective strain, that carry a low-copy number plasmid that expresses IpaJ-FLAG from its endogenous promotor were grown in the presence of Congo Red, an inducer of the Shigella TTSS.",
+          "page_number": 9,
+          "box": {
+            "x": 0.0724,
+            "y": 0.3974,
+            "width": 0.4159,
+            "height": 0.0469
+          },
+          "rects": [
+            {
+              "x": 0.0938,
+              "y": 0.3974,
+              "width": 0.3945,
+              "height": 0.0145
+            },
+            {
+              "x": 0.0724,
+              "y": 0.4081,
+              "width": 0.4159,
+              "height": 0.0147
+            },
+            {
+              "x": 0.0724,
+              "y": 0.4189,
+              "width": 0.4158,
+              "height": 0.0146
+            },
+            {
+              "x": 0.0724,
+              "y": 0.4297,
+              "width": 0.1769,
+              "height": 0.0146
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2211553-C3",
+    "paper_id": "PMC2211553",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.0040009",
+    "pmid": "18208325",
+    "pmcid": "PMC2211553",
+    "title": "A Functional Genomic Yeast Screen to Identify Pathogenic Bacterial Proteins",
+    "authors": [
+      "Naomi L. Slagowski",
+      "Roger W. Kramer",
+      "Monica F. Morrison",
+      "Joshua LaBaer",
+      "Cammie F. Lesser"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2008-01-18",
+    "pub_year": 2008,
+    "effector_names": [
+      "IpaJ"
+    ],
+    "bacterial_species": "Shigella flexneri serotype 2a strain 2457T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell infection translocation assay (MOI 100:1)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Direct T3SS-dependent translocation of IpaJ into mammalian host cells",
+    "experimental_methods": [
+      "HeLa infection with pIL22-expressing Shigella",
+      "RIPA lysis soluble/insoluble fractionation",
+      "anti-FLAG Western blot"
+    ],
+    "key_claim": "During HeLa cell infection, IpaJ-FLAG is translocated into the soluble host cell fraction in wild-type Shigella flexneri 2457T infections but not in infections with the T3SS-defective BS547 (mxiM1) mutant.",
+    "quantitative_or_control_evidence": "MOI 100:1 infection for 1 h followed by RIPA fractionation; IpaJ-FLAG detected in both soluble (translocated) and insoluble (unlysed bacterial) fractions for WT Shigella, and only in the insoluble fraction for BS547 (mxiM1) (Figure 5B).",
+    "section_locator": "Results/Discussion, Figure 5B, pages 8-10",
+    "data_accessions_or_code": [
+      "GenBank:gi:31983523"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2211553",
+      "license": "cc-by",
+      "oa_status": "gold",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC2211553/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "detectable levels of IpaJ within host cells during the course of an infection is also dependent on an intact TTSS.",
+      "fields": {
+        "key_claim": {
+          "target_text": "detectable levels of IpaJ within host cells during the course of an infection is also dependent on an intact TTSS.",
+          "page_number": 8,
+          "box": {
+            "x": 0.2101,
+            "y": 0.4686,
+            "width": 0.7174,
+            "height": 0.4622
+          },
+          "rects": [
+            {
+              "x": 0.5119,
+              "y": 0.4686,
+              "width": 0.4157,
+              "height": 0.0157
+            },
+            {
+              "x": 0.5119,
+              "y": 0.4826,
+              "width": 0.0922,
+              "height": 0.0157
+            },
+            {
+              "x": 0.2101,
+              "y": 0.9151,
+              "width": 0.278,
+              "height": 0.0157
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "IpaJ",
+          "normalized": [
+            "IpaJ"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.0724,
+            "y": 0.7589,
+            "width": 0.0347,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.0724,
+              "y": 0.7589,
+              "width": 0.0347,
+              "height": 0.0168
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "BS547 (MxiM::aphA-3) [50] 2457T Shigella flexneri serotype 2a.",
+          "normalized": "Shigella flexneri serotype 2a strain 2457T",
+          "page_number": 10,
+          "box": {
+            "x": 0.0994,
+            "y": 0.3342,
+            "width": 0.3675,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.0994,
+              "y": 0.3342,
+              "width": 0.3675,
+              "height": 0.0153
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "HeLa cells were infected with either wild-type or BS547 (mxiM1) Shigella that express IpaJ-FLAG at an MOI of 100:1.",
+          "page_number": 9,
+          "box": {
+            "x": 0.0724,
+            "y": 0.4623,
+            "width": 0.4159,
+            "height": 0.0252
+          },
+          "rects": [
+            {
+              "x": 0.094,
+              "y": 0.4623,
+              "width": 0.3943,
+              "height": 0.0145
+            },
+            {
+              "x": 0.0724,
+              "y": 0.473,
+              "width": 0.319,
+              "height": 0.0146
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2211553-C4",
+    "paper_id": "PMC2211553",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.0040009",
+    "pmid": "18208325",
+    "pmcid": "PMC2211553",
+    "title": "A Functional Genomic Yeast Screen to Identify Pathogenic Bacterial Proteins",
+    "authors": [
+      "Naomi L. Slagowski",
+      "Roger W. Kramer",
+      "Monica F. Morrison",
+      "Joshua LaBaer",
+      "Cammie F. Lesser"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2008-01-18",
+    "pub_year": 2008,
+    "effector_names": [
+      "OspB",
+      "IcsA"
+    ],
+    "bacterial_species": "Shigella flexneri serotype 2a strain 2457T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae S288C (BY4741) 96-well liquid growth assay with chemical stressors"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Conditional yeast growth inhibition elicited by caffeine (OspB) or nocodazole (IcsA)",
+    "experimental_methods": [
+      "96-well yeast stressor screen (caffeine, nocodazole, sorbitol, NaCl)",
+      "low-copy CEN GFP-fusion expression"
+    ],
+    "key_claim": "Adding sub-inhibitory yeast stressors elicited severe conditional growth inhibition from low-level OspB expression in the presence of caffeine and amplified IcsA growth inhibition in the presence of nocodazole without reducing assay specificity.",
+    "quantitative_or_control_evidence": "Five conditions tested across 42 Shigella GFP-fusion proteins (6 independent yeast colonies per condition, mean OD600 at 48 h): standard media, 6 mM caffeine, 3 μg/ml nocodazole, 0.5 M sorbitol, and 0.5 M NaCl (Figure 3).",
+    "section_locator": "Results/Discussion, Figure 3, page 7",
+    "data_accessions_or_code": [
+      "GenBank:gi:31983523"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2211553",
+      "license": "cc-by",
+      "oa_status": "gold",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC2211553/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "OspB weakly inhibited growth in standard conditions, but in the presence of caffeine low-level OspB expression severely inhibited yeast growth. The phenotype of IcsA was similarly amplified by the addition of nocodazole.",
+      "fields": {
+        "key_claim": {
+          "target_text": "OspB weakly inhibited growth in standard conditions, but in the presence of caffeine low-level OspB expression severely inhibited yeast growth. The phenotype of IcsA was similarly amplified by the addition of nocodazole.",
+          "page_number": 7,
+          "box": {
+            "x": 0.5119,
+            "y": 0.3499,
+            "width": 0.4168,
+            "height": 0.0583
+          },
+          "rects": [
+            {
+              "x": 0.5989,
+              "y": 0.3499,
+              "width": 0.3287,
+              "height": 0.0158
+            },
+            {
+              "x": 0.5119,
+              "y": 0.3641,
+              "width": 0.4158,
+              "height": 0.0158
+            },
+            {
+              "x": 0.5119,
+              "y": 0.3783,
+              "width": 0.4168,
+              "height": 0.0158
+            },
+            {
+              "x": 0.5119,
+              "y": 0.3925,
+              "width": 0.4157,
+              "height": 0.0158
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "OspB",
+          "normalized": [
+            "OspB",
+            "IcsA"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.5989,
+            "y": 0.3499,
+            "width": 0.0441,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.5989,
+              "y": 0.3499,
+              "width": 0.0441,
+              "height": 0.0157
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "2457T Shigella flexneri serotype 2a.",
+          "normalized": "Shigella flexneri serotype 2a strain 2457T",
+          "page_number": 10,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3349,
+            "width": 0.2084,
+            "height": 0.0146
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3349,
+              "width": 0.2084,
+              "height": 0.0146
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "6 mM caffeine, 3 lg/ml nocodazole, 0.5 M sorbitol, and 0.5M NaCl.",
+          "page_number": 7,
+          "box": {
+            "x": 0.5119,
+            "y": 0.1085,
+            "width": 0.4158,
+            "height": 0.0253
+          },
+          "rects": [
+            {
+              "x": 0.6569,
+              "y": 0.1085,
+              "width": 0.2707,
+              "height": 0.0145
+            },
+            {
+              "x": 0.5119,
+              "y": 0.1194,
+              "width": 0.1435,
+              "height": 0.0145
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2211553-C5",
+    "paper_id": "PMC2211553",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.0040009",
+    "pmid": "18208325",
+    "pmcid": "PMC2211553",
+    "title": "A Functional Genomic Yeast Screen to Identify Pathogenic Bacterial Proteins",
+    "authors": [
+      "Naomi L. Slagowski",
+      "Roger W. Kramer",
+      "Monica F. Morrison",
+      "Joshua LaBaer",
+      "Cammie F. Lesser"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2008-01-18",
+    "pub_year": 2008,
+    "effector_names": [
+      "IpaJ"
+    ],
+    "bacterial_species": "Shigella flexneri serotype 2a strain 2457T",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae S288C (BY4741) 96-well liquid growth assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Benchmark specificity control demonstrating severe yeast growth inhibition is rare among ~1,000 non-T3SS bacterial ORFs",
+    "experimental_methods": [
+      "Gateway ORF library screening (~1,000 Francisella tularensis SCHU S4 ORFs)",
+      "96-well yeast growth assay (48 h OD600)"
+    ],
+    "key_claim": "Low-copy expression of ~1,000 Francisella tularensis SCHU S4 ORFs caused severe yeast growth inhibition in zero cases and minimal reproducible inhibition in only three ORFs (FTT1130c, FTT0396, and FTT0384c), demonstrating that severe yeast growth inhibition is a highly specific indicator of translocated effectors.",
+    "quantitative_or_control_evidence": "1,307 annotated F. tularensis SCHU S4 ORFs attempted (~1,000 estimated correctly recombined and screened, up to 6 biological replicates each, OD600 at 48 h): 0 severely inhibitory, 3 minimally inhibitory (FTT1130c/CphA, FTT0396/ParC, FTT0384c/psd) (Figure 2).",
+    "section_locator": "Results/Discussion, Figure 2, pages 5-6 and 9",
+    "data_accessions_or_code": [
+      "GenBank:gi:31983523"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2211553",
+      "license": "cc-by",
+      "oa_status": "gold",
+      "download_source": "openalex_content",
+      "file_path": "t3epedia/downloads/PMC2211553/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Expression of none of the Francisella proteins screened severely inhibited yeast growth and expression of only three Francisella proteins resulted in minimal but reproducible growth inhibition (Figures 2 and S4).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Expression of none of the Francisella proteins screened severely inhibited yeast growth and expression of only three Francisella proteins resulted in minimal but reproducible growth inhibition (Figures 2 and S4).",
+          "page_number": 5,
+          "box": {
+            "x": 0.5115,
+            "y": 0.2989,
+            "width": 0.4161,
+            "height": 0.0577
+          },
+          "rects": [
+            {
+              "x": 0.5269,
+              "y": 0.2989,
+              "width": 0.4007,
+              "height": 0.0158
+            },
+            {
+              "x": 0.5119,
+              "y": 0.3129,
+              "width": 0.4158,
+              "height": 0.0158
+            },
+            {
+              "x": 0.5115,
+              "y": 0.3269,
+              "width": 0.4161,
+              "height": 0.0158
+            },
+            {
+              "x": 0.5119,
+              "y": 0.3409,
+              "width": 0.2561,
+              "height": 0.0157
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "IpaJ",
+          "normalized": [
+            "IpaJ"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.6248,
+            "y": 0.7262,
+            "width": 0.0462,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.6248,
+              "y": 0.7262,
+              "width": 0.0462,
+              "height": 0.0157
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "2457T Shigella flexneri serotype 2a.",
+          "normalized": "Shigella flexneri serotype 2a strain 2457T",
+          "page_number": 10,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3349,
+            "width": 0.2084,
+            "height": 0.0146
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3349,
+              "width": 0.2084,
+              "height": 0.0146
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "we estimated that we have successfully screened for growth phenotypes due to expression of ;1,000 F. tularensis ORFs.",
+          "page_number": 9,
+          "box": {
+            "x": 0.5119,
+            "y": 0.7858,
+            "width": 0.4159,
+            "height": 0.0258
+          },
+          "rects": [
+            {
+              "x": 0.8613,
+              "y": 0.7858,
+              "width": 0.0664,
+              "height": 0.0149
+            },
+            {
+              "x": 0.5119,
+              "y": 0.797,
+              "width": 0.0972,
+              "height": 0.0146
+            }
+          ]
+        }
+      }
+    }
+  }
+]

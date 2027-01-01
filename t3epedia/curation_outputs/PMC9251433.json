@@ -1,0 +1,1038 @@
+[
+  {
+    "claim_id": "PMC9251433-C1",
+    "paper_id": "PMC9251433",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1016/j.xplc.2022.100324",
+    "pmid": "35576156",
+    "pmcid": "PMC9251433",
+    "title": "The bacterial effector AvrRxo1 inhibits vitamin B6 biosynthesis to promote infection in rice.",
+    "authors": [
+      "Haifeng Liu",
+      "Chongchong Lu",
+      "Yang Li",
+      "Tao Wu",
+      "Baogang Zhang",
+      "Baoyou Liu",
+      "Wenjie Feng",
+      "Qian Xu",
+      "Hansong Dong",
+      "Shengyang He",
+      "Zhaohui Chu",
+      "Xinhua Ding"
+    ],
+    "journal": "Plant Communications",
+    "pub_date": "2022-04-14",
+    "pub_year": 2022,
+    "effector_names": [
+      "AvrRxo1"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain RS105",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Oryza sativa cv. Zhonghua11 dip inoculation",
+      "Oryza sativa cv. Zhonghua11 vacuum infiltration",
+      "stomatal aperture microscopy"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Promotes stomatal reopening and virulence during leaf-surface entry of X. oryzae pv. oryzicola into rice",
+    "experimental_methods": [
+      "insertional knockout mutagenesis",
+      "genetic complementation",
+      "dip inoculation",
+      "vacuum infiltration",
+      "stomatal aperture measurement"
+    ],
+    "key_claim": "Disrupting avrRxo1 in X. oryzae pv. oryzicola RS105 (RS105Da) reduces lesion severity, lowers bacterial multiplication at 14 dpi, and abolishes stomatal reopening at 8 hpt on dip-inoculated rice cv. Zhonghua11 relative to wild-type RS105 and the complemented strain RS105Da-CP, without impairing virulence upon direct vacuum infiltration.",
+    "quantitative_or_control_evidence": "Bacterial population at 14 dpi (n=6, P<=0.01 Student's t-test) was lower for RS105Da (~8.5 log10 CFU/g FW) than RS105 (~9.2) and RS105Da-CP (~9.7) after dip inoculation, and stomatal aperture at 8 hpt (n=20, P<=0.01) failed to reopen in RS105Da-inoculated leaves, whereas vacuum infiltration showed no significant difference (Fig 1C).",
+    "section_locator": "Results, Figure 1A-D, page 2",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC9251433",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9251433/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "Interestingly, stomatal reopening was not observed in leaves incubated with the RS105Da mutant (Figure 1D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Interestingly, stomatal reopening was not observed in leaves incubated with the RS105Da mutant (Figure 1D).",
+          "page_number": 2,
+          "box": {
+            "x": 0.5189,
+            "y": 0.5473,
+            "width": 0.4013,
+            "height": 0.0431
+          },
+          "rects": [
+            {
+              "x": 0.6801,
+              "y": 0.5473,
+              "width": 0.2402,
+              "height": 0.0151
+            },
+            {
+              "x": 0.5189,
+              "y": 0.5614,
+              "width": 0.4013,
+              "height": 0.0151
+            },
+            {
+              "x": 0.5189,
+              "y": 0.5752,
+              "width": 0.0788,
+              "height": 0.0153
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1",
+          "normalized": [
+            "AvrRxo1"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.0981,
+            "y": 0.5459,
+            "width": 0.0632,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.0981,
+              "y": 0.5459,
+              "width": 0.0632,
+              "height": 0.0151
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain RS105",
+          "page_number": 1,
+          "box": {
+            "x": 0.0786,
+            "y": 0.4093,
+            "width": 0.2778,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.0786,
+              "y": 0.4093,
+              "width": 0.2778,
+              "height": 0.0167
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The RS105Da mutant caused smaller lesions and showed lower multiplication than both wild-type RS105",
+          "page_number": 2,
+          "box": {
+            "x": 0.0982,
+            "y": 0.8398,
+            "width": 0.4012,
+            "height": 0.0291
+          },
+          "rects": [
+            {
+              "x": 0.146,
+              "y": 0.8398,
+              "width": 0.3534,
+              "height": 0.0151
+            },
+            {
+              "x": 0.0982,
+              "y": 0.8539,
+              "width": 0.2927,
+              "height": 0.0151
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "AvrRxo1 participates in stomatal reopening in rice",
+          "page_number": 2,
+          "box": {
+            "x": 0.5189,
+            "y": 0.5753,
+            "width": 0.4013,
+            "height": 0.0291
+          },
+          "rects": [
+            {
+              "x": 0.7675,
+              "y": 0.5753,
+              "width": 0.1528,
+              "height": 0.0151
+            },
+            {
+              "x": 0.5189,
+              "y": 0.5893,
+              "width": 0.1707,
+              "height": 0.0151
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9251433-C2",
+    "paper_id": "PMC9251433",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1016/j.xplc.2022.100324",
+    "pmid": "35576156",
+    "pmcid": "PMC9251433",
+    "title": "The bacterial effector AvrRxo1 inhibits vitamin B6 biosynthesis to promote infection in rice.",
+    "authors": [
+      "Haifeng Liu",
+      "Chongchong Lu",
+      "Yang Li",
+      "Tao Wu",
+      "Baogang Zhang",
+      "Baoyou Liu",
+      "Wenjie Feng",
+      "Qian Xu",
+      "Hansong Dong",
+      "Shengyang He",
+      "Zhaohui Chu",
+      "Xinhua Ding"
+    ],
+    "journal": "Plant Communications",
+    "pub_date": "2022-04-14",
+    "pub_year": 2022,
+    "effector_names": [
+      "AvrRxo1"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain RS105",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Saccharomyces cerevisiae Y2H Gold yeast two-hybrid",
+      "Nicotiana benthamiana transient expression (BiFC and coIP)"
+    ],
+    "host_targets_or_substrates": [
+      "OsPDX1.2",
+      "OsPDX1.1",
+      "OsPDX1.3"
+    ],
+    "biochemical_activity_or_function": "Physically interacts with rice pyridoxal phosphate synthase proteins (OsPDX1.2, OsPDX1.1, OsPDX1.3) and conserved Arabidopsis/yeast homologs",
+    "experimental_methods": [
+      "yeast two-hybrid screening",
+      "bimolecular fluorescence complementation",
+      "co-immunoprecipitation",
+      "confocal microscopy"
+    ],
+    "key_claim": "AvrRxo1 interacts with the rice pyridoxal phosphate synthase OsPDX1.2 (Os10G01080) in yeast two-hybrid, BiFC, and coIP assays in N. benthamiana, as well as with OsPDX1.1, OsPDX1.3, Arabidopsis AtPDX1.1-1.3, and yeast SNZ1.",
+    "quantitative_or_control_evidence": "Five interactors were recovered in a Y2H screen using AvrRxo1 (109-421 aa) bait against a rice cDNA library (Supplemental Table 3); OsPDX1.2 showed the strongest interaction (Fig 2A), BiFC signal appeared at epidermal cell borders with empty nYFP/cYFP controls negative (Fig 2B), and MYC-AvrRxo1 co-immunoprecipitated OsPDX1.2-HA (Fig 2C). OsPDX1.1 and OsPDX1.3 share 93% and 85% amino acid identity with OsPDX1.2.",
+    "section_locator": "Results, Figure 2A-C, Supplemental Figures 3-6, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC9251433",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9251433/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "We screened five proteins that interacted with AvrRxo1 (Supplemental Table 3), among which OsPDX1.2 (Os10G01080) showed the strongest interaction (Figure 2A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "We screened five proteins that interacted with AvrRxo1 (Supplemental Table 3), among which OsPDX1.2 (Os10G01080) showed the strongest interaction (Figure 2A).",
+          "page_number": 2,
+          "box": {
+            "x": 0.5189,
+            "y": 0.6846,
+            "width": 0.4013,
+            "height": 0.0571
+          },
+          "rects": [
+            {
+              "x": 0.7556,
+              "y": 0.6846,
+              "width": 0.1646,
+              "height": 0.0152
+            },
+            {
+              "x": 0.5189,
+              "y": 0.6985,
+              "width": 0.4012,
+              "height": 0.0153
+            },
+            {
+              "x": 0.5189,
+              "y": 0.7124,
+              "width": 0.4013,
+              "height": 0.0153
+            },
+            {
+              "x": 0.5189,
+              "y": 0.7264,
+              "width": 0.1619,
+              "height": 0.0153
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1",
+          "normalized": [
+            "AvrRxo1"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.6515,
+            "y": 0.6987,
+            "width": 0.0593,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.6515,
+              "y": 0.6987,
+              "width": 0.0593,
+              "height": 0.0151
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain RS105",
+          "page_number": 1,
+          "box": {
+            "x": 0.0786,
+            "y": 0.4093,
+            "width": 0.2778,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.0786,
+              "y": 0.4093,
+              "width": 0.2778,
+              "height": 0.0167
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OsPDX1.2 (Os10G01080)",
+          "normalized": [
+            "OsPDX1.2",
+            "OsPDX1.1",
+            "OsPDX1.3"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.5713,
+            "y": 0.7124,
+            "width": 0.1747,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.5713,
+              "y": 0.7124,
+              "width": 0.1747,
+              "height": 0.0153
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "93% and 85% identity at the amino acid level, respectively",
+          "page_number": 4,
+          "box": {
+            "x": 0.0982,
+            "y": 0.1399,
+            "width": 0.4013,
+            "height": 0.0292
+          },
+          "rects": [
+            {
+              "x": 0.387,
+              "y": 0.1399,
+              "width": 0.1124,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0982,
+              "y": 0.154,
+              "width": 0.2959,
+              "height": 0.0151
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "AvrRxo1 interacts with OsPDX1.2 in plants",
+          "page_number": 2,
+          "box": {
+            "x": 0.5467,
+            "y": 0.8944,
+            "width": 0.2745,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.5467,
+              "y": 0.8944,
+              "width": 0.2745,
+              "height": 0.0153
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9251433-C3",
+    "paper_id": "PMC9251433",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1016/j.xplc.2022.100324",
+    "pmid": "35576156",
+    "pmcid": "PMC9251433",
+    "title": "The bacterial effector AvrRxo1 inhibits vitamin B6 biosynthesis to promote infection in rice.",
+    "authors": [
+      "Haifeng Liu",
+      "Chongchong Lu",
+      "Yang Li",
+      "Tao Wu",
+      "Baogang Zhang",
+      "Baoyou Liu",
+      "Wenjie Feng",
+      "Qian Xu",
+      "Hansong Dong",
+      "Shengyang He",
+      "Zhaohui Chu",
+      "Xinhua Ding"
+    ],
+    "journal": "Plant Communications",
+    "pub_date": "2022-04-14",
+    "pub_year": 2022,
+    "effector_names": [
+      "AvrRxo1"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain RS105",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Oryza sativa cv. Zhonghua11 native host infection",
+      "dexamethasone-inducible Arabidopsis thaliana transgenic plants",
+      "in vitro purified-protein degradation assay"
+    ],
+    "host_targets_or_substrates": [
+      "OsPDX1.2"
+    ],
+    "biochemical_activity_or_function": "ATP-dependent degradation of OsPDX1.2 requiring the Walker A ATP-binding motif (K166, T167) but not kinase catalytic residue D193",
+    "experimental_methods": [
+      "western blot",
+      "site-directed mutagenesis",
+      "Ni-NTA affinity protein purification",
+      "in vitro protein degradation assay"
+    ],
+    "key_claim": "AvrRxo1 lowers OsPDX1.2 protein abundance during rice infection (and AtPDX1 in inducible Arabidopsis) and degrades purified OsPDX1.2 in vitro in an ATP-dependent manner that requires the ATP-binding motif (K166N, T167A) but not the D193 catalytic aspartate.",
+    "quantitative_or_control_evidence": "OsPDX1.2 decreased within 15 min in vitro and at 1 or 10 mM ATP (relative band intensity 0.40 and 0.19 vs 1.0 MBP control; 0.74-0.78 at 0-0.1 mM ATP in Fig 2F); in Fig 2G, relative intensities were 1.0 (MBP), 0.33 (AvrRxo1), 1.05 (K166N), 0.71 (T167A), and 0.08 (D193A).",
+    "section_locator": "Results, Figure 2D-G, Supplemental Figure 7, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC9251433",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9251433/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "We observed that AvrRxo1D193A could still degrade OsPDX1.2 proteins (Figure 2G), suggesting that this putative kinase activity is not required for the protease activity of AvrRxo1.",
+      "fields": {
+        "key_claim": {
+          "target_text": "We observed that AvrRxo1D193A could still degrade OsPDX1.2 proteins (Figure 2G), suggesting that this putative kinase activity is not required for the protease activity of AvrRxo1.",
+          "page_number": 4,
+          "box": {
+            "x": 0.5189,
+            "y": 0.308,
+            "width": 0.4013,
+            "height": 0.0571
+          },
+          "rects": [
+            {
+              "x": 0.8312,
+              "y": 0.308,
+              "width": 0.089,
+              "height": 0.0151
+            },
+            {
+              "x": 0.5189,
+              "y": 0.3218,
+              "width": 0.4012,
+              "height": 0.0153
+            },
+            {
+              "x": 0.5189,
+              "y": 0.3358,
+              "width": 0.4013,
+              "height": 0.0153
+            },
+            {
+              "x": 0.5189,
+              "y": 0.3499,
+              "width": 0.2863,
+              "height": 0.0152
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1",
+          "normalized": [
+            "AvrRxo1"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.0981,
+            "y": 0.322,
+            "width": 0.0593,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.0981,
+              "y": 0.322,
+              "width": 0.0593,
+              "height": 0.0151
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain RS105",
+          "page_number": 1,
+          "box": {
+            "x": 0.0786,
+            "y": 0.4093,
+            "width": 0.2778,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.0786,
+              "y": 0.4093,
+              "width": 0.2778,
+              "height": 0.0167
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OsPDX1.2",
+          "normalized": [
+            "OsPDX1.2"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.2601,
+            "y": 0.7314,
+            "width": 0.0704,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.2601,
+              "y": 0.7314,
+              "width": 0.0704,
+              "height": 0.0153
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "detected the degradation of OsPDX1.2 within 15 min upon AvrRxo1 addition",
+          "page_number": 4,
+          "box": {
+            "x": 0.0982,
+            "y": 0.7316,
+            "width": 0.4012,
+            "height": 0.0291
+          },
+          "rects": [
+            {
+              "x": 0.4131,
+              "y": 0.7316,
+              "width": 0.0863,
+              "height": 0.0151
+            },
+            {
+              "x": 0.0982,
+              "y": 0.7454,
+              "width": 0.4012,
+              "height": 0.0153
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "ATP is required for AvrRxo1 to degrade OsPDX1.2 proteins",
+          "page_number": 4,
+          "box": {
+            "x": 0.5189,
+            "y": 0.252,
+            "width": 0.4013,
+            "height": 0.0291
+          },
+          "rects": [
+            {
+              "x": 0.8684,
+              "y": 0.252,
+              "width": 0.0518,
+              "height": 0.0151
+            },
+            {
+              "x": 0.5189,
+              "y": 0.2658,
+              "width": 0.3293,
+              "height": 0.0153
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9251433-C4",
+    "paper_id": "PMC9251433",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1016/j.xplc.2022.100324",
+    "pmid": "35576156",
+    "pmcid": "PMC9251433",
+    "title": "The bacterial effector AvrRxo1 inhibits vitamin B6 biosynthesis to promote infection in rice.",
+    "authors": [
+      "Haifeng Liu",
+      "Chongchong Lu",
+      "Yang Li",
+      "Tao Wu",
+      "Baogang Zhang",
+      "Baoyou Liu",
+      "Wenjie Feng",
+      "Qian Xu",
+      "Hansong Dong",
+      "Shengyang He",
+      "Zhaohui Chu",
+      "Xinhua Ding"
+    ],
+    "journal": "Plant Communications",
+    "pub_date": "2022-04-14",
+    "pub_year": 2022,
+    "effector_names": [
+      "AvrRxo1"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain RS105",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Oryza sativa cv. Zhonghua11 native host infection",
+      "transgenic OsPDX1.2-RNAi, OsPDX1.2-OE, and CRISPR OsPDX1.2-KO rice lines"
+    ],
+    "host_targets_or_substrates": [
+      "OsPDX1.2"
+    ],
+    "biochemical_activity_or_function": "Reduces host vitamin B6 levels during infection, compromising OsPDX1- and VB6-mediated stomatal immunity in rice",
+    "experimental_methods": [
+      "HPLC vitamin B6 quantification",
+      "RNAi gene silencing",
+      "CRISPR-Cas9 knockout",
+      "overexpression",
+      "bacterial growth assay",
+      "stomatal aperture measurement"
+    ],
+    "key_claim": "RS105 infection reduces vitamin B6 (VB6) levels in rice leaves and seeds in a partially AvrRxo1-dependent manner, and suppressing or knocking out OsPDX1/OsPDX1.2 lowers VB6 and increases Xoc susceptibility and stomatal aperture, whereas OsPDX1.2 overexpression or exogenous VB6 enhances resistance.",
+    "quantitative_or_control_evidence": "VB6 in leaves (14 dpi) and ripened seeds (n=6, Fig 2H) was lower in RS105 than in RS105Da or H2O controls; VB6 was 20%-30% lower in RNAi lines and 25%-95% higher in OsPDX1.2-OE lines than WT (Fig 3C, n>=5, P<=0.01); OsPDX1.2-KO lines showed lower VB6 and larger bacterial populations at 14 dpi (Fig 3D, n>=6, P<=0.01).",
+    "section_locator": "Results, Figure 2H, Figure 3A-F, pages 4-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC9251433",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9251433/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Compared with plants subjected to the control (H2O) treatment, plants inoculated with RS105 showed significantly lower VB6 levels in their leaves (Figure 2H).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Compared with plants subjected to the control (H2O) treatment, plants inoculated with RS105 showed significantly lower VB6 levels in their leaves (Figure 2H).",
+          "page_number": 4,
+          "box": {
+            "x": 0.5189,
+            "y": 0.4986,
+            "width": 0.4012,
+            "height": 0.0432
+          },
+          "rects": [
+            {
+              "x": 0.5597,
+              "y": 0.4986,
+              "width": 0.3241,
+              "height": 0.0153
+            },
+            {
+              "x": 0.5592,
+              "y": 0.5128,
+              "width": 0.361,
+              "height": 0.0151
+            },
+            {
+              "x": 0.5189,
+              "y": 0.5266,
+              "width": 0.2554,
+              "height": 0.0153
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1",
+          "normalized": [
+            "AvrRxo1"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5189,
+            "y": 0.5827,
+            "width": 0.0593,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.5189,
+              "y": 0.5827,
+              "width": 0.0593,
+              "height": 0.0151
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain RS105",
+          "page_number": 1,
+          "box": {
+            "x": 0.0786,
+            "y": 0.4093,
+            "width": 0.2778,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.0786,
+              "y": 0.4093,
+              "width": 0.2778,
+              "height": 0.0167
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OsPDX1.2",
+          "normalized": [
+            "OsPDX1.2"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.2995,
+            "y": 0.5774,
+            "width": 0.0704,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.2995,
+              "y": 0.5774,
+              "width": 0.0704,
+              "height": 0.0153
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "VB6 levels were 20%–30% lower in OsPDX1-RNAi lines and 25%–95% higher in OsPDX1.2-overexpressing (OE) lines (Figure 3C)",
+          "page_number": 5,
+          "box": {
+            "x": 0.0797,
+            "y": 0.294,
+            "width": 0.4015,
+            "height": 0.0431
+          },
+          "rects": [
+            {
+              "x": 0.37,
+              "y": 0.294,
+              "width": 0.1113,
+              "height": 0.0151
+            },
+            {
+              "x": 0.0797,
+              "y": 0.3078,
+              "width": 0.4014,
+              "height": 0.0153
+            },
+            {
+              "x": 0.0797,
+              "y": 0.3218,
+              "width": 0.2967,
+              "height": 0.0153
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "AvrRxo1 is likely to be one of the virulence factors involved in reducing VB6 levels",
+          "page_number": 4,
+          "box": {
+            "x": 0.5189,
+            "y": 0.5826,
+            "width": 0.4014,
+            "height": 0.0292
+          },
+          "rects": [
+            {
+              "x": 0.5189,
+              "y": 0.5826,
+              "width": 0.4014,
+              "height": 0.0152
+            },
+            {
+              "x": 0.5189,
+              "y": 0.5968,
+              "width": 0.1332,
+              "height": 0.0151
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9251433-C5",
+    "paper_id": "PMC9251433",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1016/j.xplc.2022.100324",
+    "pmid": "35576156",
+    "pmcid": "PMC9251433",
+    "title": "The bacterial effector AvrRxo1 inhibits vitamin B6 biosynthesis to promote infection in rice.",
+    "authors": [
+      "Haifeng Liu",
+      "Chongchong Lu",
+      "Yang Li",
+      "Tao Wu",
+      "Baogang Zhang",
+      "Baoyou Liu",
+      "Wenjie Feng",
+      "Qian Xu",
+      "Hansong Dong",
+      "Shengyang He",
+      "Zhaohui Chu",
+      "Xinhua Ding"
+    ],
+    "journal": "Plant Communications",
+    "pub_date": "2022-04-14",
+    "pub_year": 2022,
+    "effector_names": [
+      "AvrRxo1"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain RS105",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Oryza sativa cv. Zhonghua11 and Nipponbare mutants/transgenics",
+      "Arabidopsis thaliana aba2-1 and abi1-1 stomatal assays",
+      "native PAGE aldehyde oxidase assay"
+    ],
+    "host_targets_or_substrates": [
+      "OsPDX1.2"
+    ],
+    "biochemical_activity_or_function": "Downstream suppression of VB6-dependent aldehyde oxidase (AO3) activity and ABA biosynthesis to inhibit stomatal immunity",
+    "experimental_methods": [
+      "HPLC-MS/MS ABA quantification",
+      "immunohistochemistry",
+      "native PAGE aldehyde oxidase assay",
+      "stomatal aperture measurement",
+      "bacterial growth assay"
+    ],
+    "key_claim": "VB6 increases rice ABA levels and promotes stomatal closure via ABA biosynthesis/signaling (compromised in rice bzip23 and Arabidopsis aba2-1/abi1-1) and aldehyde oxidase (AO3) activity, while RS105 infection lowers rice ABA (vs H2O and RS105Da) and AO3 activity, and osaba1/bzip23 mutants are more susceptible to RS105.",
+    "quantitative_or_control_evidence": "HPLC-MS/MS (n=3, P<=0.01) and guard-cell immunofluorescence (n>=20, P<=0.01) showed reduced ABA in OsPDX1.2-KO and RS105/RS105Da-CP-infected leaves and elevated ABA in OsPDX1.2-OE and VB6-treated leaves; AO3 activity (n=3, P<=0.01) declined in RS105-infected leaves (Fig 4I); osaba1 (n=18) and bzip23 (n>=6) showed increased RS105 populations at 14 dpi, whereas OsABA3-OE (n=6) and ABA pretreatment (n>=6) reduced growth (Fig 5A-D).",
+    "section_locator": "Results, Figures 4A-I and 5A-D, pages 5, 7-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC9251433",
+      "license": "CC BY-NC-ND",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9251433/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "the levels of ABA in the leaves of rice infected with RS105 or RS105Da-complemented strains were significantly lower than those in H2O-treated and RS105Da-inoculated plants.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the levels of ABA in the leaves of rice infected with RS105 or RS105Da-complemented strains were significantly lower than those in H2O-treated and RS105Da-inoculated plants.",
+          "page_number": 5,
+          "box": {
+            "x": 0.5006,
+            "y": 0.4338,
+            "width": 0.4012,
+            "height": 0.0572
+          },
+          "rects": [
+            {
+              "x": 0.7437,
+              "y": 0.4338,
+              "width": 0.1581,
+              "height": 0.0152
+            },
+            {
+              "x": 0.5006,
+              "y": 0.4478,
+              "width": 0.4012,
+              "height": 0.0152
+            },
+            {
+              "x": 0.5006,
+              "y": 0.462,
+              "width": 0.4012,
+              "height": 0.0151
+            },
+            {
+              "x": 0.5006,
+              "y": 0.4759,
+              "width": 0.1795,
+              "height": 0.0151
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrRxo1",
+          "normalized": [
+            "AvrRxo1"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.3869,
+            "y": 0.4339,
+            "width": 0.0582,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.3869,
+              "y": 0.4339,
+              "width": 0.0582,
+              "height": 0.0151
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain RS105",
+          "page_number": 1,
+          "box": {
+            "x": 0.0786,
+            "y": 0.4093,
+            "width": 0.2778,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.0786,
+              "y": 0.4093,
+              "width": 0.2778,
+              "height": 0.0167
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OsPDX1.2",
+          "normalized": [
+            "OsPDX1.2"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.0797,
+            "y": 0.3218,
+            "width": 0.1659,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.0797,
+              "y": 0.3218,
+              "width": 0.1659,
+              "height": 0.0153
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "We also detected a marked reduction in aldehyde oxidase activity in Xoc-inoculated plants (Figure 4I).",
+          "page_number": 5,
+          "box": {
+            "x": 0.5006,
+            "y": 0.6929,
+            "width": 0.4014,
+            "height": 0.0291
+          },
+          "rects": [
+            {
+              "x": 0.6069,
+              "y": 0.6929,
+              "width": 0.2951,
+              "height": 0.0151
+            },
+            {
+              "x": 0.5006,
+              "y": 0.7067,
+              "width": 0.4013,
+              "height": 0.0153
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "VB6 activates ABA biosynthesis as a mechanism to promote stomatal closure",
+          "page_number": 5,
+          "box": {
+            "x": 0.5006,
+            "y": 0.28,
+            "width": 0.4012,
+            "height": 0.0291
+          },
+          "rects": [
+            {
+              "x": 0.5006,
+              "y": 0.28,
+              "width": 0.4012,
+              "height": 0.0151
+            },
+            {
+              "x": 0.5006,
+              "y": 0.294,
+              "width": 0.1126,
+              "height": 0.0151
+            }
+          ]
+        }
+      }
+    }
+  }
+]

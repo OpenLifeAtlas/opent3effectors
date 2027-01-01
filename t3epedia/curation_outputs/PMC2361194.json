@@ -1,0 +1,986 @@
+[
+  {
+    "claim_id": "PMC2361194-C1",
+    "paper_id": "PMC2361194",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1000067",
+    "pmid": "18483548",
+    "pmcid": "PMC2361194",
+    "title": "Reduced secretion of YopJ by Yersinia limits in vivo cell death but enhances bacterial virulence.",
+    "authors": [
+      "Igor E. Brodsky",
+      "Ruslan Medzhitov"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2008-05-16",
+    "pub_year": 2008,
+    "effector_names": [
+      "YopJ",
+      "YopP"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain IP2666; Yersinia enterocolitica strain 8081",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "murine bone marrow-derived macrophage infection",
+      "murine bone marrow-derived dendritic cell infection",
+      "immunoblotting",
+      "flow cytometry"
+    ],
+    "host_targets_or_substrates": [
+      "PARP",
+      "caspase-3"
+    ],
+    "biochemical_activity_or_function": "Induces differential apoptotic cell death (PARP cleavage and caspase-3 activation) in dendritic cells compared with macrophages",
+    "experimental_methods": [
+      "bacterial complementation",
+      "immunoblotting (cleaved PARP)",
+      "NucView 488 caspase-3 fluorescence flow cytometry"
+    ],
+    "key_claim": "Unlike macrophages, murine bone marrow-derived dendritic cells show minimal PARP cleavage and lower caspase-3 activation when infected with Y. pseudotuberculosis expressing YopJ, whereas expression of Y. enterocolitica YopP in Y. pseudotuberculosis triggers robust PARP cleavage and caspase-3 activation in dendritic cells.",
+    "quantitative_or_control_evidence": "At MOI 5 (Fig. 1C), NucView488 caspase-3-positive dendritic cells were 22% (Yp), 6% (YpP-), 32% (Ye), 6% (YeP-), 10% (vector), 16% (pYopJ), 32% (pYopP), and 6% (uninfected); representative of 3 independent experiments; immunoblots at MOI 5 and 20 (Fig. 1A-B).",
+    "section_locator": "Results, Figure 1A-C, page 3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2361194",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2361194/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Complementation with pYopJ or pYopP resulted in PARP cleavage in Y. pseudotuberculosis infected macrophages",
+      "fields": {
+        "key_claim": {
+          "target_text": "only expression of YopP in Y. pseudotuberculosis enabled PARP cleavage in infected DCs (Figure 1A and 1B).",
+          "page_number": 3,
+          "box": {
+            "x": 0.1277,
+            "y": 0.7796,
+            "width": 0.3609,
+            "height": 0.029
+          },
+          "rects": [
+            {
+              "x": 0.2365,
+              "y": 0.7796,
+              "width": 0.1851,
+              "height": 0.0155
+            },
+            {
+              "x": 0.1277,
+              "y": 0.7931,
+              "width": 0.3609,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "either yopJ (called pYopJ) from Y. pseudotuberculosis or yopP (called pYopP) from Y. enterocolitica.",
+          "normalized": [
+            "YopJ",
+            "YopP"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.0915,
+            "y": 0.7391,
+            "width": 0.3984,
+            "height": 0.029
+          },
+          "rects": [
+            {
+              "x": 0.124,
+              "y": 0.7391,
+              "width": 0.3659,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7526,
+              "width": 0.2132,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis strain IP2666",
+          "normalized": "Yersinia pseudotuberculosis strain IP2666; Yersinia enterocolitica strain 8081",
+          "page_number": 3,
+          "box": {
+            "x": 0.2926,
+            "y": 0.7257,
+            "width": 0.1961,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.2926,
+              "y": 0.7257,
+              "width": 0.1961,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "NucViewTM 488 Caspase-3 fluorescent substrate labeling of dendritic cells infected at an MOI of 5 with indicated bacterial strains.",
+          "page_number": 3,
+          "box": {
+            "x": 0.0915,
+            "y": 0.5731,
+            "width": 0.8169,
+            "height": 0.0278
+          },
+          "rects": [
+            {
+              "x": 0.4834,
+              "y": 0.5731,
+              "width": 0.4251,
+              "height": 0.0164
+            },
+            {
+              "x": 0.0915,
+              "y": 0.5865,
+              "width": 0.3131,
+              "height": 0.0144
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "a much greater percentage of cells activated caspase-3 following infection with either Y. enterocolitica or Y. pseudotuberculosis expressing YopP",
+          "normalized": [
+            "PARP",
+            "caspase-3"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.0915,
+            "y": 0.8471,
+            "width": 0.3971,
+            "height": 0.0424
+          },
+          "rects": [
+            {
+              "x": 0.261,
+              "y": 0.8471,
+              "width": 0.2276,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8605,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.874,
+              "width": 0.2245,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Y. enterocolitica YopP induces apoptosis more potently than Y. pseudotuberculosis YopJ in dendritic cells.",
+          "page_number": 3,
+          "box": {
+            "x": 0.1498,
+            "y": 0.5412,
+            "width": 0.6551,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.1498,
+              "y": 0.5412,
+              "width": 0.6551,
+              "height": 0.0145
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2361194-C2",
+    "paper_id": "PMC2361194",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1000067",
+    "pmid": "18483548",
+    "pmcid": "PMC2361194",
+    "title": "Reduced secretion of YopJ by Yersinia limits in vivo cell death but enhances bacterial virulence.",
+    "authors": [
+      "Igor E. Brodsky",
+      "Ruslan Medzhitov"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2008-05-16",
+    "pub_year": 2008,
+    "effector_names": [
+      "YopJ",
+      "YopP"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain IP2666; Yersinia enterocolitica strain 8081",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "murine bone marrow-derived dendritic cell infection",
+      "immunoblotting",
+      "pharmacological inhibitor assay (SB202190)",
+      "flow cytometry"
+    ],
+    "host_targets_or_substrates": [
+      "p38 MAPK",
+      "SAPK/JNK"
+    ],
+    "biochemical_activity_or_function": "Inhibits phosphorylation of p38 and SAPK/JNK MAPKs in infected dendritic cells, with stronger suppression by YopP than YopJ",
+    "experimental_methods": [
+      "immunoblotting (phospho-p38, phospho-SAPK/JNK)",
+      "pharmacological inhibition (SB202190)",
+      "Annexin V flow cytometry"
+    ],
+    "key_claim": "Y. enterocolitica and Y. pseudotuberculosis expressing YopP suppress p38 and SAPK/JNK phosphorylation in dendritic cells more strongly than Y. pseudotuberculosis expressing YopJ, and pharmacological p38 inhibition elevates dendritic cell death during Y. pseudotuberculosis infection.",
+    "quantitative_or_control_evidence": "In Fig. 2D (triplicate samples, representative of 3 experiments), 10 uM p38 inhibitor SB202190 increased Annexin V-positive DCs during wild-type Yp infection from ~30% (DMSO) to ~68%, comparable to Ye (~77% DMSO, ~78% SB202190), whereas LPS (~25% to ~30%) and uninfected (~15% to ~18%) showed minimal change.",
+    "section_locator": "Results, Figure 2A-D, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2361194",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2361194/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "expression of YopP alone in Y. pseudotuberculosis was sufficient to inhibit p38 and SAPK/JNK phosphorylation to virtually the same extent as Y. enterocolitica (Figure 2C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "expression of YopP alone in Y. pseudotuberculosis was sufficient to inhibit p38 and SAPK/JNK phosphorylation to virtually the same extent as Y. enterocolitica (Figure 2C).",
+          "page_number": 5,
+          "box": {
+            "x": 0.0915,
+            "y": 0.0749,
+            "width": 0.3971,
+            "height": 0.0552
+          },
+          "rects": [
+            {
+              "x": 0.3641,
+              "y": 0.0749,
+              "width": 0.1244,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.0882,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.1014,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.1147,
+              "width": 0.1469,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "expression of YopP alone in Y. pseudotuberculosis",
+          "normalized": [
+            "YopJ",
+            "YopP"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.0915,
+            "y": 0.0749,
+            "width": 0.397,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.3641,
+              "y": 0.0749,
+              "width": 0.1244,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.0882,
+              "width": 0.1772,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis strain IP2666",
+          "normalized": "Yersinia pseudotuberculosis strain IP2666; Yersinia enterocolitica strain 8081",
+          "page_number": 3,
+          "box": {
+            "x": 0.2926,
+            "y": 0.7257,
+            "width": 0.1961,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.2926,
+              "y": 0.7257,
+              "width": 0.1961,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "specific inhibition of p38 in the context of wild-type Y. pseudotuberculosis infection was sufficient to increase dendritic cell death",
+          "page_number": 5,
+          "box": {
+            "x": 0.0902,
+            "y": 0.2733,
+            "width": 0.3984,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.1425,
+              "y": 0.2733,
+              "width": 0.3462,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0902,
+              "y": 0.2866,
+              "width": 0.3983,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0916,
+              "y": 0.2998,
+              "width": 0.0394,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "wild-type Y. enterocolitica completely blocked p38 and SAPK/JNK phosphorylation but Y. pseudotuberculosis did not",
+          "normalized": [
+            "p38 MAPK",
+            "SAPK/JNK"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.0916,
+            "y": 0.9012,
+            "width": 0.3971,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.1987,
+              "y": 0.9012,
+              "width": 0.2899,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0916,
+              "y": 0.9145,
+              "width": 0.3971,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "YopP inhibits MAPK activation to a greater extent than YopJ.",
+          "page_number": 4,
+          "box": {
+            "x": 0.1497,
+            "y": 0.7609,
+            "width": 0.3871,
+            "height": 0.0144
+          },
+          "rects": [
+            {
+              "x": 0.1497,
+              "y": 0.7609,
+              "width": 0.3871,
+              "height": 0.0144
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2361194-C3",
+    "paper_id": "PMC2361194",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1000067",
+    "pmid": "18483548",
+    "pmcid": "PMC2361194",
+    "title": "Reduced secretion of YopJ by Yersinia limits in vivo cell death but enhances bacterial virulence.",
+    "authors": [
+      "Igor E. Brodsky",
+      "Ruslan Medzhitov"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2008-05-16",
+    "pub_year": 2008,
+    "effector_names": [
+      "YopJ",
+      "YopP"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain IP2666; Yersinia enterocolitica strain 8081",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro bacterial secretion assay",
+      "HeLa cell GSK-tag translocation assay",
+      "murine bone marrow-derived macrophage infection",
+      "murine bone marrow-derived dendritic cell infection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Differential T3SS secretion and host-cell translocation controlled by N-terminal sequence variation at amino acid positions 10 and 11",
+    "experimental_methods": [
+      "TCA-precipitated supernatant SDS-PAGE",
+      "GSK-tag phosphorylation translocation assay",
+      "chimeric and point-mutant plasmid analysis",
+      "Annexin V/PI flow cytometry"
+    ],
+    "key_claim": "Sequence variation at N-terminal residues 10-11 distinguishes YopP from YopJ and determines their different levels of in vitro secretion, translocation into HeLa cells, and dendritic cell cytotoxicity.",
+    "quantitative_or_control_evidence": "In BMDC PI staining (MOI 20, 16-18 h p.i., triplicate, 3 independent repeats, Fig. 3D): Ye (~93%) vs Yp (~38%, p < 0.01); pYopP (~85%) vs pYopJ (~33%, p < 0.05); pYopJP (~65%) vs pYopPJ (~33%, p < 0.05); pYopPJn (~53%) vs pYopJn (~36%, p < 0.05). Note: prose on p. 5 cites Figure 3D for phospho-GSK blots, which appear in Figure 3B.",
+    "section_locator": "Results, Figure 3A-D and Figure 4, pages 5-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2361194",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2361194/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Two of these polymorphisms are synonomous changes, while two are non-synonomous, resulting in an IS to SP change at amino acids 10 and 11.",
+      "fields": {
+        "key_claim": {
+          "target_text": "we observed that the translocation of YopP and YopPJn was significantly higher than that of YopJ and YopJn, as detected by levels of phospho-GSK fusion protein",
+          "page_number": 5,
+          "box": {
+            "x": 0.5114,
+            "y": 0.2604,
+            "width": 0.397,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.5613,
+              "y": 0.2604,
+              "width": 0.3471,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.2737,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.287,
+              "width": 0.2541,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "the N-terminal region of YopP and YopJ",
+          "normalized": [
+            "YopJ",
+            "YopP"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.5775,
+            "y": 0.8615,
+            "width": 0.2814,
+            "height": 0.0286
+          },
+          "rects": [
+            {
+              "x": 0.5775,
+              "y": 0.8615,
+              "width": 0.0949,
+              "height": 0.0155
+            },
+            {
+              "x": 0.8192,
+              "y": 0.8616,
+              "width": 0.0396,
+              "height": 0.0154
+            },
+            {
+              "x": 0.6123,
+              "y": 0.8747,
+              "width": 0.0288,
+              "height": 0.0155
+            },
+            {
+              "x": 0.7486,
+              "y": 0.8748,
+              "width": 0.0402,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Y. enterocolitica 8081 and Y. pseudotuberculosis",
+          "normalized": "Yersinia pseudotuberculosis strain IP2666; Yersinia enterocolitica strain 8081",
+          "page_number": 5,
+          "box": {
+            "x": 0.5114,
+            "y": 0.8747,
+            "width": 0.2397,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.8747,
+              "width": 0.2397,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "p values obtained by Student",
+          "page_number": 6,
+          "box": {
+            "x": 0.2229,
+            "y": 0.7044,
+            "width": 0.1788,
+            "height": 0.0144
+          },
+          "rects": [
+            {
+              "x": 0.2229,
+              "y": 0.7044,
+              "width": 0.1788,
+              "height": 0.0144
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "N-terminal sequence polymorphisms determine differential secretion of YopP/YopJ proteins.",
+          "page_number": 7,
+          "box": {
+            "x": 0.1514,
+            "y": 0.3397,
+            "width": 0.5921,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.1514,
+              "y": 0.3397,
+              "width": 0.5921,
+              "height": 0.0145
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2361194-C4",
+    "paper_id": "PMC2361194",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1000067",
+    "pmid": "18483548",
+    "pmcid": "PMC2361194",
+    "title": "Reduced secretion of YopJ by Yersinia limits in vivo cell death but enhances bacterial virulence.",
+    "authors": [
+      "Igor E. Brodsky",
+      "Ruslan Medzhitov"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2008-05-16",
+    "pub_year": 2008,
+    "effector_names": [
+      "YopJ",
+      "YopP"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain IP2666",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "mouse oral infection model (C57BL/6J)",
+      "flow cytometry (TUNEL)",
+      "tissue section fluorescence microscopy (TUNEL)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Induces DNA fragmentation and cell death in host lymphoid immune cell subsets during oral infection",
+    "experimental_methods": [
+      "intragastric mouse infection",
+      "TUNEL flow cytometry (CD11b+, CD11c+)",
+      "TUNEL tissue section microscopy"
+    ],
+    "key_claim": "At day 4 after oral infection of C57BL/6J mice, Y. pseudotuberculosis expressing YopP causes significantly more TUNEL-positive cell death than YopJ-expressing bacteria in mesenteric lymph node CD11b+ and CD11c+ cells and in spleen and mesenteric lymph node tissue sections, but not in Peyer's patches.",
+    "quantitative_or_control_evidence": "Flow cytometry (n = 6 infected mice/group, n = 3 PBS, Fig. 5A): CD11b+ TUNEL+ mean ~2.3% (YopP) vs ~0.9% (YopJ; p < 0.01; rep. plots 3.90% vs 1.04%, PBS 0.58%); CD11c+ TUNEL+ mean ~0.77% (YopP) vs ~0.30% (YopJ; p < 0.05; rep. plots 0.96% vs 0.39%, PBS 0.22%). Tissue sections (>=10 fields/mouse, 3 mice/group, Fig. 5C): spleen ~51 vs ~16 TUNEL+ nuclei/field (p < 0.05), MLN ~29 vs ~10 (p < 0.05), PP ~31 vs ~24 (ns). Note: prose on p. 7 cites Figure 5B for enumeration (actual panel Fig. 5C).",
+    "section_locator": "Results, Figure 5A-C, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2361194",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2361194/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Significantly more TUNEL+ cells were present in the spleen and lymph node sections of mice infected with YopP-expressing bacteria than in the mice infected with YopJ-expressing bacteria, although no significant differences were observed in the Peyer",
+      "fields": {
+        "key_claim": {
+          "target_text": "Significantly more TUNEL+ cells were present in the spleen and lymph node sections of mice infected with YopP-expressing bacteria than in the mice infected with YopJ-expressing bacteria, although no significant differences were observed in the Peyer",
+          "page_number": 7,
+          "box": {
+            "x": 0.0915,
+            "y": 0.6825,
+            "width": 0.3971,
+            "height": 0.0725
+          },
+          "rects": [
+            {
+              "x": 0.148,
+              "y": 0.6825,
+              "width": 0.3406,
+              "height": 0.0186
+            },
+            {
+              "x": 0.0915,
+              "y": 0.6991,
+              "width": 0.3924,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7126,
+              "width": 0.3924,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7261,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7395,
+              "width": 0.157,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "YopP-expressing bacteria than in the mice infected with YopJ-expressing bacteria",
+          "normalized": [
+            "YopJ",
+            "YopP"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.0915,
+            "y": 0.6991,
+            "width": 0.3924,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.4439,
+              "y": 0.6991,
+              "width": 0.04,
+              "height": 0.0154
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7126,
+              "width": 0.3924,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis strain IP2666",
+          "normalized": "Yersinia pseudotuberculosis strain IP2666",
+          "page_number": 3,
+          "box": {
+            "x": 0.2926,
+            "y": 0.7257,
+            "width": 0.1961,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.2926,
+              "y": 0.7257,
+              "width": 0.1961,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Data are averages of at least 10 random fields per mouse per tissue averaged from three mice per group.",
+          "page_number": 8,
+          "box": {
+            "x": 0.1989,
+            "y": 0.7797,
+            "width": 0.5976,
+            "height": 0.0144
+          },
+          "rects": [
+            {
+              "x": 0.1989,
+              "y": 0.7797,
+              "width": 0.5976,
+              "height": 0.0144
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "YopP-expressing Y. pseudotuberculosis causes enhanced killing of cells within lymphoid tissue during mouse infection.",
+          "page_number": 8,
+          "box": {
+            "x": 0.1501,
+            "y": 0.6888,
+            "width": 0.7395,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.1501,
+              "y": 0.6888,
+              "width": 0.7395,
+              "height": 0.0145
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2361194-C5",
+    "paper_id": "PMC2361194",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1000067",
+    "pmid": "18483548",
+    "pmcid": "PMC2361194",
+    "title": "Reduced secretion of YopJ by Yersinia limits in vivo cell death but enhances bacterial virulence.",
+    "authors": [
+      "Igor E. Brodsky",
+      "Ruslan Medzhitov"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2008-05-16",
+    "pub_year": 2008,
+    "effector_names": [
+      "YopJ",
+      "YopP"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain IP2666",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "mouse oral infection model (C57BL/6J)",
+      "organ CFU plating",
+      "multiplex serum cytokine assay (Luminex)",
+      "survival analysis"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Modulates systemic bacterial colonization, serum pro-inflammatory cytokine induction, and host survival during oral infection",
+    "experimental_methods": [
+      "intragastric mouse infection",
+      "organ CFU enumeration",
+      "Luminex serum cytokine profiling",
+      "log-rank survival analysis"
+    ],
+    "key_claim": "In oral mouse infection, Y. pseudotuberculosis yopJ mutant expressing YopP (like empty vector) exhibits lower bacterial loads in spleen and mesenteric lymph nodes, reduced serum IFN-gamma, TNF-alpha, IL-6, and IL-12(p70) levels, and higher host survival than YopJ-complemented bacteria.",
+    "quantitative_or_control_evidence": "Spleen CFU significantly lower for pYopP vs pYopJ at days 3 and 5 (p < 0.05; day 5 vector vs pYopJ also p < 0.05) and MLN at day 5 (p < 0.05; Fig. 6A). Day 5 serum cytokines elevated with pYopJ (IFN-gamma ~1550, TNF-alpha ~330, IL-6 ~5900, IL-12(p70) ~180 pg/mL; p < 0.05 vs vector and p < 0.05 or p < 0.01 vs pYopP; Fig. 6B). Survival (Fig. 6C): pYopJ (n = 15) 0% by day 6 vs pYopP (n = 13) ~38.5% through day 14 (log-rank p < 0.0001). Plasmid retention 97-100% at day 7.",
+    "section_locator": "Results, Figure 6A-C, pages 7-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2361194",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2361194/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "mice infected with bacteria expressing YopP had significantly lower colony forming units (cfu) in the spleen at days 3 and 5 post-infection, and in mesenteric lymph nodes on day 5 post-infection (Figure 6A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "mice infected with bacteria expressing YopP had significantly lower colony forming units (cfu) in the spleen at days 3 and 5 post-infection, and in mesenteric lymph nodes on day 5 post-infection (Figure 6A).",
+          "page_number": 7,
+          "box": {
+            "x": 0.5114,
+            "y": 0.5274,
+            "width": 0.397,
+            "height": 0.0555
+          },
+          "rects": [
+            {
+              "x": 0.7175,
+              "y": 0.5274,
+              "width": 0.1909,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5408,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5541,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5674,
+              "width": 0.2947,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "YopP-expressing bacteria",
+          "normalized": [
+            "YopJ",
+            "YopP"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.2632,
+            "y": 0.5511,
+            "width": 0.1601,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.2632,
+              "y": 0.5511,
+              "width": 0.1601,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis strain IP2666",
+          "normalized": "Yersinia pseudotuberculosis strain IP2666",
+          "page_number": 3,
+          "box": {
+            "x": 0.2926,
+            "y": 0.7257,
+            "width": 0.1961,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.2926,
+              "y": 0.7257,
+              "width": 0.1961,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "97–100% of bacteria recovered from mouse tissues maintained the pYopJ or pYopP plasmids for at least seven days following oral infection",
+          "page_number": 7,
+          "box": {
+            "x": 0.5114,
+            "y": 0.6608,
+            "width": 0.397,
+            "height": 0.0421
+          },
+          "rects": [
+            {
+              "x": 0.6725,
+              "y": 0.6608,
+              "width": 0.2359,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6741,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6874,
+              "width": 0.2314,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "YopP-expressing Y. pseudotuberculosis is attenuated and induces lower levels of serum cytokine production during mouse infection.",
+          "page_number": 9,
+          "box": {
+            "x": 0.0915,
+            "y": 0.8464,
+            "width": 0.8171,
+            "height": 0.0258
+          },
+          "rects": [
+            {
+              "x": 0.1505,
+              "y": 0.8464,
+              "width": 0.7581,
+              "height": 0.0145
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8579,
+              "width": 0.0638,
+              "height": 0.0144
+            }
+          ]
+        }
+      }
+    }
+  }
+]

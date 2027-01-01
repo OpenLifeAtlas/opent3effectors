@@ -49,9 +49,20 @@
     allelic_recognition_or_specificity_series: "Allelic / specificity series",
   };
 
+  const ROLE_LABEL = {
+    first_description_effector: "First description",
+    immunity_nlr_trail: "NLR / ETI trail",
+    mechanism_enzymology: "Mechanism / enzymology",
+    structure_complex: "Structure / complex",
+    symbiosis_nodulation: "Symbiosis / nodulation",
+    invertebrate_marine: "Invertebrate / marine",
+    systems_resource: "Systems / resource",
+    modern_primary_research: "Modern primary (2018–2026)",
+  };
+
   const state = {
     pillar: "t3epedia",
-    t3e: { q: "", year: "", mode: "", sort: "year_desc" },
+    t3e: { view: "curated", q: "", year: "", mode: "", role: "", sort: "year_desc", cq: "", cmode: "", cera: "", cpage: 1, cpageSize: 50 },
     pre: { lifecycle: "active", q: "", mode: "", rank: "", qtier: "", sort: "rank_date" },
     ref: { q: "", mode: "", source: "", criterion: "", hasSeq: "", sort: "name_asc" },
     all: { view: "effectors", q: "", host: "", ev: "", family: "", genus: "", cluster: "", afdb: "", novelOnly: "", page: 1, pageSize: 50 },
@@ -144,7 +155,8 @@
     document.getElementById("nav-count-allt3effectors").textContent = fmt(aS.effectors.t3ss_backed_protein_ids);
 
     document.getElementById("kpi-t3epedia").textContent = fmt(tA.curated_papers_total);
-    document.getElementById("kpi-t3epedia-sub").textContent = fmt(tA.total_verified_claims) + " verified claims (2018–2026)";
+    const tSpan = tA.year_span && tA.year_span.length === 2 ? tA.year_span[0] + "–" + tA.year_span[1] : "1999–2026";
+    document.getElementById("kpi-t3epedia-sub").textContent = fmt(tA.total_verified_claims) + " verified claims (" + tSpan + ") + " + fmt(tA.foundational_credit_index_total || 0) + " credited";
 
     document.getElementById("kpi-t3epreprints").textContent = fmt(pA.active_preprints_total);
     document.getElementById("kpi-t3epreprints-sub").textContent = "active (" + fmt(pA.published_archive_total) + " archived in journals)";
@@ -262,7 +274,7 @@
         "div",
         { className: "dist-list" },
         entries.map(([k, v]) => {
-          const niceLabel = CRIT_LABEL[k] || MODE_LABEL[k] || k;
+          const niceLabel = ROLE_LABEL[k] || CRIT_LABEL[k] || MODE_LABEL[k] || k;
           return el("div", { className: "dist-row" }, [
             el("span", { className: "dist-name", title: niceLabel, textContent: niceLabel }),
             el("div", { className: "dist-track" }, [
@@ -358,46 +370,73 @@
 
     openDrawer(
       p.title,
-      [modeChip(p.interaction_mode), el("span", { className: "chip outline tabular", textContent: p.pub_year }), el("span", { className: "chip badge-yes", textContent: "verified PDF claims" })],
+      [
+        modeChip(p.interaction_mode),
+        el("span", { className: "chip outline", textContent: ROLE_LABEL[p.contribution_role] || p.contribution_role || "Modern primary" }),
+        el("span", { className: "chip outline tabular", textContent: p.pub_year }),
+        el("span", { className: "chip badge-yes", textContent: "verified claims" }),
+      ],
       [dl, claimsWrap]
     );
   }
 
   function renderT3Epedia() {
     const a = DATA.t3epedia.audit;
-    const papers = DATA.t3epedia.papers;
-    const q = state.t3e.q.trim().toLowerCase();
-
-    const filtered = papers.filter((p) => {
-      if (state.t3e.year && String(p.pub_year) !== state.t3e.year) return false;
-      if (state.t3e.mode && p.interaction_mode !== state.t3e.mode) return false;
-      if (q) {
-        const hay = [
-          p.paper_id, p.title, p.bacterial_species, p.journal,
-          ...(p.effector_names || []), ...(p.native_hosts || []),
-          ...(p.host_targets_or_substrates || []),
-        ].join(" ").toLowerCase();
-        if (!hay.includes(q)) return false;
-      }
-      return true;
-    });
-
-    filtered.sort((x, y) => {
-      if (state.t3e.sort === "year_asc") return (x.pub_year - y.pub_year) || x.paper_id.localeCompare(y.paper_id);
-      if (state.t3e.sort === "claims_desc") return (y.claims_count - x.claims_count) || (y.pub_year - x.pub_year);
-      return (y.pub_year - x.pub_year) || x.paper_id.localeCompare(y.paper_id);
-    });
+    const credit = DATA.t3epedia.credit_index || [];
+    const tSpan = a.year_span && a.year_span.length === 2 ? a.year_span[0] + "–" + a.year_span[1] : "1999–2026";
 
     const header = el("div", { className: "panel-header" }, [
       el("div", {}, [
         el("h2", { textContent: "T3Epedia — peer-reviewed Versions of Record" }),
-        el("p", { className: "panel-desc", textContent: "Atomic primary experimental claims extracted strictly from Results, figures, and tables across a contiguous modern window (2018–2026) with verified PDF bounding-box provenance." }),
+        el("p", { className: "panel-desc", textContent: "Contribution-based corpus (" + tSpan + ", no year quotas) uniting foundational effector first descriptions, NLR/ETI trails, enzymology, structures, symbiosis, and modern breakthroughs — plus " + fmt(credit.length) + " non-OA Swiss-Prot first-description references credited without ungrounded claims." }),
       ]),
-      el("div", { className: "panel-meta", textContent: "0 rejected, 0 missing boxes, 0 empty years" }),
+      el("div", { className: "panel-meta", textContent: fmt(a.total_verified_claims) + " verified claims, 0 rejected, 0 missing boxes" }),
     ]);
 
+    const subTabs = el("div", { className: "sub-tabs" }, [
+      el("button", { className: "sub-tab", type: "button", "aria-pressed": state.t3e.view === "curated" ? "true" : "false", onclick: () => { state.t3e.view = "curated"; render(); }, textContent: "Curated VoRs (" + fmt(a.curated_papers_total) + ")" }),
+      el("button", { className: "sub-tab", type: "button", "aria-pressed": state.t3e.view === "credit" ? "true" : "false", onclick: () => { state.t3e.view = "credit"; state.t3e.cpage = 1; render(); }, textContent: "Foundational index — non-OA credit (" + fmt(credit.length) + ")" }),
+    ]);
+
+    if (state.t3e.view === "credit") {
+      const cqIn = el("input", { className: "input", id: "t3ec-search", type: "search", placeholder: "Search effector, title, authors, journal, or PMID/DOI…", value: state.t3e.cq });
+      cqIn.addEventListener("input", (e) => { state.t3e.cq = e.target.value; state.t3e.cpage = 1; updateT3ECreditTable(); });
+
+      const cModeCounts = {};
+      credit.forEach((x) => { const m = x.interaction_mode || "multi_kingdom_or_general"; cModeCounts[m] = (cModeCounts[m] || 0) + 1; });
+      const cmSel = el("select", { className: "select", id: "t3ec-mode" }, [
+        el("option", { value: "", textContent: "All modes" }),
+        ...Object.keys(cModeCounts).sort().map((m) => el("option", { value: m, textContent: (MODE_LABEL[m] || m) + " (" + cModeCounts[m] + ")", selected: state.t3e.cmode === m })),
+      ]);
+      cmSel.addEventListener("change", (e) => { state.t3e.cmode = e.target.value; state.t3e.cpage = 1; render(); });
+
+      const eraSel = el("select", { className: "select", id: "t3ec-era" }, [
+        el("option", { value: "", textContent: "All eras (1985–2023)" }),
+        ...[["1985-1994", "1985–1994"], ["1995-1999", "1995–1999"], ["2000-2004", "2000–2004"], ["2005-2009", "2005–2009"], ["2010-2014", "2010–2014"], ["2015-2026", "2015–2026"]].map(([v, l]) => el("option", { value: v, textContent: l, selected: state.t3e.cera === v })),
+      ]);
+      eraSel.addEventListener("change", (e) => { state.t3e.cera = e.target.value; state.t3e.cpage = 1; render(); });
+
+      const toolbar = el("div", { className: "toolbar" }, [
+        el("div", { className: "field field-grow" }, [el("label", { for: "t3ec-search", textContent: "Search foundational credit index" }), cqIn]),
+        el("div", { className: "field" }, [el("label", { for: "t3ec-mode", textContent: "Interaction mode" }), cmSel]),
+        el("div", { className: "field" }, [el("label", { for: "t3ec-era", textContent: "Era" }), eraSel]),
+      ]);
+
+      root.replaceChildren(
+        header,
+        subTabs,
+        el("p", { className: "cell-sub", style: "margin:0.85rem 0 0", textContent: "Paywalled or non-PMC first-description papers linked to reviewed Swiss-Prot RefT3Effectors entries. Listed strictly for scientific credit — zero abstract-only claims extracted (claims: [])." }),
+        toolbar,
+        el("div", { className: "result-bar", id: "t3ec-res-bar" }),
+        el("div", { className: "table-wrap", id: "t3ec-table-wrap" }),
+        el("div", { className: "pagination", id: "t3ec-pag" })
+      );
+      updateT3ECreditTable();
+      return;
+    }
+
     const charts = el("div", { className: "charts-row" }, [
-      renderYearChart("Papers per publication year (2018–2026, zero gaps)", a.by_year),
+      renderDistBlock("Contribution role (" + fmt(a.curated_papers_total) + " VoRs, " + tSpan + ")", a.by_contribution_role || {}, a.curated_papers_total, {}),
       renderDistBlock("Biological interaction mode", a.by_interaction_mode, a.curated_papers_total, MODE_CLASS),
     ]);
 
@@ -412,6 +451,13 @@
       state.t3e.q = e.target.value;
       updateT3ETable();
     });
+
+    const roleCounts = a.by_contribution_role || {};
+    const roleSel = el("select", { className: "select", id: "t3e-role" }, [
+      el("option", { value: "", textContent: "All roles" }),
+      ...Object.keys(roleCounts).sort().map((rl) => el("option", { value: rl, textContent: (ROLE_LABEL[rl] || rl) + " (" + roleCounts[rl] + ")", selected: state.t3e.role === rl })),
+    ]);
+    roleSel.addEventListener("change", (e) => { state.t3e.role = e.target.value; render(); });
 
     const yrSel = el("select", { className: "select", id: "t3e-year" }, [
       el("option", { value: "", textContent: "All years" }),
@@ -429,21 +475,83 @@
       el("option", { value: "year_desc", textContent: "Newest first", selected: state.t3e.sort === "year_desc" }),
       el("option", { value: "year_asc", textContent: "Oldest first", selected: state.t3e.sort === "year_asc" }),
       el("option", { value: "claims_desc", textContent: "Most claims", selected: state.t3e.sort === "claims_desc" }),
+      el("option", { value: "cited_desc", textContent: "Most cited", selected: state.t3e.sort === "cited_desc" }),
     ]);
     sortSel.addEventListener("change", (e) => { state.t3e.sort = e.target.value; render(); });
 
     const toolbar = el("div", { className: "toolbar" }, [
       el("div", { className: "field field-grow" }, [el("label", { for: "t3e-search", textContent: "Search" }), searchIn]),
-      el("div", { className: "field" }, [el("label", { for: "t3e-year", textContent: "Year" }), yrSel]),
+      el("div", { className: "field" }, [el("label", { for: "t3e-role", textContent: "Contribution" }), roleSel]),
       el("div", { className: "field" }, [el("label", { for: "t3e-mode", textContent: "Interaction mode" }), modeSel]),
+      el("div", { className: "field" }, [el("label", { for: "t3e-year", textContent: "Year" }), yrSel]),
       el("div", { className: "field" }, [el("label", { for: "t3e-sort", textContent: "Sort" }), sortSel]),
     ]);
 
     const resBar = el("div", { className: "result-bar", id: "t3e-res-bar" });
     const wrap = el("div", { className: "table-wrap", id: "t3e-table-wrap" });
 
-    root.replaceChildren(header, charts, toolbar, resBar, wrap);
+    root.replaceChildren(header, subTabs, charts, toolbar, resBar, wrap);
     updateT3ETable();
+  }
+
+  function updateT3ECreditTable() {
+    const credit = DATA.t3epedia.credit_index || [];
+    const q = state.t3e.cq.trim().toLowerCase();
+    const era = state.t3e.cera;
+    let [emin, emax] = [0, 9999];
+    if (era) { const pts = era.split("-"); emin = Number(pts[0]); emax = Number(pts[1]); }
+
+    const filtered = credit.filter((x) => {
+      if (state.t3e.cmode && x.interaction_mode !== state.t3e.cmode) return false;
+      if (era) { const y = Number(x.pub_year || 0); if (y < emin || y > emax) return false; }
+      if (q) {
+        const hay = [x.pmid, x.doi, x.title, x.authors, x.journal, ...(x.linked_effectors || [])].join(" ").toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    const rb = document.getElementById("t3ec-res-bar");
+    const tw = document.getElementById("t3ec-table-wrap");
+    const pg = document.getElementById("t3ec-pag");
+    if (!rb || !tw || !pg) return;
+
+    const totalPages = Math.max(1, Math.ceil(filtered.length / state.t3e.cpageSize));
+    if (state.t3e.cpage > totalPages) state.t3e.cpage = totalPages;
+    const start = (state.t3e.cpage - 1) * state.t3e.cpageSize;
+    const pageRows = filtered.slice(start, start + state.t3e.cpageSize);
+    rb.textContent = "Showing " + fmt(pageRows.length) + " of " + fmt(filtered.length) + " non-OA foundational references (page " + state.t3e.cpage + " of " + totalPages + ").";
+
+    if (!pageRows.length) {
+      tw.replaceChildren(el("div", { className: "empty-state", textContent: "No foundational references match the current filters." }));
+      pg.replaceChildren();
+      return;
+    }
+
+    const tbody = el("tbody", {}, pageRows.map((x) => el("tr", {}, [
+      el("td", { className: "cell-num", textContent: x.pub_year || "—" }),
+      el("td", {}, [
+        el("div", { className: "cell-title", textContent: x.title }),
+        el("div", { className: "cell-sub", textContent: (x.authors ? String(x.authors).slice(0, 90) + (String(x.authors).length > 90 ? "…" : "") : "") + (x.journal ? " — " + x.journal : "") }),
+      ]),
+      el("td", { className: "mono", textContent: (x.linked_effectors || []).slice(0, 5).join(", ") }),
+      el("td", {}, modeChip(x.interaction_mode || "multi_kingdom_or_general")),
+      el("td", { className: "cell-num", textContent: fmt(x.cited_by_count || 0) }),
+      el("td", {}, el("div", { className: "chip-row" }, [
+        x.doi ? el("a", { className: "chip outline chip-link", href: "https://doi.org/" + x.doi, target: "_blank", rel: "noopener noreferrer", textContent: "DOI" }) : null,
+        x.pmid ? el("a", { className: "chip outline chip-link mono", href: "https://pubmed.ncbi.nlm.nih.gov/" + encodeURIComponent(x.pmid) + "/", target: "_blank", rel: "noopener noreferrer", textContent: "PMID " + x.pmid }) : null,
+      ])),
+    ])));
+
+    tw.replaceChildren(el("table", {}, [
+      el("thead", {}, el("tr", {}, ["Year", "Study", "Linked effectors", "Mode", "Citations", "Links"].map((h) => el("th", { textContent: h })))),
+      tbody,
+    ]));
+    pg.replaceChildren(
+      el("button", { className: "btn btn-sm", type: "button", disabled: state.t3e.cpage <= 1, textContent: "Previous", onclick: () => { state.t3e.cpage -= 1; updateT3ECreditTable(); } }),
+      el("span", { textContent: state.t3e.cpage + " / " + totalPages }),
+      el("button", { className: "btn btn-sm", type: "button", disabled: state.t3e.cpage >= totalPages, textContent: "Next", onclick: () => { state.t3e.cpage += 1; updateT3ECreditTable(); } })
+    );
   }
 
   function updateT3ETable() {
@@ -452,9 +560,10 @@
     const filtered = papers.filter((p) => {
       if (state.t3e.year && String(p.pub_year) !== state.t3e.year) return false;
       if (state.t3e.mode && p.interaction_mode !== state.t3e.mode) return false;
+      if (state.t3e.role && (p.contribution_role || "modern_primary_research") !== state.t3e.role) return false;
       if (q) {
         const hay = [
-          p.paper_id, p.title, p.bacterial_species, p.journal,
+          p.paper_id, p.title, p.bacterial_species, p.journal, p.contribution_role,
           ...(p.effector_names || []), ...(p.native_hosts || []),
           ...(p.host_targets_or_substrates || []),
         ].join(" ").toLowerCase();
@@ -465,6 +574,7 @@
     filtered.sort((x, y) => {
       if (state.t3e.sort === "year_asc") return (x.pub_year - y.pub_year) || x.paper_id.localeCompare(y.paper_id);
       if (state.t3e.sort === "claims_desc") return (y.claims_count - x.claims_count) || (y.pub_year - x.pub_year);
+      if (state.t3e.sort === "cited_desc") return ((y.cited_by_count || 0) - (x.cited_by_count || 0)) || (y.pub_year - x.pub_year);
       return (y.pub_year - x.pub_year) || x.paper_id.localeCompare(y.paper_id);
     });
 
@@ -494,7 +604,7 @@
             el("td", { className: "cell-num", textContent: p.pub_year }),
             el("td", {}, [
               el("div", { className: "cell-title", textContent: p.title }),
-              el("div", { className: "cell-sub", textContent: p.paper_id + (p.journal ? ", " + p.journal : "") }),
+              el("div", { className: "cell-sub", textContent: p.paper_id + (p.journal ? ", " + p.journal : "") + " (" + (ROLE_LABEL[p.contribution_role] || p.contribution_role || "Modern primary") + ")" }),
             ]),
             el("td", {}, [
               el("div", { className: "cell-species", textContent: p.bacterial_species }),
@@ -1717,10 +1827,10 @@
       {
         id: "t3epedia",
         title: "T3Epedia (Peer-Reviewed Versions of Record)",
-        scope: fmt(tA.curated_papers_total) + " papers, " + fmt(tA.total_verified_claims) + " provenance-verified atomic claims (2018–2026)",
+        scope: fmt(tA.curated_papers_total) + " papers, " + fmt(tA.total_verified_claims) + " provenance-verified atomic claims (1999–2026) + " + fmt(tA.foundational_credit_index_total || 0) + " credited non-OA first descriptions",
         badge: "Component of " + ZENODO_DOI,
-        prose: "Kamoun, S., & OpenT3Effectors Community Curation Initiative (" + yr + "). T3Epedia: Curated Provenance-Verified Claims from Modern Bacterial Type III Effector Literature (2018–2026, Release " + RELEASE_VERSION + "). In OpenT3Effectors, Zenodo. " + ZENODO_URL,
-        bibtex: "@dataset{kamoun_t3epedia_2026,\n  author    = {Kamoun, Sophien and {OpenT3Effectors Community Curation Initiative}},\n  title     = {T3Epedia: Provenance-Verified Claims from Bacterial Type III Effector Literature (2018--2026)},\n  year      = {2026},\n  version   = {" + RELEASE_VERSION + "},\n  publisher = {Zenodo},\n  doi       = {" + ZENODO_DOI + "},\n  url       = {" + ZENODO_URL + "}\n}",
+        prose: "Kamoun, S., & OpenT3Effectors Community Curation Initiative (" + yr + "). T3Epedia: Curated Provenance-Verified Claims from Bacterial Type III Effector Literature (1999–2026, Release " + RELEASE_VERSION + "). In OpenT3Effectors, Zenodo. " + ZENODO_URL,
+        bibtex: "@dataset{kamoun_t3epedia_2026,\n  author    = {Kamoun, Sophien and {OpenT3Effectors Community Curation Initiative}},\n  title     = {T3Epedia: Provenance-Verified Claims from Bacterial Type III Effector Literature (1999--2026)},\n  year      = {2026},\n  version   = {" + RELEASE_VERSION + "},\n  publisher = {Zenodo},\n  doi       = {" + ZENODO_DOI + "},\n  url       = {" + ZENODO_URL + "}\n}",
       },
       {
         id: "t3epreprints",
@@ -1779,7 +1889,7 @@
         el("div", { className: "two-col-editorial" }, [
           el("div", { className: "pillar-note" }, [
             el("h3", { textContent: "T3Epedia" }),
-            el("p", { textContent: fmt(tA.curated_papers_total) + " peer-reviewed Versions of Record across a contiguous modern window (2018–2026, zero empty years) carrying " + fmt(tA.total_verified_claims) + " atomic experimental claims extracted strictly from Results, figures, and tables." }),
+            el("p", { textContent: fmt(tA.curated_papers_total) + " contribution-selected peer-reviewed Versions of Record (1999–2026, no year quotas) carrying " + fmt(tA.total_verified_claims) + " verified atomic experimental claims, plus " + fmt(tA.foundational_credit_index_total || 0) + " credited non-OA Swiss-Prot first-description references." }),
             el("button", { className: "btn btn-sm", type: "button", textContent: "Open T3Epedia", onclick: () => switchPillar("t3epedia") }),
           ]),
           el("div", { className: "pillar-note" }, [
@@ -1878,6 +1988,7 @@
 
     const exports = [
       ["T3Epedia VoRs & verified claims (JSON)", "../t3epedia/data/t3epedia_papers.json"],
+      ["T3Epedia foundational credit index (JSON)", "../t3epedia/data/foundational_credit_index.json"],
       ["T3Epreprints active (JSON)", "../t3epreprints/data/t3epreprints_active.json"],
       ["T3Epreprints published archive (JSON)", "../t3epreprints/data/t3epreprints_archive.json"],
       ["T3Epreprints exclusion audit (JSON)", "../t3epreprints/data/t3epreprints_excluded.json"],

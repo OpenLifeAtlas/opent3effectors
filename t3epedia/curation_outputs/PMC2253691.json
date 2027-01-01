@@ -1,0 +1,997 @@
+[
+  {
+    "claim_id": "PMC2253691-C1",
+    "paper_id": "PMC2253691",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1111/j.1462-5822.2007.01010.x",
+    "pmid": "17645553",
+    "pmcid": "PMC2253691",
+    "title": "SteC is a Salmonella kinase required for SPI-2-dependent F-actin remodelling.",
+    "authors": [
+      "John Poh",
+      "Charlotte Odendall",
+      "Ad Spanos",
+      "Cliona Boyle",
+      "Mei Liu",
+      "Paul Freemont",
+      "David W. Holden"
+    ],
+    "journal": "Cellular Microbiology",
+    "pub_date": "2007-07-20",
+    "pub_year": 2008,
+    "effector_names": [
+      "SteC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in_vitro SPI-2-inducing culture (MgM-MES pH 5.0)",
+      "HeLa cell infection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "SPI-2 T3SS-dependent secretion and translocation into host cells with colocalization to LAMP-1-positive SCVs and Sifs",
+    "experimental_methods": [
+      "chromosomal 2HA epitope tagging",
+      "immunoblotting",
+      "confocal immunofluorescence microscopy"
+    ],
+    "key_claim": "Chromosomally encoded SteC-2HA is secreted in vitro under SPI-2-inducing conditions (MgM-MES, pH 5.0) and translocated into HeLa cells in a SPI-2 T3SS (ssaV)-dependent manner, extensively colocalizing with LAMP-1 on SCVs and Sifs.",
+    "quantitative_or_control_evidence": "Wild-type vs isogenic ssaV mutant control at 8 h post invasion; anti-SseB positive secretion control; SteC-2HA detected extracellularly on plastic and inside HeLa cells only in the WT background, not ssaV.",
+    "section_locator": "Results ('Secretion and translocation of SteC-2HA'), Figure 2A-C, page 2",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2253691",
+      "license": "CC BY",
+      "oa_status": "bronze",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2253691/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "This indicates that SteC requires a functional SPI-2 T3SS to be translocated into host cells.",
+      "fields": {
+        "key_claim": {
+          "target_text": "This indicates that SteC requires a functional SPI-2 T3SS to be translocated into host cells.",
+          "page_number": 2,
+          "box": {
+            "x": 0.5143,
+            "y": 0.7119,
+            "width": 0.389,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.6484,
+              "y": 0.7119,
+              "width": 0.2548,
+              "height": 0.0159
+            },
+            {
+              "x": 0.5143,
+              "y": 0.7272,
+              "width": 0.389,
+              "height": 0.0159
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SteC-2HA",
+          "normalized": [
+            "SteC"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.5752,
+            "y": 0.8343,
+            "width": 0.0746,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.5752,
+              "y": 0.8343,
+              "width": 0.0746,
+              "height": 0.0159
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "12023 Wild-type S. Typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023",
+          "page_number": 8,
+          "box": {
+            "x": 0.0919,
+            "y": 0.1145,
+            "width": 0.3773,
+            "height": 0.0141
+          },
+          "rects": [
+            {
+              "x": 0.0919,
+              "y": 0.1147,
+              "width": 0.0417,
+              "height": 0.014
+            },
+            {
+              "x": 0.3181,
+              "y": 0.1145,
+              "width": 0.1511,
+              "height": 0.0141
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "extensive colocalization between SteC-2HA and SCV- and Sif-associated LAMP-1",
+          "page_number": 2,
+          "box": {
+            "x": 0.5143,
+            "y": 0.8192,
+            "width": 0.389,
+            "height": 0.031
+          },
+          "rects": [
+            {
+              "x": 0.7362,
+              "y": 0.8192,
+              "width": 0.167,
+              "height": 0.0157
+            },
+            {
+              "x": 0.5143,
+              "y": 0.8343,
+              "width": 0.389,
+              "height": 0.0159
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Rabbit anti-SseB antibody (Beuzón et al., 1999) was used as a positive control.",
+          "page_number": 2,
+          "box": {
+            "x": 0.5143,
+            "y": 0.467,
+            "width": 0.389,
+            "height": 0.0312
+          },
+          "rects": [
+            {
+              "x": 0.5143,
+              "y": 0.467,
+              "width": 0.389,
+              "height": 0.016
+            },
+            {
+              "x": 0.5143,
+              "y": 0.4825,
+              "width": 0.1471,
+              "height": 0.0157
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2253691-C2",
+    "paper_id": "PMC2253691",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1111/j.1462-5822.2007.01010.x",
+    "pmid": "17645553",
+    "pmcid": "PMC2253691",
+    "title": "SteC is a Salmonella kinase required for SPI-2-dependent F-actin remodelling.",
+    "authors": [
+      "John Poh",
+      "Charlotte Odendall",
+      "Ad Spanos",
+      "Cliona Boyle",
+      "Mei Liu",
+      "Paul Freemont",
+      "David W. Holden"
+    ],
+    "journal": "Cellular Microbiology",
+    "pub_date": "2007-07-20",
+    "pub_year": 2008,
+    "effector_names": [
+      "SteC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Swiss 3T3 murine fibroblast infection"
+    ],
+    "host_targets_or_substrates": [
+      "F-actin"
+    ],
+    "biochemical_activity_or_function": "Required for SPI-2 T3SS-dependent F-actin meshwork assembly around Salmonella-containing vacuoles",
+    "experimental_methods": [
+      "gene deletion and plasmid complementation",
+      "phalloidin-RRX staining",
+      "confocal microscopy quantification"
+    ],
+    "key_claim": "In Swiss 3T3 fibroblasts at 8 h post invasion, deletion of steC reduces SPI-2-dependent F-actin meshwork association with bacterial microcolonies from 86.4% ± 3.2% (wild-type) to 1.7% ± 0.6%, and plasmid complementation restores it to 94.3% ± 1.2%.",
+    "quantitative_or_control_evidence": "Wild-type: 86.4% ± 3.2%; ssaV mutant control: 5.2% ± 1.3%; delta-steC: 1.7% ± 0.6%; delta-steC psteC complement: 94.3% ± 1.2% (means ± SE of 3 independent experiments, 300 infected cells examined per strain).",
+    "section_locator": "Results ('SteC is required for SPI-2-dependent F-actin meshwork formation by intracellular bacteria'), Figure 3A-B, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2253691",
+      "license": "CC BY",
+      "oa_status": "bronze",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2253691/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "These results show that SteC is required for the formation of the SPI-2-dependent F-actin meshwork.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These results show that SteC is required for the formation of the SPI-2-dependent F-actin meshwork.",
+          "page_number": 3,
+          "box": {
+            "x": 0.5351,
+            "y": 0.5665,
+            "width": 0.3546,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.5351,
+              "y": 0.5665,
+              "width": 0.3546,
+              "height": 0.0313
+            },
+            {
+              "x": 0.556,
+              "y": 0.582,
+              "width": 0.0445,
+              "height": 0.0157
+            },
+            {
+              "x": 0.6969,
+              "y": 0.582,
+              "width": 0.1459,
+              "height": 0.0157
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SteC",
+          "normalized": [
+            "SteC"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.7097,
+            "y": 0.5667,
+            "width": 0.0319,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.7097,
+              "y": 0.5667,
+              "width": 0.0319,
+              "height": 0.0157
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "12023 Wild-type S. Typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023",
+          "page_number": 8,
+          "box": {
+            "x": 0.0919,
+            "y": 0.1145,
+            "width": 0.3773,
+            "height": 0.0141
+          },
+          "rects": [
+            {
+              "x": 0.0919,
+              "y": 0.1147,
+              "width": 0.0417,
+              "height": 0.014
+            },
+            {
+              "x": 0.3181,
+              "y": 0.1145,
+              "width": 0.1511,
+              "height": 0.0141
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "F-actin meshwork",
+          "normalized": [
+            "F-actin"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.7137,
+            "y": 0.582,
+            "width": 0.1291,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.7137,
+              "y": 0.582,
+              "width": 0.1291,
+              "height": 0.0157
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "formation of the SPI-2-dependent F-actin meshwork",
+          "page_number": 3,
+          "box": {
+            "x": 0.5351,
+            "y": 0.5667,
+            "width": 0.3546,
+            "height": 0.031
+          },
+          "rects": [
+            {
+              "x": 0.5351,
+              "y": 0.5667,
+              "width": 0.3546,
+              "height": 0.031
+            },
+            {
+              "x": 0.556,
+              "y": 0.582,
+              "width": 0.0445,
+              "height": 0.0157
+            },
+            {
+              "x": 0.6969,
+              "y": 0.582,
+              "width": 0.1459,
+              "height": 0.0157
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Deletion of steC reduced the numbers of microcolonies associated with F-actin to 1.7%",
+          "page_number": 3,
+          "box": {
+            "x": 0.5485,
+            "y": 0.4749,
+            "width": 0.3579,
+            "height": 0.0463
+          },
+          "rects": [
+            {
+              "x": 0.5485,
+              "y": 0.4749,
+              "width": 0.3579,
+              "height": 0.031
+            },
+            {
+              "x": 0.556,
+              "y": 0.4902,
+              "width": 0.3504,
+              "height": 0.031
+            },
+            {
+              "x": 0.5728,
+              "y": 0.5055,
+              "width": 0.1399,
+              "height": 0.0157
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2253691-C3",
+    "paper_id": "PMC2253691",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1111/j.1462-5822.2007.01010.x",
+    "pmid": "17645553",
+    "pmcid": "PMC2253691",
+    "title": "SteC is a Salmonella kinase required for SPI-2-dependent F-actin remodelling.",
+    "authors": [
+      "John Poh",
+      "Charlotte Odendall",
+      "Ad Spanos",
+      "Cliona Boyle",
+      "Mei Liu",
+      "Paul Freemont",
+      "David W. Holden"
+    ],
+    "journal": "Cellular Microbiology",
+    "pub_date": "2007-07-20",
+    "pub_year": 2008,
+    "effector_names": [
+      "SteC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in_vitro recombinant protein kinase assay"
+    ],
+    "host_targets_or_substrates": [
+      "myelin basic protein (MBP)"
+    ],
+    "biochemical_activity_or_function": "Protein kinase catalyzing MBP phosphorylation and autophosphorylation dependent on subdomain II Lys256",
+    "experimental_methods": [
+      "6-His fusion protein purification",
+      "site-directed mutagenesis (K256H)",
+      "[gamma-32P]ATP in_vitro kinase assay",
+      "autoradiography"
+    ],
+    "key_claim": "Purified SteC-6His and its C-terminal kinase domain (C-SteC-6His, lacking residues 1-200) phosphorylate myelin basic protein and undergo autophosphorylation in vitro, whereas the subdomain II point mutant SteCK256H-6His completely loses kinase activity.",
+    "quantitative_or_control_evidence": "10 ug purified SteC-6His, SteCK256H-6His, or C-SteC-6His incubated with 10 ug MBP and 2 uCi [gamma-32P]ATP for 30 min at 30 °C; K256H abolishes both MBP phosphorylation and autophosphorylation while truncation of aa 1-200 retains activity.",
+    "section_locator": "Results ('SteC is a kinase'), Figure 4A-B, page 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2253691",
+      "license": "CC BY",
+      "oa_status": "bronze",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2253691/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Mutation of Lys256 resulted in the complete loss of kinase activity.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Mutation of Lys256 resulted in the complete loss of kinase activity.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0951,
+            "y": 0.8651,
+            "width": 0.389,
+            "height": 0.031
+          },
+          "rects": [
+            {
+              "x": 0.4195,
+              "y": 0.8651,
+              "width": 0.0646,
+              "height": 0.0157
+            },
+            {
+              "x": 0.0951,
+              "y": 0.8795,
+              "width": 0.3889,
+              "height": 0.0167
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SteC-6His",
+          "normalized": [
+            "SteC"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.1645,
+            "y": 0.819,
+            "width": 0.0755,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.1645,
+              "y": 0.819,
+              "width": 0.0755,
+              "height": 0.0159
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "12023 Wild-type S. Typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023",
+          "page_number": 8,
+          "box": {
+            "x": 0.0919,
+            "y": 0.1145,
+            "width": 0.3773,
+            "height": 0.0141
+          },
+          "rects": [
+            {
+              "x": 0.0919,
+              "y": 0.1147,
+              "width": 0.0417,
+              "height": 0.014
+            },
+            {
+              "x": 0.3181,
+              "y": 0.1145,
+              "width": 0.1511,
+              "height": 0.0141
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "myelin basic protein (MBP)",
+          "normalized": [
+            "myelin basic protein (MBP)"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.0951,
+            "y": 0.7884,
+            "width": 0.1897,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.0951,
+              "y": 0.7884,
+              "width": 0.1897,
+              "height": 0.0159
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "also underwent autophosphorylation",
+          "page_number": 5,
+          "box": {
+            "x": 0.2081,
+            "y": 0.8345,
+            "width": 0.26,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.2081,
+              "y": 0.8345,
+              "width": 0.26,
+              "height": 0.0157
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "complete loss of kinase activity",
+          "page_number": 5,
+          "box": {
+            "x": 0.261,
+            "y": 0.8803,
+            "width": 0.223,
+            "height": 0.0158
+          },
+          "rects": [
+            {
+              "x": 0.261,
+              "y": 0.8803,
+              "width": 0.223,
+              "height": 0.0158
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2253691-C4",
+    "paper_id": "PMC2253691",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1111/j.1462-5822.2007.01010.x",
+    "pmid": "17645553",
+    "pmcid": "PMC2253691",
+    "title": "SteC is a Salmonella kinase required for SPI-2-dependent F-actin remodelling.",
+    "authors": [
+      "John Poh",
+      "Charlotte Odendall",
+      "Ad Spanos",
+      "Cliona Boyle",
+      "Mei Liu",
+      "Paul Freemont",
+      "David W. Holden"
+    ],
+    "journal": "Cellular Microbiology",
+    "pub_date": "2007-07-20",
+    "pub_year": 2008,
+    "effector_names": [
+      "SteC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Swiss 3T3 murine fibroblast infection"
+    ],
+    "host_targets_or_substrates": [
+      "F-actin"
+    ],
+    "biochemical_activity_or_function": "Lys256 kinase-activity-dependent intracellular F-actin meshwork assembly and colocalization with F-actin",
+    "experimental_methods": [
+      "plasmid complementation with WT vs K256H mutant",
+      "confocal immunofluorescence microscopy"
+    ],
+    "key_claim": "During Swiss 3T3 infection, plasmid-borne SteC-2HA restores Salmonella-associated F-actin meshwork formation to 89.5% ± 2.6% of infected cells and colocalizes with F-actin, whereas kinase-inactive SteCK256H-2HA is still translocated normally but yields F-actin in only 5.6% ± 1.2% of cells.",
+    "quantitative_or_control_evidence": "SteC-2HA: 89.5% ± 2.6% vs SteCK256H-2HA: 5.6% ± 1.2% (means ± SE of 3 independent experiments, 300 infected cells per strain); K256H had no detectable defect in translocation (Fig. 5C).",
+    "section_locator": "Results ('Intracellular F-actin meshwork formation by Salmonella is dependent on Lys 256 of SteC'), Figure 5A-D, page 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2253691",
+      "license": "CC BY",
+      "oa_status": "bronze",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2253691/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "A substantial degree of colocalization between SteC-2HA and F-actin was observed (Fig. 5D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "A substantial degree of colocalization between SteC-2HA and F-actin was observed (Fig. 5D).",
+          "page_number": 6,
+          "box": {
+            "x": 0.5444,
+            "y": 0.6203,
+            "width": 0.342,
+            "height": 0.0463
+          },
+          "rects": [
+            {
+              "x": 0.8384,
+              "y": 0.6203,
+              "width": 0.0109,
+              "height": 0.0157
+            },
+            {
+              "x": 0.5587,
+              "y": 0.6355,
+              "width": 0.3278,
+              "height": 0.0158
+            },
+            {
+              "x": 0.5444,
+              "y": 0.6509,
+              "width": 0.1908,
+              "height": 0.0157
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SteC-2HA",
+          "normalized": [
+            "SteC"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.7842,
+            "y": 0.6356,
+            "width": 0.0679,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.7842,
+              "y": 0.6356,
+              "width": 0.0679,
+              "height": 0.0157
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "12023 Wild-type S. Typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023",
+          "page_number": 8,
+          "box": {
+            "x": 0.0919,
+            "y": 0.1145,
+            "width": 0.3773,
+            "height": 0.0141
+          },
+          "rects": [
+            {
+              "x": 0.0919,
+              "y": 0.1147,
+              "width": 0.0417,
+              "height": 0.014
+            },
+            {
+              "x": 0.3181,
+              "y": 0.1145,
+              "width": 0.1511,
+              "height": 0.0141
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "F-actin",
+          "normalized": [
+            "F-actin"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.6748,
+            "y": 0.5591,
+            "width": 0.0585,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.6748,
+              "y": 0.5591,
+              "width": 0.0585,
+              "height": 0.0157
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SPI-2 T3SS-dependent F-actin meshwork formation almost certainly requires the kinase activity of SteC.",
+          "page_number": 6,
+          "box": {
+            "x": 0.5344,
+            "y": 0.5591,
+            "width": 0.3521,
+            "height": 0.0311
+          },
+          "rects": [
+            {
+              "x": 0.5344,
+              "y": 0.5591,
+              "width": 0.3521,
+              "height": 0.0157
+            },
+            {
+              "x": 0.5386,
+              "y": 0.5742,
+              "width": 0.3276,
+              "height": 0.0159
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Salmonella-associated F-actin was detected in 89.5%",
+          "page_number": 6,
+          "box": {
+            "x": 0.0919,
+            "y": 0.8496,
+            "width": 0.389,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.1598,
+              "y": 0.8496,
+              "width": 0.3211,
+              "height": 0.0159
+            },
+            {
+              "x": 0.0919,
+              "y": 0.8651,
+              "width": 0.0495,
+              "height": 0.0157
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2253691-C5",
+    "paper_id": "PMC2253691",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1111/j.1462-5822.2007.01010.x",
+    "pmid": "17645553",
+    "pmcid": "PMC2253691",
+    "title": "SteC is a Salmonella kinase required for SPI-2-dependent F-actin remodelling.",
+    "authors": [
+      "John Poh",
+      "Charlotte Odendall",
+      "Ad Spanos",
+      "Cliona Boyle",
+      "Mei Liu",
+      "Paul Freemont",
+      "David W. Holden"
+    ],
+    "journal": "Cellular Microbiology",
+    "pub_date": "2007-07-20",
+    "pub_year": 2008,
+    "effector_names": [
+      "SteC"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Swiss 3T3 murine fibroblast transient transfection"
+    ],
+    "host_targets_or_substrates": [
+      "F-actin"
+    ],
+    "biochemical_activity_or_function": "Sufficient in isolation to induce kinase-dependent ROCK-like F-actin cables and condensed clusters",
+    "experimental_methods": [
+      "mammalian transient transfection (pRK5myc)",
+      "phalloidin-RRX confocal microscopy"
+    ],
+    "key_claim": "Ectopic expression of SteC-myc or C-SteC-myc (but not kinase-dead SteCK256H-myc) in Swiss 3T3 fibroblasts is sufficient without other effectors to induce thick actin cables connecting condensed F-actin clusters resembling active ROCK, with C-SteC localizing these structures mainly to the cell periphery.",
+    "quantitative_or_control_evidence": "3 independent experiments, 300 transfected cells examined per vector (Fig. 6B); active ROCK (ROCK-K) positive morphology control; untransfected and SteCK256H-myc negative controls showed few organized actin filaments except at the cortex.",
+    "section_locator": "Results ('SteC is sufficient to cause ROCK-like F-actin reorganization'), Figure 6A-B, page 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2253691",
+      "license": "CC BY",
+      "oa_status": "bronze",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2253691/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "C-SteC-myc resulted in the formation of thick actin cables connecting large clusters of highly condensed F-actin (Fig. 6A and B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "C-SteC-myc resulted in the formation of thick actin cables connecting large clusters of highly condensed F-actin (Fig. 6A and B).",
+          "page_number": 7,
+          "box": {
+            "x": 0.0951,
+            "y": 0.1303,
+            "width": 0.389,
+            "height": 0.0466
+          },
+          "rects": [
+            {
+              "x": 0.0951,
+              "y": 0.1303,
+              "width": 0.389,
+              "height": 0.0159
+            },
+            {
+              "x": 0.0951,
+              "y": 0.1457,
+              "width": 0.389,
+              "height": 0.016
+            },
+            {
+              "x": 0.0951,
+              "y": 0.161,
+              "width": 0.1211,
+              "height": 0.0159
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SteC-myc",
+          "normalized": [
+            "SteC"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.0951,
+            "y": 0.1303,
+            "width": 0.0888,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.0951,
+              "y": 0.1303,
+              "width": 0.0888,
+              "height": 0.0159
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "12023 Wild-type S. Typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023",
+          "page_number": 8,
+          "box": {
+            "x": 0.0919,
+            "y": 0.1145,
+            "width": 0.3773,
+            "height": 0.0141
+          },
+          "rects": [
+            {
+              "x": 0.0919,
+              "y": 0.1147,
+              "width": 0.0417,
+              "height": 0.014
+            },
+            {
+              "x": 0.3181,
+              "y": 0.1145,
+              "width": 0.1511,
+              "height": 0.0141
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "F-actin",
+          "normalized": [
+            "F-actin"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.0951,
+            "y": 0.5284,
+            "width": 0.0528,
+            "height": 0.0157
+          },
+          "rects": [
+            {
+              "x": 0.0951,
+              "y": 0.5284,
+              "width": 0.0528,
+              "height": 0.0157
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SteC is sufficient to induce substantial reorganization of the host cell actin cytoskeleton",
+          "page_number": 7,
+          "box": {
+            "x": 0.0951,
+            "y": 0.2221,
+            "width": 0.389,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.2886,
+              "y": 0.2221,
+              "width": 0.1955,
+              "height": 0.0159
+            },
+            {
+              "x": 0.0951,
+              "y": 0.2375,
+              "width": 0.324,
+              "height": 0.0158
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "total of 300 transfected cells were examined for each transfection vector.",
+          "page_number": 7,
+          "box": {
+            "x": 0.5335,
+            "y": 0.8436,
+            "width": 0.3547,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.7424,
+              "y": 0.8436,
+              "width": 0.1458,
+              "height": 0.014
+            },
+            {
+              "x": 0.5335,
+              "y": 0.855,
+              "width": 0.2345,
+              "height": 0.014
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,927 @@
+[
+  {
+    "claim_id": "PMC3375275-C1",
+    "paper_id": "PMC3375275",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1002743",
+    "pmid": "22719249",
+    "pmcid": "PMC3375275",
+    "title": "The Salmonella deubiquitinase SseL inhibits selective autophagy of cytosolic aggregates.",
+    "authors": [
+      "Francisco S. Mesquita",
+      "Mair Thomas",
+      "Martin Sachse",
+      "Ant\u00f3nio J. M. Santos",
+      "Rita Figueira",
+      "David W. Holden"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2012-06-14",
+    "pub_year": 2012,
+    "effector_names": [
+      "SseL",
+      "SifA",
+      "SseJ"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell infection",
+      "confocal immunofluorescence microscopy",
+      "bacterial effector deletion and complementation mutants"
+    ],
+    "host_targets_or_substrates": [
+      "ubiquitinated SCV-associated protein aggregates"
+    ],
+    "biochemical_activity_or_function": "Deubiquitinase (DUB) activity of SseL (catalytic Cys262) counteracts the accumulation of SPI-2 T3SS (SifA/SseJ)-dependent ubiquitinated aggregates near SCVs",
+    "experimental_methods": [
+      "confocal immunofluorescence microscopy",
+      "chromosomal gene deletion and plasmid complementation",
+      "catalytic mutant analysis (SseLC262A)"
+    ],
+    "key_claim": "In infected HeLa cells, SPI-2 T3SS-dependent ubiquitinated aggregates near SCVs (partially driven by SifA and SseJ) increased in the absence of SseL from ~40% (WT) to 75% (\u0394sseL) of infected cells at 10 h, and were suppressed by complementation with WT SseL but not catalytically inactive SseLC262A.",
+    "quantitative_or_control_evidence": "10 h post-invasion (minimum 50 infected cells per experiment, n >= 3 independent experiments): ~40% WT, <10% \u0394ssaV (SPI-2 T3SS null, also at 14 h), 75% \u0394sseL; 14 h sifA, sseJ double mutant: 25% vs WT/sseJ/sifA, sopD2; SseL catalytic mutant SseLC262A (SseLC/A) failed to complement.",
+    "section_locator": "Results, Figure 1A-D, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC3375275-1",
+      "paper_id": "PMC3375275",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3375275/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "75% of cells infected with",
+      "fields": {
+        "key_claim": {
+          "target_text": "approximately 40% of cells infected with wild-type bacteria",
+          "page_number": 4,
+          "id": "prov-1-key_claim",
+          "box": {
+            "x": 0.0915,
+            "y": 0.2772,
+            "width": 0.3971,
+            "height": 0.0418
+          },
+          "rects": [
+            {
+              "x": 0.2173,
+              "y": 0.2772,
+              "width": 0.0349,
+              "height": 0.0154
+            },
+            {
+              "x": 0.2899,
+              "y": 0.2903,
+              "width": 0.0195,
+              "height": 0.0155
+            },
+            {
+              "x": 0.4576,
+              "y": 0.2903,
+              "width": 0.0311,
+              "height": 0.0154
+            },
+            {
+              "x": 0.0915,
+              "y": 0.3035,
+              "width": 0.1425,
+              "height": 0.0155
+            },
+            {
+              "x": 0.3337,
+              "y": 0.3035,
+              "width": 0.0574,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SseL or SseLC262A (SseLC/A)",
+          "normalized": [
+            "SseL",
+            "SifA",
+            "SseJ"
+          ],
+          "page_number": 2,
+          "id": "prov-1-effector_names",
+          "box": {
+            "x": 0.5114,
+            "y": 0.16,
+            "width": 0.1595,
+            "height": 0.0694
+          },
+          "rects": [
+            {
+              "x": 0.618,
+              "y": 0.16,
+              "width": 0.0528,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.2139,
+              "width": 0.0627,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar Typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium",
+          "page_number": 2,
+          "id": "prov-1-bacterial_species",
+          "box": {
+            "x": 0.1765,
+            "y": 0.5695,
+            "width": 0.2447,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.1765,
+              "y": 0.5695,
+              "width": 0.2447,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "only 25% of the cells infected with sifA, sseJ double mutant",
+          "page_number": 2,
+          "id": "prov-1-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.5114,
+            "y": 0.69,
+            "width": 0.3595,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.69,
+              "width": 0.3595,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "combined actions of SifA and SseJ.",
+          "page_number": 2,
+          "id": "prov-1-biochemical_activity_or_function",
+          "box": {
+            "x": 0.5114,
+            "y": 0.8924,
+            "width": 0.3971,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.7982,
+              "y": 0.8924,
+              "width": 0.1102,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.9059,
+              "width": 0.1083,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3375275-C2",
+    "paper_id": "PMC3375275",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1002743",
+    "pmid": "22719249",
+    "pmcid": "PMC3375275",
+    "title": "The Salmonella deubiquitinase SseL inhibits selective autophagy of cytosolic aggregates.",
+    "authors": [
+      "Francisco S. Mesquita",
+      "Mair Thomas",
+      "Martin Sachse",
+      "Ant\u00f3nio J. M. Santos",
+      "Rita Figueira",
+      "David W. Holden"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2012-06-14",
+    "pub_year": 2012,
+    "effector_names": [
+      "SseL"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell infection",
+      "transmission immunoelectron microscopy (IEM)",
+      "confocal immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "K63-linked polyubiquitin chains on cytosolic aggregates"
+    ],
+    "biochemical_activity_or_function": "Counteracts accumulation of K63-linked (not K48-linked) ubiquitin chains on electron-dense cytosolic aggregates in close proximity to SCVs",
+    "experimental_methods": [
+      "immunoelectron microscopy (10 nm gold)",
+      "chain-linkage-specific immunofluorescence (Apu3 anti-K63, Apu2 anti-K48, FK2)"
+    ],
+    "key_claim": "SCV-associated ubiquitinated structures in S. Typhimurium-infected HeLa cells are electron-dense cytosolic aggregates (absent from the SCV lumen and bacterial surface) enriched in K63-linked but not K48-linked ubiquitin chains.",
+    "quantitative_or_control_evidence": "IEM at 12 h post-infection (10 nm gold particles) showed ubiquitin labelling in electron-dense cytosolic structures near SCVs with no labelling in luminal space or on bacteria; K63-Ub (Apu3) but not K48-Ub (Apu2) stained aggregates at 10 h.",
+    "section_locator": "Results, Figure 2A-B, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC3375275-2",
+      "paper_id": "PMC3375275",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3375275/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "K63 but not K48 ubiquitin chains were present",
+      "fields": {
+        "key_claim": {
+          "target_text": "K63 but not K48 ubiquitin chains were present",
+          "page_number": 4,
+          "id": "prov-2-key_claim",
+          "box": {
+            "x": 0.0915,
+            "y": 0.1013,
+            "width": 0.3971,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.275,
+              "y": 0.1013,
+              "width": 0.2136,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.1147,
+              "width": 0.0851,
+              "height": 0.0154
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "known preference of SseL for K63 chains",
+          "normalized": [
+            "SseL"
+          ],
+          "page_number": 4,
+          "id": "prov-2-effector_names",
+          "box": {
+            "x": 0.0915,
+            "y": 0.1278,
+            "width": 0.2759,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.1278,
+              "width": 0.2759,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium strains for 12 h",
+          "normalized": "Salmonella enterica serovar Typhimurium",
+          "page_number": 4,
+          "id": "prov-2-bacterial_species",
+          "box": {
+            "x": 0.1931,
+            "y": 0.8689,
+            "width": 0.1767,
+            "height": 0.0144
+          },
+          "rects": [
+            {
+              "x": 0.1931,
+              "y": 0.8689,
+              "width": 0.1767,
+              "height": 0.0144
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "No labelling was found within the luminal space or on bacteria by IEM.",
+          "page_number": 3,
+          "id": "prov-2-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.5114,
+            "y": 0.8953,
+            "width": 0.3971,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.8029,
+              "y": 0.8953,
+              "width": 0.1055,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.9088,
+              "width": 0.3464,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "dense cytosolic aggregates and forms K63-linked chains",
+          "normalized": [
+            "K63-linked polyubiquitin chains on cytosolic aggregates"
+          ],
+          "page_number": 4,
+          "id": "prov-2-host_targets_or_substrates",
+          "box": {
+            "x": 0.3135,
+            "y": 0.8574,
+            "width": 0.3658,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.3135,
+              "y": 0.8574,
+              "width": 0.3658,
+              "height": 0.0145
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3375275-C3",
+    "paper_id": "PMC3375275",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1002743",
+    "pmid": "22719249",
+    "pmcid": "PMC3375275",
+    "title": "The Salmonella deubiquitinase SseL inhibits selective autophagy of cytosolic aggregates.",
+    "authors": [
+      "Francisco S. Mesquita",
+      "Mair Thomas",
+      "Martin Sachse",
+      "Ant\u00f3nio J. M. Santos",
+      "Rita Figueira",
+      "David W. Holden"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2012-06-14",
+    "pub_year": 2012,
+    "effector_names": [
+      "SseL"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell infection",
+      "3D confocal fluorescence intensity quantification",
+      "pharmacological autophagy modulation (3-MA, BafA1, NH4Cl, rapamycin, starvation)"
+    ],
+    "host_targets_or_substrates": [
+      "p62/SQSTM1",
+      "LC3",
+      "ubiquitinated aggregates"
+    ],
+    "biochemical_activity_or_function": "SseL deubiquitinase activity reduces recruitment of the selective autophagy receptor p62 and autophagosome marker LC3 to SCV-associated aggregates that are cleared by autophagy",
+    "experimental_methods": [
+      "3D confocal microscopy (Volocity quantification, >=30 microcolonies/experiment, n >= 3)",
+      "IEM double labelling (ubiquitin and p62)",
+      "autophagy inhibitor/inducer treatments (3-MA 10 mM, BafA1 200 nM, NH4Cl 10 mM, rapamycin 0.2 \u03bcg/ml, HBSS starvation)"
+    ],
+    "key_claim": "SseL deubiquitinase activity significantly reduces the intensity of ubiquitin, p62, and LC3 on SCV-associated aggregates in HeLa cells (complemented by WT SseL but not SseLC/A), and these aggregates accumulate upon autophagy inhibition (3-MA, BafA1, NH4Cl) and are cleared by autophagy stimulation (starvation, rapamycin).",
+    "quantitative_or_control_evidence": "Minimum 30 microcolonies analyzed per bacterial strain per experiment (n >= 3, Fig. 3C-E); minimum 50 cells per condition for 4 h autophagy modulation treatments starting 8 h post-infection (Fig. 4A, n >= 3); p < 0.05 to p < 0.001.",
+    "section_locator": "Results, Figure 3A-E and Figure 4A-B, pages 4-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC3375275-3",
+      "paper_id": "PMC3375275",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3375275/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "deubiquitinase activity of SseL reduces the presence of ubiquitin, p62 and LC3",
+      "fields": {
+        "key_claim": {
+          "target_text": "deubiquitinase activity of SseL reduces the presence of ubiquitin, p62 and LC3",
+          "page_number": 4,
+          "id": "prov-3-key_claim",
+          "box": {
+            "x": 0.5114,
+            "y": 0.1546,
+            "width": 0.397,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.643,
+              "y": 0.1546,
+              "width": 0.2653,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.1679,
+              "width": 0.2163,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "complemented by a plasmid expressing wild-type SseL, but not by expression of",
+          "normalized": [
+            "SseL"
+          ],
+          "page_number": 4,
+          "id": "prov-3-effector_names",
+          "box": {
+            "x": 0.0915,
+            "y": 0.4093,
+            "width": 0.3988,
+            "height": 0.0286
+          },
+          "rects": [
+            {
+              "x": 0.3575,
+              "y": 0.4093,
+              "width": 0.1312,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.4225,
+              "width": 0.3988,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "HeLa cells infected with wild-type or",
+          "normalized": "Salmonella enterica serovar Typhimurium",
+          "page_number": 4,
+          "id": "prov-3-bacterial_species",
+          "box": {
+            "x": 0.0915,
+            "y": 0.2903,
+            "width": 0.3971,
+            "height": 0.0286
+          },
+          "rects": [
+            {
+              "x": 0.417,
+              "y": 0.2903,
+              "width": 0.0716,
+              "height": 0.0154
+            },
+            {
+              "x": 0.0915,
+              "y": 0.3035,
+              "width": 0.1602,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "minimum of 30 microcolonies analysed for each bacterial",
+          "page_number": 5,
+          "id": "prov-3-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.5821,
+            "y": 0.5067,
+            "width": 0.3263,
+            "height": 0.0144
+          },
+          "rects": [
+            {
+              "x": 0.5821,
+              "y": 0.5067,
+              "width": 0.3263,
+              "height": 0.0144
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "significantly increased the intensity of ubiquitin, p62 and LC3 labelling",
+          "normalized": [
+            "p62/SQSTM1",
+            "LC3",
+            "ubiquitinated aggregates"
+          ],
+          "page_number": 4,
+          "id": "prov-3-host_targets_or_substrates",
+          "box": {
+            "x": 0.0915,
+            "y": 0.3829,
+            "width": 0.3988,
+            "height": 0.0286
+          },
+          "rects": [
+            {
+              "x": 0.2397,
+              "y": 0.3829,
+              "width": 0.2506,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.3961,
+              "width": 0.2067,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3375275-C4",
+    "paper_id": "PMC3375275",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1002743",
+    "pmid": "22719249",
+    "pmcid": "PMC3375275",
+    "title": "The Salmonella deubiquitinase SseL inhibits selective autophagy of cytosolic aggregates.",
+    "authors": [
+      "Francisco S. Mesquita",
+      "Mair Thomas",
+      "Martin Sachse",
+      "Ant\u00f3nio J. M. Santos",
+      "Rita Figueira",
+      "David W. Holden"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2012-06-14",
+    "pub_year": 2012,
+    "effector_names": [
+      "SseL"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "RAW264.7 murine macrophage infection",
+      "primary C57BL/6 murine bone marrow-derived macrophage (BMM) infection",
+      "HeLa cell transient transfection with puromycin treatment"
+    ],
+    "host_targets_or_substrates": [
+      "aggresome-like induced structures (ALIS)"
+    ],
+    "biochemical_activity_or_function": "SseL deubiquitinates both SPI-2 T3SS-dependent aggregates and SPI-2-independent/puromycin-induced ALIS in macrophages and epithelial cells",
+    "experimental_methods": [
+      "confocal immunofluorescence microscopy",
+      "IEM double labelling",
+      "transient transfection of myc-SseL and myc-SseLC/A",
+      "puromycin-induced inclusion assay (5 \u03bcg/ml, 4 h)"
+    ],
+    "key_claim": "In RAW264.7 macrophages and primary mouse BMMs, SseL deubiquitinates SPI-2-dependent aggregates and large p62/LC3-positive ALIS (~70% of \u0394sseL vs ~35% of WT RAW264.7 cells with aggregates), and ectopic expression of myc-SseL alone reduces puromycin-induced ALIS in HeLa cells by approximately 5-fold relative to mock or myc-SseLC/A controls.",
+    "quantitative_or_control_evidence": "RAW264.7 at 10 h (>=50 cells/experiment, n >= 3): ~35% WT, 24% \u0394ssaV, ~70% \u0394sseL contained ubiquitinated aggregates; HeLa + puromycin (5 \u03bcg/ml, 4 h; 50 cells/condition, n >= 3): ~5-fold fewer ALIS with myc-SseL vs mock or myc-SseLC/A (**p < 0.01).",
+    "section_locator": "Results, Figure 5A-E and Figure 6A-C, pages 5-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC3375275-4",
+      "paper_id": "PMC3375275",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3375275/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "5-fold fewer ALIS in cells expressing SseL",
+      "fields": {
+        "key_claim": {
+          "target_text": "SseL is sufficient to deubiquitinate proteins in Salmonella- or puromycin-induced ALIS.",
+          "page_number": 6,
+          "id": "prov-4-key_claim",
+          "box": {
+            "x": 0.0915,
+            "y": 0.7793,
+            "width": 0.3971,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.3577,
+              "y": 0.7793,
+              "width": 0.1309,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7925,
+              "width": 0.3971,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "myc-tagged SseL or myc-tagged",
+          "normalized": [
+            "SseL"
+          ],
+          "page_number": 6,
+          "id": "prov-4-effector_names",
+          "box": {
+            "x": 0.2757,
+            "y": 0.6206,
+            "width": 0.2128,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.2757,
+              "y": 0.6206,
+              "width": 0.2128,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "RAW264.7 macrophages infected with",
+          "normalized": "Salmonella enterica serovar Typhimurium",
+          "page_number": 5,
+          "id": "prov-4-bacterial_species",
+          "box": {
+            "x": 0.6687,
+            "y": 0.782,
+            "width": 0.2397,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.6687,
+              "y": 0.782,
+              "width": 0.2397,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Approximately 70% of RAW264.7 macrophages infected with",
+          "page_number": 12,
+          "id": "prov-4-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.0915,
+            "y": 0.8351,
+            "width": 0.378,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.8351,
+              "width": 0.378,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "aggresome-like induced structures (ALIS)",
+          "normalized": [
+            "aggresome-like induced structures (ALIS)"
+          ],
+          "page_number": 5,
+          "id": "prov-4-host_targets_or_substrates",
+          "box": {
+            "x": 0.0915,
+            "y": 0.7392,
+            "width": 0.397,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.3945,
+              "y": 0.7392,
+              "width": 0.094,
+              "height": 0.0154
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7526,
+              "width": 0.1595,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3375275-C5",
+    "paper_id": "PMC3375275",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1002743",
+    "pmid": "22719249",
+    "pmcid": "PMC3375275",
+    "title": "The Salmonella deubiquitinase SseL inhibits selective autophagy of cytosolic aggregates.",
+    "authors": [
+      "Francisco S. Mesquita",
+      "Mair Thomas",
+      "Martin Sachse",
+      "Ant\u00f3nio J. M. Santos",
+      "Rita Figueira",
+      "David W. Holden"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2012-06-14",
+    "pub_year": 2012,
+    "effector_names": [
+      "SseL"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "RAW264.7 murine macrophage infection",
+      "primary C57BL/6 murine bone marrow-derived macrophage (BMM) infection",
+      "co-immunoprecipitation",
+      "flow cytometry fluorescence dilution replication assay"
+    ],
+    "host_targets_or_substrates": [
+      "p62-bound ubiquitinated autophagy substrates",
+      "autophagic flux (LC3-II)"
+    ],
+    "biochemical_activity_or_function": "SseL binds p62-associated ubiquitinated autophagy substrates (trapped by SseLC/A), lowers host autophagic flux (LC3-II), and promotes intracellular bacterial replication in macrophages",
+    "experimental_methods": [
+      "anti-HA co-immunoprecipitation",
+      "LC3-II immunoblotting with/without 10 mM NH4Cl and ImageJ densitometry",
+      "fluorescence dilution (pDiGc) flow cytometry replication assay"
+    ],
+    "key_claim": "Catalytically inactive SseLC/A-HA co-immunoprecipitated p62 and ubiquitinated autophagy substrates (increased by 3-MA and eliminated by starvation); active SseL reduced autophagic flux (LC3-II with and without NH4Cl) in RAW264.7 macrophages and promoted intracellular Salmonella replication in primary mouse BMMs (17-fold WT vs 10.5-fold \u0394sseL at 16 h).",
+    "quantitative_or_control_evidence": "RAW264.7 LC3-II/tubulin densitometry (12 h, n=3, +/- 10 mM NH4Cl 2 h): elevated in \u0394sseL and \u0394sseL+SseLC/A vs WT and \u0394sseL+SseL; RAW264.7 replication at 10 h: ~40-fold WT vs \u0394sseL, ~35% increase upon SseL overexpression (not SseLC/A); BMM replication at 16 h (n >= 3): WT 17-fold vs \u0394sseL 10.5-fold.",
+    "section_locator": "Results, Figure 7A-B and Figure 8A-D, pages 6, 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC3375275-5",
+      "paper_id": "PMC3375275",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3375275/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "replication of sseL mutant Salmonella at 16 h (10.5-fold) was significantly lower than that of wild-type bacteria (17-fold)",
+      "fields": {
+        "key_claim": {
+          "target_text": "increased levels of LC3-II compared to wild-type infected cells",
+          "page_number": 8,
+          "id": "prov-5-key_claim",
+          "box": {
+            "x": 0.5114,
+            "y": 0.1971,
+            "width": 0.397,
+            "height": 0.0286
+          },
+          "rects": [
+            {
+              "x": 0.8466,
+              "y": 0.1971,
+              "width": 0.0617,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.2103,
+              "width": 0.3188,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SseLC/A-HA",
+          "normalized": [
+            "SseL"
+          ],
+          "page_number": 6,
+          "id": "prov-5-effector_names",
+          "box": {
+            "x": 0.3997,
+            "y": 0.888,
+            "width": 0.0889,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.3997,
+              "y": 0.888,
+              "width": 0.0889,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium",
+          "page_number": 9,
+          "id": "prov-5-bacterial_species",
+          "box": {
+            "x": 0.1727,
+            "y": 0.4807,
+            "width": 0.1086,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.1727,
+              "y": 0.4807,
+              "width": 0.1086,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "replication of sseL mutant Salmonella at 16 h (10.5-fold) was significantly lower than that of wild-type bacteria (17-fold)",
+          "page_number": 9,
+          "id": "prov-5-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.0915,
+            "y": 0.732,
+            "width": 0.3971,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.1219,
+              "y": 0.732,
+              "width": 0.3667,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7453,
+              "width": 0.397,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "3-MA markedly increased the levels of ubiquitinated proteins",
+          "page_number": 6,
+          "id": "prov-5-biochemical_activity_or_function",
+          "box": {
+            "x": 0.5114,
+            "y": 0.7289,
+            "width": 0.3971,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.8665,
+              "y": 0.7289,
+              "width": 0.042,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.7424,
+              "width": 0.3296,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,916 @@
+[
+  {
+    "claim_id": "PMC10866546-C1",
+    "paper_id": "PMC10866546",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1126/sciadv.add5108",
+    "pmid": "38354245",
+    "pmcid": "PMC10866546",
+    "title": "Pseudomonas effector AvrB is a glycosyltransferase that rhamnosylates plant guardee protein RIN4",
+    "authors": [
+      "Wei Peng",
+      "Nalleli Garcia",
+      "Kelly A. Servage",
+      "Jennifer J. Kohler",
+      "Joseph M. Ready",
+      "Diana R. Tomchick",
+      "Jessie Fernandez",
+      "Kim Orth"
+    ],
+    "journal": "Science Advances",
+    "pub_date": "2024-02-14",
+    "pub_year": 2024,
+    "effector_names": [
+      "AvrB"
+    ],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Escherichia coli BL21 (DE3) coexpression",
+      "intact protein mass spectrometry"
+    ],
+    "host_targets_or_substrates": [
+      "RIN4"
+    ],
+    "biochemical_activity_or_function": "Posttranslational modification of RIN4 (+146 Da) dependent on catalytic-pocket residues R266 and D297",
+    "experimental_methods": [
+      "recombinant protein coexpression",
+      "site-directed mutagenesis",
+      "intact mass spectrometry"
+    ],
+    "key_claim": "Coexpression of AvrB with Arabidopsis guardee protein RIN4 (but not RAR1) in E. coli BL21 (DE3) induced a specific +146 Da mass shift on RIN4 that was retained by AvrBG46D and AvrBY65A but abolished by AvrBR266A and AvrBD297A.",
+    "quantitative_or_control_evidence": "RIN4 alone theoretical 23579.32 Da (observed 23578.94 Da) vs RIN4 + AvrB shifted peak 23724.97 Da (+146 Da); RIN4 + AvrBY65A 23725.01 Da; RIN4 + AvrBG46D 23725.06 Da; no +146 Da shift with RAR1, AvrBR266A (23578.94 Da), or AvrBD297A (23579.14 Da).",
+    "section_locator": "Results, RIN4 is modified by AvrB with a mass shift of +146 Da, Figure 1A-D, pages 1-2",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC10866546",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10866546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "coexpression with mutants of potential catalytic residues, AvrBR266A or AvrBD297A, did not induce a mass shift (Fig. 1, A, B, and D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "coexpression with mutants of potential catalytic residues, AvrBR266A or AvrBD297A, did not induce a mass shift (Fig. 1, A, B, and D).",
+          "page_number": 2,
+          "box": {
+            "x": 0.0572,
+            "y": 0.8296,
+            "width": 0.436,
+            "height": 0.0504
+          },
+          "rects": [
+            {
+              "x": 0.1796,
+              "y": 0.8296,
+              "width": 0.3136,
+              "height": 0.0213
+            },
+            {
+              "x": 0.0572,
+              "y": 0.8419,
+              "width": 0.436,
+              "height": 0.0236
+            },
+            {
+              "x": 0.0572,
+              "y": 0.8587,
+              "width": 0.0933,
+              "height": 0.0213
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrB",
+          "normalized": [
+            "AvrB"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.8065,
+            "y": 0.7191,
+            "width": 0.0312,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.8065,
+              "y": 0.7191,
+              "width": 0.0312,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 1,
+          "box": {
+            "x": 0.1913,
+            "y": 0.2049,
+            "width": 0.1534,
+            "height": 0.0198
+          },
+          "rects": [
+            {
+              "x": 0.1913,
+              "y": 0.2049,
+              "width": 0.1534,
+              "height": 0.0198
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "mass shift of +146 Da",
+          "page_number": 2,
+          "box": {
+            "x": 0.3419,
+            "y": 0.7581,
+            "width": 0.1963,
+            "height": 0.0203
+          },
+          "rects": [
+            {
+              "x": 0.3419,
+              "y": 0.7588,
+              "width": 0.0334,
+              "height": 0.0172
+            },
+            {
+              "x": 0.4423,
+              "y": 0.7581,
+              "width": 0.0959,
+              "height": 0.0203
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RIN4",
+          "normalized": [
+            "RIN4"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.6224,
+            "y": 0.829,
+            "width": 0.0407,
+            "height": 0.0209
+          },
+          "rects": [
+            {
+              "x": 0.6224,
+              "y": 0.829,
+              "width": 0.0407,
+              "height": 0.0209
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10866546-C2",
+    "paper_id": "PMC10866546",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1126/sciadv.add5108",
+    "pmid": "38354245",
+    "pmcid": "PMC10866546",
+    "title": "Pseudomonas effector AvrB is a glycosyltransferase that rhamnosylates plant guardee protein RIN4",
+    "authors": [
+      "Wei Peng",
+      "Nalleli Garcia",
+      "Kelly A. Servage",
+      "Jennifer J. Kohler",
+      "Joseph M. Ready",
+      "Diana R. Tomchick",
+      "Jessie Fernandez",
+      "Kim Orth"
+    ],
+    "journal": "Science Advances",
+    "pub_date": "2024-02-14",
+    "pub_year": 2024,
+    "effector_names": [
+      "AvrB"
+    ],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Escherichia coli BL21 (DE3) coexpression",
+      "LC-MS/MS peptide mapping",
+      "in vitro GST pull-down assay"
+    ],
+    "host_targets_or_substrates": [
+      "RIN4 (residue T166 in C-NOI motif G164YTHIF169)"
+    ],
+    "biochemical_activity_or_function": "Site-specific modification of RIN4 residue T166 leading to substrate dissociation from AvrB",
+    "experimental_methods": [
+      "LC-MS/MS (chymotrypsin, trypsin, Glu-C digests)",
+      "site-directed mutagenesis",
+      "intact mass spectrometry",
+      "GST pull-down assay"
+    ],
+    "key_claim": "AvrB specifically modifies residue T166 within the C-NOI motif G164YTHIF169 of Arabidopsis RIN4, and +146 Da-modified RIN4 loses its ability to interact with AvrB whereas unmodified WT, T166A, and T166E retain binding.",
+    "quantitative_or_control_evidence": "96 MS2 spectral counts spanning minimal overlapping region G164YTHIF169; RIN4T166A was not modified upon BL21 (DE3) coexpression with AvrB, whereas RIN4Y165A and RIN4H167A remained modified; pull-down confirmed loss of AvrB binding by RIN4(+146 Da).",
+    "section_locator": "Results, Residue T166 of RIN4 is the site modified by AvrB, Figures 2E and 3A-D, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC10866546",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10866546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The modified RIN4 with +146 Da lost its ability to interact with AvrB, suggesting the release of RIN4 after modification by AvrB (Fig. 2E).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The modified RIN4 with +146 Da lost its ability to interact with AvrB, suggesting the release of RIN4 after modification by AvrB (Fig. 2E).",
+          "page_number": 3,
+          "box": {
+            "x": 0.0572,
+            "y": 0.6986,
+            "width": 0.436,
+            "height": 0.0518
+          },
+          "rects": [
+            {
+              "x": 0.173,
+              "y": 0.6986,
+              "width": 0.3203,
+              "height": 0.0243
+            },
+            {
+              "x": 0.0572,
+              "y": 0.7145,
+              "width": 0.436,
+              "height": 0.0213
+            },
+            {
+              "x": 0.0572,
+              "y": 0.7291,
+              "width": 0.1194,
+              "height": 0.0213
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrB",
+          "normalized": [
+            "AvrB"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.1341,
+            "y": 0.7,
+            "width": 0.0425,
+            "height": 0.0213
+          },
+          "rects": [
+            {
+              "x": 0.1341,
+              "y": 0.7,
+              "width": 0.0425,
+              "height": 0.0213
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 1,
+          "box": {
+            "x": 0.1913,
+            "y": 0.2049,
+            "width": 0.1534,
+            "height": 0.0198
+          },
+          "rects": [
+            {
+              "x": 0.1913,
+              "y": 0.2049,
+              "width": 0.1534,
+              "height": 0.0198
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a total of 96 MS2 spectral counts",
+          "page_number": 4,
+          "box": {
+            "x": 0.3061,
+            "y": 0.6736,
+            "width": 0.1764,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.3061,
+              "y": 0.6736,
+              "width": 0.1764,
+              "height": 0.0172
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "minimum overlapping region of G164YTHIF169",
+          "normalized": [
+            "RIN4 (residue T166 in C-NOI motif G164YTHIF169)"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.0572,
+            "y": 0.6736,
+            "width": 0.7326,
+            "height": 0.0304
+          },
+          "rects": [
+            {
+              "x": 0.6285,
+              "y": 0.6736,
+              "width": 0.1614,
+              "height": 0.0172
+            },
+            {
+              "x": 0.0572,
+              "y": 0.6869,
+              "width": 0.076,
+              "height": 0.0172
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10866546-C3",
+    "paper_id": "PMC10866546",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1126/sciadv.add5108",
+    "pmid": "38354245",
+    "pmcid": "PMC10866546",
+    "title": "Pseudomonas effector AvrB is a glycosyltransferase that rhamnosylates plant guardee protein RIN4",
+    "authors": [
+      "Wei Peng",
+      "Nalleli Garcia",
+      "Kelly A. Servage",
+      "Jennifer J. Kohler",
+      "Joseph M. Ready",
+      "Diana R. Tomchick",
+      "Jessie Fernandez",
+      "Kim Orth"
+    ],
+    "journal": "Science Advances",
+    "pub_date": "2024-02-14",
+    "pub_year": 2024,
+    "effector_names": [
+      "AvrB"
+    ],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "in vitro biochemical rhamnosylation assay",
+      "UDP-Glo glycosyltransferase hydrolysis assay",
+      "intact mass spectrometry",
+      "anti-RIN4T166-Rha immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "RIN4 (residue T166)",
+      "UDP-rhamnose",
+      "dTDP-rhamnose"
+    ],
+    "biochemical_activity_or_function": "O-linked protein rhamnosyltransferase (glycosyltransferase) transferring rhamnose from UDP-rhamnose or dTDP-rhamnose to RIN4 T166",
+    "experimental_methods": [
+      "high-resolution isotopic mass spectrometry",
+      "in vitro glycosyltransferase assay",
+      "UDP-Glo luminescence assay",
+      "custom phospho/glyco-specific immunoblotting (AB4724)"
+    ],
+    "key_claim": "AvrB is a glycosyltransferase that uses UDP-rhamnose (and dTDP-rhamnose to a lesser extent) to rhamnosylate RIN4 at T166 in vitro with concomitant UDP release, whereas ATP, glucose-6-P, and GDP-fucose are not utilized and RIN4 T166A/T166E mutants abolish modification.",
+    "quantitative_or_control_evidence": "Accurate mass shift 146.0570-146.0605 Da (Pcry [M+4H]4+: 146.0572-146.0580 Da; matching C6H10O4 expected 146.0579 Da); UDP-Glo hydrolysis with 20 uM UDP-rhamnose, ~6 nM AvrB, and 6 uM GST-RIN4 showed significant UDP release for WT AvrB (P < 0.0001) vs buffer and mutants (G46D, Y65A, R266A, D297A; ns).",
+    "section_locator": "Results, AvrB is a glycosyltransferase that rhamnosylates RIN4; RIN4T166-Rha-specific antibody reveals biochemical properties for AvrB, Figures 4C-D and 5A-F, pages 3-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC10866546",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10866546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Thus, AvrB is a glycosyltransferase that uses UDP-rhamnose to rhamnosylate RIN4 on T166 in vitro.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Thus, AvrB is a glycosyltransferase that uses UDP-rhamnose to rhamnosylate RIN4 on T166 in vitro.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0572,
+            "y": 0.802,
+            "width": 0.4361,
+            "height": 0.0504
+          },
+          "rects": [
+            {
+              "x": 0.3836,
+              "y": 0.802,
+              "width": 0.1097,
+              "height": 0.0213
+            },
+            {
+              "x": 0.0572,
+              "y": 0.8165,
+              "width": 0.436,
+              "height": 0.0213
+            },
+            {
+              "x": 0.0572,
+              "y": 0.8311,
+              "width": 0.1581,
+              "height": 0.0213
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrB",
+          "normalized": [
+            "AvrB"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.4247,
+            "y": 0.802,
+            "width": 0.0403,
+            "height": 0.0213
+          },
+          "rects": [
+            {
+              "x": 0.4247,
+              "y": 0.802,
+              "width": 0.0403,
+              "height": 0.0213
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 1,
+          "box": {
+            "x": 0.1913,
+            "y": 0.2049,
+            "width": 0.1534,
+            "height": 0.0198
+          },
+          "rects": [
+            {
+              "x": 0.1913,
+              "y": 0.2049,
+              "width": 0.1534,
+              "height": 0.0198
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "A mass range of 146.0570 to 146.0605 Da covered all the estimations",
+          "page_number": 3,
+          "box": {
+            "x": 0.5067,
+            "y": 0.9037,
+            "width": 0.436,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.8485,
+              "y": 0.9037,
+              "width": 0.0943,
+              "height": 0.0213
+            },
+            {
+              "x": 0.5067,
+              "y": 0.9182,
+              "width": 0.3756,
+              "height": 0.0213
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "dTDP-rhamnose may be an alternative rhamnose donor for AvrB",
+          "normalized": [
+            "RIN4 (residue T166)",
+            "UDP-rhamnose",
+            "dTDP-rhamnose"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.5067,
+            "y": 0.7726,
+            "width": 0.4361,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.6152,
+              "y": 0.7726,
+              "width": 0.3275,
+              "height": 0.0213
+            },
+            {
+              "x": 0.5067,
+              "y": 0.7871,
+              "width": 0.1022,
+              "height": 0.0213
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10866546-C4",
+    "paper_id": "PMC10866546",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1126/sciadv.add5108",
+    "pmid": "38354245",
+    "pmcid": "PMC10866546",
+    "title": "Pseudomonas effector AvrB is a glycosyltransferase that rhamnosylates plant guardee protein RIN4",
+    "authors": [
+      "Wei Peng",
+      "Nalleli Garcia",
+      "Kelly A. Servage",
+      "Jennifer J. Kohler",
+      "Joseph M. Ready",
+      "Diana R. Tomchick",
+      "Jessie Fernandez",
+      "Kim Orth"
+    ],
+    "journal": "Science Advances",
+    "pub_date": "2024-02-14",
+    "pub_year": 2024,
+    "effector_names": [
+      "AvrB"
+    ],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "HEK 293 T/17 mammalian cell transfection",
+      "in vitro divalent cation requirement assay (Mg2+/EDTA)"
+    ],
+    "host_targets_or_substrates": [
+      "RIN4",
+      "dTDP-rhamnose"
+    ],
+    "biochemical_activity_or_function": "Divalent-cation-independent rhamnosylation activity requiring exogenous rhamnose nucleotide donor biosynthesis in human cells",
+    "experimental_methods": [
+      "mammalian cell reconstitution and cotransfection",
+      "anti-RIN4T166-Rha immunoblotting",
+      "EDTA/Mg2+ in vitro assay"
+    ],
+    "key_claim": "Coexpressing E. coli dTDP-rhamnose biosynthetic enzymes (RfbA, RfbB, RfbC, and RfbD) reconstituted RIN4 rhamnosylation by WT AvrB\u2014but not AvrBR266A\u2014in human HEK 293 T/17 cells, and AvrB-catalyzed RIN4 rhamnosylation did not require divalent cations (Mg2+).",
+    "quantitative_or_control_evidence": "RIN4 rhamnosylation absent in HEK 293 T/17 cells without RfbA-D (fig. S4) and with catalytically impaired AvrBR266A, present with WT AvrB + RfbA-D (Fig. 5G); activity retained with EDTA in absence of Mg2+ (100 uM UDP-rhamnose, Fig. 5H).",
+    "section_locator": "Results, Figures 5G and 5H, page 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC10866546",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10866546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "When RfbA, RfbB, RfbC, and RfbD were coexpressed with WT AvrB, but not the R266A mutant, we observed RIN4 rhamnosylation (Fig. 5G).",
+      "fields": {
+        "key_claim": {
+          "target_text": "When RfbA, RfbB, RfbC, and RfbD were coexpressed with WT AvrB, but not the R266A mutant, we observed RIN4 rhamnosylation (Fig. 5G).",
+          "page_number": 6,
+          "box": {
+            "x": 0.0572,
+            "y": 0.6703,
+            "width": 0.4361,
+            "height": 0.0504
+          },
+          "rects": [
+            {
+              "x": 0.2897,
+              "y": 0.6703,
+              "width": 0.2036,
+              "height": 0.0213
+            },
+            {
+              "x": 0.0572,
+              "y": 0.6849,
+              "width": 0.4361,
+              "height": 0.0213
+            },
+            {
+              "x": 0.0572,
+              "y": 0.6994,
+              "width": 0.3049,
+              "height": 0.0213
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "WT AvrB",
+          "normalized": [
+            "AvrB"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.2442,
+            "y": 0.6849,
+            "width": 0.0727,
+            "height": 0.0213
+          },
+          "rects": [
+            {
+              "x": 0.2442,
+              "y": 0.6849,
+              "width": 0.0727,
+              "height": 0.0213
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 1,
+          "box": {
+            "x": 0.1913,
+            "y": 0.2049,
+            "width": 0.1534,
+            "height": 0.0198
+          },
+          "rects": [
+            {
+              "x": 0.1913,
+              "y": 0.2049,
+              "width": 0.1534,
+              "height": 0.0198
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "AvrB-catalyzed rhamnosylation of RIN4 does not require divalent cations (Fig. 5H).",
+          "page_number": 6,
+          "box": {
+            "x": 0.5067,
+            "y": 0.6997,
+            "width": 0.436,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.6203,
+              "y": 0.6997,
+              "width": 0.3225,
+              "height": 0.0213
+            },
+            {
+              "x": 0.5067,
+              "y": 0.7143,
+              "width": 0.2228,
+              "height": 0.0213
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RIN4 rhamnosylation",
+          "normalized": [
+            "RIN4",
+            "dTDP-rhamnose"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.1436,
+            "y": 0.6994,
+            "width": 0.1502,
+            "height": 0.0213
+          },
+          "rects": [
+            {
+              "x": 0.1436,
+              "y": 0.6994,
+              "width": 0.1502,
+              "height": 0.0213
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC10866546-C5",
+    "paper_id": "PMC10866546",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1126/sciadv.add5108",
+    "pmid": "38354245",
+    "pmcid": "PMC10866546",
+    "title": "Pseudomonas effector AvrB is a glycosyltransferase that rhamnosylates plant guardee protein RIN4",
+    "authors": [
+      "Wei Peng",
+      "Nalleli Garcia",
+      "Kelly A. Servage",
+      "Jennifer J. Kohler",
+      "Joseph M. Ready",
+      "Diana R. Tomchick",
+      "Jessie Fernandez",
+      "Kim Orth"
+    ],
+    "journal": "Science Advances",
+    "pub_date": "2024-02-14",
+    "pub_year": 2024,
+    "effector_names": [
+      "AvrB"
+    ],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "X-ray protein crystallography (APS 19-ID and ALS 2.0.1)"
+    ],
+    "host_targets_or_substrates": [
+      "RIN4 (C-NOI peptide)",
+      "UDP-rhamnose"
+    ],
+    "biochemical_activity_or_function": "Structural mechanism of Fido-domain O-linked rhamnosylation across prereaction and postreaction states",
+    "experimental_methods": [
+      "X-ray crystallography",
+      "molecular replacement (Phenix)",
+      "crystal soaking"
+    ],
+    "key_claim": "Four crystal structures of AvrB with RIN4 peptide and UDP-rhamnose/UDP (PDB:8TXF, 8TWS, 8TWO, 8TWJ) capture prereaction and postreaction rhamnosylation states, showing UDP-rhamnose positions rhamnose adjacent to RIN4 T166 while direct \u03b1-PO4\u2013R99 contact stabilizes the sugar donor.",
+    "quantitative_or_control_evidence": "Deposited PDB structures: 8TXF (AvrB + RIN4), 8TWS (AvrB + RIN4 + UDP-rhamnose prereaction), 8TWO (AvrB + RIN4T166-Rha + UDP postreaction), and 8TWJ (AvrBR266A + UDP); polar contacts include R99-\u03b1-PO4, R266-\u03b2-PO4, D297-O3'', Y131-O0'', and T125-O4''.",
+    "section_locator": "Results, Structural basis for RIN4 rhamnosylation catalyzed by AvrB, Figure 6A-D, pages 6-7; Data and materials availability, page 11",
+    "data_accessions_or_code": [
+      "PDB:8TXF",
+      "PDB:8TWS",
+      "PDB:8TWO",
+      "PDB:8TWJ"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC10866546",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC10866546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "UDP-rhamnose adopts a conformation with rhamnose close to the hydroxyl group of T166 (prereaction state, Fig. 6B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "UDP-rhamnose adopts a conformation with rhamnose close to the hydroxyl group of T166 (prereaction state, Fig. 6B).",
+          "page_number": 6,
+          "box": {
+            "x": 0.5067,
+            "y": 0.8307,
+            "width": 0.4375,
+            "height": 0.0504
+          },
+          "rects": [
+            {
+              "x": 0.8365,
+              "y": 0.8307,
+              "width": 0.1062,
+              "height": 0.0213
+            },
+            {
+              "x": 0.5067,
+              "y": 0.8452,
+              "width": 0.4375,
+              "height": 0.0213
+            },
+            {
+              "x": 0.5067,
+              "y": 0.8598,
+              "width": 0.22,
+              "height": 0.0213
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrB",
+          "normalized": [
+            "AvrB"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.8006,
+            "y": 0.8016,
+            "width": 0.039,
+            "height": 0.0213
+          },
+          "rects": [
+            {
+              "x": 0.8006,
+              "y": 0.8016,
+              "width": 0.039,
+              "height": 0.0213
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 1,
+          "box": {
+            "x": 0.1913,
+            "y": 0.2049,
+            "width": 0.1534,
+            "height": 0.0198
+          },
+          "rects": [
+            {
+              "x": 0.1913,
+              "y": 0.2049,
+              "width": 0.1534,
+              "height": 0.0198
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "8TXF (AvrB + RIN4), 8TWS (AvrB + RIN4 + UDP-rhamnose)",
+          "page_number": 11,
+          "box": {
+            "x": 0.5069,
+            "y": 0.3132,
+            "width": 0.4103,
+            "height": 0.0275
+          },
+          "rects": [
+            {
+              "x": 0.7672,
+              "y": 0.3132,
+              "width": 0.15,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5069,
+              "y": 0.3251,
+              "width": 0.1149,
+              "height": 0.0156
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Binding of RIN4 places residue T166 in the active site (Fig. 6A).",
+          "normalized": [
+            "RIN4 (C-NOI peptide)",
+            "UDP-rhamnose"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.5067,
+            "y": 0.8161,
+            "width": 0.436,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.6292,
+              "y": 0.8161,
+              "width": 0.3136,
+              "height": 0.0213
+            },
+            {
+              "x": 0.5067,
+              "y": 0.8307,
+              "width": 0.0975,
+              "height": 0.0213
+            }
+          ]
+        }
+      }
+    }
+  }
+]

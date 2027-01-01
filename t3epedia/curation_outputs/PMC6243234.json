@@ -1,0 +1,947 @@
+[
+  {
+    "claim_id": "PMC6243234-C1",
+    "paper_id": "PMC6243234",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1073/pnas.1814856115",
+    "pmid": "30373842",
+    "pmcid": "PMC6243234",
+    "title": "NRG1 functions downstream of EDS1 to regulate TIR-NLR-mediated plant immunity in Nicotiana benthamiana.",
+    "authors": [
+      "Tiancong Qi",
+      "Kyungyong Seong",
+      "Daniela P. T. Thomazella",
+      "Joonyoung Ryan Kim",
+      "Julie Pham",
+      "Eunyoung Seo",
+      "Myeong-Je Cho",
+      "Alex Schultink",
+      "Brian J. Staskawicz"
+    ],
+    "journal": "PNAS",
+    "pub_date": "2018-10-29",
+    "pub_year": 2018,
+    "effector_names": [
+      "XopQ",
+      "HopQ1",
+      "AvrBs2"
+    ],
+    "bacterial_species": "Xanthomonas euvesicatoria; Xanthomonas gardneri; Pseudomonas syringae pv. tomato DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Agrobacterium-mediated transient expression in Nicotiana benthamiana",
+      "CRISPR/Cas9 roq1 and nrg1 mutant lines",
+      "virus-induced gene silencing (VIGS)",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "Roq1",
+      "EDS1",
+      "NRG1"
+    ],
+    "biochemical_activity_or_function": "XopQ and HopQ1 trigger TNL (Roq1)-mediated hypersensitive response (HR) requiring both EDS1 and the helper CNL NRG1, unlike CNL-mediated HR triggered by Bs2+AvrBs2",
+    "experimental_methods": [
+      "CRISPR/Cas9 mutagenesis",
+      "Agrobacterium-mediated transient expression",
+      "hypersensitive response (HR) phenotyping",
+      "VIGS",
+      "immunoblotting"
+    ],
+    "key_claim": "In Nicotiana benthamiana, CRISPR/Cas9 knockout of NRG1 abolished HR triggered by the T3SS effectors XopQ and HopQ1 (and TNL pairs N+p50 and RPP1+ATR1), mirroring eds1, whereas Roq1 was specifically required for XopQ and HopQ1 HR and CNL-mediated HR by Bs2+AvrBs2 or Rps2 remained intact.",
+    "quantitative_or_control_evidence": "Evaluated across independent mutant lines roq1-1, roq1-2, nrg1-1, nrg1-2, nrg1-3, and eds1-1, plus empty vector negative control and VIGS validation (SI Appendix Fig. S3) and immunoblot expression controls (SI Appendix Fig. S4); HR recorded at 2 dpi under dark (foil-covered) conditions.",
+    "section_locator": "Results, Figure 1A, pages E10980-E10981 (PDF pages 2-3)",
+    "data_accessions_or_code": [
+      "BioProject:PRJNA491783"
+    ],
+    "provenance": {
+      "id": "prov-PMC6243234-1",
+      "paper_id": "PMC6243234",
+      "license": "CC BY-NC-ND",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6243234/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "all nrg1 mutants also prevented HR mediated by",
+      "fields": {
+        "key_claim": {
+          "target_text": "all nrg1 mutants also prevented HR mediated by",
+          "page_number": 3,
+          "id": "prov-1-key_claim",
+          "box": {
+            "x": 0.0622,
+            "y": 0.2348,
+            "width": 0.4257,
+            "height": 0.0293
+          },
+          "rects": [
+            {
+              "x": 0.3357,
+              "y": 0.2348,
+              "width": 0.1522,
+              "height": 0.0161
+            },
+            {
+              "x": 0.0622,
+              "y": 0.248,
+              "width": 0.183,
+              "height": 0.0161
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopQ, HopQ1, RPP1+ATR1, N+p50,",
+          "normalized": [
+            "XopQ",
+            "HopQ1",
+            "AvrBs2"
+          ],
+          "page_number": 3,
+          "id": "prov-1-effector_names",
+          "box": {
+            "x": 0.0622,
+            "y": 0.117,
+            "width": 0.148,
+            "height": 0.0292
+          },
+          "rects": [
+            {
+              "x": 0.0622,
+              "y": 0.117,
+              "width": 0.126,
+              "height": 0.0161
+            },
+            {
+              "x": 0.0622,
+              "y": 0.1302,
+              "width": 0.148,
+              "height": 0.0161
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas and Pseudomonas",
+          "normalized": "Xanthomonas euvesicatoria; Xanthomonas gardneri; Pseudomonas syringae pv. tomato DC3000",
+          "page_number": 2,
+          "id": "prov-1-bacterial_species",
+          "box": {
+            "x": 0.2424,
+            "y": 0.0644,
+            "width": 0.2138,
+            "height": 0.0161
+          },
+          "rects": [
+            {
+              "x": 0.2424,
+              "y": 0.0644,
+              "width": 0.2138,
+              "height": 0.0161
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "not by the CNL-related Bs2+ AvrBs2 or Rps2",
+          "page_number": 3,
+          "id": "prov-1-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.0621,
+            "y": 0.2584,
+            "width": 0.4258,
+            "height": 0.0319
+          },
+          "rects": [
+            {
+              "x": 0.2802,
+              "y": 0.2584,
+              "width": 0.2078,
+              "height": 0.0188
+            },
+            {
+              "x": 0.0621,
+              "y": 0.2743,
+              "width": 0.1137,
+              "height": 0.0161
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Roq1 is specific for XopQ- and HopQ1-triggered ETI.",
+          "normalized": [
+            "Roq1",
+            "EDS1",
+            "NRG1"
+          ],
+          "page_number": 3,
+          "id": "prov-1-host_targets_or_substrates",
+          "box": {
+            "x": 0.1386,
+            "y": 0.1564,
+            "width": 0.3493,
+            "height": 0.0161
+          },
+          "rects": [
+            {
+              "x": 0.1386,
+              "y": 0.1564,
+              "width": 0.3493,
+              "height": 0.0161
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6243234-C2",
+    "paper_id": "PMC6243234",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1073/pnas.1814856115",
+    "pmid": "30373842",
+    "pmcid": "PMC6243234",
+    "title": "NRG1 functions downstream of EDS1 to regulate TIR-NLR-mediated plant immunity in Nicotiana benthamiana.",
+    "authors": [
+      "Tiancong Qi",
+      "Kyungyong Seong",
+      "Daniela P. T. Thomazella",
+      "Joonyoung Ryan Kim",
+      "Julie Pham",
+      "Eunyoung Seo",
+      "Myeong-Je Cho",
+      "Alex Schultink",
+      "Brian J. Staskawicz"
+    ],
+    "journal": "PNAS",
+    "pub_date": "2018-10-29",
+    "pub_year": 2018,
+    "effector_names": [
+      "XopQ",
+      "HopQ1"
+    ],
+    "bacterial_species": "Xanthomonas euvesicatoria; Xanthomonas gardneri; Pseudomonas syringae pv. tomato DC3000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "syringe infiltration bacterial growth assay in Nicotiana benthamiana"
+    ],
+    "host_targets_or_substrates": [
+      "Roq1",
+      "EDS1",
+      "NRG1"
+    ],
+    "biochemical_activity_or_function": "XopQ and HopQ1 act as avirulence determinants triggering Roq1-, EDS1-, and NRG1-dependent resistance limiting Xanthomonas and Pseudomonas growth in N. benthamiana",
+    "experimental_methods": [
+      "in planta bacterial growth assay",
+      "effector gene knockout strains (Xe\u0394XopQ, Xg\u0394XopQ, DC3000\u0394HopQ1)",
+      "disease symptom scoring"
+    ],
+    "key_claim": "Roq1, NRG1, and EDS1 are collectively required for N. benthamiana resistance to Xanthomonas euvesicatoria, Xanthomonas gardneri, and Pseudomonas syringae pv. tomato DC3000 triggered by XopQ and HopQ1, as WT bacterial growth and disease symptoms on roq1, nrg1, and eds1 matched effector knockout strains on WT plants.",
+    "quantitative_or_control_evidence": "Low inoculum OD600 0.0001; bacterial populations quantified at 6 dpi (X. euvesicatoria, X. gardneri) or 5 dpi (Pst DC3000), n=3 biological replicates, Student's t test **P < 0.01 vs WT N. benthamiana; disease symptoms scored at 12, 10, and 8 dpi respectively; effector KO controls Xe\u0394XopQ, Xg\u0394XopQ, DC3000\u0394HopQ1.",
+    "section_locator": "Results, Figure 1B-G, pages E10980-E10981 (PDF pages 2-3)",
+    "data_accessions_or_code": [
+      "BioProject:PRJNA491783"
+    ],
+    "provenance": {
+      "id": "prov-PMC6243234-2",
+      "paper_id": "PMC6243234",
+      "license": "CC BY-NC-ND",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6243234/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "collectively required for resistance to Xanthomonas",
+      "fields": {
+        "key_claim": {
+          "target_text": "function in the same ETI pathway that is triggered by XopQ/HopQ1 effectors.",
+          "page_number": 3,
+          "id": "prov-2-key_claim",
+          "box": {
+            "x": 0.5041,
+            "y": 0.1792,
+            "width": 0.4259,
+            "height": 0.0288
+          },
+          "rects": [
+            {
+              "x": 0.7862,
+              "y": 0.1792,
+              "width": 0.1438,
+              "height": 0.0161
+            },
+            {
+              "x": 0.5041,
+              "y": 0.1919,
+              "width": 0.3927,
+              "height": 0.0161
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopQ/HopQ1 effectors",
+          "normalized": [
+            "XopQ",
+            "HopQ1"
+          ],
+          "page_number": 3,
+          "id": "prov-2-effector_names",
+          "box": {
+            "x": 0.6391,
+            "y": 0.1919,
+            "width": 0.1907,
+            "height": 0.0912
+          },
+          "rects": [
+            {
+              "x": 0.7277,
+              "y": 0.1919,
+              "width": 0.1022,
+              "height": 0.0161
+            },
+            {
+              "x": 0.6391,
+              "y": 0.2671,
+              "width": 0.1127,
+              "height": 0.0161
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas gardneri and Pseudomonas syringae pv. tomato DC3000",
+          "normalized": "Xanthomonas euvesicatoria; Xanthomonas gardneri; Pseudomonas syringae pv. tomato DC3000",
+          "page_number": 3,
+          "id": "prov-2-bacterial_species",
+          "box": {
+            "x": 0.5037,
+            "y": 0.1281,
+            "width": 0.4263,
+            "height": 0.0288
+          },
+          "rects": [
+            {
+              "x": 0.6748,
+              "y": 0.1281,
+              "width": 0.2552,
+              "height": 0.0161
+            },
+            {
+              "x": 0.5037,
+              "y": 0.1409,
+              "width": 0.1821,
+              "height": 0.0161
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "bacterial growth was assayed at 6 dpi (C and E) or 5 dpi (G).",
+          "page_number": 2,
+          "id": "prov-2-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.2061,
+            "y": 0.8956,
+            "width": 0.3366,
+            "height": 0.0138
+          },
+          "rects": [
+            {
+              "x": 0.2061,
+              "y": 0.8956,
+              "width": 0.3366,
+              "height": 0.0138
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Roq1 and NRG1, together with EDS1,",
+          "normalized": [
+            "Roq1",
+            "EDS1",
+            "NRG1"
+          ],
+          "page_number": 3,
+          "id": "prov-2-host_targets_or_substrates",
+          "box": {
+            "x": 0.5041,
+            "y": 0.1537,
+            "width": 0.4258,
+            "height": 0.0288
+          },
+          "rects": [
+            {
+              "x": 0.7137,
+              "y": 0.1537,
+              "width": 0.2162,
+              "height": 0.0161
+            },
+            {
+              "x": 0.5041,
+              "y": 0.1664,
+              "width": 0.0495,
+              "height": 0.0161
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6243234-C3",
+    "paper_id": "PMC6243234",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1073/pnas.1814856115",
+    "pmid": "30373842",
+    "pmcid": "PMC6243234",
+    "title": "NRG1 functions downstream of EDS1 to regulate TIR-NLR-mediated plant immunity in Nicotiana benthamiana.",
+    "authors": [
+      "Tiancong Qi",
+      "Kyungyong Seong",
+      "Daniela P. T. Thomazella",
+      "Joonyoung Ryan Kim",
+      "Julie Pham",
+      "Eunyoung Seo",
+      "Myeong-Je Cho",
+      "Alex Schultink",
+      "Brian J. Staskawicz"
+    ],
+    "journal": "PNAS",
+    "pub_date": "2018-10-29",
+    "pub_year": 2018,
+    "effector_names": [
+      "XopQ"
+    ],
+    "bacterial_species": "Xanthomonas spp. (XopQ effector)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Agrobacterium-mediated transient co-expression in Nicotiana benthamiana",
+      "co-immunoprecipitation (co-IP)"
+    ],
+    "host_targets_or_substrates": [
+      "Roq1"
+    ],
+    "biochemical_activity_or_function": "Induces P-loop-dependent oligomerization of the TNL immune receptor Roq1 upstream of EDS1 and NRG1",
+    "experimental_methods": [
+      "co-immunoprecipitation (anti-Flag agarose beads)",
+      "site-directed mutagenesis (Roq1 G223A/K224A P-loop mutant)",
+      "immunoblotting (anti-HA, anti-Flag, anti-Acv5)",
+      "HR phenotyping"
+    ],
+    "key_claim": "XopQ triggers oligomerization of Roq1 in N. benthamiana independently of EDS1 and NRG1, and a P-loop double mutation in Roq1 (G223A, K224A) abolishes XopQ-induced Roq1 oligomerization and HR without disrupting Roq1-XopQ association.",
+    "quantitative_or_control_evidence": "Co-IP using Roq1-3HA, Roq1-3Flag, and XopQ-Acv5 in WT, eds1-1, and nrg1-1; P-loop mutant Roq1P-loop-m (G223A, K224A) failed to trigger HR when co-expressed with XopQ in roq1-1 (2 dpi) and failed to co-IP with Roq1-3HA while still pulling down XopQ-Acv5; RuBisCO Ponceau S loading control.",
+    "section_locator": "Results, Figure 2A-C, pages E10981-E10982 (PDF pages 3-4)",
+    "data_accessions_or_code": [
+      "BioProject:PRJNA491783"
+    ],
+    "provenance": {
+      "id": "prov-PMC6243234-3",
+      "paper_id": "PMC6243234",
+      "license": "CC BY-NC-ND",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6243234/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Roq1 oligomerization occurred when coexpressed with XopQ",
+      "fields": {
+        "key_claim": {
+          "target_text": "Roq1 oligomerization occurred when coexpressed with XopQ",
+          "page_number": 3,
+          "id": "prov-3-key_claim",
+          "box": {
+            "x": 0.5041,
+            "y": 0.3308,
+            "width": 0.4258,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.6751,
+              "y": 0.3308,
+              "width": 0.2548,
+              "height": 0.0161
+            },
+            {
+              "x": 0.5041,
+              "y": 0.3436,
+              "width": 0.1622,
+              "height": 0.0161
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopQ triggered Roq1 oligomerization",
+          "normalized": [
+            "XopQ"
+          ],
+          "page_number": 3,
+          "id": "prov-3-effector_names",
+          "box": {
+            "x": 0.5487,
+            "y": 0.3308,
+            "width": 0.2109,
+            "height": 0.0416
+          },
+          "rects": [
+            {
+              "x": 0.5657,
+              "y": 0.3308,
+              "width": 0.0512,
+              "height": 0.0161
+            },
+            {
+              "x": 0.5487,
+              "y": 0.3563,
+              "width": 0.2109,
+              "height": 0.0161
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "XopQ",
+          "normalized": "Xanthomonas spp. (XopQ effector)",
+          "page_number": 3,
+          "id": "prov-3-bacterial_species",
+          "box": {
+            "x": 0.4364,
+            "y": 0.4036,
+            "width": 0.0517,
+            "height": 0.0161
+          },
+          "rects": [
+            {
+              "x": 0.4364,
+              "y": 0.4036,
+              "width": 0.0517,
+              "height": 0.0161
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "G223A, K224A",
+          "page_number": 4,
+          "id": "prov-3-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.1468,
+            "y": 0.1438,
+            "width": 0.1212,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.1468,
+              "y": 0.1438,
+              "width": 0.1212,
+              "height": 0.0165
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Roq1P-loop-m was still able to interact with XopQ",
+          "page_number": 4,
+          "id": "prov-3-biochemical_activity_or_function",
+          "box": {
+            "x": 0.0699,
+            "y": 0.1818,
+            "width": 0.4258,
+            "height": 0.0318
+          },
+          "rects": [
+            {
+              "x": 0.2159,
+              "y": 0.1818,
+              "width": 0.2797,
+              "height": 0.0184
+            },
+            {
+              "x": 0.0699,
+              "y": 0.1975,
+              "width": 0.0463,
+              "height": 0.0161
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6243234-C4",
+    "paper_id": "PMC6243234",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1073/pnas.1814856115",
+    "pmid": "30373842",
+    "pmcid": "PMC6243234",
+    "title": "NRG1 functions downstream of EDS1 to regulate TIR-NLR-mediated plant immunity in Nicotiana benthamiana.",
+    "authors": [
+      "Tiancong Qi",
+      "Kyungyong Seong",
+      "Daniela P. T. Thomazella",
+      "Joonyoung Ryan Kim",
+      "Julie Pham",
+      "Eunyoung Seo",
+      "Myeong-Je Cho",
+      "Alex Schultink",
+      "Brian J. Staskawicz"
+    ],
+    "journal": "PNAS",
+    "pub_date": "2018-10-29",
+    "pub_year": 2018,
+    "effector_names": [
+      "XopQ"
+    ],
+    "bacterial_species": "Xanthomonas spp. (XopQ effector)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Agrobacterium-mediated transient expression in Nicotiana benthamiana",
+      "co-immunoprecipitation (co-IP)"
+    ],
+    "host_targets_or_substrates": [
+      "Roq1 LRR domain"
+    ],
+    "biochemical_activity_or_function": "XopQ is perceived via physical association with the C-terminal LRR domain of Roq1, whereas the released Roq1 TIR domain triggers EDS1/NRG1-dependent HR",
+    "experimental_methods": [
+      "domain truncation mutagenesis",
+      "co-immunoprecipitation (anti-Flag beads)",
+      "HR phenotyping"
+    ],
+    "key_claim": "Co-immunoprecipitation with truncated Roq1 constructs demonstrated that XopQ physically interacts with full-length Roq1 and its LRR domain, but not its TIR or NB domains, while Roq1 TIR constructs containing the C-terminal adjacent region trigger EDS1- and NRG1-dependent HR.",
+    "quantitative_or_control_evidence": "Roq1-TIR-A (1-182) and Roq1-TIR-B (1-206) failed to induce clear HR, whereas Roq1-TIR-C (1-222), Roq1-TIR-D (1-239), Roq1-TIR-NB, and Roq1-TIR-LRR triggered HR in WT N. benthamiana (2 dpi) but not in eds1-1 or nrg1-1; negative controls Flag-GFP and RPP1 TIR in co-IP.",
+    "section_locator": "Results, Figure 3A-B, page E10982 (PDF page 4)",
+    "data_accessions_or_code": [
+      "BioProject:PRJNA491783"
+    ],
+    "provenance": {
+      "id": "prov-PMC6243234-4",
+      "paper_id": "PMC6243234",
+      "license": "CC BY-NC-ND",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6243234/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "XopQ interacts with full-length Roq1 and its LRR domain,",
+      "fields": {
+        "key_claim": {
+          "target_text": "XopQ interacts with full-length Roq1 and its LRR domain,",
+          "page_number": 4,
+          "id": "prov-4-key_claim",
+          "box": {
+            "x": 0.0981,
+            "y": 0.5688,
+            "width": 0.3725,
+            "height": 0.0161
+          },
+          "rects": [
+            {
+              "x": 0.0981,
+              "y": 0.5688,
+              "width": 0.3725,
+              "height": 0.0161
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopQ interacts with full-length Roq1",
+          "normalized": [
+            "XopQ"
+          ],
+          "page_number": 4,
+          "id": "prov-4-effector_names",
+          "box": {
+            "x": 0.1413,
+            "y": 0.1708,
+            "width": 0.2077,
+            "height": 0.4141
+          },
+          "rects": [
+            {
+              "x": 0.2519,
+              "y": 0.1708,
+              "width": 0.0971,
+              "height": 0.0161
+            },
+            {
+              "x": 0.1413,
+              "y": 0.5688,
+              "width": 0.1942,
+              "height": 0.0161
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "XopQ",
+          "normalized": "Xanthomonas spp. (XopQ effector)",
+          "page_number": 4,
+          "id": "prov-4-bacterial_species",
+          "box": {
+            "x": 0.0981,
+            "y": 0.5688,
+            "width": 0.0462,
+            "height": 0.0161
+          },
+          "rects": [
+            {
+              "x": 0.0981,
+              "y": 0.5688,
+              "width": 0.0462,
+              "height": 0.0161
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "but not with its TIR or NB domains",
+          "page_number": 4,
+          "id": "prov-4-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.0698,
+            "y": 0.5688,
+            "width": 0.4258,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.4677,
+              "y": 0.5688,
+              "width": 0.028,
+              "height": 0.0161
+            },
+            {
+              "x": 0.0698,
+              "y": 0.5822,
+              "width": 0.2112,
+              "height": 0.0161
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "LRR domain of Roq1 is responsible for XopQ perception.",
+          "normalized": [
+            "Roq1 LRR domain"
+          ],
+          "page_number": 4,
+          "id": "prov-4-host_targets_or_substrates",
+          "box": {
+            "x": 0.0698,
+            "y": 0.5822,
+            "width": 0.4258,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.4558,
+              "y": 0.5822,
+              "width": 0.0399,
+              "height": 0.0161
+            },
+            {
+              "x": 0.0698,
+              "y": 0.5956,
+              "width": 0.3559,
+              "height": 0.0161
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6243234-C5",
+    "paper_id": "PMC6243234",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1073/pnas.1814856115",
+    "pmid": "30373842",
+    "pmcid": "PMC6243234",
+    "title": "NRG1 functions downstream of EDS1 to regulate TIR-NLR-mediated plant immunity in Nicotiana benthamiana.",
+    "authors": [
+      "Tiancong Qi",
+      "Kyungyong Seong",
+      "Daniela P. T. Thomazella",
+      "Joonyoung Ryan Kim",
+      "Julie Pham",
+      "Eunyoung Seo",
+      "Myeong-Je Cho",
+      "Alex Schultink",
+      "Brian J. Staskawicz"
+    ],
+    "journal": "PNAS",
+    "pub_date": "2018-10-29",
+    "pub_year": 2018,
+    "effector_names": [
+      "XopQ"
+    ],
+    "bacterial_species": "Xanthomonas spp. (XopQ effector)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Agrobacterium-mediated transient expression in Nicotiana benthamiana",
+      "RNA-seq",
+      "qRT-PCR"
+    ],
+    "host_targets_or_substrates": [
+      "Roq1",
+      "EDS1",
+      "NRG1"
+    ],
+    "biochemical_activity_or_function": "Drives large-scale host transcriptional reprogramming (defense induction and anabolic repression) almost entirely via Roq1 and EDS1 and predominantly via NRG1",
+    "experimental_methods": [
+      "RNA-seq (3 biological replicates per treatment)",
+      "differential expression analysis (|log2FC| >= 1, FDR < 0.05)",
+      "qRT-PCR validation (WRKY40, WRKY72, NRG1, ADR1, PR1, PR5)"
+    ],
+    "key_claim": "Transient XopQ expression induced 3,070 differentially expressed transcripts in WT N. benthamiana versus 49 in roq1, 2 in eds1, and 785 in nrg1 mutants, indicating that 3,027, 3,068, and 2,501 XopQ-regulated genes depend on Roq1, EDS1, and NRG1, respectively.",
+    "quantitative_or_control_evidence": "Table 1 (|logFC| >= 1, FDR < 0.05; n=3 biological replicates): Nb-XopQ vs Nb-EV = 3,070 (1,485 up, 1,585 down); roq1 = 49 (48 up, 1 down); eds1 = 2 (1 up, 1 down); nrg1 = 785 (290 up, 495 down); 216 transcripts differentially expressed solely in nrg1 (including ADR1 up-regulation confirmed by qRT-PCR).",
+    "section_locator": "Results, Figure 7A-E, Table 1, pages E10983-E10986 (PDF pages 5-6, 8)",
+    "data_accessions_or_code": [
+      "BioProject:PRJNA491783"
+    ],
+    "provenance": {
+      "id": "prov-PMC6243234-5",
+      "paper_id": "PMC6243234",
+      "license": "CC BY-NC-ND",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC6243234/main.pdf",
+      "source_type": "pdf_table",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "Nb-XopQ vs. Nb-EV 1,485 1,585 3,070",
+      "fields": {
+        "key_claim": {
+          "target_text": "only 49, 2, and 785 transcripts were differentially expressed",
+          "page_number": 5,
+          "id": "prov-5-key_claim",
+          "box": {
+            "x": 0.5387,
+            "y": 0.815,
+            "width": 0.3911,
+            "height": 0.0161
+          },
+          "rects": [
+            {
+              "x": 0.5387,
+              "y": 0.815,
+              "width": 0.3911,
+              "height": 0.0161
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopQ transient expression in WT N. benthamiana",
+          "normalized": [
+            "XopQ"
+          ],
+          "page_number": 5,
+          "id": "prov-5-effector_names",
+          "box": {
+            "x": 0.0775,
+            "y": 0.8401,
+            "width": 0.3363,
+            "height": 0.0161
+          },
+          "rects": [
+            {
+              "x": 0.0775,
+              "y": 0.8401,
+              "width": 0.3363,
+              "height": 0.0161
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "XopQ",
+          "normalized": "Xanthomonas spp. (XopQ effector)",
+          "page_number": 5,
+          "id": "prov-5-bacterial_species",
+          "box": {
+            "x": 0.0775,
+            "y": 0.8401,
+            "width": 0.0474,
+            "height": 0.0161
+          },
+          "rects": [
+            {
+              "x": 0.0775,
+              "y": 0.8401,
+              "width": 0.0474,
+              "height": 0.0161
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Nb-XopQ vs. Nb-EV 1,485 1,585 3,070",
+          "page_number": 8,
+          "id": "prov-5-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.0699,
+            "y": 0.1156,
+            "width": 0.4258,
+            "height": 0.0143
+          },
+          "rects": [
+            {
+              "x": 0.0699,
+              "y": 0.1156,
+              "width": 0.223,
+              "height": 0.0143
+            },
+            {
+              "x": 0.3675,
+              "y": 0.1156,
+              "width": 0.1281,
+              "height": 0.0143
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "3,027, 3,068, and 2,501 genes are dependent on Roq1, EDS1, and NRG1,",
+          "normalized": [
+            "Roq1",
+            "EDS1",
+            "NRG1"
+          ],
+          "page_number": 5,
+          "id": "prov-5-host_targets_or_substrates",
+          "box": {
+            "x": 0.5041,
+            "y": 0.866,
+            "width": 0.4258,
+            "height": 0.0288
+          },
+          "rects": [
+            {
+              "x": 0.8132,
+              "y": 0.866,
+              "width": 0.1167,
+              "height": 0.0161
+            },
+            {
+              "x": 0.5041,
+              "y": 0.8788,
+              "width": 0.3998,
+              "height": 0.0161
+            }
+          ]
+        }
+      }
+    }
+  }
+]

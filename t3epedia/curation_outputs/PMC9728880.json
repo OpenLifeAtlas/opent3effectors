@@ -1,0 +1,845 @@
+[
+  {
+    "claim_id": "PMC9728880-C1",
+    "paper_id": "PMC9728880",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1011005",
+    "pmid": "36477497",
+    "pmcid": "PMC9728880",
+    "title": "The Salmonella T3SS1 effector IpaJ is regulated by ItrA and inhibits the MAPK signaling pathway.",
+    "authors": [
+      "Chao Yin",
+      "Jiaojie Gu",
+      "Dan Gu",
+      "Zhenyu Wang",
+      "Ruoyun Ji",
+      "Xinan Jiao",
+      "Qiuchun Li"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2022-12-07",
+    "pub_year": 2022,
+    "effector_names": [
+      "IpaJ"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Pullorum strain C79-13",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Gallus gallus"
+    ],
+    "assay_systems": [
+      "Tn-Seq transposon insertion screening",
+      "in vitro bacterial culture supernatant secretion assay",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "IpaJ is a secreted effector of Salmonella SPI-1/T3SS1 whose extracellular secretion depends on SPI-1, HilA, and HilD, but not SPI-2 or SsrB.",
+    "experimental_methods": [
+      "Tn-Seq",
+      "allelic exchange mutagenesis",
+      "TCA precipitation",
+      "Western blot"
+    ],
+    "key_claim": "In Salmonella enterica serovar Pullorum C79-13, secretion of IpaJ into culture supernatants requires SPI-1 (T3SS1) and the regulators HilA and HilD, whereas deletion of SPI-2 or ssrB does not block IpaJ secretion.",
+    "quantitative_or_control_evidence": "Tn-Seq (|log2(FC)| > 1, P < 0.05) yielded 94 under-represented genes in 250 μg/ml Cm LB medium; ΔSPI-1, ΔSPI-1ΔSPI-2, ΔhilA, and ΔhilD lacked secreted IpaJ (and inducible pBAD33-ipaJ failed to secrete without SPI-1/T3SS1, S2 Fig), while ΔSPI-2 secreted IpaJ (Fig. 2A, C).",
+    "section_locator": "Results, Figures 1C-D and 2A-C, pages 3-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC9728880-C1",
+      "paper_id": "PMC9728880",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9728880/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "deletion of hilA or hilD in S. Pullorum inhibited the secretion of IpaJ into the supernatant (Fig 2C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "deletion of hilA or hilD in S. Pullorum inhibited the secretion of IpaJ into the supernatant (Fig 2C).",
+          "page_number": 6,
+          "id": "prov-1-key_claim",
+          "box": {
+            "x": 0.3235,
+            "y": 0.2326,
+            "width": 0.5987,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.4714,
+              "y": 0.2326,
+              "width": 0.4509,
+              "height": 0.0177
+            },
+            {
+              "x": 0.3235,
+              "y": 0.2491,
+              "width": 0.1997,
+              "height": 0.0174
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "IpaJ",
+          "normalized": [
+            "IpaJ"
+          ],
+          "page_number": 6,
+          "id": "prov-1-effector_names",
+          "box": {
+            "x": 0.413,
+            "y": 0.2327,
+            "width": 0.033,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.413,
+              "y": 0.2327,
+              "width": 0.033,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Pullorum",
+          "normalized": "Salmonella enterica serovar Pullorum strain C79-13",
+          "page_number": 6,
+          "id": "prov-1-bacterial_species",
+          "box": {
+            "x": 0.6423,
+            "y": 0.2326,
+            "width": 0.0835,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.6423,
+              "y": 0.2326,
+              "width": 0.0835,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "it could be secreted into the supernatants of the ΔSPI-2 strain, indicating the IpaJ secretion is dependent on SPI-1.",
+          "page_number": 4,
+          "id": "prov-1-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.3236,
+            "y": 0.7984,
+            "width": 0.6077,
+            "height": 0.035
+          },
+          "rects": [
+            {
+              "x": 0.3236,
+              "y": 0.7984,
+              "width": 0.6077,
+              "height": 0.0195
+            },
+            {
+              "x": 0.3236,
+              "y": 0.8169,
+              "width": 0.1398,
+              "height": 0.0164
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9728880-C2",
+    "paper_id": "PMC9728880",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1011005",
+    "pmid": "36477497",
+    "pmcid": "PMC9728880",
+    "title": "The Salmonella T3SS1 effector IpaJ is regulated by ItrA and inhibits the MAPK signaling pathway.",
+    "authors": [
+      "Chao Yin",
+      "Jiaojie Gu",
+      "Dan Gu",
+      "Zhenyu Wang",
+      "Ruoyun Ji",
+      "Xinan Jiao",
+      "Qiuchun Li"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2022-12-07",
+    "pub_year": 2022,
+    "effector_names": [
+      "IpaJ"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Pullorum strain C79-13",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Gallus gallus"
+    ],
+    "assay_systems": [
+      "chicken HD-11 macrophage infection (native host cell line)",
+      "HeLa cell infection",
+      "TEM-1 CCF2-AM FRET translocation assay",
+      "immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Translocated into the cytoplasm of infected host cells in a T3SS1-dependent manner.",
+    "experimental_methods": [
+      "immunofluorescence microscopy",
+      "CCF2-AM FRET translocation assay"
+    ],
+    "key_claim": "IpaJ is translocated into the cytoplasm of chicken HD-11 macrophages and HeLa cells during S. Pullorum infection in a SPI-1/T3SS1-dependent (SPI-2-independent) manner.",
+    "quantitative_or_control_evidence": "HD-11 cells infected at MOI 200 showed cytosolic anti-IpaJ (mAb 4G6) signal separated from RFP-bacteria for WT and ΔSPI-2 but not ΔSPI-1 (Fig. 2D); HeLa cells infected with pCX340-ipaJ showed CCF2 cleavage (blue) for WT and ΔSPI-2 vs intact CCF2 (green) for ΔSPI-1 and WT-pCX340 control (S3 Fig).",
+    "section_locator": "Results, Figure 2D and S3 Fig, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC9728880-C2",
+      "paper_id": "PMC9728880",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9728880/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "IpaJ was detected in the cytoplasm of WT- and ΔSPI-2-infected HD-11 cells and separated from bacteria of red fluorescence, but IpaJ was not detected in the ΔSPI-1-infected cells (Fig 2D)",
+      "fields": {
+        "key_claim": {
+          "target_text": "IpaJ was detected in the cytoplasm of WT- and ΔSPI-2-infected HD-11 cells and separated from bacteria of red fluorescence, but IpaJ was not detected in the ΔSPI-1-infected cells (Fig 2D)",
+          "page_number": 6,
+          "id": "prov-2-key_claim",
+          "box": {
+            "x": 0.3235,
+            "y": 0.364,
+            "width": 0.5971,
+            "height": 0.0502
+          },
+          "rects": [
+            {
+              "x": 0.5996,
+              "y": 0.364,
+              "width": 0.3134,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.3782,
+              "width": 0.5971,
+              "height": 0.0191
+            },
+            {
+              "x": 0.3235,
+              "y": 0.3947,
+              "width": 0.3332,
+              "height": 0.0195
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "IpaJ",
+          "normalized": [
+            "IpaJ"
+          ],
+          "page_number": 6,
+          "id": "prov-2-effector_names",
+          "box": {
+            "x": 0.543,
+            "y": 0.1998,
+            "width": 0.033,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.543,
+              "y": 0.1998,
+              "width": 0.033,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella infection",
+          "normalized": "Salmonella enterica serovar Pullorum strain C79-13",
+          "page_number": 6,
+          "id": "prov-2-bacterial_species",
+          "box": {
+            "x": 0.6858,
+            "y": 0.4131,
+            "width": 0.145,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.6858,
+              "y": 0.4131,
+              "width": 0.145,
+              "height": 0.0177
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "HD-11 cells were infected with the WT strain or ΔSPI-1 or ΔSPI-2 at an MOI of 200.",
+          "page_number": 6,
+          "id": "prov-2-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.3235,
+            "y": 0.1296,
+            "width": 0.5988,
+            "height": 0.0278
+          },
+          "rects": [
+            {
+              "x": 0.5033,
+              "y": 0.1296,
+              "width": 0.4191,
+              "height": 0.0163
+            },
+            {
+              "x": 0.3235,
+              "y": 0.1433,
+              "width": 0.0281,
+              "height": 0.0141
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9728880-C3",
+    "paper_id": "PMC9728880",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1011005",
+    "pmid": "36477497",
+    "pmcid": "PMC9728880",
+    "title": "The Salmonella T3SS1 effector IpaJ is regulated by ItrA and inhibits the MAPK signaling pathway.",
+    "authors": [
+      "Chao Yin",
+      "Jiaojie Gu",
+      "Dan Gu",
+      "Zhenyu Wang",
+      "Ruoyun Ji",
+      "Xinan Jiao",
+      "Qiuchun Li"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2022-12-07",
+    "pub_year": 2022,
+    "effector_names": [
+      "IpaJ"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Pullorum strain C79-13",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Gallus gallus"
+    ],
+    "assay_systems": [
+      "DNA pull-down with mass spectrometry",
+      "in vitro EMSA",
+      "bacterial gene deletion and complementation",
+      "qRT-PCR",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Expression of ipaJ is directly activated by the DeoR family transcriptional regulator ItrA (SPN3597) binding to the -90 to -41 bp region of the ipaJ promoter (PipaJ).",
+    "experimental_methods": [
+      "biotin-DNA pull-down",
+      "LC-MS/MS",
+      "EMSA",
+      "gene deletion",
+      "complementation",
+      "qRT-PCR",
+      "Western blot"
+    ],
+    "key_claim": "The DeoR family regulator ItrA (SPN3597) directly binds the -90 to -41 bp region of the ipaJ promoter (PipaJ) and is required for ipaJ transcription and IpaJ protein expression in S. Pullorum.",
+    "quantitative_or_control_evidence": "DNA pull-down MS detected SPN3597 (ItrA) with 40.39% coverage (among 35 differential regulators vs biotin-ipaJorf negative control); ΔitrA abolished IpaJ expression (P < 0.0001 WB, Fig. 3C) and transcription (restored by pBR322-itrA, P < 0.001 qRT-PCR, Fig. 3E); EMSA binding was competed by 25- and 50-fold unlabeled PipaJ and localized to P-90~-41 (Fig. 4B, D-E).",
+    "section_locator": "Results, Figures 3A-E and 4A-E, pages 6-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC9728880-C3",
+      "paper_id": "PMC9728880",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9728880/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "the 50-bp region (P-90~-41) of PipaJ harbored essential elements that could mediate direct binding to ItrA.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the 50-bp region (P-90~-41) of PipaJ harbored essential elements that could mediate direct binding to ItrA.",
+          "page_number": 9,
+          "id": "prov-3-key_claim",
+          "box": {
+            "x": 0.3235,
+            "y": 0.1608,
+            "width": 0.613,
+            "height": 0.0341
+          },
+          "rects": [
+            {
+              "x": 0.7463,
+              "y": 0.1608,
+              "width": 0.1902,
+              "height": 0.0171
+            },
+            {
+              "x": 0.3235,
+              "y": 0.1772,
+              "width": 0.514,
+              "height": 0.0177
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "IpaJ",
+          "normalized": [
+            "IpaJ"
+          ],
+          "page_number": 9,
+          "id": "prov-3-effector_names",
+          "box": {
+            "x": 0.4237,
+            "y": 0.0485,
+            "width": 0.031,
+            "height": 0.0141
+          },
+          "rects": [
+            {
+              "x": 0.4237,
+              "y": 0.0485,
+              "width": 0.031,
+              "height": 0.0141
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella",
+          "normalized": "Salmonella enterica serovar Pullorum strain C79-13",
+          "page_number": 9,
+          "id": "prov-3-bacterial_species",
+          "box": {
+            "x": 0.5688,
+            "y": 0.0484,
+            "width": 0.0704,
+            "height": 0.0143
+          },
+          "rects": [
+            {
+              "x": 0.5688,
+              "y": 0.0484,
+              "width": 0.0704,
+              "height": 0.0143
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "SPN3597 (40.39%)",
+          "page_number": 6,
+          "id": "prov-3-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.3236,
+            "y": 0.7851,
+            "width": 0.1284,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3236,
+              "y": 0.7851,
+              "width": 0.1284,
+              "height": 0.0164
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9728880-C4",
+    "paper_id": "PMC9728880",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1011005",
+    "pmid": "36477497",
+    "pmcid": "PMC9728880",
+    "title": "The Salmonella T3SS1 effector IpaJ is regulated by ItrA and inhibits the MAPK signaling pathway.",
+    "authors": [
+      "Chao Yin",
+      "Jiaojie Gu",
+      "Dan Gu",
+      "Zhenyu Wang",
+      "Ruoyun Ji",
+      "Xinan Jiao",
+      "Qiuchun Li"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2022-12-07",
+    "pub_year": 2022,
+    "effector_names": [
+      "IpaJ"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Pullorum strain C79-13",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Gallus gallus"
+    ],
+    "assay_systems": [
+      "HeLa cell infection",
+      "label-free quantitative phosphoproteomics (LC-MS/MS)"
+    ],
+    "host_targets_or_substrates": [
+      "MAPK3 (ERK1)",
+      "MAPK1 (ERK2)"
+    ],
+    "biochemical_activity_or_function": "Reduces host protein phosphorylation across cytoskeletal, spliceosome, and MAPK signaling pathways, strongly suppressing MAPK3/MAPK1 activation-loop phosphorylation.",
+    "experimental_methods": [
+      "quantitative phosphoproteomics",
+      "LC-MS/MS",
+      "STRING network analysis",
+      "GO/KEGG enrichment"
+    ],
+    "key_claim": "Label-free quantitative phosphoproteomics comparing ΔipaJ (ΔpSPI12) vs WT S. Pullorum-infected HeLa cells revealed 457 upregulated (≥1.5-fold) and 64 downregulated (≥1.5-fold) host phosphosites, including strongly increased phosphorylation of MAPK3 (T202, Y204) and MAPK1 (T185, Y187) in the absence of IpaJ.",
+    "quantitative_or_control_evidence": "20,259 phosphosites on 4,875 proteins identified (11,273 quantified on 2,513 proteins; localization probability > 0.75; 3 replicates); MAPK3 T202 (9.4-fold) and Y204 (9.7-fold), MAPK1 T185 (6.9-fold) and Y187 (7.2-fold) in ΔipaJ/WT (Fig. 5A, 6B, S6 Table); raw data PRIDE PXD031990.",
+    "section_locator": "Results, Figures 5A-G and 6A-B, pages 9 and 12",
+    "data_accessions_or_code": [
+      "PXD031990"
+    ],
+    "provenance": {
+      "id": "prov-PMC9728880-C4",
+      "paper_id": "PMC9728880",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9728880/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "MAPK3 (T202 and Y204) and MAPK1 (T185 and Y187) phosphorylation sites showed the most significant multiples of difference, reaching folds of 9.4, 9.7, 6.9, and 7.2, respectively (S6 Table).",
+      "fields": {
+        "key_claim": {
+          "target_text": "MAPK3 (T202 and Y204) and MAPK1 (T185 and Y187) phosphorylation sites showed the most significant multiples of difference, reaching folds of 9.4, 9.7, 6.9, and 7.2, respectively (S6 Table).",
+          "page_number": 12,
+          "id": "prov-4-key_claim",
+          "box": {
+            "x": 0.3235,
+            "y": 0.1444,
+            "width": 0.6145,
+            "height": 0.0493
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.1444,
+              "width": 0.5928,
+              "height": 0.0171
+            },
+            {
+              "x": 0.3235,
+              "y": 0.1608,
+              "width": 0.6145,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3235,
+              "y": 0.1773,
+              "width": 0.0521,
+              "height": 0.0164
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "IpaJ",
+          "normalized": [
+            "IpaJ"
+          ],
+          "page_number": 9,
+          "id": "prov-4-effector_names",
+          "box": {
+            "x": 0.3728,
+            "y": 0.7031,
+            "width": 0.033,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3728,
+              "y": 0.7031,
+              "width": 0.033,
+              "height": 0.0164
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. Pullorum infection",
+          "normalized": "Salmonella enterica serovar Pullorum strain C79-13",
+          "page_number": 9,
+          "id": "prov-4-bacterial_species",
+          "box": {
+            "x": 0.4506,
+            "y": 0.703,
+            "width": 0.1489,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.4506,
+              "y": 0.703,
+              "width": 0.1489,
+              "height": 0.0177
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "MAPK3 (T202 and Y204) and MAPK1 (T185 and Y187)",
+          "normalized": [
+            "MAPK3 (ERK1)",
+            "MAPK1 (ERK2)"
+          ],
+          "page_number": 12,
+          "id": "prov-4-host_targets_or_substrates",
+          "box": {
+            "x": 0.3235,
+            "y": 0.1444,
+            "width": 0.3727,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.1444,
+              "width": 0.3727,
+              "height": 0.0164
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "we mapped 328 proteins and 457 phosphosites with a 1.5-fold increase and 60 proteins and 64 phosphosites with a 1.5-fold decrease (Fig 5A and S6 Table).",
+          "page_number": 9,
+          "id": "prov-4-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.3235,
+            "y": 0.4568,
+            "width": 0.6166,
+            "height": 0.0338
+          },
+          "rects": [
+            {
+              "x": 0.4429,
+              "y": 0.4568,
+              "width": 0.4973,
+              "height": 0.0171
+            },
+            {
+              "x": 0.3235,
+              "y": 0.4732,
+              "width": 0.5267,
+              "height": 0.0174
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9728880-C5",
+    "paper_id": "PMC9728880",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1011005",
+    "pmid": "36477497",
+    "pmcid": "PMC9728880",
+    "title": "The Salmonella T3SS1 effector IpaJ is regulated by ItrA and inhibits the MAPK signaling pathway.",
+    "authors": [
+      "Chao Yin",
+      "Jiaojie Gu",
+      "Dan Gu",
+      "Zhenyu Wang",
+      "Ruoyun Ji",
+      "Xinan Jiao",
+      "Qiuchun Li"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2022-12-07",
+    "pub_year": 2022,
+    "effector_names": [
+      "IpaJ"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Pullorum strain C79-13",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Gallus gallus"
+    ],
+    "assay_systems": [
+      "HeLa cell infection",
+      "HeLa cell transfection",
+      "co-immunoprecipitation",
+      "immunoblotting"
+    ],
+    "host_targets_or_substrates": [
+      "Ras",
+      "MEK2",
+      "ERK1/2"
+    ],
+    "biochemical_activity_or_function": "Interacts with host Ras, suppresses Ras ubiquitination, and inhibits MEK2 and ERK1/2 phosphorylation in a manner requiring the catalytic residue Cys45.",
+    "experimental_methods": [
+      "catalytic site mutagenesis (C45A)",
+      "Western blot",
+      "immunoprecipitation",
+      "co-immunoprecipitation"
+    ],
+    "key_claim": "During HeLa cell infection, IpaJ requires its catalytic residue Cys45 to suppress p-ERK1/2 and p-MEK2 phosphorylation and reduce Ras ubiquitination, and HA-IpaJ interacts with endogenous Ras by co-immunoprecipitation.",
+    "quantitative_or_control_evidence": "At 6 h post-infection, ΔpSPI12 and catalytically inactive ΔpSPI12-pipaJ(C45A) showed significantly elevated p-ERK (***, P < 0.001), p-MEK (**, P < 0.01), and ubiquitinated Ras (***, P < 0.001) compared with WT C79-13 and complemented ΔpSPI12-pipaJ (Fig. 6C-D); anti-Ras IP captured HA-IpaJ from pCMV-HA-ipaJ-transfected HeLa cells (Fig. 6E).",
+    "section_locator": "Results, Figure 6C-E, pages 11-12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-PMC9728880-C5",
+      "paper_id": "PMC9728880",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9728880/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "the expression levels of the two phosphorylated proteins p-ERK1/2 and p-MEK2 significantly decreased in HeLa cells infected with the IpaJ-expressed WT or ΔpSPI12-PipaJ strain compared with those in HeLa cells infected with the ΔpSPI12 or ΔpSPI12-PipaJC45A strain",
+      "fields": {
+        "key_claim": {
+          "target_text": "the expression levels of the two phosphorylated proteins p-ERK1/2 and p-MEK2 significantly decreased in HeLa cells infected with the IpaJ-expressed WT or ΔpSPI12-PipaJ strain compared with those in HeLa cells infected with the ΔpSPI12 or ΔpSPI12-PipaJC45A strain",
+          "page_number": 12,
+          "id": "prov-5-key_claim",
+          "box": {
+            "x": 0.3235,
+            "y": 0.3086,
+            "width": 0.6008,
+            "height": 0.0498
+          },
+          "rects": [
+            {
+              "x": 0.3905,
+              "y": 0.3086,
+              "width": 0.5277,
+              "height": 0.0171
+            },
+            {
+              "x": 0.3235,
+              "y": 0.3229,
+              "width": 0.6008,
+              "height": 0.0198
+            },
+            {
+              "x": 0.3235,
+              "y": 0.3393,
+              "width": 0.599,
+              "height": 0.0191
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "HA-IpaJ",
+          "normalized": [
+            "IpaJ"
+          ],
+          "page_number": 12,
+          "id": "prov-5-effector_names",
+          "box": {
+            "x": 0.4519,
+            "y": 0.4562,
+            "width": 0.1131,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.4519,
+              "y": 0.4562,
+              "width": 0.1131,
+              "height": 0.0177
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella infection",
+          "normalized": "Salmonella enterica serovar Pullorum strain C79-13",
+          "page_number": 12,
+          "id": "prov-5-bacterial_species",
+          "box": {
+            "x": 0.573,
+            "y": 0.6373,
+            "width": 0.1477,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.573,
+              "y": 0.6373,
+              "width": 0.1477,
+              "height": 0.0177
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "ubiquitination of Ras was enhanced in the HeLa cells infected with the ΔpSPI12 or ΔpSPI12-PipaJC45A strain (Fig 6D).",
+          "normalized": [
+            "Ras",
+            "MEK2",
+            "ERK1/2"
+          ],
+          "page_number": 12,
+          "id": "prov-5-host_targets_or_substrates",
+          "box": {
+            "x": 0.3235,
+            "y": 0.4071,
+            "width": 0.6207,
+            "height": 0.0502
+          },
+          "rects": [
+            {
+              "x": 0.8369,
+              "y": 0.4071,
+              "width": 0.1007,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3235,
+              "y": 0.4213,
+              "width": 0.6207,
+              "height": 0.0191
+            },
+            {
+              "x": 0.3235,
+              "y": 0.4399,
+              "width": 0.0653,
+              "height": 0.0174
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "depending on the C39 protease activity of IpaJ.",
+          "page_number": 12,
+          "id": "prov-5-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.3855,
+            "y": 0.3742,
+            "width": 0.3102,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.3855,
+              "y": 0.3742,
+              "width": 0.3102,
+              "height": 0.0174
+            }
+          ]
+        }
+      }
+    }
+  }
+]

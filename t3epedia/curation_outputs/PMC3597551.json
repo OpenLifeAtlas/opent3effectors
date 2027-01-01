@@ -1,0 +1,976 @@
+[
+  {
+    "claim_id": "PMC3597551-C1",
+    "paper_id": "PMC3597551",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1371/journal.pcbi.1002962",
+    "pmid": "23526890",
+    "pmcid": "PMC3597551",
+    "title": "Computational Predictions Provide Insights into the Biology of TAL Effector Target Sites",
+    "authors": [
+      "Jan Grau",
+      "Annett Wolf",
+      "Maik Reschke",
+      "Ulla Bonas",
+      "Stefan Posch",
+      "Jens Boch"
+    ],
+    "journal": "PLOS Computational Biology",
+    "pub_date": "2013-03-14",
+    "pub_year": 2013,
+    "effector_names": [
+      "AvrXa10"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae strain PXO86",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "in_silico promoterome prediction (TALgetter)",
+      "public Oryza sativa microarray analysis (PLEXdb OS66, GSE19844)",
+      "Agrobacterium-mediated Nicotiana benthamiana transient uidA/GUS reporter assay"
+    ],
+    "host_targets_or_substrates": [
+      "Os08g09040 (cupin domain-containing protein)",
+      "Os08g09010 (cupin domain-containing protein)"
+    ],
+    "biochemical_activity_or_function": "Transcriptional activator binding predicted promoter target boxes",
+    "experimental_methods": [
+      "TALgetter target prediction",
+      "microarray differential expression analysis",
+      "transient GUS reporter assay",
+      "X-Gluc leaf disk staining"
+    ],
+    "key_claim": "Three of four TALgetter-predicted rice promoter target boxes for AvrXa10 (ranks 6, 38, and 41, including cupin domain-containing genes Os08g09010 and Os08g09040) triggered AvrXa10-dependent GUS reporter transcriptional activation in Nicotiana benthamiana, whereas rank 98 did not.",
+    "quantitative_or_control_evidence": "3 of 4 predicted boxes active (ranks 6, 38, 41; rank 98 inactive); Os08g09040 rank 41 (PXO86 log-fold change 4.5) and Os08g09010 rank 38 (PXO86 log-fold change 4.1); GUS activity measured 2 dpi (n = 3 samples) with ArtBs4 and Hax3 specificity controls.",
+    "section_locator": "Results/Discussion, Predicted target sites can be functional, Figure 9, page 17; Table 5, page 14",
+    "data_accessions_or_code": [
+      "GEO:GSE19844",
+      "PLEXdb:OS66"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC3597551",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3597551/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 17,
+      "target_text": "Both cupin domain-containing genes which we propose as interesting targets for AvrXa10 (Tables 5 and 6) corresponding to ranks 38 and 41, respectively, therefore contain functional AvrXa10 target boxes.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Both cupin domain-containing genes which we propose as interesting targets for AvrXa10 (Tables 5 and 6) corresponding to ranks 38 and 41, respectively, therefore contain functional AvrXa10 target boxes.",
+          "page_number": 17,
+          "box": {
+            "x": 0.0915,
+            "y": 0.3818,
+            "width": 0.3971,
+            "height": 0.0552
+          },
+          "rects": [
+            {
+              "x": 0.1243,
+              "y": 0.3818,
+              "width": 0.3643,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.3951,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.4083,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.4215,
+              "width": 0.1447,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrXa10",
+          "normalized": [
+            "AvrXa10"
+          ],
+          "page_number": 17,
+          "box": {
+            "x": 0.3361,
+            "y": 0.2231,
+            "width": 0.0649,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.3361,
+              "y": 0.2231,
+              "width": 0.0649,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xoo: X. oryzae pv. oryzae",
+          "normalized": "Xanthomonas oryzae pv. oryzae strain PXO86",
+          "page_number": 5,
+          "box": {
+            "x": 0.1051,
+            "y": 0.2053,
+            "width": 0.1281,
+            "height": 0.0132
+          },
+          "rects": [
+            {
+              "x": 0.1051,
+              "y": 0.2053,
+              "width": 0.1281,
+              "height": 0.0132
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Four of these target sites with predictions ranking at position 6, 38, 41, and 98, respectively, are cloned upstream of a minimal promoter and a promoterless reporter gene",
+          "page_number": 17,
+          "box": {
+            "x": 0.0915,
+            "y": 0.2893,
+            "width": 0.397,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.1188,
+              "y": 0.2893,
+              "width": 0.3698,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.3025,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.3157,
+              "width": 0.2709,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "21 AvrXa10 Os08g09040 Cupin domain containing 41 PXO86(4.5)",
+          "normalized": [
+            "Os08g09040 (cupin domain-containing protein)",
+            "Os08g09010 (cupin domain-containing protein)"
+          ],
+          "page_number": 14,
+          "box": {
+            "x": 0.1014,
+            "y": 0.548,
+            "width": 0.5953,
+            "height": 0.0132
+          },
+          "rects": [
+            {
+              "x": 0.1014,
+              "y": 0.548,
+              "width": 0.0862,
+              "height": 0.0132
+            },
+            {
+              "x": 0.3015,
+              "y": 0.548,
+              "width": 0.2103,
+              "height": 0.0132
+            },
+            {
+              "x": 0.5897,
+              "y": 0.548,
+              "width": 0.107,
+              "height": 0.0132
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3597551-C2",
+    "paper_id": "PMC3597551",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1371/journal.pcbi.1002962",
+    "pmid": "23526890",
+    "pmcid": "PMC3597551",
+    "title": "Computational Predictions Provide Insights into the Biology of TAL Effector Target Sites",
+    "authors": [
+      "Jan Grau",
+      "Annett Wolf",
+      "Maik Reschke",
+      "Ulla Bonas",
+      "Stefan Posch",
+      "Jens Boch"
+    ],
+    "journal": "PLOS Computational Biology",
+    "pub_date": "2013-03-14",
+    "pub_year": 2013,
+    "effector_names": [
+      "Hax2"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. campestris",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "transgenic Arabidopsis thaliana Col-0 ethanol-inducible expression (3 independent T2 lines)",
+      "Affymetrix Ath1 gene expression microarray (24 h post ethanol induction)",
+      "in_silico promoterome prediction (TALgetter vs Target Finder)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Single TAL effector transcriptional induction benchmark for target site prediction",
+    "experimental_methods": [
+      "Agrobacterium-mediated plant transformation",
+      "Affymetrix Ath1 microarray",
+      "RMA normalization",
+      "precision-recall benchmarking"
+    ],
+    "key_claim": "On microarray data from three independent transgenic Arabidopsis thaliana Col-0 lines expressing the single TAL effector gene hax2, TALgetter outperformed both Target Finder variants across most rank cutoffs and was the only tool achieving precision above 0.5 at intermediate recall values.",
+    "quantitative_or_control_evidence": "3 independent transgenic A. thaliana Col-0 lines vs 3 non-transgenic controls (24 h post ethanol treatment); positives defined as log-fold change > 1 and non-targets as |log-fold change| < 0.5; precision > 0.5 achieved solely by TALgetter for non-zero recalls.",
+    "section_locator": "Results/Discussion, Comparison on A. thaliana gene expression microarrays, Figure 4, page 9; Materials and Methods, page 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC3597551",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3597551/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "TALgetter is the only approach that achieves precisions above 0.5 for some of the recall values, whereas more than half of the predictions of Target Finder are false positives.",
+      "fields": {
+        "key_claim": {
+          "target_text": "TALgetter is the only approach that achieves precisions above 0.5 for some of the recall values, whereas more than half of the predictions of Target Finder are false positives.",
+          "page_number": 9,
+          "box": {
+            "x": 0.0915,
+            "y": 0.2704,
+            "width": 0.8169,
+            "height": 0.4
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.2704,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.2838,
+              "width": 0.1165,
+              "height": 0.0155
+            },
+            {
+              "x": 0.351,
+              "y": 0.6417,
+              "width": 0.1376,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.655,
+              "width": 0.3971,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "hax2",
+          "normalized": [
+            "Hax2"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.2694,
+            "y": 0.2835,
+            "width": 0.0966,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.2694,
+              "y": 0.2835,
+              "width": 0.0966,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas campestris pv. campestris",
+          "normalized": "Xanthomonas campestris pv. campestris",
+          "page_number": 5,
+          "box": {
+            "x": 0.7581,
+            "y": 0.4597,
+            "width": 0.1503,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.7581,
+              "y": 0.4597,
+              "width": 0.1503,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "For all other recalls, TALgetter is the only approach that achieves precisions above 0.5 for some of the recall values",
+          "page_number": 9,
+          "box": {
+            "x": 0.0915,
+            "y": 0.2705,
+            "width": 0.466,
+            "height": 0.4
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.2705,
+              "width": 0.0461,
+              "height": 0.0154
+            },
+            {
+              "x": 0.2232,
+              "y": 0.6417,
+              "width": 0.2654,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.655,
+              "width": 0.3971,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3597551-C3",
+    "paper_id": "PMC3597551",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1371/journal.pcbi.1002962",
+    "pmid": "23526890",
+    "pmcid": "PMC3597551",
+    "title": "Computational Predictions Provide Insights into the Biology of TAL Effector Target Sites",
+    "authors": [
+      "Jan Grau",
+      "Annett Wolf",
+      "Maik Reschke",
+      "Ulla Bonas",
+      "Stefan Posch",
+      "Jens Boch"
+    ],
+    "journal": "PLOS Computational Biology",
+    "pub_date": "2013-03-14",
+    "pub_year": 2013,
+    "effector_names": [
+      "Tal1c",
+      "PthXo6",
+      "PthXo7",
+      "TalC",
+      "PthXo1",
+      "PthXo3",
+      "AvrXa7"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae; Xanthomonas oryzae pv. oryzicola",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "in_silico promoterome-wide cross-validation and final model scanning of Oryza sativa ssp. japonica"
+    ],
+    "host_targets_or_substrates": [
+      "OsHEN1 (Os07g06970)",
+      "OsTFX1 (Os09g29820)",
+      "OsTFIIac1 (Os01g73890)",
+      "Os11N3 (Os11g31190)",
+      "OS8N3 (Os08g42350)"
+    ],
+    "biochemical_activity_or_function": "Statistical local mixture model recovery of RVD-defined DNA target sites",
+    "experimental_methods": [
+      "cross-validation ranking",
+      "Bayesian MAP statistical modeling (TALgetter)"
+    ],
+    "key_claim": "TALgetter ranked known rice target sites of Tal1c, PthXo6, PthXo7, TalC, and PthXo1 at rank 1 or 2 using the final TSS-window model (and top 20 in cross-validation), whereas PthXo3 and AvrXa7 containing atypical long repeats ranked much worse (240 and 324 final; 479 and 732 CV).",
+    "quantitative_or_control_evidence": "TALgetter CV / final ranks: Tal1c-OsHEN1 (1/1), PthXo6-OsTFX1 (8/2), PthXo7-OsTFIIac1 (3/2), TalC-Os11N3 (2/2), PthXo1-OS8N3 (20/1), PthXo3-Os11N3 (479/240), AvrXa7-Os11N3 (732/324); Target Finder ranks PthXo3 (558) and AvrXa7 (1543).",
+    "section_locator": "Results/Discussion, Recovering known target sites, Table 4, page 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC3597551",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3597551/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "For TALgetter final, we find the known target sites of all these TAL effectors at rank 1 or 2.",
+      "fields": {
+        "key_claim": {
+          "target_text": "For TALgetter final, we find the known target sites of all these TAL effectors at rank 1 or 2.",
+          "page_number": 6,
+          "box": {
+            "x": 0.5114,
+            "y": 0.3538,
+            "width": 0.397,
+            "height": 0.0286
+          },
+          "rects": [
+            {
+              "x": 0.6503,
+              "y": 0.3538,
+              "width": 0.2581,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.367,
+              "width": 0.3198,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Tal1c/XOCORF_0460 OsHEN1 Os07g06970 [3] 1 1",
+          "normalized": [
+            "Tal1c",
+            "PthXo6",
+            "PthXo7",
+            "TalC",
+            "PthXo1",
+            "PthXo3",
+            "AvrXa7"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.1014,
+            "y": 0.7779,
+            "width": 0.6448,
+            "height": 0.0132
+          },
+          "rects": [
+            {
+              "x": 0.1014,
+              "y": 0.7779,
+              "width": 0.1047,
+              "height": 0.0132
+            },
+            {
+              "x": 0.3015,
+              "y": 0.7779,
+              "width": 0.0453,
+              "height": 0.0132
+            },
+            {
+              "x": 0.4776,
+              "y": 0.7779,
+              "width": 0.0661,
+              "height": 0.0132
+            },
+            {
+              "x": 0.6297,
+              "y": 0.7779,
+              "width": 0.0187,
+              "height": 0.0132
+            },
+            {
+              "x": 0.7338,
+              "y": 0.7779,
+              "width": 0.0123,
+              "height": 0.0132
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xoo: X. oryzae pv. oryzae; Xoc: X. oryzae pv. oryzicola.",
+          "normalized": "Xanthomonas oryzae pv. oryzae; Xanthomonas oryzae pv. oryzicola",
+          "page_number": 5,
+          "box": {
+            "x": 0.2302,
+            "y": 0.2053,
+            "width": 0.138,
+            "height": 0.0132
+          },
+          "rects": [
+            {
+              "x": 0.2302,
+              "y": 0.2053,
+              "width": 0.138,
+              "height": 0.0132
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "where the known target sites of PthXo3 and AvrXa7 obtain ranks 558 and 1543, respectively.",
+          "page_number": 6,
+          "box": {
+            "x": 0.5114,
+            "y": 0.4997,
+            "width": 0.3988,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.7208,
+              "y": 0.4997,
+              "width": 0.1893,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5129,
+              "width": 0.3726,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "PthXo1 OS8N3 Os08g42350 [2,3] 20 1",
+          "normalized": [
+            "OsHEN1 (Os07g06970)",
+            "OsTFX1 (Os09g29820)",
+            "OsTFIIac1 (Os01g73890)",
+            "Os11N3 (Os11g31190)",
+            "OS8N3 (Os08g42350)"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.1014,
+            "y": 0.8409,
+            "width": 0.7488,
+            "height": 0.0132
+          },
+          "rects": [
+            {
+              "x": 0.1014,
+              "y": 0.8409,
+              "width": 0.0413,
+              "height": 0.0132
+            },
+            {
+              "x": 0.3015,
+              "y": 0.8409,
+              "width": 0.039,
+              "height": 0.0132
+            },
+            {
+              "x": 0.4776,
+              "y": 0.8409,
+              "width": 0.0661,
+              "height": 0.0132
+            },
+            {
+              "x": 0.6297,
+              "y": 0.8409,
+              "width": 0.0269,
+              "height": 0.0132
+            },
+            {
+              "x": 0.7338,
+              "y": 0.8409,
+              "width": 0.0182,
+              "height": 0.0132
+            },
+            {
+              "x": 0.8379,
+              "y": 0.8409,
+              "width": 0.0123,
+              "height": 0.0132
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3597551-C4",
+    "paper_id": "PMC3597551",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1371/journal.pcbi.1002962",
+    "pmid": "23526890",
+    "pmcid": "PMC3597551",
+    "title": "Computational Predictions Provide Insights into the Biology of TAL Effector Target Sites",
+    "authors": [
+      "Jan Grau",
+      "Annett Wolf",
+      "Maik Reschke",
+      "Ulla Bonas",
+      "Stefan Posch",
+      "Jens Boch"
+    ],
+    "journal": "PLOS Computational Biology",
+    "pub_date": "2013-03-14",
+    "pub_year": 2013,
+    "effector_names": [
+      "TAL effectors"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae; Xanthomonas oryzae pv. oryzicola",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "in_silico promoterome prediction (TALgetter)",
+      "public Oryza sativa microarray differential expression analysis (PLEXdb OS3, OS38, OS66)"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Positional enrichment of functional TAL effector binding sites near host transcription start sites",
+    "experimental_methods": [
+      "kernel density estimation (box kernel, bandwidth 100)",
+      "rank-cutoff benchmark comparison"
+    ],
+    "key_claim": "Predicted TAL effector target sites supported by up-regulation in rice microarrays preferentially occur from 300 bp upstream to 200 bp downstream of the transcription start site, and restricting TALgetter scans to this window improved performance in 17 of 32 dataset/rank-cutoff combinations while decreasing it in 5.",
+    "quantitative_or_control_evidence": "Top 200 predictions per TAL effector; positives log-fold change > 1 vs negatives |log-fold change| < 0.5; [-300, 200] bp TSS window improved 17/32 dataset-by-rank-cutoff combinations and decreased 5/32 (vs 300 bp upstream of start codon: 10 improved, 11 decreased).",
+    "section_locator": "Results/Discussion, Positional preference of target sites, Figure 7, pages 11-12",
+    "data_accessions_or_code": [
+      "GEO:GSE16793",
+      "GEO:GSE19844",
+      "PLEXdb:OS3",
+      "PLEXdb:OS38",
+      "PLEXdb:OS66"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC3597551",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3597551/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "target_text": "Here, we observe an improvement of prediction performance for 17 of the 32 combinations, whereas performance decreases only in 5 cases.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Here, we observe an improvement of prediction performance for 17 of the 32 combinations, whereas performance decreases only in 5 cases.",
+          "page_number": 12,
+          "box": {
+            "x": 0.0915,
+            "y": 0.5615,
+            "width": 0.3971,
+            "height": 0.0423
+          },
+          "rects": [
+            {
+              "x": 0.4268,
+              "y": 0.5615,
+              "width": 0.0618,
+              "height": 0.0154
+            },
+            {
+              "x": 0.0915,
+              "y": 0.5749,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.5883,
+              "width": 0.397,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "true target sites of TAL effectors are preferentially located at most 300 bp upstream and at most 200 bp downstream of the TSS",
+          "normalized": [
+            "TAL effectors"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.0915,
+            "y": 0.6018,
+            "width": 0.397,
+            "height": 0.0424
+          },
+          "rects": [
+            {
+              "x": 0.2858,
+              "y": 0.6018,
+              "width": 0.2028,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.6153,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.6288,
+              "width": 0.1961,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xoo: X. oryzae pv. oryzae; Xoc: X. oryzae pv. oryzicola.",
+          "normalized": "Xanthomonas oryzae pv. oryzae; Xanthomonas oryzae pv. oryzicola",
+          "page_number": 5,
+          "box": {
+            "x": 0.2302,
+            "y": 0.2053,
+            "width": 0.138,
+            "height": 0.0132
+          },
+          "rects": [
+            {
+              "x": 0.2302,
+              "y": 0.2053,
+              "width": 0.138,
+              "height": 0.0132
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "for 17 of the 32 combinations, whereas performance decreases only in 5 cases.",
+          "page_number": 12,
+          "box": {
+            "x": 0.0915,
+            "y": 0.5749,
+            "width": 0.3971,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.4061,
+              "y": 0.5749,
+              "width": 0.0826,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.5883,
+              "width": 0.397,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3597551-C5",
+    "paper_id": "PMC3597551",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1371/journal.pcbi.1002962",
+    "pmid": "23526890",
+    "pmcid": "PMC3597551",
+    "title": "Computational Predictions Provide Insights into the Biology of TAL Effector Target Sites",
+    "authors": [
+      "Jan Grau",
+      "Annett Wolf",
+      "Maik Reschke",
+      "Ulla Bonas",
+      "Stefan Posch",
+      "Jens Boch"
+    ],
+    "journal": "PLOS Computational Biology",
+    "pub_date": "2013-03-14",
+    "pub_year": 2013,
+    "effector_names": [
+      "TAL effectors"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzae; Xanthomonas oryzae pv. oryzicola",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "in_silico promoterome prediction (TALgetter)",
+      "public Oryza sativa microarray differential expression analysis (PLEXdb OS3, OS38, OS66)"
+    ],
+    "host_targets_or_substrates": [
+      "canonical TATA-box (TATAWA) in Oryza sativa promoters"
+    ],
+    "biochemical_activity_or_function": "Overlap of predicted functional TAL effector binding sites with host canonical TATA-box core promoter elements",
+    "experimental_methods": [
+      "one-sided Fisher's exact test enrichment analysis",
+      "promoter motif overlap analysis"
+    ],
+    "key_claim": "Within TATA-box-containing rice promoters, positive TALgetter-predicted TAL effector target sites overlapped the canonical TATAWA box significantly more often (40/142, 28%) than negative predictions (134/1303, 10%; p = 2.6 x 10^-8), and 26 of those 40 sites started directly with the TATA-box.",
+    "quantitative_or_control_evidence": "40/142 (28%) positive vs 134/1303 (10%) negative TATA-related target sites overlap the canonical TATA-box (one-sided Fisher's exact test, p = 2.6 x 10^-8); 33/142 (23%) positive vs 308/1303 (24%) negative predictions come from the 13 TAL effectors with TATAWA in their binding consensus; 26/40 start directly at the TATA-box and 12/40 with offset 2.",
+    "section_locator": "Results/Discussion, Relationship to core promoter elements, Figure 8, page 13",
+    "data_accessions_or_code": [
+      "GEO:GSE16793",
+      "GEO:GSE19844",
+      "PLEXdb:OS3",
+      "PLEXdb:OS38",
+      "PLEXdb:OS66"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC3597551",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3597551/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "In the subset of 142 positive target sites in TATA-containing genes, we find 40 target sites (28%) that overlap the putative TATA-box.",
+      "fields": {
+        "key_claim": {
+          "target_text": "In the subset of 142 positive target sites in TATA-containing genes, we find 40 target sites (28%) that overlap the putative TATA-box.",
+          "page_number": 13,
+          "box": {
+            "x": 0.0915,
+            "y": 0.3963,
+            "width": 0.3972,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.1062,
+              "y": 0.3963,
+              "width": 0.3825,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.4096,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.4228,
+              "width": 0.077,
+              "height": 0.0154
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "predictions for one of the 13 TAL effectors having TATAWA in their binding consensus.",
+          "normalized": [
+            "TAL effectors"
+          ],
+          "page_number": 13,
+          "box": {
+            "x": 0.0915,
+            "y": 0.4891,
+            "width": 0.397,
+            "height": 0.0286
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.4891,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.5023,
+              "width": 0.1552,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Xoo: X. oryzae pv. oryzae; Xoc: X. oryzae pv. oryzicola.",
+          "normalized": "Xanthomonas oryzae pv. oryzae; Xanthomonas oryzae pv. oryzicola",
+          "page_number": 5,
+          "box": {
+            "x": 0.2302,
+            "y": 0.2053,
+            "width": 0.138,
+            "height": 0.0132
+          },
+          "rects": [
+            {
+              "x": 0.2302,
+              "y": 0.2053,
+              "width": 0.138,
+              "height": 0.0132
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "26 of the 40 TATA-overlapping target sites directly start with the TATA-box",
+          "page_number": 13,
+          "box": {
+            "x": 0.0915,
+            "y": 0.5557,
+            "width": 0.3971,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.1926,
+              "y": 0.5557,
+              "width": 0.2961,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.569,
+              "width": 0.2085,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "canonical TATA-box with consensus TATAWA",
+          "normalized": [
+            "canonical TATA-box (TATAWA) in Oryza sativa promoters"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.0915,
+            "y": 0.8738,
+            "width": 0.397,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.4258,
+              "y": 0.8738,
+              "width": 0.0628,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8873,
+              "width": 0.2458,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  }
+]

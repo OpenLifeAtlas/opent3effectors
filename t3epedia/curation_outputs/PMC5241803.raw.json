@@ -1,0 +1,476 @@
+[
+  {
+    "claim_id": "PMC5241803-C1",
+    "paper_id": "PMC5241803",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/ncomms14004",
+    "pmid": "28084320",
+    "pmcid": "PMC5241803",
+    "title": "Structural basis for the recognition and degradation of host TRIM proteins by Salmonella effector SopA",
+    "authors": [
+      "Evgenij Fiskin",
+      "Sagar Bhogaraju",
+      "Lina Herhaus",
+      "Sissy Kalayil",
+      "Marcel Hahn",
+      "Ivan Dikic"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2017-01-13",
+    "pub_year": 2017,
+    "effector_names": [
+      "SopA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa Flp-In T-REx stable cell line",
+      "HEK293T cell transfection",
+      "HeLa cell Salmonella infection"
+    ],
+    "host_targets_or_substrates": [
+      "TRIM56",
+      "TRIM65"
+    ],
+    "biochemical_activity_or_function": "Specific binding to host RING E3 ligases TRIM56 and TRIM65",
+    "experimental_methods": [
+      "SILAC affinity purification mass spectrometry",
+      "co-immunoprecipitation",
+      "immunoblotting"
+    ],
+    "key_claim": "Both heterologously expressed GFP-SopA and bacterially translocated SopA-HA specifically interact with endogenous human TRIM56 and TRIM65, whereas the enterohemorrhagic E. coli homologue NleL does not.",
+    "quantitative_or_control_evidence": "GFP-SopA co-precipitated endogenous TRIM56 and TRIM65 in contrast to GFP-NleL WT and GFP-NleL C753A controls; forward and reverse SILAC IP-MS from both HeLa Flp-In T-REx cells and SL1344-infected HeLa cells recovered TRIM56 and TRIM65 as major enriched hits.",
+    "section_locator": "Results, Figure 1a-e, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC5241803",
+      "file_path": "t3epedia/downloads/PMC5241803/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "endogenous TRIM56 and TRIM65 indeed specifically co-precipitated with transiently expressed GFP-SopA, but not with its enterohemorrhagic Escherichia coli homologue NleL (Fig. 1c).",
+      "fields": {
+        "key_claim": {
+          "target_text": "endogenous TRIM56 and TRIM65 indeed specifically co-precipitated with transiently expressed GFP-SopA, but not with its enterohemorrhagic Escherichia coli homologue NleL (Fig. 1c).",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "GFP-SopA",
+          "normalized": [
+            "SopA"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium strains",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TRIM56 and TRIM65",
+          "normalized": [
+            "TRIM56",
+            "TRIM65"
+          ],
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "recovered TRIM56 and TRIM65 as major interacting proteins of bacterially secreted SopA in Salmonella-infected cells",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "GFP, GFP-SopA or GFP-NleL constructs were subjected to anti-GFP IP, followed by SDS–PAGE and immunoblotting.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5241803-C2",
+    "paper_id": "PMC5241803",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/ncomms14004",
+    "pmid": "28084320",
+    "pmcid": "PMC5241803",
+    "title": "Structural basis for the recognition and degradation of host TRIM proteins by Salmonella effector SopA",
+    "authors": [
+      "Evgenij Fiskin",
+      "Sagar Bhogaraju",
+      "Lina Herhaus",
+      "Sissy Kalayil",
+      "Marcel Hahn",
+      "Ivan Dikic"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2017-01-13",
+    "pub_year": 2017,
+    "effector_names": [
+      "SopA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293T cell transfection",
+      "recombinant protein GST pull-down assay",
+      "isothermal titration calorimetry"
+    ],
+    "host_targets_or_substrates": [
+      "TRIM56",
+      "TRIM65"
+    ],
+    "biochemical_activity_or_function": "Direct binding of the SopA beta-helix domain to the RING domains of TRIM56 and TRIM65",
+    "experimental_methods": [
+      "truncation mapping",
+      "co-immunoprecipitation",
+      "GST pull-down",
+      "isothermal titration calorimetry"
+    ],
+    "key_claim": "The N-terminal beta-helix domain of SopA directly binds the RING domains of TRIM56 and TRIM65, with SopA (163-782) binding TRIM56 RING (1-94) with a dissociation constant (Kd) of 9.09 +/- 1.27 uM.",
+    "quantitative_or_control_evidence": "Deletion of the RING domain of TRIM56 or TRIM65 abolished SopA co-immunoprecipitation; ITC of 1,000 uM TRIM56 (1-94) titrated into 20 uM SopA (163-782) yielded Kd = 9.09 +/- 1.27 uM, stoichiometry N = 1.08 +/- 0.06, and deltaH = 2.07 +/- 0.16 kcal/mol.",
+    "section_locator": "Results, Figure 2a-g, pages 2 and 4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC5241803",
+      "file_path": "t3epedia/downloads/PMC5241803/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "deletion of the RING domain in case of both TRIM56 and TRIM65 completely abolished SopA interaction (Fig. 2c,d).",
+      "fields": {
+        "key_claim": {
+          "target_text": "pull-down experiments using recombinant TRIM56 and SopA proteins revealed that SopA directly interacts with the RING of TRIM56 or TRIM65",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "SopA",
+          "normalized": [
+            "SopA"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium strains",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TRIM56 and TRIM65",
+          "normalized": [
+            "TRIM56",
+            "TRIM65"
+          ],
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "deletion of the RING domain in case of both TRIM56 and TRIM65 completely abolished SopA interaction (Fig. 2c,d).",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "9.09 ± 1.27 μM",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5241803-C3",
+    "paper_id": "PMC5241803",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/ncomms14004",
+    "pmid": "28084320",
+    "pmcid": "PMC5241803",
+    "title": "Structural basis for the recognition and degradation of host TRIM proteins by Salmonella effector SopA",
+    "authors": [
+      "Evgenij Fiskin",
+      "Sagar Bhogaraju",
+      "Lina Herhaus",
+      "Sissy Kalayil",
+      "Marcel Hahn",
+      "Ivan Dikic"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2017-01-13",
+    "pub_year": 2017,
+    "effector_names": [
+      "SopA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "X-ray crystallography",
+      "HEK293T cell transfection"
+    ],
+    "host_targets_or_substrates": [
+      "TRIM56",
+      "TRIM65"
+    ],
+    "biochemical_activity_or_function": "Atomic recognition of the TRIM56 RING first Zn2+-binding loop in a cleft between the SopA beta-helix and N-lobe",
+    "experimental_methods": [
+      "X-ray crystallography",
+      "site-directed mutagenesis",
+      "co-immunoprecipitation",
+      "structural superposition"
+    ],
+    "key_claim": "The crystal structure of the SopA (163-425)-TRIM56 (1-94) complex (PDB:5JW7, 43.48-2.849 A resolution, space group P 31 1 2) shows the first Zn2+-binding loop of TRIM56 RING packed in a cleft between the SopA beta-helix and N-lobe domains with a buried surface area of 750 A2, and point mutations in TRIM56 (L25, E26) or SopA (T338L) abolish interaction with TRIM56 and TRIM65.",
+    "quantitative_or_control_evidence": "Resolution range 43.48-2.849 A (R-work 0.2234, R-free 0.2780, 750 A2 buried surface area, r.m.s.d. 0.9 A vs apo SopA); SopA T338L abolished binding to endogenous TRIM56 and TRIM65; SopA did not co-precipitate TRIM32, TRIM39, or RNF4.",
+    "section_locator": "Results, Figures 3a-d and 4f, Table 1, Data availability, pages 3, 5, 6, 13",
+    "data_accessions_or_code": [
+      "PDB:5JW7"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC5241803",
+      "file_path": "t3epedia/downloads/PMC5241803/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The interface of SopA and TRIM56 contains a mix of hydrophobic/hydrophilic interactions with a buried surface area of 750 Å2 (Fig. 3b).",
+      "fields": {
+        "key_claim": {
+          "target_text": "a T338L point mutation in SopA completely abolished interaction with endogenous TRIM56 (Fig. 3d).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "SopA",
+          "normalized": [
+            "SopA"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium strains",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TRIM56 and TRIM65",
+          "normalized": [
+            "TRIM56",
+            "TRIM65"
+          ],
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The interface of SopA and TRIM56 contains a mix of hydrophobic/hydrophilic interactions with a buried surface area of 750 Å2 (Fig. 3b).",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Resolution range (Å) 43.48–2.849 (2.95–2.85)",
+          "page_number": 6
+        },
+        "data_accessions_or_code": {
+          "target_text": "accession number 5JW7",
+          "normalized": [
+            "PDB:5JW7"
+          ],
+          "page_number": 13
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5241803-C4",
+    "paper_id": "PMC5241803",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/ncomms14004",
+    "pmid": "28084320",
+    "pmcid": "PMC5241803",
+    "title": "Structural basis for the recognition and degradation of host TRIM proteins by Salmonella effector SopA",
+    "authors": [
+      "Evgenij Fiskin",
+      "Sagar Bhogaraju",
+      "Lina Herhaus",
+      "Sissy Kalayil",
+      "Marcel Hahn",
+      "Ivan Dikic"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2017-01-13",
+    "pub_year": 2017,
+    "effector_names": [
+      "SopA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro biochemical ubiquitination assay",
+      "structural superposition"
+    ],
+    "host_targets_or_substrates": [
+      "TRIM56"
+    ],
+    "biochemical_activity_or_function": "Competitive inhibition of TRIM56 E3 ubiquitin ligase activity by occluding its E2-binding surface",
+    "experimental_methods": [
+      "structural superposition",
+      "in vitro ubiquitination assay",
+      "immunoblotting"
+    ],
+    "key_claim": "SopA (163-425), which lacks its own E2-binding region, inhibits full-length TRIM56 E3 ubiquitin ligase activity in vitro by overlapping and occluding the E2-binding surface of the TRIM56 RING domain.",
+    "quantitative_or_control_evidence": "Superposition with RNF4 RING bound to UbcH5a (PDB:4AP4) showed overlapping SopA- and E2-binding interfaces; adding SopA (163-425) at 1x, 5x, and 10x molar excess relative to E2 (UbcH5b) decreased free ubiquitin chain and di-Ub formation by full-length TRIM56.",
+    "section_locator": "Results, Figure 5a-c, pages 6 and 8",
+    "data_accessions_or_code": [
+      "PDB:4AP4"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC5241803",
+      "file_path": "t3epedia/downloads/PMC5241803/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "we observed that SopA (163–425) inhibited the ligase activity of TRIM56 as seen by the decrease in free Ub chains and especially di-Ub formation (Fig. 5c).",
+      "fields": {
+        "key_claim": {
+          "target_text": "we observed that SopA (163–425) inhibited the ligase activity of TRIM56 as seen by the decrease in free Ub chains and especially di-Ub formation (Fig. 5c).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "SopA (163–425)",
+          "normalized": [
+            "SopA"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "S. Typhimurium strains",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TRIM56",
+          "normalized": [
+            "TRIM56"
+          ],
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "both SopA-binding and potential E2-binding surfaces on TRIM56 are overlapping",
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "molar excess of E2. Inhibition of TRIM56 activity was monitored by free ubiquitin chain formation.",
+          "page_number": 8
+        },
+        "data_accessions_or_code": {
+          "target_text": "PDB: 4AP4",
+          "normalized": [
+            "PDB:4AP4"
+          ],
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC5241803-C5",
+    "paper_id": "PMC5241803",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/ncomms14004",
+    "pmid": "28084320",
+    "pmcid": "PMC5241803",
+    "title": "Structural basis for the recognition and degradation of host TRIM proteins by Salmonella effector SopA",
+    "authors": [
+      "Evgenij Fiskin",
+      "Sagar Bhogaraju",
+      "Lina Herhaus",
+      "Sissy Kalayil",
+      "Marcel Hahn",
+      "Ivan Dikic"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2017-01-13",
+    "pub_year": 2017,
+    "effector_names": [
+      "SopA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HCT116 cell Salmonella infection",
+      "HeLa cell Salmonella infection",
+      "in_vitro biochemical ubiquitination assay",
+      "HeLa Flp-In T-REx stable cell line"
+    ],
+    "host_targets_or_substrates": [
+      "TRIM56",
+      "TRIM65"
+    ],
+    "biochemical_activity_or_function": "HECT-like E3 ubiquitin ligase catalyzing K48- and K11-linked degradative ubiquitination of TRIM56 and TRIM65",
+    "experimental_methods": [
+      "SILAC diGly proteomics",
+      "TUBE pull-down",
+      "in vitro ubiquitination assay",
+      "cycloheximide chase assay",
+      "proteasome inhibition (MG132)"
+    ],
+    "key_claim": "Catalytically active SopA ubiquitinates host TRIM56 (at K87, K270, and K377) and TRIM65 (at K206) preferentially with K48- and K11-linked polyubiquitin chains, triggering their MG132-sensitive proteasomal degradation during Salmonella Typhimurium SL1344 infection.",
+    "quantitative_or_control_evidence": "Two replicate SILAC diGly experiments quantified ~9,000 diGly sites in ~4,500 proteins; TRIM56 ubiquitination and degradation depended on catalytic C753 (C753A inactive), binding residue T338 (T338L inactive), and SPI1 T3SS; proteasome inhibitor MG132 (20 uM) increased ubiquitinated TRIM56 and restored TRIM56/TRIM65 levels.",
+    "section_locator": "Results, Figures 6a-f and 7a-c, pages 6, 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC5241803",
+      "file_path": "t3epedia/downloads/PMC5241803/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "we identified multiple ubiquitination sites in TRIM56 (K87, K270 and K377) and TRIM65 (K206) as SopA-regulated events with the highest SILAC ratios of all quantified peptides (Fig. 6b",
+      "fields": {
+        "key_claim": {
+          "target_text": "SopA preferentially modified TRIM56 with K48- and K11-linked Ub chains implicated in proteasomal targeting (Fig. 6f).",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "SopA",
+          "normalized": [
+            "SopA"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "wild-type Salmonella (SL1344 WT)",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TRIM56 (K87, K270 and K377) and TRIM65 (K206)",
+          "normalized": [
+            "TRIM56",
+            "TRIM65"
+          ],
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SopA-mediated ubiquitination inhibits and triggers the proteasomal degradation of TRIM56 and TRIM65 during Salmonella infection (Fig. 8).",
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "ubiquitination of TRIM56 increased upon proteasome inhibition and was completely dependent on the presence of catalytically competent SopA.",
+          "page_number": 6
+        }
+      }
+    }
+  }
+]

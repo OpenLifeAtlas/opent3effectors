@@ -1,0 +1,825 @@
+[
+  {
+    "claim_id": "PMC4363659-C1",
+    "paper_id": "PMC4363659",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0120214",
+    "pmid": "25781334",
+    "pmcid": "PMC4363659",
+    "title": "Refined requirements for protein regions important for activity of the TALE AvrBs3.",
+    "authors": [
+      "Tom Schreiber",
+      "Anika Sorgatz",
+      "Felix List",
+      "Doreen Bl\u00fcher",
+      "Sabine Thieme",
+      "Matthias Wilmanns",
+      "Ulla Bonas"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2015-03-17",
+    "pub_year": 2015,
+    "effector_names": [
+      "AvrBs3"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "non-reducing SDS-PAGE immunoblot (recombinant His6::AvrBs3)",
+      "electrophoretic mobility shift assay (EMSA)"
+    ],
+    "host_targets_or_substrates": [
+      "UPA20 promoter (UPA box)"
+    ],
+    "biochemical_activity_or_function": "Transcription activator-like effector (TALE) that forms disulfide-linked multimers in vitro but binds target DNA (UPA20 UPA box) specifically as a reduced monomer",
+    "experimental_methods": [
+      "non-reducing SDS-PAGE",
+      "immunoblotting",
+      "DTT reduction",
+      "EMSA with unlabeled WT/mutant competition"
+    ],
+    "key_claim": "Purified His6::AvrBs3 forms high-molecular-mass disulfide-linked complexes under non-reducing conditions that completely dissociate to monomers upon overnight treatment with 10 mM DTT at 8 C, strongly enhancing specific DNA binding to the 36-bp UPA20 promoter fragment in EMSA.",
+    "quantitative_or_control_evidence": "0.5 ug His6::AvrBs3 completely dissociates to monomer after 10 mM DTT overnight at 8 C (Figure 1A), whereas detergents (CHAPS, NP-40), EDTA, MgCl2, urea, and KCl have no effect; EMSA with 333 fmol biotin-labeled 36-bp UPA20 probe shows strongly increased complex formation after DTT reduction, competed by unlabeled WT but not mutant ubm2 DNA (Figure 1B).",
+    "section_locator": "Results, Figure 1A-B, page 3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC4363659",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4363659/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Overnight treatment of purified AvrBs3 protein with 10 mM DTT at 8\u00b0C led to a complete dissociation of the complexes to AvrBs3 monomers (Fig. 1A)",
+      "fields": {
+        "key_claim": {
+          "target_text": "DTT-treatment of AvrBs3 resulted in a strongly increased amount of protein-DNA",
+          "page_number": 3,
+          "box": {
+            "x": 0.3782,
+            "y": 0.3908,
+            "width": 0.5434,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.3782,
+              "y": 0.3908,
+              "width": 0.5434,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrBs3",
+          "normalized": [
+            "AvrBs3"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.5368,
+            "y": 0.842,
+            "width": 0.0831,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.5368,
+              "y": 0.842,
+              "width": 0.0831,
+              "height": 0.0145
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "X. campestris pv. vesicatoria",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 1,
+          "box": {
+            "x": 0.5955,
+            "y": 0.8181,
+            "width": 0.1872,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.5955,
+              "y": 0.8181,
+              "width": 0.1872,
+              "height": 0.0172
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "36-bp DNA fragment derived from the UPA20 promoter",
+          "normalized": [
+            "UPA20 promoter (UPA box)"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.4172,
+            "y": 0.3251,
+            "width": 0.3738,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.4172,
+              "y": 0.3251,
+              "width": 0.3738,
+              "height": 0.0172
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "using 333 fmol biotin-labeled 36-bp DNA-fragments derived from the UPA20 promoter (WT) as a probe.",
+          "page_number": 3,
+          "box": {
+            "x": 0.3246,
+            "y": 0.8539,
+            "width": 0.5864,
+            "height": 0.0147
+          },
+          "rects": [
+            {
+              "x": 0.3246,
+              "y": 0.8539,
+              "width": 0.5864,
+              "height": 0.0147
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4363659-C2",
+    "paper_id": "PMC4363659",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0120214",
+    "pmid": "25781334",
+    "pmcid": "PMC4363659",
+    "title": "Refined requirements for protein regions important for activity of the TALE AvrBs3.",
+    "authors": [
+      "Tom Schreiber",
+      "Anika Sorgatz",
+      "Felix List",
+      "Doreen Bl\u00fcher",
+      "Sabine Thieme",
+      "Matthias Wilmanns",
+      "Ulla Bonas"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2015-03-17",
+    "pub_year": 2015,
+    "effector_names": [
+      "AvrBs3"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana Agrobacterium-mediated transient GUS reporter assay",
+      "Capsicum annuum cv. ECW-30R (Bs3) native host inoculation (Xcv T3SS)",
+      "Bs3-transgenic Nicotiana benthamiana HR assay"
+    ],
+    "host_targets_or_substrates": [
+      "Bs3 promoter (EBE_AvrBs3)",
+      "UPA20 promoter (UPA box)"
+    ],
+    "biochemical_activity_or_function": "Conserved repeat-region cysteines (Cys30 in all 17 repeats) are essential for transcriptional activation and HR induction in planta",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "quantitative beta-glucuronidase (GUS) reporter assay",
+      "HR assay (Agrobacterium T-DNA and Xcv T3SS delivery)",
+      "immunoblotting"
+    ],
+    "key_claim": "Substituting all 17 repeat-region cysteines at position 30 to serine (AvrBs3(C30S)Rep) or alanine (AvrBs3(C30A)Rep), or all 19 cysteines (AvrBs3(Cys/Ser)), completely abolishes GUS reporter gene induction in Nicotiana benthamiana and HR induction in resistant Bs3 pepper (ECW-30R) and Bs3-transgenic N. benthamiana, whereas substituting the two C-terminal cysteines (C912S and C963S) preserves activity.",
+    "quantitative_or_control_evidence": "Cys/Ser, (C30S)Rep, and (C30A)Rep drop to near-0% relative GUS activity (t-test P < 0.001 vs WT AvrBs3 set to 100%) and give no HR ('-') via either T-DNA or Xcv T3SS delivery at 5 dpi, while (C912S; C963S) retains ~88% GUS activity and '+' HR; GFP-fusions stabilize expression with identical loss of function, and Xcv expression levels are comparable (Figure 2, Figure S1B-D).",
+    "section_locator": "Results, Figure 2A-B, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC4363659",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4363659/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "AvrBs3(Cys/Ser) and AvrBs3(C30S)Rep, in which only the 17 cysteines in the repeat region were substituted to",
+      "fields": {
+        "key_claim": {
+          "target_text": "failed to induce the reporter gene (Fig. 2).",
+          "page_number": 4,
+          "box": {
+            "x": 0.351,
+            "y": 0.3992,
+            "width": 0.2773,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.351,
+              "y": 0.3992,
+              "width": 0.2773,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrBs3",
+          "normalized": [
+            "AvrBs3"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.3236,
+            "y": 0.3828,
+            "width": 0.1237,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.3236,
+              "y": 0.3828,
+              "width": 0.1237,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "X. campestris pv. vesicatoria",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 1,
+          "box": {
+            "x": 0.5955,
+            "y": 0.8181,
+            "width": 0.1872,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.5955,
+              "y": 0.8181,
+              "width": 0.1872,
+              "height": 0.0172
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the 19-bp effector binding element (EBE) of AvrBs3",
+          "normalized": [
+            "Bs3 promoter (EBE_AvrBs3)",
+            "UPA20 promoter (UPA box)"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.1619,
+            "y": 0.7081,
+            "width": 0.2951,
+            "height": 0.0147
+          },
+          "rects": [
+            {
+              "x": 0.1619,
+              "y": 0.7081,
+              "width": 0.2951,
+              "height": 0.0147
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "(C912S and C963S) had almost no effect on gene-inducing activity (Fig. 2).",
+          "page_number": 4,
+          "box": {
+            "x": 0.3235,
+            "y": 0.5141,
+            "width": 0.4948,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.5141,
+              "width": 0.4948,
+              "height": 0.0173
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4363659-C3",
+    "paper_id": "PMC4363659",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0120214",
+    "pmid": "25781334",
+    "pmcid": "PMC4363659",
+    "title": "Refined requirements for protein regions important for activity of the TALE AvrBs3.",
+    "authors": [
+      "Tom Schreiber",
+      "Anika Sorgatz",
+      "Felix List",
+      "Doreen Bl\u00fcher",
+      "Sabine Thieme",
+      "Matthias Wilmanns",
+      "Ulla Bonas"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2015-03-17",
+    "pub_year": 2015,
+    "effector_names": [
+      "AvrBs3"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "non-reducing SDS-PAGE immunoblot",
+      "electrophoretic mobility shift assay (EMSA)",
+      "Nicotiana benthamiana Agrobacterium-mediated dominant-negative GUS competition assay"
+    ],
+    "host_targets_or_substrates": [
+      "UPA20 promoter (UPA box)"
+    ],
+    "biochemical_activity_or_function": "Repeat-region Cys30 substitutions strongly reduce disulfide-mediated multimerization yet still permit specific in vitro DNA binding, while abolishing effective DNA competition in planta",
+    "experimental_methods": [
+      "non-reducing SDS-PAGE",
+      "EMSA",
+      "circular dichroism spectroscopy",
+      "in planta dominant-negative competition GUS assay"
+    ],
+    "key_claim": "AvrBs3DeltaN152(C30S)Rep (and (C30A)Rep) is predominantly monomeric without DTT and retains specific in vitro binding to the 36-bp UPA20 promoter DNA with only slightly decreased affinity, yet neither AvrBs3(C30S)Rep nor AvrBs3(C30A)Rep competes with wild-type AvrBs3 in N. benthamiana UPA20-GUS assays (unlike AvrBs3DeltaAD).",
+    "quantitative_or_control_evidence": "Co-expression of AvrBs3DeltaAD with WT AvrBs3 significantly lowers GUS activity (t-test, P < 0.05; Figure 4B), whereas Hax2 negative control, AvrBs3(C30S)Rep, and well-expressed AvrBs3(C30A)Rep do not reduce WT AvrBs3 reporter activation; CD spectra show comparable alpha-helical minima at 208 and 222 nm for DeltaN152 and DeltaN152(C30S)Rep (Figure S3A).",
+    "section_locator": "Results, Figures 3A-B and 4A-B, pages 4, 6-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC4363659",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4363659/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "\u0394N152(C30S)Rep protein solutions contained high amounts of monomers even without DTT (Fig. 3A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "did not at all affect uidA induction by AvrBs3 (Fig. 4).",
+          "page_number": 6,
+          "box": {
+            "x": 0.3235,
+            "y": 0.818,
+            "width": 0.5993,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.674,
+              "y": 0.818,
+              "width": 0.2488,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.8344,
+              "width": 0.1082,
+              "height": 0.0172
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrBs3",
+          "normalized": [
+            "AvrBs3"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.3236,
+            "y": 0.8181,
+            "width": 0.1189,
+            "height": 0.0182
+          },
+          "rects": [
+            {
+              "x": 0.3236,
+              "y": 0.8181,
+              "width": 0.1189,
+              "height": 0.0182
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "X. campestris pv. vesicatoria",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 1,
+          "box": {
+            "x": 0.5955,
+            "y": 0.8181,
+            "width": 0.1872,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.5955,
+              "y": 0.8181,
+              "width": 0.1872,
+              "height": 0.0172
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "19-bp UPA20 UPA box",
+          "normalized": [
+            "UPA20 promoter (UPA box)"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.0556,
+            "y": 0.657,
+            "width": 0.1364,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.0556,
+              "y": 0.657,
+              "width": 0.1364,
+              "height": 0.0145
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "AvrBs3\u0394AD with WT AvrBs3 significantly lowered reporter gene expression (Fig. 4).",
+          "page_number": 6,
+          "box": {
+            "x": 0.3235,
+            "y": 0.7688,
+            "width": 0.5764,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.3982,
+              "y": 0.7688,
+              "width": 0.5018,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.7852,
+              "width": 0.0566,
+              "height": 0.0172
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4363659-C4",
+    "paper_id": "PMC4363659",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0120214",
+    "pmid": "25781334",
+    "pmcid": "PMC4363659",
+    "title": "Refined requirements for protein regions important for activity of the TALE AvrBs3.",
+    "authors": [
+      "Tom Schreiber",
+      "Anika Sorgatz",
+      "Felix List",
+      "Doreen Bl\u00fcher",
+      "Sabine Thieme",
+      "Matthias Wilmanns",
+      "Ulla Bonas"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2015-03-17",
+    "pub_year": 2015,
+    "effector_names": [
+      "AvrBs3"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana Agrobacterium-mediated transient GUS reporter assay",
+      "Capsicum annuum cv. ECW-30R (Bs3) HR assay (T-DNA delivery)",
+      "Bs3-transgenic Nicotiana benthamiana HR assay"
+    ],
+    "host_targets_or_substrates": [
+      "UPA20 promoter (UPA box)",
+      "Bs3"
+    ],
+    "biochemical_activity_or_function": "Extended N-terminal region (beyond aa 63) and at least 130 aa of the C-terminal region downstream of the repeats are required for full transcriptional activation and HR induction in planta",
+    "experimental_methods": [
+      "serial N- and C-terminal deletion analysis",
+      "quantitative GUS reporter assay",
+      "HR assay",
+      "immunoblotting"
+    ],
+    "key_claim": "Deleting the first 63 N-terminal aa (T3S signal) leaves AvrBs3 in planta activity unchanged, whereas DeltaN152 retains only ~20% GUS activity and further N-terminal deletion abolishes reproducible HR; on the C-terminal side (with SV40 NLS and AD restored), at least 130 aa downstream of the repeats (C130-C184) are required for reproducible HR and robust reporter induction.",
+    "quantitative_or_control_evidence": "DeltaN63 retains ~100% WT GUS activity while DeltaN152 drops to 20% (t-test, P < 0.05) and DeltaN163/DeltaN168/DeltaN173/DeltaN178 fail to induce HR ('-') in Figure 5A; C184, C156, and C130 induce HR ('+') whereas C104, C91, C76, and C46 fail to induce HR ('-') in Figure 5B (repeated three times).",
+    "section_locator": "Results, Figure 5A-B, pages 9-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC4363659",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4363659/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "only displayed 20% of WT activity.",
+      "fields": {
+        "key_claim": {
+          "target_text": "at least 130 aa of the CTR immediately downstream of the repeats are essential for AvrBs3",
+          "page_number": 9,
+          "box": {
+            "x": 0.3528,
+            "y": 0.3743,
+            "width": 0.5865,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.3528,
+              "y": 0.3743,
+              "width": 0.5865,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrBs3",
+          "normalized": [
+            "AvrBs3"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.621,
+            "y": 0.1938,
+            "width": 0.0545,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.621,
+              "y": 0.1938,
+              "width": 0.0545,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "X. campestris pv. vesicatoria",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 1,
+          "box": {
+            "x": 0.5955,
+            "y": 0.8181,
+            "width": 0.1872,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.5955,
+              "y": 0.8181,
+              "width": 0.1872,
+              "height": 0.0172
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "UPA20 box-minimal pBs4 driving a promoterless uidA",
+          "normalized": [
+            "UPA20 promoter (UPA box)",
+            "Bs3"
+          ],
+          "page_number": 10,
+          "box": {
+            "x": 0.4474,
+            "y": 0.7957,
+            "width": 0.3139,
+            "height": 0.0147
+          },
+          "rects": [
+            {
+              "x": 0.4474,
+              "y": 0.7957,
+              "width": 0.3139,
+              "height": 0.0147
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the only deletion without any visible effect on AvrBs3 gene-inducing activity comprises the first 63 aa",
+          "page_number": 9,
+          "box": {
+            "x": 0.3235,
+            "y": 0.1938,
+            "width": 0.5933,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.3235,
+              "y": 0.1938,
+              "width": 0.5933,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3235,
+              "y": 0.2102,
+              "width": 0.0693,
+              "height": 0.0172
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4363659-C5",
+    "paper_id": "PMC4363659",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0120214",
+    "pmid": "25781334",
+    "pmcid": "PMC4363659",
+    "title": "Refined requirements for protein regions important for activity of the TALE AvrBs3.",
+    "authors": [
+      "Tom Schreiber",
+      "Anika Sorgatz",
+      "Felix List",
+      "Doreen Bl\u00fcher",
+      "Sabine Thieme",
+      "Matthias Wilmanns",
+      "Ulla Bonas"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2015-03-17",
+    "pub_year": 2015,
+    "effector_names": [
+      "AvrBs3"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "fluorescence polarization DNA-binding assay (recombinant His6-tagged proteins, reducing conditions)"
+    ],
+    "host_targets_or_substrates": [
+      "UPA20 promoter (UPA box)"
+    ],
+    "biochemical_activity_or_function": "Both the N-terminal region (NTR) and C-terminal region (CTR) outside the canonical TALE repeats contribute additively to high-affinity dsDNA binding",
+    "experimental_methods": [
+      "fluorescence polarization titration",
+      "one-site saturation curve fitting"
+    ],
+    "key_claim": "Fluorescence polarization measurements with fluorescein-labeled 36-bp UPA20 dsDNA under reducing conditions show that deleting the N-terminal 152 aa increases KD_app ~4-fold (99.2 +/- 7.5 nM vs 23.2 +/- 1.6 nM for WT AvrBs3), and additional C-terminal truncation (DeltaN152-C16) causes an additive ~12-fold loss of affinity (282.2 +/- 18.1 nM).",
+    "quantitative_or_control_evidence": "KD_app (3 independent measurements, Kaleidagraph one-site saturation + nonspecific binding fit): WT AvrBs3 = 23.2 +/- 1.6 nM; AvrBs3DeltaN152 = 99.2 +/- 7.5 nM; AvrBs3DeltaN152-C16 = 282.2 +/- 18.1 nM (Figure 7).",
+    "section_locator": "Results, Figure 7, pages 9, 11-12",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC4363659",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4363659/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "\u0394N152-C16 led to an additive decrease in affinity (282.2 \u00b1 18.1 nM) (Fig. 7).",
+      "fields": {
+        "key_claim": {
+          "target_text": "both the NTR and CTR are needed for full DNA-binding affinity of AvrBs3.",
+          "page_number": 11,
+          "box": {
+            "x": 0.3816,
+            "y": 0.7642,
+            "width": 0.4968,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.3816,
+              "y": 0.7642,
+              "width": 0.4968,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "AvrBs3",
+          "normalized": [
+            "AvrBs3"
+          ],
+          "page_number": 11,
+          "box": {
+            "x": 0.4103,
+            "y": 0.7314,
+            "width": 0.0545,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.4103,
+              "y": 0.7314,
+              "width": 0.0545,
+              "height": 0.0172
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "X. campestris pv. vesicatoria",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 1,
+          "box": {
+            "x": 0.5955,
+            "y": 0.8181,
+            "width": 0.1872,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.5955,
+              "y": 0.8181,
+              "width": 0.1872,
+              "height": 0.0172
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "36-bp UPA20 promoter fragment that contained the UPA box",
+          "normalized": [
+            "UPA20 promoter (UPA box)"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.3611,
+            "y": 0.8673,
+            "width": 0.5253,
+            "height": 0.0336
+          },
+          "rects": [
+            {
+              "x": 0.7262,
+              "y": 0.8673,
+              "width": 0.1602,
+              "height": 0.0172
+            },
+            {
+              "x": 0.3611,
+              "y": 0.8837,
+              "width": 0.1867,
+              "height": 0.0172
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "WT AvrBs3 (23.2 \u00b1 1.6 nM).",
+          "page_number": 11,
+          "box": {
+            "x": 0.3808,
+            "y": 0.7314,
+            "width": 0.1922,
+            "height": 0.0172
+          },
+          "rects": [
+            {
+              "x": 0.3808,
+              "y": 0.7314,
+              "width": 0.1922,
+              "height": 0.0172
+            }
+          ]
+        }
+      }
+    }
+  }
+]

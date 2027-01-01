@@ -1,0 +1,538 @@
+[
+  {
+    "claim_id": "PMC6141617-C1",
+    "paper_id": "PMC6141617",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41467-018-06194-1",
+    "pmid": "30224724",
+    "pmcid": "PMC6141617",
+    "title": "14-3-3 proteins activate Pseudomonas exotoxins-S and -T by chaperoning a hydrophobic surface",
+    "authors": [
+      "Tobias Karlberg",
+      "Peter Hornyak",
+      "Ana Filipa Pinto",
+      "Stefina Milanova",
+      "Mahsa Ebrahimi",
+      "Mikael Lindberg",
+      "Nikolai Püllen",
+      "Axel Nordström",
+      "Elinor Löverli",
+      "Rémi Caraballo",
+      "Emily V. Wong",
+      "Katja Näreoja",
+      "Ann-Gerd Thorsell",
+      "Mikael Elofsson",
+      "Enrique M. De La Cruz",
+      "Camilla Björkegren",
+      "Herwig Schüler"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2018-09-17",
+    "pub_year": 2018,
+    "effector_names": [
+      "ExoS",
+      "ExoT"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Escherichia coli recombinant co-expression",
+      "X-ray crystallography",
+      "SEC-RALS"
+    ],
+    "host_targets_or_substrates": [
+      "14-3-3beta"
+    ],
+    "biochemical_activity_or_function": "Formation of heterotrimeric and heterotetrameric ART domain complexes with human 14-3-3beta",
+    "experimental_methods": [
+      "X-ray crystallography",
+      "SEC-RALS",
+      "molecular replacement"
+    ],
+    "key_claim": "Crystal structures of human 14-3-3beta bound to the ADP-ribosyltransferase domains of P. aeruginosa ExoS (apo heterotetramer 6GN0, apo heterotrimer 6GN8 at 2.34 A, STO1101 complex 6GNJ, carba-NAD complex 6GNK at 2.50 A) and ExoT (STO1101 heterotetramer 6GNN at 3.79 A) show highly similar complexes whose STO1101-bound ART domains align with an r.m.s.d. of 0.97 A.",
+    "quantitative_or_control_evidence": "Resolutions: 6GN0 (3.24 A, P21212), 6GN8 (2.34 A, C2, R-factor 19.95%, R-free 24.77%), 6GNJ (3.24 A, C2), 6GNK (2.50 A, C2, R-factor 20.23%, R-free 22.76%), 6GNN (3.79 A, P21212); SEC-RALS apparent MW ~83.5 kDa (heterotrimer) and ~95 kDa (heterotetramer); ExoS/ExoT ART r.m.s.d. = 0.97 A.",
+    "section_locator": "Results, Figure 1a-h, Table 1, Data availability, pages 2-4, 10",
+    "data_accessions_or_code": [
+      "PDB:6GN0",
+      "PDB:6GN8",
+      "PDB:6GNJ",
+      "PDB:6GNK",
+      "PDB:6GNN"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC6141617",
+      "file_path": "t3epedia/downloads/PMC6141617/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "The 14-3-3β complexes of ExoS and ExoT looked very similar overall (Supplementary Fig. 5), and the STO1101-bound ART domains alone (C chains) aligned with a root mean square deviation of 0.97 Å.31",
+      "fields": {
+        "key_claim": {
+          "target_text": "The 14-3-3β complexes of ExoS and ExoT looked very similar overall (Supplementary Fig. 5), and the STO1101-bound ART domains alone (C chains) aligned with a root mean square deviation of 0.97 Å.31",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "ExoS and ExoT",
+          "normalized": [
+            "ExoS",
+            "ExoT"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas aeruginosa",
+          "normalized": "Pseudomonas aeruginosa",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "14-3-3β",
+          "normalized": [
+            "14-3-3beta"
+          ],
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "crystal structures of the 14-3-3β:ExoS apo heterotrimer at 2.34 Å (Fig. 1c), the heterotrimer with the non-hydrolyzable NAD+ analog, carba-NAD in the active site at 2.50 Å",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a root mean square deviation of 0.97 Å",
+          "page_number": 2
+        },
+        "data_accessions_or_code": {
+          "target_text": "accession numbers codes 6GN0, 6GN8, 6GNJ, 6GNK, and 6GNN.",
+          "normalized": [
+            "PDB:6GN0",
+            "PDB:6GN8",
+            "PDB:6GNJ",
+            "PDB:6GNK",
+            "PDB:6GNN"
+          ],
+          "page_number": 10
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6141617-C2",
+    "paper_id": "PMC6141617",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41467-018-06194-1",
+    "pmid": "30224724",
+    "pmcid": "PMC6141617",
+    "title": "14-3-3 proteins activate Pseudomonas exotoxins-S and -T by chaperoning a hydrophobic surface",
+    "authors": [
+      "Tobias Karlberg",
+      "Peter Hornyak",
+      "Ana Filipa Pinto",
+      "Stefina Milanova",
+      "Mahsa Ebrahimi",
+      "Mikael Lindberg",
+      "Nikolai Püllen",
+      "Axel Nordström",
+      "Elinor Löverli",
+      "Rémi Caraballo",
+      "Emily V. Wong",
+      "Katja Näreoja",
+      "Ann-Gerd Thorsell",
+      "Mikael Elofsson",
+      "Enrique M. De La Cruz",
+      "Camilla Björkegren",
+      "Herwig Schüler"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2018-09-17",
+    "pub_year": 2018,
+    "effector_names": [
+      "ExoS",
+      "ExoT"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "X-ray crystallography interface analysis",
+      "in_vitro biochemical ADP-ribosyltransferase inhibition assay"
+    ],
+    "host_targets_or_substrates": [
+      "14-3-3beta",
+      "K-Ras",
+      "CRK"
+    ],
+    "biochemical_activity_or_function": "Hydrophobic core protein-protein interaction interface mediating 14-3-3-dependent ADP-ribosyltransferase activity",
+    "experimental_methods": [
+      "buried surface area analysis (jsPISA)",
+      "in vitro enzymatic inhibition assay"
+    ],
+    "key_claim": "ExoS and ExoT ART domains bury an extensive hydrophobic core against 14-3-3beta alpha-helices 8 and 9 (~762 A2 for ExoS, ~766 A2 for ExoT, nearly half of the total ~1580 A2 interface), and the PPI inhibitor STO1704 binding near this rim inhibits ExoS K-Ras modification and ExoT Crk modification in a dose-dependent manner.",
+    "quantitative_or_control_evidence": "Buried hydrophobic sub-site: ExoS 762 A2 out of 1580 A2, ExoT 766 A2 out of 1582 A2; STO1704 inhibition IC50 = 638 uM (ExoS233-453 K-Ras modification) and 726 uM (ExoT235-457 CRK modification) (n=3).",
+    "section_locator": "Results, Figure 2a-d, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC6141617",
+      "file_path": "t3epedia/downloads/PMC6141617/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "This sub-site constitutes roughly half of the total contact area between the two proteins (ExoS: 762 Å2 out of 1580 Å2; ExoT: 766 Å2 out of 1582 Å2).32",
+      "fields": {
+        "key_claim": {
+          "target_text": "This sub-site constitutes roughly half of the total contact area between the two proteins (ExoS: 762 Å2 out of 1580 Å2; ExoT: 766 Å2 out of 1582 Å2).32",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "ExoS: 762 Å2 out of 1580 Å2; ExoT: 766 Å2 out of 1582 Å2",
+          "normalized": [
+            "ExoS",
+            "ExoT"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas aeruginosa",
+          "normalized": "Pseudomonas aeruginosa",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "inhibited K-Ras modification by ExoS233–453 and CRK modification by ExoT235-457 in a dose-dependent manner",
+          "normalized": [
+            "14-3-3beta",
+            "K-Ras",
+            "CRK"
+          ],
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "bury a common hydrophobic core made up of side chains originating from the 14-3-3β C-terminal helices and the central β-sheet of ExoS/T",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The potency is low (IC50 638 and 726 μM, respectively); nevertheless, this provides proof-of-principle in support of PPI inhibitors as ExoS/T inhibitors.",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6141617-C3",
+    "paper_id": "PMC6141617",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41467-018-06194-1",
+    "pmid": "30224724",
+    "pmcid": "PMC6141617",
+    "title": "14-3-3 proteins activate Pseudomonas exotoxins-S and -T by chaperoning a hydrophobic surface",
+    "authors": [
+      "Tobias Karlberg",
+      "Peter Hornyak",
+      "Ana Filipa Pinto",
+      "Stefina Milanova",
+      "Mahsa Ebrahimi",
+      "Mikael Lindberg",
+      "Nikolai Püllen",
+      "Axel Nordström",
+      "Elinor Löverli",
+      "Rémi Caraballo",
+      "Emily V. Wong",
+      "Katja Näreoja",
+      "Ann-Gerd Thorsell",
+      "Mikael Elofsson",
+      "Enrique M. De La Cruz",
+      "Camilla Björkegren",
+      "Herwig Schüler"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2018-09-17",
+    "pub_year": 2018,
+    "effector_names": [
+      "ExoS"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "X-ray crystallography",
+      "in_vitro fluorescence anisotropy binding assay",
+      "Saccharomyces cerevisiae toxicity assay"
+    ],
+    "host_targets_or_substrates": [
+      "14-3-3beta",
+      "14-3-3zeta"
+    ],
+    "biochemical_activity_or_function": "Dual LDLA-box engagement of both protomers of the 14-3-3beta dimer and C-terminal LDLA-box requirement for yeast toxicity",
+    "experimental_methods": [
+      "X-ray crystallography",
+      "fluorescence anisotropy",
+      "yeast spot dilution toxicity assay"
+    ],
+    "key_claim": "A second C-terminal motif in ExoS (LDLA-box 2, residues 450-453) binds the phosphoprotein-binding groove of the second 14-3-3beta protomer, and while truncating LDLA-box 2 modestly reduces binding affinity (~40 nM to ~70 nM), removing both LDLA-boxes (ExoS233-419) preserves sub-micromolar 14-3-3beta binding (>100 nM) but abolishes toxicity in Saccharomyces cerevisiae.",
+    "quantitative_or_control_evidence": "Fluorescence anisotropy Kd,app: ~40 nM (GFP-ExoS233-453) vs ~70 nM (GFP-ExoS233-435); activation Kd,app: 22.6 nM (14-3-3beta) and 34.7 nM (14-3-3zeta); galactose-induced ExoS233-435 and ExoS233-453 yielded no yeast colonies, whereas ExoS233-419 matched empty vector.",
+    "section_locator": "Results, Figure 3a-f, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC6141617",
+      "file_path": "t3epedia/downloads/PMC6141617/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "we found unambiguous electron density placing LDLA-box 2 in the phosphoprotein-binding site of the second 14-3-3β protomer (Figs. 1c, 3c).",
+      "fields": {
+        "key_claim": {
+          "target_text": "we found unambiguous electron density placing LDLA-box 2 in the phosphoprotein-binding site of the second 14-3-3β protomer (Figs. 1c, 3c).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "ExoS residues 450–453; designated LDLA-box 2",
+          "normalized": [
+            "ExoS"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas aeruginosa",
+          "normalized": "Pseudomonas aeruginosa",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "14-3-3β protomer",
+          "normalized": [
+            "14-3-3beta",
+            "14-3-3zeta"
+          ],
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Galactose-induced expression of either ExoS233–435 or ExoS233–453 conferred toxicity such that no colonies were formed on galactose-containing agar plates (Fig. 3f).",
+          "page_number": 5
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "comparable affinities in the nanomolar range (~40 nM for GFP-ExoS233-453; ~70 nM for GFP-ExoS233-435;",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6141617-C4",
+    "paper_id": "PMC6141617",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41467-018-06194-1",
+    "pmid": "30224724",
+    "pmcid": "PMC6141617",
+    "title": "14-3-3 proteins activate Pseudomonas exotoxins-S and -T by chaperoning a hydrophobic surface",
+    "authors": [
+      "Tobias Karlberg",
+      "Peter Hornyak",
+      "Ana Filipa Pinto",
+      "Stefina Milanova",
+      "Mahsa Ebrahimi",
+      "Mikael Lindberg",
+      "Nikolai Püllen",
+      "Axel Nordström",
+      "Elinor Löverli",
+      "Rémi Caraballo",
+      "Emily V. Wong",
+      "Katja Näreoja",
+      "Ann-Gerd Thorsell",
+      "Mikael Elofsson",
+      "Enrique M. De La Cruz",
+      "Camilla Björkegren",
+      "Herwig Schüler"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2018-09-17",
+    "pub_year": 2018,
+    "effector_names": [
+      "ExoS"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro biochemical NAD+ glycohydrolase and ADP-ribosyltransferase assay"
+    ],
+    "host_targets_or_substrates": [
+      "K-Ras",
+      "NAD+"
+    ],
+    "biochemical_activity_or_function": "14-3-3-independent NAD+ glycohydrolase and K-Ras ADP-ribosyltransferase activity of chimeric SxVis toxin",
+    "experimental_methods": [
+      "domain swapping",
+      "enzyme kinetics (epsilon-NAD+ fluorescence assay)"
+    ],
+    "key_claim": "A chimeric toxin (SxVis) replacing the ExoS C-terminus with residues 218-249 of the 14-3-3-independent Vibrio splendidus Vis toxin exhibits both NAD+ glycohydrolase and K-Ras ADP-ribosyltransferase activities in the absence of 14-3-3, with KMNAD in the same range as ExoS though >40-fold lower catalytic efficiency (kcat/KM) for K-Ras modification.",
+    "quantitative_or_control_evidence": "SxVis K-Ras kinetics: KM(epsilon-NAD) = 114 +/- 19 uM (at 30 uM K-Ras), kcat = 0.42 +/- 0.03 min-1, kcat/KM = 6.1 x 10^-5 uM-1 s-1 vs ExoS233-453 K-Ras kcat/KM = 2.7 x 10^-3 uM-1 s-1 (n=2); neither activity was stimulated by 2.5 molar excess 14-3-3.",
+    "section_locator": "Results, Figure 4a-c, Table 2, pages 7-9",
+    "data_accessions_or_code": [
+      "PDB:4XZJ"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC6141617",
+      "file_path": "t3epedia/downloads/PMC6141617/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "This construct, designated SxVis, displayed NAD+ glycohydrolase activity, and ADP-ribosylated K-Ras in the absence of 14-3-3 (Fig. 4b).",
+      "fields": {
+        "key_claim": {
+          "target_text": "This construct, designated SxVis, displayed NAD+ glycohydrolase activity, and ADP-ribosylated K-Ras in the absence of 14-3-3 (Fig. 4b).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "ExoS residues 233–409",
+          "normalized": [
+            "ExoS"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas aeruginosa",
+          "normalized": "Pseudomonas aeruginosa",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "K-Ras",
+          "normalized": [
+            "K-Ras",
+            "NAD+"
+          ],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Neither of these activities could be further stimulated by 14-3-3. ExoS alone had no activity without 14-3-3 present (Fig. 4c).",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "SxVis catalytic efficiency (kcat/ KM) of K-Ras modification was >40-fold lower than that of 14-3-3 activated ExoS, SxVis had a KMNAD in the same range as ExoS",
+          "page_number": 7
+        },
+        "data_accessions_or_code": {
+          "target_text": "PDB entry 4XZJ",
+          "normalized": [
+            "PDB:4XZJ"
+          ],
+          "page_number": 9
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC6141617-C5",
+    "paper_id": "PMC6141617",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1038/s41467-018-06194-1",
+    "pmid": "30224724",
+    "pmcid": "PMC6141617",
+    "title": "14-3-3 proteins activate Pseudomonas exotoxins-S and -T by chaperoning a hydrophobic surface",
+    "authors": [
+      "Tobias Karlberg",
+      "Peter Hornyak",
+      "Ana Filipa Pinto",
+      "Stefina Milanova",
+      "Mahsa Ebrahimi",
+      "Mikael Lindberg",
+      "Nikolai Püllen",
+      "Axel Nordström",
+      "Elinor Löverli",
+      "Rémi Caraballo",
+      "Emily V. Wong",
+      "Katja Näreoja",
+      "Ann-Gerd Thorsell",
+      "Mikael Elofsson",
+      "Enrique M. De La Cruz",
+      "Camilla Björkegren",
+      "Herwig Schüler"
+    ],
+    "journal": "Nature Communications",
+    "pub_date": "2018-09-17",
+    "pub_year": 2018,
+    "effector_names": [
+      "ExoS"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Escherichia coli co-expression toxicity assay",
+      "in_vitro biochemical ADP-ribosyltransferase assay",
+      "dynamic light scattering (DLS) thermal aggregation assay"
+    ],
+    "host_targets_or_substrates": [
+      "14-3-3beta",
+      "K-Ras"
+    ],
+    "biochemical_activity_or_function": "Chaperone-like stabilization of the hydrophobic ExoS ART core by 14-3-3beta preventing thermal aggregation and preserving intrinsic catalysis",
+    "experimental_methods": [
+      "recombinant co-expression",
+      "E. coli spot toxicity assay",
+      "ADP-ribosylation assay (epsilon-NAD+ and fluo-NAD+)",
+      "dynamic light scattering (DLS)"
+    ],
+    "key_claim": "Co-expression of LDLA-box-deficient ExoS233-419 with 14-3-3beta in E. coli causes catalytic-glutamate-dependent toxicity and yields an active complex that ADP-ribosylates K-Ras (unlike inactive reconstituted ExoS233-419 + 14-3-3beta), and 14-3-3beta thermally stabilizes ExoS233-453 against aggregation from 46.7 C in a STO1704-sensitive manner.",
+    "quantitative_or_control_evidence": "ExoS233-419 E379A,E381A double mutant abolished E. coli toxicity and K-Ras modification; co-expressed ExoS233-419:14-3-3beta K-Ras KM(epsilon-NAD) = 96.9 +/- 18.1 uM and KM(K-Ras) = 36.1 +/- 15.7 uM; DLS aggregation onset temperature of ExoS233-453 alone was 46.7 C, elevated by sub-stoichiometric 14-3-3beta and unaffected by carbonic anhydrase control.",
+    "section_locator": "Results, Figure 4d-j, Table 2, pages 7-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC6141617",
+      "file_path": "t3epedia/downloads/PMC6141617/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "the native complex of ExoS233–419 and 14-3-3β, when purified from cells co-expressing the proteins, ADP-ribosylated K-Ras and had NAD+ glycohydrolase activity, whereas ExoS233-419 when reconstituted with 14-3-3β was inactive",
+      "fields": {
+        "key_claim": {
+          "target_text": "the native complex of ExoS233–419 and 14-3-3β, when purified from cells co-expressing the proteins, ADP-ribosylated K-Ras and had NAD+ glycohydrolase activity, whereas ExoS233-419 when reconstituted with 14-3-3β was inactive",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "ExoS233–419",
+          "normalized": [
+            "ExoS"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas aeruginosa",
+          "normalized": "Pseudomonas aeruginosa",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "14-3-3β",
+          "normalized": [
+            "14-3-3beta",
+            "K-Ras"
+          ],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Sub-stoichiometric amounts of 14-3-3β were able to elevate the transition temperature of ExoS aggregation (Fig. 4i).",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Using dynamic light scattering (DLS), we observed that ExoS233–453 formed aggregates, with an onset temperature of 46.7 °C",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

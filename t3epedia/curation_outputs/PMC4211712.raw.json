@@ -1,0 +1,242 @@
+[
+  {
+    "claim_id": "PMC4211712-C1",
+    "paper_id": "PMC4211712",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0110807",
+    "pmid": "25350368",
+    "pmcid": "PMC4211712",
+    "title": "The Tomato Cell Death Suppressor Adi3 Is Restricted to the Endosomal System in Response to the Pseudomonas syringae Effector Protein AvrPto",
+    "authors": ["María J. Ek-Ramos", "Julian Avila", "Anna C. Nelson Dittrich", "Dongyin Su", "Joel W. Gray", "Timothy P. Devarenne"],
+    "journal": "PLOS ONE",
+    "pub_date": "2014-10-28",
+    "pub_year": 2014,
+    "effector_names": ["AvrPto"],
+    "bacterial_species": "Pseudomonas syringae pv. tomato",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum lycopersicum"],
+    "assay_systems": ["Solanum lycopersicum (PtoR) mesophyll protoplast transient transformation", "Evans blue cell viability assay", "immunoblotting"],
+    "host_targets_or_substrates": ["Adi3", "Pto"],
+    "biochemical_activity_or_function": "Elicitation of Pto-dependent programmed cell death overcoming Adi3 cell death suppression",
+    "experimental_methods": ["protoplast transformation", "Evans blue cell viability staining", "anti-GFP and anti-FLAG immunoblotting"],
+    "key_claim": "In PtoR tomato protoplasts, GFP-Adi3 delayed AvrPto-FLAG-induced cell death through 1.5 hours post-transformation, but by 4 hours AvrPto-FLAG triggered strong cell death regardless of Adi3 presence despite continued coexpression of both proteins.",
+    "quantitative_or_control_evidence": "Minimum 3 independent experiments; cell viability monitored at 0, 0.5, 1.5, and 4 h after AvrPto-FLAG transformation with vector controls (Fig. 4A); western blot confirmed both GFP-Adi3 and AvrPto-FLAG expression across the 4 h time course (Fig. 4B).",
+    "section_locator": "Results, The Pseudomonas effector protein AvrPto induces endosomal localization of Adi3, Figure 4A-B, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC4211712",
+      "file_path": "t3epedia/downloads/PMC4211712/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Both AvrPto-FLAG and GFP-Adi3 could be detected by western blot over the entire 4 hr expression time course (Figure 4B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Both AvrPto-FLAG and GFP-Adi3 could be detected by western blot over the entire 4 hr expression time course (Figure 4B).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "AvrPto-FLAG",
+          "normalized": ["AvrPto"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato",
+          "normalized": "Pseudomonas syringae pv. tomato",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "up to 1.5 hrs after AvrPto-FLAG expression, but not after 4 hrs of AvrPto-FLAG expression",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GFP-Adi3",
+          "normalized": ["Adi3", "Pto"],
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4211712-C2",
+    "paper_id": "PMC4211712",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0110807",
+    "pmid": "25350368",
+    "pmcid": "PMC4211712",
+    "title": "The Tomato Cell Death Suppressor Adi3 Is Restricted to the Endosomal System in Response to the Pseudomonas syringae Effector Protein AvrPto",
+    "authors": ["María J. Ek-Ramos", "Julian Avila", "Anna C. Nelson Dittrich", "Dongyin Su", "Joel W. Gray", "Timothy P. Devarenne"],
+    "journal": "PLOS ONE",
+    "pub_date": "2014-10-28",
+    "pub_year": 2014,
+    "effector_names": ["AvrPto"],
+    "bacterial_species": "Pseudomonas syringae pv. tomato",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum lycopersicum"],
+    "assay_systems": ["Solanum lycopersicum (PtoR) mesophyll protoplast transient transformation", "confocal laser scanning microscopy"],
+    "host_targets_or_substrates": ["Adi3"],
+    "biochemical_activity_or_function": "Triggering depletion of nuclear Adi3 and restriction of Adi3 to FM4-64-stained endosomal vesicles during cell death",
+    "experimental_methods": ["confocal microscopy", "FM4-64 endosomal staining"],
+    "key_claim": "At 4 hours after AvrPto-FLAG transformation in PtoR tomato protoplasts, GFP-Adi3 disappeared from the nucleus and redistributed strongly to FM4-64-stained endosomal vesicles resembling non-nuclear Adi3ΔT-loop.",
+    "quantitative_or_control_evidence": "At least 3 independent confocal microscopy experiments with minimum 30 protoplasts viewed per experiment; 20 uM FM4-64 staining for 2 h; GFP-only + AvrPto (4 h) and GFP-Adi3 + vector (4 h) controls shown in Figure 4C.",
+    "section_locator": "Results, The Pseudomonas effector protein AvrPto induces endosomal localization of Adi3, Figure 4C, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC4211712",
+      "file_path": "t3epedia/downloads/PMC4211712/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Additionally, GFP-Adi3 was not seen associated with the nucleus in response to AvrPto-FLAG (Figure 4C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Additionally, GFP-Adi3 was not seen associated with the nucleus in response to AvrPto-FLAG (Figure 4C).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "AvrPto-FLAG",
+          "normalized": ["AvrPto"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato",
+          "normalized": "Pseudomonas syringae pv. tomato",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "minimum of 30 protoplast cells viewed each time",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GFP-Adi3",
+          "normalized": ["Adi3"],
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4211712-C3",
+    "paper_id": "PMC4211712",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0110807",
+    "pmid": "25350368",
+    "pmcid": "PMC4211712",
+    "title": "The Tomato Cell Death Suppressor Adi3 Is Restricted to the Endosomal System in Response to the Pseudomonas syringae Effector Protein AvrPto",
+    "authors": ["María J. Ek-Ramos", "Julian Avila", "Anna C. Nelson Dittrich", "Dongyin Su", "Joel W. Gray", "Timothy P. Devarenne"],
+    "journal": "PLOS ONE",
+    "pub_date": "2014-10-28",
+    "pub_year": 2014,
+    "effector_names": ["AvrPto"],
+    "bacterial_species": "Pseudomonas syringae pv. tomato",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum lycopersicum"],
+    "assay_systems": ["Solanum lycopersicum prf-3 mutant mesophyll protoplast transient transformation", "confocal laser scanning microscopy"],
+    "host_targets_or_substrates": ["Adi3", "Prf"],
+    "biochemical_activity_or_function": "Prf-dependent ETI signaling requirement for AvrPto-induced endosomal restriction of Adi3",
+    "experimental_methods": ["genetic loss-of-function control (prf-3 deletion)", "confocal microscopy"],
+    "key_claim": "In prf-3 tomato protoplasts lacking functional Prf (required for Pto/AvrPto HR signaling), AvrPto expression did not alter the nuclear/subcellular localization of GFP-Adi3, linking Adi3 endosomal restriction to Pto/Prf-mediated cell death signaling.",
+    "quantitative_or_control_evidence": "4 h AvrPto-mCherry expression in prf-3 protoplasts (minimum 3 independent experiments, >=30 cells each) showed unaltered nuclear GFP-Adi3 localization (Figure S8 in File S1).",
+    "section_locator": "Results, The Pseudomonas effector protein AvrPto induces endosomal localization of Adi3, page 5 (Figure S8 in File S1)",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC4211712",
+      "file_path": "t3epedia/downloads/PMC4211712/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "We saw that Adi3 cell localization was unaffected by AvrPto expression in prf-3 protoplasts (Figure S8 in File S1).",
+      "fields": {
+        "key_claim": {
+          "target_text": "We saw that Adi3 cell localization was unaffected by AvrPto expression in prf-3 protoplasts (Figure S8 in File S1).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "AvrPto",
+          "normalized": ["AvrPto"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato",
+          "normalized": "Pseudomonas syringae pv. tomato",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "loss-of-function deletion in the Prf gene",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Adi3 cell localization",
+          "normalized": ["Adi3", "Prf"],
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4211712-C4",
+    "paper_id": "PMC4211712",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0110807",
+    "pmid": "25350368",
+    "pmcid": "PMC4211712",
+    "title": "The Tomato Cell Death Suppressor Adi3 Is Restricted to the Endosomal System in Response to the Pseudomonas syringae Effector Protein AvrPto",
+    "authors": ["María J. Ek-Ramos", "Julian Avila", "Anna C. Nelson Dittrich", "Dongyin Su", "Joel W. Gray", "Timothy P. Devarenne"],
+    "journal": "PLOS ONE",
+    "pub_date": "2014-10-28",
+    "pub_year": 2014,
+    "effector_names": ["AvrPto"],
+    "bacterial_species": "Pseudomonas syringae pv. tomato",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Solanum lycopersicum"],
+    "assay_systems": ["Agrobacterium-mediated Nicotiana benthamiana transient leaf expression", "Evans blue cell death staining", "confocal laser scanning microscopy"],
+    "host_targets_or_substrates": ["Adi3"],
+    "biochemical_activity_or_function": "AvrPto-triggered HR cell death partially suppressed by GFP-Adi3 in Nicotiana benthamiana leaves",
+    "experimental_methods": ["agroinfiltration (overlapping zones)", "Evans blue staining", "FM4-64 confocal microscopy"],
+    "key_claim": "In overlapping Agrobacterium-infiltrated zones in Nicotiana benthamiana leaves, GFP-Adi3 partially suppressed AvrPto-FLAG-induced HR cell death at 72 hours, and coexpression regions showed reduced cytoplasmic GFP-Adi3 with punctate FM4-64 colocalization (interpreted cautiously due to dying-cell background).",
+    "quantitative_or_control_evidence": "Representative of 3 independent leaves; Evans blue staining at 72 h post-AvrPto-FLAG infiltration (24 h after GFP-Adi3/EV infiltration) with 20 uM FM4-64 staining 2 h before imaging (Fig. 3A-B).",
+    "section_locator": "Results, The Pseudomonas effector protein AvrPto induces endosomal localization of Adi3, Figure 3A-B, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC4211712",
+      "file_path": "t3epedia/downloads/PMC4211712/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "However, in leaf regions where both AvrPto-FLAG and GFP-Adi3 were expressed, GFP-Adi3 showed CDS activity against AvrPto-FLAG (Figure 3A, red arrows).",
+      "fields": {
+        "key_claim": {
+          "target_text": "However, in leaf regions where both AvrPto-FLAG and GFP-Adi3 were expressed, GFP-Adi3 showed CDS activity against AvrPto-FLAG (Figure 3A, red arrows).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "AvrPto-FLAG",
+          "normalized": ["AvrPto"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae pv. tomato",
+          "normalized": "Pseudomonas syringae pv. tomato",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The image presented is representative of 3 independent leaves.",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "GFP-Adi3",
+          "normalized": ["Adi3"],
+          "page_number": 4
+        }
+      }
+    }
+  }
+]

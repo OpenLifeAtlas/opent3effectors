@@ -1,0 +1,341 @@
+[
+  {
+    "claim_id": "PMC2686095-C1",
+    "paper_id": "PMC2686095",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0005818",
+    "pmid": "19503829",
+    "pmcid": "PMC2686095",
+    "title": "Fido, a novel AMPylation domain common to fic, doc, and AvrB.",
+    "authors": [
+      "Lisa N. Kinch",
+      "Melanie L. Yarbrough",
+      "Kim Orth",
+      "Nick V. Grishin"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2009-06-05",
+    "pub_year": 2009,
+    "effector_names": ["VopS"],
+    "bacterial_species": "Vibrio parahaemolyticus",
+    "interaction_mode": "multi_kingdom_or_general",
+    "native_hosts": ["eukaryotic host cells"],
+    "assay_systems": [
+      "in vitro 32P-alpha-ATP AMPylation assay with purified recombinant VopS-delta30",
+      "SDS-PAGE autoradiography"
+    ],
+    "host_targets_or_substrates": ["VopS itself (auto-AMPylation in absence of substrate)"],
+    "biochemical_activity_or_function": "Fic-domain auto-AMPylation activity requiring the conserved HPFx[D/E]GN[G/K]R motif catalytic histidine (His348).",
+    "experimental_methods": [
+      "in vitro radiolabeled 32P-alpha-ATP AMPylation assay",
+      "site-directed mutagenesis (H348A)",
+      "SDS-PAGE autoradiography"
+    ],
+    "key_claim": "Purified recombinant Vibrio parahaemolyticus T3SS effector VopS (VopS-delta30) catalyzes auto-AMPylation in vitro in the absence of host GTPase substrate, and mutation of the conserved Fic-motif residue His348 to alanine completely abolishes this activity.",
+    "quantitative_or_control_evidence": "5 uM VopS-delta30 WT or H348A mutant incubated 20 min at 30 C with 20 uM ATP, 2 mM MgCl2, and 2 uCi 32P-alpha-ATP (Methods p. 8); strong ~35 kDa autoradiography band for WT VopS, completely absent in H348A (H/A) mutant (Fig. 5A).",
+    "section_locator": "Results and Discussion, Figure 5A, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2686095",
+      "file_path": "t3epedia/downloads/PMC2686095/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Recombinant VopS possesses AMPylation activity even in the absence of substrate, as it is labeled by 32P-a-ATP in an in vitro AMPylation assay (Figure 5A).",
+      "fields": {
+        "key_claim": {
+          "target_text": "This auto-AMPylation activity is dependent on the presence of a wild-type fic domain, as mutation of the conserved His348 residue of the fic motif to an alanine completely abrogates activity (Figure 5A).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "VopS",
+          "normalized": ["VopS"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Vibrio parahaemolyticus",
+          "normalized": "Vibrio parahaemolyticus",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Recombinant VopSD30 (WT) or VopSD30-H348A (H/A)",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2686095-C2",
+    "paper_id": "PMC2686095",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0005818",
+    "pmid": "19503829",
+    "pmcid": "PMC2686095",
+    "title": "Fido, a novel AMPylation domain common to fic, doc, and AvrB.",
+    "authors": [
+      "Lisa N. Kinch",
+      "Melanie L. Yarbrough",
+      "Kim Orth",
+      "Nick V. Grishin"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2009-06-05",
+    "pub_year": 2009,
+    "effector_names": ["VopS"],
+    "bacterial_species": "not applicable (eukaryotic Drosophila melanogaster homolog CG9523 assayed alongside Vibrio parahaemolyticus VopS)",
+    "interaction_mode": "multi_kingdom_or_general",
+    "native_hosts": ["Drosophila melanogaster"],
+    "assay_systems": [
+      "Escherichia coli Rosetta (DE3) recombinant protein expression",
+      "in vitro 32P-alpha-ATP AMPylation assay with His-tagged CG9523",
+      "SDS-PAGE autoradiography"
+    ],
+    "host_targets_or_substrates": ["CG9523 itself (auto-AMPylation)"],
+    "biochemical_activity_or_function": "Demonstrates that the AMPylation enzymatic activity of the VopS bacterial Fic domain extends to a eukaryotic metazoan Fic domain (D. melanogaster CG9523) via the conserved catalytic histidine (His375).",
+    "experimental_methods": [
+      "Ni2+ affinity purification",
+      "in vitro radiolabeled 32P-alpha-ATP AMPylation assay",
+      "site-directed mutagenesis (H375A)",
+      "SDS-PAGE autoradiography"
+    ],
+    "key_claim": "Recombinant eukaryotic Fic-domain protein CG9523 from Drosophila melanogaster catalyzes auto-AMPylation in vitro, and mutating its conserved Fic-motif His375 to alanine abolishes activity, extending AMPylation from bacterial T3SS effector VopS to eukaryotic Fic domains.",
+    "quantitative_or_control_evidence": "2.5 uM His-tagged CG9523 WT or H375A mutant incubated 20 min at 30 C with 20 uM ATP, 2 mM MgCl2, and 2 uCi 32P-alpha-ATP (Methods p. 8); clear ~60 kDa autoradiography band for WT CG9523, completely absent in H375A (H/A) mutant (Fig. 5B).",
+    "section_locator": "Results and Discussion, Figure 5B, pages 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2686095",
+      "file_path": "t3epedia/downloads/PMC2686095/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "an in vitro AMPylation assay with recombinant CG9523, a fic domain-containing protein from Drosophila melanogaster, indicates that CG9523 possesses auto-AMPylation activity (Figure 5B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "mutation of the conserved His375 to alanine leads to a loss in the auto-AMPylation activity (Figure 5B).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "VopS",
+          "normalized": ["VopS"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Drosophila melanogaster",
+          "normalized": "not applicable (eukaryotic Drosophila melanogaster homolog CG9523 assayed alongside Vibrio parahaemolyticus VopS)",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "wild-type or mutant His-tagged CG9523 from D. melanogaster",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2686095-C3",
+    "paper_id": "PMC2686095",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0005818",
+    "pmid": "19503829",
+    "pmcid": "PMC2686095",
+    "title": "Fido, a novel AMPylation domain common to fic, doc, and AvrB.",
+    "authors": [
+      "Lisa N. Kinch",
+      "Melanie L. Yarbrough",
+      "Kim Orth",
+      "Nick V. Grishin"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2009-06-05",
+    "pub_year": 2009,
+    "effector_names": ["AvrB"],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "multi_kingdom_or_general",
+    "native_hosts": ["Arabidopsis thaliana", "Glycine max"],
+    "assay_systems": [
+      "computational DaliLite pairwise PDB structural similarity benchmarking"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Defines the fido superfamily uniting Fic domains, Doc toxins, and Pseudomonas syringae T3SS effector AvrB as a closed structural group sharing a conserved core fold.",
+    "experimental_methods": [
+      "DaliLite all-against-all PDB structural similarity search",
+      "comparative fold topology analysis"
+    ],
+    "key_claim": "DaliLite structural similarity searches against the PDB show that four Fic structures (2f6s, 2g03, 2qc0, 3cuc), Doc (3dd7), and the Pseudomonas syringae T3SS effector AvrB (2nud) form a closed structural group, returning only one another as top structural hits.",
+    "quantitative_or_control_evidence": "Table 1 DaliLite Z-scores: AvrB (2nud) query returns 3cuc (11.3), 2qc0 (10.5), 2f6s (8.3), 3dd7 (8.1), 2g03 (8.1); Doc (3dd7) returns 2nud (8.3) ahead of Fic (7.8-6.9); each Fic query returns AvrB (8.1-11.3) ahead of Doc (4-7.8).",
+    "section_locator": "Results and Discussion, Table 1 and Figure 1, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2686095",
+      "file_path": "t3epedia/downloads/PMC2686095/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Thus the fic, doc and AvrB structures form a ‘‘closed structural group’’, displaying closer similarity to each other than to any other known protein structure.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the next best hit in each case represents a type III effector protein structure AvrB from Pseudomonas syringae.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "AvrB",
+          "normalized": ["AvrB"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The top hits (ordered by Dali Z-score) for each fic domain-containing query correspond to representative fic structures (Table 1).",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2686095-C4",
+    "paper_id": "PMC2686095",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0005818",
+    "pmid": "19503829",
+    "pmcid": "PMC2686095",
+    "title": "Fido, a novel AMPylation domain common to fic, doc, and AvrB.",
+    "authors": [
+      "Lisa N. Kinch",
+      "Melanie L. Yarbrough",
+      "Kim Orth",
+      "Nick V. Grishin"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2009-06-05",
+    "pub_year": 2009,
+    "effector_names": ["AvrB"],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "multi_kingdom_or_general",
+    "native_hosts": ["Arabidopsis thaliana", "Glycine max"],
+    "assay_systems": [
+      "computational PSI-BLAST transitive sequence search",
+      "COMPASS profile-profile alignment",
+      "3D-Jury fold-recognition meta-server"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Remote sequence and fold-recognition support linking Fic, Doc, and the truncated AvrB fido core (after removal of its inserted upper-lobe domain).",
+    "experimental_methods": [
+      "transitive PSI-BLAST (nrf Nov 9, 2008; 7,269,299 sequences)",
+      "COMPASS profile alignment",
+      "3D-Jury meta-server (BASIC, SamT02, FFAS03)"
+    ],
+    "key_claim": "Transitive PSI-BLAST links Fic and Doc domains directly across the conserved fido motif, while removing AvrB's inserted upper-lobe domain allows fold-recognition servers (3D-Jury) to identify Fic domains as top hits.",
+    "quantitative_or_control_evidence": "Fic (3cuc) PSI-BLAST detects Doc gi|159046642 (iteration 4, E = 0.002); Doc (3dd7) detects Fic gi|195116213 (iteration 3, E = 2e-04); COMPASS aligns AvrB to 3cuc (E = 5, insignificant); truncated AvrB (aa 55-128 & 212-321) 3D-Jury scores range from 48.83 (3cuc) to 60.83 (2qc0), corresponding to ~50-60 correctly predicted residues.",
+    "section_locator": "Results and Discussion, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2686095",
+      "file_path": "t3epedia/downloads/PMC2686095/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Submitting an AvrB sequence that lacks the inserted domain to a fold-recognition meta-server (http://meta.bioinfo.pl) identifies fic domain structures as top hits",
+      "fields": {
+        "key_claim": {
+          "target_text": "The representative fic domain sequence from the B. thetaiotaomicron structure identified a number of doc sequences (ie. gi|159046642, detected in iteration 4, E-value 0.002)",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "AvrB",
+          "normalized": ["AvrB"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "ranging from 48.83 for 3cuc to 60.83 for 2qc0",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2686095-C5",
+    "paper_id": "PMC2686095",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.pone.0005818",
+    "pmid": "19503829",
+    "pmcid": "PMC2686095",
+    "title": "Fido, a novel AMPylation domain common to fic, doc, and AvrB.",
+    "authors": [
+      "Lisa N. Kinch",
+      "Melanie L. Yarbrough",
+      "Kim Orth",
+      "Nick V. Grishin"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2009-06-05",
+    "pub_year": 2009,
+    "effector_names": ["AvrB"],
+    "bacterial_species": "Pseudomonas syringae",
+    "interaction_mode": "multi_kingdom_or_general",
+    "native_hosts": ["Arabidopsis thaliana", "Glycine max"],
+    "assay_systems": [
+      "computational structural superposition of PDB crystal structures (2f6s, 2nud, 2nun)"
+    ],
+    "host_targets_or_substrates": ["RIN4 peptide", "ADP ligand"],
+    "biochemical_activity_or_function": "Active-site structural correspondence between Fic (2f6s) and AvrB (2nud/2nun) showing conserved peptide-binding beta-hairpin and equivalent phosphate placement despite migrated nucleotide-binding residues and absence of the canonical fido motif histidine.",
+    "experimental_methods": [
+      "comparative structural superposition and active-site mapping",
+      "merged structure-guided multiple sequence alignment (MAFFT)"
+    ],
+    "key_claim": "Structural comparison of AvrB (2nud/2nun) and H. pylori Fic (2f6s) reveals that AvrB binds its RIN4 peptide in a similar beta-like mode, positions the ADP alpha-phosphate at the equivalent Fic phosphate site, and replaces fido motif residues via migrated R266 and Y65/R99 while lacking the canonical motif histidine.",
+    "quantitative_or_control_evidence": "Fic essential H96 lies within 4 A of bound phosphate (2f6s); AvrB R117 corresponds to Fic R50; AvrB R266 replaces fido D/E (H-bonding ADP beta-phosphate) and Y65/R99 replaces Fic Y132/R107, flipping the pocket; candidate catalytic replacements near ADP/RIN4 Thr are D297, T125, and H217 (Fig. 4A-D).",
+    "section_locator": "Results and Discussion, Figures 2 and 4, pages 4, 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2686095",
+      "file_path": "t3epedia/downloads/PMC2686095/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "The a-phosphate of ADP binds AvrB in a similar position as the fic phosphate, forming hydrogen bonds to the corresponding motif helix backbone.",
+      "fields": {
+        "key_claim": {
+          "target_text": "An Arg residue (R266) takes the place of the fido motif D/E and forms hydrogen bonds with the ADP b-phosphate",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "AvrB",
+          "normalized": ["AvrB"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas syringae",
+          "normalized": "Pseudomonas syringae",
+          "page_number": 2
+        },
+        "host_targets_or_substrates": {
+          "target_text": "The Rin4 peptide forms a b-like interaction with the extended sheet.",
+          "normalized": ["RIN4 peptide", "ADP ligand"],
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "AvrB is missing the essential fido motif His.",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,440 @@
+[
+  {
+    "claim_id": "PMC4447348-C1",
+    "paper_id": "PMC4447348",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1004934",
+    "pmid": "26020630",
+    "pmcid": "PMC4447348",
+    "title": "Pseudomonas aeruginosa ExoT Induces Atypical Anoikis Apoptosis in Target Host Cells by Transforming Crk Adaptor Protein into a Cytotoxin.",
+    "authors": [
+      "Stephen Wood",
+      "Josef Goldufsky",
+      "Sasha H. Shafikhani"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2015-05-28",
+    "pub_year": 2015,
+    "effector_names": [
+      "ExoT"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa strain PA103",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell infection (MOI 10)",
+      "HeLa cell transient transfection (pIRES2-GFP)"
+    ],
+    "host_targets_or_substrates": [
+      "p38beta",
+      "JNK"
+    ],
+    "biochemical_activity_or_function": "ADP-ribosyltransferase (ADPRT)-dependent activation of stress-activated kinases p38beta and JNK associated with atypical anoikis",
+    "experimental_methods": [
+      "Western blot",
+      "immunofluorescence microscopy",
+      "transient transfection",
+      "isogenic bacterial infection"
+    ],
+    "key_claim": "ExoT and its ADPRT domain activity are necessary (during PA103 infection of HeLa cells) and sufficient (upon transient transfection) to induce substantial and persistent activation (phosphorylation) of p38beta and JNK relative to T3SS-deficient (pscJ), inactive ExoT(G-A-), or empty vector (pGFP) controls.",
+    "quantitative_or_control_evidence": "In HeLa infections (Fig 1B, GAPDH-normalized vs mock), p-p38beta reached 2.2-fold at 4 h and 4.4-4.5-fold at 6 h for deltaU and deltaU/T(G-A+) (vs 1.4 and 2.3 for pscJ), and p-JNK reached 6.4- and 5.9-fold at 4 h (vs 0.9 for pscJ) and 3.0- and 2.6-fold at 6 h (vs 1.2 for pscJ); transfected pExoT and pExoT(G-A+) significantly increased p-JNK and p-p38beta MFI vs pGFP (n=51-82 cells/group, p<0.001, one-way ANOVA, 3 independent experiments, Fig 1C-F).",
+    "section_locator": "Results, Figure 1B-G, pages 3-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC4447348",
+      "file_path": "t3epedia/downloads/PMC4447348/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "infection with ExoT or ExoT/ADPRT expressing P. aeruginosa strains resulted in substantial and persistent activation of both p38β and JNK by 4hr post-",
+      "fields": {
+        "key_claim": {
+          "target_text": "infection with ExoT or ExoT/ADPRT expressing P. aeruginosa strains resulted in substantial and persistent activation of both p38β and JNK by 4hr post-",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "ExoT",
+          "normalized": [
+            "ExoT"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas aeruginosa",
+          "normalized": "Pseudomonas aeruginosa strain PA103",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "p38β and JNK",
+          "normalized": [
+            "p38beta",
+            "JNK"
+          ],
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "One-way ANOVA compared",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "ExoT/ADPRT activity is sufficient to activate p38β and JNK",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4447348-C2",
+    "paper_id": "PMC4447348",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1004934",
+    "pmid": "26020630",
+    "pmcid": "PMC4447348",
+    "title": "Pseudomonas aeruginosa ExoT Induces Atypical Anoikis Apoptosis in Target Host Cells by Transforming Crk Adaptor Protein into a Cytotoxin.",
+    "authors": [
+      "Stephen Wood",
+      "Josef Goldufsky",
+      "Sasha H. Shafikhani"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2015-05-28",
+    "pub_year": 2015,
+    "effector_names": [
+      "ExoT"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa strain PA103",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell infection (MOI 10)",
+      "HeLa S3 anoikis-resistant cell infection (MOI 10)",
+      "TOPFlash luciferase reporter assay"
+    ],
+    "host_targets_or_substrates": [
+      "Akt",
+      "GSK-3beta",
+      "beta-catenin"
+    ],
+    "biochemical_activity_or_function": "Down-regulation of integrin-mediated Akt/GSK-3beta/beta-catenin survival signaling leading to anoikis-like cell death",
+    "experimental_methods": [
+      "Western blot",
+      "TOPFlash luciferase reporter assay",
+      "time-lapse propidium iodide videomicroscopy"
+    ],
+    "key_claim": "ExoT/ADPRT disrupts integrin-mediated survival signaling in HeLa cells—reducing Akt phosphorylation (p-AktS473) by 6 hpi, GSK-3beta phosphorylation (p-GSK-3betaS9) and beta-catenin protein and transcriptional activity by 8 hpi—and anoikis-resistant HeLa S3 cells resist ExoT/ADPRT cytotoxicity despite comparable ExoT intoxication.",
+    "quantitative_or_control_evidence": "In Fig 2A (GAPDH-normalized vs mock), p-AktS473 dropped to 0.3/0.1 (6 h) and 0.23/0.22 (8 h) for deltaU and deltaU/T(G-A+) vs 1.2/1.7 for pscJ; at 8 h p-GSK-3betaS9 was 0.34/0.41 (vs 0.92 pscJ) and beta-catenin was 0.22/0.06 (vs 0.98 pscJ). TOPFlash beta-catenin activity dropped significantly (n=3, p<0.001, Student's t-test, Fig 2B). HeLa S3 resistance was measured across 3 independent experiments (Fig 3A-E).",
+    "section_locator": "Results, Figures 2A-B and 3A-E, pages 3, 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC4447348",
+      "file_path": "t3epedia/downloads/PMC4447348/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "reduced Akt activation (p-AktS473) levels by 6hr and p-Akt-mediated GSK-3β",
+      "fields": {
+        "key_claim": {
+          "target_text": "reduced Akt activation (p-AktS473) levels by 6hr and p-Akt-mediated GSK-3β",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "ExoT",
+          "normalized": [
+            "ExoT"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas aeruginosa",
+          "normalized": "Pseudomonas aeruginosa strain PA103",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "p-AktS473",
+          "normalized": [
+            "Akt",
+            "GSK-3beta",
+            "beta-catenin"
+          ],
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Fig 2B, n = 3, p<0.001",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Despite similar levels of ExoT intoxication (Fig 3E)",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4447348-C3",
+    "paper_id": "PMC4447348",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1004934",
+    "pmid": "26020630",
+    "pmcid": "PMC4447348",
+    "title": "Pseudomonas aeruginosa ExoT Induces Atypical Anoikis Apoptosis in Target Host Cells by Transforming Crk Adaptor Protein into a Cytotoxin.",
+    "authors": [
+      "Stephen Wood",
+      "Josef Goldufsky",
+      "Sasha H. Shafikhani"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2015-05-28",
+    "pub_year": 2015,
+    "effector_names": [
+      "ExoT"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa strain PA103",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell transient transfection (+/- Z-VAD)",
+      "HeLa S3 anoikis-resistant cell transient transfection"
+    ],
+    "host_targets_or_substrates": [
+      "CrkI"
+    ],
+    "biochemical_activity_or_function": "Phenocopied via dominant-negative SH2 mutation CrkI/R38K, mimicking ExoT/ADPRT ADP-ribosylation of Crk SH2 to induce caspase-dependent anoikis",
+    "experimental_methods": [
+      "transient transfection",
+      "time-lapse propidium iodide videomicroscopy",
+      "caspase inhibitor (Z-VAD) rescue",
+      "Western blot"
+    ],
+    "key_claim": "Transient expression of the dominant-negative SH2-domain mutant CrkI/R38K phenocopies ExoT and ExoT/ADPRT-induced Z-VAD-sensitive apoptosis in HeLa cells kinetically (time to death 9.1 +/- 1.1 h vs 8.5 +/- 1.3 h for ExoT and 8.6 +/- 0.8 h for ADPRT), activates JNK and p38beta, and fails to kill anoikis-resistant HeLa S3 cells.",
+    "quantitative_or_control_evidence": "In Fig 4C, cell death rose to ~84% for pCrkI/R38K (n=695) vs ~48% for pCrkI (n=620) and ~22% for pGFP (n=610), all suppressed by Z-VAD (n=41-83; chi-squared p<0.01 in Fig 4C caption, p<0.001 in p.6 prose). Time to death (mean +/- SEM, Fig 4E): 9.1 +/- 1.1 h (CrkI/R38K), 8.5 +/- 1.3 h (ExoT), 8.6 +/- 0.8 h (ADPRT); S1 Fig JNK/p38beta n=122/124, p<0.001.",
+    "section_locator": "Results, Figure 4A-E, S1-S2 Figs, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC4447348",
+      "file_path": "t3epedia/downloads/PMC4447348/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "transfection with CrkI/R38K SH2 DN phenocopied ExoT and ExoT/ ADPRT-induced apoptosis as it significantly increased Z-VAD sensitive apoptotic cell death in HeLa cells",
+      "fields": {
+        "key_claim": {
+          "target_text": "transfection with CrkI/R38K SH2 DN phenocopied ExoT and ExoT/ ADPRT-induced apoptosis as it significantly increased Z-VAD sensitive apoptotic cell death in HeLa cells",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "ExoT",
+          "normalized": [
+            "ExoT"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas aeruginosa",
+          "normalized": "Pseudomonas aeruginosa strain PA103",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "CrkI/R38K",
+          "normalized": [
+            "CrkI"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "9.1 ± 1.1 hr",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "ExoT (8.5 ± 1.3 hr) or ADPRT (8.6 ± 0.8 hr)",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4447348-C4",
+    "paper_id": "PMC4447348",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1004934",
+    "pmid": "26020630",
+    "pmcid": "PMC4447348",
+    "title": "Pseudomonas aeruginosa ExoT Induces Atypical Anoikis Apoptosis in Target Host Cells by Transforming Crk Adaptor Protein into a Cytotoxin.",
+    "authors": [
+      "Stephen Wood",
+      "Josef Goldufsky",
+      "Sasha H. Shafikhani"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2015-05-28",
+    "pub_year": 2015,
+    "effector_names": [
+      "ExoT"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa strain PA103",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Crk-/- mouse embryonic fibroblast (MEF) complementation and infection",
+      "Crk-/- MEF transient transfection"
+    ],
+    "host_targets_or_substrates": [
+      "CrkI"
+    ],
+    "biochemical_activity_or_function": "Transforms host adaptor CrkI into an SH3-domain-dependent cytotoxin driving ExoT/ADPRT-induced apoptosis",
+    "experimental_methods": [
+      "genetic complementation in Crk-/- MEFs",
+      "site-directed mutagenesis (SH2/SH3 domains)",
+      "time-lapse propidium iodide videomicroscopy"
+    ],
+    "key_claim": "Complementing Crk-/- MEFs with wild-type CrkI-GFP (but not GFP or the SH2/SH3 double mutant CrkI/R38K,W170K) restores heightened sensitivity and faster death to ExoT and ExoT/ADPRT infection, and transient expression of CrkI/R38K (but not CrkI or CrkI/R38K,W170K) causes cytotoxicity in Crk-/- cells, demonstrating SH3-dependent gain-of-toxicity.",
+    "quantitative_or_control_evidence": "In 3 independent experiments (Fig 5B-C, one-way ANOVA p<0.01), CrkI-complemented Crk-/- MEFs infected with deltaU (~86%, n=87) or deltaU/T(G-A+) (~93%, n=65) showed higher cytotoxicity and faster death (~9-10 h vs ~15 h) than pGFP controls (n=43, 50) or pscJ (n=56). In Fig 6B, pCrkI/R38K caused ~85% cytotoxicity (n=48, p<0.001 chi-squared) vs ~28% pGFP (n=51), ~30% pCrkI (n=57), and ~35% pCrkI/R38K,W170K (n=60).",
+    "section_locator": "Results, Figures 5A-C and 6A-B, S3-S4 Figs, pages 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC4447348",
+      "file_path": "t3epedia/downloads/PMC4447348/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "Crk-/- cells complemented with CrkI-GFP were significantly more sensitive to ExoT or ExoT/ADPRT-induced cytotoxicity, as compared to GFP complemented Crk-/- cells",
+      "fields": {
+        "key_claim": {
+          "target_text": "Crk-/- cells complemented with CrkI-GFP were significantly more sensitive to ExoT or ExoT/ADPRT-induced cytotoxicity, as compared to GFP complemented Crk-/- cells",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "ExoT",
+          "normalized": [
+            "ExoT"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas aeruginosa",
+          "normalized": "Pseudomonas aeruginosa strain PA103",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "CrkI-GFP",
+          "normalized": [
+            "CrkI"
+          ],
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Transfection with CrkI/R38K, W170K, which harbors null mutations in both SH2 and SH3 domains of CrkI [48], did not result in cytotoxicity in Crk-/- (Fig 6)",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the SH3 domain of CrkI must be functional for the ADP-ribosylated CrkI to act as a cytotoxin",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4447348-C5",
+    "paper_id": "PMC4447348",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1004934",
+    "pmid": "26020630",
+    "pmcid": "PMC4447348",
+    "title": "Pseudomonas aeruginosa ExoT Induces Atypical Anoikis Apoptosis in Target Host Cells by Transforming Crk Adaptor Protein into a Cytotoxin.",
+    "authors": [
+      "Stephen Wood",
+      "Josef Goldufsky",
+      "Sasha H. Shafikhani"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2015-05-28",
+    "pub_year": 2015,
+    "effector_names": [
+      "ExoT"
+    ],
+    "bacterial_species": "Pseudomonas aeruginosa strain PA103",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell infection and transfection",
+      "Crk-/- mouse embryonic fibroblast (MEF) transfection"
+    ],
+    "host_targets_or_substrates": [
+      "FAK",
+      "p130Cas",
+      "CrkI"
+    ],
+    "biochemical_activity_or_function": "Disrupts maintenance of phosphorylated FAK and p130Cas at focal adhesion sites via modified CrkI without reducing their total cellular phosphorylation",
+    "experimental_methods": [
+      "immunofluorescence focal adhesion puncta analysis",
+      "Western blot",
+      "ImageJ particle quantification"
+    ],
+    "key_claim": "ExoT/ADPRT and CrkI/R38K (but not CrkI/R38K,W170K) disrupt localization of p-FAK and p-p130Cas to focal adhesion (FA) sites without decreasing total cellular p-FAKY397 or p-p130CasY165 levels (atypical anoikis), while unperturbed Crk-/- cells retain normal FAK FA localization.",
+    "quantitative_or_control_evidence": "At 4 hpi (Fig 7C-D, p<0.001 one-way ANOVA vs mock/uninfected) and 24 h post-transfection (Fig 7G-H, p<0.001 vs pGFP), p-FAK and p-p130Cas FA puncta/cell declined sharply (while pscJ and pExoT(G-A-) were NS); total cellular GAPDH-normalized blots (Fig 7I) remained high for deltaU and deltaU/T(G-A+) (p-FAKY397: 1.16 and 1.27 vs 1.0 mock; p-p130CasY165: 1.33 and 1.43 vs 1.0 mock).",
+    "section_locator": "Results, Figures 7A-I and 8A-I, S6-S7 Figs, pages 9-13",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC4447348",
+      "file_path": "t3epedia/downloads/PMC4447348/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "resulted in substantial reduction in FAK and p130Cas localization to FA sites by 4h post-infection",
+      "fields": {
+        "key_claim": {
+          "target_text": "resulted in substantial reduction in FAK and p130Cas localization to FA sites by 4h post-infection",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "ExoT",
+          "normalized": [
+            "ExoT"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "Pseudomonas aeruginosa",
+          "normalized": "Pseudomonas aeruginosa strain PA103",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "FAK and p130Cas",
+          "normalized": [
+            "FAK",
+            "p130Cas",
+            "CrkI"
+          ],
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "total cellular levels of activated (phosphorylated) FAK (p-FAKY397)",
+          "page_number": 10
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "failed to disrupt FAK localization to FA sites in Crk-/- and HeLa cells",
+          "page_number": 12
+        }
+      }
+    }
+  }
+]

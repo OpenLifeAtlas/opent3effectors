@@ -1,0 +1,372 @@
+[
+  {
+    "claim_id": "PMC2518712-C1",
+    "paper_id": "PMC2518712",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1083/jcb.200804131",
+    "pmid": "18725540",
+    "pmcid": "PMC2518712",
+    "title": "SopB promotes phosphatidylinositol 3-phosphate formation on Salmonella vacuoles by recruiting Rab5 and Vps34.",
+    "authors": [
+      "Gustavo V. Mallo",
+      "Marianela Espina",
+      "Adam C. Smith",
+      "Mauricio R. Terebiznik",
+      "Ainel Alemán",
+      "B. Brett Finlay",
+      "Lucia E. Rameh",
+      "Sergio Grinstein",
+      "John H. Brumell"
+    ],
+    "journal": "Journal of Cell Biology",
+    "pub_date": "2008-08-01",
+    "pub_year": 2008,
+    "effector_names": ["SopB"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["HeLa cell infection", "live-cell confocal fluorescence microscopy", "[3H]inositol metabolic labeling and anion-exchange HPLC"],
+    "host_targets_or_substrates": ["PI(4,5)P2", "PI(3,4)P2", "PI(3,4,5)P3", "PI(3)P", "PI(4/5)P"],
+    "biochemical_activity_or_function": "Phosphoinositide phosphatase required for PI(4,5)P2 hydrolysis into PI(4/5)P, PI(3,4)P2/PI(3,4,5)P3 accumulation at invasion ruffles, and PI(3)P formation on nascent SCVs",
+    "experimental_methods": ["sopB deletion mutagenesis", "fluorescence biosensor imaging (2FYVE-GFP, PH(Akt)-GFP/RFP)", "[3H]myoinositol HPLC lipid profiling"],
+    "key_claim": "During HeLa cell invasion, Salmonella enterica serovar Typhimurium SopB is required both for PI(3)P recruitment to nascent SCVs and for PI(3,4)P2 and PI(3,4,5)P3 accumulation at invasion ruffles; HPLC shows the main SopB-dependent lipid change is PI(4,5)P2 loss and PI(4/5)P gain (>10-fold greater than PI(3)P), while PI(3,5)P2 is invariant and PI(3,4)P2 and PI(3,4,5)P3 increase rather than decrease.",
+    "quantitative_or_control_evidence": "Live imaging showed 100% of WT-infected cells (50 ruffles, 3 experiments) recruited PH(Akt)-GFP to invasion ruffles versus 0% of sopB mutant-infected cells (19 ruffles, 4 experiments); 2FYVE-GFP quantified on 137 WT SCVs (4 experiments) vs 76 sopB SCVs (3 experiments); HPLC (5 experiments, % of PI): PI(4,5)P2 p=0.0283, PI(4/5)P p=0.178, PI(3)P p=0.441, PI(3,5)P2 p=0.861, PI(3,4)P2 p=0.00435, PI(3,4,5)P3 p=0.0121.",
+    "section_locator": "Results, Figures 1A-E and 2A-G, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2518712",
+      "file_path": "t3epedia/downloads/PMC2518712/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "These fi ndings indicate a strict requirement of SopB for the accumulation of PI(3,4)P 2 and/or PI(3,4,5)P 3 at invasion ruffl es.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the accumulation of PI(3,4,5)P 3 in infected cells was in fact obliterated by omission of SopB.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "SopB",
+          "normalized": ["SopB"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "100% of WT-infected cells (50 ruffl es analyzed in three separate experiments) had recruitment of PH(Akt)-GFP to invasion ruffl es, whereas 0% (19 in four separate experiments) of the sopB mutant",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the bulk of the decrease in PIP 2 was attributable to degradation of PI(4,5)P 2 and not PI(3,4)P 2 or PI(3,5)P 2",
+          "normalized": ["PI(4,5)P2", "PI(3,4)P2", "PI(3,4,5)P3", "PI(3)P", "PI(4/5)P"],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The absolute change in PI(4/5)P measured by HPLC, calculated as a percentage of PI that is generally considered to be invariant, was > 10-fold greater than that of PI(3)P.",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2518712-C2",
+    "paper_id": "PMC2518712",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1083/jcb.200804131",
+    "pmid": "18725540",
+    "pmcid": "PMC2518712",
+    "title": "SopB promotes phosphatidylinositol 3-phosphate formation on Salmonella vacuoles by recruiting Rab5 and Vps34.",
+    "authors": [
+      "Gustavo V. Mallo",
+      "Marianela Espina",
+      "Adam C. Smith",
+      "Mauricio R. Terebiznik",
+      "Ainel Alemán",
+      "B. Brett Finlay",
+      "Lucia E. Rameh",
+      "Sergio Grinstein",
+      "John H. Brumell"
+    ],
+    "journal": "Journal of Cell Biology",
+    "pub_date": "2008-08-01",
+    "pub_year": 2008,
+    "effector_names": ["SopB"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["HeLa cell infection", "pharmacologic PI3-kinase inhibition (LY294002, wortmannin)", "synaptojanin-2-CAAX plasma membrane PI(4,5)P2 depletion", "confocal microscopy", "HPLC"],
+    "host_targets_or_substrates": ["PI(3)P", "PI(3,4)P2", "PI(3,4,5)P3", "PI(4,5)P2"],
+    "biochemical_activity_or_function": "Vacuolar PI(3)P formation is pharmacologically and genetically uncoupled from SopB-dependent PI(3,4)P2/PI(3,4,5)P3 generation at plasma membrane invasion ruffles",
+    "experimental_methods": ["LY294002 (100 μM) and wortmannin (100 nM) treatment", "synaptojanin-2-CAAX transfection", "live-cell confocal microscopy", "HPLC"],
+    "key_claim": "PI(3)P synthesis on SCVs is independent of SopB-driven PI(3,4)P2 and PI(3,4,5)P3 production at invasion ruffles: LY294002 blocks SCV 2FYVE-GFP and cellular PI(3)P increase without preventing ruffle PH(Akt)-GFP or PI(3,4)P2/PI(3,4,5)P3 accumulation, whereas plasma membrane PI(4,5)P2 depletion by synaptojanin-2-CAAX blocks ruffle PH(Akt)-GFP while leaving SCV 2FYVE-GFP recruitment intact.",
+    "quantitative_or_control_evidence": "In the presence of 100 μM LY294002, 100% of WT-infected cells (49 ruffles, 3 experiments) still recruited PH(Akt)-GFP to ruffles while SCV 2FYVE-GFP recruitment was completely blocked (HPLC: 5 experiments); with synaptojanin-2-CAAX, 20 ruffles (3 expts) vs 13 control ruffles (2 expts) were scored for PH(Akt)-GFP and 111 SCVs (3 expts) vs 44 control SCVs (2 expts) for 2FYVE-GFP.",
+    "section_locator": "Results, Figures 3A-E and 4A-J, pages 3-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2518712",
+      "file_path": "t3epedia/downloads/PMC2518712/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "These results demonstrate that the production of PI(3,4)P 2 and/or PI(3,4,5)P 3 at invasion ruffl es is not essential for the production of PI(3)P on the SCV",
+      "fields": {
+        "key_claim": {
+          "target_text": "2FYVE-GFP recruitment to the SCV persisted in PI(4,5)P 2 -depleted cells",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "SopB",
+          "normalized": ["SopB"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "100% of WT infected cells (49 ruffl es analyzed in three separate experiments) had recruitment of PH(Akt)-GFP to invasion ruffl es in the presence of LY294002.",
+          "page_number": 4
+        },
+        "host_targets_or_substrates": {
+          "target_text": "LY294002 treatment also blocked the increase in cellular PI(3)P levels measured by HPLC",
+          "normalized": ["PI(3)P", "PI(3,4)P2", "PI(3,4,5)P3", "PI(4,5)P2"],
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "LY294002 treatment completely blocked the recruitment of 2FYVE-GFP to SCVs",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2518712-C3",
+    "paper_id": "PMC2518712",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1083/jcb.200804131",
+    "pmid": "18725540",
+    "pmcid": "PMC2518712",
+    "title": "SopB promotes phosphatidylinositol 3-phosphate formation on Salmonella vacuoles by recruiting Rab5 and Vps34.",
+    "authors": [
+      "Gustavo V. Mallo",
+      "Marianela Espina",
+      "Adam C. Smith",
+      "Mauricio R. Terebiznik",
+      "Ainel Alemán",
+      "B. Brett Finlay",
+      "Lucia E. Rameh",
+      "Sergio Grinstein",
+      "John H. Brumell"
+    ],
+    "journal": "Journal of Cell Biology",
+    "pub_date": "2008-08-01",
+    "pub_year": 2008,
+    "effector_names": ["SopB"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["HeLa cell siRNA knockdown and infection", "Western blot", "live-cell confocal microscopy"],
+    "host_targets_or_substrates": ["Vps34 (class III PI3-kinase)", "PI(3)P"],
+    "biochemical_activity_or_function": "SopB-dependent PI(3)P synthesis on nascent SCVs requires the host class III PI3-kinase Vps34",
+    "experimental_methods": ["Vps34 siRNA knockdown (200 nM)", "Western blot with tubulin loading control", "live-cell confocal microscopy (1 h)"],
+    "key_claim": "Depletion of the host class III PI3-kinase Vps34 by siRNA abolishes 2FYVE-GFP (PI(3)P) recruitment to Salmonella-containing vacuoles without affecting PH(Akt)-GFP recruitment to invasion ruffles.",
+    "quantitative_or_control_evidence": "Control siRNA (4 experiments, 102 SCVs analyzed) versus Vps34 siRNA (3 experiments, 170 SCVs analyzed); p = 9.52E-09 (Fig. 5F); nontargeting siSTABLE siRNA #1 control and anti-tubulin loading control.",
+    "section_locator": "Results, Figure 5A-F, pages 5 and 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2518712",
+      "file_path": "t3epedia/downloads/PMC2518712/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "However, the recruitment of 2FYVE-GFP to the SCV was abolished in cells depleted of Vps34",
+      "fields": {
+        "key_claim": {
+          "target_text": "the recruitment of 2FYVE-GFP to the SCV was abolished in cells depleted of Vps34",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "SopB",
+          "normalized": ["SopB"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "four separate experiments for control siRNA",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "PI(3)P formation on the SCV is dependent on the expression of Vps34.",
+          "normalized": ["Vps34 (class III PI3-kinase)", "PI(3)P"],
+          "page_number": 5
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Treatment of cells with Vps34 siRNA had no effect on PH(Akt)-GFP recruitment to invasion ruffl es",
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2518712-C4",
+    "paper_id": "PMC2518712",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1083/jcb.200804131",
+    "pmid": "18725540",
+    "pmcid": "PMC2518712",
+    "title": "SopB promotes phosphatidylinositol 3-phosphate formation on Salmonella vacuoles by recruiting Rab5 and Vps34.",
+    "authors": [
+      "Gustavo V. Mallo",
+      "Marianela Espina",
+      "Adam C. Smith",
+      "Mauricio R. Terebiznik",
+      "Ainel Alemán",
+      "B. Brett Finlay",
+      "Lucia E. Rameh",
+      "Sergio Grinstein",
+      "John H. Brumell"
+    ],
+    "journal": "Journal of Cell Biology",
+    "pub_date": "2008-08-01",
+    "pub_year": 2008,
+    "effector_names": ["SopB"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["HeLa cell infection", "spinning disk confocal live imaging", "immunofluorescence colocalization", "pooled Rab5A/B/C siRNA knockdown"],
+    "host_targets_or_substrates": ["Rab5A", "Rab5B", "Rab5C", "PI(3)P"],
+    "biochemical_activity_or_function": "SopB phosphatase activity (requiring Cys462) promotes fusion of docked Rab5-positive vesicles with nascent SCVs, and Rab5 is required for SCV PI(3)P acquisition",
+    "experimental_methods": ["catalytically inactive mutagenesis (C462S)", "genetic complementation (psopB)", "sopE sopE2 control mutant", "spinning disk confocal microscopy", "Rab5A/B/C pooled siRNA knockdown (50 nM each)", "Western blot"],
+    "key_claim": "SopB recruits Rab5-positive vesicles to fuse with nascent SCVs in a manner requiring its catalytic Cys462 phosphatase activity (unaffected by sopE sopE2 deletion), and pooled siRNA silencing of Rab5A/B/C markedly impairs PI(3)P (2FYVE-GFP) acquisition on SCVs.",
+    "quantitative_or_control_evidence": "Rab5 colocalization at 10 min post infection (3 experiments, Fig. 6C): WT vs sopB p=1.77E-05, sopB vs sopB+psopB p=2.56E-05, while sopB+psopB[C462S] failed to complement; pooled Rab5 siRNA depressed Rab5A and Rab5B expression by ≥90% and reduced SCV 2FYVE-GFP colocalization (3 experiments, >100 bacteria/experiment, p=4.26E-04, Fig. 7D).",
+    "section_locator": "Results, Figures 6A-C and 7A-D, pages 5-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2518712",
+      "file_path": "t3epedia/downloads/PMC2518712/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "Rab5-bearing vesicles appeared to dock with these SCVs for extended periods of time but failed to fuse with them",
+      "fields": {
+        "key_claim": {
+          "target_text": "expression of the catalytically inactive mutant of SopB (C462S) did not complement the sopb deletion mutant",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "SopB",
+          "normalized": ["SopB"],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Rab5 recruitment was largely unaffected in cells infected with sopE and sopE2 -defi cient bacteria",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Depletion of Rab5 isoforms also caused a marked decrease in the association of 2FYVE-GFP with the SCV",
+          "normalized": ["Rab5A", "Rab5B", "Rab5C", "PI(3)P"],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "its phosphatase activity is important for Rab5 recruitment to the SCV.",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2518712-C5",
+    "paper_id": "PMC2518712",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1083/jcb.200804131",
+    "pmid": "18725540",
+    "pmcid": "PMC2518712",
+    "title": "SopB promotes phosphatidylinositol 3-phosphate formation on Salmonella vacuoles by recruiting Rab5 and Vps34.",
+    "authors": [
+      "Gustavo V. Mallo",
+      "Marianela Espina",
+      "Adam C. Smith",
+      "Mauricio R. Terebiznik",
+      "Ainel Alemán",
+      "B. Brett Finlay",
+      "Lucia E. Rameh",
+      "Sergio Grinstein",
+      "John H. Brumell"
+    ],
+    "journal": "Journal of Cell Biology",
+    "pub_date": "2008-08-01",
+    "pub_year": 2008,
+    "effector_names": ["SopB"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens"],
+    "assay_systems": ["HeLa cell transfection and infection", "immunofluorescence microscopy", "spinning disk confocal live imaging"],
+    "host_targets_or_substrates": ["PI(4,5)P2", "Rab5", "PI(3)P"],
+    "biochemical_activity_or_function": "Reduction or masking of plasmalemmal PI(4,5)P2 (rather than generation of PI(4)P/PI(5)P products) drives SopB-mediated Rab5 recruitment and PI(3)P formation on SCVs",
+    "experimental_methods": ["synaptojanin-2-CAAX PI(4,5)P2 depletion", "2PH(PLCδ)-GFP PI(4,5)P2 headgroup masking", "PH(PLCδ)-RFP sensor validation", "PX-mCherry and 2FYVE-GFP imaging"],
+    "key_claim": "Depleting plasma membrane PI(4,5)P2 via synaptojanin-2-CAAX significantly increases Rab5A and PI(3)P recruitment to sopB-mutant SCVs, and masking PI(4,5)P2 headgroups with tandem 2PH(PLCδ)-GFP without generating PI(4)P or PI(5)P restores PI(3)P (PX-mCherry) accumulation on sopB-mutant SCVs to levels not significantly different from wild-type.",
+    "quantitative_or_control_evidence": "Rab5A colocalization at 10 min (3 expts, >100 bacteria/expt, Fig. 8A): WT vs sopB p=2.12E-04, sopB vs sopB+Synaptoj2-CAAX p=0.0080; SCV PI(3)P colocalization (Fig. 8B): WT (94 SCVs, 3 expts), sopB (68 SCVs, 3 expts), sopB+Synaptoj2-CAAX (121 SCVs, 5 expts, vs WT p=0.0489), sopB+2PH(PLCδ)-GFP (120 SCVs, 3 expts, vs WT p=0.249).",
+    "section_locator": "Results, Figure 8A-B, pages 7-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2518712",
+      "file_path": "t3epedia/downloads/PMC2518712/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "depletion of PI(4,5)P 2 caused a signifi cant increase in the association of Rab5 with SCVs containing sopB -defi cient bacteria.",
+      "fields": {
+        "key_claim": {
+          "target_text": "PI(3)P accumulation was not signifi cantly different in SCVs containing WT or sopB -defi cient bacteria.",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "SopB",
+          "normalized": ["SopB"],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Salmonella enterica serovar typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "three separate experiments for WT- (94 SCVs analyzed)",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "diminution of available PI(4,5)P 2 without concomitant generation of PI(4)P or PI(5)P mimics the effects of SopB and synaptojanin-2.",
+          "normalized": ["PI(4,5)P2", "Rab5", "PI(3)P"],
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Recruitment of the PI(3)P probe to SCVs containing sopB -defi cient bacteria was partially complemented by depletion of plasmalemmal PI(4,5)P 2",
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

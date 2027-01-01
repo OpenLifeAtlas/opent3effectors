@@ -1,0 +1,855 @@
+[
+  {
+    "claim_id": "PMC59585-C1",
+    "paper_id": "PMC59585",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1186/1471-2180-1-22",
+    "pmid": "11696238",
+    "pmcid": "PMC59585",
+    "title": "The Yersinia YopE and YopH type III effector proteins enhance bacterial proliferation following contact with eukaryotic cells.",
+    "authors": [
+      "Sara Bartra",
+      "Peter Cherepanov",
+      "Åke Forsberg",
+      "Kurt Schesser"
+    ],
+    "journal": "BMC Microbiology",
+    "pub_date": "2001-09-25",
+    "pub_year": 2001,
+    "effector_names": [
+      "YopE"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis YPIII/pIBlEG (yopE::gfp)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "RAW 264.7 macrophage-like cell infection",
+      "in vitro tissue culture media incubation",
+      "flow cytometry"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Single-cell yopE promoter induction (contact-enhanced expression) measured by GFP reporter fluorescence upon eukaryotic cell contact",
+    "experimental_methods": [
+      "flow cytometry",
+      "gfp transcriptional reporter",
+      "Western blot protein check"
+    ],
+    "key_claim": "Contact of Yersinia pseudotuberculosis with RAW 264.7 macrophage-like cells further increases single-cell yopE promoter activity (GFP fluorescence) beyond the induction observed at 37°C in tissue culture media alone.",
+    "quantitative_or_control_evidence": "Figure 2B mean FL1 fluorescence intensity of R1-gated yopE::gfp bacteria: 0 h (26°C: 5.8, 37°C: 6.3, RAW-infected MOI 20: 5.6); 1 h (5.8, 16.8, 10.8); 2 h (7.9, 15.9, 24.4); 3 h (7.2, 13.3, 27.3). 10^4 events per sample.",
+    "section_locator": "Results and Discussion, Figure 2A-B, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC59585",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC59585/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "bacteria incubated at 37°C in tissue culture media alone (Fig. 2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "A further increase in GFP expression was observed in cell-associated bacteria compared to bacteria incubated at 37°C in tissue culture media alone (Fig. 2).",
+          "page_number": 5,
+          "box": {
+            "x": 0.0874,
+            "y": 0.5073,
+            "width": 0.4018,
+            "height": 0.0611
+          },
+          "rects": [
+            {
+              "x": 0.2663,
+              "y": 0.5073,
+              "width": 0.1953,
+              "height": 0.0169
+            },
+            {
+              "x": 0.1532,
+              "y": 0.5221,
+              "width": 0.2947,
+              "height": 0.0169
+            },
+            {
+              "x": 0.1358,
+              "y": 0.5367,
+              "width": 0.3534,
+              "height": 0.0169
+            },
+            {
+              "x": 0.0874,
+              "y": 0.5515,
+              "width": 0.1524,
+              "height": 0.0169
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "yopE",
+          "normalized": [
+            "YopE"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.0874,
+            "y": 0.1067,
+            "width": 0.0795,
+            "height": 0.0169
+          },
+          "rects": [
+            {
+              "x": 0.0874,
+              "y": 0.1067,
+              "width": 0.0795,
+              "height": 0.0169
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "yopE::gfp",
+          "normalized": "Yersinia pseudotuberculosis YPIII/pIBlEG (yopE::gfp)",
+          "page_number": 5,
+          "box": {
+            "x": 0.0874,
+            "y": 0.1067,
+            "width": 0.0795,
+            "height": 0.0169
+          },
+          "rects": [
+            {
+              "x": 0.0874,
+              "y": 0.1067,
+              "width": 0.0795,
+              "height": 0.0169
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "multiplicity of infection (MOI) of 20",
+          "page_number": 6,
+          "box": {
+            "x": 0.6336,
+            "y": 0.8784,
+            "width": 0.2378,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.6336,
+              "y": 0.8784,
+              "width": 0.2378,
+              "height": 0.0164
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC59585-C2",
+    "paper_id": "PMC59585",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1186/1471-2180-1-22",
+    "pmid": "11696238",
+    "pmcid": "PMC59585",
+    "title": "The Yersinia YopE and YopH type III effector proteins enhance bacterial proliferation following contact with eukaryotic cells.",
+    "authors": [
+      "Sara Bartra",
+      "Peter Cherepanov",
+      "Åke Forsberg",
+      "Kurt Schesser"
+    ],
+    "journal": "BMC Microbiology",
+    "pub_date": "2001-09-25",
+    "pub_year": 2001,
+    "effector_names": [
+      "YopB",
+      "Yop effectors"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis YPIII/pIB102 and YPIII/pIB604 (yopB)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "RAW 264.7 macrophage-like cell infection",
+      "HeLa cell infection",
+      "viable CFU plating assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "T3SS translocation-dependent enhancement of bacterial survival and proliferation in association with eukaryotic cells",
+    "experimental_methods": [
+      "viability-based cell culture infection assay",
+      "CFU plating",
+      "translocation-mutant genetics"
+    ],
+    "key_claim": "A functional type III secretion translocation system (intact yopB) consistently increases the 6-hour fold-proliferation of eukaryotic cell-associated Y. pseudotuberculosis by 5- to 30-fold compared to the translocation-deficient yopB mutant in RAW 264.7 and HeLa cells, with no growth-rate difference in media alone.",
+    "quantitative_or_control_evidence": "Consistently 5- to 30-fold higher fold-increase of wild type vs yopB after 6 h. Figure 3 (n=2 independent wells/time point): RAW cells (MOI 0.04) WT 190-fold vs yopB 18-fold; HeLa cells (MOI 0.4) WT 38-fold vs yopB 2-fold.",
+    "section_locator": "Results and Discussion, Figure 3, pages 5 and 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC59585",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC59585/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "the fold-increase of the wild-type strain was consistently 5- to 30-fold higher than the fold-increase of the yopB strain after a 6-hour infection period.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the fold-increase of the wild-type strain was consistently 5- to 30-fold higher than the fold-increase of the yopB strain after a 6-hour infection period.",
+          "page_number": 5,
+          "box": {
+            "x": 0.511,
+            "y": 0.2103,
+            "width": 0.4022,
+            "height": 0.0466
+          },
+          "rects": [
+            {
+              "x": 0.511,
+              "y": 0.2103,
+              "width": 0.4022,
+              "height": 0.0169
+            },
+            {
+              "x": 0.511,
+              "y": 0.2252,
+              "width": 0.4022,
+              "height": 0.0169
+            },
+            {
+              "x": 0.511,
+              "y": 0.24,
+              "width": 0.163,
+              "height": 0.0169
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "yopB",
+          "normalized": [
+            "YopB",
+            "Yop effectors"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.7589,
+            "y": 0.2252,
+            "width": 0.0436,
+            "height": 0.0169
+          },
+          "rects": [
+            {
+              "x": 0.7589,
+              "y": 0.2252,
+              "width": 0.0436,
+              "height": 0.0169
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "YPIII/pIB102 (wild type)",
+          "normalized": "Yersinia pseudotuberculosis YPIII/pIB102 and YPIII/pIB604 (yopB)",
+          "page_number": 9,
+          "box": {
+            "x": 0.511,
+            "y": 0.3439,
+            "width": 0.4018,
+            "height": 0.0317
+          },
+          "rects": [
+            {
+              "x": 0.8089,
+              "y": 0.3439,
+              "width": 0.1039,
+              "height": 0.0169
+            },
+            {
+              "x": 0.511,
+              "y": 0.3588,
+              "width": 0.0905,
+              "height": 0.0169
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "5- to 30-fold higher than the fold-increase of the yopB strain after a 6-hour infection period.",
+          "page_number": 5,
+          "box": {
+            "x": 0.511,
+            "y": 0.2103,
+            "width": 0.4022,
+            "height": 0.0466
+          },
+          "rects": [
+            {
+              "x": 0.8109,
+              "y": 0.2103,
+              "width": 0.1023,
+              "height": 0.0169
+            },
+            {
+              "x": 0.511,
+              "y": 0.2252,
+              "width": 0.4022,
+              "height": 0.0169
+            },
+            {
+              "x": 0.511,
+              "y": 0.24,
+              "width": 0.163,
+              "height": 0.0169
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC59585-C3",
+    "paper_id": "PMC59585",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1186/1471-2180-1-22",
+    "pmid": "11696238",
+    "pmcid": "PMC59585",
+    "title": "The Yersinia YopE and YopH type III effector proteins enhance bacterial proliferation following contact with eukaryotic cells.",
+    "authors": [
+      "Sara Bartra",
+      "Peter Cherepanov",
+      "Åke Forsberg",
+      "Kurt Schesser"
+    ],
+    "journal": "BMC Microbiology",
+    "pub_date": "2001-09-25",
+    "pub_year": 2001,
+    "effector_names": [
+      "YopB"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis YPIII/pIB102 and YPIII/pIB604 (yopB)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "RAW 264.7 macrophage-like cell infection",
+      "SYTO 9/propidium iodide vital staining",
+      "flow cytometry"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Protection of bacterial membrane integrity and viability against macrophage antimicrobial killing via T3SS effector translocation",
+    "experimental_methods": [
+      "SYTO 9/propidium iodide vital dye staining",
+      "flow cytometry",
+      "isopropanol-killed control"
+    ],
+    "key_claim": "SYTO 9/propidium iodide vital staining of bacteria recovered from RAW 264.7 cells after 2 hours shows higher green fluorescence and light scattering in wild-type Y. pseudotuberculosis than in the translocation-deficient yopB mutant, indicating greater viability and membrane integrity.",
+    "quantitative_or_control_evidence": "RAW cells infected at MOI 20 for 2 h (Fig. 4B): median/medium FL1 fluorescence in M1 region was 19 (wild type) vs 10 (yopB); light-scattering quadrant events were 36% (ll) and 42% (ur) for wild type vs 43% (ll) and 37% (ur) for yopB. Live/killed calibration controls (Fig. 4A): 184 (100% live), 99 (50%), 30 (0% live).",
+    "section_locator": "Results and Discussion, Figure 4A-B, pages 5 and 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC59585",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC59585/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "SYTO 9/PI-stained wild-type bacteria recovered from infected RAW cells exhibited higher green fluorescence as well as light scattering properties compared to similarly treated yopB bacteria (Fig. 4b).",
+      "fields": {
+        "key_claim": {
+          "target_text": "SYTO 9/PI-stained wild-type bacteria recovered from infected RAW cells exhibited higher green fluorescence as well as light scattering properties compared to similarly treated yopB bacteria (Fig. 4b).",
+          "page_number": 5,
+          "box": {
+            "x": 0.511,
+            "y": 0.7148,
+            "width": 0.4022,
+            "height": 0.0614
+          },
+          "rects": [
+            {
+              "x": 0.5835,
+              "y": 0.7148,
+              "width": 0.2793,
+              "height": 0.0169
+            },
+            {
+              "x": 0.5457,
+              "y": 0.7297,
+              "width": 0.3392,
+              "height": 0.0169
+            },
+            {
+              "x": 0.5835,
+              "y": 0.7445,
+              "width": 0.3297,
+              "height": 0.0169
+            },
+            {
+              "x": 0.511,
+              "y": 0.7594,
+              "width": 0.3069,
+              "height": 0.0169
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "yopB bacteria",
+          "normalized": [
+            "YopB"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.5792,
+            "y": 0.5664,
+            "width": 0.1067,
+            "height": 0.0169
+          },
+          "rects": [
+            {
+              "x": 0.5792,
+              "y": 0.5664,
+              "width": 0.1067,
+              "height": 0.0169
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "YPIII/pIB102 (wild type)",
+          "normalized": "Yersinia pseudotuberculosis YPIII/pIB102 and YPIII/pIB604 (yopB)",
+          "page_number": 9,
+          "box": {
+            "x": 0.511,
+            "y": 0.3439,
+            "width": 0.4018,
+            "height": 0.0317
+          },
+          "rects": [
+            {
+              "x": 0.8089,
+              "y": 0.3439,
+              "width": 0.1039,
+              "height": 0.0169
+            },
+            {
+              "x": 0.511,
+              "y": 0.3588,
+              "width": 0.0905,
+              "height": 0.0169
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The percentages of the events falling in either the lower left (11) or upper right (ur) quadrants in the light-scattering plots were 36% (11) and 42% (ur) for the wild type and 43% (11) and 37% (ur) for yopB.",
+          "page_number": 8,
+          "box": {
+            "x": 0.0874,
+            "y": 0.8648,
+            "width": 0.8258,
+            "height": 0.03
+          },
+          "rects": [
+            {
+              "x": 0.3423,
+              "y": 0.8648,
+              "width": 0.5708,
+              "height": 0.0164
+            },
+            {
+              "x": 0.0874,
+              "y": 0.8784,
+              "width": 0.8089,
+              "height": 0.0164
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC59585-C4",
+    "paper_id": "PMC59585",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1186/1471-2180-1-22",
+    "pmid": "11696238",
+    "pmcid": "PMC59585",
+    "title": "The Yersinia YopE and YopH type III effector proteins enhance bacterial proliferation following contact with eukaryotic cells.",
+    "authors": [
+      "Sara Bartra",
+      "Peter Cherepanov",
+      "Åke Forsberg",
+      "Kurt Schesser"
+    ],
+    "journal": "BMC Microbiology",
+    "pub_date": "2001-09-25",
+    "pub_year": 2001,
+    "effector_names": [
+      "YopE",
+      "YopH",
+      "YopJ"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis YPIII/pIB102, pIB522 (yopE), pIB29 (yopH), pIB232 (yopJ)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "RAW 264.7 macrophage-like cell infection",
+      "viable CFU plating assay"
+    ],
+    "host_targets_or_substrates": [
+      "host cell cytoskeleton (actin microfilaments, functional pathway)"
+    ],
+    "biochemical_activity_or_function": "YopE and YopH individually enhance bacterial survival and proliferation during macrophage contact, whereas YopJ is dispensable in this assay",
+    "experimental_methods": [
+      "single-effector mutant infection assay",
+      "CFU plating"
+    ],
+    "key_claim": "In RAW 264.7 macrophage-like cells after 6 hours (MOI 1), yopE and yopH mutant strains of Y. pseudotuberculosis show strongly impaired proliferation (4- and 6-fold increases, respectively) relative to wild type (19-fold) and yopJ (22-fold), while yopB shows 1-fold.",
+    "quantitative_or_control_evidence": "Figure 5 (MOI 1, 6 h, n=2 independent wells per strain): WT 19-fold (0 h: 780, 956; 6 h: 19600, 12840 CFU/well), yopB 1-fold (836, 692 -> 656, 635), yopE 4-fold (700, 836 -> 3640, 2440), yopH 6-fold (684, 508 -> 2720, 4240), yopJ 22-fold (520, 452 -> 11880, 9360).",
+    "section_locator": "Results and Discussion, Figure 5, pages 7 and 9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC59585",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC59585/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "The yopE and yopH strains increased by 4- and 6-fold, respectively, after a 6-hour infection period compared to the 19- and 1-fold increases of the wild-type and yopB strains, respectively (Fig. 5).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The yopE and yopH strains increased by 4- and 6-fold, respectively, after a 6-hour infection period compared to the 19- and 1-fold increases of the wild-type and yopB strains, respectively (Fig. 5).",
+          "page_number": 7,
+          "box": {
+            "x": 0.0874,
+            "y": 0.6561,
+            "width": 0.4022,
+            "height": 0.0763
+          },
+          "rects": [
+            {
+              "x": 0.3786,
+              "y": 0.6561,
+              "width": 0.111,
+              "height": 0.0169
+            },
+            {
+              "x": 0.0874,
+              "y": 0.6709,
+              "width": 0.3798,
+              "height": 0.0169
+            },
+            {
+              "x": 0.1114,
+              "y": 0.6858,
+              "width": 0.3782,
+              "height": 0.0169
+            },
+            {
+              "x": 0.0874,
+              "y": 0.7006,
+              "width": 0.3467,
+              "height": 0.0169
+            },
+            {
+              "x": 0.1295,
+              "y": 0.7155,
+              "width": 0.0621,
+              "height": 0.0169
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "yopE and yopH",
+          "normalized": [
+            "YopE",
+            "YopH",
+            "YopJ"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.0874,
+            "y": 0.6561,
+            "width": 0.4022,
+            "height": 0.0317
+          },
+          "rects": [
+            {
+              "x": 0.4121,
+              "y": 0.6561,
+              "width": 0.0775,
+              "height": 0.0169
+            },
+            {
+              "x": 0.0874,
+              "y": 0.6709,
+              "width": 0.0472,
+              "height": 0.0169
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "YPIII/pIB29 (yopH)",
+          "normalized": "Yersinia pseudotuberculosis YPIII/pIB102, pIB522 (yopE), pIB29 (yopH), pIB232 (yopJ)",
+          "page_number": 9,
+          "box": {
+            "x": 0.6592,
+            "y": 0.3736,
+            "width": 0.1528,
+            "height": 0.0169
+          },
+          "rects": [
+            {
+              "x": 0.6592,
+              "y": 0.3736,
+              "width": 0.1528,
+              "height": 0.0169
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "increased by 4- and 6-fold, respectively, after a 6-hour infection period compared to the 19- and 1-fold increases",
+          "page_number": 7,
+          "box": {
+            "x": 0.0874,
+            "y": 0.6709,
+            "width": 0.4022,
+            "height": 0.0466
+          },
+          "rects": [
+            {
+              "x": 0.1823,
+              "y": 0.6709,
+              "width": 0.2848,
+              "height": 0.0169
+            },
+            {
+              "x": 0.1114,
+              "y": 0.6858,
+              "width": 0.3782,
+              "height": 0.0169
+            },
+            {
+              "x": 0.0874,
+              "y": 0.7006,
+              "width": 0.1031,
+              "height": 0.0169
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC59585-C5",
+    "paper_id": "PMC59585",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1186/1471-2180-1-22",
+    "pmid": "11696238",
+    "pmcid": "PMC59585",
+    "title": "The Yersinia YopE and YopH type III effector proteins enhance bacterial proliferation following contact with eukaryotic cells.",
+    "authors": [
+      "Sara Bartra",
+      "Peter Cherepanov",
+      "Åke Forsberg",
+      "Kurt Schesser"
+    ],
+    "journal": "BMC Microbiology",
+    "pub_date": "2001-09-25",
+    "pub_year": 2001,
+    "effector_names": [
+      "YopB",
+      "YopE",
+      "YopH"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis YPIII/pIB102 and YPIII/pIB604 (yopB)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "RAW 264.7 macrophage-like cell infection",
+      "pharmacological cytoskeletal disruption (cytochalasin D)",
+      "viable CFU plating assay"
+    ],
+    "host_targets_or_substrates": [
+      "host cell cytoskeleton"
+    ],
+    "biochemical_activity_or_function": "Functional complementation of T3SS loss by pharmacological disruption of host cell actin cytoskeleton with cytochalasin D",
+    "experimental_methods": [
+      "cytochalasin D pretreatment",
+      "viable CFU plating assay"
+    ],
+    "key_claim": "Pretreating RAW 264.7 cells with 10 µg/ml cytochalasin D rescues the 6-hour proliferation defect of the translocation-deficient yopB mutant to a level exceeding that of wild-type Y. pseudotuberculosis, supporting a cytoskeletal-disruption mechanism for YopE- and YopH-mediated proliferation enhancement.",
+    "quantitative_or_control_evidence": "Figure 6 (MOI 0.2, 6 h, n=2 independent wells): WT fold-increase was 15 (0 µg/mL), 19 (1 µg/mL), and 18 (10 µg/mL cytochalasin D); yopB fold-increase rose from 3 (0 µg/mL) to 8 (1 µg/mL) and 28 (10 µg/mL). Table I Exp #2 (MOI 0.2, 6 h, n=3): WT rose from 39 (±9)-fold to 70 (±14)-fold with 10 µg/ml cytochalasin D.",
+    "section_locator": "Results and Discussion, Figure 6 and Table I, pages 3, 7, and 9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC59585",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC59585/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "using cells treated with 10 µg/ml cytochalasin D, the 6-hour fold-increase of the yopB strain exceeded that of the wild-type strain.",
+      "fields": {
+        "key_claim": {
+          "target_text": "using cells treated with 10 µg/ml cytochalasin D, the 6-hour fold-increase of the yopB strain exceeded that of the wild-type strain.",
+          "page_number": 7,
+          "box": {
+            "x": 0.511,
+            "y": 0.8045,
+            "width": 0.4018,
+            "height": 0.0614
+          },
+          "rects": [
+            {
+              "x": 0.8684,
+              "y": 0.8045,
+              "width": 0.0444,
+              "height": 0.0169
+            },
+            {
+              "x": 0.511,
+              "y": 0.8162,
+              "width": 0.4018,
+              "height": 0.0208
+            },
+            {
+              "x": 0.511,
+              "y": 0.8342,
+              "width": 0.4014,
+              "height": 0.0169
+            },
+            {
+              "x": 0.511,
+              "y": 0.8491,
+              "width": 0.1252,
+              "height": 0.0169
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "yopB strain",
+          "normalized": [
+            "YopB",
+            "YopE",
+            "YopH"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.6615,
+            "y": 0.8342,
+            "width": 0.0921,
+            "height": 0.0169
+          },
+          "rects": [
+            {
+              "x": 0.6615,
+              "y": 0.8342,
+              "width": 0.0921,
+              "height": 0.0169
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "YPIII/pIB102 (wild type)",
+          "normalized": "Yersinia pseudotuberculosis YPIII/pIB102 and YPIII/pIB604 (yopB)",
+          "page_number": 9,
+          "box": {
+            "x": 0.511,
+            "y": 0.3439,
+            "width": 0.4018,
+            "height": 0.0317
+          },
+          "rects": [
+            {
+              "x": 0.8089,
+              "y": 0.3439,
+              "width": 0.1039,
+              "height": 0.0169
+            },
+            {
+              "x": 0.511,
+              "y": 0.3588,
+              "width": 0.0905,
+              "height": 0.0169
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "10 µg/ml cytochalasin D, the 6-hour fold-increase of the yopB strain exceeded that of the wild-type strain.",
+          "page_number": 7,
+          "box": {
+            "x": 0.511,
+            "y": 0.8162,
+            "width": 0.4018,
+            "height": 0.0497
+          },
+          "rects": [
+            {
+              "x": 0.6414,
+              "y": 0.8162,
+              "width": 0.2714,
+              "height": 0.0208
+            },
+            {
+              "x": 0.511,
+              "y": 0.8342,
+              "width": 0.4014,
+              "height": 0.0169
+            },
+            {
+              "x": 0.511,
+              "y": 0.8491,
+              "width": 0.1252,
+              "height": 0.0169
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "cytoskeletal-disruption activity of YopE and YopH",
+          "normalized": [
+            "host cell cytoskeleton"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.511,
+            "y": 0.8936,
+            "width": 0.3069,
+            "height": 0.0169
+          },
+          "rects": [
+            {
+              "x": 0.511,
+              "y": 0.8936,
+              "width": 0.3069,
+              "height": 0.0169
+            }
+          ]
+        }
+      }
+    }
+  }
+]

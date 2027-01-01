@@ -1,0 +1,419 @@
+[
+  {
+    "claim_id": "PMC3121800-C1",
+    "paper_id": "PMC3121800",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1002092",
+    "pmid": "21731489",
+    "pmcid": "PMC3121800",
+    "title": "The lipid transfer protein CERT interacts with the Chlamydia inclusion protein IncD and participates to ER-Chlamydia inclusion membrane contact sites.",
+    "authors": [
+      "Isabelle Derré",
+      "Rachel Swiss",
+      "Hervé Agaisse"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2011-06-23",
+    "pub_year": 2011,
+    "effector_names": [
+      "IncD",
+      "IncE",
+      "IncF"
+    ],
+    "bacterial_species": "Chlamydia trachomatis L2/434/Bu",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293 cell transfection and co-immunoprecipitation",
+      "Chlamydia trachomatis infection of HEK293 cells",
+      "LC-MS/MS affinity proteomics"
+    ],
+    "host_targets_or_substrates": [
+      "CERT"
+    ],
+    "biochemical_activity_or_function": "Inclusion membrane effector protein that specifically binds the host ceramide transfer protein CERT, unlike co-operon proteins IncE and IncF.",
+    "experimental_methods": [
+      "co-immunoprecipitation",
+      "silver staining",
+      "LC-MS/MS",
+      "immunoblotting"
+    ],
+    "key_claim": "Immunoprecipitation of 3xFLAG-CERT from Chlamydia trachomatis-infected HEK293 cells coupled to LC-MS/MS identified the inclusion membrane effector IncD (~15 kDa band), and co-IP confirmed that CERT-GFP binds FLAG-IncD but not GFP alone, FLAG-IncE, or FLAG-IncF.",
+    "quantitative_or_control_evidence": "~15 kDa band specific to transfected/infected sample vs transfected-only and infected-only controls; 2% total lysate input; GFP, 3xFLAG-IncE, and 3xFLAG-IncF negative controls.",
+    "section_locator": "Results, Figure 6B-C, pages 3 and 6; Methods, page 11",
+    "data_accessions_or_code": [
+      "GenBank:CAP03810.1",
+      "GenBank:CAP03811.1",
+      "GenBank:CAP03812.1",
+      "RefSeq:NM_031361.2"
+    ],
+    "provenance": {
+      "id": "prov-PMC3121800-C1",
+      "paper_id": "PMC3121800",
+      "file_path": "t3epedia/downloads/PMC3121800/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "While a CERT-GFP construct (but not GFP alone) co-immuno-precipitated with the FLAG- tagged version of IncD (Figure 6B, IP, lanes 1–2)",
+      "fields": {
+        "key_claim": {
+          "target_text": "Comparative mass- spectrometry analyses of uninfected and infected samples led to the identification of the C. trachomatis effector protein IncD as a potential binding partner for CERT",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "IncD",
+          "normalized": [
+            "IncD",
+            "IncE",
+            "IncF"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis (L2/434/Bu)",
+          "normalized": "Chlamydia trachomatis L2/434/Bu",
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "15 kDa band present in the transfected/ infected samples but not in the transfected or infected only samples",
+          "page_number": 11
+        },
+        "host_targets_or_substrates": {
+          "target_text": "binding partner for CERT",
+          "normalized": [
+            "CERT"
+          ],
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3121800-C2",
+    "paper_id": "PMC3121800",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1002092",
+    "pmid": "21731489",
+    "pmcid": "PMC3121800",
+    "title": "The lipid transfer protein CERT interacts with the Chlamydia inclusion protein IncD and participates to ER-Chlamydia inclusion membrane contact sites.",
+    "authors": [
+      "Isabelle Derré",
+      "Rachel Swiss",
+      "Hervé Agaisse"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2011-06-23",
+    "pub_year": 2011,
+    "effector_names": [
+      "IncD"
+    ],
+    "bacterial_species": "Chlamydia trachomatis L2/434/Bu",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HEK293 cell transfection and co-immunoprecipitation"
+    ],
+    "host_targets_or_substrates": [
+      "CERT PH domain"
+    ],
+    "biochemical_activity_or_function": "Selectively engages the pleckstrin homology (PH) domain of CERT without binding CERT lacking PH or unrelated phosphoinositide-binding domains.",
+    "experimental_methods": [
+      "domain deletion mapping",
+      "co-immunoprecipitation",
+      "immunoblotting"
+    ],
+    "key_claim": "FLAG-tagged IncD co-immunoprecipitated the isolated PH domain of CERT (CERT-PH-GFP) in HEK293 cells, but failed to co-immunoprecipitate CERT lacking the PH domain or the phosphoinositide-binding domains of FAPP1, p40phox (PX), or PLCdelta.",
+    "quantitative_or_control_evidence": "2% total lysate input; negative controls: CERTdeltaPH-GFP, GFP, YFP, FAPP1-PH-YFP, PX-YFP, and PLCdelta-PH-YFP.",
+    "section_locator": "Results, Figure 6B and 6D, pages 3 and 6",
+    "data_accessions_or_code": [
+      "GenBank:CAP03810.1",
+      "RefSeq:NM_031361.2"
+    ],
+    "provenance": {
+      "id": "prov-PMC3121800-C2",
+      "paper_id": "PMC3121800",
+      "file_path": "t3epedia/downloads/PMC3121800/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "a FLAG-tagged version of IncD co-immunoprecipitated with a CERT-PH-GFP fusion protein, but did not co-immunoprecipitate with a CERTDPH-GFP construct lacking the PH domain",
+      "fields": {
+        "key_claim": {
+          "target_text": "the FLAG-tagged version of IncD failed to co-immunoprecipitate the phosphoinositide binding domain of FAPP1 [38], p40phox (PX) [44] or PLCh [45] (Figure 6D).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "IncD",
+          "normalized": [
+            "IncD"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis (L2/434/Bu)",
+          "normalized": "Chlamydia trachomatis L2/434/Bu",
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "A portion of the cell lysate (Right Panel, 2% Total) and the immunoprecipitated proteins (Left Panel, IP)",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "CERT-PH-GFP fusion protein",
+          "normalized": [
+            "CERT PH domain"
+          ],
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3121800-C3",
+    "paper_id": "PMC3121800",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1002092",
+    "pmid": "21731489",
+    "pmcid": "PMC3121800",
+    "title": "The lipid transfer protein CERT interacts with the Chlamydia inclusion protein IncD and participates to ER-Chlamydia inclusion membrane contact sites.",
+    "authors": [
+      "Isabelle Derré",
+      "Rachel Swiss",
+      "Hervé Agaisse"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2011-06-23",
+    "pub_year": 2011,
+    "effector_names": [
+      "IncD"
+    ],
+    "bacterial_species": "Chlamydia trachomatis L2/434/Bu",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro GST pull-down assay",
+      "recombinant protein expression in Escherichia coli BL21(DE3)"
+    ],
+    "host_targets_or_substrates": [
+      "CERT PH domain"
+    ],
+    "biochemical_activity_or_function": "Directly binds the PH domain of CERT in the absence of additional host or bacterial proteins.",
+    "experimental_methods": [
+      "recombinant protein purification",
+      "GST pull-down assay",
+      "immunoblotting"
+    ],
+    "key_claim": "Purified recombinant GST-IncD directly bound purified MBP-CERT-PH (0.2 uM) in an in vitro pull-down assay, whereas immobilized GST alone and MBP alone controls showed no binding.",
+    "quantitative_or_control_evidence": "0.2 uM purified MBP fusion proteins incubated for 2 h at 4 C; GST alone and MBP alone negative controls; anti-MBP and anti-GST input immunoblots.",
+    "section_locator": "Results, Figure 6E, pages 3 and 6; Methods, page 11",
+    "data_accessions_or_code": [
+      "GenBank:CAP03810.1",
+      "RefSeq:NM_031361.2"
+    ],
+    "provenance": {
+      "id": "prov-PMC3121800-C3",
+      "paper_id": "PMC3121800",
+      "file_path": "t3epedia/downloads/PMC3121800/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "the PH domain of CERT interacted strongly with GST-IncD fusion protein, but not with GST alone.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the PH domain of CERT interacted strongly with GST-IncD fusion protein, but not with GST alone.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "GST-IncD",
+          "normalized": [
+            "IncD"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis (L2/434/Bu)",
+          "normalized": "Chlamydia trachomatis L2/434/Bu",
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "incubated with 0.2 mM of the indicated MBP fusion proteins",
+          "page_number": 11
+        },
+        "host_targets_or_substrates": {
+          "target_text": "PH domain of CERT",
+          "normalized": [
+            "CERT PH domain"
+          ],
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3121800-C4",
+    "paper_id": "PMC3121800",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1002092",
+    "pmid": "21731489",
+    "pmcid": "PMC3121800",
+    "title": "The lipid transfer protein CERT interacts with the Chlamydia inclusion protein IncD and participates to ER-Chlamydia inclusion membrane contact sites.",
+    "authors": [
+      "Isabelle Derré",
+      "Rachel Swiss",
+      "Hervé Agaisse"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2011-06-23",
+    "pub_year": 2011,
+    "effector_names": [
+      "IncD",
+      "IncA"
+    ],
+    "bacterial_species": "Chlamydia trachomatis L2/434/Bu",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Chlamydia trachomatis infection of HeLa cells",
+      "immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Localizes to the Chlamydia trachomatis inclusion membrane with fixation-dependent epitope accessibility.",
+    "experimental_methods": [
+      "immunofluorescence microscopy",
+      "PFA-saponin and methanol fixation comparison"
+    ],
+    "key_claim": "Endogenous IncD localized to the Chlamydia trachomatis inclusion membrane alongside IncA in infected HeLa cells at 24 h p.i., appearing on all inclusions after methanol fixation but only a subset after paraformaldehyde-saponin fixation.",
+    "quantitative_or_control_evidence": "24 h infection; 4% PFA with 0.05% saponin vs 5 min ice-cold methanol fixation; IncA co-immunostaining marks all inclusions.",
+    "section_locator": "Results, Figure 7A, pages 5 and 7",
+    "data_accessions_or_code": [
+      "GenBank:CAP03810.1"
+    ],
+    "provenance": {
+      "id": "prov-PMC3121800-C4",
+      "paper_id": "PMC3121800",
+      "file_path": "t3epedia/downloads/PMC3121800/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "When the cells were fixed and permeabilized using methanol, all inclusions were positive for IncA and IncD (Figure 7A, bottom panels).",
+      "fields": {
+        "key_claim": {
+          "target_text": "When the cells were fixed and permeabilized using methanol, all inclusions were positive for IncA and IncD (Figure 7A, bottom panels).",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "IncA and IncD",
+          "normalized": [
+            "IncD",
+            "IncA"
+          ],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis (L2/434/Bu)",
+          "normalized": "Chlamydia trachomatis L2/434/Bu",
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "infected with C. trachomatis for 24 h were fixed and permeabilized using 4% PFA and Saponin",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3121800-C5",
+    "paper_id": "PMC3121800",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1002092",
+    "pmid": "21731489",
+    "pmcid": "PMC3121800",
+    "title": "The lipid transfer protein CERT interacts with the Chlamydia inclusion protein IncD and participates to ER-Chlamydia inclusion membrane contact sites.",
+    "authors": [
+      "Isabelle Derré",
+      "Rachel Swiss",
+      "Hervé Agaisse"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2011-06-23",
+    "pub_year": 2011,
+    "effector_names": [
+      "IncD"
+    ],
+    "bacterial_species": "Chlamydia trachomatis L2/434/Bu",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Chlamydia trachomatis infection of HeLa cells",
+      "immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "CERT"
+    ],
+    "biochemical_activity_or_function": "Co-localizes and co-enriches with endogenous host CERT in discrete inclusion membrane patches/macrodomains.",
+    "experimental_methods": [
+      "immunofluorescence microscopy",
+      "methanol and PFA-saponin fixation"
+    ],
+    "key_claim": "Endogenous IncD and host CERT both localized to the Chlamydia trachomatis inclusion membrane in infected HeLa cells at 24 h p.i. and co-localized in enriched patches, with all CERT patches positive for IncD after methanol fixation.",
+    "quantitative_or_control_evidence": "24 h infection; PFA-saponin and methanol dual fixation conditions; anti-IncD and anti-CERT co-staining with Hoechst DNA stain.",
+    "section_locator": "Results, Figure 7B, pages 6 and 7",
+    "data_accessions_or_code": [
+      "GenBank:CAP03810.1",
+      "RefSeq:NM_031361.2"
+    ],
+    "provenance": {
+      "id": "prov-PMC3121800-C5",
+      "paper_id": "PMC3121800",
+      "file_path": "t3epedia/downloads/PMC3121800/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "CERT localization was patchier than in paraformaldehyde-fixed cells and all patches were positive for both CERT and IncD.",
+      "fields": {
+        "key_claim": {
+          "target_text": "CERT localization was patchier than in paraformaldehyde-fixed cells and all patches were positive for both CERT and IncD.",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "IncD",
+          "normalized": [
+            "IncD"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis (L2/434/Bu)",
+          "normalized": "Chlamydia trachomatis L2/434/Bu",
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "infected with C. trachomatis for 24 h were fixed and permeabilized using 4% PFA and Saponin",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "both CERT and IncD",
+          "normalized": [
+            "CERT"
+          ],
+          "page_number": 6
+        }
+      }
+    }
+  }
+]

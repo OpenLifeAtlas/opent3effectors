@@ -1,0 +1,9 @@
+{
+  "paper_id": "PMC204495",
+  "status": "curated",
+  "verified_records": 5,
+  "rejected_records": 0,
+  "interaction_mode": "pathogen_animal",
+  "contribution_role": "mechanism_enzymology",
+  "notes": "Curated 5 atomic primary_experimental claims for Salmonella enterica serovar Typhimurium 12023s SPI-2 T3SS effector SseG (Golgi envelopment of SCVs, intracellular replication requirement, TGN46 targeting domain aa 88-142, cytoplasmic N-/C-terminal topology and trans-rescue requirements). Because main.pdf (2003 EMBO J) has broken ToUnicode font encoding causing garbled PDF text extraction (control chars/CIDs), official open-access JATS full-text XML was fetched from Europe PMC REST API (main.xml, source_type=xml_text; 0 PDF bounding boxes applicable) and figures/author list were visually cross-checked via rendered main_page*.png. Minor source-paper discrepancies noted: (1) Materials & Methods prints pCLXSN-Arf1T39N-GFP whereas Results and Fig. 4D print Arf1T31N-GFP/ArfT31N (and Fig. 4D legend prints SarT39N vs Sar1T39N); (2) prose reports 84 +/- 6% Golgi association at 8 h while Fig. 2C bar is ~65% and Fig. 2B ~70% at 8 h; (3) prose reports <10-fold increase for sseG mutant while Fig. 4A bar appears slightly above 10-fold (~15-fold). logs.json oa_status=green, download_source=pmc_s3, license=null."
+}

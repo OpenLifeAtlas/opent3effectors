@@ -1,0 +1,456 @@
+[
+  {
+    "claim_id": "PMC4825927-C1",
+    "paper_id": "PMC4825927",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1005552",
+    "pmid": "27058235",
+    "pmcid": "PMC4825927",
+    "title": "The Salmonella Effector Protein SopA Modulates Innate Immune Responses by Targeting TRIM E3 Ligase Family Members.",
+    "authors": [
+      "Jana Kamanova",
+      "Hui Sun",
+      "Maria Lara-Tejero",
+      "Jorge E. Galán"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2016-04-08",
+    "pub_year": 2016,
+    "effector_names": [
+      "SopA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus",
+      "Bos taurus"
+    ],
+    "assay_systems": [
+      "HEK293T cell transient transfection",
+      "HeLa cell lysate tandem affinity purification",
+      "Henle-407 epithelial cell infection",
+      "co-immunoprecipitation"
+    ],
+    "host_targets_or_substrates": [
+      "TRIM56",
+      "TRIM65"
+    ],
+    "biochemical_activity_or_function": "Specifically binds the RING finger domains of host E3 ubiquitin ligases TRIM56 and TRIM65 (not TRIM5, TRIM25, TRIM39, or TRIM62)",
+    "experimental_methods": [
+      "tandem affinity purification and LC-MS/MS",
+      "immunoaffinity purification during infection and LC-MS/MS",
+      "co-immunoprecipitation and Western blotting",
+      "site-directed mutagenesis (TRIM56C24A, TRIM65C15A)"
+    ],
+    "key_claim": "SopA specifically interacts with the host RING-type E3 ubiquitin ligases TRIM65 and TRIM56 (requiring their intact RING finger cysteines, TRIM56C24A and TRIM65C15A), without interacting with the related TRIM family members TRIM5, TRIM25, TRIM39, or TRIM62.",
+    "quantitative_or_control_evidence": "Confirmed by 3 independent co-transfection co-IP experiments (Fig 1A, 1C, 2) and 2 independent S. Typhimurium infection co-IP experiments (Fig 1B) with PipA as specificity control; TRIM56C24A and TRIM65C15A completely abolished SopA binding.",
+    "section_locator": "Results, Figures 1A-C and 2, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC4825927",
+      "file_path": "t3epedia/downloads/PMC4825927/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "SopA specifically interacts with TRIM65 and TRIM56",
+      "fields": {
+        "key_claim": {
+          "target_text": "SopA specifically interacts with TRIM65 and TRIM56",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "SopA",
+          "normalized": [
+            "SopA"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "S. enterica serovar Typhimurium (S. Typhimurium) strains were derived from the wild type strain SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TRIM56 and TRIM65",
+          "normalized": [
+            "TRIM56",
+            "TRIM65"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "SopA did not interact with other related TRIM family members such as TRIM5, TRIM25, TRIM39 or TRIM62",
+          "page_number": 4
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SopA interaction with TRIM56 and TRIM65 requires their RING finger domain",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4825927-C2",
+    "paper_id": "PMC4825927",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1005552",
+    "pmid": "27058235",
+    "pmcid": "PMC4825927",
+    "title": "The Salmonella Effector Protein SopA Modulates Innate Immune Responses by Targeting TRIM E3 Ligase Family Members.",
+    "authors": [
+      "Jana Kamanova",
+      "Hui Sun",
+      "Maria Lara-Tejero",
+      "Jorge E. Galán"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2016-04-08",
+    "pub_year": 2016,
+    "effector_names": [
+      "SopA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus",
+      "Bos taurus"
+    ],
+    "assay_systems": [
+      "in vitro ubiquitination assay (UBE1, UbcH5b, ATP, ubiquitin)",
+      "HEK293T cell transient transfection",
+      "HEK293T cell S. Typhimurium infection"
+    ],
+    "host_targets_or_substrates": [
+      "TRIM65"
+    ],
+    "biochemical_activity_or_function": "HECT-like E3 ubiquitin ligase that enhances non-degradative ubiquitination of TRIM65 in vitro, upon co-expression, and during infection (requiring catalytic cysteine C753)",
+    "experimental_methods": [
+      "in vitro ubiquitination assay",
+      "co-immunoprecipitation and anti-HA/anti-FLAG immunoblotting",
+      "site-directed mutagenesis (SopAC753S, TRIM65C15A, TRIM65T24K)"
+    ],
+    "key_claim": "SopA enhances TRIM65 ubiquitination in vitro (with UBE1 and UbcH5b), in co-transfected HEK293T cells (including autoubiquitination-deficient TRIM65T24K), and during S. Typhimurium infection in a catalytic-cysteine (C753)-dependent manner without reducing TRIM65 protein levels.",
+    "quantitative_or_control_evidence": "Wild-type SopA but not catalytic mutant SopAC753S enhanced ubiquitination of TRIM65 and TRIM65T24K (repeated 2 times in co-transfection, 3 times in infection); TRIM65C15A was not enhanced; TRIM56 autoubiquitination precluded resolving SopA-mediated enhancement (S2A Fig).",
+    "section_locator": "Results, Figures 3A-C, S2A-D, and S3, pages 4-6 and 8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC4825927",
+      "file_path": "t3epedia/downloads/PMC4825927/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "SopA enhances the ubiquitination of TRIM65 in a catalytically-dependent manner",
+      "fields": {
+        "key_claim": {
+          "target_text": "SopA enhances the ubiquitination of TRIM65 in a catalytically-dependent manner",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "SopA",
+          "normalized": [
+            "SopA"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "S. enterica serovar Typhimurium (S. Typhimurium) strains were derived from the wild type strain SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TRIM65",
+          "normalized": [
+            "TRIM65"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "not after infection with a strain expressing the catalytic mutant SopAC753S",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SopA-mediated ubiquitination of TRIM65 does not significantly alter its half-life",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4825927-C3",
+    "paper_id": "PMC4825927",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1005552",
+    "pmid": "27058235",
+    "pmcid": "PMC4825927",
+    "title": "The Salmonella Effector Protein SopA Modulates Innate Immune Responses by Targeting TRIM E3 Ligase Family Members.",
+    "authors": [
+      "Jana Kamanova",
+      "Hui Sun",
+      "Maria Lara-Tejero",
+      "Jorge E. Galán"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2016-04-08",
+    "pub_year": 2016,
+    "effector_names": [
+      "SopA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus",
+      "Bos taurus"
+    ],
+    "assay_systems": [
+      "THP-1 monocytic cell retroviral transduction and infection",
+      "HEK293T cell co-immunoprecipitation",
+      "HEK293T cell IFN-β dual-luciferase reporter assay"
+    ],
+    "host_targets_or_substrates": [
+      "TRIM65",
+      "MDA5"
+    ],
+    "biochemical_activity_or_function": "SopA-targeted TRIM65 binds full-length MDA5 and enhances MDA5-dependent interferon-β promoter activation via its E3 ubiquitin ligase activity (C15-dependent)",
+    "experimental_methods": [
+      "immunoaffinity purification and LC-MS/MS",
+      "co-immunoprecipitation",
+      "dual-luciferase reporter assay (IFN-β promoter)"
+    ],
+    "key_claim": "The SopA target TRIM65 interacts specifically with full-length MDA5 (not RIG-I or MDA5 2CARD alone) and enhances MDA5-stimulated interferon-β promoter expression in an E3-ligase-dependent manner (abolished by TRIM65C15A), without enhancing RIG-I, MAVS, or MDA5 2CARD.",
+    "quantitative_or_control_evidence": "Normalized firefly luciferase vs mock: 10.5 ± 2.9 for MDA5 only, 11.1 ± 4.8 for RIG-I only, 30.6 ± 17.8 for MAVS only, 15.4 ± 3.3 for MDA5(2CARD) only (n = 3 independent experiments; * p < 0.05 vs MDA5-transfected cells for WT TRIM65).",
+    "section_locator": "Results, Figure 4A-F, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC4825927",
+      "file_path": "t3epedia/downloads/PMC4825927/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "TRIM65, through its E3 ubiquitin ligase activity, can enhance the ability of MDA5 to stimulate interferon-β expression",
+      "fields": {
+        "key_claim": {
+          "target_text": "TRIM65, through its E3 ubiquitin ligase activity, can enhance the ability of MDA5 to stimulate interferon-β expression",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "SopA",
+          "normalized": [
+            "SopA"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "S. enterica serovar Typhimurium (S. Typhimurium) strains were derived from the wild type strain SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TRIM65 interacts with MDA5",
+          "normalized": [
+            "TRIM65",
+            "MDA5"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "10.5 ±2.9 for MDA5 only transfected cells",
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "TRIM65 was unable to enhance the ability of full-length RIG-I",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4825927-C4",
+    "paper_id": "PMC4825927",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1005552",
+    "pmid": "27058235",
+    "pmcid": "PMC4825927",
+    "title": "The Salmonella Effector Protein SopA Modulates Innate Immune Responses by Targeting TRIM E3 Ligase Family Members.",
+    "authors": [
+      "Jana Kamanova",
+      "Hui Sun",
+      "Maria Lara-Tejero",
+      "Jorge E. Galán"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2016-04-08",
+    "pub_year": 2016,
+    "effector_names": [
+      "SopA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344 (and effectorless derivative SB2302)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus",
+      "Bos taurus"
+    ],
+    "assay_systems": [
+      "HEK293T cell IFN-β dual-luciferase reporter assay",
+      "primary murine embryonic fibroblast (MEF) S. Typhimurium infection"
+    ],
+    "host_targets_or_substrates": [
+      "TRIM65",
+      "TRIM56",
+      "MDA5",
+      "RIG-I"
+    ],
+    "biochemical_activity_or_function": "Catalytically enhances TRIM65/MDA5- and TRIM56/RIG-I(2CARD)-mediated interferon-β expression during co-expression and T3SS delivery",
+    "experimental_methods": [
+      "dual-luciferase reporter assay (IFN-β promoter)",
+      "qRT-PCR of interferon-β mRNA",
+      "effectorless S. Typhimurium mutant complementation (SopA vs SopAC753S)"
+    ],
+    "key_claim": "Wild-type SopA, but not catalytically inactive SopAC753S, enhances TRIM65/MDA5- and TRIM56/RIG-I(2CARD)-mediated IFN-β promoter activation in HEK293T cells, and T3SS delivery of SopA from an effectorless S. Typhimurium strain (SB2302) significantly increases IFN-β mRNA induction in primary MEFs compared to SopAC753S.",
+    "quantitative_or_control_evidence": "Dual-luciferase assays (n = 3 independent experiments, * p < 0.05) required WT SopA catalytic activity; in primary MEFs 8 hpi, Δeffectors (pSopAwt) induced significantly higher IFN-β mRNA than Δeffectors (pSopAC753S) (p = 0.002, n = 5 independent experiments).",
+    "section_locator": "Results, Figure 5A-D, pages 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC4825927",
+      "file_path": "t3epedia/downloads/PMC4825927/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "SopA significantly increased the ability of TRIM65 (Fig 5A) and TRIM56 (Fig 5B) to stimulate interferon-β expression",
+      "fields": {
+        "key_claim": {
+          "target_text": "SopA significantly increased the ability of TRIM65 (Fig 5A) and TRIM56 (Fig 5B) to stimulate interferon-β expression",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "SopA",
+          "normalized": [
+            "SopA"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "S. enterica serovar Typhimurium (S. Typhimurium) strains were derived from the wild type strain SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344 (and effectorless derivative SB2302)",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TRIM65 (Fig 5A) and TRIM56 (Fig 5B)",
+          "normalized": [
+            "TRIM65",
+            "TRIM56",
+            "MDA5",
+            "RIG-I"
+          ],
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "p = 0.002 (n = 5)",
+          "page_number": 10
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "no enhancement was observed after co-expression of the SopAC753S catalytic mutant",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4825927-C5",
+    "paper_id": "PMC4825927",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1005552",
+    "pmid": "27058235",
+    "pmcid": "PMC4825927",
+    "title": "The Salmonella Effector Protein SopA Modulates Innate Immune Responses by Targeting TRIM E3 Ligase Family Members.",
+    "authors": [
+      "Jana Kamanova",
+      "Hui Sun",
+      "Maria Lara-Tejero",
+      "Jorge E. Galán"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2016-04-08",
+    "pub_year": 2016,
+    "effector_names": [
+      "SopA"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344 (effectorless derivative SB2302)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Mus musculus",
+      "Bos taurus"
+    ],
+    "assay_systems": [
+      "CRISPR/Cas9 TRIM56-KO immortalized MEFs",
+      "C57BL/6 Nramp1+/+ mouse oral infection (cecum qRT-PCR)"
+    ],
+    "host_targets_or_substrates": [
+      "TRIM56"
+    ],
+    "biochemical_activity_or_function": "Requires host TRIM56 to stimulate IFN-β induction in infected MEFs and enhances pro-inflammatory cytokine (KC) expression in the mouse intestine",
+    "experimental_methods": [
+      "CRISPR/Cas9 gene knockout",
+      "in vivo oral mouse infection (10^8 cfu)",
+      "qRT-PCR of IFN-β, KC, and IL1β mRNA"
+    ],
+    "key_claim": "SopA-driven IFN-β induction during S. Typhimurium infection is abrogated in CRISPR/Cas9 TRIM56-deficient MEFs (p = 0.035 in WT MEFs vs p = 0.639 in TRIM56 KO MEFs, n = 7), and oral infection of C57BL/6 Nramp1+/+ mice with effectorless S. Typhimurium expressing SopA significantly elevates intestinal KC mRNA levels relative to the effectorless strain alone.",
+    "quantitative_or_control_evidence": "MEF 8 hpi Δeffectors (pSopAwt) vs Δeffectors (pSopAC753S): p = 0.035 in WT MEFs vs p = 0.639 in TRIM56 KO MEFs (n = 7 each); mouse cecum 72 hpi (n = 6 infected per group, n = 3 uninfected): KC mRNA significantly increased (* p < 0.05, Fig 5F) while IFN-β trend was not statistically significant.",
+    "section_locator": "Results, Figure 5E-F, pages 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC4825927",
+      "file_path": "t3epedia/downloads/PMC4825927/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "target_text": "p = 0.035 while the difference in TRIM56 KO cells was p = 0.639",
+      "fields": {
+        "key_claim": {
+          "target_text": "p = 0.035 while the difference in TRIM56 KO cells was p = 0.639",
+          "page_number": 10
+        },
+        "effector_names": {
+          "target_text": "SopA",
+          "normalized": [
+            "SopA"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "S. enterica serovar Typhimurium (S. Typhimurium) strains were derived from the wild type strain SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344 (effectorless derivative SB2302)",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "TRIM56-deficient (MEF TRIM56 KO)",
+          "normalized": [
+            "TRIM56"
+          ],
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "p = 0.035 while the difference in TRIM56 KO cells was p = 0.639 (n = 7 in each category)",
+          "page_number": 10
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "expression of other pro-inflammatory cytokines was significantly increased in mice",
+          "page_number": 8
+        }
+      }
+    }
+  }
+]

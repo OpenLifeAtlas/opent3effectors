@@ -1,0 +1,531 @@
+[
+  {
+    "claim_id": "PMC3937315-C1",
+    "paper_id": "PMC3937315",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1371/journal.ppat.1003972",
+    "pmid": "24586171",
+    "pmcid": "PMC3937315",
+    "title": "Code-assisted discovery of TAL effector targets in bacterial leaf streak of rice reveals contrast with bacterial blight and a novel susceptibility gene.",
+    "authors": [
+      "Raul A. Cernadas",
+      "Erin L. Doyle",
+      "David O. Niño-Liu",
+      "Katherine E. Wilkins",
+      "Timothy Bancroft",
+      "Li Wang",
+      "Clarice L. Schmidt",
+      "Rico Caldo",
+      "Bing Yang",
+      "Frank F. White",
+      "Dan Nettleton",
+      "Roger P. Wise",
+      "Adam J. Bogdanove"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2014-02-27",
+    "pub_year": 2014,
+    "effector_names": [
+      "TAL effectors",
+      "PthXo1",
+      "PthXo6",
+      "PthXo7"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256; Xanthomonas oryzae pv. oryzae strain PXO99A",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Oryza sativa cv. Nipponbare leaf vacuum infiltration",
+      "Affymetrix GeneChip Rice Genome Array",
+      "RT-PCR"
+    ],
+    "host_targets_or_substrates": [
+      "OsSWEET11",
+      "OsTFX1",
+      "TFIIAgamma1"
+    ],
+    "biochemical_activity_or_function": "Drives pathovar-distinct, T3SS-dependent transcriptional upregulation in rice leaves",
+    "experimental_methods": [
+      "time-course microarray transcriptomics (2-96 h)",
+      "mixed linear model differential expression",
+      "T3SS-deficient mutant RT-PCR (hrcC-, ME7)"
+    ],
+    "key_claim": "X. oryzae pv. oryzicola BLS256 and X. oryzae pv. oryzae PXO99A elicit largely distinct, T3SS-dependent upregulation programs in rice cv. Nipponbare, with only five genes shared relative to mock and none of the previously known Xoo SWEET/TFX1/TFIIAgamma1 susceptibility genes induced by Xoc.",
+    "quantitative_or_control_evidence": "505 genes differed in one or more pairwise comparisons (q <= 0.3, 4 biological replicates across 2, 4, 8, 24, and 96 h): 80 unique to Xoc, 94 unique to Xoo, and 5 shared relative to mock (3 similar, 2 differing between Xoc and Xoo; Fig. 1). All top tested induced genes required T3SS using BLS256hrcC- and PXO99AME7 at 36 h, repeated twice (Fig. 3).",
+    "section_locator": "Results, Figure 1, Figure 2, and Figure 3, pages 3-5",
+    "data_accessions_or_code": [
+      "GEO:GSE16793",
+      "PLEXdb:OS3"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC3937315",
+      "file_path": "t3epedia/downloads/PMC3937315/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Eighty and 94 genes were differentially expressed uniquely in response to Xoc or Xoo, respectively (Figure 1; Table S1 and Table S2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Only five genes were differentially expressed both in response to Xoc and Xoo relative to mock",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "PXO99A TAL effectors, OsSWEET11 (Os08g42350), OsTFXI (Os09g29820), and TFIIAcI (Os01g73890)",
+          "normalized": [
+            "TAL effectors",
+            "PthXo1",
+            "PthXo6",
+            "PthXo7"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "X. oryzae pv. oryzicola BLS256 (Xoc) or X. oryzae pv. oryzae PXO99A",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain BLS256; Xanthomonas oryzae pv. oryzae strain PXO99A",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "four biological replicates for each time point of the study and an estimated false discovery rate of 0.3.",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "OsSWEET11 (Os08g42350), OsTFXI (Os09g29820), and TFIIAcI (Os01g73890)",
+          "normalized": [
+            "OsSWEET11",
+            "OsTFX1",
+            "TFIIAgamma1"
+          ],
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Induction of each gene required bacterial T3S (Figure 3 and [9,10]).",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3937315-C2",
+    "paper_id": "PMC3937315",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1371/journal.ppat.1003972",
+    "pmid": "24586171",
+    "pmcid": "PMC3937315",
+    "title": "Code-assisted discovery of TAL effector targets in bacterial leaf streak of rice reveals contrast with bacterial blight and a novel susceptibility gene.",
+    "authors": [
+      "Raul A. Cernadas",
+      "Erin L. Doyle",
+      "David O. Niño-Liu",
+      "Katherine E. Wilkins",
+      "Timothy Bancroft",
+      "Li Wang",
+      "Clarice L. Schmidt",
+      "Rico Caldo",
+      "Bing Yang",
+      "Frank F. White",
+      "Dan Nettleton",
+      "Roger P. Wise",
+      "Adam J. Bogdanove"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2014-02-27",
+    "pub_year": 2014,
+    "effector_names": [
+      "Tal2g",
+      "Tal2a",
+      "Tal2c",
+      "Tal2d",
+      "Tal3a",
+      "Tal3b",
+      "Tal3c",
+      "Tal4a",
+      "Tal4c",
+      "Tal5a",
+      "Tal6",
+      "Tal7",
+      "Tal8",
+      "Tal9a",
+      "Tal9b",
+      "Tal11a",
+      "Tal1c"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Oryza sativa cv. Nipponbare leaf syringe infiltration",
+      "heterologous Xanthomonas axonopodis pv. glycines EB08 delivery",
+      "RT-PCR"
+    ],
+    "host_targets_or_substrates": [
+      "Os01g52130 (OsSULTR3;6)",
+      "Os06g46500",
+      "Os03g03034",
+      "Os04g49194"
+    ],
+    "biochemical_activity_or_function": "Specifically transactivates predicted rice host promoter targets via modular RVD-DNA recognition",
+    "experimental_methods": [
+      "RVD-based promoter EBE prediction",
+      "tal gene marker-exchange knockout and complementation",
+      "heterologous gain-of-function RT-PCR (48 h)"
+    ],
+    "key_claim": "Loss-of-function Xoc tal knockout mutants (with complementation) and gain-of-function expression in X. axonopodis pv. glycines EB08 experimentally verify 19 of 44 computationally predicted Xoc TAL effector-target gene pairs in rice cv. Nipponbare.",
+    "quantitative_or_control_evidence": "19/44 predicted Xoc TAL effector-target pairs verified as real (Tal2a target verified by gain-of-function only), 20 falsely predicted (not activated by the cognate TAL effector), and 5 undetected by RT-PCR (Table 1; Fig. S1). For each of the 8 multi-effector predicted genes, only one TAL effector activated expression. Note: Table 1 caption prints typo 'BL256' for BLS256.",
+    "section_locator": "Results, Table 1, pages 6-9",
+    "data_accessions_or_code": [
+      "GEO:GSE16793",
+      "PLEXdb:OS3"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC3937315",
+      "file_path": "t3epedia/downloads/PMC3937315/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "The results verified 19 of the 44 predicted Xoc TAL-effector targets as real (Table 1 and Figure S1",
+      "fields": {
+        "key_claim": {
+          "target_text": "The results verified 19 of the 44 predicted Xoc TAL-effector targets as real (Table 1 and Figure S1",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "Tal2g 01g52130 Os.41841.1.S1_at 13.00 9.59 1.3E-06",
+          "normalized": [
+            "Tal2g",
+            "Tal2a",
+            "Tal2c",
+            "Tal2d",
+            "Tal3a",
+            "Tal3b",
+            "Tal3c",
+            "Tal4a",
+            "Tal4c",
+            "Tal5a",
+            "Tal6",
+            "Tal7",
+            "Tal8",
+            "Tal9a",
+            "Tal9b",
+            "Tal11a",
+            "Tal1c"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "X. oryzae pv. oryzicola BLS256",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Another 20 were shown not to be activated by the corresponding TAL effector and are hereafter referred to as falsely predicted targets.",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Tal2g 06g46500 Os.49496.1.S1_at 6.40 6.88 4.3E-08",
+          "normalized": [
+            "Os01g52130 (OsSULTR3;6)",
+            "Os06g46500",
+            "Os03g03034",
+            "Os04g49194"
+          ],
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "test their sufficiency for induction of respective predicted targets, and Xoc tal gene knockout mutants were used to test the requirement",
+          "page_number": 21
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3937315-C3",
+    "paper_id": "PMC3937315",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1371/journal.ppat.1003972",
+    "pmid": "24586171",
+    "pmcid": "PMC3937315",
+    "title": "Code-assisted discovery of TAL effector targets in bacterial leaf streak of rice reveals contrast with bacterial blight and a novel susceptibility gene.",
+    "authors": [
+      "Raul A. Cernadas",
+      "Erin L. Doyle",
+      "David O. Niño-Liu",
+      "Katherine E. Wilkins",
+      "Timothy Bancroft",
+      "Li Wang",
+      "Clarice L. Schmidt",
+      "Rico Caldo",
+      "Bing Yang",
+      "Frank F. White",
+      "Dan Nettleton",
+      "Roger P. Wise",
+      "Adam J. Bogdanove"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2014-02-27",
+    "pub_year": 2014,
+    "effector_names": [
+      "Tal2g"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Oryza sativa cv. Nipponbare leaf syringe infiltration",
+      "bacterial population CFU plating (total vs leaf surface exudate)"
+    ],
+    "host_targets_or_substrates": [
+      "Os01g52130 (OsSULTR3;6)",
+      "Os06g46500"
+    ],
+    "biochemical_activity_or_function": "Major virulence TAL effector required for bacterial leaf streak lesion expansion and bacterial exudation to the leaf surface",
+    "experimental_methods": [
+      "pSM7 homologous-recombination tal knockout screen",
+      "single-gene plasmid complementation (tal2a,c-g)",
+      "lesion length assay (10 dai)",
+      "total vs surface CFU enumeration (7 dai)"
+    ],
+    "key_claim": "Disruption of tal2g in Xoc BLS256 mutant M27 significantly reduces lesion expansion and leaf-surface bacterial exudate (~400-fold) without altering total internal leaf bacterial load, and plasmid-borne tal2g alone (among tal2a,c-g) fully restores virulence and surface exudation.",
+    "quantitative_or_control_evidence": "In Fig. 4C (N = 10, p < 0.01), mutations affecting the tal2f/tal2g region yielded 49-64% of WT lesion expansion. At 10 dai (Fig. 5A, N >= 10, p < 0.01), M27(ev) lesions (~2.0 cm) were shorter than WT (~3.1 cm) and M27(tal2g) (~3.1 cm). At 7 dai (Fig. 5B, N >= 6, p < 0.01), total leaf CFU was unchanged (~8.2 log10 CFU/cm2) while surface exudate dropped nearly 400-fold (~4.2 vs ~6.8 log10 CFU/cm2), fully restored by tal2g; repeated 3 times.",
+    "section_locator": "Results, Figure 4 and Figure 5, pages 9-11",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC3937315",
+      "file_path": "t3epedia/downloads/PMC3937315/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "M27 indeed showed nearly a 400-fold reduction relative to the wild type, and Tal2g on a plasmid fully restored wild-type levels of exudate (Figure 5B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "M27 indeed showed nearly a 400-fold reduction relative to the wild type, and Tal2g on a plasmid fully restored wild-type levels of exudate (Figure 5B).",
+          "page_number": 11
+        },
+        "effector_names": {
+          "target_text": "Only tal2g restored virulence to M27 in the lesion length assay, and it did so fully",
+          "normalized": [
+            "Tal2g"
+          ],
+          "page_number": 10
+        },
+        "bacterial_species": {
+          "target_text": "X. oryzae pv. oryzicola BLS256 (WT)",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the total population of M27 isolated from leaf homogenates at seven days after inoculation was not significantly different from that of the wild type (Figure 5B).",
+          "page_number": 11
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Tal2g is a major virulence factor in bacterial leaf streak that functions both in lesion expansion and exudation of bacteria to the leaf surface.",
+          "page_number": 11
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3937315-C4",
+    "paper_id": "PMC3937315",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1371/journal.ppat.1003972",
+    "pmid": "24586171",
+    "pmcid": "PMC3937315",
+    "title": "Code-assisted discovery of TAL effector targets in bacterial leaf streak of rice reveals contrast with bacterial blight and a novel susceptibility gene.",
+    "authors": [
+      "Raul A. Cernadas",
+      "Erin L. Doyle",
+      "David O. Niño-Liu",
+      "Katherine E. Wilkins",
+      "Timothy Bancroft",
+      "Li Wang",
+      "Clarice L. Schmidt",
+      "Rico Caldo",
+      "Bing Yang",
+      "Frank F. White",
+      "Dan Nettleton",
+      "Roger P. Wise",
+      "Adam J. Bogdanove"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2014-02-27",
+    "pub_year": 2014,
+    "effector_names": [
+      "Tal2g"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Oryza sativa cv. Nipponbare leaf syringe infiltration",
+      "designer TAL effector (dTALE) complementation",
+      "RT-PCR",
+      "lesion length and spatial CFU spread assays"
+    ],
+    "host_targets_or_substrates": [
+      "OsSULTR3;6 (Os01g52130)"
+    ],
+    "biochemical_activity_or_function": "Transactivates the rice sulfate transporter susceptibility gene OsSULTR3;6 (Os01g52130) to promote lesion expansion, surface exudation, and in-leaf spread",
+    "experimental_methods": [
+      "Golden Gate dTALE assembly (dT434, dT436, dT437)",
+      "RT-PCR (48 h)",
+      "lesion expansion assay (10 dai)",
+      "time-course surface and leaf-section CFU enumeration (2, 5, 8, 11 dai)"
+    ],
+    "key_claim": "Two non-overlapping designer TAL effectors (dT436 and dT437) engineered to specifically activate the sulfate transporter gene OsSULTR3;6 (Os01g52130) fully restore lesion expansion, surface exudation, and population spread to the tal2g mutant M27, whereas dT434 targeting the second Tal2g target Os06g46500 does not.",
+    "quantitative_or_control_evidence": "At 10 dai (Fig. 6C, Student's t-test p < 0.01, N >= 10), M27(dT436) (~3.2 cm) and M27(dT437) (~3.5 cm) matched WT (~3.3 cm) and M27(tal2g) (~3.3 cm), whereas M27(dT434) (~1.7 cm) matched M27(ev) (~1.5 cm). At 2-11 dai (Fig. 6E, n = 3 leaves, p < 0.0001), dT437 matched WT/tal2g in surface CFU and Section 3 colonization at day 11 (~3.2 log CFU/section vs nd for ev and dT434). Note: Fig. 6B legend typo prints 'dT436, dT436, or dT437' instead of 'dT434, dT436, or dT437'.",
+    "section_locator": "Results, Figure 6A-E, pages 11-13",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC3937315",
+      "file_path": "t3epedia/downloads/PMC3937315/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "target_text": "In the lesion length assay, dT436 and dT437 each restored full virulence to M27, whereas dT434 made no significant difference (Figure 6C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "In the lesion length assay, dT436 and dT437 each restored full virulence to M27, whereas dT434 made no significant difference (Figure 6C).",
+          "page_number": 11
+        },
+        "effector_names": {
+          "target_text": "OsSULTR3;6 is the relevant Tal2g target",
+          "normalized": [
+            "Tal2g"
+          ],
+          "page_number": 11
+        },
+        "bacterial_species": {
+          "target_text": "X. oryzae pv. oryzicola BLS256 (WT)",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Values labeled with the same letter are not significantly different and those labeled with different letters are (Student",
+          "page_number": 13
+        },
+        "host_targets_or_substrates": {
+          "target_text": "predicted sulfate transporter, OsSULTR3;6 [42]",
+          "normalized": [
+            "OsSULTR3;6 (Os01g52130)"
+          ],
+          "page_number": 11
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "M27 expressing dT437 and M27 expressing Tal2g behaved the same as the wild type",
+          "page_number": 11
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3937315-C5",
+    "paper_id": "PMC3937315",
+    "claim_type": "primary_experimental",
+    "contribution_role": "structure_complex",
+    "doi": "10.1371/journal.ppat.1003972",
+    "pmid": "24586171",
+    "pmcid": "PMC3937315",
+    "title": "Code-assisted discovery of TAL effector targets in bacterial leaf streak of rice reveals contrast with bacterial blight and a novel susceptibility gene.",
+    "authors": [
+      "Raul A. Cernadas",
+      "Erin L. Doyle",
+      "David O. Niño-Liu",
+      "Katherine E. Wilkins",
+      "Timothy Bancroft",
+      "Li Wang",
+      "Clarice L. Schmidt",
+      "Rico Caldo",
+      "Bing Yang",
+      "Frank F. White",
+      "Dan Nettleton",
+      "Roger P. Wise",
+      "Adam J. Bogdanove"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2014-02-27",
+    "pub_year": 2014,
+    "effector_names": [
+      "Tal2g"
+    ],
+    "bacterial_species": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Oryza sativa"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana Agrobacterium-mediated transient GUS reporter assay"
+    ],
+    "host_targets_or_substrates": [
+      "Os01g52130 (OsSULTR3;6) promoter EBE",
+      "Os06g46500 promoter EBE"
+    ],
+    "biochemical_activity_or_function": "Sequence-specific DNA recognition and promoter activation via Tal2g EBEs including rare RVDs SN and YG",
+    "experimental_methods": [
+      "Agrobacterium-mediated transient expression in N. benthamiana",
+      "modified pepper Bs3 promoter GUS fluorometric assay (48 h)"
+    ],
+    "key_claim": "In Agrobacterium-mediated N. benthamiana Bs3-promoter GUS reporter assays, EBEs from both verified Tal2g targets (Os01g52130 and Os06g46500) drive strong, Tal2g-specific reporter activation, whereas three candidate sequences containing mismatches to rare RVDs SN/YG (or the first RVD NN) fail to activate.",
+    "quantitative_or_control_evidence": "GUS activity (pmol 4-MU/min/ug protein, N = 3, repeated twice, Fig. 7B-C): 06g46500 and 01g52130 EBEs induced ~130-145 with tal2g vs background with none/avrBs3 (comparable to native Bs3 induction by avrBs3), whereas 12g36920, 05g10650, and 06g13880 showed background activity with tal2g while remaining strongly inducible by avrBs3 (~100-125).",
+    "section_locator": "Results, Figure 7A-C, pages 11-14",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC3937315",
+      "file_path": "t3epedia/downloads/PMC3937315/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "target_text": "the EBEs from the verified targets of Tal2g resulted in strong and specific induction of the reporter by Tal2g similar to induction of the unamended reporter by AvrBs3 (Figure 7C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the EBEs from the verified targets of Tal2g resulted in strong and specific induction of the reporter by Tal2g similar to induction of the unamended reporter by AvrBs3 (Figure 7C).",
+          "page_number": 13
+        },
+        "effector_names": {
+          "target_text": "Rare RVDs ‘YG’ and ‘SN’ of Tal2g are in bold.",
+          "normalized": [
+            "Tal2g"
+          ],
+          "page_number": 14
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas oryzae pv. oryzicola BLS256",
+          "normalized": "Xanthomonas oryzae pv. oryzicola strain BLS256",
+          "page_number": 14
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Error bars represent standard deviation (N = 3). Experiments were repeated twice with consistent results.",
+          "page_number": 14
+        },
+        "host_targets_or_substrates": {
+          "target_text": "EBEs from the verified Tal2g targets Os01g52130 (OsSULTR3;6) and Os06g46500",
+          "normalized": [
+            "Os01g52130 (OsSULTR3;6) promoter EBE",
+            "Os06g46500 promoter EBE"
+          ],
+          "page_number": 14
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "the observations overall support the assignment of the common RVD specificities for those of the new cognate RVDs",
+          "page_number": 13
+        }
+      }
+    }
+  }
+]

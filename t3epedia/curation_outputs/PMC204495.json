@@ -1,0 +1,431 @@
+[
+  {
+    "claim_id": "PMC204495-C1",
+    "paper_id": "PMC204495",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1093/emboj/cdg517",
+    "pmid": "14517239",
+    "pmcid": "PMC204495",
+    "title": "SseG, a virulence protein that targets Salmonella to the Golgi network.",
+    "authors": [
+      "Suzana P. Salcedo",
+      "David W. Holden"
+    ],
+    "journal": "The EMBO Journal",
+    "pub_date": "2003-10-01",
+    "pub_year": 2003,
+    "effector_names": [
+      "SseG"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell infection",
+      "INT 407 human small intestinal epithelial cell infection",
+      "RAW 264.7 murine macrophage infection",
+      "elicited peritoneal murine macrophage infection",
+      "confocal immunofluorescence microscopy",
+      "transmission electron microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "Golgi network membranes (giantin, GM130, TGN46)"
+    ],
+    "biochemical_activity_or_function": "SPI-2 T3SS effector mediating positioning/envelopment of Salmonella-containing vacuoles (SCVs) by Golgi membranes without SCV–Golgi membrane fusion",
+    "experimental_methods": [
+      "confocal immunofluorescence microscopy",
+      "3D z-stack reconstruction",
+      "transmission electron microscopy"
+    ],
+    "key_claim": "In infected HeLa epithelial cells, developing wild-type Salmonella enterica serovar Typhimurium microcolonies become surrounded by cis- and trans-Golgi membranes (84 ± 6% at 8 h post-invasion), positioned within 50–100 nm of Golgi cisternae without detectable membrane fusion; Golgi association also occurs in INT 407 epithelial cells but not in RAW 264.7 or elicited peritoneal murine macrophages.",
+    "quantitative_or_control_evidence": "84 ± 6% of GFP-expressing wild-type microcolonies associated with Golgi membranes at 8 h after invasion; SCVs frequently within 50–100 nm (and sometimes <50 nm) of Golgi cisternae with no fusion observed across >50 infected cells; absent association with calreticulin, EEA1, transferrin receptor, COPI, or COPII.",
+    "section_locator": "Results ('Salmonella localizes to the Golgi network in epithelial cells'), Figure 1A–C, Figure 2A",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC204495",
+      "oa_status": "green",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC204495/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "target_text": "At 8 h after invasion, 84 ± 6% of microcolonies of GFP‐expressing wild‐type bacteria were associated with Golgi membranes.",
+      "fields": {
+        "key_claim": {
+          "target_text": "SCVs were frequently found within 50–100 nm of Golgi cisternae (Figure 1C), and in some cases less than 50 nm.",
+          "page_number": 1
+        },
+        "effector_names": {
+          "target_text": "SseG",
+          "normalized": [
+            "SseG"
+          ],
+          "page_number": 1
+        },
+        "bacterial_species": {
+          "target_text": "The S.typhimurium strains used in this study were the wild‐type 12023s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023s",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "At 8 h after invasion, 84 ± 6% of microcolonies of GFP‐expressing wild‐type bacteria were associated with Golgi membranes.",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "including giantin and Golgi matrix protein 130 (GM130)",
+          "normalized": [
+            "Golgi network membranes (giantin, GM130, TGN46)"
+          ],
+          "page_number": 1
+        }
+      },
+      "page_number": 1
+    }
+  },
+  {
+    "claim_id": "PMC204495-C2",
+    "paper_id": "PMC204495",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1093/emboj/cdg517",
+    "pmid": "14517239",
+    "pmcid": "PMC204495",
+    "title": "SseG, a virulence protein that targets Salmonella to the Golgi network.",
+    "authors": [
+      "Suzana P. Salcedo",
+      "David W. Holden"
+    ],
+    "journal": "The EMBO Journal",
+    "pub_date": "2003-10-01",
+    "pub_year": 2003,
+    "effector_names": [
+      "SseG",
+      "SseI",
+      "SseJ"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell infection",
+      "bacterial mutant genetic complementation",
+      "confocal immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "SCV membrane (LAMP1)",
+      "Salmonella-induced filaments (Sifs)",
+      "GM130",
+      "TGN46"
+    ],
+    "biochemical_activity_or_function": "SPI-2 T3SS effector required for SCV–Golgi association, localizing to SCVs, Sifs, and Golgi-adjacent puncta",
+    "experimental_methods": [
+      "isogenic mutant infection (ssaV::aphT, sseG::aphT, sseI::pGP704, ΔsseJ)",
+      "plasmid complementation (psseG)",
+      "affinity-purified anti-SseG immunofluorescence"
+    ],
+    "key_claim": "Association of Salmonella-containing vacuoles with the Golgi network requires the SPI-2 T3SS (ssaV) and specifically the effector SseG (sseG mutant phenocopies ssaV with <20% Golgi association over time vs ~80% for wild type, whereas sseI and sseJ mutants match wild type), is restored by wild-type sseG plasmid complementation, and native SseG localizes to LAMP1-positive SCV membranes, Sifs, and peripheral punctate structures adjacent to GM130 and TGN46.",
+    "quantitative_or_control_evidence": "Wild-type Golgi association rises to ~80% over 10 h vs <20% for ssaV at any time point; sseG mutant matches ssaV phenotype while sseI and sseJ match wild type; plasmid psseG restores Golgi association to wild-type level (n=3 independent experiments, ≥50 cells/>100 bacteria scored blind each).",
+    "section_locator": "Results ('Association with the Golgi requires the SPI-2 TTSS effector SseG'), Figure 2A–C, Figure 3A–C",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC204495",
+      "oa_status": "green",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC204495/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "target_text": "Whereas sseJ and sseI mutant strains were indistinguishable from the wild‐type, an sseG mutant strain had a phenotype similar to that of the ssaV mutant (Figure 2A and C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The Golgi‐targeting defect of the sseG mutant could be attributed to a lack of SseG because a plasmid containing the wild‐type sseG allele restored association with the Golgi to the level of the wild‐type strain (Figure 2C).",
+          "page_number": 1
+        },
+        "effector_names": {
+          "target_text": "Whereas sseJ and sseI mutant strains were indistinguishable from the wild‐type, an sseG mutant strain",
+          "normalized": [
+            "SseG",
+            "SseI",
+            "SseJ"
+          ],
+          "page_number": 1
+        },
+        "bacterial_species": {
+          "target_text": "The S.typhimurium strains used in this study were the wild‐type 12023s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023s",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a strain carrying a mutation in ssaV, which is defective for secretion of all SPI‐2 TTSS effector proteins, had a significantly reduced level of association with the Golgi network",
+          "page_number": 1
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SseG co‐localized with LAMP1 in the SCV membrane and on Sifs (Figure 3B).",
+          "page_number": 1
+        }
+      },
+      "page_number": 1
+    }
+  },
+  {
+    "claim_id": "PMC204495-C3",
+    "paper_id": "PMC204495",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1093/emboj/cdg517",
+    "pmid": "14517239",
+    "pmcid": "PMC204495",
+    "title": "SseG, a virulence protein that targets Salmonella to the Golgi network.",
+    "authors": [
+      "Suzana P. Salcedo",
+      "David W. Holden"
+    ],
+    "journal": "The EMBO Journal",
+    "pub_date": "2003-10-01",
+    "pub_year": 2003,
+    "effector_names": [
+      "SseG"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa epithelial cell infection",
+      "gentamicin protection intracellular replication assay",
+      "Brefeldin A pharmacological perturbation",
+      "dominant-negative GTPase transfection (Arf1T31N-GFP, Sar1T39N)"
+    ],
+    "host_targets_or_substrates": [
+      "Golgi network",
+      "Arf1 (COPI pathway)",
+      "Sar1 (COPII pathway)"
+    ],
+    "biochemical_activity_or_function": "Promotes intracellular bacterial replication in epithelial cells by targeting SCVs to a functional Golgi network",
+    "experimental_methods": [
+      "gentamicin protection CFU enumeration (16 h / 2 h)",
+      "microcolony bacterial counting over 9 h",
+      "Brefeldin A treatment (5 μg/ml)",
+      "dominant-negative Arf1T31N-GFP and Sar1T39N expression"
+    ],
+    "key_claim": "SseG and an intact, functional Golgi network are required for intracellular replication of S. Typhimurium in HeLa cells: wild-type and complemented sseG strains increase ~50-fold over 14 h (16 h vs 2 h) versus <10-fold reported for sseG and ssaV mutants, only Golgi-associated wild-type microcolonies expand over 9 h, and disrupting the Golgi with Brefeldin A (5 μg/ml) or expressing dominant-negative Arf1T31N-GFP or Sar1T39N inhibits wild-type bacterial replication.",
+    "quantitative_or_control_evidence": "~50-fold increase for wild-type and psseG-complemented sseG mutant over 14 h (16 h / 2 h ratio) vs <10-fold reported in prose for sseG mutant (similar to ssaV); BFA (5 μg/ml) strongly inhibited wild-type growth while having little effect on ssaV; Arf1T31N-GFP and Sar1T39N reduced cells with >20 bacteria at 12 h without altering internalization (n=3 independent experiments).",
+    "section_locator": "Results ('SseG and an intact Golgi network are required for replication of Salmonella in epithelial cells'), Figure 4A–D",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC204495",
+      "oa_status": "green",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC204495/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "target_text": "The numbers of wild‐type and complemented sseG mutant strains underwent an ∼50‐fold increase over a 14 h period.",
+      "fields": {
+        "key_claim": {
+          "target_text": "BFA strongly inhibited intracellular growth of wild‐type S.typhimurium, but had little effect on numbers of ssaV mutant bacteria (Figure 4C).",
+          "page_number": 1
+        },
+        "effector_names": {
+          "target_text": "complemented sseG mutant",
+          "normalized": [
+            "SseG"
+          ],
+          "page_number": 1
+        },
+        "bacterial_species": {
+          "target_text": "The S.typhimurium strains used in this study were the wild‐type 12023s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023s",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The numbers of wild‐type and complemented sseG mutant strains underwent an ∼50‐fold increase over a 14 h period.",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "an intact and functional Golgi network is required for intracellular replication of S.typhimurium.",
+          "normalized": [
+            "Golgi network",
+            "Arf1 (COPI pathway)",
+            "Sar1 (COPII pathway)"
+          ],
+          "page_number": 1
+        }
+      },
+      "page_number": 1
+    }
+  },
+  {
+    "claim_id": "PMC204495-C4",
+    "paper_id": "PMC204495",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1093/emboj/cdg517",
+    "pmid": "14517239",
+    "pmcid": "PMC204495",
+    "title": "SseG, a virulence protein that targets Salmonella to the Golgi network.",
+    "authors": [
+      "Suzana P. Salcedo",
+      "David W. Holden"
+    ],
+    "journal": "The EMBO Journal",
+    "pub_date": "2003-10-01",
+    "pub_year": 2003,
+    "effector_names": [
+      "SseG"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa cell transient transfection",
+      "Brefeldin A treatment and washout",
+      "nocodazole microtubule depolymerization",
+      "deletion mutagenesis (Δ1–Δ11)"
+    ],
+    "host_targets_or_substrates": [
+      "trans-Golgi network (TGN46)"
+    ],
+    "biochemical_activity_or_function": "Contains an intrinsic 55-amino-acid trans-Golgi network targeting domain (residues 88–142) encompassing HR2 and its C-terminal flanking region",
+    "experimental_methods": [
+      "ectopic myc::SseG expression",
+      "triple-label confocal microscopy",
+      "BFA tubulation kinetics (2–14 min) and 1 h washout",
+      "nocodazole dispersal (5 h)",
+      "N-/C-terminal and internal deletion series (Δ1–Δ11)"
+    ],
+    "key_claim": "Ectopically expressed myc::SseG preferentially localizes to the trans-Golgi network (co-localizing more extensively with TGN46 than giantin, tracking TGN46 tubules during BFA treatment and peripheral stacks after nocodazole), and deletion mapping (Δ1–Δ11) identifies a 55-amino-acid region spanning HR2 and its C-terminal flank (residues 88–142 in Figure 6) that is necessary and sufficient for Golgi targeting.",
+    "quantitative_or_control_evidence": "Δ1–Δ7 (retaining residues 88–142 in Δ7) retain Golgi localization (+), whereas Δ8 (119–229), Δ9 (1–118), Δ10 (75–120), and Δ11 (97–118) completely lose Golgi targeting (-); control myc::SseC and myc::SseD fail to localize to or perturb the Golgi.",
+    "section_locator": "Results ('SseG is a Golgi-targeting protein' and 'The Golgi-targeting domain of SseG'), Figure 5A–D, Figure 6A–C",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC204495",
+      "oa_status": "green",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC204495/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "target_text": "Progressive deletions from the N‐ and C‐termini (Δ1, Δ2, Δ3, Δ4, Δ5, Δ6, Δ7) identified a 55 amino acid region including HR2 that is necessary and sufficient for Golgi targeting of SseG (Figure 6B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "there was a greater degree of co‐localization between myc::SseG and TGN46 than with giantin (Figure 5B).",
+          "page_number": 1
+        },
+        "effector_names": {
+          "target_text": "SseG",
+          "normalized": [
+            "SseG"
+          ],
+          "page_number": 1
+        },
+        "bacterial_species": {
+          "target_text": "The S.typhimurium strains used in this study were the wild‐type 12023s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023s",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Removal of either HR2 (Δ9, Δ10, Δ11) or the region between HR2 and HR3 (Δ8) resulted in a complete loss of Golgi targeting and the mutant proteins were instead redistributed in a punctate manner throughout the cell (Figure 6B and C).",
+          "page_number": 1
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "a 55 amino acid region including HR2 that is necessary and sufficient for Golgi targeting of SseG",
+          "page_number": 1
+        }
+      },
+      "page_number": 1
+    }
+  },
+  {
+    "claim_id": "PMC204495-C5",
+    "paper_id": "PMC204495",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1093/emboj/cdg517",
+    "pmid": "14517239",
+    "pmcid": "PMC204495",
+    "title": "SseG, a virulence protein that targets Salmonella to the Golgi network.",
+    "authors": [
+      "Suzana P. Salcedo",
+      "David W. Holden"
+    ],
+    "journal": "The EMBO Journal",
+    "pub_date": "2003-10-01",
+    "pub_year": 2003,
+    "effector_names": [
+      "SseG"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain 12023s",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "HeLa cell transient transfection",
+      "digitonin selective membrane permeabilization",
+      "trans-complementation infection assay (wild-type, sseG, ssaV)"
+    ],
+    "host_targets_or_substrates": [
+      "Golgi network membranes"
+    ],
+    "biochemical_activity_or_function": "Membrane-spanning topology with cytoplasmically exposed N- and C-terminal domains (consistent with two TMDs, HR1 and HR2) required together with the Golgi-targeting domain and additional SPI-2 effectors to tether SCVs to the Golgi",
+    "experimental_methods": [
+      "digitonin vs Triton X-100 differential permeabilization immunofluorescence",
+      "trans-rescue of sseG and ssaV mutants by ectopic myc::SseG variants"
+    ],
+    "key_claim": "Selective digitonin permeabilization reveals that both the N-terminal (myc) and C-terminal (anti-SseG) domains of Golgi-localized myc::SseG face the cytoplasm (indicating two TMDs, likely HR1 and HR2), and while full-length myc::SseG trans-rescues Golgi localization of the sseG mutant to wild-type levels, Golgi-localized N-/C-terminal truncations (Δ1, Δ4, Δ6) and non-Golgi mutants (Δ8, Δ10) fail to rescue sseG, and full-length myc::SseG cannot rescue the SPI-2-null ssaV mutant.",
+    "quantitative_or_control_evidence": "Luminal GalT epitope is inaccessible after digitonin (25 μg/ml) but labeled after Triton X-100, whereas myc and anti-SseG epitopes are labeled after digitonin; wild-type bacterial Golgi association is unaffected by ectopic myc::SseG variants (no dominant-negative effect); n=3 independent experiments.",
+    "section_locator": "Results ('Topology of SseG and regions required for bacterial association with the Golgi'), Figure 7A–B",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC204495",
+      "oa_status": "green",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC204495/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "target_text": "From this experiment we conclude that both N‐ and C‐terminal domains of Golgi‐associated SseG are exposed on the cytoplasmic face of the membrane.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Ectopically expressed myc::SseG restored Golgi localization of the sseG mutant strain to the level seen with the wild‐type strain (Figure 7B).",
+          "page_number": 1
+        },
+        "effector_names": {
+          "target_text": "myc::SseG",
+          "normalized": [
+            "SseG"
+          ],
+          "page_number": 1
+        },
+        "bacterial_species": {
+          "target_text": "The S.typhimurium strains used in this study were the wild‐type 12023s",
+          "normalized": "Salmonella enterica serovar Typhimurium strain 12023s",
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "However, mutants Δ1, Δ4 and Δ6, which were efficiently Golgi‐localized (Figure 6B), also failed to rescue the sseG mutant phenotype (Figure 7B).",
+          "page_number": 1
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Golgi localization of the ssaV mutant could not be rescued by ectopic expression of SseG (Figure 7B).",
+          "page_number": 1
+        }
+      },
+      "page_number": 1
+    }
+  }
+]

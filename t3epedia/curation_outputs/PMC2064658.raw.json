@@ -1,0 +1,483 @@
+[
+  {
+    "claim_id": "PMC2064658-C1",
+    "paper_id": "PMC2064658",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1083/jcb.200705021",
+    "pmid": "17893247",
+    "pmcid": "PMC2064658",
+    "title": "The type III effector EspF coordinates membrane trafficking by the spatiotemporal activation of two eukaryotic signaling pathways.",
+    "authors": [
+      "Neal M. Alto",
+      "Andrew W. Weflen",
+      "Matthew J. Rardin",
+      "Defne Yarar",
+      "Cheri S. Lazar",
+      "Raffi Tonikian",
+      "Antonius Koller",
+      "Susan S. Taylor",
+      "Charles Boone",
+      "Sachdev S. Sidhu",
+      "Sandra L. Schmid",
+      "Gail A. Hecht",
+      "Jack E. Dixon"
+    ],
+    "journal": "The Journal of Cell Biology",
+    "pub_date": "2007-09-24",
+    "pub_year": 2007,
+    "effector_names": [
+      "EspF"
+    ],
+    "bacterial_species": "enteropathogenic Escherichia coli (EPEC) strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid (mouse embryo cDNA library)",
+      "in_vitro GST pull-down and peptide array",
+      "phage display",
+      "fluorescence polarization",
+      "HEK293A cell transfection and co-IP"
+    ],
+    "host_targets_or_substrates": [
+      "SNX9"
+    ],
+    "biochemical_activity_or_function": "High-specificity SH3-domain ligand binding sorting nexin 9 (SNX9) through repeated RxAPxxP motifs within each proline-rich repeat (PRR).",
+    "experimental_methods": [
+      "yeast two-hybrid",
+      "GST pull-down",
+      "co-immunoprecipitation",
+      "phage display",
+      "peptide array overlay",
+      "fluorescence polarization",
+      "site-directed mutagenesis"
+    ],
+    "key_claim": "EspF selectively binds the SH3 domain (residues 1-111) of SNX9—and not Grb2, Nck1, or Nck2—via a conserved RxAPxxP motif in each PRR domain (KD = 2.2 μM for RPAPPPP), and triple mutation Arg75,122,169→Asp (EspF-D3) abolishes SNX9 interaction.",
+    "quantitative_or_control_evidence": "Y2H screen of 8 million transformants yielded 5 positives including SNX9 (1-111); phage display of 10^10 random dodecapeptides yielded 13 unique peptides from 150 clones defining consensus RxAPxxP; fluorescence polarization KD = 2.2 μM (EspF peptide 69-86, RPAPPPP) vs control; Arg75,122,169→Asp (EspF-D3) abolished SNX9 binding in pull-down and co-IP (Fig 2).",
+    "section_locator": "Results, Figure 1-2, pages 2-4",
+    "data_accessions_or_code": [
+      "GenBank:AP002566",
+      "GenBank:NM_025664",
+      "GI:2865308",
+      "GI:15804211"
+    ],
+    "provenance": {
+      "id": "prov-PMC2064658-C1",
+      "paper_id": "PMC2064658",
+      "file_path": "t3epedia/downloads/PMC2064658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "In support of this conclusion, a dissociation constant of 2.2 μM was experimentally derived from an EspF peptide (RPAPPPP) bound to the SNX9-SH3 domain (Fig. 2 E)",
+      "fields": {
+        "key_claim": {
+          "target_text": "Mutant EspF-D3 failed to bind SNX9 in both in vitro pull-down assays (unpublished data) and coimmunoprecipitation experiments (Fig. 2 F).",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "EPEC EspF",
+          "normalized": [
+            "EspF"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "enteropathogenic Escherichia coli (EPEC)",
+          "normalized": "enteropathogenic Escherichia coli (EPEC) strain E2348/69",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "SNX9-SH3 domain",
+          "normalized": [
+            "SNX9"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a dissociation constant of 2.2 μM was experimentally derived from an EspF peptide (RPAPPPP) bound to the SNX9-SH3 domain",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2064658-C2",
+    "paper_id": "PMC2064658",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1083/jcb.200705021",
+    "pmid": "17893247",
+    "pmcid": "PMC2064658",
+    "title": "The type III effector EspF coordinates membrane trafficking by the spatiotemporal activation of two eukaryotic signaling pathways.",
+    "authors": [
+      "Neal M. Alto",
+      "Andrew W. Weflen",
+      "Matthew J. Rardin",
+      "Defne Yarar",
+      "Cheri S. Lazar",
+      "Raffi Tonikian",
+      "Antonius Koller",
+      "Susan S. Taylor",
+      "Charles Boone",
+      "Sachdev S. Sidhu",
+      "Sandra L. Schmid",
+      "Gail A. Hecht",
+      "Jack E. Dixon"
+    ],
+    "journal": "The Journal of Cell Biology",
+    "pub_date": "2007-09-24",
+    "pub_year": 2007,
+    "effector_names": [
+      "EspF"
+    ],
+    "bacterial_species": "enteropathogenic Escherichia coli (EPEC) strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro pyrene-actin polymerization assay",
+      "HEK293A cell transfection and co-IP"
+    ],
+    "host_targets_or_substrates": [
+      "N-WASP",
+      "SNX9"
+    ],
+    "biochemical_activity_or_function": "Direct activation of N-WASP/Arp2/3-dependent actin assembly via binding to the N-WASP CRIB domain (residues 200-258) independently of SNX9 binding, enabling nucleation of an active SNX9-EspF-N-WASP complex.",
+    "experimental_methods": [
+      "co-immunoprecipitation",
+      "pyrene-actin assembly assay",
+      "GST pull-down complex reconstitution"
+    ],
+    "key_claim": "EspF directly relieves N-WASP autoinhibition by binding its CRIB regulatory domain to activate Arp2/3-dependent actin nucleation (EC50 = 11.8 nM for mini-N-WASP) and nucleates an active SNX9-SH3/EspF/N-WASP complex independently of the RxAPxxP SNX9-binding motif.",
+    "quantitative_or_control_evidence": "Half-maximal activation of mini-N-WASP occurred at 11.8 nM EspFΔ47 (residues 48-206); no actin assembly without N-WASP or Arp2/3; EspF-D3 (100 nM) and EspF + 10 μM GST-SNX9-SH3 both retained mini-N-WASP activation; SH3/EspF beads activated mini-N-WASP whereas SH3 alone, EspF-D3 beads, or GST controls did not (Fig 3C-G).",
+    "section_locator": "Results, Figure 3, pages 4-5",
+    "data_accessions_or_code": [
+      "GenBank:AP002566"
+    ],
+    "provenance": {
+      "id": "prov-PMC2064658-C2",
+      "paper_id": "PMC2064658",
+      "file_path": "t3epedia/downloads/PMC2064658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "EspF potently stimulated mini-N-WASP in a dose-dependent manner and the half-maximal activity of mini-N-WASP occurred at an EspF concentration of 11.8 nM as determined by saturation binding experiments (Fig. 3 C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "these data indicate that EspF can relieve N-WASP autoinhibition through a direct binding interaction with the CRIB regulatory domain.",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "EspF",
+          "normalized": [
+            "EspF"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "enteropathogenic Escherichia coli (EPEC)",
+          "normalized": "enteropathogenic Escherichia coli (EPEC) strain E2348/69",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "N-WASP",
+          "normalized": [
+            "N-WASP"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the half-maximal activity of mini-N-WASP occurred at an EspF concentration of 11.8 nM",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2064658-C3",
+    "paper_id": "PMC2064658",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1083/jcb.200705021",
+    "pmid": "17893247",
+    "pmcid": "PMC2064658",
+    "title": "The type III effector EspF coordinates membrane trafficking by the spatiotemporal activation of two eukaryotic signaling pathways.",
+    "authors": [
+      "Neal M. Alto",
+      "Andrew W. Weflen",
+      "Matthew J. Rardin",
+      "Defne Yarar",
+      "Cheri S. Lazar",
+      "Raffi Tonikian",
+      "Antonius Koller",
+      "Susan S. Taylor",
+      "Charles Boone",
+      "Sachdev S. Sidhu",
+      "Sandra L. Schmid",
+      "Gail A. Hecht",
+      "Jack E. Dixon"
+    ],
+    "journal": "The Journal of Cell Biology",
+    "pub_date": "2007-09-24",
+    "pub_year": 2007,
+    "effector_names": [
+      "EspF"
+    ],
+    "bacterial_species": "enteropathogenic Escherichia coli (EPEC) strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Swiss-3T3 cell transfection (Clc-DsRed) and live-cell dual-color TIR-FM"
+    ],
+    "host_targets_or_substrates": [
+      "SNX9"
+    ],
+    "biochemical_activity_or_function": "SNX9-binding-dependent spatiotemporal retention at budding clathrin-coated pits (CCPs) at the plasma membrane.",
+    "experimental_methods": [
+      "dual-color total internal reflection fluorescence microscopy (TIR-FM)",
+      "time-lapse kymograph analysis"
+    ],
+    "key_claim": "In living Swiss-3T3 cells, EGFP-EspF transiently colocalizes with 92% of clathrin-coated pits and peaks at clathrin departure without altering CCP lifetime, whereas SNX9-binding-deficient EspF-D3 exhibits an approximately fivefold shorter lifetime at endocytic sites.",
+    "quantitative_or_control_evidence": "EGFP-EspF colocalized with 92% (357/388 events, 8 cells) of clathrin structures; clathrin lifetime unchanged (62 ± 4 s, n=60 untransfected vs 64 ± 5 s, n=58 EGFP-EspF); EspF-D3 recruited to 86% (112/130 events, 5 cells) but average lifetime 12.3 ± 5 s (n=108) vs wild-type EspF 68 ± 14.5 s (n=98) (Fig 4).",
+    "section_locator": "Results, Figure 4, pages 4-6",
+    "data_accessions_or_code": [
+      "GenBank:AP002566"
+    ],
+    "provenance": {
+      "id": "prov-PMC2064658-C3",
+      "paper_id": "PMC2064658",
+      "file_path": "t3epedia/downloads/PMC2064658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "The average lifetime of EspF-D3 associated with endocytic sites (12.3 ± 5 s, n = 108 events) was approximately fivefold shorter than wild-type EspF (68 ± 14.5 s, n = 98 events) (Fig. 4 G).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The average lifetime of EspF-D3 associated with endocytic sites (12.3 ± 5 s, n = 108 events) was approximately",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "EGFP-EspF-D3",
+          "normalized": [
+            "EspF"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "enteropathogenic Escherichia coli (EPEC)",
+          "normalized": "enteropathogenic Escherichia coli (EPEC) strain E2348/69",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "interact with SNX9 at the plasma membrane",
+          "normalized": [
+            "SNX9"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "92% (357 of 388 events from 8 cells) of clathrin structures transiently colocalized with EspF",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2064658-C4",
+    "paper_id": "PMC2064658",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1083/jcb.200705021",
+    "pmid": "17893247",
+    "pmcid": "PMC2064658",
+    "title": "The type III effector EspF coordinates membrane trafficking by the spatiotemporal activation of two eukaryotic signaling pathways.",
+    "authors": [
+      "Neal M. Alto",
+      "Andrew W. Weflen",
+      "Matthew J. Rardin",
+      "Defne Yarar",
+      "Cheri S. Lazar",
+      "Raffi Tonikian",
+      "Antonius Koller",
+      "Susan S. Taylor",
+      "Charles Boone",
+      "Sachdev S. Sidhu",
+      "Sandra L. Schmid",
+      "Gail A. Hecht",
+      "Jack E. Dixon"
+    ],
+    "journal": "The Journal of Cell Biology",
+    "pub_date": "2007-09-24",
+    "pub_year": 2007,
+    "effector_names": [
+      "EspF"
+    ],
+    "bacterial_species": "enteropathogenic Escherichia coli (EPEC) strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell transfection",
+      "wide-field fluorescence microscopy",
+      "immunoelectron and thin-section electron microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "SNX9",
+      "N-WASP"
+    ],
+    "biochemical_activity_or_function": "Induces SNX9 BAR-domain-dependent membrane tubulation that precedes and directs recruitment of N-WASP and de novo F-actin nucleation.",
+    "experimental_methods": [
+      "transient transfection",
+      "fluorescence microscopy",
+      "immunoelectron microscopy",
+      "thin-section electron microscopy",
+      "Latrunculin-A actin depolymerization"
+    ],
+    "key_claim": "Coexpression of wild-type EspF with SNX9 induces dense membrane tubule networks (>90% of cotransfected HeLa cells) requiring both the EspF SH3-binding motif and the SNX9 BAR domain, and subsequently recruits N-WASP and triggers de novo F-actin nucleation at those tubules.",
+    "quantitative_or_control_evidence": "Tubule networks observed in >90% of EspF + mCherry-SNX9 cotransfected HeLa cells; abolished by EspF-D3 mutant or SNX9ΔBAR deletion; thin-section EM showed curved tubules and 0.5 μm cell surface invaginations absent in untransfected controls; actin depolymerization did not block tubule formation (Fig 5, Fig 6A-D, Fig S2).",
+    "section_locator": "Results, Figures 5-6, pages 7-9",
+    "data_accessions_or_code": [
+      "GenBank:AP002566"
+    ],
+    "provenance": {
+      "id": "prov-PMC2064658-C4",
+      "paper_id": "PMC2064658",
+      "file_path": "t3epedia/downloads/PMC2064658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "Similar tubular networks were identified in >90% of EspF and SNX9 cotransfected cells and both proteins colocalized at these sites",
+      "fields": {
+        "key_claim": {
+          "target_text": "N-WASP redistributed from the cellular cytoplasm to membrane tubules in EspF-transfected cells (Fig. 6 C) but not in cells expressing mutant EspF-D3 (Fig. 6 D).",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "wild-type EspF",
+          "normalized": [
+            "EspF"
+          ],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "enteropathogenic Escherichia coli (EPEC)",
+          "normalized": "enteropathogenic Escherichia coli (EPEC) strain E2348/69",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "endogenous SNX9",
+          "normalized": [
+            "SNX9"
+          ],
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "in >90% of EspF and SNX9 cotransfected cells",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2064658-C5",
+    "paper_id": "PMC2064658",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1083/jcb.200705021",
+    "pmid": "17893247",
+    "pmcid": "PMC2064658",
+    "title": "The type III effector EspF coordinates membrane trafficking by the spatiotemporal activation of two eukaryotic signaling pathways.",
+    "authors": [
+      "Neal M. Alto",
+      "Andrew W. Weflen",
+      "Matthew J. Rardin",
+      "Defne Yarar",
+      "Cheri S. Lazar",
+      "Raffi Tonikian",
+      "Antonius Koller",
+      "Susan S. Taylor",
+      "Charles Boone",
+      "Sachdev S. Sidhu",
+      "Sandra L. Schmid",
+      "Gail A. Hecht",
+      "Jack E. Dixon"
+    ],
+    "journal": "The Journal of Cell Biology",
+    "pub_date": "2007-09-24",
+    "pub_year": 2007,
+    "effector_names": [
+      "EspF"
+    ],
+    "bacterial_species": "enteropathogenic Escherichia coli (EPEC) strain E2348/69",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "MDCK stable cell line TAP purification and LC-MS/MS",
+      "CaCo2 human intestinal epithelial cell infection",
+      "T84 polarized epithelial cell infection (TER assay)"
+    ],
+    "host_targets_or_substrates": [
+      "SNX9"
+    ],
+    "biochemical_activity_or_function": "Bacterial-delivered EspF induces SNX9 membrane tubulation in polarized human intestinal epithelial cells via its SH3-binding RxAPxxP motif; SNX9 is its major cytoplasmic binding partner in MDCK cells.",
+    "experimental_methods": [
+      "tandem affinity purification (TAP)",
+      "nano-LC-MS/MS",
+      "EPEC infection and trans-complementation",
+      "anti-SNX9 immunofluorescence",
+      "TER barrier assay"
+    ],
+    "key_claim": "TAP-MS identifies canine SNX9 (71 kD) as the major EspF-binding partner in polarized MDCK cells, and during EPEC infection of human CaCo2 cells, bacterially delivered wild-type EspF—but not espF− or SNX9-binding-deficient espF-D3—induces SNX9 membrane tubules.",
+    "quantitative_or_control_evidence": "70 kD band (6 verified canine SNX9 peptides) identified by MS in 2 independent TAP experiments from MDCK cells; CaCo2 infection with wild-type EPEC or espF−(pespF) induced SNX9 tubules whereas espF− and espF−(pespF-D3) did not (expression and T3SS secretion verified by anti-myc immunoblot, Fig 7I); pespF, pespFu/tccp, and pespF-D3 all complemented TER loss in T84 cells (Fig 7A).",
+    "section_locator": "Results, Figure 7, pages 7-10",
+    "data_accessions_or_code": [
+      "GenBank:AP002566"
+    ],
+    "provenance": {
+      "id": "prov-PMC2064658-C5",
+      "paper_id": "PMC2064658",
+      "file_path": "t3epedia/downloads/PMC2064658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "This protein was unambiguously identified as canine SNX9 (MW = 71 kD) by tandem mass spectrometry from two independent experiments",
+      "fields": {
+        "key_claim": {
+          "target_text": "whereas wild-type EPEC induced SNX9 membrane tubules, this phenotype did not occur in espF− mutant EPEC- infected cells (Fig. 7 H).",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "wild-type EPEC",
+          "normalized": [
+            "EspF"
+          ],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "enteropathogenic Escherichia coli (EPEC)",
+          "normalized": "enteropathogenic Escherichia coli (EPEC) strain E2348/69",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "canine SNX9",
+          "normalized": [
+            "SNX9"
+          ],
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "by tandem mass spectrometry from two independent experiments",
+          "page_number": 9
+        }
+      }
+    }
+  }
+]

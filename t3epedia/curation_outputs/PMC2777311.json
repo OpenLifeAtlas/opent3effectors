@@ -1,0 +1,1100 @@
+[
+  {
+    "claim_id": "PMC2777311-C1",
+    "paper_id": "PMC2777311",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1000671",
+    "pmid": "19956712",
+    "pmcid": "PMC2777311",
+    "title": "The Salmonella SPI2 effector SseI mediates long-term systemic infection by modulating host cell migration.",
+    "authors": [
+      "Laura M. McLaughlin",
+      "Gregory R. Govoni",
+      "Christiane Gerke",
+      "Smita Gopinath",
+      "Kaitian Peng",
+      "Grace Laidlaw",
+      "Yueh-Hsiu Chien",
+      "Ha-Won Jeong",
+      "Zhigang Li",
+      "Matthew D. Brown",
+      "David B. Sacks",
+      "Denise Monack"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2009-11-26",
+    "pub_year": 2009,
+    "effector_names": [
+      "SseI"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "129x1/sv J mouse intraperitoneal and oral chronic infection"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "SPI-2 T3SS effector required for maintaining long-term systemic colonization in spleen and liver",
+    "experimental_methods": [
+      "targeted gene deletion",
+      "plasmid complementation",
+      "chronic mouse infection CFU enumeration",
+      "competitive index assay"
+    ],
+    "key_claim": "SseI is required for Salmonella enterica serovar Typhimurium SL1344 to maintain long-term systemic infection in the spleen and liver of 129x1/sv J mice (both IP and oral routes) without affecting Peyer's patch colonization, with \u0394sseI attenuation intensifying from day 30 to day 45 post-infection.",
+    "quantitative_or_control_evidence": "IP infection (6.8x10^3 WT / 6.6x10^3 \u0394sseI cfu, n=5-8 mice/timepoint, Fig. 1A-C): at 30 d, WT was 5.9-fold higher in spleen and 3.7-fold higher in liver than \u0394sseI; at 45 d, 14.2-fold higher in spleen and 30.6-fold higher in liver. By contrast, \u0394sseJ showed constant attenuation (3 d CI_spleen = 0.24\u00b10.07; 30 d CI_spleen = 0.30\u00b10.09) and kanR control \u0394csgDEFG matched WT. Trans-complementation \u0394sseI(psseI) reduced attenuation at 45 d (Fig. 1D-E; plasmid retention 29.3\u00b17.0% spleen, 22.0\u00b17.0% liver), and oral infection (34 d, n=5-6) confirmed lower \u0394sseI CFU in spleen and liver (Fig. 1F; p<0.05/p<0.01, Mann-Whitney U).",
+    "section_locator": "Results, Figure 1A-F, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2777311",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2777311/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "the difference between the WT and DsseI mutant strains increased between 30d and 45d in the spleen (14.2-fold) and liver (30.6-fold), further demonstrating the importance of SseI to maintaining a long-term infection in these tissues (Fig. 1B and 1C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "the difference between the WT and DsseI mutant strains increased between 30d and 45d in the spleen (14.2-fold) and liver (30.6-fold), further demonstrating the importance of SseI to maintaining a long-term infection in these tissues (Fig. 1B and 1C).",
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.2352,
+            "width": 0.3971,
+            "height": 0.0684
+          },
+          "rects": [
+            {
+              "x": 0.7381,
+              "y": 0.2352,
+              "width": 0.1702,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.2479,
+              "width": 0.397,
+              "height": 0.0159
+            },
+            {
+              "x": 0.5114,
+              "y": 0.2616,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.2748,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.2881,
+              "width": 0.185,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "DsseI mutant strains",
+          "normalized": [
+            "SseI"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.65,
+            "y": 0.1557,
+            "width": 0.198,
+            "height": 0.1082
+          },
+          "rects": [
+            {
+              "x": 0.7017,
+              "y": 0.1557,
+              "width": 0.0527,
+              "height": 0.0154
+            },
+            {
+              "x": 0.8096,
+              "y": 0.2214,
+              "width": 0.0384,
+              "height": 0.0159
+            },
+            {
+              "x": 0.65,
+              "y": 0.2485,
+              "width": 0.0442,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. typhimurium SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 11,
+          "box": {
+            "x": 0.526,
+            "y": 0.8219,
+            "width": 0.1377,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.526,
+              "y": 0.8219,
+              "width": 0.1377,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "confirming that this SPI2 effector is required to colonize systemic tissues, independent of the route of infection.",
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.5533,
+            "width": 0.3988,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.6952,
+              "y": 0.5533,
+              "width": 0.2131,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5666,
+              "width": 0.3988,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5798,
+              "width": 0.0613,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "significantly higher than the DsseI mutant at 30d post-infection in the spleen (5.9-fold more WT than DsseI) and liver (3.7-fold) (Fig. 1A\u20131C).",
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.2082,
+            "width": 0.397,
+            "height": 0.0425
+          },
+          "rects": [
+            {
+              "x": 0.5875,
+              "y": 0.2082,
+              "width": 0.3163,
+              "height": 0.0159
+            },
+            {
+              "x": 0.5114,
+              "y": 0.2214,
+              "width": 0.397,
+              "height": 0.0159
+            },
+            {
+              "x": 0.5114,
+              "y": 0.2352,
+              "width": 0.1477,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2777311-C2",
+    "paper_id": "PMC2777311",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1000671",
+    "pmid": "19956712",
+    "pmcid": "PMC2777311",
+    "title": "The Salmonella SPI2 effector SseI mediates long-term systemic infection by modulating host cell migration.",
+    "authors": [
+      "Laura M. McLaughlin",
+      "Gregory R. Govoni",
+      "Christiane Gerke",
+      "Smita Gopinath",
+      "Kaitian Peng",
+      "Grace Laidlaw",
+      "Yueh-Hsiu Chien",
+      "Ha-Won Jeong",
+      "Zhigang Li",
+      "Matthew D. Brown",
+      "David B. Sacks",
+      "Denise Monack"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2009-11-26",
+    "pub_year": 2009,
+    "effector_names": [
+      "SseI"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "GST pull-down from primary BMDM and BMDC lysates",
+      "in vitro binding with purified recombinant proteins",
+      "primary BMDM infection co-IP",
+      "primary BMDM transient transfection"
+    ],
+    "host_targets_or_substrates": [
+      "IQGAP1"
+    ],
+    "biochemical_activity_or_function": "Directly binds the host cytoskeletal/cell migration scaffold IQGAP1 and co-localizes with IQGAP1 and F-actin at the cell periphery",
+    "experimental_methods": [
+      "GST pull-down",
+      "mass spectrometry",
+      "co-immunoprecipitation",
+      "immunoblotting",
+      "confocal fluorescence microscopy"
+    ],
+    "key_claim": "SseI directly and specifically binds host IQGAP1 in vitro and during Salmonella infection of primary macrophages (with no detectable TRIP6 binding in BMDM), and transiently expressed SseI-GFP co-localizes with endogenous IQGAP1 and F-actin at the BMDM periphery.",
+    "quantitative_or_control_evidence": "Mass spectrometry identified the ~200 kDa GST-SseI-bound doublet from BMDM extracts as IQGAP1 (21 of 21 tryptic fragments specific to IQGAP1); purified His-SseI (but not control SPI-2 effector His-PipB) pulled down free IQGAP1 (Fig. 2C-D); anti-CyaA co-IP from BMDM infected with SseI-cya bacteria recovered endogenous IQGAP1 but not TRIP6 (Fig. 2E).",
+    "section_locator": "Results, Figures 2A-E and 3A-B, pages 2-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2777311",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2777311/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "His-tagged SseI (WT) was incubated with GST-IQGAP1 (Fig. 2C) or free IQGAP1 (Fig. 2D), and in both cases SseI and IQGAP1 specifically co-precipitated with one another, indicating that SseI can directly bind IQGAP1 in vitro.",
+      "fields": {
+        "key_claim": {
+          "target_text": "His-tagged SseI (WT) was incubated with GST-IQGAP1 (Fig. 2C) or free IQGAP1 (Fig. 2D), and in both cases SseI and IQGAP1 specifically co-precipitated with one another, indicating that SseI can directly bind IQGAP1 in vitro.",
+          "page_number": 3,
+          "box": {
+            "x": 0.0915,
+            "y": 0.8483,
+            "width": 0.3971,
+            "height": 0.0552
+          },
+          "rects": [
+            {
+              "x": 0.1247,
+              "y": 0.8483,
+              "width": 0.3638,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8616,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8748,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.888,
+              "width": 0.2703,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "His-tagged SseI (WT)",
+          "normalized": [
+            "SseI"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.1247,
+            "y": 0.8483,
+            "width": 0.1407,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.1247,
+              "y": 0.8483,
+              "width": 0.1407,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. typhimurium SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 11,
+          "box": {
+            "x": 0.526,
+            "y": 0.8219,
+            "width": 0.1377,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.526,
+              "y": 0.8219,
+              "width": 0.1377,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "IQGAP1 was specifically co-immunoprecipitated with SseI-cya",
+          "normalized": [
+            "IQGAP1"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.5873,
+            "y": 0.9013,
+            "width": 0.3166,
+            "height": 0.0286
+          },
+          "rects": [
+            {
+              "x": 0.6716,
+              "y": 0.9013,
+              "width": 0.2322,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5873,
+              "y": 0.9145,
+              "width": 0.0905,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "significant co-localization between SseI and IQGAP1 was also detectable at the cell periphery",
+          "page_number": 4,
+          "box": {
+            "x": 0.0915,
+            "y": 0.9012,
+            "width": 0.397,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.1979,
+              "y": 0.9012,
+              "width": 0.2906,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.9145,
+              "width": 0.313,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "IQGAP1 did not co-precipitate with another His-tagged SPI2 secreted effector, PipB",
+          "page_number": 3,
+          "box": {
+            "x": 0.0915,
+            "y": 0.8881,
+            "width": 0.3971,
+            "height": 0.0286
+          },
+          "rects": [
+            {
+              "x": 0.3594,
+              "y": 0.8881,
+              "width": 0.1246,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.9012,
+              "width": 0.3971,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2777311-C3",
+    "paper_id": "PMC2777311",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1000671",
+    "pmid": "19956712",
+    "pmcid": "PMC2777311",
+    "title": "The Salmonella SPI2 effector SseI mediates long-term systemic infection by modulating host cell migration.",
+    "authors": [
+      "Laura M. McLaughlin",
+      "Gregory R. Govoni",
+      "Christiane Gerke",
+      "Smita Gopinath",
+      "Kaitian Peng",
+      "Grace Laidlaw",
+      "Yueh-Hsiu Chien",
+      "Ha-Won Jeong",
+      "Zhigang Li",
+      "Matthew D. Brown",
+      "David B. Sacks",
+      "Denise Monack"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2009-11-26",
+    "pub_year": 2009,
+    "effector_names": [
+      "SseI"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "primary murine BMDM and BMDC transwell migration assays",
+      "IQGAP1-/- primary BMDM infection",
+      "time-lapse microscopy of infected BMDM"
+    ],
+    "host_targets_or_substrates": [
+      "IQGAP1"
+    ],
+    "biochemical_activity_or_function": "Cell-autonomously induces erratic directional reversals and inhibits directed migration of primary macrophages and dendritic cells in an IQGAP1-dependent manner",
+    "experimental_methods": [
+      "time-lapse fluorescence/DIC microscopy",
+      "transwell directed migration assay",
+      "host gene knockout (IQGAP1-/-)",
+      "gentamicin protection assay"
+    ],
+    "key_claim": "SseI causes infected primary macrophages to reverse travel direction more frequently and blocks directed migration of both BMDM (toward heat-killed Salmonella) and BMDC (toward CCL19) in a manner that requires host IQGAP1, without affecting CCR7 levels or intracellular bacterial burden.",
+    "quantitative_or_control_evidence": "Time-lapse (>90\u00b0 reversals, 28 movies, 4 experiments; WT n=82 infected/66 uninfected vs \u0394sseI n=96/75): WT-infected BMDM made more >90\u00b0 turns than \u0394sseI-infected (p<0.001) and uninfected neighbors (p<0.01, Fig. 4A). Transwell migration (MOI 10:1, 22\u00b12% cells infected, 5 experiments BMDM / \u22653 replicates BMDC): WT and \u0394sseI(psseI) inhibited migration (~-5% to -6%) while \u0394sseI migrated (~+9% BMDM, +11% BMDC; Fig. 5A-B). In IQGAP1-/- BMDM (3 experiments), \u0394sseI(psseI) migrated (~+8%) similarly to \u0394sseI (~+9%), with bacterial loads not reduced relative to WT BMDM (Fig. 5C-D).",
+    "section_locator": "Results, Figures 4A-C and 5A-D, pages 4-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2777311",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2777311/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "IQGAP12/2 BMDM infected with the complemented sseI mutant bacterial strain migrated toward the attractant, and the levels of migration were similar to BMDM infected with the DsseI mutant (Fig. 5C), indicating that IQGAP1 is necessary for SseI-dependent regulation of cell migration.",
+      "fields": {
+        "key_claim": {
+          "target_text": "IQGAP12/2 BMDM infected with the complemented sseI mutant bacterial strain migrated toward the attractant, and the levels of migration were similar to BMDM infected with the DsseI mutant (Fig. 5C), indicating that IQGAP1 is necessary for SseI-dependent regulation of cell migration.",
+          "page_number": 5,
+          "box": {
+            "x": 0.5114,
+            "y": 0.6605,
+            "width": 0.397,
+            "height": 0.0711
+          },
+          "rects": [
+            {
+              "x": 0.6591,
+              "y": 0.6605,
+              "width": 0.2492,
+              "height": 0.0182
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6764,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6896,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.7024,
+              "width": 0.397,
+              "height": 0.0159
+            },
+            {
+              "x": 0.5114,
+              "y": 0.7161,
+              "width": 0.3444,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "sseI mutant bacterial strain",
+          "normalized": [
+            "SseI"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.5114,
+            "y": 0.6367,
+            "width": 0.397,
+            "height": 0.0286
+          },
+          "rects": [
+            {
+              "x": 0.7746,
+              "y": 0.6367,
+              "width": 0.1337,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.65,
+              "width": 0.0393,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. typhimurium SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 11,
+          "box": {
+            "x": 0.526,
+            "y": 0.8219,
+            "width": 0.1377,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.526,
+              "y": 0.8219,
+              "width": 0.1377,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "IQGAP1 is necessary for SseI-dependent regulation of cell migration.",
+          "normalized": [
+            "IQGAP1"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.5114,
+            "y": 0.7028,
+            "width": 0.397,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.8359,
+              "y": 0.7028,
+              "width": 0.0725,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.7161,
+              "width": 0.3444,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "BMDC infected with WT bacteria did not migrate toward CCL19, whereas BMDC infected with the DsseI strain did (Fig. 5B).",
+          "page_number": 5,
+          "box": {
+            "x": 0.5114,
+            "y": 0.4209,
+            "width": 0.397,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.4209,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.4337,
+              "width": 0.397,
+              "height": 0.0159
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "cells infected with WT bacteria made significantly more turns that were .90u compared to cells infected with DsseI mutant bacteria",
+          "page_number": 5,
+          "box": {
+            "x": 0.0915,
+            "y": 0.7271,
+            "width": 0.3971,
+            "height": 0.0295
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.7271,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.7383,
+              "width": 0.397,
+              "height": 0.0183
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2777311-C4",
+    "paper_id": "PMC2777311",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1000671",
+    "pmid": "19956712",
+    "pmcid": "PMC2777311",
+    "title": "The Salmonella SPI2 effector SseI mediates long-term systemic infection by modulating host cell migration.",
+    "authors": [
+      "Laura M. McLaughlin",
+      "Gregory R. Govoni",
+      "Christiane Gerke",
+      "Smita Gopinath",
+      "Kaitian Peng",
+      "Grace Laidlaw",
+      "Yueh-Hsiu Chien",
+      "Ha-Won Jeong",
+      "Zhigang Li",
+      "Matthew D. Brown",
+      "David B. Sacks",
+      "Denise Monack"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2009-11-26",
+    "pub_year": 2009,
+    "effector_names": [
+      "SseI"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "in vitro purified protein binding assay",
+      "primary BMDM transwell migration assay",
+      "129x1/sv J mouse IP competitive infection",
+      "RAW264.7 macrophage CyaA translocation assay"
+    ],
+    "host_targets_or_substrates": [
+      "IQGAP1"
+    ],
+    "biochemical_activity_or_function": "Requires conserved C-terminal cysteine C178 (PMT/ToxA-like motif) for migration inhibition and systemic persistence, without affecting IQGAP1 binding or SPI-2 T3SS translocation",
+    "experimental_methods": [
+      "PSI-BLAST sequence analysis",
+      "site-directed mutagenesis",
+      "transwell migration assay",
+      "competitive mouse infection",
+      "CyaA adenylate cyclase translocation assay",
+      "GST pull-down"
+    ],
+    "key_claim": "Mutating conserved cysteine C178 (corresponding to PMT/ToxA C1165) to alanine abolishes SseI-mediated inhibition of BMDM migration and systemic competitive fitness in mice, whereas H216A and D231A retain activity; C178A does not impair IQGAP1 binding or SPI-2 T3SS translocation.",
+    "quantitative_or_control_evidence": "In transwell BMDM migration (Fig. 5A), \u0394sseI(psseIC178A) failed to inhibit (~+8% vs \u0394sseI ~+9%) while H216A (~-7%) and D231A (~-5%) inhibited like WT. In 2-week IP mixed infections (4x10^3 cfu each, n=4-5 mice, Fig. 7B), WT out-competed \u0394sseI(psseIC178A) (spleen CI ~0.17, liver CI ~0.07) similarly to vector \u0394sseI(pACYC184) (spleen ~0.12, liver ~0.10) vs \u0394sseI(psseI) (spleen ~1.1, liver ~0.75; p<0.05 Mann-Whitney U). CyaA translocation in RAW264.7 (6 h, n=3, Fig. 7C) confirmed ssaV-dependent translocation of SseIC178A-cya.",
+    "section_locator": "Results, Figures 2C, 5A, and 7A-C, pages 4 and 7-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2777311",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2777311/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "The WT strain out-competed the DsseI(psseIC178A) strain to the same extent as the DsseI(pACYC184) strain, demonstrating that C178 is critical for SseI function in vivo (Fig. 7B).",
+      "fields": {
+        "key_claim": {
+          "target_text": "The WT strain out-competed the DsseI(psseIC178A) strain to the same extent as the DsseI(pACYC184) strain, demonstrating that C178 is critical for SseI function in vivo (Fig. 7B).",
+          "page_number": 8,
+          "box": {
+            "x": 0.1498,
+            "y": 0.5079,
+            "width": 0.7586,
+            "height": 0.4221
+          },
+          "rects": [
+            {
+              "x": 0.1498,
+              "y": 0.5079,
+              "width": 0.0186,
+              "height": 0.0144
+            },
+            {
+              "x": 0.8129,
+              "y": 0.8879,
+              "width": 0.0955,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5114,
+              "y": 0.9007,
+              "width": 0.3971,
+              "height": 0.0159
+            },
+            {
+              "x": 0.5114,
+              "y": 0.914,
+              "width": 0.397,
+              "height": 0.0159
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "SseIC178A mutant protein",
+          "normalized": [
+            "SseI"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.6623,
+            "y": 0.7412,
+            "width": 0.1712,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.6623,
+              "y": 0.7412,
+              "width": 0.1712,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. typhimurium SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 11,
+          "box": {
+            "x": 0.526,
+            "y": 0.8219,
+            "width": 0.1377,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.526,
+              "y": 0.8219,
+              "width": 0.1377,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "similar binding affinity for IQGAP1 as compared to WT SseI",
+          "normalized": [
+            "IQGAP1"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.5114,
+            "y": 0.7413,
+            "width": 0.397,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.8622,
+              "y": 0.7413,
+              "width": 0.0462,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5114,
+              "y": 0.7546,
+              "width": 0.3416,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The SseIC178A mutant protein was expressed and translocated through the SPI2 T3SS at levels comparable to WT SseI (Fig. 7C)",
+          "page_number": 9,
+          "box": {
+            "x": 0.0915,
+            "y": 0.6078,
+            "width": 0.3971,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.2704,
+              "y": 0.6078,
+              "width": 0.2182,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.6209,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.6342,
+              "width": 0.2111,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "mutation of the conserved H and D residues in SseI (H216A and D231A) did not interfere with SseI-dependent regulation of migration (Fig. 5A).",
+          "page_number": 8,
+          "box": {
+            "x": 0.5114,
+            "y": 0.7946,
+            "width": 0.397,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.7079,
+              "y": 0.7946,
+              "width": 0.2004,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8078,
+              "width": 0.3925,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8212,
+              "width": 0.265,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2777311-C5",
+    "paper_id": "PMC2777311",
+    "claim_type": "primary_experimental",
+    "contribution_role": "first_description_effector",
+    "doi": "10.1371/journal.ppat.1000671",
+    "pmid": "19956712",
+    "pmcid": "PMC2777311",
+    "title": "The Salmonella SPI2 effector SseI mediates long-term systemic infection by modulating host cell migration.",
+    "authors": [
+      "Laura M. McLaughlin",
+      "Gregory R. Govoni",
+      "Christiane Gerke",
+      "Smita Gopinath",
+      "Kaitian Peng",
+      "Grace Laidlaw",
+      "Yueh-Hsiu Chien",
+      "Ha-Won Jeong",
+      "Zhigang Li",
+      "Matthew D. Brown",
+      "David B. Sacks",
+      "Denise Monack"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2009-11-26",
+    "pub_year": 2009,
+    "effector_names": [
+      "SseI"
+    ],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium strain SL1344",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "129x1/sv J mouse in vivo BMDC migration assay",
+      "129x1/sv J mouse splenic immunophenotyping"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Suppresses dendritic cell migration to the spleen in vivo, correlating with reduced splenic DC and CD4+ T cell numbers during infection",
+    "experimental_methods": [
+      "PKH26 cell tracking",
+      "flow cytometry",
+      "in vivo adoptive transfer",
+      "CFU enumeration"
+    ],
+    "key_claim": "SseI suppresses in vivo migration of infected BMDC to the spleen in 129x1/sv J mice, and spleens of mice infected with WT or complemented S. typhimurium contain fewer dendritic cells and CD4+ T cells than \u0394sseI-infected mice at matched bacterial loads (12 d p.i.).",
+    "quantitative_or_control_evidence": "6 h after IP injection of ~5x10^6 PKH26-labeled BMDC (~50% GFP+ infected), \u0394sseI-infected BMDC had a 25% higher in vivo splenic migration index than WT-infected BMDC (p<0.05, Mann-Whitney U, Fig. 8A; mean ~0.22 vs ~0.17). At 12 d p.i. (3-5 mice/group, 3 independent experiments, comparable CFU/g spleen ~10^5, Fig. 8B), \u0394sseI(pACYC184)-infected spleens contained significantly more DC (~1.44x10^7 vs WT ~8.8x10^6 and \u0394sseI(psseI) ~7.9x10^6/g) and CD4+ T cells (~1.84x10^8 vs WT ~8.0x10^7 and \u0394sseI(psseI) ~5.6x10^7/g; p<0.05, Fig. 8C-D).",
+    "section_locator": "Results, Figure 8A-D, pages 9-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2777311",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2777311/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "the numbers of DC and CD4+ T cells in the spleens of DsseI(pACYC184)-infected mice were significantly higher than those of WT(pACYC184)- and DsseI(psseI)-infected mice (Fig. 8C and 8D)",
+      "fields": {
+        "key_claim": {
+          "target_text": "the numbers of DC and CD4+ T cells in the spleens of DsseI(pACYC184)-infected mice were significantly higher than those of WT(pACYC184)- and DsseI(psseI)-infected mice (Fig. 8C and 8D)",
+          "page_number": 9,
+          "box": {
+            "x": 0.5114,
+            "y": 0.8479,
+            "width": 0.3988,
+            "height": 0.0554
+          },
+          "rects": [
+            {
+              "x": 0.8092,
+              "y": 0.8479,
+              "width": 0.1009,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8582,
+              "width": 0.397,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8746,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8874,
+              "width": 0.2766,
+              "height": 0.0159
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "DsseI(pACYC184)-infected mice",
+          "normalized": [
+            "SseI"
+          ],
+          "page_number": 9,
+          "box": {
+            "x": 0.7518,
+            "y": 0.5231,
+            "width": 0.1566,
+            "height": 0.3536
+          },
+          "rects": [
+            {
+              "x": 0.8452,
+              "y": 0.5231,
+              "width": 0.0327,
+              "height": 0.0143
+            },
+            {
+              "x": 0.7518,
+              "y": 0.8608,
+              "width": 0.1566,
+              "height": 0.0159
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "S. typhimurium SL1344",
+          "normalized": "Salmonella enterica serovar Typhimurium strain SL1344",
+          "page_number": 11,
+          "box": {
+            "x": 0.526,
+            "y": 0.8219,
+            "width": 0.1377,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.526,
+              "y": 0.8219,
+              "width": 0.1377,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "our data demonstrated that SseI suppressed DC migration in vivo",
+          "page_number": 10,
+          "box": {
+            "x": 0.0915,
+            "y": 0.7954,
+            "width": 0.3971,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.1569,
+              "y": 0.7954,
+              "width": 0.3317,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8087,
+              "width": 0.1151,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the migration index obtained with DsseI-infected BMDC was significantly higher (25% increase) than the migration index obtained with WT-infected BMDC (Fig. 8A; p,0.05).",
+          "page_number": 9,
+          "box": {
+            "x": 0.7342,
+            "y": 0.7145,
+            "width": 0.0591,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.7342,
+              "y": 0.7145,
+              "width": 0.0591,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  }
+]

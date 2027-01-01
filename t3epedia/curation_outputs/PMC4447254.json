@@ -1,0 +1,1158 @@
+[
+  {
+    "claim_id": "PMC4447254-C1",
+    "paper_id": "PMC4447254",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1128/mbio.02567-14",
+    "pmid": "26015503",
+    "pmcid": "PMC4447254",
+    "title": "Escape of Actively Secreting Shigella flexneri from ATG8/LC3-Positive Vacuoles Formed during Cell-To-Cell Spread Is Facilitated by IcsB and VirA",
+    "authors": [
+      "François-Xavier Campbell-Valois",
+      "Martin Sachse",
+      "Philippe J. Sansonetti",
+      "Claude Parsot"
+    ],
+    "journal": "mBio",
+    "pub_date": "2015-05-26",
+    "pub_year": 2015,
+    "effector_names": [
+      "IcsB",
+      "VirA"
+    ],
+    "bacterial_species": "Shigella flexneri 5a strain M90T-Sm",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "human colonic epithelial TC7 cell infection",
+      "confocal immunofluorescence microscopy",
+      "TSAR fluorescence reporter (pTSAR1Ud2.1)"
+    ],
+    "host_targets_or_substrates": [
+      "ATG8/LC3"
+    ],
+    "biochemical_activity_or_function": "Restricts ATG8/LC3 association with actively secreting bacteria retained in secondary vacuoles during cell-to-cell spread",
+    "experimental_methods": [
+      "allelic exchange mutagenesis",
+      "confocal microscopy",
+      "immunofluorescence",
+      "TSAR secretion reporter",
+      "one-way ANOVA with Bonferroni posttests"
+    ],
+    "key_claim": "At 240 min postchallenge in human colonic epithelial TC7 cells, ATG8/LC3 is recruited predominantly around actively or recently secreting (TSAR-positive and IpaB-positive) Shigella flexneri bacteria rather than non-secreting cytosolic bacteria, and loss of icsB or virA increases LC3 association within the secreting subpopulation.",
+    "quantitative_or_control_evidence": "LC3 labeling on ≥3 sides of total intracellular bacteria: WT 15.8 ± 6.2%, icsB 24.8 ± 8.7%, virA 35.1 ± 4.5% (n ≥ 10); 30 to 60% of TSAR-positive bacteria associated with LC3; among IpaB-positive bacteria, LC3 labeling increased from WT 37.2 ± 3.4% to icsB 49.7 ± 10.4% and virA 61.3 ± 9.9% (n ≥ 3); LC3 labeling associated with IpaB-positive (95%) rather than IpaB-negative (<6%) bacteria; spreading-deficient icsA, icsA icsB, and icsA virA controls showed scarce, rarely colocalizing IpaB and LC3 labeling at 240 min PC.",
+    "section_locator": "Results, Figure 1A-B, page 2 (and Figure S1A)",
+    "data_accessions_or_code": [
+      "GenBank:CM001474.1",
+      "GenBank:AL391753.1"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC4447254",
+      "license": "CC BY-NC-SA",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4447254/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "for the two mutants, the frequency of LC3-positive bacteria was increased in the subpopulation of TSAR-positive, but not TSAR-negative, bacteria.",
+      "fields": {
+        "key_claim": {
+          "target_text": "for the two mutants, the frequency of LC3-positive bacteria was increased in the subpopulation of TSAR-positive, but not TSAR-negative, bacteria.",
+          "page_number": 2,
+          "box": {
+            "x": 0.5933,
+            "y": 0.5629,
+            "width": 0.3567,
+            "height": 0.0447
+          },
+          "rects": [
+            {
+              "x": 0.6963,
+              "y": 0.5629,
+              "width": 0.2537,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5933,
+              "y": 0.577,
+              "width": 0.3515,
+              "height": 0.0307
+            },
+            {
+              "x": 0.6027,
+              "y": 0.591,
+              "width": 0.2174,
+              "height": 0.0166
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "icsB (24.8  8.7%), and virA(35.1  4.5%)",
+          "normalized": [
+            "IcsB",
+            "VirA"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.6639,
+            "y": 0.5067,
+            "width": 0.2544,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.6639,
+              "y": 0.5067,
+              "width": 0.2544,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Shigella flexneri 5a strain M90T-Sm",
+          "normalized": "Shigella flexneri 5a strain M90T-Sm",
+          "page_number": 9,
+          "box": {
+            "x": 0.1929,
+            "y": 0.4923,
+            "width": 0.2138,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.1929,
+              "y": 0.4923,
+              "width": 0.2138,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "LC3 labeling of WT, icsB, and virA bacteria was associated with IpaB-positive (95%) but not IpaB-negative",
+          "page_number": 2,
+          "box": {
+            "x": 0.5282,
+            "y": 0.7736,
+            "width": 0.423,
+            "height": 0.0447
+          },
+          "rects": [
+            {
+              "x": 0.5376,
+              "y": 0.7736,
+              "width": 0.4137,
+              "height": 0.0307
+            },
+            {
+              "x": 0.5624,
+              "y": 0.7877,
+              "width": 0.3872,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5282,
+              "y": 0.8005,
+              "width": 0.1492,
+              "height": 0.0179
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "recruitment of LC3 around these bacteria during cell-to-cell spread",
+          "normalized": [
+            "ATG8/LC3"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.5427,
+            "y": 0.31,
+            "width": 0.3984,
+            "height": 0.0307
+          },
+          "rects": [
+            {
+              "x": 0.8304,
+              "y": 0.31,
+              "width": 0.1107,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5427,
+              "y": 0.3241,
+              "width": 0.2471,
+              "height": 0.0166
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "both IcsB and VirA seem to play a role in permitting escape from LC3-positive membrane compartments formed during cell-to-cell spread.",
+          "page_number": 3,
+          "box": {
+            "x": 0.5222,
+            "y": 0.872,
+            "width": 0.4206,
+            "height": 0.0447
+          },
+          "rects": [
+            {
+              "x": 0.8017,
+              "y": 0.872,
+              "width": 0.1346,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5222,
+              "y": 0.886,
+              "width": 0.2516,
+              "height": 0.0166
+            },
+            {
+              "x": 0.8539,
+              "y": 0.886,
+              "width": 0.089,
+              "height": 0.0166
+            },
+            {
+              "x": 0.6065,
+              "y": 0.9001,
+              "width": 0.236,
+              "height": 0.0166
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4447254-C2",
+    "paper_id": "PMC4447254",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1128/mbio.02567-14",
+    "pmid": "26015503",
+    "pmcid": "PMC4447254",
+    "title": "Escape of Actively Secreting Shigella flexneri from ATG8/LC3-Positive Vacuoles Formed during Cell-To-Cell Spread Is Facilitated by IcsB and VirA",
+    "authors": [
+      "François-Xavier Campbell-Valois",
+      "Martin Sachse",
+      "Philippe J. Sansonetti",
+      "Claude Parsot"
+    ],
+    "journal": "mBio",
+    "pub_date": "2015-05-26",
+    "pub_year": 2015,
+    "effector_names": [
+      "IcsB",
+      "VirA"
+    ],
+    "bacterial_species": "Shigella flexneri 5a strain M90T-Sm",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "human colonic epithelial TC7 cell infection",
+      "confocal immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "ATG8/LC3",
+      "galectin-3 (Gal-3)",
+      "LAMP2"
+    ],
+    "biochemical_activity_or_function": "Promotes destabilization of LC3-positive vacuoles and prevents their maturation into LAMP2-positive late endosome/lysosome compartments",
+    "experimental_methods": [
+      "allelic exchange mutagenesis",
+      "confocal microscopy",
+      "immunofluorescence",
+      "linear correlation analysis",
+      "one-way ANOVA with Bonferroni posttests"
+    ],
+    "key_claim": "At 240 min postchallenge in TC7 cells, LC3-positive vacuoles containing icsB or virA mutants exhibit reduced vacuolar disruption (Gal-3 labeling) and markedly increased acquisition of the late endosome/lysosome marker LAMP2 compared with wild-type Shigella flexneri.",
+    "quantitative_or_control_evidence": "Within LC3-positive bacteria, Gal-3-positive fraction: WT 70.1 ± 11.6%, icsB 52.6 ± 14.3%, virA 20.3 ± 3.4% (total Gal-3+: ~10% for all three strains, n ≥ 3). Total LAMP2-positive bacteria: WT 5.2 ± 1.6%, icsB 19 ± 10%, virA 31.4 ± 0.8%; LAMP2-positive among LC3-positive bacteria: WT 32.2 ± 12.9%, icsB 71.3 ± 8.5%, virA 72.2 ± 8.6% (n ≥ 3). Correlation across strains between LC3 and LAMP2 labeling: y = -11.1 + 1.34x, R = 0.99 (Fig. 2B).",
+    "section_locator": "Results, Figure 2A-B, pages 4-5",
+    "data_accessions_or_code": [
+      "GenBank:CM001474.1",
+      "GenBank:AL391753.1"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC4447254",
+      "license": "CC BY-NC-SA",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4447254/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "Among the LC3-positive subpopulation, the frequencies of LAMP2-positive bacteria were increased drastically for icsB and virA strains",
+      "fields": {
+        "key_claim": {
+          "target_text": "Among the LC3-positive subpopulation, the frequencies of LAMP2-positive bacteria were increased drastically for icsB and virA strains",
+          "page_number": 4,
+          "box": {
+            "x": 0.0812,
+            "y": 0.4786,
+            "width": 0.4215,
+            "height": 0.0447
+          },
+          "rects": [
+            {
+              "x": 0.0898,
+              "y": 0.4786,
+              "width": 0.3944,
+              "height": 0.0307
+            },
+            {
+              "x": 0.1039,
+              "y": 0.4927,
+              "width": 0.3988,
+              "height": 0.0166
+            },
+            {
+              "x": 0.0812,
+              "y": 0.5067,
+              "width": 0.334,
+              "height": 0.0166
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "LC3-positive vacuoles containing icsB and virA bacteria are less destabilized and acquire the LE/Ly marker LAMP2 more readily.",
+          "normalized": [
+            "IcsB",
+            "VirA"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.0812,
+            "y": 0.0712,
+            "width": 0.4275,
+            "height": 0.0447
+          },
+          "rects": [
+            {
+              "x": 0.1017,
+              "y": 0.0712,
+              "width": 0.4069,
+              "height": 0.0166
+            },
+            {
+              "x": 0.0812,
+              "y": 0.0853,
+              "width": 0.4275,
+              "height": 0.0166
+            },
+            {
+              "x": 0.0812,
+              "y": 0.0993,
+              "width": 0.0575,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Shigella flexneri 5a strain M90T-Sm",
+          "normalized": "Shigella flexneri 5a strain M90T-Sm",
+          "page_number": 9,
+          "box": {
+            "x": 0.1929,
+            "y": 0.4923,
+            "width": 0.2138,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.1929,
+              "y": 0.4923,
+              "width": 0.2138,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "for the icsB (52.6  14.3%) and virA (20.3  3.4%) strains than for the WT (70.1  11.6%) strain.",
+          "page_number": 4,
+          "box": {
+            "x": 0.0812,
+            "y": 0.2666,
+            "width": 0.4146,
+            "height": 0.0319
+          },
+          "rects": [
+            {
+              "x": 0.0812,
+              "y": 0.2666,
+              "width": 0.4146,
+              "height": 0.0179
+            },
+            {
+              "x": 0.0812,
+              "y": 0.2819,
+              "width": 0.2004,
+              "height": 0.0166
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Within the LC3-positive bacterial subpopulation, there were fewer Gal-3-positive bacteria",
+          "normalized": [
+            "ATG8/LC3",
+            "galectin-3 (Gal-3)",
+            "LAMP2"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.108,
+            "y": 0.2398,
+            "width": 0.3761,
+            "height": 0.0307
+          },
+          "rects": [
+            {
+              "x": 0.2997,
+              "y": 0.2398,
+              "width": 0.1652,
+              "height": 0.0166
+            },
+            {
+              "x": 0.108,
+              "y": 0.2538,
+              "width": 0.3761,
+              "height": 0.0166
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "virA bacteria were less effective than WT and icsB bacteria at destabilizing the LC3-positive vacuoles surrounding them.",
+          "page_number": 4,
+          "box": {
+            "x": 0.0812,
+            "y": 0.296,
+            "width": 0.4274,
+            "height": 0.0447
+          },
+          "rects": [
+            {
+              "x": 0.0812,
+              "y": 0.296,
+              "width": 0.4274,
+              "height": 0.0307
+            },
+            {
+              "x": 0.099,
+              "y": 0.31,
+              "width": 0.4096,
+              "height": 0.0307
+            },
+            {
+              "x": 0.1506,
+              "y": 0.3241,
+              "width": 0.1839,
+              "height": 0.0166
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4447254-C3",
+    "paper_id": "PMC4447254",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1128/mbio.02567-14",
+    "pmid": "26015503",
+    "pmcid": "PMC4447254",
+    "title": "Escape of Actively Secreting Shigella flexneri from ATG8/LC3-Positive Vacuoles Formed during Cell-To-Cell Spread Is Facilitated by IcsB and VirA",
+    "authors": [
+      "François-Xavier Campbell-Valois",
+      "Martin Sachse",
+      "Philippe J. Sansonetti",
+      "Claude Parsot"
+    ],
+    "journal": "mBio",
+    "pub_date": "2015-05-26",
+    "pub_year": 2015,
+    "effector_names": [
+      "IcsB",
+      "VirA"
+    ],
+    "bacterial_species": "Shigella flexneri 5a strain M90T-Sm",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "human colonic epithelial TC7 cell infection",
+      "plaque formation assay on confluent TC7 monolayers",
+      "confocal immunofluorescence microscopy",
+      "live-cell video microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "ATG8/LC3",
+      "LAMP2",
+      "galectin-3 (Gal-3)"
+    ],
+    "biochemical_activity_or_function": "Acts synergistically to promote bacterial escape from LC3-positive secondary vacuoles and sustain intercellular cell-to-cell spread",
+    "experimental_methods": [
+      "double mutant allelic exchange",
+      "immunofluorescence microscopy",
+      "plaque formation assay",
+      "live-cell video microscopy",
+      "Student's t test and one-way ANOVA"
+    ],
+    "key_claim": "IcsB and VirA act synergistically during cell-to-cell spread: the icsB virA double mutant displays more sustained vacuolar maturation, lower vacuolar disruption than the virA single mutant, enlarged replicating vacuolar clusters, and 3-fold smaller plaques on TC7 monolayers despite similar plaque-forming unit counts.",
+    "quantitative_or_control_evidence": "LAMP2-positive/LC3-negative clusters increased ~4-fold in icsB virA vs virA (Fig. S4B); Gal-3-positive vacuolar disruption fell ~2-fold in icsB virA (6.7 ± 1.1%) vs virA (11.9 ± 2.0%, P < 0.05, unpaired Student's t test); plaques formed by icsB virA were 3-fold smaller in area than WT, icsB, and virA (n ≥ 3, 8–10 plaques/strain/replicate, Fig. 2D; PFU numbers similar across strains, Fig. S4C); cluster sizes in Fig. 2C (n ≥ 3, 15–54 clusters/replicate) were strongly increased in icsB virA (note: Results prose cites ~2-fold for icsB and ~3-fold for virA/icsB virA, whereas Fig. 2C bars show WT ~1.7, icsB ~2.7, virA ~3.6, and icsB virA ~9.8 bacteria/cluster).",
+    "section_locator": "Results, Figure 2C-D, pages 4-5 (and Figure S4, Movies S1-S2)",
+    "data_accessions_or_code": [
+      "GenBank:CM001474.1",
+      "GenBank:AL391753.1"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC4447254",
+      "license": "CC BY-NC-SA",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4447254/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "plaques formed by the icsB virA mutant were 3-fold smaller than those formed by the WT strain and the icsB and virA mutants (Fig. 2D).",
+      "fields": {
+        "key_claim": {
+          "target_text": "plaques formed by the icsB virA mutant were 3-fold smaller than those formed by the WT strain and the icsB and virA mutants (Fig. 2D).",
+          "page_number": 4,
+          "box": {
+            "x": 0.5222,
+            "y": 0.3662,
+            "width": 0.4275,
+            "height": 0.0447
+          },
+          "rects": [
+            {
+              "x": 0.5222,
+              "y": 0.3662,
+              "width": 0.4275,
+              "height": 0.0307
+            },
+            {
+              "x": 0.5356,
+              "y": 0.3803,
+              "width": 0.4141,
+              "height": 0.0307
+            },
+            {
+              "x": 0.5494,
+              "y": 0.3943,
+              "width": 0.0336,
+              "height": 0.0166
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "IcsB and VirA act synergistically to enable bacterial escape from LC3-positive vacuoles.",
+          "normalized": [
+            "IcsB",
+            "VirA"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5272,
+            "y": 0.3943,
+            "width": 0.4224,
+            "height": 0.0447
+          },
+          "rects": [
+            {
+              "x": 0.9171,
+              "y": 0.3943,
+              "width": 0.0325,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5272,
+              "y": 0.4084,
+              "width": 0.3999,
+              "height": 0.0307
+            },
+            {
+              "x": 0.5778,
+              "y": 0.4224,
+              "width": 0.0646,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Shigella flexneri 5a strain M90T-Sm",
+          "normalized": "Shigella flexneri 5a strain M90T-Sm",
+          "page_number": 9,
+          "box": {
+            "x": 0.1929,
+            "y": 0.4923,
+            "width": 0.2138,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.1929,
+              "y": 0.4923,
+              "width": 0.2138,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the icsB virA mutant (6.7  1.1%) compared with the virA mutant (11.9  2.0%)",
+          "page_number": 4,
+          "box": {
+            "x": 0.5417,
+            "y": 0.1274,
+            "width": 0.3805,
+            "height": 0.0307
+          },
+          "rects": [
+            {
+              "x": 0.6948,
+              "y": 0.1274,
+              "width": 0.2274,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5417,
+              "y": 0.1414,
+              "width": 0.2556,
+              "height": 0.0166
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the frequency of LAMP2-positive and LC3-negative clusters was increased approximately 4-fold for the icsB virA mutant",
+          "normalized": [
+            "ATG8/LC3",
+            "LAMP2",
+            "galectin-3 (Gal-3)"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.0855,
+            "y": 0.872,
+            "width": 0.4133,
+            "height": 0.0447
+          },
+          "rects": [
+            {
+              "x": 0.4565,
+              "y": 0.872,
+              "width": 0.0423,
+              "height": 0.0166
+            },
+            {
+              "x": 0.111,
+              "y": 0.886,
+              "width": 0.3576,
+              "height": 0.0166
+            },
+            {
+              "x": 0.0855,
+              "y": 0.9001,
+              "width": 0.2883,
+              "height": 0.0166
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "IcsB and VirA act synergistically to enable bacterial escape from LC3-positive vacuoles.",
+          "page_number": 4,
+          "box": {
+            "x": 0.5272,
+            "y": 0.3943,
+            "width": 0.4224,
+            "height": 0.0447
+          },
+          "rects": [
+            {
+              "x": 0.9171,
+              "y": 0.3943,
+              "width": 0.0325,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5272,
+              "y": 0.4084,
+              "width": 0.3999,
+              "height": 0.0307
+            },
+            {
+              "x": 0.5778,
+              "y": 0.4224,
+              "width": 0.0646,
+              "height": 0.0166
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4447254-C4",
+    "paper_id": "PMC4447254",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1128/mbio.02567-14",
+    "pmid": "26015503",
+    "pmcid": "PMC4447254",
+    "title": "Escape of Actively Secreting Shigella flexneri from ATG8/LC3-Positive Vacuoles Formed during Cell-To-Cell Spread Is Facilitated by IcsB and VirA",
+    "authors": [
+      "François-Xavier Campbell-Valois",
+      "Martin Sachse",
+      "Philippe J. Sansonetti",
+      "Claude Parsot"
+    ],
+    "journal": "mBio",
+    "pub_date": "2015-05-26",
+    "pub_year": 2015,
+    "effector_names": [
+      "IcsB",
+      "VirA"
+    ],
+    "bacterial_species": "Shigella flexneri 5a strain M90T-Sm",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "human colonic epithelial TC7 cell infection",
+      "plasmid complementation with Myc-tagged effectors",
+      "confocal immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "Rab1",
+      "ATG8/LC3"
+    ],
+    "biochemical_activity_or_function": "VirA requires Rab1 GTPase-activating protein (GAP) activity at IpaB-positive vacuoles to reduce LC3 association and facilitate vacuolar escape; secreted IcsB-Myc and VirA-Myc localize predominantly to IpaB-positive vacuoles",
+    "experimental_methods": [
+      "site-directed PCR mutagenesis (R188K/Q280A)",
+      "plasmid complementation",
+      "confocal immunofluorescence microscopy",
+      "unpaired Student's t test with unequal variance"
+    ],
+    "key_claim": "At 240 min postchallenge in TC7 cells, Myc-tagged IcsB, wild-type VirA, and GAP-dead VirA(R188K/Q280A) localize predominantly to IpaB-positive vacuoles, and the GAP-dead VirA variant fails to restrain LC3 accumulation around those vacuoles compared with wild-type VirA.",
+    "quantitative_or_control_evidence": "IpaB-positive fraction among Myc-positive bacteria: 89% (IcsB-Myc), 97% (VirA-Myc), and 97% (GAP-dead VirA(R188K/Q280A)-Myc). LC3-positive fraction among Myc-positive bacteria: 19% (IcsB-Myc), 44% (VirA-Myc), and 67% (GAP-dead VirA-Myc). Normalized LC3 pixel intensity around VirA-Myc-positive bacteria was significantly higher for GAP-dead vs WT VirA (**, P < 0.01; ~30 bacteria per strain, Fig. 3B).",
+    "section_locator": "Results, Figure 3B, pages 4-6 (and Figure S5A-B)",
+    "data_accessions_or_code": [
+      "GenBank:CM001474.1",
+      "GenBank:AL391753.1"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC4447254",
+      "license": "CC BY-NC-SA",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4447254/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "A significantly larger amount of LC3 was associated with vacuoles labeled with the secreted GAP-dead variant of VirA than with the WT VirA",
+      "fields": {
+        "key_claim": {
+          "target_text": "A significantly larger amount of LC3 was associated with vacuoles labeled with the secreted GAP-dead variant of VirA than with the WT VirA",
+          "page_number": 5,
+          "box": {
+            "x": 0.143,
+            "y": 0.8579,
+            "width": 0.8067,
+            "height": 0.0588
+          },
+          "rects": [
+            {
+              "x": 0.5222,
+              "y": 0.8579,
+              "width": 0.4275,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5222,
+              "y": 0.872,
+              "width": 0.1249,
+              "height": 0.0166
+            },
+            {
+              "x": 0.143,
+              "y": 0.9001,
+              "width": 0.3657,
+              "height": 0.0166
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "Most Myc-positive bacteria were IpaB positive (89%, 97%, and 97% for IcsB-Myc, VirA",
+          "normalized": [
+            "IcsB",
+            "VirA"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5282,
+            "y": 0.872,
+            "width": 0.4155,
+            "height": 0.0307
+          },
+          "rects": [
+            {
+              "x": 0.5282,
+              "y": 0.872,
+              "width": 0.4155,
+              "height": 0.0307
+            },
+            {
+              "x": 0.5842,
+              "y": 0.886,
+              "width": 0.2758,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Shigella flexneri 5a strain M90T-Sm",
+          "normalized": "Shigella flexneri 5a strain M90T-Sm",
+          "page_number": 9,
+          "box": {
+            "x": 0.1929,
+            "y": 0.4923,
+            "width": 0.2138,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.1929,
+              "y": 0.4923,
+              "width": 0.2138,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "LC3 positive (19%, 44%, and 67% for IcsB-Myc, VirA-Myc, and GAP-dead VirA-Myc, respectively)",
+          "page_number": 5,
+          "box": {
+            "x": 0.0812,
+            "y": 0.8579,
+            "width": 0.4275,
+            "height": 0.0307
+          },
+          "rects": [
+            {
+              "x": 0.2742,
+              "y": 0.8579,
+              "width": 0.2345,
+              "height": 0.0166
+            },
+            {
+              "x": 0.0812,
+              "y": 0.872,
+              "width": 0.4275,
+              "height": 0.0166
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "VirA R188K/Q280A devoid of GAP activity toward Rab1",
+          "normalized": [
+            "Rab1",
+            "ATG8/LC3"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5323,
+            "y": 0.8158,
+            "width": 0.3594,
+            "height": 0.0307
+          },
+          "rects": [
+            {
+              "x": 0.829,
+              "y": 0.8158,
+              "width": 0.0627,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5323,
+              "y": 0.8298,
+              "width": 0.2439,
+              "height": 0.0166
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "supporting the idea of a role for the GAP activity of VirA in promoting escape of bacteria from LC3-positive vacuoles.",
+          "page_number": 5,
+          "box": {
+            "x": 0.5222,
+            "y": 0.872,
+            "width": 0.4274,
+            "height": 0.0447
+          },
+          "rects": [
+            {
+              "x": 0.7879,
+              "y": 0.872,
+              "width": 0.1618,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5222,
+              "y": 0.886,
+              "width": 0.4274,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5222,
+              "y": 0.9001,
+              "width": 0.1895,
+              "height": 0.0166
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC4447254-C5",
+    "paper_id": "PMC4447254",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1128/mbio.02567-14",
+    "pmid": "26015503",
+    "pmcid": "PMC4447254",
+    "title": "Escape of Actively Secreting Shigella flexneri from ATG8/LC3-Positive Vacuoles Formed during Cell-To-Cell Spread Is Facilitated by IcsB and VirA",
+    "authors": [
+      "François-Xavier Campbell-Valois",
+      "Martin Sachse",
+      "Philippe J. Sansonetti",
+      "Claude Parsot"
+    ],
+    "journal": "mBio",
+    "pub_date": "2015-05-26",
+    "pub_year": 2015,
+    "effector_names": [
+      "IcsB",
+      "VirA"
+    ],
+    "bacterial_species": "Shigella flexneri 5a strain M90T-Sm",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "human colonic epithelial TC7 cell coinfection",
+      "confocal immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "LAMP2"
+    ],
+    "biochemical_activity_or_function": "Acts locally in the immediate vicinity of the bacterium-containing vacuole and cannot be complemented in trans by co-infecting wild-type bacteria",
+    "experimental_methods": [
+      "dual-color fluorescence coinfection assay",
+      "confocal immunofluorescence microscopy"
+    ],
+    "key_claim": "In TC7 cell coinfections at 240 min postchallenge, IcsB and VirA produced by wild-type Shigella flexneri fail to complement in trans the LAMP2-positive vacuolar clustering defects of icsB, virA, or icsB virA mutants occupying the same host cell, demonstrating local vacuole-proximal action.",
+    "quantitative_or_control_evidence": "Within the same coinfected TC7 cell, icsB virA bacteria formed LAMP2-positive clusters similar in size to single infections while WT bacteria remained devoid of LAMP2 labeling (Fig. 3C; Fig. S5C); analogous non-complementation in trans was observed for WT coinfections with single icsB or virA mutants (Fig. S5C).",
+    "section_locator": "Results, Figure 3C, page 6 (and Figure S5C)",
+    "data_accessions_or_code": [
+      "GenBank:CM001474.1",
+      "GenBank:AL391753.1"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC4447254",
+      "license": "CC BY-NC-SA",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC4447254/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "the lack of production of IcsB or VirA by the mutants was not complemented in trans by IcsB and VirA produced by WT bacteria infecting the same cell",
+      "fields": {
+        "key_claim": {
+          "target_text": "the lack of production of IcsB or VirA by the mutants was not complemented in trans by IcsB and VirA produced by WT bacteria infecting the same cell",
+          "page_number": 6,
+          "box": {
+            "x": 0.5222,
+            "y": 0.8158,
+            "width": 0.429,
+            "height": 0.0588
+          },
+          "rects": [
+            {
+              "x": 0.8722,
+              "y": 0.8158,
+              "width": 0.0791,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5222,
+              "y": 0.8298,
+              "width": 0.4274,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5222,
+              "y": 0.8439,
+              "width": 0.4274,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5222,
+              "y": 0.8579,
+              "width": 0.0683,
+              "height": 0.0166
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "IcsB and VirA act in the immediate vicinity of secreting bacteria",
+          "normalized": [
+            "IcsB",
+            "VirA"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.0812,
+            "y": 0.7596,
+            "width": 0.4274,
+            "height": 0.0307
+          },
+          "rects": [
+            {
+              "x": 0.2598,
+              "y": 0.7596,
+              "width": 0.2488,
+              "height": 0.0166
+            },
+            {
+              "x": 0.0812,
+              "y": 0.7736,
+              "width": 0.1931,
+              "height": 0.0166
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "Shigella flexneri 5a strain M90T-Sm",
+          "normalized": "Shigella flexneri 5a strain M90T-Sm",
+          "page_number": 9,
+          "box": {
+            "x": 0.1929,
+            "y": 0.4923,
+            "width": 0.2138,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.1929,
+              "y": 0.4923,
+              "width": 0.2138,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The sizes of the bacterial clusters formed by icsB virA in the context of coinfection and in regular infection were similar",
+          "page_number": 6,
+          "box": {
+            "x": 0.5222,
+            "y": 0.7596,
+            "width": 0.4275,
+            "height": 0.0447
+          },
+          "rects": [
+            {
+              "x": 0.7758,
+              "y": 0.7596,
+              "width": 0.1739,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5222,
+              "y": 0.7736,
+              "width": 0.4275,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5222,
+              "y": 0.7877,
+              "width": 0.1985,
+              "height": 0.0166
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "icsB virA bacteria formed LAMP2-positive clusters as described above, while WT bacteria remained devoid of LAMP2 labeling.",
+          "normalized": [
+            "LAMP2"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.0812,
+            "y": 0.7596,
+            "width": 0.6956,
+            "height": 0.1571
+          },
+          "rects": [
+            {
+              "x": 0.5222,
+              "y": 0.7596,
+              "width": 0.2546,
+              "height": 0.0166
+            },
+            {
+              "x": 0.3388,
+              "y": 0.886,
+              "width": 0.1699,
+              "height": 0.0166
+            },
+            {
+              "x": 0.0812,
+              "y": 0.9001,
+              "width": 0.4274,
+              "height": 0.0166
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "suggesting that these effectors exert their function in the immediate vicinity of the bacterium-containing vacuole.",
+          "page_number": 6,
+          "box": {
+            "x": 0.5222,
+            "y": 0.8579,
+            "width": 0.4275,
+            "height": 0.0307
+          },
+          "rects": [
+            {
+              "x": 0.5865,
+              "y": 0.8579,
+              "width": 0.3632,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5222,
+              "y": 0.872,
+              "width": 0.3728,
+              "height": 0.0166
+            }
+          ]
+        }
+      }
+    }
+  }
+]

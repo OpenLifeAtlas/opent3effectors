@@ -1,0 +1,1087 @@
+[
+  {
+    "claim_id": "PMC2279300-C1",
+    "paper_id": "PMC2279300",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1000014",
+    "pmid": "18383626",
+    "pmcid": "PMC2279300",
+    "title": "Chlamydial Entry Involves TARP Binding of Guanine Nucleotide Exchange Factors",
+    "authors": [
+      "B. Josh Lane",
+      "Charla Mutchler",
+      "Souhaila Al Khodor",
+      "Scott S. Grieshaber",
+      "Rey A. Carabeo"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2008-03-07",
+    "pub_year": 2008,
+    "effector_names": [
+      "TARP"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain LGV-434",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "Cos-7 cell co-transfection",
+      "anti-CD4 antibody-coated bead aggregation assay",
+      "fluorescence microscopy",
+      "Western blot"
+    ],
+    "host_targets_or_substrates": [
+      "actin",
+      "Rac1"
+    ],
+    "biochemical_activity_or_function": "Phosphotyrosine-dependent plasma membrane signaling scaffold recruiting actin and Rac1 via a single 49-aa tandem repeat unit (aa 174-222)",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "ectopic CD4 fusion expression",
+      "bead clustering assay",
+      "immunofluorescence/GFP microscopy",
+      "4G10 anti-phosphotyrosine Western blot"
+    ],
+    "key_claim": "A single tandem phosphodomain repeat unit (aa 174-222) of C. trachomatis serovar L2 TARP expressed as a CD4 fusion recruits GFP-actin and GFP-Rac1 upon anti-CD4 bead aggregation, requiring phosphorylation of at least one of Tyr179 or Tyr189.",
+    "quantitative_or_control_evidence": "Single-tyrosine mutants CD4-1xR (Y1F2) and (F1Y2) retained GFP-actin and GFP-Rac1 recruitment, whereas the double mutant CD4-1xR (F1F2) abolished both recruitment and 4G10 anti-phosphotyrosine reactivity while expressing at comparable levels; Tyr218 and Tyr221 were not phosphorylated.",
+    "section_locator": "Results, Figure 1A-C, page 2",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2279300",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2279300/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "one unit of the phosphodomain of TARP is functional, and that recruitment of actin and Rac1 appeared to require at least one tyrosine to be phosphorylated.",
+      "fields": {
+        "key_claim": {
+          "target_text": "one unit of the phosphodomain of TARP is functional, and that recruitment of actin and Rac1 appeared to require at least one tyrosine to be phosphorylated.",
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.7101,
+            "width": 0.3988,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.6912,
+              "y": 0.7101,
+              "width": 0.219,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.7233,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.7366,
+              "width": 0.3844,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "TARP",
+          "normalized": [
+            "TARP"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.7234,
+            "width": 0.0456,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.7234,
+              "width": 0.0456,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis serovars L2 (LGV-434)",
+          "normalized": "Chlamydia trachomatis serovar L2 strain LGV-434",
+          "page_number": 9,
+          "box": {
+            "x": 0.526,
+            "y": 0.3528,
+            "width": 0.2438,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.526,
+              "y": 0.3528,
+              "width": 0.2438,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "mutation of the two tyrosines to phenylalanines (F1F2) eliminated any reactivity with the 4G10 anti-phosphotyrosine antibody.",
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.644,
+            "width": 0.3971,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.6875,
+              "y": 0.644,
+              "width": 0.2209,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6572,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6705,
+              "width": 0.1898,
+              "height": 0.0154
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "recruitment of actin and Rac1",
+          "normalized": [
+            "actin",
+            "Rac1"
+          ],
+          "page_number": 2,
+          "box": {
+            "x": 0.7072,
+            "y": 0.7233,
+            "width": 0.2012,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.7072,
+              "y": 0.7233,
+              "width": 0.2012,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "Thus Tyr179 and Tyr189, but not Tyr218 and Tyr221 were phosphorylated.",
+          "page_number": 2,
+          "box": {
+            "x": 0.5114,
+            "y": 0.6704,
+            "width": 0.3971,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.6986,
+              "y": 0.6704,
+              "width": 0.2099,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6837,
+              "width": 0.2605,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2279300-C2",
+    "paper_id": "PMC2279300",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1000014",
+    "pmid": "18383626",
+    "pmcid": "PMC2279300",
+    "title": "Chlamydial Entry Involves TARP Binding of Guanine Nucleotide Exchange Factors",
+    "authors": [
+      "B. Josh Lane",
+      "Charla Mutchler",
+      "Souhaila Al Khodor",
+      "Scott S. Grieshaber",
+      "Rey A. Carabeo"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2008-03-07",
+    "pub_year": 2008,
+    "effector_names": [
+      "TARP"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain LGV-434",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell lysate oligopeptide pulldown",
+      "siRNA depletion",
+      "Western blot"
+    ],
+    "host_targets_or_substrates": [
+      "Sos1",
+      "Abi1",
+      "Eps8",
+      "Vav2",
+      "Rac1"
+    ],
+    "biochemical_activity_or_function": "Phosphotyrosine-dependent binding of the Abi1-scaffolded Sos1/Abi1/Eps8 complex (pY1-specific for Sos1) and Vav2 (pY1 and pY2), with Vav2-Rac1 association dependent on PI 3,4,5-P3",
+    "experimental_methods": [
+      "biotinylated phosphopeptide pulldown",
+      "lipid analog supplementation",
+      "siRNA knockdown",
+      "Western blot"
+    ],
+    "key_claim": "Phosphorylated TARP repeat oligopeptides selectively precipitate Rac GEFs from HeLa lysates: Sos1 binds exclusively to pY1 via an Abi1-dependent Sos1/Abi1/Eps8 complex, while Abi1 and Vav2 bind both pY1 and pY2, with pY2-bound Vav2 recruiting Rac1 only in the presence of PI 3,4,5-P3.",
+    "quantitative_or_control_evidence": "Non-phosphorylated WT and double-mutant F1F2 oligopeptides showed only background or undetectable binding of Sos1, Abi1, Eps8, Vav2, and Rac1; Abi1 depletion markedly reduced pY1 coprecipitation of Eps8 and Sos1, whereas Eps8 or Sos1 depletion did not substantially reduce Abi1 binding.",
+    "section_locator": "Results, Figure 2A-C, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2279300",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2279300/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "Sos1 exclusively bound to the phosphorylated pY1 peptide, as shown in Figure 2a, while Abi1 bound equally well to pY1 and pY2 oligopeptides. Vav2 bound equally well to pY1 and pY2.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Sos1 exclusively bound to the phosphorylated pY1 peptide, as shown in Figure 2a, while Abi1 bound equally well to pY1 and pY2 oligopeptides. Vav2 bound equally well to pY1 and pY2.",
+          "page_number": 3,
+          "box": {
+            "x": 0.0915,
+            "y": 0.8346,
+            "width": 0.3971,
+            "height": 0.0421
+          },
+          "rects": [
+            {
+              "x": 0.21,
+              "y": 0.8346,
+              "width": 0.2786,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.848,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8613,
+              "width": 0.397,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "TARP",
+          "normalized": [
+            "TARP"
+          ],
+          "page_number": 3,
+          "box": {
+            "x": 0.8022,
+            "y": 0.9012,
+            "width": 0.0456,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.8022,
+              "y": 0.9012,
+              "width": 0.0456,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis serovars L2 (LGV-434)",
+          "normalized": "Chlamydia trachomatis serovar L2 strain LGV-434",
+          "page_number": 9,
+          "box": {
+            "x": 0.526,
+            "y": 0.3528,
+            "width": 0.2438,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.526,
+              "y": 0.3528,
+              "width": 0.2438,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Pulldown samples from the WT and F1F2 oligopeptides showed background or undetectable levels of the all the proteins monitored",
+          "page_number": 3,
+          "box": {
+            "x": 0.0915,
+            "y": 0.8746,
+            "width": 0.397,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.1506,
+              "y": 0.8746,
+              "width": 0.3379,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8878,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.9012,
+              "width": 0.0716,
+              "height": 0.0154
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Abi1 binding to TARP, which is likely to be indirect due to the lack of any SH2 domain, mediated the coprecipitation of Eps8 and Sos1 in a complex.",
+          "normalized": [
+            "Sos1",
+            "Abi1",
+            "Eps8",
+            "Vav2",
+            "Rac1"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.5114,
+            "y": 0.7806,
+            "width": 0.397,
+            "height": 0.0419
+          },
+          "rects": [
+            {
+              "x": 0.5898,
+              "y": 0.7806,
+              "width": 0.3186,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.7938,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.807,
+              "width": 0.1945,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "When lysates were pre-treated with the PI 3,4,5-P3 analog, the Rac GTPase protein could be detected from the pulldown fractions from both pY1 and pY2.",
+          "page_number": 3,
+          "box": {
+            "x": 0.5114,
+            "y": 0.8613,
+            "width": 0.397,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.5873,
+              "y": 0.8613,
+              "width": 0.3211,
+              "height": 0.0165
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8746,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8878,
+              "width": 0.2688,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2279300-C3",
+    "paper_id": "PMC2279300",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1000014",
+    "pmid": "18383626",
+    "pmcid": "PMC2279300",
+    "title": "Chlamydial Entry Involves TARP Binding of Guanine Nucleotide Exchange Factors",
+    "authors": [
+      "B. Josh Lane",
+      "Charla Mutchler",
+      "Souhaila Al Khodor",
+      "Scott S. Grieshaber",
+      "Rey A. Carabeo"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2008-03-07",
+    "pub_year": 2008,
+    "effector_names": [
+      "TARP"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain LGV-434",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "live-cell fluorescence microscopy",
+      "HeLa cell lysate oligopeptide pulldown",
+      "native host infection (Cos-7 cells)"
+    ],
+    "host_targets_or_substrates": [
+      "PI3-kinase p85 subunit",
+      "PI 3,4,5-P3"
+    ],
+    "biochemical_activity_or_function": "Recruits Class I PI3-kinase p85 subunit via pY1 to drive transient localized PI 3,4,5-P3 synthesis at chlamydial entry sites",
+    "experimental_methods": [
+      "BTK-PH-GFP live-cell imaging",
+      "wortmannin inhibition",
+      "biotinylated phosphopeptide pulldown",
+      "Western blot"
+    ],
+    "key_claim": "C. trachomatis serovar L2 EB attachment induces rapid, transient, wortmannin-sensitive bursts of localized PI 3,4,5-P3 synthesis at entry sites, and the p85 subunit of Class I PI3-kinase binds specifically to the pY1 TARP oligopeptide.",
+    "quantitative_or_control_evidence": "Pre-treatment with 100 nM wortmannin abolished BTK-PH-GFP recruitment at entry sites (imaged at 5 s intervals); p85 interacted with pY1 but not with pY2, non-phosphorylated WT, or F1F2 oligopeptides.",
+    "section_locator": "Results, Figure 3A-B, pages 5-6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2279300",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2279300/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "the p85 subunit of the Class I PI3-kinase interacted with the pY1 oligopeptide, but not with pY2 or the non-phosphorylated WT and F1F2 oligopeptides.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the p85 subunit of the Class I PI3-kinase interacted with the pY1 oligopeptide, but not with pY2 or the non-phosphorylated WT and F1F2 oligopeptides.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0915,
+            "y": 0.3925,
+            "width": 0.3971,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.1196,
+              "y": 0.3925,
+              "width": 0.369,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.4058,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.419,
+              "width": 0.1781,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "TARP",
+          "normalized": [
+            "TARP"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.693,
+            "y": 0.7913,
+            "width": 0.0437,
+            "height": 0.0144
+          },
+          "rects": [
+            {
+              "x": 0.693,
+              "y": 0.7913,
+              "width": 0.0437,
+              "height": 0.0144
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis serovar L2",
+          "normalized": "Chlamydia trachomatis serovar L2 strain LGV-434",
+          "page_number": 5,
+          "box": {
+            "x": 0.2136,
+            "y": 0.1411,
+            "width": 0.1495,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.2136,
+              "y": 0.1411,
+              "width": 0.1495,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "100 nM wortmannin",
+          "page_number": 5,
+          "box": {
+            "x": 0.0915,
+            "y": 0.2073,
+            "width": 0.397,
+            "height": 0.0286
+          },
+          "rects": [
+            {
+              "x": 0.4339,
+              "y": 0.2073,
+              "width": 0.0547,
+              "height": 0.0154
+            },
+            {
+              "x": 0.0915,
+              "y": 0.2205,
+              "width": 0.0789,
+              "height": 0.0154
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "p85 subunit of the Class I PI3-kinase",
+          "normalized": [
+            "PI3-kinase p85 subunit",
+            "PI 3,4,5-P3"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.1428,
+            "y": 0.3925,
+            "width": 0.2283,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.1428,
+              "y": 0.3925,
+              "width": 0.2283,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "BTK-PH-GFP recruitment at the site of entry was not observed.",
+          "page_number": 5,
+          "box": {
+            "x": 0.3326,
+            "y": 0.194,
+            "width": 0.1578,
+            "height": 0.108
+          },
+          "rects": [
+            {
+              "x": 0.3436,
+              "y": 0.194,
+              "width": 0.1195,
+              "height": 0.0154
+            },
+            {
+              "x": 0.3326,
+              "y": 0.2337,
+              "width": 0.1578,
+              "height": 0.0155
+            },
+            {
+              "x": 0.4094,
+              "y": 0.2866,
+              "width": 0.0259,
+              "height": 0.0154
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2279300-C4",
+    "paper_id": "PMC2279300",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1000014",
+    "pmid": "18383626",
+    "pmcid": "PMC2279300",
+    "title": "Chlamydial Entry Involves TARP Binding of Guanine Nucleotide Exchange Factors",
+    "authors": [
+      "B. Josh Lane",
+      "Charla Mutchler",
+      "Souhaila Al Khodor",
+      "Scott S. Grieshaber",
+      "Rey A. Carabeo"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2008-03-07",
+    "pub_year": 2008,
+    "effector_names": [
+      "TARP"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain LGV-434",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "in_vitro GDP-GTP exchange assay",
+      "HeLa cell lysate oligopeptide pulldown",
+      "siRNA depletion"
+    ],
+    "host_targets_or_substrates": [
+      "Sos1",
+      "Vav2",
+      "Rac1",
+      "Cdc42"
+    ],
+    "biochemical_activity_or_function": "Assembles active Sos1 (PI 3,4,5-P3-independent, Rac1-specific) and Vav2 (PI 3,4,5-P3-dependent, Rac1/Cdc42) GEF complexes on phosphorylated TARP repeats",
+    "experimental_methods": [
+      "[alpha-32P]GTP filter-binding GDP-GTP exchange assay",
+      "biotinylated phosphopeptide pulldown",
+      "siRNA knockdown"
+    ],
+    "key_claim": "TARP pY1 precipitates exhibit Sos1-dependent GEF activity toward His-Rac1 and PI 3,4,5-P3-stimulated Vav2-dependent GEF activity toward His-Rac1 and His-Cdc42, whereas pY2 precipitates exhibit solely Vav2-dependent GEF activity stimulated by PI 3,4,5-P3.",
+    "quantitative_or_control_evidence": "Table 1 CPM mean (SD) for His-Rac1: pY1 = 31038 (1840) untreated, 51169 (3660) +PI 3,4,5-P3, 3325 (480) Sos1 siRNA, 34520 (2110) Vav2 siRNA+PI 3,4,5-P3; pY2 = 7634 (1155) untreated, 31700 (2860) +PI 3,4,5-P3, 870 (180) Vav2 siRNA+PI 3,4,5-P3; WT = 3085 (455); F1F2 = 845 (316); His-Cdc42 pY1 = 2821 (813) vs 28660 (2130) +PI 3,4,5-P3, pY2 = 3842 (996) vs 22985 (3143) +PI 3,4,5-P3.",
+    "section_locator": "Results, Table 1, pages 5 and 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2279300",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2279300/main.pdf",
+      "source_type": "pdf_table",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "31038 (1840) 7634 (1155) 845 (316)",
+      "fields": {
+        "key_claim": {
+          "target_text": "the lysates pulled down by the phosphorylated peptides contained GEF activity towards His-Rac (pY1) and Cdc42 (pY1 and pY2), and that this GEF activity was due to the presence of Sos1 and Vav2, with the latter requiring the addition of PI 3,4,5-P3.",
+          "page_number": 5,
+          "box": {
+            "x": 0.5114,
+            "y": 0.5458,
+            "width": 0.3971,
+            "height": 0.0558
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.5458,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5592,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5726,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5861,
+              "width": 0.3668,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "TARP",
+          "normalized": [
+            "TARP"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.2108,
+            "y": 0.4158,
+            "width": 0.0456,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.2108,
+              "y": 0.4158,
+              "width": 0.0456,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis serovars L2 (LGV-434)",
+          "normalized": "Chlamydia trachomatis serovar L2 strain LGV-434",
+          "page_number": 9,
+          "box": {
+            "x": 0.526,
+            "y": 0.3528,
+            "width": 0.2438,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.526,
+              "y": 0.3528,
+              "width": 0.2438,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "31038 cpm vs. 51169 (Rac1) and 2821 cpm vs. 28660 cpm (Cdc42)",
+          "page_number": 5,
+          "box": {
+            "x": 0.5114,
+            "y": 0.0886,
+            "width": 0.397,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.5638,
+              "y": 0.0886,
+              "width": 0.3446,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.1021,
+              "width": 0.1373,
+              "height": 0.0154
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the loss of retained label (870 cpm) when Vav2 was depleted even in the presence of PI 3,4,5-P3.",
+          "normalized": [
+            "Sos1",
+            "Vav2",
+            "Rac1",
+            "Cdc42"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.5114,
+            "y": 0.3577,
+            "width": 0.3988,
+            "height": 0.0423
+          },
+          "rects": [
+            {
+              "x": 0.8362,
+              "y": 0.3577,
+              "width": 0.074,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.3711,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.3845,
+              "width": 0.1533,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The pY1 oligopeptide contained Sos1 and Vav2 exchange activities.",
+          "page_number": 5,
+          "box": {
+            "x": 0.5114,
+            "y": 0.2902,
+            "width": 0.397,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.7589,
+              "y": 0.2902,
+              "width": 0.1495,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5114,
+              "y": 0.3036,
+              "width": 0.2798,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2279300-C5",
+    "paper_id": "PMC2279300",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1000014",
+    "pmid": "18383626",
+    "pmcid": "PMC2279300",
+    "title": "Chlamydial Entry Involves TARP Binding of Guanine Nucleotide Exchange Factors",
+    "authors": [
+      "B. Josh Lane",
+      "Charla Mutchler",
+      "Souhaila Al Khodor",
+      "Scott S. Grieshaber",
+      "Rey A. Carabeo"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2008-03-07",
+    "pub_year": 2008,
+    "effector_names": [
+      "TARP"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain LGV-434",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "HeLa cell infection",
+      "indirect immunofluorescence microscopy",
+      "siRNA depletion invasion assay"
+    ],
+    "host_targets_or_substrates": [
+      "Sos1",
+      "Abi1",
+      "Eps8",
+      "Vav2"
+    ],
+    "biochemical_activity_or_function": "Recruits Sos1/Abi1/Eps8 and Vav2 signaling pathways redundantly to promote chlamydial invasion of non-phagocytic epithelial cells",
+    "experimental_methods": [
+      "indirect immunofluorescence colocalization",
+      "siRNA knockdown",
+      "wortmannin and cytochalasin D pharmacological inhibition",
+      "chlamydial invasion assay (Student t-test)"
+    ],
+    "key_claim": "Sos1, Abi1, Eps8, and Vav2 colocalize with invading C. trachomatis serovar L2 EBs in HeLa cells, and combining Sos1 siRNA depletion with wortmannin sharply reduces invasion efficiency whereas wortmannin alone or Vav2 depletion alone shows little inhibition.",
+    "quantitative_or_control_evidence": "Colocalization rates: 30% Sos1, 41% Abi1, 30% Eps8, and 24% Vav2 (Fig. 4). Invasion assay (3 independent trials in triplicate, p<0.05, Student's t-test vs mock): Fig. 5 bars show WT ~85%, CytoD ~10% (*), Wtm ~76%, -Abi1 ~12% (*), -Eps8 ~35% (*), -Sos1 ~42% (*), -Vav2 ~75%, -Sos1+Wtm ~17% (*), -Vav2+Wtm ~76% (note: main text p. 7 writes 'decrease in invasion efficiency of approximately 40%, 60%, 10%, and 80%' which corresponds to the remaining invasion % on the Fig. 5 y-axis for Sos1, Eps8, Abi1, and Vav2).",
+    "section_locator": "Results, Figures 4 and 5, pages 5 and 7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2279300",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2279300/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "wortmannin treatment in conjunction with the depletion of Sos1 protein led to a significant decrease in chlamydial invasion efficiency.",
+      "fields": {
+        "key_claim": {
+          "target_text": "wortmannin treatment in conjunction with the depletion of Sos1 protein led to a significant decrease in chlamydial invasion efficiency.",
+          "page_number": 7,
+          "box": {
+            "x": 0.5114,
+            "y": 0.5333,
+            "width": 0.397,
+            "height": 0.0424
+          },
+          "rects": [
+            {
+              "x": 0.6359,
+              "y": 0.5333,
+              "width": 0.2725,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5467,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5602,
+              "width": 0.1882,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "TARP",
+          "normalized": [
+            "TARP"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.2108,
+            "y": 0.4158,
+            "width": 0.0456,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.2108,
+              "y": 0.4158,
+              "width": 0.0456,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis serovar L2",
+          "normalized": "Chlamydia trachomatis serovar L2 strain LGV-434",
+          "page_number": 7,
+          "box": {
+            "x": 0.2619,
+            "y": 0.3468,
+            "width": 0.1805,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.2619,
+              "y": 0.3468,
+              "width": 0.1805,
+              "height": 0.0166
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "We observed that 30% of EBs colocalized with Sos1, 41% with Abi1, 30% with Eps8, and 24% with Vav2.",
+          "page_number": 5,
+          "box": {
+            "x": 0.5113,
+            "y": 0.807,
+            "width": 0.3971,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.807,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5113,
+              "y": 0.8204,
+              "width": 0.2758,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Sos1, Eps8, Abi1, and Vav2",
+          "normalized": [
+            "Sos1",
+            "Abi1",
+            "Eps8",
+            "Vav2"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.1718,
+            "y": 0.3314,
+            "width": 0.191,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.1718,
+              "y": 0.3314,
+              "width": 0.191,
+              "height": 0.0166
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "The redundancy of the roles of the Sos1 and Vav2 pathways was demonstrated in samples depleted for Sos1 and treated with wortmannin.",
+          "page_number": 7,
+          "box": {
+            "x": 0.5114,
+            "y": 0.8466,
+            "width": 0.3971,
+            "height": 0.0371
+          },
+          "rects": [
+            {
+              "x": 0.7754,
+              "y": 0.8466,
+              "width": 0.1331,
+              "height": 0.0145
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8579,
+              "width": 0.3971,
+              "height": 0.0144
+            },
+            {
+              "x": 0.5114,
+              "y": 0.8693,
+              "width": 0.2721,
+              "height": 0.0144
+            }
+          ]
+        }
+      }
+    }
+  }
+]

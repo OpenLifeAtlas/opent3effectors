@@ -1,0 +1,962 @@
+[
+  {
+    "claim_id": "PMC2987829-C1",
+    "paper_id": "PMC2987829",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.ppat.1001202",
+    "pmid": "21124938",
+    "pmcid": "PMC2987829",
+    "title": "Autoacetylation of the Ralstonia solanacearum effector PopP2 targets a lysine residue essential for RRS1-R-mediated immunity in Arabidopsis.",
+    "authors": [
+      "Céline Tasset",
+      "Maud Bernoux",
+      "Alain Jauneau",
+      "Cécile Pouzet",
+      "Christian Brière",
+      "Sylvie Kieffer-Jacquinod",
+      "Susana Rivas",
+      "Yves Marco",
+      "Laurent Deslandes"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-11-18",
+    "pub_year": 2010,
+    "effector_names": [
+      "PopP2"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000 (ΔpopP2 mutant GRS100)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "native host root inoculation (Arabidopsis thaliana ecotype Nd-1)"
+    ],
+    "host_targets_or_substrates": [
+      "RRS1-R"
+    ],
+    "biochemical_activity_or_function": "Avirulence function requiring catalytic cysteine C321 to trigger RRS1-R-mediated wilt resistance in Arabidopsis thaliana Nd-1.",
+    "experimental_methods": [
+      "site-directed mutagenesis",
+      "complementation of ΔpopP2 strain",
+      "root inoculation and disease-index wilting assay"
+    ],
+    "key_claim": "Mutation of the conserved catalytic triad cysteine C321 to alanine (PopP2-C321A) abolishes PopP2-triggered RRS1-R-mediated resistance in Arabidopsis thaliana Nd-1 plants, resulting in complete wilting by 8 days post-inoculation.",
+    "quantitative_or_control_evidence": "Nd-1 plants remained symptomless (score 0) 8 dpi with ΔpopP2 expressing wild-type PopP2-3x-HA, whereas complete wilting occurred with PopP2-C321A or GUS control; mean and SD from 40 plants across 3 independent experiments (Fig 1B-C).",
+    "section_locator": "Results, Figure 1B-C, pages 2-3",
+    "data_accessions_or_code": [
+      "GenBank:CAD14570",
+      "GenBank:HQ170631"
+    ],
+    "provenance": {
+      "id": "prov-PMC2987829-C1",
+      "paper_id": "PMC2987829",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2987829/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "These data demonstrate that mutation of the conserved putative catalytic C321 in PopP2 abolishes its ability to trigger an RRS1-R-specific resistance response in Arabidopsis.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These data demonstrate that mutation of the conserved putative catalytic C321 in PopP2 abolishes its ability to trigger an RRS1-R-specific resistance response in Arabidopsis.",
+          "page_number": 2,
+          "id": "prov-1-key_claim",
+          "box": {
+            "x": 0.5113,
+            "y": 0.685,
+            "width": 0.3971,
+            "height": 0.0552
+          },
+          "rects": [
+            {
+              "x": 0.6769,
+              "y": 0.685,
+              "width": 0.2315,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6983,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.7115,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5113,
+              "y": 0.7248,
+              "width": 0.0795,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "PopP2-C321A",
+          "normalized": [
+            "PopP2"
+          ],
+          "page_number": 2,
+          "id": "prov-1-effector_names",
+          "box": {
+            "x": 0.5114,
+            "y": 0.8219,
+            "width": 0.0923,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.8219,
+              "width": 0.0923,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "PopP2 from R. solanacearum",
+          "normalized": "Ralstonia solanacearum strain GMI1000 (ΔpopP2 mutant GRS100)",
+          "page_number": 2,
+          "id": "prov-1-bacterial_species",
+          "box": {
+            "x": 0.5783,
+            "y": 0.4337,
+            "width": 0.1803,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5783,
+              "y": 0.4337,
+              "width": 0.1803,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RRS1-R-specific resistance response",
+          "normalized": [
+            "RRS1-R"
+          ],
+          "page_number": 2,
+          "id": "prov-1-host_targets_or_substrates",
+          "box": {
+            "x": 0.6534,
+            "y": 0.7115,
+            "width": 0.2333,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.6534,
+              "y": 0.7115,
+              "width": 0.2333,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Nd-1 plants remained symptomless 8 days after inoculation",
+          "page_number": 2,
+          "id": "prov-1-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.5114,
+            "y": 0.6321,
+            "width": 0.397,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.64,
+              "y": 0.6321,
+              "width": 0.2684,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6454,
+              "width": 0.1054,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2987829-C2",
+    "paper_id": "PMC2987829",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.ppat.1001202",
+    "pmid": "21124938",
+    "pmcid": "PMC2987829",
+    "title": "Autoacetylation of the Ralstonia solanacearum effector PopP2 targets a lysine residue essential for RRS1-R-mediated immunity in Arabidopsis.",
+    "authors": [
+      "Céline Tasset",
+      "Maud Bernoux",
+      "Alain Jauneau",
+      "Cécile Pouzet",
+      "Christian Brière",
+      "Sylvie Kieffer-Jacquinod",
+      "Susana Rivas",
+      "Yves Marco",
+      "Laurent Deslandes"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-11-18",
+    "pub_year": 2010,
+    "effector_names": [
+      "PopP2"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana Agrobacterium-mediated transient expression",
+      "Arabidopsis thaliana transient expression"
+    ],
+    "host_targets_or_substrates": [
+      "RRS1-R",
+      "RRS1-S"
+    ],
+    "biochemical_activity_or_function": "Nuclear localization and direct physical association with both TIR-NBS-LRR-WRKY proteins RRS1-R and RRS1-S independent of catalytic C321 or K383 integrity.",
+    "experimental_methods": [
+      "confocal laser scanning microscopy",
+      "quantitative FRET-FLIM"
+    ],
+    "key_claim": "PopP2 physically interacts with both RRS1-R and RRS1-S in the nucleus of living plant cells (N. benthamiana and A. thaliana), and neither the catalytic mutant C321A nor the autoacetylation-deficient mutant K383R disrupts nuclear targeting or RRS1-R interaction.",
+    "quantitative_or_control_evidence": "FRET-FLIM CFP lifetime (Table 1): N. benthamiana PopP2-CFP alone 2.386 ± 0.030 ns (N=130) vs +RRS1-R-YFPv 1.979 ± 0.024 ns (E=19%, N=110, p=6.4E-21), +YFPv 2.361 ns (p=0.720), +untagged RRS1-R 2.391 ns (p=0.943), +RRS1-S-YFPv 1.889 ± 0.031 ns (E=21%, N=81, p=1.8E-22); C321A alone 2.375 vs +RRS1-R 2.021 ns (E=15%, N=30, p=8.3E-14); K383R alone 2.362 vs +RRS1-R 2.064 ns (E=12.6%, N=46, p=3.4E-12); A. thaliana PopP2-CFP alone 2.297 (N=10) vs +RRS1-R 1.872 ns (E=18%, N=8, p=1.5E-07).",
+    "section_locator": "Results, Figures 2-4, Table 1, pages 3-4, 6-7",
+    "data_accessions_or_code": [
+      "GenBank:CAD14570",
+      "GenBank:HQ170631",
+      "AGI:At5G45260"
+    ],
+    "provenance": {
+      "id": "prov-PMC2987829-C2",
+      "paper_id": "PMC2987829",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2987829/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "showing that RRS1-R is able to interact with PopP2 in the nucleus. Mutant PopP2-C321A also interacts with RRS1-R",
+      "fields": {
+        "key_claim": {
+          "target_text": "showing that RRS1-R is able to interact with PopP2 in the nucleus. Mutant PopP2-C321A also interacts with RRS1-R",
+          "page_number": 3,
+          "id": "prov-2-key_claim",
+          "box": {
+            "x": 0.5114,
+            "y": 0.698,
+            "width": 0.3971,
+            "height": 0.0424
+          },
+          "rects": [
+            {
+              "x": 0.7128,
+              "y": 0.698,
+              "width": 0.1956,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.7114,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.7249,
+              "width": 0.1461,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "PopP2-CFP",
+          "normalized": [
+            "PopP2"
+          ],
+          "page_number": 3,
+          "id": "prov-2-effector_names",
+          "box": {
+            "x": 0.6644,
+            "y": 0.6845,
+            "width": 0.0766,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.6644,
+              "y": 0.6845,
+              "width": 0.0766,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "PopP2 from R. solanacearum",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 2,
+          "id": "prov-2-bacterial_species",
+          "box": {
+            "x": 0.5783,
+            "y": 0.4337,
+            "width": 0.1803,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5783,
+              "y": 0.4337,
+              "width": 0.1803,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RRS1-R-YFPv",
+          "normalized": [
+            "RRS1-R"
+          ],
+          "page_number": 3,
+          "id": "prov-2-host_targets_or_substrates",
+          "box": {
+            "x": 0.3474,
+            "y": 0.833,
+            "width": 0.0959,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.3474,
+              "y": 0.833,
+              "width": 0.0959,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "2.386 0.030 - 130",
+          "page_number": 6,
+          "id": "prov-2-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.4856,
+            "y": 0.6929,
+            "width": 0.2321,
+            "height": 0.0132
+          },
+          "rects": [
+            {
+              "x": 0.4856,
+              "y": 0.6929,
+              "width": 0.1123,
+              "height": 0.0132
+            },
+            {
+              "x": 0.6938,
+              "y": 0.6929,
+              "width": 0.024,
+              "height": 0.0132
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2987829-C3",
+    "paper_id": "PMC2987829",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.ppat.1001202",
+    "pmid": "21124938",
+    "pmcid": "PMC2987829",
+    "title": "Autoacetylation of the Ralstonia solanacearum effector PopP2 targets a lysine residue essential for RRS1-R-mediated immunity in Arabidopsis.",
+    "authors": [
+      "Céline Tasset",
+      "Maud Bernoux",
+      "Alain Jauneau",
+      "Cécile Pouzet",
+      "Christian Brière",
+      "Sylvie Kieffer-Jacquinod",
+      "Susana Rivas",
+      "Yves Marco",
+      "Laurent Deslandes"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-11-18",
+    "pub_year": 2010,
+    "effector_names": [
+      "PopP2"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana Agrobacterium-mediated transient expression"
+    ],
+    "host_targets_or_substrates": [
+      "RRS1-R",
+      "RRS1-S"
+    ],
+    "biochemical_activity_or_function": "Catalytic-activity-independent stabilization of RRS1-R and RRS1-S against proteasome-dependent degradation in planta (not affecting RD19 levels).",
+    "experimental_methods": [
+      "Agrobacterium-mediated transient co-expression",
+      "immunoblotting (anti-Flag, anti-HA)",
+      "MG132 proteasome inhibitor treatment"
+    ],
+    "key_claim": "Co-expression of wild-type PopP2 or catalytically inactive PopP2-C321A specifically promotes in planta accumulation of RRS1-R and RRS1-S (but not RD19), mimicking stabilization induced by the proteasome inhibitor MG132.",
+    "quantitative_or_control_evidence": "Immunoblot shows higher RRS1-R-3x-Flag and RRS1-S-3x-Flag levels with PopP2-3x-HA or PopP2-C321A-3x-HA (Fig 5A) and with 100 μM MG132 vs DMSO control, whereas GUS-myc and RD19-3x-Flag levels remain unaltered (Fig 5B, Fig S1).",
+    "section_locator": "Results, Figure 5, page 4 and page 7",
+    "data_accessions_or_code": [
+      "GenBank:CAD14570",
+      "GenBank:HQ170631",
+      "AGI:At5G45260",
+      "AGI:At4g39090"
+    ],
+    "provenance": {
+      "id": "prov-PMC2987829-C3",
+      "paper_id": "PMC2987829",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2987829/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "show that PopP2 is able to specifically promote the accumulation of its cognate partners, RRS1-S and RRS1-R, regardless of the integrity of its catalytic triad",
+      "fields": {
+        "key_claim": {
+          "target_text": "show that PopP2 is able to specifically promote the accumulation of its cognate partners, RRS1-S and RRS1-R, regardless of the integrity of its catalytic triad",
+          "page_number": 4,
+          "id": "prov-3-key_claim",
+          "box": {
+            "x": 0.5114,
+            "y": 0.577,
+            "width": 0.397,
+            "height": 0.0554
+          },
+          "rects": [
+            {
+              "x": 0.7192,
+              "y": 0.577,
+              "width": 0.1891,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.5904,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.6037,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.617,
+              "width": 0.0379,
+              "height": 0.0154
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "PopP2-C321A",
+          "normalized": [
+            "PopP2"
+          ],
+          "page_number": 4,
+          "id": "prov-3-effector_names",
+          "box": {
+            "x": 0.0915,
+            "y": 0.3628,
+            "width": 0.1377,
+            "height": 0.0143
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.3628,
+              "width": 0.1377,
+              "height": 0.0143
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "PopP2 from R. solanacearum",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 2,
+          "id": "prov-3-bacterial_species",
+          "box": {
+            "x": 0.5783,
+            "y": 0.4337,
+            "width": 0.1803,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5783,
+              "y": 0.4337,
+              "width": 0.1803,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RRS1-S and RRS1-R",
+          "normalized": [
+            "RRS1-R",
+            "RRS1-S"
+          ],
+          "page_number": 4,
+          "id": "prov-3-host_targets_or_substrates",
+          "box": {
+            "x": 0.5114,
+            "y": 0.6037,
+            "width": 0.1455,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.6037,
+              "width": 0.1455,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "No modification of the RD19 protein level was detected after co-expression with PopP2 (Figure S1)",
+          "page_number": 4,
+          "id": "prov-3-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.5114,
+            "y": 0.4564,
+            "width": 0.3988,
+            "height": 0.042
+          },
+          "rects": [
+            {
+              "x": 0.7863,
+              "y": 0.4564,
+              "width": 0.1239,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.4696,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.483,
+              "width": 0.1192,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2987829-C4",
+    "paper_id": "PMC2987829",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.ppat.1001202",
+    "pmid": "21124938",
+    "pmcid": "PMC2987829",
+    "title": "Autoacetylation of the Ralstonia solanacearum effector PopP2 targets a lysine residue essential for RRS1-R-mediated immunity in Arabidopsis.",
+    "authors": [
+      "Céline Tasset",
+      "Maud Bernoux",
+      "Alain Jauneau",
+      "Cécile Pouzet",
+      "Christian Brière",
+      "Sylvie Kieffer-Jacquinod",
+      "Susana Rivas",
+      "Yves Marco",
+      "Laurent Deslandes"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-11-18",
+    "pub_year": 2010,
+    "effector_names": [
+      "PopP2"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "E. coli Rosetta DE3 recombinant protein expression",
+      "in_vitro biochemical/LC-MS/MS assay"
+    ],
+    "host_targets_or_substrates": [
+      "PopP2 (autoacetylation at K383)"
+    ],
+    "biochemical_activity_or_function": "Intermolecular (trans) acetyltransferase activity specifically autoacetylating the YopJ-family-conserved residue K383.",
+    "experimental_methods": [
+      "GST affinity purification",
+      "nano-LC-MS/MS (LTQ-Orbitrap XL)",
+      "anti-acetyl-lysine (Ac-K-103) immunoblotting",
+      "co-expression trans-autoacetylation assay"
+    ],
+    "key_claim": "PopP2 is an active acetyltransferase that specifically autoacetylates at conserved lysine 383 (K383) and exhibits intermolecular (trans) autoacetylation activity requiring both catalytic C321 and acceptor/donor residue K383.",
+    "quantitative_or_control_evidence": "LC-MS/MS detected 4 acetylated lysines (K268, K285, K335, K383) in GST-PopP2, but K383 acetylation was absent in GST-PopP2-C321A (peptide 381-393 MMK(ac)HGQAASSVSR); anti-Ac-K immunoblot detected K268R, K285R, and K335R mutants but not K383R; active PopP2 or PopP2(81-488) trans-acetylated C321A variants but failed to acetylate K383R(81-488), and K383R(81-488) failed to trans-acetylate PopP2-C321A.",
+    "section_locator": "Results, Figures 6-8, pages 4-8",
+    "data_accessions_or_code": [
+      "GenBank:CAD14570"
+    ],
+    "provenance": {
+      "id": "prov-PMC2987829-C4",
+      "paper_id": "PMC2987829",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2987829/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "K383 is the amino acid residue specifically targeted by the auto-acetylation activity of PopP2.",
+      "fields": {
+        "key_claim": {
+          "target_text": "K383 is the amino acid residue specifically targeted by the auto-acetylation activity of PopP2.",
+          "page_number": 5,
+          "id": "prov-4-key_claim",
+          "box": {
+            "x": 0.5114,
+            "y": 0.779,
+            "width": 0.3925,
+            "height": 0.0288
+          },
+          "rects": [
+            {
+              "x": 0.5114,
+              "y": 0.779,
+              "width": 0.3925,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5114,
+              "y": 0.7923,
+              "width": 0.1811,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "GST-PopP2-K383R",
+          "normalized": [
+            "PopP2"
+          ],
+          "page_number": 5,
+          "id": "prov-4-effector_names",
+          "box": {
+            "x": 0.0915,
+            "y": 0.8471,
+            "width": 0.1769,
+            "height": 0.029
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.8471,
+              "width": 0.1769,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8606,
+              "width": 0.0939,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "PopP2 from R. solanacearum",
+          "normalized": "Ralstonia solanacearum strain GMI1000",
+          "page_number": 2,
+          "id": "prov-4-bacterial_species",
+          "box": {
+            "x": 0.5783,
+            "y": 0.4337,
+            "width": 0.1803,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5783,
+              "y": 0.4337,
+              "width": 0.1803,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Importantly, PopP2-K268R, PopP2-K285R and PopP2-K335R, but not PopP2-K383R, were detected by immunoblot using the a-Ac-K antibody (Figure 6B)",
+          "page_number": 5,
+          "id": "prov-4-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.0915,
+            "y": 0.8606,
+            "width": 0.3971,
+            "height": 0.0424
+          },
+          "rects": [
+            {
+              "x": 0.3056,
+              "y": 0.8606,
+              "width": 0.1829,
+              "height": 0.0154
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8741,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.887,
+              "width": 0.397,
+              "height": 0.016
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "our data clearly demonstrate the intermolecular autoacetylation displayed by PopP2.",
+          "page_number": 6,
+          "id": "prov-4-biochemical_activity_or_function",
+          "box": {
+            "x": 0.0915,
+            "y": 0.5215,
+            "width": 0.3971,
+            "height": 0.0418
+          },
+          "rects": [
+            {
+              "x": 0.4618,
+              "y": 0.5215,
+              "width": 0.0268,
+              "height": 0.0154
+            },
+            {
+              "x": 0.0915,
+              "y": 0.5347,
+              "width": 0.397,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.5479,
+              "width": 0.128,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2987829-C5",
+    "paper_id": "PMC2987829",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.ppat.1001202",
+    "pmid": "21124938",
+    "pmcid": "PMC2987829",
+    "title": "Autoacetylation of the Ralstonia solanacearum effector PopP2 targets a lysine residue essential for RRS1-R-mediated immunity in Arabidopsis.",
+    "authors": [
+      "Céline Tasset",
+      "Maud Bernoux",
+      "Alain Jauneau",
+      "Cécile Pouzet",
+      "Christian Brière",
+      "Sylvie Kieffer-Jacquinod",
+      "Susana Rivas",
+      "Yves Marco",
+      "Laurent Deslandes"
+    ],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2010-11-18",
+    "pub_year": 2010,
+    "effector_names": [
+      "PopP2"
+    ],
+    "bacterial_species": "Ralstonia solanacearum strain GMI1000 (ΔpopP2 GRS100 and ΔpopP2/ΔhrcV)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Arabidopsis thaliana"
+    ],
+    "assay_systems": [
+      "R. solanacearum in vitro T3SS secretion assay",
+      "native host root inoculation (Arabidopsis thaliana ecotype Nd-1)"
+    ],
+    "host_targets_or_substrates": [
+      "RRS1-R"
+    ],
+    "biochemical_activity_or_function": "K383 is dispensable for T3SS-dependent secretion and RRS1-R interaction but strictly required for RRS1-R-mediated immune recognition and restriction of bacterial growth in planta.",
+    "experimental_methods": [
+      "in vitro T3SS secretion immunoblot (with GroEL lysis control and ΔhrcV mutant)",
+      "root inoculation",
+      "in planta bacterial growth curve (cfu/gfw)"
+    ],
+    "key_claim": "Although wild-type PopP2, PopP2-C321A, and PopP2-K383R are all properly secreted via the T3SS (absent from ΔpopP2/ΔhrcV supernatants), the K383R mutation abolishes RRS1-R-mediated resistance in Arabidopsis thaliana Nd-1, mimicking C321A.",
+    "quantitative_or_control_evidence": "Between 4 and 7 dpi, ΔpopP2 expressing PopP2-C321A or PopP2-K383R reached ~10-fold higher bacterial growth rates than ΔpopP2 expressing wild-type PopP2 and caused complete wilting of Nd-1 plants by 7 dpi, whereas K268R, K285R, and K335R controls retained avirulence (Fig 9B); triplicates of 3 plants, representative of 2 additional replicates.",
+    "section_locator": "Results, Figure 9, pages 7-9",
+    "data_accessions_or_code": [
+      "GenBank:CAD14570",
+      "GenBank:HQ170631"
+    ],
+    "provenance": {
+      "id": "prov-PMC2987829-C5",
+      "paper_id": "PMC2987829",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC2987829/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "demonstrating the proper secretion of PopP2, PopP2-C321A and PopP2-K383R by the T3SS.",
+      "fields": {
+        "key_claim": {
+          "target_text": "substitution of the K383 residue in PopP2 mimics the mutation in catalytic C321, leading to inactivation of the plant immune response.",
+          "page_number": 8,
+          "id": "prov-5-key_claim",
+          "box": {
+            "x": 0.0915,
+            "y": 0.8607,
+            "width": 0.3971,
+            "height": 0.0423
+          },
+          "rects": [
+            {
+              "x": 0.2806,
+              "y": 0.8607,
+              "width": 0.208,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8741,
+              "width": 0.3971,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0915,
+              "y": 0.8876,
+              "width": 0.2573,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "PopP2-K383R",
+          "normalized": [
+            "PopP2"
+          ],
+          "page_number": 7,
+          "id": "prov-5-effector_names",
+          "box": {
+            "x": 0.4388,
+            "y": 0.7934,
+            "width": 0.0498,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.4388,
+              "y": 0.7934,
+              "width": 0.0498,
+              "height": 0.0154
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "PopP2 from R. solanacearum",
+          "normalized": "Ralstonia solanacearum strain GMI1000 (ΔpopP2 GRS100 and ΔpopP2/ΔhrcV)",
+          "page_number": 2,
+          "id": "prov-5-bacterial_species",
+          "box": {
+            "x": 0.5783,
+            "y": 0.4337,
+            "width": 0.1803,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5783,
+              "y": 0.4337,
+              "width": 0.1803,
+              "height": 0.0155
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "RRS1-R-mediated recognition",
+          "normalized": [
+            "RRS1-R"
+          ],
+          "page_number": 8,
+          "id": "prov-5-host_targets_or_substrates",
+          "box": {
+            "x": 0.1131,
+            "y": 0.9145,
+            "width": 0.189,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.1131,
+              "y": 0.9145,
+              "width": 0.189,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "fold higher bacterial growth rates than",
+          "page_number": 8,
+          "id": "prov-5-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.0915,
+            "y": 0.6722,
+            "width": 0.2696,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.0915,
+              "y": 0.6722,
+              "width": 0.2696,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  }
+]

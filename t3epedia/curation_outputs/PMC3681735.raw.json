@@ -1,0 +1,457 @@
+[
+  {
+    "claim_id": "PMC3681735-C1",
+    "paper_id": "PMC3681735",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1003427",
+    "pmid": "23785289",
+    "pmcid": "PMC3681735",
+    "title": "The Xanthomonas campestris type III effector XopJ targets the host cell proteasome to suppress salicylic-acid mediated plant defence.",
+    "authors": [
+      "Suayib Üstün",
+      "Verena Bartetzko",
+      "Frederik Börnke"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2013-06-13",
+    "pub_year": 2013,
+    "effector_names": [
+      "XopJ"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "yeast two-hybrid (AH109/Y187/Y190)",
+      "Nicotiana benthamiana Agrobacterium-mediated transient expression",
+      "Nicotiana tabacum particle bombardment BiFC",
+      "in vitro recombinant E. coli pull-down assay"
+    ],
+    "host_targets_or_substrates": [
+      "RPT6",
+      "AtRPT6a",
+      "AtRPT6b",
+      "NtRPT6",
+      "CaRPT6"
+    ],
+    "biochemical_activity_or_function": "Directly binds the 19S regulatory particle ATPase subunit RPT6 of the plant 26S proteasome at the plasma membrane",
+    "experimental_methods": [
+      "yeast two-hybrid library screening",
+      "confocal colocalization microscopy",
+      "bimolecular fluorescence complementation (BiFC)",
+      "GFP-Trap co-immunoprecipitation",
+      "MBP/GST in vitro pull-down",
+      "site-directed mutagenesis (C235A, G2A)"
+    ],
+    "key_claim": "XopJ interacts directly with the 19S proteasomal ATPase subunit RPT6 from Arabidopsis (AtRPT6a, AtRPT6b), tobacco (NtRPT6), and pepper (CaRPT6) in yeast, at the plasma membrane in planta, and directly in vitro via recombinant MBP-XopJ and GST-NtRPT6, while showing no interaction with yeast ScRPT6.",
+    "quantitative_or_control_evidence": "In planta GFP-Trap co-IP showed both XopJ(C235A) and XopJ(G2A) retained binding to NtRPT6; in vitro MBP alone and amylose matrix did not pull down GST-NtRPT6; BiFC negative controls FBPase-YFPN/NtRPT6-YFPC and FBPase-YFPC/NtRPT6-YFPN produced no fluorescence; AtRPT6a shares 70% identity with ScRPT6 and NtRPT6 shares 98% identity with CaRPT6.",
+    "section_locator": "Results, Figures 1 and 2A-D, pages 2-4",
+    "data_accessions_or_code": [
+      "At5g19990",
+      "At5g20000",
+      "JX965405",
+      "JX965404",
+      "EHN02423.1"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC3681735",
+      "file_path": "t3epedia/downloads/PMC3681735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "GST-NtRPT6 was pulled down together with MBP-XopJ, demonstrating a direct physical interaction of both proteins which does not require additional factors",
+      "fields": {
+        "key_claim": {
+          "target_text": "GST-NtRPT6 was pulled down together with MBP-XopJ, demonstrating a direct physical interaction of both proteins which does not require additional factors",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "XopJ",
+          "normalized": [
+            "XopJ"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas campestris pv. vesicatoria (Xcv)",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the proteasomal subunit RPT6",
+          "normalized": [
+            "RPT6",
+            "AtRPT6a",
+            "AtRPT6b",
+            "NtRPT6",
+            "CaRPT6"
+          ],
+          "page_number": 1
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "both mutant proteins retained their ability to interact with NtRPT6",
+          "page_number": 3
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "direct physical interaction of both proteins",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3681735-C2",
+    "paper_id": "PMC3681735",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1003427",
+    "pmid": "23785289",
+    "pmcid": "PMC3681735",
+    "title": "The Xanthomonas campestris type III effector XopJ targets the host cell proteasome to suppress salicylic-acid mediated plant defence.",
+    "authors": [
+      "Suayib Üstün",
+      "Verena Bartetzko",
+      "Frederik Börnke"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2013-06-13",
+    "pub_year": 2013,
+    "effector_names": [
+      "XopJ"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum",
+      "Solanum lycopersicum"
+    ],
+    "assay_systems": [
+      "Nicotiana benthamiana Agrobacterium-mediated transient expression",
+      "fluorogenic peptide proteasome activity assay (Suc-LLVY-AMC)"
+    ],
+    "host_targets_or_substrates": [
+      "26S proteasome",
+      "RPT6"
+    ],
+    "biochemical_activity_or_function": "Inhibits host 26S proteasome chymotrypsin-like activity and causes accumulation of poly-ubiquitinated proteins in a catalytic triad- (C235) and myristoylation- (G2) dependent manner",
+    "experimental_methods": [
+      "Suc-LLVY-AMC fluorogenic proteasome assay",
+      "pharmacological inhibitor profiling (E64, MG132)",
+      "anti-ubiquitin immunoblot",
+      "site-directed mutagenesis (C235A, G2A)"
+    ],
+    "key_claim": "Transient expression of XopJ-myc in N. benthamiana leaves inhibits chymotrypsin-like 26S proteasome activity by approximately 40% and induces accumulation of poly-ubiquitinated proteins; both C235A and G2A mutations abolish proteasome inhibition.",
+    "quantitative_or_control_evidence": "~40% reduction in Suc-LLVY-AMC cleavage (n = 3, P < 0.05 in Fig 3A); unaffected by 100 μM E64 (~10% reduction in both EV and XopJ extracts, n = 4, ** P < 0.01, *** P < 0.001); 50 μM MG132 reduced activity ~85% in control extracts and XopJ caused no further inhibition (n = 3); unrelated effector XopB did not inhibit proteasome activity (Fig S3).",
+    "section_locator": "Results, Figure 3A-C, pages 3, 5, and 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC3681735",
+      "file_path": "t3epedia/downloads/PMC3681735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "led to a reduction in proteasome activity of approximately 40% as compared to leaves infiltrated with the empty vector control",
+      "fields": {
+        "key_claim": {
+          "target_text": "led to a reduction in proteasome activity of approximately 40% as compared to leaves infiltrated with the empty vector control",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "XopJ-myc",
+          "normalized": [
+            "XopJ"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas campestris pv. vesicatoria (Xcv)",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 1
+        },
+        "host_targets_or_substrates": {
+          "target_text": "chymotrypsin-like activity of the proteasome",
+          "normalized": [
+            "26S proteasome",
+            "RPT6"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "reduced by approximately 85% indicating a high degree of specificity",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "specifically inhibits the chymotrypsin-like activity of the proteasome",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3681735-C3",
+    "paper_id": "PMC3681735",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1003427",
+    "pmid": "23785289",
+    "pmcid": "PMC3681735",
+    "title": "The Xanthomonas campestris type III effector XopJ targets the host cell proteasome to suppress salicylic-acid mediated plant defence.",
+    "authors": [
+      "Suayib Üstün",
+      "Verena Bartetzko",
+      "Frederik Börnke"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2013-06-13",
+    "pub_year": 2013,
+    "effector_names": [
+      "XopJ"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "native host infection (Capsicum annuum cv. ECW leaves)",
+      "fluorogenic peptide proteasome activity assay (Suc-LLVY-AMC)"
+    ],
+    "host_targets_or_substrates": [
+      "26S proteasome"
+    ],
+    "biochemical_activity_or_function": "Promotes maximal in planta bacterial growth at late infection stages and dampens host proteasome activity following T3SS translocation into susceptible pepper leaves",
+    "experimental_methods": [
+      "homologous recombination xopJ deletion mutant (Xcv ΔxopJ, 880 nt deletion)",
+      "genetic complementation (pBBR1 MCS-5 xopJ-HA)",
+      "bacterial growth curve assay",
+      "Suc-LLVY-AMC proteasome activity assay"
+    ],
+    "key_claim": "An Xcv strain 85-10 xopJ null mutant (880 nt internal deletion) exhibits significantly reduced bacterial growth at 6 and 8 dpi in susceptible pepper leaves and fails to dampen the induction of leaf proteasome activity seen at 3 dpi; both phenotypes are complemented by plasmid-borne xopJ-HA.",
+    "quantitative_or_control_evidence": "Growth assays at 10^5 cfu/ml (n = 3, *, P < 0.05; **, P < 0.01) showed impairment at 6 and 8 dpi complemented by XopJ-HA; proteasome activity at 3 dpi (n = 4) was significantly higher in Xcv ΔxopJ (vector) and T3SS-deficient Xcv ΔhrpF than in Xcv (vector) or Xcv ΔxopJ (XopJ-HA).",
+    "section_locator": "Results, Figure 4A-B, pages 6-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC3681735",
+      "file_path": "t3epedia/downloads/PMC3681735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "XopJ is necessary to dampen the proteasome activity in vivo",
+      "fields": {
+        "key_claim": {
+          "target_text": "XopJ is necessary to dampen the proteasome activity in vivo",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "XopJ",
+          "normalized": [
+            "XopJ"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Xcv strain 85–10",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "overall leaf proteasome activity",
+          "normalized": [
+            "26S proteasome"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "slightly but significantly reduced as compared to the control at 6 dpi",
+          "page_number": 6
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "reduce proteasome activity after translocation by a virulent Xcv in a type III dependent manner",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3681735-C4",
+    "paper_id": "PMC3681735",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1003427",
+    "pmid": "23785289",
+    "pmcid": "PMC3681735",
+    "title": "The Xanthomonas campestris type III effector XopJ targets the host cell proteasome to suppress salicylic-acid mediated plant defence.",
+    "authors": [
+      "Suayib Üstün",
+      "Verena Bartetzko",
+      "Frederik Börnke"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2013-06-13",
+    "pub_year": 2013,
+    "effector_names": [
+      "XopJ"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "native host infection (Capsicum annuum cv. ECW leaves)",
+      "pharmacological proteasome inhibition (MG132)"
+    ],
+    "host_targets_or_substrates": [
+      "26S proteasome"
+    ],
+    "biochemical_activity_or_function": "Delays host cell death and tissue necrosis during compatible pepper infection via proteasome inhibition, requiring C235 and G2",
+    "experimental_methods": [
+      "leaf symptom scoring (20 plants)",
+      "trypan blue vital staining",
+      "ion leakage conductivity assay",
+      "pharmacological complementation with MG132",
+      "mixed-inoculum assay"
+    ],
+    "key_claim": "XopJ delays the onset of tissue necrosis and ion leakage during compatible Xcv infection of pepper in a C235- and G2-dependent manner, and pharmacological proteasome inhibition by MG132 phenocopies XopJ to suppress Xcv ΔxopJ-induced necrosis and ion leakage.",
+    "quantitative_or_control_evidence": "At 3 dpi (2 x 10^8 cfu/ml), Xcv ΔxopJ caused necrosis in 90% of 20 pepper ECW plants while Xcv (vector) and Xcv ΔxopJ (XopJ-HA) remained symptomless; G2A-HA and C235A-HA failed to rescue necrosis or ion leakage (n = 3); co-infiltration with 100 μM MG132 reduced Xcv ΔxopJ ion leakage from ~95% to ~78% of max (n = 3, *** P < 0.001).",
+    "section_locator": "Results, Figures 5A-E and 6A-B, pages 8-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC3681735",
+      "file_path": "t3epedia/downloads/PMC3681735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "MG132 can phenocopy XopJ function leading to the suppression of cell death",
+      "fields": {
+        "key_claim": {
+          "target_text": "MG132 can phenocopy XopJ function leading to the suppression of cell death",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "XopJ",
+          "normalized": [
+            "XopJ"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Xcv strain 85–10",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "proteasome inhibitor, MG132",
+          "normalized": [
+            "26S proteasome"
+          ],
+          "page_number": 8
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "induced tissue necrosis in 90% of infected pepper plants",
+          "page_number": 8
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "inhibiting the onset of necrosis",
+          "page_number": 8
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3681735-C5",
+    "paper_id": "PMC3681735",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.ppat.1003427",
+    "pmid": "23785289",
+    "pmcid": "PMC3681735",
+    "title": "The Xanthomonas campestris type III effector XopJ targets the host cell proteasome to suppress salicylic-acid mediated plant defence.",
+    "authors": [
+      "Suayib Üstün",
+      "Verena Bartetzko",
+      "Frederik Börnke"
+    ],
+    "journal": "PLOS Pathogens",
+    "pub_date": "2013-06-13",
+    "pub_year": 2013,
+    "effector_names": [
+      "XopJ"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Capsicum annuum"
+    ],
+    "assay_systems": [
+      "native host infection (Capsicum annuum cv. ECW leaves)",
+      "TRV-mediated virus-induced gene silencing (VIGS) in pepper"
+    ],
+    "host_targets_or_substrates": [
+      "salicylic acid signaling pathway",
+      "NPR1"
+    ],
+    "biochemical_activity_or_function": "Suppresses salicylic acid (SA) accumulation, SA- and senescence-associated gene expression, and NPR1-dependent tissue necrosis during compatible pepper infection",
+    "experimental_methods": [
+      "free and conjugated SA quantification",
+      "qRT-PCR of SA/senescence marker genes",
+      "TRV-based VIGS silencing of CaNPR1",
+      "proteasome activity assay"
+    ],
+    "key_claim": "XopJ suppresses salicylic acid accumulation (~2-fold lower free and total SA than Xcv ΔxopJ at 2 and 3 dpi) and SA-responsive gene expression in pepper, and silencing the SA signaling regulator NPR1 abolishes Xcv ΔxopJ-induced necrosis and attenuates infection-induced proteasome activation.",
+    "quantitative_or_control_evidence": "Approximately two-fold more free and total SA in Xcv ΔxopJ vs WT at 2 and 3 dpi (n = 3, * P < 0.05); CaBPR1, CaPR-Q, CaSAR82A, and CaSENU4 elevated while CaSGR and CaCab-1b reduced in Xcv ΔxopJ; in VIGS plants at 3 dpi, Xcv ΔxopJ caused necrosis in 5/5 pTRV2-GFPsil control leaves versus 0/5 pTRV2-NPR1 leaves (Fig 10B).",
+    "section_locator": "Results, Figures 7, 8A-B, and 10A-C, pages 8, 11-12, and 14",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC3681735",
+      "file_path": "t3epedia/downloads/PMC3681735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "approximately two-fold more free and total SA than leaves infected with Xcv wildtype",
+      "fields": {
+        "key_claim": {
+          "target_text": "approximately two-fold more free and total SA than leaves infected with Xcv wildtype",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "XopJ",
+          "normalized": [
+            "XopJ"
+          ],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "Xcv strain 85–10",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 6
+        },
+        "host_targets_or_substrates": {
+          "target_text": "silencing of NPR1 gene expression",
+          "normalized": [
+            "salicylic acid signaling pathway",
+            "NPR1"
+          ],
+          "page_number": 11
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "prevented development of host cell necrosis in leaves infected with the Xcv strain lacking XopJ",
+          "page_number": 11
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "XopJ significantly diminishes the magnitude of SA accumulation",
+          "page_number": 8
+        }
+      }
+    }
+  }
+]

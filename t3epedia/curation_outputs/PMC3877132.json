@@ -1,0 +1,702 @@
+[
+  {
+    "claim_id": "PMC3877132-C1",
+    "paper_id": "PMC3877132",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pone.0083989",
+    "pmid": "24391860",
+    "pmcid": "PMC3877132",
+    "title": "Site-specific, insertional inactivation of incA in Chlamydia trachomatis using a group II intron.",
+    "authors": [
+      "Cayla M. Johnson",
+      "Derek J. Fisher"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2013-12-31",
+    "pub_year": 2013,
+    "effector_names": [
+      "IncA"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain 434/Bu (clonal isolate ACE051)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "CaCl2 bacterial transformation and ampicillin selection",
+      "mouse fibroblast L2 cell culture",
+      "plaque purification and PCR genotyping"
+    ],
+    "host_targets_or_substrates": [
+      "chlamydial inclusion membrane (T3SS Inc protein)"
+    ],
+    "biochemical_activity_or_function": "Site-specific chromosomal inactivation of the T3SS inclusion membrane effector gene incA using a Chlamydia-adapted group II intron (TargeTron, pDFTT3)",
+    "experimental_methods": [
+      "group II intron retargeting (pDFTT3, CTL0655 promoter, bla cassette)",
+      "CaCl2 EB transformation",
+      "ampicillin selection across passages P0-P4",
+      "14-day plaque purification",
+      "PCR genotyping"
+    ],
+    "key_claim": "A modified TargeTron group II intron vector (pDFTT3, driven by the CTL0655 promoter and carrying a bla ampicillin-resistance cassette) retargeted to incA (E-value 0.191) generated selectable incA::GII(bla) mutants in C. trachomatis serovar L2 (ACE051) in 3 of 6 transformation attempts, with all 14 tested plaque isolates retaining the disruption.",
+    "quantitative_or_control_evidence": "3 of 6 independent transformation attempts successful (50%); CTL0655 promoter = 264 bp upstream of ATG; lowest TargeTron E-value = 0.191; 14/14 plaques positive by PCR (8 ampicillin-selected and 6 non-ampicillin-selected), yielding clonal isolates DFCT3 (amp+) and DFCT4 (amp-).",
+    "section_locator": "Results, Figure 1, pages 2-4; Materials and Methods, page 9",
+    "data_accessions_or_code": [
+      "NC_010287",
+      "CTL0655"
+    ],
+    "provenance": {
+      "id": "prov-PMC3877132-1",
+      "paper_id": "PMC3877132",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3877132/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "mutagenesis was successful on three of six attempts",
+      "fields": {
+        "key_claim": {
+          "target_text": "mutagenesis was successful on three of six attempts",
+          "page_number": 3,
+          "id": "prov-1-key_claim",
+          "box": {
+            "x": 0.1613,
+            "y": 0.1016,
+            "width": 0.3274,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.1613,
+              "y": 0.1016,
+              "width": 0.3274,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "intron was retargeted for incA",
+          "normalized": [
+            "IncA"
+          ],
+          "page_number": 2,
+          "id": "prov-1-effector_names",
+          "box": {
+            "x": 0.5832,
+            "y": 0.2882,
+            "width": 0.1823,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5832,
+              "y": 0.2882,
+              "width": 0.1823,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "ACE051 (a plaque-purified C. trachomatis serovar L2 strain)",
+          "normalized": "Chlamydia trachomatis serovar L2 strain 434/Bu (clonal isolate ACE051)",
+          "page_number": 2,
+          "id": "prov-1-bacterial_species",
+          "box": {
+            "x": 0.5262,
+            "y": 0.4766,
+            "width": 0.355,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5262,
+              "y": 0.4766,
+              "width": 0.355,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "six non-ampicillin-selected and eight ampicillin-selected plaques",
+          "page_number": 2,
+          "id": "prov-1-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.5116,
+            "y": 0.7952,
+            "width": 0.3971,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.7398,
+              "y": 0.7952,
+              "width": 0.1688,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5116,
+              "y": 0.8084,
+              "width": 0.2308,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "predicted promoter region of CTL0655",
+          "page_number": 2,
+          "id": "prov-1-biochemical_activity_or_function",
+          "box": {
+            "x": 0.6343,
+            "y": 0.2485,
+            "width": 0.247,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.6343,
+              "y": 0.2485,
+              "width": 0.247,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3877132-C2",
+    "paper_id": "PMC3877132",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pone.0083989",
+    "pmid": "24391860",
+    "pmcid": "PMC3877132",
+    "title": "Site-specific, insertional inactivation of incA in Chlamydia trachomatis using a group II intron.",
+    "authors": [
+      "Cayla M. Johnson",
+      "Derek J. Fisher"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2013-12-31",
+    "pub_year": 2013,
+    "effector_names": [
+      "IncA"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain 434/Bu (isolates ACE051, DFCT3, DFCT4)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "PCR genotyping",
+      "Sanger sequencing",
+      "Southern blot hybridization (SacI, PstI, SphI)"
+    ],
+    "host_targets_or_substrates": [
+      "chlamydial incA chromosomal locus"
+    ],
+    "biochemical_activity_or_function": "Single, stable sense-orientation GII(bla) chromosomal insertion truncating the IncA effector ORF from 273 aa to 47 aa (only 36 WT N-terminal residues)",
+    "experimental_methods": [
+      "flanking and junction PCR (Reactions 1-7)",
+      "Sanger sequencing (pUC18-cloned incA locus)",
+      "DIG-labeled Southern blotting (incA and bla probes)"
+    ],
+    "key_claim": "PCR, Sanger sequencing, and Southern blotting of clonal mutants DFCT3 and DFCT4 verified a single, stable sense-orientation GII(bla) insertion at incA ORF position 108 introducing a premature stop codon at codon 48 (truncating the 273-aa IncA to 47 aa), while preserving flanking incG and the cryptic plasmid and curing pDFTT3.",
+    "quantitative_or_control_evidence": "Insertion at incA ORF position 108; premature stop codon at amino acid 48 yielding 47 aa (first 36 aa match WT) vs 273 aa WT; Southern blot (SacI, PstI, SphI) showed 2 kb upward shift with incA probe and a single band with bla probe matching incA fragment sizes; DFCT4 maintained insertion and ampicillin resistance without selection.",
+    "section_locator": "Results, Figure 1 and Figure 2, pages 3-6",
+    "data_accessions_or_code": [
+      "NC_010287"
+    ],
+    "provenance": {
+      "id": "prov-PMC3877132-2",
+      "paper_id": "PMC3877132",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3877132/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "inserting at incA ORF position 108",
+      "fields": {
+        "key_claim": {
+          "target_text": "inserting at incA ORF position 108",
+          "page_number": 3,
+          "id": "prov-2-key_claim",
+          "box": {
+            "x": 0.1483,
+            "y": 0.4759,
+            "width": 0.2481,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.1483,
+              "y": 0.4759,
+              "width": 0.2481,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "incA::GII(bla) insertions were found in DFCT3 and DFCT4",
+          "normalized": [
+            "IncA"
+          ],
+          "page_number": 3,
+          "id": "prov-2-effector_names",
+          "box": {
+            "x": 0.2153,
+            "y": 0.4627,
+            "width": 0.1965,
+            "height": 0.161
+          },
+          "rects": [
+            {
+              "x": 0.2153,
+              "y": 0.4627,
+              "width": 0.1963,
+              "height": 0.0155
+            },
+            {
+              "x": 0.2324,
+              "y": 0.4759,
+              "width": 0.0294,
+              "height": 0.0154
+            },
+            {
+              "x": 0.277,
+              "y": 0.6083,
+              "width": 0.1347,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "C. trachomatis 434/Bu genome sequence",
+          "normalized": "Chlamydia trachomatis serovar L2 strain 434/Bu (isolates ACE051, DFCT3, DFCT4)",
+          "page_number": 3,
+          "id": "prov-2-bacterial_species",
+          "box": {
+            "x": 0.0916,
+            "y": 0.6744,
+            "width": 0.3972,
+            "height": 0.0287
+          },
+          "rects": [
+            {
+              "x": 0.3072,
+              "y": 0.6744,
+              "width": 0.1816,
+              "height": 0.0155
+            },
+            {
+              "x": 0.0916,
+              "y": 0.6877,
+              "width": 0.0636,
+              "height": 0.0154
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "premature stop codon at amino acid position 48",
+          "page_number": 3,
+          "id": "prov-2-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.0916,
+            "y": 0.4892,
+            "width": 0.3973,
+            "height": 0.0286
+          },
+          "rects": [
+            {
+              "x": 0.3918,
+              "y": 0.4892,
+              "width": 0.097,
+              "height": 0.0154
+            },
+            {
+              "x": 0.0916,
+              "y": 0.5024,
+              "width": 0.2012,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "single intron insertion in the mutants.",
+          "page_number": 3,
+          "id": "prov-2-biochemical_activity_or_function",
+          "box": {
+            "x": 0.2623,
+            "y": 0.7934,
+            "width": 0.2265,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.2623,
+              "y": 0.7934,
+              "width": 0.2265,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3877132-C3",
+    "paper_id": "PMC3877132",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pone.0083989",
+    "pmid": "24391860",
+    "pmcid": "PMC3877132",
+    "title": "Site-specific, insertional inactivation of incA in Chlamydia trachomatis using a group II intron.",
+    "authors": [
+      "Cayla M. Johnson",
+      "Derek J. Fisher"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2013-12-31",
+    "pub_year": 2013,
+    "effector_names": [
+      "IncA"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain 434/Bu (isolates ACE051, DFCT3, DFCT4)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "mouse fibroblast L2 cell infection",
+      "SDS-PAGE and Western blot analysis"
+    ],
+    "host_targets_or_substrates": [
+      "chlamydial inclusion membrane"
+    ],
+    "biochemical_activity_or_function": "Complete loss of full-length ~30 kDa IncA effector protein production in DFCT3 and DFCT4 incA::GII(bla) mutants without impairing chlamydial MOMP expression",
+    "experimental_methods": [
+      "Western blotting (rabbit polyclonal anti-IncA, mouse monoclonal anti-MOMP)",
+      "Coomassie Brilliant Blue loading control",
+      "chemiluminescent detection (n=3 independent experiments)"
+    ],
+    "key_claim": "Western blotting of mouse fibroblast L2 cells infected at MOI ~10 for 24 h demonstrated complete loss of the ~30 kDa IncA protein (predicted 30.3 kDa) in both DFCT3 and DFCT4 incA::GII(bla) mutants compared with parental ACE051, while MOMP (~40 kDa, predicted 42.5 kDa) remained present across infected samples.",
+    "quantitative_or_control_evidence": "MOI ~10, 24 hpi, n=3 independent experiments (Fig. 3); CBB equal loading control; anti-MOMP band ~40 kDa (predicted 42.5 kDa) in ACE051, DFCT3, and DFCT4; anti-IncA band ~30 kDa (predicted 30.3 kDa) present in ACE051 and absent in DFCT3, DFCT4, and mock-infected cells.",
+    "section_locator": "Results, Figure 3A-C, pages 3, 6",
+    "data_accessions_or_code": [
+      "NC_010287"
+    ],
+    "provenance": {
+      "id": "prov-PMC3877132-3",
+      "paper_id": "PMC3877132",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3877132/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "absent in the DFCT3 and DFCT4 infected cells",
+      "fields": {
+        "key_claim": {
+          "target_text": "absent in the DFCT3 and DFCT4 infected cells",
+          "page_number": 3,
+          "id": "prov-3-key_claim",
+          "box": {
+            "x": 0.5116,
+            "y": 0.372,
+            "width": 0.3972,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.8488,
+              "y": 0.372,
+              "width": 0.06,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5116,
+              "y": 0.3855,
+              "width": 0.2393,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "IncA Western blotting with a rabbit polyclonal anti-IncA antibody",
+          "normalized": [
+            "IncA"
+          ],
+          "page_number": 3,
+          "id": "prov-3-effector_names",
+          "box": {
+            "x": 0.5116,
+            "y": 0.3451,
+            "width": 0.3973,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.7318,
+              "y": 0.3451,
+              "width": 0.1771,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5116,
+              "y": 0.3586,
+              "width": 0.2291,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "ACE051, DFCT3, or DFCT4",
+          "normalized": "Chlamydia trachomatis serovar L2 strain 434/Bu (isolates ACE051, DFCT3, DFCT4)",
+          "page_number": 6,
+          "id": "prov-3-bacterial_species",
+          "box": {
+            "x": 0.0916,
+            "y": 0.8689,
+            "width": 0.1493,
+            "height": 0.0143
+          },
+          "rects": [
+            {
+              "x": 0.0916,
+              "y": 0.8689,
+              "width": 0.1493,
+              "height": 0.0143
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "predicted mass of IncA is 30.3 kDa",
+          "page_number": 3,
+          "id": "prov-3-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.5116,
+            "y": 0.3855,
+            "width": 0.3971,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.847,
+              "y": 0.3855,
+              "width": 0.0617,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5116,
+              "y": 0.399,
+              "width": 0.1659,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "confirm the loss of IncA production in DFCT3 and DFCT4",
+          "page_number": 3,
+          "id": "prov-3-biochemical_activity_or_function",
+          "box": {
+            "x": 0.5478,
+            "y": 0.1159,
+            "width": 0.361,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5478,
+              "y": 0.1159,
+              "width": 0.361,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3877132-C4",
+    "paper_id": "PMC3877132",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1371/journal.pone.0083989",
+    "pmid": "24391860",
+    "pmcid": "PMC3877132",
+    "title": "Site-specific, insertional inactivation of incA in Chlamydia trachomatis using a group II intron.",
+    "authors": [
+      "Cayla M. Johnson",
+      "Derek J. Fisher"
+    ],
+    "journal": "PLoS ONE",
+    "pub_date": "2013-12-31",
+    "pub_year": 2013,
+    "effector_names": [
+      "IncA"
+    ],
+    "bacterial_species": "Chlamydia trachomatis serovar L2 strain 434/Bu (isolates ACE051, DFCT3, DFCT4)",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens"
+    ],
+    "assay_systems": [
+      "mouse fibroblast L2 cell infection",
+      "phase-contrast light microscopy",
+      "immunofluorescence microscopy (anti-MOMP/DAPI)"
+    ],
+    "host_targets_or_substrates": [
+      "chlamydial inclusion membrane (homotypic inclusion fusion)"
+    ],
+    "biochemical_activity_or_function": "Required for homotypic fusion of multiple chlamydial inclusions within co-infected host cells (MOI > 1)",
+    "experimental_methods": [
+      "phase-contrast microscopy (400x, 24 and 48 hpi, MOI 0.01/5/10)",
+      "immunofluorescence microscopy (630x oil immersion, anti-MOMP Texas Red + DAPI, 24 hpi, MOI ~10)",
+      "isogenic mutant vs parental strain comparison (n=3 independent experiments)"
+    ],
+    "key_claim": "In L2 cells infected at MOI > 1 (5 or 10), isogenic incA::GII(bla) mutants DFCT3 and DFCT4 formed multiple smaller, non-fused inclusions at 24 and 48 hpi\u2014unlike parental ACE051 which formed primarily single larger inclusions\u2014whereas at MOI < 1 all three strains formed comparable single inclusions, confirming IncA mediates homotypic inclusion fusion.",
+    "quantitative_or_control_evidence": "3 independent experiments for both phase-contrast (MOI ~10 and ~5 vs ~0.1/~0.01 at 24 and 48 hpi, Fig. 4) and anti-MOMP/DAPI immunofluorescence (MOI ~10 at 24 hpi, Fig. 5); DFCT3/DFCT4 consistently displayed multiple non-fused inclusions at MOI > 1 and single inclusions at MOI < 1.",
+    "section_locator": "Results, Figure 4 and Figure 5, pages 3, 7-8",
+    "data_accessions_or_code": [
+      "NC_010287"
+    ],
+    "provenance": {
+      "id": "prov-PMC3877132-4",
+      "paper_id": "PMC3877132",
+      "license": "CC BY",
+      "oa_status": "gold",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC3877132/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "multiple inclusions were observed at both 24 and 48 hours PI",
+      "fields": {
+        "key_claim": {
+          "target_text": "multiple inclusions were observed at both 24 and 48 hours PI",
+          "page_number": 3,
+          "id": "prov-4-key_claim",
+          "box": {
+            "x": 0.5116,
+            "y": 0.5628,
+            "width": 0.3972,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.7023,
+              "y": 0.5628,
+              "width": 0.2065,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5116,
+              "y": 0.5763,
+              "width": 0.167,
+              "height": 0.0155
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "DFCT3/ DFCT4-infected cells revealed the presence of multiple, non-fused",
+          "normalized": [
+            "IncA"
+          ],
+          "page_number": 3,
+          "id": "prov-4-effector_names",
+          "box": {
+            "x": 0.5116,
+            "y": 0.8326,
+            "width": 0.3972,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.8474,
+              "y": 0.8326,
+              "width": 0.0614,
+              "height": 0.0155
+            },
+            {
+              "x": 0.5116,
+              "y": 0.8461,
+              "width": 0.3972,
+              "height": 0.0155
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "infected with ACE051, DFCT3, or DFCT4",
+          "normalized": "Chlamydia trachomatis serovar L2 strain 434/Bu (isolates ACE051, DFCT3, DFCT4)",
+          "page_number": 3,
+          "id": "prov-4-bacterial_species",
+          "box": {
+            "x": 0.5116,
+            "y": 0.6706,
+            "width": 0.2621,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5116,
+              "y": 0.6706,
+              "width": 0.2621,
+              "height": 0.0155
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "only single inclusions were present in infected cells",
+          "page_number": 3,
+          "id": "prov-4-quantitative_or_control_evidence",
+          "box": {
+            "x": 0.5488,
+            "y": 0.6841,
+            "width": 0.3599,
+            "height": 0.0155
+          },
+          "rects": [
+            {
+              "x": 0.5488,
+              "y": 0.6841,
+              "width": 0.3599,
+              "height": 0.0155
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "primarily possessed a single inclusion",
+          "page_number": 3,
+          "id": "prov-4-biochemical_activity_or_function",
+          "box": {
+            "x": 0.5116,
+            "y": 0.5898,
+            "width": 0.3973,
+            "height": 0.0289
+          },
+          "rects": [
+            {
+              "x": 0.8479,
+              "y": 0.5898,
+              "width": 0.061,
+              "height": 0.0154
+            },
+            {
+              "x": 0.5116,
+              "y": 0.6033,
+              "width": 0.1696,
+              "height": 0.0155
+            }
+          ]
+        }
+      }
+    }
+  }
+]

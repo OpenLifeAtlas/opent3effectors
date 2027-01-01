@@ -1,0 +1,1133 @@
+[
+  {
+    "claim_id": "PMC9806647-C1",
+    "paper_id": "PMC9806647",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/plphys/kiac481",
+    "pmid": "36259930",
+    "pmcid": "PMC9806647",
+    "title": "Effector XopQ-induced stromule formation in Nicotiana benthamiana depends on ETI signaling components ADR1 and NRG1.",
+    "authors": [
+      "Jennifer Prautsch",
+      "Jessica Lee Erickson",
+      "Sedef Özyürek",
+      "Rahel Gormanns",
+      "Lars Franke",
+      "Yang Lu",
+      "Jolina Marx",
+      "Frederik Niemeyer",
+      "Jane E. Parker",
+      "Johannes Stuttmann",
+      "Martin Hartmut Schattat"
+    ],
+    "journal": "Plant Physiology",
+    "pub_date": "2023-01-01",
+    "pub_year": 2023,
+    "effector_names": [
+      "XopQ"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Xcv 85-10 leaf infiltration in transgenic FNR:eGFP Nicotiana benthamiana",
+      "epifluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "plastid stromules"
+    ],
+    "biochemical_activity_or_function": "T3SS-translocated XopQ is required for pathogen-induced chloroplast stromule formation in Nicotiana benthamiana",
+    "experimental_methods": [
+      "leaf bacterial infiltration",
+      "type III secretion and effector deletion mutagenesis (ΔhrcN, ΔxopQ)",
+      "epifluorescence microscopy",
+      "automated stromule frequency quantification (MTBCellCounter)"
+    ],
+    "key_claim": "During Xanthomonas campestris pv. vesicatoria (Xcv) strain 85-10 infection of FNR:eGFP transgenic Nicotiana benthamiana, strong chloroplast stromule induction at 43 h post-inoculation depends strictly on XopQ and T3SS translocation.",
+    "quantitative_or_control_evidence": "Xcv 85-10 (OD600 = 0.1) triggered macroscopic cell death at 2 dpi and massive stromule induction at 43 h post-inoculation, whereas ΔxopQ and T3SS-deficient ΔhrcN mutants induced no macroscopic symptoms and stromule frequencies comparable to 10 mM MgCl2 mock controls (one-way ANOVA).",
+    "section_locator": "Results, Figure 1A-F, pages 3-4",
+    "data_accessions_or_code": [
+      "GenBank:AAV74206"
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC9806647",
+      "license": "CC BY-NC-ND",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9806647/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "these results indicate that stromule induction at 2 dpi by the Xcv wild-type strain is strictly dependent on the presence of XopQ.",
+      "fields": {
+        "key_claim": {
+          "target_text": "stromule induction at 2 dpi by the Xcv wild-type strain is strictly dependent on the presence of XopQ.",
+          "page_number": 4,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8078,
+            "width": 0.4181,
+            "height": 0.0325
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.8078,
+              "width": 0.4181,
+              "height": 0.0173
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8231,
+              "width": 0.3098,
+              "height": 0.0172
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopQ",
+          "normalized": [
+            "XopQ"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.4297,
+            "y": 0.8692,
+            "width": 0.0473,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.4297,
+              "y": 0.8692,
+              "width": 0.0473,
+              "height": 0.0171
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "wild-type strain Xcv 85-10",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 3,
+          "box": {
+            "x": 0.6303,
+            "y": 0.5488,
+            "width": 0.1898,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.6303,
+              "y": 0.5488,
+              "width": 0.1898,
+              "height": 0.0173
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "The Xcv 85-10 strain induced massive stromule induction in the infiltrated tissue.",
+          "page_number": 3,
+          "box": {
+            "x": 0.5192,
+            "y": 0.7942,
+            "width": 0.4182,
+            "height": 0.0478
+          },
+          "rects": [
+            {
+              "x": 0.8213,
+              "y": 0.7942,
+              "width": 0.116,
+              "height": 0.0173
+            },
+            {
+              "x": 0.5192,
+              "y": 0.8095,
+              "width": 0.4182,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5192,
+              "y": 0.8249,
+              "width": 0.0472,
+              "height": 0.0171
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "XopQ-triggered stromules appear during pathogen attack at 2 dpi",
+          "normalized": [
+            "plastid stromules"
+          ],
+          "page_number": 4,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8692,
+            "width": 0.4183,
+            "height": 0.0325
+          },
+          "rects": [
+            {
+              "x": 0.4297,
+              "y": 0.8692,
+              "width": 0.0473,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8846,
+              "width": 0.4183,
+              "height": 0.0171
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "No other effectors in this strain contributed measurably to stromule induction at 2 dpi when translocated at natural levels.",
+          "page_number": 4,
+          "box": {
+            "x": 0.0942,
+            "y": 0.8232,
+            "width": 0.3618,
+            "height": 0.0478
+          },
+          "rects": [
+            {
+              "x": 0.3717,
+              "y": 0.8232,
+              "width": 0.0685,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0942,
+              "y": 0.8385,
+              "width": 0.3397,
+              "height": 0.0171
+            },
+            {
+              "x": 0.1026,
+              "y": 0.8538,
+              "width": 0.3534,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9806647-C2",
+    "paper_id": "PMC9806647",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/plphys/kiac481",
+    "pmid": "36259930",
+    "pmcid": "PMC9806647",
+    "title": "Effector XopQ-induced stromule formation in Nicotiana benthamiana depends on ETI signaling components ADR1 and NRG1.",
+    "authors": [
+      "Jennifer Prautsch",
+      "Jessica Lee Erickson",
+      "Sedef Özyürek",
+      "Rahel Gormanns",
+      "Lars Franke",
+      "Yang Lu",
+      "Jolina Marx",
+      "Frederik Niemeyer",
+      "Jane E. Parker",
+      "Johannes Stuttmann",
+      "Martin Hartmut Schattat"
+    ],
+    "journal": "Plant Physiology",
+    "pub_date": "2023-01-01",
+    "pub_year": 2023,
+    "effector_names": [
+      "XopQ"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Agrobacterium tumefaciens GV3101 (pMP90)-mediated transient expression in Nicotiana benthamiana (WT, roq1-3, roq1-4)",
+      "epifluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "ROQ1"
+    ],
+    "biochemical_activity_or_function": "XopQ-induced stromule formation requires immune recognition by the TIR-NLR receptor ROQ1 rather than unperceived XopQ virulence activity",
+    "experimental_methods": [
+      "Agrobacterium-mediated transient expression",
+      "loss-of-function mutant analysis (roq1-3, roq1-4)",
+      "epifluorescence microscopy",
+      "one-way ANOVA"
+    ],
+    "key_claim": "In Nicotiana benthamiana roq1-3 and roq1-4 mutants lacking the TIR-NLR receptor ROQ1, transient expression of xopQ:mOrange2 fails to induce chlorosis at 10 dpi or stromule formation above mOrange2 control basal levels.",
+    "quantitative_or_control_evidence": "Agrobacterium strains infiltrated at OD600 = 0.2; in wild-type plants xopQ:mOrange2 significantly elevated stromule frequency (~60%) and chlorosis at 10 dpi, whereas in roq1-3 and roq1-4 average stromule frequencies were equal to or less than mOrange2 controls (one-way ANOVA).",
+    "section_locator": "Results, Figure 2A-F, pages 4-6",
+    "data_accessions_or_code": [
+      "GenBank:AAV74206"
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC9806647",
+      "license": "CC BY-NC-ND",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9806647/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "The full loss of XopQ-triggered stromule formation in roq1 mutant plants shows that XopQ recognition by ROQ1 is required for stromule induction and that nonrecognized XopQ activity does not generate a stromule-inducing signal.",
+      "fields": {
+        "key_claim": {
+          "target_text": "xopQ:mOrange2 expression failed to induce stromules beyond GV3101 (pMP90) basal levels in the roq1-3 and roq1-4 mutant plants",
+          "page_number": 5,
+          "box": {
+            "x": 0.1231,
+            "y": 0.564,
+            "width": 0.3667,
+            "height": 0.048
+          },
+          "rects": [
+            {
+              "x": 0.4745,
+              "y": 0.564,
+              "width": 0.0137,
+              "height": 0.0173
+            },
+            {
+              "x": 0.1297,
+              "y": 0.5793,
+              "width": 0.3583,
+              "height": 0.0171
+            },
+            {
+              "x": 0.1231,
+              "y": 0.5947,
+              "width": 0.3667,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopQ",
+          "normalized": [
+            "XopQ"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.3927,
+            "y": 0.6253,
+            "width": 0.0137,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.3927,
+              "y": 0.6253,
+              "width": 0.0137,
+              "height": 0.0173
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "wild-type strain Xcv 85-10",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 3,
+          "box": {
+            "x": 0.6303,
+            "y": 0.5488,
+            "width": 0.1898,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.6303,
+              "y": 0.5488,
+              "width": 0.1898,
+              "height": 0.0173
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Average stromule frequencies in mutants expressing xopQ:mOrange2 were equal to or less than mOrange2 controls.",
+          "page_number": 5,
+          "box": {
+            "x": 0.0776,
+            "y": 0.61,
+            "width": 0.4144,
+            "height": 0.048
+          },
+          "rects": [
+            {
+              "x": 0.3755,
+              "y": 0.61,
+              "width": 0.0821,
+              "height": 0.0171
+            },
+            {
+              "x": 0.1426,
+              "y": 0.6253,
+              "width": 0.1507,
+              "height": 0.0171
+            },
+            {
+              "x": 0.3927,
+              "y": 0.6253,
+              "width": 0.0993,
+              "height": 0.0173
+            },
+            {
+              "x": 0.0776,
+              "y": 0.6407,
+              "width": 0.2395,
+              "height": 0.0173
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "XopQ recognition by ROQ1 is required for stromule induction",
+          "normalized": [
+            "ROQ1"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.2142,
+            "y": 0.7327,
+            "width": 0.2508,
+            "height": 0.0912
+          },
+          "rects": [
+            {
+              "x": 0.2142,
+              "y": 0.7327,
+              "width": 0.2508,
+              "height": 0.0171
+            },
+            {
+              "x": 0.2537,
+              "y": 0.8057,
+              "width": 0.1699,
+              "height": 0.0182
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "nonrecognized XopQ activity does not generate a stromule-inducing signal.",
+          "page_number": 5,
+          "box": {
+            "x": 0.1217,
+            "y": 0.748,
+            "width": 0.3685,
+            "height": 0.0325
+          },
+          "rects": [
+            {
+              "x": 0.2928,
+              "y": 0.748,
+              "width": 0.1974,
+              "height": 0.0171
+            },
+            {
+              "x": 0.1217,
+              "y": 0.7634,
+              "width": 0.0126,
+              "height": 0.0171
+            },
+            {
+              "x": 0.2585,
+              "y": 0.7634,
+              "width": 0.0657,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9806647-C3",
+    "paper_id": "PMC9806647",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/plphys/kiac481",
+    "pmid": "36259930",
+    "pmcid": "PMC9806647",
+    "title": "Effector XopQ-induced stromule formation in Nicotiana benthamiana depends on ETI signaling components ADR1 and NRG1.",
+    "authors": [
+      "Jennifer Prautsch",
+      "Jessica Lee Erickson",
+      "Sedef Özyürek",
+      "Rahel Gormanns",
+      "Lars Franke",
+      "Yang Lu",
+      "Jolina Marx",
+      "Frederik Niemeyer",
+      "Jane E. Parker",
+      "Johannes Stuttmann",
+      "Martin Hartmut Schattat"
+    ],
+    "journal": "Plant Physiology",
+    "pub_date": "2023-01-01",
+    "pub_year": 2023,
+    "effector_names": [
+      "XopQ"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Agrobacterium tumefaciens GV3101 (pMP90)-mediated transient expression in Nicotiana benthamiana (WT, eds1a-1)",
+      "epifluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "EDS1",
+      "ROQ1"
+    ],
+    "biochemical_activity_or_function": "XopQ-ROQ1-triggered stromule formation acts downstream of EDS1 immune signaling",
+    "experimental_methods": [
+      "Agrobacterium-mediated transient expression",
+      "eds1a-1 knockout mutant analysis",
+      "epifluorescence microscopy",
+      "one-way ANOVA"
+    ],
+    "key_claim": "In Nicotiana benthamiana eds1a-1 knockout plants, transient xopQ:mOrange2 expression fails to elicit chlorosis at 10 dpi or stromule induction, indicating stromule formation occurs downstream of EDS1 signaling rather than directly from XopQ-ROQ1 resistosome assembly.",
+    "quantitative_or_control_evidence": "Co-infiltration of SSU:eGFP with xopQ:mOrange2 versus mOrange2 control (OD600 = 0.2); wild-type plants displayed chlorosis at 10 dpi and increased stromule frequency whereas eds1a-1 plants showed neither (one-way ANOVA).",
+    "section_locator": "Results, Figure 3A-F, pages 5 and 7",
+    "data_accessions_or_code": [
+      "GenBank:AAV74206",
+      "GenBank:AAL85347"
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC9806647",
+      "license": "CC BY-NC-ND",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9806647/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "These results indicate that stromule formation in response to XopQ occurs downstream of EDS1 signaling",
+      "fields": {
+        "key_claim": {
+          "target_text": "As was the case for roq1 mutant plants, XopQ-triggered stromules were not observed in eds1a-1 tissues",
+          "page_number": 5,
+          "box": {
+            "x": 0.5238,
+            "y": 0.1346,
+            "width": 0.408,
+            "height": 0.0479
+          },
+          "rects": [
+            {
+              "x": 0.817,
+              "y": 0.1346,
+              "width": 0.113,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5238,
+              "y": 0.1498,
+              "width": 0.161,
+              "height": 0.0173
+            },
+            {
+              "x": 0.7749,
+              "y": 0.1498,
+              "width": 0.1569,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5629,
+              "y": 0.1652,
+              "width": 0.1496,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopQ",
+          "normalized": [
+            "XopQ"
+          ],
+          "page_number": 12,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8695,
+            "width": 0.047,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.0633,
+              "y": 0.8695,
+              "width": 0.047,
+              "height": 0.0171
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "wild-type strain Xcv 85-10",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 3,
+          "box": {
+            "x": 0.6303,
+            "y": 0.5488,
+            "width": 0.1898,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.6303,
+              "y": 0.5488,
+              "width": 0.1898,
+              "height": 0.0173
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "the wild-type eds1a-1 plants did not show signs of chlorosis at 10 dpi in response to xopQ:mOrange2 expression",
+          "page_number": 5,
+          "box": {
+            "x": 0.5677,
+            "y": 0.0885,
+            "width": 0.3652,
+            "height": 0.0326
+          },
+          "rects": [
+            {
+              "x": 0.5891,
+              "y": 0.0885,
+              "width": 0.3439,
+              "height": 0.0173
+            },
+            {
+              "x": 0.5677,
+              "y": 0.1038,
+              "width": 0.1913,
+              "height": 0.0171
+            },
+            {
+              "x": 0.8606,
+              "y": 0.1038,
+              "width": 0.0137,
+              "height": 0.0173
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "stromule formation in response to XopQ occurs downstream of EDS1 signaling",
+          "normalized": [
+            "EDS1",
+            "ROQ1"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.5712,
+            "y": 0.1959,
+            "width": 0.3305,
+            "height": 0.0325
+          },
+          "rects": [
+            {
+              "x": 0.7963,
+              "y": 0.1959,
+              "width": 0.1054,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5712,
+              "y": 0.2112,
+              "width": 0.3296,
+              "height": 0.0171
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "EDS1 is essential for resistance and cell death mediated by TNL-type immune receptor ROQ1",
+          "page_number": 5,
+          "box": {
+            "x": 0.0965,
+            "y": 0.8388,
+            "width": 0.392,
+            "height": 0.0325
+          },
+          "rects": [
+            {
+              "x": 0.0965,
+              "y": 0.8388,
+              "width": 0.392,
+              "height": 0.0171
+            },
+            {
+              "x": 0.1239,
+              "y": 0.8542,
+              "width": 0.2026,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9806647-C4",
+    "paper_id": "PMC9806647",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/plphys/kiac481",
+    "pmid": "36259930",
+    "pmcid": "PMC9806647",
+    "title": "Effector XopQ-induced stromule formation in Nicotiana benthamiana depends on ETI signaling components ADR1 and NRG1.",
+    "authors": [
+      "Jennifer Prautsch",
+      "Jessica Lee Erickson",
+      "Sedef Özyürek",
+      "Rahel Gormanns",
+      "Lars Franke",
+      "Yang Lu",
+      "Jolina Marx",
+      "Frederik Niemeyer",
+      "Jane E. Parker",
+      "Johannes Stuttmann",
+      "Martin Hartmut Schattat"
+    ],
+    "journal": "Plant Physiology",
+    "pub_date": "2023-01-01",
+    "pub_year": 2023,
+    "effector_names": [
+      "XopQ"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Agrobacterium tumefaciens GV3101 (pMP90)-mediated transient expression in Nicotiana benthamiana (WT, nrg1-4, nrg1-5, adr1_nrg1)",
+      "epifluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "NRG1",
+      "ADR1"
+    ],
+    "biochemical_activity_or_function": "XopQ-induced stromule formation is uncoupled from NRG1-mediated cell death and depends redundantly on the RNL helper NLRs NRG1 and ADR1",
+    "experimental_methods": [
+      "Agrobacterium-mediated transient expression",
+      "CRISPR/Cas9 double mutant generation (adr1_nrg1)",
+      "epifluorescence microscopy",
+      "one-way ANOVA"
+    ],
+    "key_claim": "Nicotiana benthamiana nrg1-4 and nrg1-5 mutants lose XopQ-triggered cell death yet retain intermediate stromule induction, whereas the adr1_nrg1 double mutant completely abolishes XopQ-induced stromule formation, establishing an ETI signaling role for ADR1 alongside NRG1 independent of cell death.",
+    "quantitative_or_control_evidence": "mOrange2 controls reached ~25% stromule frequency across WT, nrg1-4, and nrg1-5; xopQ:mOrange2 induced intermediate stromules without yellowing in nrg1 mutants, and no stromules beyond mOrange2 control in adr1_nrg1 (WT: 3 plants, adr1_nrg1: 5 plants per each of 3 repeats, one-way ANOVA); pNRG1::NRG1 induced stromules without cell death (Fig. S8).",
+    "section_locator": "Results, Figures 4A-F and 5A-F, pages 5-6, 8-9",
+    "data_accessions_or_code": [
+      "GenBank:AAV74206",
+      "GenBank:AAY5460",
+      "GeneID:Niben101Scf02118g00018"
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC9806647",
+      "license": "CC BY-NC-ND",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9806647/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "In contrast to our observations in nrg1 single mutants, xopQ:mOrange2 did not induce the formation of stromules beyond the mOrange2 control in adr1_nrg1 plants",
+      "fields": {
+        "key_claim": {
+          "target_text": "xopQ:mOrange2 did not induce the formation of stromules beyond the mOrange2 control in adr1_nrg1 plants",
+          "page_number": 6,
+          "box": {
+            "x": 0.0633,
+            "y": 0.8694,
+            "width": 0.4182,
+            "height": 0.048
+          },
+          "rects": [
+            {
+              "x": 0.3679,
+              "y": 0.8694,
+              "width": 0.1136,
+              "height": 0.0173
+            },
+            {
+              "x": 0.0633,
+              "y": 0.8847,
+              "width": 0.4182,
+              "height": 0.0172
+            },
+            {
+              "x": 0.0633,
+              "y": 0.9001,
+              "width": 0.2807,
+              "height": 0.0173
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopQ",
+          "normalized": [
+            "XopQ"
+          ],
+          "page_number": 5,
+          "box": {
+            "x": 0.6069,
+            "y": 0.7161,
+            "width": 0.0143,
+            "height": 0.0171
+          },
+          "rects": [
+            {
+              "x": 0.6069,
+              "y": 0.7161,
+              "width": 0.0143,
+              "height": 0.0171
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "wild-type strain Xcv 85-10",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 3,
+          "box": {
+            "x": 0.6303,
+            "y": 0.5488,
+            "width": 0.1898,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.6303,
+              "y": 0.5488,
+              "width": 0.1898,
+              "height": 0.0173
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "wild-type three plants and adr1_nrg1 five plants for each of three repeats.",
+          "page_number": 9,
+          "box": {
+            "x": 0.0768,
+            "y": 0.7949,
+            "width": 0.4392,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.0768,
+              "y": 0.7949,
+              "width": 0.4392,
+              "height": 0.0156
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Overall, these results show that not only NRG1 but also ADR1 contributes to stromule formation in N. benthamiana.",
+          "normalized": [
+            "NRG1",
+            "ADR1"
+          ],
+          "page_number": 6,
+          "box": {
+            "x": 0.5049,
+            "y": 0.8388,
+            "width": 0.4183,
+            "height": 0.0479
+          },
+          "rects": [
+            {
+              "x": 0.6093,
+              "y": 0.8388,
+              "width": 0.3138,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5049,
+              "y": 0.854,
+              "width": 0.4183,
+              "height": 0.0172
+            },
+            {
+              "x": 0.5049,
+              "y": 0.8694,
+              "width": 0.1234,
+              "height": 0.0173
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "stromule formation did not strictly require NRG1 and is thus uncoupled from NRG1-mediated cell death.",
+          "page_number": 5,
+          "box": {
+            "x": 0.5284,
+            "y": 0.7161,
+            "width": 0.4003,
+            "height": 0.0478
+          },
+          "rects": [
+            {
+              "x": 0.8204,
+              "y": 0.7161,
+              "width": 0.1082,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5284,
+              "y": 0.7314,
+              "width": 0.3954,
+              "height": 0.0171
+            },
+            {
+              "x": 0.6111,
+              "y": 0.7468,
+              "width": 0.0998,
+              "height": 0.0171
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC9806647-C5",
+    "paper_id": "PMC9806647",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1093/plphys/kiac481",
+    "pmid": "36259930",
+    "pmcid": "PMC9806647",
+    "title": "Effector XopQ-induced stromule formation in Nicotiana benthamiana depends on ETI signaling components ADR1 and NRG1.",
+    "authors": [
+      "Jennifer Prautsch",
+      "Jessica Lee Erickson",
+      "Sedef Özyürek",
+      "Rahel Gormanns",
+      "Lars Franke",
+      "Yang Lu",
+      "Jolina Marx",
+      "Frederik Niemeyer",
+      "Jane E. Parker",
+      "Johannes Stuttmann",
+      "Martin Hartmut Schattat"
+    ],
+    "journal": "Plant Physiology",
+    "pub_date": "2023-01-01",
+    "pub_year": 2023,
+    "effector_names": [
+      "XopQ"
+    ],
+    "bacterial_species": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": [
+      "Nicotiana benthamiana"
+    ],
+    "assay_systems": [
+      "Agrobacterium tumefaciens GV3101 (pMP90)-mediated transient expression in Nicotiana benthamiana (WT, roq1-3, eds1a-1, nrg1-4, adr1_nrg1)",
+      "epifluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [
+      "perinuclear plastid clusters"
+    ],
+    "biochemical_activity_or_function": "XopQ-induced perinuclear plastid clustering is independent of ROQ1/EDS1/ADR1/NRG1 ETI signaling and is even enhanced when ETI is disabled",
+    "experimental_methods": [
+      "Agrobacterium-mediated transient expression",
+      "plastid-nucleus association index (PNAI) quantification at 3 dpi",
+      "one-way ANOVA on ranks"
+    ],
+    "key_claim": "Unlike stromule formation, XopQ-triggered perinuclear plastid clustering (PNAI at 3 dpi) is not reduced in roq1-3, eds1a-1, nrg1-4, or adr1_nrg1 mutants; nrg1-4 matches wild-type clustering while eds1a-1 and adr1_nrg1 show significantly higher PNAI values than wild-type.",
+    "quantitative_or_control_evidence": "No significant PNAI differences across WT and all four mutants with mOrange2 control; upon xopQ:mOrange2 expression at 3 dpi, one-way ANOVA on ranks showed significantly higher PNAI in eds1a-1 and adr1_nrg1 compared with wild-type (Fig. 6A, L).",
+    "section_locator": "Results, Figure 6A-L, pages 7-8, 10",
+    "data_accessions_or_code": [
+      "GenBank:AAV74206"
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC9806647",
+      "license": "CC BY-NC-ND",
+      "oa_status": "hybrid",
+      "download_source": "pmc_s3",
+      "file_path": "t3epedia/downloads/PMC9806647/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "Upon expression of xopQ:mOrange2, nrg1-4 plants showed wild-type levels of plastid clustering, while eds1 and adr1_nrg1 mutants actually had significantly higher PNAI values",
+      "fields": {
+        "key_claim": {
+          "target_text": "XopQ-triggered plastid clustering was not diminished in mutant lines impaired in XopQ recognition or downstream signaling",
+          "page_number": 8,
+          "box": {
+            "x": 0.0633,
+            "y": 0.7611,
+            "width": 0.4183,
+            "height": 0.0478
+          },
+          "rects": [
+            {
+              "x": 0.0962,
+              "y": 0.7611,
+              "width": 0.3852,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0633,
+              "y": 0.7764,
+              "width": 0.4183,
+              "height": 0.0171
+            },
+            {
+              "x": 0.0633,
+              "y": 0.7917,
+              "width": 0.0644,
+              "height": 0.0171
+            }
+          ]
+        },
+        "effector_names": {
+          "target_text": "XopQ",
+          "normalized": [
+            "XopQ"
+          ],
+          "page_number": 8,
+          "box": {
+            "x": 0.1153,
+            "y": 0.8071,
+            "width": 0.1167,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.1153,
+              "y": 0.8071,
+              "width": 0.1167,
+              "height": 0.0173
+            }
+          ]
+        },
+        "bacterial_species": {
+          "target_text": "wild-type strain Xcv 85-10",
+          "normalized": "Xanthomonas campestris pv. vesicatoria strain 85-10",
+          "page_number": 3,
+          "box": {
+            "x": 0.6303,
+            "y": 0.5488,
+            "width": 0.1898,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.6303,
+              "y": 0.5488,
+              "width": 0.1898,
+              "height": 0.0173
+            }
+          ]
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "In control infiltrations (mOrange2), wild-type and all four mutants produced similar numbers of plastids around the nucleus",
+          "page_number": 7,
+          "box": {
+            "x": 0.5192,
+            "y": 0.8659,
+            "width": 0.4182,
+            "height": 0.0481
+          },
+          "rects": [
+            {
+              "x": 0.6249,
+              "y": 0.8659,
+              "width": 0.3124,
+              "height": 0.0174
+            },
+            {
+              "x": 0.5192,
+              "y": 0.8814,
+              "width": 0.4182,
+              "height": 0.0172
+            },
+            {
+              "x": 0.5192,
+              "y": 0.8969,
+              "width": 0.1409,
+              "height": 0.0171
+            }
+          ]
+        },
+        "host_targets_or_substrates": {
+          "target_text": "the number of plastids in close proximity (up to one plastid in diameter) to the nucleus was counted and expressed as the plastid–nucleus association index",
+          "normalized": [
+            "perinuclear plastid clusters"
+          ],
+          "page_number": 7,
+          "box": {
+            "x": 0.0776,
+            "y": 0.8048,
+            "width": 0.8073,
+            "height": 0.1375
+          },
+          "rects": [
+            {
+              "x": 0.5192,
+              "y": 0.8048,
+              "width": 0.3657,
+              "height": 0.0171
+            },
+            {
+              "x": 0.1513,
+              "y": 0.9096,
+              "width": 0.3446,
+              "height": 0.0174
+            },
+            {
+              "x": 0.0776,
+              "y": 0.9249,
+              "width": 0.4183,
+              "height": 0.0174
+            }
+          ]
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "These data suggest that one feature of ROQ1–XopQ-triggered ETI is suppression of plastid clustering.",
+          "page_number": 8,
+          "box": {
+            "x": 0.5049,
+            "y": 0.8071,
+            "width": 0.4183,
+            "height": 0.0478
+          },
+          "rects": [
+            {
+              "x": 0.8418,
+              "y": 0.8071,
+              "width": 0.0815,
+              "height": 0.0171
+            },
+            {
+              "x": 0.5049,
+              "y": 0.8223,
+              "width": 0.4183,
+              "height": 0.0172
+            },
+            {
+              "x": 0.5049,
+              "y": 0.8377,
+              "width": 0.2258,
+              "height": 0.0172
+            }
+          ]
+        }
+      }
+    }
+  }
+]

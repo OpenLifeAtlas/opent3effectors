@@ -80,6 +80,9 @@ def compact_t3epedia_paper(p: dict[str, Any]) -> dict[str, Any]:
         "journal": p.get("journal", ""),
         "pub_date": p.get("pub_date", ""),
         "pub_year": p.get("pub_year"),
+        "contribution_role": p.get("contribution_role", "modern_primary_research"),
+        "swissprot_first_desc_effectors": p.get("swissprot_first_desc_effectors") or [],
+        "cited_by_count": p.get("cited_by_count"),
         "bacterial_species": p.get("bacterial_species", ""),
         "interaction_mode": p.get("interaction_mode", "multi_kingdom_or_general"),
         "native_hosts": p.get("native_hosts") or [],
@@ -152,6 +155,13 @@ def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     t3e = [compact_t3epedia_paper(p) for p in json.loads((WORKSPACE_ROOT / "t3epedia/data/t3epedia_papers.json").read_text(encoding="utf-8"))]
     t3e_audit = json.loads((WORKSPACE_ROOT / "t3epedia/data/t3epedia_audit.json").read_text(encoding="utf-8"))
+    credit_path = WORKSPACE_ROOT / "t3epedia/data/foundational_credit_index.json"
+    t3e_credit = []
+    if credit_path.is_file():
+        for cr in json.loads(credit_path.read_text(encoding="utf-8")):
+            cr = dict(cr)
+            cr["title"] = re.sub(r"<[^>]+>", "", str(cr.get("title", "")).replace("&lt;", "<").replace("&gt;", ">")).replace("&amp;", "&")
+            t3e_credit.append(cr)
     pre_act = [compact_preprint(p) for p in json.loads((WORKSPACE_ROOT / "t3epreprints/data/t3epreprints_active.json").read_text(encoding="utf-8"))]
     pre_arch = [compact_preprint(p) for p in json.loads((WORKSPACE_ROOT / "t3epreprints/data/t3epreprints_archive.json").read_text(encoding="utf-8"))]
     pre_audit = json.loads((WORKSPACE_ROOT / "t3epreprints/data/t3epreprints_audit.json").read_text(encoding="utf-8"))
@@ -165,7 +175,7 @@ def main() -> None:
     # Keep structural_clusters compact (top 789 entries)
     payload = {
         "generated_at_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-        "t3epedia": {"audit": t3e_audit, "papers": t3e},
+        "t3epedia": {"audit": t3e_audit, "papers": t3e, "credit_index": t3e_credit},
         "t3epreprints": {"audit": pre_audit, "active": pre_act, "archive": pre_arch},
         "reft3effectors": {"audit": ref_audit, "items": refs},
         "allt3effectors": {

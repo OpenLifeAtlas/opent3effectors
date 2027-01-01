@@ -1,0 +1,297 @@
+[
+  {
+    "claim_id": "PMC3228805-C1",
+    "paper_id": "PMC3228805",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.ppat.1002408",
+    "pmid": "22144898",
+    "pmcid": "PMC3228805",
+    "title": "Computational and Biochemical Analysis of the Xanthomonas Effector AvrBs2 and Its Role in the Modulation of Xanthomonas Type Three Effector Delivery",
+    "authors": ["Bingyu Zhao", "Douglas Dahlbeck", "Ksenia V. Krasileva", "Richard W. Fong", "Brian J. Staskawicz"],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2011-12-01",
+    "pub_year": 2011,
+    "effector_names": ["AvrBs2"],
+    "bacterial_species": "Xanthomonas euvesicatoria (Xe)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Capsicum annuum", "Solanum lycopersicum"],
+    "assay_systems": ["in vitro coupled GDE enzyme assay", "Escherichia coli BL21(DE3) recombinant GST-fusion protein expression", "chimeric BhGlpQ-AvrBs2 catalytic-site swap"],
+    "host_targets_or_substrates": ["Sn-glycerol-3-phosphocholine (in vitro chimeric assay substrate)"],
+    "biochemical_activity_or_function": "Functional glycerophosphodiesterase (GDE) catalytic site capable of substituting for the BhGlpQ active site in vitro (full-length GST-AvrBs2 alone lacked detectable activity on glycerophosphocholine)",
+    "experimental_methods": ["homology modeling (MODELLER, PDB:1O1Z)", "GST-fusion protein purification", "coupled spectrophotometric GDE assay (Abs 340 nm)", "site-directed mutagenesis"],
+    "key_claim": "Although full-length recombinant GST-AvrBs2 showed no detectable GDE activity on glycerophosphocholine, substituting the wild-type AvrBs2 putative GDE catalytic site into Borrelia hermsii BhGlpQ supported glycerophosphodiesterase activity in vitro, whereas the E304A/D306A mutant chimera was inactive.",
+    "quantitative_or_control_evidence": "Indirect coupled enzyme assay (Abs 340 nm over 60 min, Fig. 1D): positive control GST-BhGlpQ reached ~0.68, chimeric GST-BhGlpQ-wt-AvrBs2 reached ~0.65, and catalytic mutant GST-BhGlpQ-mutant-AvrBs2 (E304A/D306A) stayed low (~0.29). Substrate: 0.5 mM Sn-glycerol-3-phosphocholine, 30°C, 1 h.",
+    "section_locator": "Results, Figure 1C-D, page 3; Materials and Methods, pages 9-10",
+    "data_accessions_or_code": ["PDB:1O1Z", "RefSeq:YP_361783", "GenBank:ADD63790"],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC3228805",
+      "file_path": "t3epedia/downloads/PMC3228805/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The higher light absorbances at 340 nm for GST:BhGlpQ (positive control) and GST:BhGlpQ-AvrBs2-WT compared to the inactive GST:BhGlpQ-AvrBs2-E304A/D306A indicated that AvrBs2 had a functional GDE catalytic site",
+      "fields": {
+        "key_claim": {
+          "target_text": "The higher light absorbances at 340 nm for GST:BhGlpQ (positive control) and GST:BhGlpQ-AvrBs2-WT compared to the inactive GST:BhGlpQ-AvrBs2-E304A/D306A indicated that AvrBs2 had a functional GDE catalytic site",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "AvrBs2 had a functional GDE catalytic site",
+          "normalized": ["AvrBs2"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas euvesicatoria (Xe)",
+          "normalized": "Xanthomonas euvesicatoria (Xe)",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "absorbances at 340 nm for GST:BhGlpQ (positive control) and GST:BhGlpQ-AvrBs2-WT compared to the inactive GST:BhGlpQ-AvrBs2-E304A/D306A",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "glycerophosphocholine substrate in vitro",
+          "normalized": ["Sn-glycerol-3-phosphocholine (in vitro chimeric assay substrate)"],
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3228805-C2",
+    "paper_id": "PMC3228805",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.ppat.1002408",
+    "pmid": "22144898",
+    "pmcid": "PMC3228805",
+    "title": "Computational and Biochemical Analysis of the Xanthomonas Effector AvrBs2 and Its Role in the Modulation of Xanthomonas Type Three Effector Delivery",
+    "authors": ["Bingyu Zhao", "Douglas Dahlbeck", "Ksenia V. Krasileva", "Richard W. Fong", "Brian J. Staskawicz"],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2011-12-01",
+    "pub_year": 2011,
+    "effector_names": ["AvrBs2"],
+    "bacterial_species": "Xanthomonas euvesicatoria strain GM98-38-1 (and GM98-38)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Capsicum annuum", "Solanum lycopersicum"],
+    "assay_systems": ["in planta bacterial growth assay (near-isogenic pepper ECW-0/ECW-20R)", "in planta bacterial growth assay (tomato VF36 and transgenic VF36 Bs2)", "high-density HR inoculation"],
+    "host_targets_or_substrates": ["Bs2 (cognate plant NLR immune receptor)"],
+    "biochemical_activity_or_function": "GDE catalytic residues (E304, D306, H319) are required for AvrBs2 virulence growth promotion in susceptible hosts but dispensable for recognition and HR activation by Bs2",
+    "experimental_methods": ["chromosomal allelic exchange by double homologous recombination", "site-directed mutagenesis", "in planta CFU growth curves", "HR assay", "Cya translocation control"],
+    "key_claim": "Chromosomal AvrBs2 GDE catalytic-site mutations (E304A/D306A and H319A) abolish the approximately five-fold virulence growth advantage of Xanthomonas euvesicatoria in susceptible pepper and tomato lacking Bs2, yet retain full activation of Bs2-mediated resistance and HR without impairing AvrBs2 translocation.",
+    "quantitative_or_control_evidence": "In non-Bs2 pepper (Day 7) and tomato (Day 9), wild-type Xe (avrBs2) grew ~5-fold higher than Xe (w/o avrBs2) (p < 0.01 by Student t-test for all comparisons vs WT on non-Bs2 plants); E304A/D306A and H319A mutants dropped to near-null levels (~8.3–8.5 vs ~9.0 log CFU/cm2 in pepper; ~7.9 vs ~8.3 in tomato) while still triggering full Bs2 resistance (~6.5–7.0 log CFU/cm2 in Bs2 pepper; ~5.7 in Bs2 tomato) and HR at 2x10^8 CFU/ml. Control mutants R403P and A410E evaded Bs2 resistance.",
+    "section_locator": "Results, Figure 2A-B, pages 3-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC3228805",
+      "file_path": "t3epedia/downloads/PMC3228805/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "The Xe strains with mutations in GDE domain (E304A/D306A and H319A) lost AvrBs2 virulence function and were similar to the null strain Xe without avrBs2",
+      "fields": {
+        "key_claim": {
+          "target_text": "The Xe strains with mutations in GDE domain (E304A/D306A and H319A) lost AvrBs2 virulence function and were similar to the null strain Xe without avrBs2",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "AvrBs2 virulence function",
+          "normalized": ["AvrBs2"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "strain Xe GM98-38-1",
+          "normalized": "Xanthomonas euvesicatoria strain GM98-38-1 (and GM98-38)",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "wild-type avrBs2 was more virulent and grew approximately five-fold higher than the null strain Xe without avrBs2",
+          "page_number": 3
+        },
+        "host_targets_or_substrates": {
+          "target_text": "activate Bs2-based resistance",
+          "normalized": ["Bs2 (cognate plant NLR immune receptor)"],
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3228805-C3",
+    "paper_id": "PMC3228805",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.ppat.1002408",
+    "pmid": "22144898",
+    "pmcid": "PMC3228805",
+    "title": "Computational and Biochemical Analysis of the Xanthomonas Effector AvrBs2 and Its Role in the Modulation of Xanthomonas Type Three Effector Delivery",
+    "authors": ["Bingyu Zhao", "Douglas Dahlbeck", "Ksenia V. Krasileva", "Richard W. Fong", "Brian J. Staskawicz"],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2011-12-01",
+    "pub_year": 2011,
+    "effector_names": ["AvrBs2"],
+    "bacterial_species": "Xanthomonas spp. (Xe, Xca, Xac, Xcc, Xoo, Xoc)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Capsicum annuum", "Solanum lycopersicum", "Medicago sativa", "Citrus spp.", "Brassica oleracea", "Oryza sativa"],
+    "assay_systems": ["computational evolutionary selection analysis (PAML and SWAKK)"],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Strong purifying selection preserves the AvrBs2 GDE virulence region across diverse host-adapted Xanthomonas pathovars",
+    "experimental_methods": ["CLUSTALW multiple sequence alignment", "PAML maximum-likelihood dN/dS estimation", "SWAKK sliding-window KA/KS analysis"],
+    "key_claim": "Maximum-likelihood evolutionary analysis of six avrBs2 homologs from host-adapted Xanthomonas pathovars yields an average KA/KS (omega) ratio of 0.1534, with especially low values across the GDE virulence domain, demonstrating strong purifying selection.",
+    "quantitative_or_control_evidence": "Average omega (KA/KS) ratio = 0.1534 across 6 homologs (overall sequence identity >70%; neutral = 1.0, purifying < 1.0). Sliding-window KA/KS between Xe and Xcc remained below 0.5 across most of the protein and near 0.05 across the GDE domain (aa 271–332, Fig. 2C).",
+    "section_locator": "Results, Figure 2C, page 4",
+    "data_accessions_or_code": ["RefSeq:YP_361783", "RefSeq:NP_640432", "RefSeq:NP_635447", "RefSeq:YP_449177", "RefSeq:ZP_02241238"],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC3228805",
+      "file_path": "t3epedia/downloads/PMC3228805/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "ratio over all six homologs was estimated to be 0.1534, indicating a strong purifying selection on the Xanthomonas pathovars to maintain avrBs2",
+      "fields": {
+        "key_claim": {
+          "target_text": "ratio over all six homologs was estimated to be 0.1534, indicating a strong purifying selection on the Xanthomonas pathovars to maintain avrBs2",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "maintain avrBs2",
+          "normalized": ["AvrBs2"],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Xanthomonas axonopodis pv. citri",
+          "normalized": "Xanthomonas spp. (Xe, Xca, Xac, Xcc, Xoo, Xoc)",
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "estimated to be 0.1534",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3228805-C4",
+    "paper_id": "PMC3228805",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.ppat.1002408",
+    "pmid": "22144898",
+    "pmcid": "PMC3228805",
+    "title": "Computational and Biochemical Analysis of the Xanthomonas Effector AvrBs2 and Its Role in the Modulation of Xanthomonas Type Three Effector Delivery",
+    "authors": ["Bingyu Zhao", "Douglas Dahlbeck", "Ksenia V. Krasileva", "Richard W. Fong", "Brian J. Staskawicz"],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2011-12-01",
+    "pub_year": 2011,
+    "effector_names": ["AvrBs2"],
+    "bacterial_species": "Xanthomonas euvesicatoria strain GM98-38-1",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Capsicum annuum", "Solanum lycopersicum"],
+    "assay_systems": ["Agrobacterium-mediated transient expression in transgenic Bs2 Nicotiana benthamiana", "Agrobacterium-mediated transient expression in Bs2 pepper", "chromosomal exchange in planta growth assay in pepper"],
+    "host_targets_or_substrates": ["Bs2 (cognate plant NLR immune receptor)"],
+    "biochemical_activity_or_function": "Minimal Bs2-HR activation domain (aa 271–520) spans the GDE region plus a C-terminal loop region containing recognition-critical residue Y419",
+    "experimental_methods": ["deletion mapping", "random point mutagenesis", "Agrobacterium transient expression", "HA immunoblot", "homologous recombination allelic exchange", "HR necrosis assay"],
+    "key_claim": "Deletion mapping defines AvrBs2 amino acids 271 to 520 as the minimal region required for Bs2-dependent HR activation, and point mutagenesis identifies Y419A in the C-terminal region of this domain as a loss-of-recognition mutation that abrogates transient Bs2 HR and weakens Bs2 resistance against Xe.",
+    "quantitative_or_control_evidence": "Transient expression in Bs2 N. benthamiana (48 hpi at 3x10^8 CFU/ml, Fig. 3A) and Bs2 pepper (Supplemental Fig. S3B): aa 97–520 and aa 271–520 elicited HR, whereas further N- or C-terminal truncations and Y419A failed to trigger HR despite comparable HA-tagged protein levels (~31 kDa). Chromosomal Xe Y419A mutant showed intermediate growth on Bs2 pepper and only light brown necrosis at 2x10^8 CFU/ml.",
+    "section_locator": "Results, Figure 3A-C, pages 4-5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC3228805",
+      "file_path": "t3epedia/downloads/PMC3228805/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "target_text": "Thus, the fragment (aa 271 to 520) was the minimal region required for Bs2 activation.",
+      "fields": {
+        "key_claim": {
+          "target_text": "Thus, the fragment (aa 271 to 520) was the minimal region required for Bs2 activation.",
+          "page_number": 5
+        },
+        "effector_names": {
+          "target_text": "avrBs2 allele of Xe",
+          "normalized": ["AvrBs2"],
+          "page_number": 5
+        },
+        "bacterial_species": {
+          "target_text": "strain Xe GM98-38-1",
+          "normalized": "Xanthomonas euvesicatoria strain GM98-38-1",
+          "page_number": 3
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "identified one additional point mutant (Y419A) that had lost the ability to trigger HR",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "minimal region required for Bs2 activation",
+          "normalized": ["Bs2 (cognate plant NLR immune receptor)"],
+          "page_number": 5
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC3228805-C5",
+    "paper_id": "PMC3228805",
+    "claim_type": "primary_experimental",
+    "contribution_role": "immunity_nlr_trail",
+    "doi": "10.1371/journal.ppat.1002408",
+    "pmid": "22144898",
+    "pmcid": "PMC3228805",
+    "title": "Computational and Biochemical Analysis of the Xanthomonas Effector AvrBs2 and Its Role in the Modulation of Xanthomonas Type Three Effector Delivery",
+    "authors": ["Bingyu Zhao", "Douglas Dahlbeck", "Ksenia V. Krasileva", "Richard W. Fong", "Brian J. Staskawicz"],
+    "journal": "PLoS Pathogens",
+    "pub_date": "2011-12-01",
+    "pub_year": 2011,
+    "effector_names": ["AvrBs2", "AvrBs1", "XopX", "AvrBs3"],
+    "bacterial_species": "Xanthomonas euvesicatoria strains 85-10 (avrBs2, avrBs1) and GM98-38-1 (avrBs2, avrBs3)",
+    "interaction_mode": "pathogen_plant",
+    "native_hosts": ["Capsicum annuum", "Solanum lycopersicum"],
+    "assay_systems": ["in planta HR epistasis assay on near-isogenic pepper (ECW-0, ECW-10R, ECW-20R, ECW-123R)", "adenylate cyclase (Cya) effector translocation reporter assay (8 hpi)", "Agrobacterium transient co-expression control in pepper and N. benthamiana"],
+    "host_targets_or_substrates": ["Bs2 (cognate plant NLR immune receptor)", "Bs1 (pepper R gene)", "Xanthomonas TTSS effector translocation"],
+    "biochemical_activity_or_function": "AvrBs2 activation of Bs2 triggers immunity that suppresses subsequent TTSS-mediated translocation of multiple Xanthomonas effectors into host plant cells (independent of GDE catalytic activity)",
+    "experimental_methods": ["HR epistasis assay", "electrolyte leakage", "tandem chromosomal Cya reporter translocation assay", "cAMP ELISA", "immunoblot protein-level control"],
+    "key_claim": "Activation of Bs2 by AvrBs2 is epistatic to the faster AvrBs1/Bs1 HR in pepper (Bs1, Bs2) and significantly reduces subsequent TTSS-mediated delivery of AvrBs1_1-212-Cya and XopX_1-183-Cya (as well as AvrBs2-Cya and AvrBs3-Cya) reporters into host plant cells at 8 hpi, specifically requiring both avrBs2 and Bs2.",
+    "quantitative_or_control_evidence": "HR epistasis: slow Bs2-HR (48 hpi) suppressed fast Bs1-HR (18 hpi) in pepper (Bs1, Bs2) at 1.5x10^8 CFU/ml (Fig. 4). Cya translocation at 8 hpi (Fig. 5A–B): AvrBs1-Cya cAMP decreased in Xe (avrBs2, avrBs1) vs Xe (avrBs1) on Bs2 pepper (~2.3 vs ~2.6 log pmol/mg protein, p < 0.05); XopX-Cya dropped sharply (~2.7 vs ~3.8 log pmol/mg protein, p < 0.01). Controls: no suppression on no-R or Bs1 pepper; no suppression of in-planta co-expressed AvrBs1/AvrBs2 HR via Agrobacterium; GDE mutants E304A/D306A and H319A retained suppression.",
+    "section_locator": "Results, Figures 4 and 5A-B, pages 5-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC3228805",
+      "file_path": "t3epedia/downloads/PMC3228805/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "When the translocation of AvrBs1 and XopX Cya reporters was assessed in the presence of Bs2/avrBs2, the detectable levels of cyclic AMP for both effector-Cya reporters were significantly reduced",
+      "fields": {
+        "key_claim": {
+          "target_text": "When the translocation of AvrBs1 and XopX Cya reporters was assessed in the presence of Bs2/avrBs2, the detectable levels of cyclic AMP for both effector-Cya reporters were significantly reduced",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "AvrBs1 and XopX Cya reporters",
+          "normalized": ["AvrBs2", "AvrBs1", "XopX", "AvrBs3"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "85–10 Xe (avrBs2, avrBs1)",
+          "normalized": "Xanthomonas euvesicatoria strains 85-10 (avrBs2, avrBs1) and GM98-38-1 (avrBs2, avrBs3)",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "Plants were sampled eight hours post-inoculation to avoid in planta multiplication of the reporter strains",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "Bs2 activation disrupts general TTSS-mediated translocation of effectors",
+          "normalized": ["Bs2 (cognate plant NLR immune receptor)", "Bs1 (pepper R gene)", "Xanthomonas TTSS effector translocation"],
+          "page_number": 7
+        }
+      }
+    }
+  }
+]

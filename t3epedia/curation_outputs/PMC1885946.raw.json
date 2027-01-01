@@ -1,0 +1,384 @@
+[
+  {
+    "claim_id": "PMC1885946-C1",
+    "paper_id": "PMC1885946",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1016/j.chom.2007.02.001",
+    "pmid": "18005682",
+    "pmcid": "PMC1885946",
+    "title": "Salmonella SPI1 Effector SipA Persists after Entry and Cooperates with a SPI2 Effector to Regulate Phagosome Maturation and Intracellular Replication",
+    "authors": [
+      "Lyndsey C. Brawn",
+      "Richard D. Hayward",
+      "Vassilis Koronakis"
+    ],
+    "journal": "Cell Host & Microbe",
+    "pub_date": "2007-03-14",
+    "pub_year": 2007,
+    "effector_names": ["SipA"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": [
+      "NIH3T3 mouse fibroblast infection",
+      "HeLa human epithelial-like cell infection",
+      "J774A.1 mouse macrophage infection",
+      "GFP-InvB cytosolic reporter transfection",
+      "immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "SPI1 T3SS effector that persists post-entry on the cytoplasmic face of the Salmonella-containing vacuole (SCV)",
+    "experimental_methods": [
+      "chromosomal epitope tagging (SipAFLAG)",
+      "SPI1/SPI2 T3SS mutant analysis (invG-, ssaV-)",
+      "bafilomycin A1 treatment",
+      "GFP-InvB chaperone reporter assay",
+      "immunofluorescence microscopy"
+    ],
+    "key_claim": "Following bacterial internalization, endogenously expressed SipAFLAG persists on ~60% of intracellular Salmonella typhimurium at 2 hr and microcolonies at 8 hr postinfection in a SPI1 T3SS-dependent manner (abolished in invG- but unchanged in ssaV-, bafilomycin A1-treated, or SPI2 effector mutant infections) and is exposed on the cytoplasmic face of the SCV as detected by cytosolic GFP-InvB recruitment.",
+    "quantitative_or_control_evidence": "SipAFLAG surrounded ~60% of internalized bacteria at 2 hr and a similar proportion of microcolonies at 8 hr postinfection (NIH3T3; equivalent in HeLa and J774A.1); never detected in invG- (SPI1 T3SS) mutant infection; unchanged in ssaV- (SPI2 T3SS) mutant or bafilomycin A1 (1 uM); GFP-InvB recruited to SCVs after wild-type but not sipA- infection.",
+    "section_locator": "Results, Figure 1A-B, Figure S1A-C, pages 2-3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "PMC1885946-prov-1",
+      "paper_id": "PMC1885946",
+      "file_path": "t3epedia/downloads/PMC1885946/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "target_text": "SipA persistence requires the SPI1 T3SS post-Salmonella entry.",
+      "fields": {
+        "key_claim": {
+          "target_text": "SipA persistence requires the SPI1 T3SS post-Salmonella entry.",
+          "page_number": 2
+        },
+        "effector_names": {
+          "target_text": "SipAFLAG",
+          "normalized": ["SipA"],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "S. typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "associated with a similar proportion of microcolonies",
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SipA is exposed on the SCV",
+          "page_number": 2
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC1885946-C2",
+    "paper_id": "PMC1885946",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1016/j.chom.2007.02.001",
+    "pmid": "18005682",
+    "pmcid": "PMC1885946",
+    "title": "Salmonella SPI1 Effector SipA Persists after Entry and Cooperates with a SPI2 Effector to Regulate Phagosome Maturation and Intracellular Replication",
+    "authors": [
+      "Lyndsey C. Brawn",
+      "Richard D. Hayward",
+      "Vassilis Koronakis"
+    ],
+    "journal": "Cell Host & Microbe",
+    "pub_date": "2007-03-14",
+    "pub_year": 2007,
+    "effector_names": ["SipA", "SifA"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": [
+      "NIH3T3 mouse fibroblast infection",
+      "HeLa human epithelial-like cell infection",
+      "RAW264.7 mouse macrophage infection",
+      "primary mouse bone marrow-derived macrophage (BMDM) infection",
+      "immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Promotes intracellular bacterial replication, perinuclear SCV positioning, and SCV/Sif morphogenesis in a dosage-dependent manner",
+    "experimental_methods": [
+      "sipA deletion and plasmid overexpression (sipA++)",
+      "low-copy plasmid complementation",
+      "intracellular replication CFU/fold-increase assay",
+      "SCV perinuclear vs distal scoring (3 um threshold, 50 cells)",
+      "LAMP1 immunofluorescence microscopy"
+    ],
+    "key_claim": "SipA dose-dependently drives Salmonella typhimurium intracellular replication in both nonphagocytic cells (NIH3T3, HeLa) and macrophages (RAW264.7, primary BMDMs), and regulates SCV positioning and morphology: sipA- bacteria remain inside intact individual/pair peripheral SCVs with rare stunted Sifs (<5% SCVs), whereas sipA++ forms tight perinuclear Sif-devoid SCVs that destabilize into cytosolic bacteria in ~50% of infected cells (compared with 30%-40% for sifA-).",
+    "quantitative_or_control_evidence": "3 independent experiments (mean +/- SEM); 50 infected cells scored for positioning at 6 hr (proximal <=3 um vs distal >3 um; rescued by low-copy sipA plasmid); sipA- SCVs showed stunted Sif protrusions in <5% SCVs; sipA++ became cytosolic in ~50% infected cells vs 30%-40% for sifA- mutants at 6 hr.",
+    "section_locator": "Results, Figure 2A-C, Figure S2-S3, pages 2-4",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "PMC1885946-prov-2",
+      "paper_id": "PMC1885946",
+      "file_path": "t3epedia/downloads/PMC1885946/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "SipA is not essential for SCV integrity, but that relative SipA concentration influences SCV morphology and positioning.",
+      "fields": {
+        "key_claim": {
+          "target_text": "SipA is not essential for SCV integrity, but that relative SipA concentration influences SCV morphology and positioning.",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "SipA",
+          "normalized": ["SipA", "SifA"],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "wild-type S. typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium",
+          "page_number": 2
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "bacteria frequently became cytosolic (in 50% infected cells)",
+          "page_number": 2
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SipA promotes Salmonella replication and is required for SCV positioning",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC1885946-C3",
+    "paper_id": "PMC1885946",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1016/j.chom.2007.02.001",
+    "pmid": "18005682",
+    "pmcid": "PMC1885946",
+    "title": "Salmonella SPI1 Effector SipA Persists after Entry and Cooperates with a SPI2 Effector to Regulate Phagosome Maturation and Intracellular Replication",
+    "authors": [
+      "Lyndsey C. Brawn",
+      "Richard D. Hayward",
+      "Vassilis Koronakis"
+    ],
+    "journal": "Cell Host & Microbe",
+    "pub_date": "2007-03-14",
+    "pub_year": 2007,
+    "effector_names": ["SipA", "SifA", "PipB2"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": [
+      "NIH3T3 mouse fibroblast infection",
+      "HeLa human epithelial-like cell infection",
+      "p50/dynamitin transfection and drug perturbations (ATA, cytochalasin D, latrunculin B)",
+      "deconvolution immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": ["F-actin", "conventional kinesin"],
+    "biochemical_activity_or_function": "Stabilizes SCV-associated F-actin to modulate localization of SPI2 effectors SifA and PipB2 and prevent aberrant kinesin recruitment; SCV targeting of SipA itself is actin-independent",
+    "experimental_methods": [
+      "deconvolution immunofluorescence microscopy",
+      "dominant-negative p50/dynamitin dynein inhibition",
+      "ATA kinesin inhibition (10 uM)",
+      "HA-tagged SPI2 effector localization (SifAHA, PipB2HA)",
+      "cytochalasin D and latrunculin B (1 ug/ml) actin disruption"
+    ],
+    "key_claim": "SipA stabilizes F-actin around the SCV to control localization of SPI2 effectors SifA and PipB2 and prevent aberrant kinesin recruitment: sipA- SCVs show indistinct F-actin, reduced SifAHA, retained PipB2HA, and kinesin/tubulin colocalization (peripheral scattering prevented by ATA without rescuing replication), whereas sipA++ accumulates excessive F-actin that traps SifAHA and PipB2HA on tight Sif-devoid SCVs; however, SipAFLAG targeting to SCVs persists upon cytochalasin D or latrunculin B treatment.",
+    "quantitative_or_control_evidence": "p50/dynamitin caused ~10% increase in peripheral wild-type and sipA- bacteria (SipA-independent) whereas sipA++ resisted p50/dynamitin; 10 uM ATA blocked peripheral scattering of sipA- without restoring replication (3 independent experiments, Fig 3C, S4); SipAFLAG SCV localization unchanged after 1 ug/ml CD or LB treatment and LB washout (Fig 4D).",
+    "section_locator": "Results, Figures 3A-C and 4A-D, Figure S4, pages 5-7",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "PMC1885946-prov-3",
+      "paper_id": "PMC1885946",
+      "file_path": "t3epedia/downloads/PMC1885946/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "target_text": "These findings demonstrate that SipA imbalance induces mislocalization of SPI2 effectors SifA and PipB2, leading indirectly to aberrant positioning and morphological defects.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These findings demonstrate that SipA imbalance induces mislocalization of SPI2 effectors SifA and PipB2, leading indirectly to aberrant positioning and morphological defects.",
+          "page_number": 7
+        },
+        "effector_names": {
+          "target_text": "SifAHA and PipB2HA",
+          "normalized": ["SipA", "SifA", "PipB2"],
+          "page_number": 7
+        },
+        "bacterial_species": {
+          "target_text": "wild-type S. typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium",
+          "page_number": 7
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "demonstrate that scattering of sipA SCVs is associated with aberrant kinesin recruitment.",
+          "page_number": 5
+        },
+        "host_targets_or_substrates": {
+          "target_text": "F-actin",
+          "normalized": ["F-actin", "conventional kinesin"],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SipA targeting to the SCV is actin independent.",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC1885946-C4",
+    "paper_id": "PMC1885946",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1016/j.chom.2007.02.001",
+    "pmid": "18005682",
+    "pmcid": "PMC1885946",
+    "title": "Salmonella SPI1 Effector SipA Persists after Entry and Cooperates with a SPI2 Effector to Regulate Phagosome Maturation and Intracellular Replication",
+    "authors": [
+      "Lyndsey C. Brawn",
+      "Richard D. Hayward",
+      "Vassilis Koronakis"
+    ],
+    "journal": "Cell Host & Microbe",
+    "pub_date": "2007-03-14",
+    "pub_year": 2007,
+    "effector_names": ["SipA", "SifA"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": [
+      "NIH3T3 mouse fibroblast transient transfection (CFP/YFP fusions)",
+      "mechanical subcellular fractionation and immunoblotting",
+      "NIH3T3 infection of SipA/SipA-N/SipA-C transfectants"
+    ],
+    "host_targets_or_substrates": ["LAMP1-positive late endosomes/lysosomes"],
+    "biochemical_activity_or_function": "The actin-independent N-terminal domain (SipA-N) targets and centripetally redistributes LAMP1-positive late endosomes/lysosomes toward the MTOC and cooperates with SifA to restore perinuclear SCV positioning",
+    "experimental_methods": [
+      "domain truncation (SipA-N vs SipA-C)",
+      "fluorescence microscopy",
+      "mechanical cell fractionation and anti-SipA Western blot",
+      "in trans complementation of sipA-, sifA-, and sifA-sipA- mutants"
+    ],
+    "key_claim": "Unlike actin-binding SipA-C, the N-terminal domain SipA-N partitions primarily to internal membranes (~15% cytosolic), colocalizes with LAMP1-positive late endosomes/lysosomes, and drives their centripetal aggregation toward the MTOC; in trans expression of SipA or SipA-N restores perinuclear positioning to the sipA- mutant (~75% perinuclear with SipA-N, without restoring replication or Sifs) but fails to rescue sifA- or sifA-sipA- mutants, proving SipA-SifA cooperation.",
+    "quantitative_or_control_evidence": "Subcellular fractionation: SipA-C exclusively in plasma membrane fraction (~10% actin), SipA-N predominantly in internal membrane fraction (~15% cytosolic). In trans complementation (3 independent experiments, 50 cells, 6 hr): ~75% of sipA- bacteria shifted perinuclearly (within 3 um) in SipA-N transfectants, whereas sifA- and sifA-sipA- mutants were unrescued (and SipA-C increased peripheral sifA- positioning); sseI- served as control.",
+    "section_locator": "Results, Figures 5A-B and 6A-B, Figure S5, pages 7-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "PMC1885946-prov-4",
+      "paper_id": "PMC1885946",
+      "file_path": "t3epedia/downloads/PMC1885946/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "target_text": "These data illustrate that SipA and SifA must cooperate to ensure perinuclear SCV positioning during infection.",
+      "fields": {
+        "key_claim": {
+          "target_text": "These data illustrate that SipA and SifA must cooperate to ensure perinuclear SCV positioning during infection.",
+          "page_number": 8
+        },
+        "effector_names": {
+          "target_text": "SipA-N",
+          "normalized": ["SipA", "SifA"],
+          "page_number": 8
+        },
+        "bacterial_species": {
+          "target_text": "wild-type S. typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "with 75% of bacteria lacking SipA shifting into the perinuclear zone in SipA-N transfectants",
+          "page_number": 7
+        },
+        "host_targets_or_substrates": {
+          "target_text": "LE/Lys",
+          "normalized": ["LAMP1-positive late endosomes/lysosomes"],
+          "page_number": 7
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "SipA and SipA-N both restored perinuclear positioning to the sipA mutant",
+          "page_number": 7
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC1885946-C5",
+    "paper_id": "PMC1885946",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1016/j.chom.2007.02.001",
+    "pmid": "18005682",
+    "pmcid": "PMC1885946",
+    "title": "Salmonella SPI1 Effector SipA Persists after Entry and Cooperates with a SPI2 Effector to Regulate Phagosome Maturation and Intracellular Replication",
+    "authors": [
+      "Lyndsey C. Brawn",
+      "Richard D. Hayward",
+      "Vassilis Koronakis"
+    ],
+    "journal": "Cell Host & Microbe",
+    "pub_date": "2007-03-14",
+    "pub_year": 2007,
+    "effector_names": ["SipA"],
+    "bacterial_species": "Salmonella enterica serovar Typhimurium",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": ["Homo sapiens", "Mus musculus"],
+    "assay_systems": [
+      "NIH3T3 mouse fibroblast infection",
+      "pharmacological translation and proteasome inhibition (chloramphenicol, MG132)",
+      "immunofluorescence microscopy"
+    ],
+    "host_targets_or_substrates": ["host proteasome (degradation pathway)"],
+    "biochemical_activity_or_function": "Intracellular SipA dosage is dynamically maintained by ongoing bacterial protein synthesis and restricted by host proteasome-mediated degradation to prevent excessive F-actin accumulation and SCV instability",
+    "experimental_methods": [
+      "chloramphenicol translation arrest (100 ug/ml)",
+      "MG132 proteasome inhibition (10 uM)",
+      "immunofluorescence microscopy of SipAFLAG and F-actin"
+    ],
+    "key_claim": "Post-entry SipA dosage is actively titrated by continuous bacterial protein synthesis and host proteasome-mediated degradation: chloramphenicol arrest leaves only ~15% of internalized bacteria SipAFLAG-positive at 1 hr and none at 6 hr, whereas proteasome inhibition with MG132 significantly elevates SipAFLAG (even under chloramphenicol co-treatment) and drives excessive SCV-associated F-actin accumulation and vacuole instability mimicking sipA++.",
+    "quantitative_or_control_evidence": "Chloramphenicol (100 ug/ml, added 1 hr postinfection): only ~15% of internalized bacteria retained SipAFLAG at 1 hr post-treatment and 0% detectable at 6 hr. MG132 (10 uM, added 30 min prior to infection) markedly increased SipAFLAG accumulation and retained a delivered SipAFLAG pool even during Cm+MG132 co-treatment, inducing F-actin enrichment and vacuole instability.",
+    "section_locator": "Results, Figure 7A-B, pages 9-10",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "PMC1885946-prov-5",
+      "paper_id": "PMC1885946",
+      "file_path": "t3epedia/downloads/PMC1885946/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "target_text": "SipAFLAG accumulation increased significantly",
+      "fields": {
+        "key_claim": {
+          "target_text": "SipAFLAG accumulation increased significantly",
+          "page_number": 9
+        },
+        "effector_names": {
+          "target_text": "SipAFLAG",
+          "normalized": ["SipA"],
+          "page_number": 9
+        },
+        "bacterial_species": {
+          "target_text": "wild-type S. typhimurium",
+          "normalized": "Salmonella enterica serovar Typhimurium",
+          "page_number": 10
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "No signal was detectable 6 hr postinfection",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "host-mediated degradation",
+          "normalized": ["host proteasome (degradation pathway)"],
+          "page_number": 9
+        },
+        "biochemical_activity_or_function": {
+          "target_text": "bacterial protein synthesis is required for SipA persistence",
+          "page_number": 9
+        }
+      }
+    }
+  }
+]

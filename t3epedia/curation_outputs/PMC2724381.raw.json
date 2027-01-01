@@ -1,0 +1,420 @@
+[
+  {
+    "claim_id": "PMC2724381-C1",
+    "paper_id": "PMC2724381",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1186/1471-2180-9-138",
+    "pmid": "19602247",
+    "pmcid": "PMC2724381",
+    "title": "Yersinia outer protein YopE affects the actin cytoskeleton in Dictyostelium discoideum through targeting of multiple Rho family GTPases.",
+    "authors": [
+      "Georgia Vlahou",
+      "Oxana Schmidt",
+      "Bettina Wagner",
+      "Handan Uenlue",
+      "Petra Dersch",
+      "Francisco Rivero",
+      "Barbara A Weissenmayer"
+    ],
+    "journal": "BMC Microbiology",
+    "pub_date": "2009-07-14",
+    "pub_year": 2009,
+    "effector_names": [
+      "YopE",
+      "YopH",
+      "YopJ",
+      "YopM"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain YPIII",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Dictyostelium discoideum MB35 Tet-off ectopic expression (liquid AX medium)",
+      "Klebsiella lawn plaque assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Ectopic expression of YopE (unlike YopH, YopJ, or YopM) severely inhibits vegetative growth and bacterial-lawn plaque formation in Dictyostelium discoideum without blocking cytokinesis",
+    "experimental_methods": [
+      "Tet-off inducible expression",
+      "liquid culture growth curve",
+      "Klebsiella plaque assay",
+      "DAPI nuclear staining"
+    ],
+    "key_claim": "Inducible expression of Yersinia pseudotuberculosis YPIII YopE or GFP-YopE in Dictyostelium discoideum drastically slows vegetative growth (generation time ~62 h vs 12 h non-induced) and reduces plaque numbers on Klebsiella lawns without altering nucleation (60-80% mononucleated), whereas YopH, YopJ, and YopM show no noticeable growth defect.",
+    "quantitative_or_control_evidence": "Initial YopE generation time ~62 h vs 12 h for non-induced controls (regrowing after 10 days with generation times of 38 h and 20 h; two independent cultures in duplicate, Figure 2); 60-80% of cells remained mononucleated in both induced and non-induced conditions.",
+    "section_locator": "Results, Figure 2, page 3",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "PMC2724381",
+      "file_path": "t3epedia/downloads/PMC2724381/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "growth of YopE and GFP-YopE expressing cell lines was drastically reduced in comparison with non-induced cell lines (Fig. 2).",
+      "fields": {
+        "key_claim": {
+          "target_text": "Only the plaque numbers of YopE or GFP-YopE expressing cell lines were reduced",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "YopE, YopH, YopJ and YopM",
+          "normalized": [
+            "YopE",
+            "YopH",
+            "YopJ",
+            "YopM"
+          ],
+          "page_number": 2
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis YPIII",
+          "normalized": "Yersinia pseudotuberculosis strain YPIII",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "generation times of about 62 hours in comparison with 12 hours",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2724381-C2",
+    "paper_id": "PMC2724381",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1186/1471-2180-9-138",
+    "pmid": "19602247",
+    "pmcid": "PMC2724381",
+    "title": "Yersinia outer protein YopE affects the actin cytoskeleton in Dictyostelium discoideum through targeting of multiple Rho family GTPases.",
+    "authors": [
+      "Georgia Vlahou",
+      "Oxana Schmidt",
+      "Bettina Wagner",
+      "Handan Uenlue",
+      "Petra Dersch",
+      "Francisco Rivero",
+      "Barbara A Weissenmayer"
+    ],
+    "journal": "BMC Microbiology",
+    "pub_date": "2009-07-14",
+    "pub_year": 2009,
+    "effector_names": [
+      "YopE"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain YPIII",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Dictyostelium discoideum MB35 Tet-off ectopic expression",
+      "confocal immunofluorescence microscopy",
+      "subcellular membrane fractionation and discontinuous sucrose gradient"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Associates predominantly with intracellular membranes (enriched at the Golgi apparatus and less conspicuously at the ER, distributed across multiple membrane fractions)",
+    "experimental_methods": [
+      "immunofluorescence confocal microscopy",
+      "ultracentrifugation fractionation (100,000 x g)",
+      "discontinuous sucrose gradient centrifugation",
+      "immunoblotting"
+    ],
+    "key_claim": "In Dictyostelium discoideum, GFP-YopE predominantly associates with intracellular membranes, colocalizing particularly with the Golgi marker comitin and less conspicuously with the ER marker protein disulfide isomerase (PDI), and distributing broadly across discontinuous sucrose gradient fractions.",
+    "quantitative_or_control_evidence": "GFP-YopE partitions predominantly into the membrane fraction relative to cytosolic marker RhoGDI and ER marker PDI in ultracentrifugation fractionation (Figure 3B), and spans multiple membrane fractions on a discontinuous sucrose gradient (Figure 3C).",
+    "section_locator": "Results, Figure 3A-C, pages 3, 5",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "PMC2724381",
+      "file_path": "t3epedia/downloads/PMC2724381/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "target_text": "particularly with the Golgi apparatus and less conspicuously with the endoplasmic reticulum",
+      "fields": {
+        "key_claim": {
+          "target_text": "indicating that the protein associates to multiple membrane compartments (Fig. 3C).",
+          "page_number": 3
+        },
+        "effector_names": {
+          "target_text": "GFP-YopE",
+          "normalized": [
+            "YopE"
+          ],
+          "page_number": 3
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis YPIII",
+          "normalized": "Yersinia pseudotuberculosis strain YPIII",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "using the Golgi marker comitin and the ER marker protein disulfide isomerase (Fig. 3A).",
+          "page_number": 3
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2724381-C3",
+    "paper_id": "PMC2724381",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1186/1471-2180-9-138",
+    "pmid": "19602247",
+    "pmcid": "PMC2724381",
+    "title": "Yersinia outer protein YopE affects the actin cytoskeleton in Dictyostelium discoideum through targeting of multiple Rho family GTPases.",
+    "authors": [
+      "Georgia Vlahou",
+      "Oxana Schmidt",
+      "Bettina Wagner",
+      "Handan Uenlue",
+      "Petra Dersch",
+      "Francisco Rivero",
+      "Barbara A Weissenmayer"
+    ],
+    "journal": "BMC Microbiology",
+    "pub_date": "2009-07-14",
+    "pub_year": 2009,
+    "effector_names": [
+      "YopE"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain YPIII",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Dictyostelium discoideum MB35 Tet-off ectopic expression",
+      "TRITC-labeled yeast phagocytosis assay"
+    ],
+    "host_targets_or_substrates": [],
+    "biochemical_activity_or_function": "Inhibits phagocytosis in a dose-dependent manner when expressed in professional phagocyte model cells",
+    "experimental_methods": [
+      "fluorescence microscopy phagocytosis assay",
+      "single-cell ImageJ fluorescence quantification"
+    ],
+    "key_claim": "GFP-YopE expression in Dictyostelium discoideum inhibits phagocytosis of TRITC-labeled yeast particles in rough inverse correlation with expression level, with strong expressors (relative GFP-YopE intensity > 0.5) showing significantly reduced uptake compared with GFP-only controls.",
+    "quantitative_or_control_evidence": "259 control (MB35 expressing GFP) and 271 GFP-YopE cells across 4 coverslips divided into 10 intensity classes; the two highest GFP-YopE expression classes show significantly reduced percent phagocytosing cells (~33-36%, *P < 0.05 vs control average; Figure 4B), while GFP alone has no deleterious effect.",
+    "section_locator": "Results, Figure 4A-B, pages 3-4, 6",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "PMC2724381",
+      "file_path": "t3epedia/downloads/PMC2724381/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "strong expressors (those with relative GFP-YopE intensity over 0.5) displaying a significantly reduced uptake rate.",
+      "fields": {
+        "key_claim": {
+          "target_text": "the uptake rate roughly correlated inversely with the expression levels of the fusion protein",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "GFP-YopE",
+          "normalized": [
+            "YopE"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis YPIII",
+          "normalized": "Yersinia pseudotuberculosis strain YPIII",
+          "page_number": 9
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "259 control and 271 GFP-YopE cells from 4 coverslips were scored. *P < 0.05",
+          "page_number": 6
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2724381-C4",
+    "paper_id": "PMC2724381",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1186/1471-2180-9-138",
+    "pmid": "19602247",
+    "pmcid": "PMC2724381",
+    "title": "Yersinia outer protein YopE affects the actin cytoskeleton in Dictyostelium discoideum through targeting of multiple Rho family GTPases.",
+    "authors": [
+      "Georgia Vlahou",
+      "Oxana Schmidt",
+      "Bettina Wagner",
+      "Handan Uenlue",
+      "Petra Dersch",
+      "Francisco Rivero",
+      "Barbara A Weissenmayer"
+    ],
+    "journal": "BMC Microbiology",
+    "pub_date": "2009-07-14",
+    "pub_year": 2009,
+    "effector_names": [
+      "YopE"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain YPIII",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Dictyostelium discoideum MB35 Tet-off ectopic expression",
+      "TRITC-phalloidin F-actin quantification",
+      "cAMP micropipette chemotaxis assay"
+    ],
+    "host_targets_or_substrates": [
+      "actin cytoskeleton (F-actin)"
+    ],
+    "biochemical_activity_or_function": "Depletes cortical and total F-actin levels without altering total actin abundance and blunts cAMP-induced actin polymerization while sparing chemotactic motility",
+    "experimental_methods": [
+      "confocal immunofluorescence (mAb Act 1-7)",
+      "TRITC-phalloidin fluorimetry",
+      "immunoblotting",
+      "time-lapse micropipette chemotaxis assay"
+    ],
+    "key_claim": "GFP-YopE reduces cortical actin accumulation and lowers vegetative F-actin content by ~40% on average in Dictyostelium discoideum without changing total actin levels, and blunts the cAMP-induced F-actin polymerization peak from 1.7-fold to ~1.2-fold (losing the second peak) while leaving cAMP-gradient chemotaxis unaffected.",
+    "quantitative_or_control_evidence": "Vegetative F-actin reduced by ~40% (*P < 0.05, Student's t-test, n=6 independent determinations; Figure 5C); cAMP-stimulated F-actin peak reduced from 1.7-fold in control to ~1.2-fold in GFP-YopE (*P < 0.05, n=5 independent experiments; Figure 6A); cAMP chemotaxis speed 8.23 +/- 3.08 vs 9.02 +/- 2.89 um/min control and directionality 0.71 +/- 0.21 vs 0.78 +/- 0.19 (~50 cells, Table 1).",
+    "section_locator": "Results, Figures 5A-C, 6A, and Table 1, pages 4, 7-8",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "PMC2724381",
+      "file_path": "t3epedia/downloads/PMC2724381/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "target_text": "vegetative GFP-YopE expressing cells contained significantly less F-actin (on average about 40%) than the parental strain although the total amount of actin was unaltered (Fig. 5C).",
+      "fields": {
+        "key_claim": {
+          "target_text": "GFP-YopE expressing cells showed a single, significantly lower F-actin peak (about 1.2-fold)",
+          "page_number": 4
+        },
+        "effector_names": {
+          "target_text": "GFP-YopE",
+          "normalized": [
+            "YopE"
+          ],
+          "page_number": 4
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis YPIII",
+          "normalized": "Yersinia pseudotuberculosis strain YPIII",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "amount of F-actin",
+          "normalized": [
+            "actin cytoskeleton (F-actin)"
+          ],
+          "page_number": 4
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "a rapid and transient 1.7-fold increase in the amount of F-actin",
+          "page_number": 4
+        }
+      }
+    }
+  },
+  {
+    "claim_id": "PMC2724381-C5",
+    "paper_id": "PMC2724381",
+    "claim_type": "primary_experimental",
+    "contribution_role": "mechanism_enzymology",
+    "doi": "10.1186/1471-2180-9-138",
+    "pmid": "19602247",
+    "pmcid": "PMC2724381",
+    "title": "Yersinia outer protein YopE affects the actin cytoskeleton in Dictyostelium discoideum through targeting of multiple Rho family GTPases.",
+    "authors": [
+      "Georgia Vlahou",
+      "Oxana Schmidt",
+      "Bettina Wagner",
+      "Handan Uenlue",
+      "Petra Dersch",
+      "Francisco Rivero",
+      "Barbara A Weissenmayer"
+    ],
+    "journal": "BMC Microbiology",
+    "pub_date": "2009-07-14",
+    "pub_year": 2009,
+    "effector_names": [
+      "YopE"
+    ],
+    "bacterial_species": "Yersinia pseudotuberculosis strain YPIII",
+    "interaction_mode": "pathogen_animal",
+    "native_hosts": [
+      "Homo sapiens",
+      "Mus musculus"
+    ],
+    "assay_systems": [
+      "Dictyostelium discoideum MB35 Tet-off ectopic expression",
+      "GST-WASP-CRIB Rac1-GTP pulldown assay",
+      "Dictyostelium discoideum AX2 co-expression (GFP-RacH / myc-YopE) growth and FITC-dextran pinocytosis assay"
+    ],
+    "host_targets_or_substrates": [
+      "Rac1",
+      "RacH"
+    ],
+    "biochemical_activity_or_function": "RhoGAP effector that abolishes cAMP-stimulated Rac1-GTP activation and functionally antagonizes moderately overexpressed RacH in Dictyostelium discoideum",
+    "experimental_methods": [
+      "GST-WASP-CRIB effector pulldown",
+      "immunoblotting",
+      "genetic epistasis co-expression",
+      "liquid growth assay",
+      "FITC-dextran fluid-phase endocytosis assay"
+    ],
+    "key_claim": "GFP-YopE abolishes the rapid transient peak of activated Rac1-GTP following 1 uM cAMP stimulation in Dictyostelium discoideum, and co-expression of myc-YopE suppresses both the nutrient-medium growth defect and the FITC-dextran fluid-phase endocytosis defect caused by moderate GFP-RacH overexpression.",
+    "quantitative_or_control_evidence": "Rac1-GTP peak (~1.55-fold at 5 s in control, *P < 0.05, Student's t-test, n=4 independent pulldowns; Figure 6B) is absent in GFP-YopE cells; GFP-RacH growth and FITC-dextran uptake defects relative to AX2 (*P < 0.05, ANOVA, n=4 for pinocytosis; Figure 7A-B) are no longer apparent when co-expressed with myc-YopE.",
+    "section_locator": "Results, Figures 6B and 7A-B, pages 6, 8-9",
+    "data_accessions_or_code": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "PMC2724381",
+      "file_path": "t3epedia/downloads/PMC2724381/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "target_text": "This peak of activated Rac1 was absent in GFP-YopE expressing cells (Fig. 6B)",
+      "fields": {
+        "key_claim": {
+          "target_text": "These defects were no longer apparent when GFP-RacH and myc-tagged YopE were co-expressed",
+          "page_number": 6
+        },
+        "effector_names": {
+          "target_text": "GFP-YopE",
+          "normalized": [
+            "YopE"
+          ],
+          "page_number": 6
+        },
+        "bacterial_species": {
+          "target_text": "Y. pseudotuberculosis YPIII",
+          "normalized": "Yersinia pseudotuberculosis strain YPIII",
+          "page_number": 9
+        },
+        "host_targets_or_substrates": {
+          "target_text": "activated Rac1",
+          "normalized": [
+            "Rac1",
+            "RacH"
+          ],
+          "page_number": 6
+        },
+        "quantitative_or_control_evidence": {
+          "target_text": "four independent pull down experiments. *P < 0.05",
+          "page_number": 8
+        }
+      }
+    }
+  }
+]
