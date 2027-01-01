@@ -61,6 +61,8 @@
   let allIndexError = "";
   let simDbLoading = false;
   let simDbError = "";
+  let simDbCallbacks = [];
+  let simRunToken = 0;
 
   const ZENODO_DOI = "10.5281/zenodo.25818213";
   const ZENODO_CONCEPT_DOI = "10.5281/zenodo.25818212";
@@ -1353,13 +1355,26 @@
 
   function ensureSimDb(onDone) {
     if (window.OT3E_SIM_DB) { onDone(); return; }
+    simDbCallbacks.push(onDone);
     if (simDbLoading) return;
     simDbLoading = true;
     simDbError = "";
+    const finish = (errMsg) => {
+      if (!simDbLoading) return;
+      simDbLoading = false;
+      clearTimeout(timer);
+      if (errMsg) simDbError = errMsg;
+      const cbs = simDbCallbacks.slice();
+      simDbCallbacks = [];
+      cbs.forEach((fn) => fn());
+    };
+    const timer = setTimeout(() => {
+      finish("Loading data/sim_db.js timed out after 30 s. Try refreshing or switching Target database to 'RefT3Effectors only'.");
+    }, 30000);
     const sc = document.createElement("script");
     sc.src = "data/sim_db.js";
-    sc.onload = () => { simDbLoading = false; onDone(); };
-    sc.onerror = () => { simDbLoading = false; simDbError = "Could not load data/sim_db.js."; onDone(); };
+    sc.onload = () => finish("");
+    sc.onerror = () => finish("Could not load data/sim_db.js.");
     document.head.appendChild(sc);
   }
 
@@ -1411,41 +1426,62 @@
     const ta = document.getElementById("sim-query");
     if (ta) state.sim.query = ta.value;
     state.sim.error = "";
+    const myToken = ++simRunToken;
 
     const runNow = () => {
-      state.sim.status = "";
-      const out = window.OT3E_SIM.runSimilaritySearch({
-        query: state.sim.query,
-        target: state.sim.target,
-        maxHits: Number(state.sim.maxHits),
-        minBits: Number(state.sim.minBits),
-        refItems: DATA.reft3effectors.items || [],
-        simDb: window.OT3E_SIM_DB || null,
-      });
-      if (out.error) {
-        state.sim.result = null;
-        state.sim.error = out.error;
-      } else {
-        state.sim.result = out;
-      }
+      if (myToken !== simRunToken) return;
+      state.sim.status = "Preparing query…";
       renderSimilarityResults();
+      try {
+        window.OT3E_SIM.runSimilaritySearchAsync({
+          query: state.sim.query,
+          target: state.sim.target,
+          maxHits: Number(state.sim.maxHits),
+          minBits: Number(state.sim.minBits),
+          refItems: DATA.reft3effectors.items || [],
+          simDb: window.OT3E_SIM_DB || null,
+          isCancelled: () => myToken !== simRunToken,
+          onProgress: (msg) => {
+            if (myToken !== simRunToken) return;
+            state.sim.status = msg;
+            const out = document.getElementById("sim-results");
+            if (out) out.replaceChildren(el("div", { className: "empty-state", textContent: msg }));
+          },
+          onDone: (out) => {
+            if (myToken !== simRunToken) return;
+            state.sim.status = "";
+            if (out.error) {
+              state.sim.result = null;
+              state.sim.error = out.error;
+            } else {
+              state.sim.result = out;
+            }
+            renderSimilarityResults();
+          },
+        });
+      } catch (err) {
+        state.sim.status = "";
+        state.sim.error = "Search error: " + String(err && err.message ? err.message : err);
+        renderSimilarityResults();
+      }
     };
 
     if ((state.sim.target === "both" || state.sim.target === "all") && !window.OT3E_SIM_DB) {
       state.sim.status = "Loading 12,590 MMseqs2 cluster representatives (8.7 MB, cached after first load)…";
       renderSimilarityResults();
       ensureSimDb(() => {
+        if (myToken !== simRunToken) return;
         if (simDbError) {
           state.sim.status = "";
           state.sim.error = simDbError;
           renderSimilarityResults();
           return;
         }
-        if (state.pillar === "similarity") runNow();
+        if (state.pillar === "similarity") setTimeout(runNow, 0);
       });
       return;
     }
-    runNow();
+    setTimeout(runNow, 0);
   }
 
   function renderSimilarityResults() {
@@ -1476,15 +1512,43 @@
 
     const list = el("div", {}, res.hits.map((h, i) => {
       const a = h.aln;
-      const alnEl = el("pre", { className: "sim-aln-box", hidden: i > 0 ? "hidden" : null, textContent: a.alnText });
+      const alnEl = el("pre", { className: "sim-aln-box", hidden: i > 0 ? "hidden" : null, textContent: a.alnText || "" });
+      const metricsEl = el("div", { className: "sim-hit-metrics" }, [
+        el("span", { textContent: "Bit score: " + a.bits.toFixed(1) + (a.banded ? " (banded)" : "") }),
+        el("span", { textContent: "Raw BLOSUM62: " + fmt(a.rawScore) }),
+        a.identity !== null ? el("span", { textContent: "Identity: " + a.identity.toFixed(1) + "% (" + a.ident + "/" + a.alnLen + ")" }) : null,
+        a.positives !== null ? el("span", { textContent: "Positives: " + a.positives.toFixed(1) + "%" }) : null,
+        a.qCov !== null ? el("span", { textContent: "Query cov: " + a.qCov.toFixed(0) + "% (" + a.qStart + "–" + a.qEnd + ")" }) : null,
+        a.sCov !== null ? el("span", { textContent: "Subj cov: " + a.sCov.toFixed(0) + "% (" + a.sStart + "–" + a.sEnd + "/" + h.seqLen + ")" }) : el("span", { textContent: "Click Show alignment for % identity & coverage" }),
+      ].filter(Boolean));
       const toggleBtn = el("button", {
         className: "btn btn-sm sim-hit-toggle",
         type: "button",
         textContent: i === 0 ? "Hide alignment" : "Show alignment",
         onclick: () => {
           const isHidden = alnEl.hasAttribute("hidden");
-          if (isHidden) { alnEl.removeAttribute("hidden"); toggleBtn.textContent = "Hide alignment"; }
-          else { alnEl.setAttribute("hidden", "hidden"); toggleBtn.textContent = "Show alignment"; }
+          if (isHidden) {
+            if (!h.aln.alnText && h.subjSeq && window.OT3E_SIM && window.OT3E_SIM.alignPair) {
+              const full = window.OT3E_SIM.alignPair(state.sim.query, h.subjSeq);
+              if (full) {
+                h.aln = full;
+                alnEl.textContent = full.alnText;
+                metricsEl.replaceChildren(
+                  el("span", { textContent: "Bit score: " + full.bits.toFixed(1) + (full.banded ? " (banded)" : "") }),
+                  el("span", { textContent: "Raw BLOSUM62: " + fmt(full.rawScore) }),
+                  el("span", { textContent: "Identity: " + full.identity.toFixed(1) + "% (" + full.ident + "/" + full.alnLen + ")" }),
+                  el("span", { textContent: "Positives: " + full.positives.toFixed(1) + "%" }),
+                  el("span", { textContent: "Query cov: " + full.qCov.toFixed(0) + "% (" + full.qStart + "–" + full.qEnd + ")" }),
+                  el("span", { textContent: "Subj cov: " + full.sCov.toFixed(0) + "% (" + full.sStart + "–" + full.sEnd + "/" + h.seqLen + ")" })
+                );
+              }
+            }
+            alnEl.removeAttribute("hidden");
+            toggleBtn.textContent = "Hide alignment";
+          } else {
+            alnEl.setAttribute("hidden", "hidden");
+            toggleBtn.textContent = "Show alignment";
+          }
         },
       });
       const hostClass = h.source === "RefT3Effectors" ? (MODE_CLASS[h.host] || "general") : (HOST_CLASS[h.host] || "general");
@@ -1506,14 +1570,7 @@
             h.afdb ? el("span", { className: "chip outline", textContent: "AFDB" }) : null,
           ]),
         ]),
-        el("div", { className: "sim-hit-metrics" }, [
-          el("span", { textContent: "Bit score: " + a.bits.toFixed(1) }),
-          el("span", { textContent: "Raw BLOSUM62: " + fmt(a.rawScore) }),
-          el("span", { textContent: "Identity: " + a.identity.toFixed(1) + "% (" + a.ident + "/" + a.alnLen + ")" }),
-          el("span", { textContent: "Positives: " + a.positives.toFixed(1) + "%" }),
-          el("span", { textContent: "Query cov: " + a.qCov.toFixed(0) + "% (" + a.qStart + "–" + a.qEnd + ")" }),
-          el("span", { textContent: "Subj cov: " + a.sCov.toFixed(0) + "% (" + a.sStart + "–" + a.sEnd + "/" + h.seqLen + ")" }),
-        ]),
+        metricsEl,
         el("div", { className: "panel-actions" }, [
           toggleBtn,
           el("a", { className: "btn btn-sm sim-hit-toggle", href: h.href, textContent: h.source === "AllT3Effectors" ? "Open effector page" : "Open RefT3Effectors record" }),
@@ -1572,6 +1629,7 @@
       type: "button",
       textContent: "Clear",
       onclick: () => {
+        simRunToken++;
         state.sim.query = "";
         state.sim.result = null;
         state.sim.error = "";
