@@ -5,7 +5,7 @@ Populated read-only from the sibling `t3e_refseq_pangenome` RefSeq pangenome har
 ## Headline Counts
 - RefSeq assemblies harvested: **49,933** (`47,318` with hits)
 - Unique effector protein IDs: **82,959** (`82,842` distinct AA sequences)
-- T3SS-backed effectors exported: **55,435** (`47,641` novel vs. initial reference DB)
+- T3SS-backed effectors exported: **55,435** (`47,641` novel vs. initial reference DB; catalog: `allt3effectors_t3ss_backed.tsv.gz`, sequences: `allt3effectors_t3ss_backed.faa.gz`)
 - MMseqs2 90% sequence clusters: **21,198**
 - External links: **51,915** rows (`6,723` UniProtKB, `3,605` AFDB models)
 - Structural domain annotations: **3,034** AFDB models → **5,204** domains → **789** Foldseek clusters (`347` novel vs. PDB)

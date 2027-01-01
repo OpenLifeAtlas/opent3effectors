@@ -9,6 +9,7 @@ inside `allt3effectors/`:
   - allt3effectors/data/allt3effectors_genera.json
   - allt3effectors/data/allt3effectors_structural_clusters.json
   - allt3effectors/data/allt3effectors_t3ss_backed.tsv.gz (all 55,435 T3SS-backed effectors)
+  - allt3effectors/data/allt3effectors_t3ss_backed.faa.gz (all 55,435 T3SS-backed AA sequences)
   - allt3effectors/data/allt3effectors_uniprot_map.json (compact UniProt->WP_ cross-link map for RefT3Effectors)
   - allt3effectors/SOURCES.md
 
@@ -161,8 +162,9 @@ def main() -> None:
     """):
         sclusters.append({k: r[k] for k in r.keys()})
 
-    # 5. Export full T3SS-backed catalog as compact gzipped TSV + UniProt cross-link map
+    # 5. Export full T3SS-backed catalog as compact gzipped TSV + gzipped FASTA + UniProt cross-link map
     tsv_path = DATA_DIR / "allt3effectors_t3ss_backed.tsv.gz"
+    fasta_path = DATA_DIR / "allt3effectors_t3ss_backed.faa.gz"
     cols = [
         "refseq_id", "name", "family", "host_category", "representative_genus",
         "representative_species", "representative_strain", "seq_len", "sequence_hash",
@@ -171,9 +173,16 @@ def main() -> None:
         "has_draft_only", "clade_any", "uniprot_id", "uniprot_reviewed", "afdb_available",
         "afdb_global_plddt", "pdb_ids",
     ]
+    def _clean_tok(v: Any, fallback: str = "unknown") -> str:
+        s = " ".join(str(v or "").split()).strip()
+        return s.replace(" ", "_").replace("|", "/") if s else fallback
+
     uniprot_map: dict[str, dict[str, Any]] = {}
     exported_rows = 0
-    with gzip.open(tsv_path, "wt", encoding="utf-8") as gz:
+    exported_fasta_rows = 0
+    with gzip.open(tsv_path, "wt", encoding="utf-8") as gz, \
+            open(fasta_path, "wb") as raw_faa, \
+            gzip.GzipFile(filename="", mode="wb", fileobj=raw_faa, mtime=0, compresslevel=6) as faa_gz:
         gz.write("\t".join(cols) + "\n")
         for r in con.execute("""
             SELECT
@@ -182,15 +191,36 @@ def main() -> None:
                 e.assembly_count, e.strain_count, e.pathovar_count, e.mmseqs_cluster_rep,
                 e.mmseqs_cluster_size, e.evidence_level, e.novel_vs_ref_wp, e.novel_vs_ref_seq,
                 e.has_draft_only, e.clade_any, el.uniprot_id, el.uniprot_reviewed,
-                el.afdb_available, el.afdb_global_plddt, el.pdb_ids
+                el.afdb_available, el.afdb_global_plddt, el.pdb_ids, s.aa_sequence
             FROM effectors e
             LEFT JOIN external_links el ON e.refseq_id = el.refseq_id
+            LEFT JOIN sequences s ON e.sequence_hash = s.sequence_hash
             WHERE e.t3ss_backed = 1
             ORDER BY e.assembly_count DESC, e.refseq_id
         """):
             vals = ["" if r[c] is None else str(r[c]).replace("\t", " ").replace("\n", " ") for c in cols]
             gz.write("\t".join(vals) + "\n")
             exported_rows += 1
+
+            seq = str(r["aa_sequence"] or "").strip().upper()
+            if seq:
+                meta = [
+                    _clean_tok(r["name"], "unnamed"),
+                    _clean_tok(r["host_category"], "unclassified"),
+                    _clean_tok(r["representative_species"], "unknown_species"),
+                    f"family={_clean_tok(r['family'], 'Unassigned')}",
+                    f"len={len(seq)}",
+                    f"assemblies={int(r['assembly_count'] or 0)}",
+                    f"mmseqs90={_clean_tok(r['mmseqs_cluster_rep'], r['refseq_id'])}",
+                ]
+                uid_hdr = str(r["uniprot_id"] or "").strip()
+                if uid_hdr:
+                    meta.append(f"uniprot={_clean_tok(uid_hdr)}")
+                header = f">{r['refseq_id']} {'|'.join(meta)}\n"
+                wrapped = "\n".join(seq[i:i + 60] for i in range(0, len(seq), 60)) + "\n"
+                faa_gz.write((header + wrapped).encode("utf-8"))
+                exported_fasta_rows += 1
+
             uid = str(r["uniprot_id"] or "").strip()
             if uid:
                 prev = uniprot_map.get(uid)
@@ -211,6 +241,9 @@ def main() -> None:
                     if int(r["mmseqs_cluster_size"] or 1) > prev["mmseqs_cluster_size"]:
                         prev["mmseqs_cluster_rep"] = r["mmseqs_cluster_rep"]
                         prev["mmseqs_cluster_size"] = int(r["mmseqs_cluster_size"] or 1)
+
+    if exported_fasta_rows != exported_rows:
+        raise RuntimeError(f"FASTA row mismatch: {exported_fasta_rows} sequences for {exported_rows} T3SS-backed effectors")
 
     con.close()
 
@@ -257,9 +290,13 @@ def main() -> None:
             "genera": "allt3effectors/data/allt3effectors_genera.json",
             "structural_clusters": "allt3effectors/data/allt3effectors_structural_clusters.json",
             "t3ss_backed_catalog_gz": "allt3effectors/data/allt3effectors_t3ss_backed.tsv.gz",
+            "t3ss_backed_fasta_gz": "allt3effectors/data/allt3effectors_t3ss_backed.faa.gz",
             "uniprot_crosslink_map": "allt3effectors/data/allt3effectors_uniprot_map.json",
         },
         "exported_t3ss_backed_rows": exported_rows,
+        "exported_t3ss_backed_fasta_rows": exported_fasta_rows,
+        "exported_t3ss_backed_tsv_bytes": tsv_path.stat().st_size,
+        "exported_t3ss_backed_fasta_bytes": fasta_path.stat().st_size,
     }
 
     (DATA_DIR / "allt3effectors_summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -277,7 +314,7 @@ def main() -> None:
         "## Headline Counts",
         f"- RefSeq assemblies harvested: **{total_genomes:,}** (`{genomes_with_hits:,}` with hits)",
         f"- Unique effector protein IDs: **{total_effectors:,}** (`{distinct_seqs:,}` distinct AA sequences)",
-        f"- T3SS-backed effectors exported: **{t3ss_backed:,}** (`{novel_t3ss_backed:,}` novel vs. initial reference DB)",
+        f"- T3SS-backed effectors exported: **{t3ss_backed:,}** (`{novel_t3ss_backed:,}` novel vs. initial reference DB; catalog: `allt3effectors_t3ss_backed.tsv.gz`, sequences: `allt3effectors_t3ss_backed.faa.gz`)",
         f"- MMseqs2 90% sequence clusters: **{total_clusters:,}**",
         f"- External links: **{total_ext_links:,}** rows (`{uniprot_mapped:,}` UniProtKB, `{afdb_cnt:,}` AFDB models)",
         f"- Structural domain annotations: **{struct_models:,}** AFDB models → **{struct_units:,}** domains → **{struct_clusters:,}** Foldseek clusters (`{novel_folds:,}` novel vs. PDB)",
@@ -296,6 +333,7 @@ def main() -> None:
     print("=== AllT3Effectors Build Summary ===")
     print(json.dumps(summary["effectors"], indent=2))
     print(f"Exported {exported_rows:,} T3SS-backed rows -> {tsv_path.name} ({tsv_path.stat().st_size//1024:,} KB)")
+    print(f"Exported {exported_fasta_rows:,} T3SS-backed AA sequences -> {fasta_path.name} ({fasta_path.stat().st_size/1048576:.2f} MiB)")
     print(f"Unique UniProt cross-links: {len(uniprot_map):,} | Families: {len(families)} | Genera: {len(genera)}")
 
 

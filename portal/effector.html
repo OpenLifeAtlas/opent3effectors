@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Effector Record — OpenT3Effectors / AllT3Effectors</title>
+  <meta name="description" content="Individual bacterial Type III secreted effector record from AllT3Effectors with provenance metadata, structural domain annotations, external cross-links, and downloadable FASTA sequence.">
+  <link rel="icon" href="assets/ola/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/ola/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="shortcut icon" href="assets/ola/favicon.ico">
+  <link rel="apple-touch-icon" href="assets/ola/apple-touch-icon.png">
+  <meta name="theme-color" content="#211F47">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html#t3epedia">
+        <img class="brand-mark" src="assets/ola/mark.svg" alt="OpenLifeAtlas Living Globe" width="28" height="28">
+        <span class="brand-text">
+          <span>OpenT3Effectors</span>
+          <span class="brand-tier">OpenLifeAtlas</span>
+        </span>
+      </a>
+      <nav class="pillar-nav" aria-label="OpenT3Effectors navigation">
+        <a class="nav-tab nav-link-tab" href="index.html#t3epedia"><span>T3Epedia</span></a>
+        <a class="nav-tab nav-link-tab" href="index.html#t3epreprints"><span>T3Epreprints</span></a>
+        <a class="nav-tab nav-link-tab" href="index.html#reft3effectors"><span>RefT3Effectors</span></a>
+        <a class="nav-tab nav-link-tab" href="index.html#allt3effectors" aria-current="page"><span>AllT3Effectors</span></a>
+        <a class="nav-tab nav-link-tab" href="index.html#similarity"><span>Similarity</span></a>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <a class="nav-tab nav-tab-info nav-link-tab" href="index.html#about"><span>About</span></a>
+        <a class="nav-tab nav-tab-info nav-link-tab" href="index.html#citations"><span>Citations</span></a>
+        <a class="nav-tab nav-tab-info nav-link-tab" href="index.html#team"><span>Team</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-area">
+    <div class="container" id="effector-root">
+      <p class="cell-sub">Loading effector record…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="ola-footer-lockup">
+        <a href="https://openlifeatlas.org" target="_blank" rel="noopener noreferrer" aria-label="OpenLifeAtlas, an initiative of GetGenome">
+          <img class="ola-footer-logo" src="assets/ola/logo-GetGenome.svg" alt="OpenLifeAtlas, an initiative of GetGenome">
+        </a>
+        <span class="ola-motto">Every biology project starts with a genome.</span>
+      </div>
+      <div class="footer-grid">
+        <div>
+          <strong>OpenT3Effectors</strong> — AllT3Effectors RefSeq pangenome record.
+          <div class="cell-sub">Populated read-only from the 49,933-genome RefSeq T3E pangenome index (55,435 T3SS-backed effectors).</div>
+        </div>
+        <div class="footer-links">
+          <a href="index.html#allt3effectors">AllT3Effectors index</a>
+          <a href="index.html#similarity">Similarity search</a>
+          <a href="../allt3effectors/data/allt3effectors_t3ss_backed.faa.gz" download="allt3effectors_t3ss_backed.faa.gz">Full FASTA.GZ</a>
+          <a href="../allt3effectors/data/allt3effectors_t3ss_backed.tsv.gz" download="allt3effectors_t3ss_backed.tsv.gz">Full TSV.GZ</a>
+          <a href="../allt3effectors/SOURCES.md">Sources</a>
+          <a href="https://doi.org/10.5281/zenodo.25818213" target="_blank" rel="noopener noreferrer">Zenodo</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="effector.js"></script>
+</body>
+</html>

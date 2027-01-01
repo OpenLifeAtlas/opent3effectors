@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="OpenLifeAtlas">
+  <title>OpenLifeAtlas</title>
+  <circle cx="256" cy="256" r="256" fill="white"/><g transform="translate(16 16) scale(1 1)"><defs>
+    <clipPath id="ola-sphere"><circle cx="240" cy="240" r="240"/></clipPath>
+    <linearGradient id="ola-rim" gradientUnits="userSpaceOnUse" x1="40" y1="135" x2="393" y2="346">
+      <stop offset="0" stop-color="#d86541"/>
+      <stop offset="0.3333333333333333" stop-color="#b04664"/>
+      <stop offset="0.6666666666666666" stop-color="#713477"/>
+      <stop offset="1" stop-color="#4b2c82"/>
+    </linearGradient>
+    <linearGradient id="ola-sun" gradientUnits="userSpaceOnUse" x1="98" y1="101" x2="371" y2="431">
+      <stop offset="0" stop-color="#dd7040"/>
+      <stop offset="0.3333333333333333" stop-color="#bb4d59"/>
+      <stop offset="0.6666666666666666" stop-color="#a13b6d"/>
+      <stop offset="1" stop-color="#843377"/>
+    </linearGradient>
+    <linearGradient id="ola-meridian" gradientUnits="userSpaceOnUse" x1="27" y1="108" x2="386" y2="315">
+      <stop offset="0" stop-color="#d96742"/>
+      <stop offset="0.25" stop-color="#b84a5a"/>
+      <stop offset="0.5" stop-color="#893776"/>
+      <stop offset="0.75" stop-color="#672f7c"/>
+      <stop offset="1" stop-color="#4d2b83"/>
+    </linearGradient>
+    <linearGradient id="ola-latitude" gradientUnits="userSpaceOnUse" x1="105" y1="309" x2="419" y2="182">
+      <stop offset="0" stop-color="#292252"/>
+      <stop offset="0.5" stop-color="#211f47"/>
+      <stop offset="1" stop-color="#282050"/>
+    </linearGradient>
+    <linearGradient id="ola-diamond" gradientUnits="userSpaceOnUse" x1="264" y1="88" x2="314" y2="151">
+      <stop offset="0" stop-color="#773375"/>
+      <stop offset="1" stop-color="#5b2c80"/>
+    </linearGradient>
+    <linearGradient id="ola-oval" gradientUnits="userSpaceOnUse" x1="143" y1="65" x2="156" y2="158">
+      <stop offset="0" stop-color="#dc7847"/>
+      <stop offset="1" stop-color="#d2583e"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#ola-sphere)">
+    <path fill="url(#ola-rim)" fill-rule="evenodd" d="M-5-5H485V485H-5Z M10 246C10 124 159 26 233 26C300 26 413 70 443 137C482 224 451 335 373 393C306 443 227 475 149 430C78 403 10 385 10 246Z"/>
+    <path fill="url(#ola-sun)" d="M134 67C110 86 94 112 99 139C109 193 218 240 299 297C370 346 398 388 380 451L314 476C345 407 253 355 155 290C82 234 61 194 72 143C79 109 106 80 134 67Z"/>
+    <path fill="url(#ola-meridian)" d="M-20 322C-52 131 39-32 241-25C334-22 432 40 430 108C429 171 354 211 257 268C157 327 84 427 206 471L178 500L39 427C34 383 84 331 146 281C236 206 343 171 377 106C346 67 282 28 233 28C176 28 115 86 75 145C36 201 10 253 39 336L18 367Z"/>
+    <path fill="url(#ola-latitude)" d="M428 122C501 218 339 249 184 275C82 292 37 308 17 358L46 397C64 341 171 332 269 310C398 282 472 247 485 204L462 121L427 90Q432 106 428 122Z"/>
+  </g>
+  <ellipse cx="166" cy="120" rx="35" ry="49" transform="rotate(25 166 120)" fill="url(#ola-oval)"/>
+  <rect x="254" y="77" width="68" height="68" rx="5" transform="rotate(45 288 111)" fill="url(#ola-diamond)"/></g>
+</svg>

@@ -6,6 +6,17 @@
   <title>OpenT3Effectors — Living-Evidence Atlas of Bacterial Type III Effectors</title>
   <meta name="description" content="Zero-paywall living-evidence portal covering peer-reviewed literature (T3Epedia), recent preprints (T3Epreprints), experimentally validated reference effectors (RefT3Effectors), and the RefSeq pangenome repertoire (AllT3Effectors) of bacterial Type III secreted effectors.">
   <meta name="author" content="Sophien Kamoun, The Sainsbury Laboratory">
+  <link rel="icon" href="assets/ola/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/ola/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/ola/favicon-16x16.png" sizes="16x16" type="image/png">
+  <link rel="shortcut icon" href="assets/ola/favicon.ico">
+  <link rel="apple-touch-icon" href="assets/ola/apple-touch-icon.png">
+  <link rel="manifest" href="assets/ola/site.webmanifest">
+  <meta name="theme-color" content="#211F47">
+  <meta property="og:title" content="OpenT3Effectors — Living-Evidence Atlas of Bacterial Type III Effectors">
+  <meta property="og:description" content="Zero-paywall OpenLifeAtlas domain portal uniting T3Epedia, T3Epreprints, RefT3Effectors, and AllT3Effectors.">
+  <meta property="og:image" content="assets/ola/open-graph.png">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -47,8 +58,11 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#t3epedia" id="brand-link">
-        <span>OpenT3Effectors</span>
-        <span class="brand-tier">OpenLifeAtlas</span>
+        <img class="brand-mark" src="assets/ola/mark.svg" alt="OpenLifeAtlas Living Globe" width="28" height="28">
+        <span class="brand-text">
+          <span>OpenT3Effectors</span>
+          <span class="brand-tier">OpenLifeAtlas</span>
+        </span>
       </a>
       <nav class="pillar-nav" role="tablist" aria-label="OpenT3Effectors navigation">
         <button class="nav-tab" role="tab" id="tab-t3epedia" aria-selected="true" data-pillar="t3epedia">
@@ -66,6 +80,9 @@
         <button class="nav-tab" role="tab" id="tab-allt3effectors" aria-selected="false" data-pillar="allt3effectors">
           <span>AllT3Effectors</span>
           <span class="nav-count" id="nav-count-allt3effectors">—</span>
+        </button>
+        <button class="nav-tab" role="tab" id="tab-similarity" aria-selected="false" data-pillar="similarity">
+          <span>Similarity</span>
         </button>
         <span class="nav-divider" aria-hidden="true"></span>
         <button class="nav-tab nav-tab-info" role="tab" id="tab-about" aria-selected="false" data-pillar="about">
@@ -127,21 +144,30 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <strong>OpenT3Effectors</strong> — living-evidence domain portal under OpenLifeAtlas.
-        <div class="cell-sub" id="footer-stamp">Verify individual paper licenses before downstream reuse.</div>
+    <div class="container">
+      <div class="ola-footer-lockup">
+        <a href="https://openlifeatlas.org" target="_blank" rel="noopener noreferrer" aria-label="OpenLifeAtlas, an initiative of GetGenome">
+          <img class="ola-footer-logo" src="assets/ola/logo-GetGenome.svg" alt="OpenLifeAtlas, an initiative of GetGenome">
+        </a>
+        <span class="ola-motto">Every biology project starts with a genome.</span>
       </div>
-      <div class="footer-links">
-        <a href="#about" data-route-link="about">About</a>
-        <a href="#citations" data-route-link="citations">Citations &amp; Archives</a>
-        <a href="#team" data-route-link="team">Team</a>
-        <a href="https://doi.org/10.5281/zenodo.25818213" target="_blank" rel="noopener noreferrer">Zenodo</a>
-        <a href="../t3epedia/SOURCES.md">T3Epedia sources</a>
-        <a href="../t3epreprints/SOURCES.md">T3Epreprints sources</a>
-        <a href="../reft3effectors/REFT3EFFECTORS_RUBRIC.md">RefT3Effectors rubric</a>
-        <a href="../allt3effectors/SOURCES.md">AllT3Effectors sources</a>
-        <a href="../automation/AUTOMATION_SETUP.md">Refresh automation</a>
+      <div class="footer-grid">
+        <div>
+          <strong>OpenT3Effectors</strong> — living-evidence domain portal under OpenLifeAtlas.
+          <div class="cell-sub" id="footer-stamp">Verify individual paper licenses before downstream reuse.</div>
+        </div>
+        <div class="footer-links">
+          <a href="#similarity" data-route-link="similarity">Similarity search</a>
+          <a href="#about" data-route-link="about">About</a>
+          <a href="#citations" data-route-link="citations">Citations &amp; Archives</a>
+          <a href="#team" data-route-link="team">Team</a>
+          <a href="https://doi.org/10.5281/zenodo.25818213" target="_blank" rel="noopener noreferrer">Zenodo</a>
+          <a href="../t3epedia/SOURCES.md">T3Epedia sources</a>
+          <a href="../t3epreprints/SOURCES.md">T3Epreprints sources</a>
+          <a href="../reft3effectors/REFT3EFFECTORS_RUBRIC.md">RefT3Effectors rubric</a>
+          <a href="../allt3effectors/SOURCES.md">AllT3Effectors sources</a>
+          <a href="../automation/AUTOMATION_SETUP.md">Refresh automation</a>
+        </div>
       </div>
     </div>
   </footer>
@@ -159,6 +185,7 @@
   </aside>
 
   <script src="data/ot3e_bundle.js"></script>
+  <script src="similarity.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

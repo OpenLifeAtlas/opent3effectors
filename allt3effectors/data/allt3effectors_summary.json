@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T23:58:05.510533+00:00",
+  "generated_at_utc": "2027-01-01T16:25:10.333571+00:00",
   "source_dataset": "t3e_refseq_pangenome/results/t3e_pangenome.sqlite (read-only)",
   "genomes": {
     "total_assemblies_harvested": 49933,
@@ -58,7 +58,11 @@
     "genera": "allt3effectors/data/allt3effectors_genera.json",
     "structural_clusters": "allt3effectors/data/allt3effectors_structural_clusters.json",
     "t3ss_backed_catalog_gz": "allt3effectors/data/allt3effectors_t3ss_backed.tsv.gz",
+    "t3ss_backed_fasta_gz": "allt3effectors/data/allt3effectors_t3ss_backed.faa.gz",
     "uniprot_crosslink_map": "allt3effectors/data/allt3effectors_uniprot_map.json"
   },
-  "exported_t3ss_backed_rows": 55435
+  "exported_t3ss_backed_rows": 55435,
+  "exported_t3ss_backed_fasta_rows": 55435,
+  "exported_t3ss_backed_tsv_bytes": 3762969,
+  "exported_t3ss_backed_fasta_bytes": 19338873
 }

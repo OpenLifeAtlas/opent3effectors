@@ -54,8 +54,13 @@
     t3e: { q: "", year: "", mode: "", sort: "year_desc" },
     pre: { lifecycle: "active", q: "", mode: "", rank: "", qtier: "", sort: "rank_date" },
     ref: { q: "", mode: "", source: "", criterion: "", hasSeq: "", sort: "name_asc" },
-    all: { view: "families", q: "", host: "", novelOnly: "", page: 1, pageSize: 50 },
+    all: { view: "effectors", q: "", host: "", ev: "", family: "", genus: "", cluster: "", afdb: "", novelOnly: "", page: 1, pageSize: 50 },
+    sim: { query: "", target: "both", maxHits: "25", minBits: "35", result: null, error: "", status: "" },
   };
+  let allIndexLoading = false;
+  let allIndexError = "";
+  let simDbLoading = false;
+  let simDbError = "";
 
   const ZENODO_DOI = "10.5281/zenodo.25818213";
   const ZENODO_CONCEPT_DOI = "10.5281/zenodo.25818212";
@@ -152,12 +157,12 @@
       "Bundle generated " + DATA.generated_at_utc + ". Verify individual paper licenses before downstream reuse.";
   }
 
-  function switchPillar(pillar) {
+  function switchPillar(pillar, preserveHash) {
     state.pillar = pillar;
     for (const btn of document.querySelectorAll(".nav-tab")) {
       btn.setAttribute("aria-selected", btn.dataset.pillar === pillar ? "true" : "false");
     }
-    if (window.location.hash !== "#" + pillar) {
+    if (!preserveHash && window.location.hash !== "#" + pillar) {
       history.replaceState(null, "", "#" + pillar);
     }
     render();
@@ -179,11 +184,63 @@
       document.getElementById("pillar-root").scrollIntoView({ behavior: "smooth", block: "start" });
     });
   }
-  window.addEventListener("hashchange", () => {
-    const nh = (window.location.hash || "").slice(1);
-    if (["t3epedia", "t3epreprints", "reft3effectors", "allt3effectors", "about", "citations", "team"].includes(nh) && nh !== state.pillar) {
-      switchPillar(nh);
+  function applyHashRoute(rawHash) {
+    const clean = (rawHash || "").replace(/^#/, "");
+    if (!clean) return false;
+    const parts = clean.split("/");
+    const head = parts[0];
+    if (head === "allt3effectors") {
+      if (parts[1] === "family" && parts[2]) {
+        state.all.view = "effectors";
+        state.all.family = decodeURIComponent(parts.slice(2).join("/"));
+        state.all.genus = "";
+        state.all.cluster = "";
+        state.all.page = 1;
+      } else if (parts[1] === "genus" && parts[2]) {
+        state.all.view = "effectors";
+        state.all.genus = decodeURIComponent(parts.slice(2).join("/"));
+        state.all.family = "";
+        state.all.cluster = "";
+        state.all.page = 1;
+      } else if (parts[1] === "cluster" && parts[2]) {
+        state.all.view = "effectors";
+        state.all.cluster = decodeURIComponent(parts.slice(2).join("/"));
+        state.all.family = "";
+        state.all.genus = "";
+        state.all.page = 1;
+      } else if (parts[1] === "effectors") {
+        state.all.view = "effectors";
+        state.all.page = 1;
+      }
+      switchPillar("allt3effectors", parts.length > 1);
+      return true;
     }
+    if (head === "reft3effectors" && parts[1]) {
+      const targetId = decodeURIComponent(parts.slice(1).join("/"));
+      switchPillar("reft3effectors", true);
+      const found = (DATA.reft3effectors.items || []).find((x) => x.ref_id === targetId);
+      if (found) showRefDrawer(found);
+      return true;
+    }
+    if (head === "similarity") {
+      if (parts[1]) {
+        const preId = decodeURIComponent(parts.slice(1).join("/"));
+        switchPillar("similarity", true);
+        prefillSimFromRefseq(preId);
+        return true;
+      }
+      switchPillar("similarity");
+      return true;
+    }
+    if (["t3epedia", "t3epreprints", "reft3effectors", "about", "citations", "team"].includes(head)) {
+      switchPillar(head);
+      return true;
+    }
+    return false;
+  }
+
+  window.addEventListener("hashchange", () => {
+    applyHashRoute(window.location.hash);
   });
   document.getElementById("cta-browse-t3epedia").addEventListener("click", () => {
     switchPillar("t3epedia");
@@ -753,7 +810,12 @@
       r.pmids.length ? el("dt", { textContent: "PubMed PMIDs" }) : null,
       r.pmids.length ? el("dd", { className: "mono", textContent: r.pmids.slice(0, 12).join(", ") }) : null,
       pg ? el("dt", { textContent: "AllT3Effectors link" }) : null,
-      pg ? el("dd", { className: "mono", textContent: pg.refseq_id + ", " + fmt(pg.assembly_count) + " assemblies, cluster " + pg.mmseqs_cluster_rep + " (n=" + fmt(pg.mmseqs_cluster_size) + ")" }) : null,
+      pg ? el("dd", {}, [
+        el("a", { className: "mono effector-link", href: "effector.html?id=" + encodeURIComponent(pg.refseq_id), textContent: pg.refseq_id }),
+        ", " + fmt(pg.assembly_count) + " assemblies, cluster ",
+        el("button", { className: "link-btn mono", type: "button", onclick: () => { closeDrawer(); switchPillar("allt3effectors", true); jumpToAllEffectors({ cluster: pg.mmseqs_cluster_rep }); }, textContent: pg.mmseqs_cluster_rep }),
+        " (n=" + fmt(pg.mmseqs_cluster_size) + ")",
+      ]) : null,
     ]);
 
     const bodyNodes = [
@@ -788,11 +850,22 @@
           catch (_) { copyBtn.textContent = "Select text below"; }
         },
       });
+      const simBtn = el("button", {
+        className: "btn btn-primary btn-sm",
+        type: "button",
+        textContent: "Find similar",
+        onclick: () => {
+          closeDrawer();
+          state.sim.query = fasta;
+          switchPillar("similarity");
+          executeSimilaritySearch();
+        },
+      });
       bodyNodes.push(
         el("div", {}, [
-          el("div", { style: "display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem" }, [
+          el("div", { style: "display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;gap:0.5rem;flex-wrap:wrap" }, [
             el("span", { className: "section-heading", style: "margin:0", textContent: "Protein sequence (" + r.seq_len + " aa)" }),
-            copyBtn,
+            el("div", { className: "panel-actions" }, [simBtn, copyBtn]),
           ]),
           el("pre", { className: "seq-box", textContent: fasta }),
         ])
@@ -936,19 +1009,61 @@
   }
 
   /* ================= PILLAR 4: ALLT3EFFECTORS ================= */
+  function ensureAllIndex(onDone) {
+    if (window.OT3E_ALL_INDEX) {
+      onDone();
+      return;
+    }
+    if (allIndexLoading) return;
+    allIndexLoading = true;
+    allIndexError = "";
+    const sc = document.createElement("script");
+    sc.src = "data/allt3_index.js";
+    sc.onload = () => {
+      allIndexLoading = false;
+      onDone();
+    };
+    sc.onerror = () => {
+      allIndexLoading = false;
+      allIndexError = "Could not load data/allt3_index.js.";
+      onDone();
+    };
+    document.head.appendChild(sc);
+  }
+
+  function jumpToAllEffectors(patch) {
+    state.all.view = "effectors";
+    state.all.family = patch.family || "";
+    state.all.genus = patch.genus || "";
+    state.all.cluster = patch.cluster || "";
+    state.all.q = patch.q || "";
+    state.all.page = 1;
+    render();
+  }
+
   function renderAllT3() {
     const s = DATA.allt3effectors.summary;
+    const tsvMb = s.exported_t3ss_backed_tsv_bytes ? (s.exported_t3ss_backed_tsv_bytes / 1e6).toFixed(1) + " MB" : "3.8 MB";
+    const faaMb = s.exported_t3ss_backed_fasta_bytes ? (s.exported_t3ss_backed_fasta_bytes / 1e6).toFixed(1) + " MB" : "19.3 MB";
     const header = el("div", { className: "panel-header" }, [
       el("div", {}, [
         el("h2", { textContent: "AllT3Effectors — RefSeq pangenome repertoire" }),
-        el("p", { className: "panel-desc", textContent: "Read-only pangenome index across Gammaproteobacteria, Betaproteobacteria, Alphaproteobacteria, and Chlamydiota, clustered at 90% sequence identity and annotated with AlphaFold DB structural units." }),
+        el("p", { className: "panel-desc", textContent: "Read-only pangenome index across Gammaproteobacteria, Betaproteobacteria, Alphaproteobacteria, and Chlamydiota. Every T3SS-backed effector links to its own record page with metadata, cross-links, and FASTA sequence." }),
       ]),
-      el("a", {
-        className: "btn btn-sm",
-        href: "../allt3effectors/data/allt3effectors_t3ss_backed.tsv.gz",
-        download: "allt3effectors_t3ss_backed.tsv.gz",
-        textContent: "Download TSV.GZ (3.7 MB)",
-      }),
+      el("div", { className: "panel-actions" }, [
+        el("a", {
+          className: "btn btn-primary btn-sm",
+          href: "../allt3effectors/data/allt3effectors_t3ss_backed.faa.gz",
+          download: "allt3effectors_t3ss_backed.faa.gz",
+          textContent: "Download FASTA.GZ (" + faaMb + ")",
+        }),
+        el("a", {
+          className: "btn btn-sm",
+          href: "../allt3effectors/data/allt3effectors_t3ss_backed.tsv.gz",
+          download: "allt3effectors_t3ss_backed.tsv.gz",
+          textContent: "Download TSV.GZ (" + tsvMb + ")",
+        }),
+      ]),
     ]);
 
     const strip = el("div", { className: "stat-strip" }, [
@@ -964,26 +1079,71 @@
     ]);
 
     const subTabs = el("div", { className: "sub-tabs" }, [
+      el("button", { className: "sub-tab", type: "button", "aria-pressed": state.all.view === "effectors" ? "true" : "false", onclick: () => { state.all.view = "effectors"; state.all.page = 1; render(); }, textContent: "Effectors (" + fmt(s.effectors.t3ss_backed_protein_ids) + ")" }),
       el("button", { className: "sub-tab", type: "button", "aria-pressed": state.all.view === "families" ? "true" : "false", onclick: () => { state.all.view = "families"; state.all.page = 1; render(); }, textContent: "Families (" + fmt(DATA.allt3effectors.families.length) + ")" }),
       el("button", { className: "sub-tab", type: "button", "aria-pressed": state.all.view === "genera" ? "true" : "false", onclick: () => { state.all.view = "genera"; state.all.page = 1; render(); }, textContent: "Genera (" + fmt(DATA.allt3effectors.genera.length) + ")" }),
       el("button", { className: "sub-tab", type: "button", "aria-pressed": state.all.view === "structural" ? "true" : "false", onclick: () => { state.all.view = "structural"; state.all.page = 1; render(); }, textContent: "Structural clusters (" + fmt(DATA.allt3effectors.structural_clusters.length) + ")" }),
     ]);
 
-    const searchIn = el("input", { className: "input", id: "all-search", type: "search", placeholder: "Filter table…", value: state.all.q });
+    const searchIn = el("input", {
+      className: "input",
+      id: "all-search",
+      type: "search",
+      placeholder: state.all.view === "effectors" ? "Search WP_ accession, name, family, genus, species, UniProt, or cluster…" : "Filter table…",
+      value: state.all.q,
+    });
     searchIn.addEventListener("input", (e) => { state.all.q = e.target.value; state.all.page = 1; updateAllT3Table(); });
 
-    const novelSel = state.all.view === "structural"
-      ? el("select", { className: "select", id: "all-novel" }, [
-          el("option", { value: "", textContent: "All folds" }),
-          el("option", { value: "1", textContent: "Novel vs PDB (TM < 0.5)", selected: state.all.novelOnly === "1" }),
-        ])
-      : null;
-    if (novelSel) novelSel.addEventListener("change", (e) => { state.all.novelOnly = e.target.value; state.all.page = 1; updateAllT3Table(); });
-
-    const toolbar = el("div", { className: "toolbar" }, [
+    const toolbarFields = [
       el("div", { className: "field field-grow" }, [el("label", { for: "all-search", textContent: "Search " + state.all.view }), searchIn]),
-      novelSel ? el("div", { className: "field" }, [el("label", { for: "all-novel", textContent: "PDB novelty" }), novelSel]) : null,
-    ].filter(Boolean));
+    ];
+
+    if (state.all.view === "effectors") {
+      const hostSel = el("select", { className: "select", id: "all-host" }, [
+        el("option", { value: "", textContent: "All hosts" }),
+        ...["plant", "animal", "symbiont", "other", "unclassified"].map((h) => el("option", { value: h, textContent: h, selected: state.all.host === h })),
+      ]);
+      hostSel.addEventListener("change", (e) => { state.all.host = e.target.value; state.all.page = 1; updateAllT3Table(); });
+      const evSel = el("select", { className: "select", id: "all-ev" }, [
+        el("option", { value: "", textContent: "All evidence" }),
+        el("option", { value: "homology", textContent: "homology", selected: state.all.ev === "homology" }),
+        el("option", { value: "predicted", textContent: "predicted", selected: state.all.ev === "predicted" }),
+      ]);
+      evSel.addEventListener("change", (e) => { state.all.ev = e.target.value; state.all.page = 1; updateAllT3Table(); });
+      const flagSel = el("select", { className: "select", id: "all-flag" }, [
+        el("option", { value: "", textContent: "All records" }),
+        el("option", { value: "afdb", textContent: "Has AlphaFold model", selected: state.all.afdb === "1" }),
+        el("option", { value: "novel", textContent: "Novel vs initial ref", selected: state.all.novelOnly === "1" }),
+      ]);
+      flagSel.addEventListener("change", (e) => {
+        state.all.afdb = e.target.value === "afdb" ? "1" : "";
+        state.all.novelOnly = e.target.value === "novel" ? "1" : "";
+        state.all.page = 1;
+        updateAllT3Table();
+      });
+      toolbarFields.push(
+        el("div", { className: "field" }, [el("label", { for: "all-host", textContent: "Host category" }), hostSel]),
+        el("div", { className: "field" }, [el("label", { for: "all-ev", textContent: "Evidence" }), evSel]),
+        el("div", { className: "field" }, [el("label", { for: "all-flag", textContent: "Subset" }), flagSel])
+      );
+    } else if (state.all.view === "structural") {
+      const novelSel = el("select", { className: "select", id: "all-novel" }, [
+        el("option", { value: "", textContent: "All folds" }),
+        el("option", { value: "1", textContent: "Novel vs PDB (TM < 0.5)", selected: state.all.novelOnly === "1" }),
+      ]);
+      novelSel.addEventListener("change", (e) => { state.all.novelOnly = e.target.value; state.all.page = 1; updateAllT3Table(); });
+      toolbarFields.push(el("div", { className: "field" }, [el("label", { for: "all-novel", textContent: "PDB novelty" }), novelSel]));
+    }
+
+    const activeFilters = [];
+    if (state.all.view === "effectors") {
+      if (state.all.family) activeFilters.push(el("button", { className: "chip outline", type: "button", onclick: () => { state.all.family = ""; state.all.page = 1; render(); }, textContent: "Family: " + state.all.family + " ×" }));
+      if (state.all.genus) activeFilters.push(el("button", { className: "chip outline", type: "button", onclick: () => { state.all.genus = ""; state.all.page = 1; render(); }, textContent: "Genus: " + state.all.genus + " ×" }));
+      if (state.all.cluster) activeFilters.push(el("button", { className: "chip outline mono", type: "button", onclick: () => { state.all.cluster = ""; state.all.page = 1; render(); }, textContent: "Cluster: " + state.all.cluster + " ×" }));
+    }
+    const filterBanner = activeFilters.length ? el("div", { className: "filter-banner" }, [el("span", { textContent: "Active filter:" }), ...activeFilters]) : null;
+
+    const toolbar = el("div", { className: "toolbar" }, toolbarFields);
 
     root.replaceChildren(
       header,
@@ -991,6 +1151,7 @@
       charts,
       subTabs,
       toolbar,
+      filterBanner || "",
       el("div", { className: "result-bar", id: "all-res-bar" }),
       el("div", { className: "table-wrap", id: "all-table-wrap" }),
       el("div", { className: "pagination", id: "all-pag" })
@@ -1004,6 +1165,102 @@
     const rb = document.getElementById("all-res-bar");
     const pg = document.getElementById("all-pag");
     if (!tw || !rb || !pg) return;
+
+    if (state.all.view === "effectors") {
+      if (!window.OT3E_ALL_INDEX) {
+        if (allIndexError) {
+          rb.textContent = allIndexError;
+          tw.replaceChildren(el("div", { className: "empty-state", textContent: allIndexError }));
+          pg.replaceChildren();
+          return;
+        }
+        rb.textContent = "Loading 55,435 effector index…";
+        tw.replaceChildren(el("div", { className: "empty-state", textContent: "Loading searchable catalog of all 55,435 T3SS-backed effectors…" }));
+        pg.replaceChildren();
+        ensureAllIndex(() => {
+          if (state.pillar === "allt3effectors" && state.all.view === "effectors") updateAllT3Table();
+        });
+        return;
+      }
+
+      const idx = window.OT3E_ALL_INDEX;
+      const fams = idx.families;
+      const hosts = idx.hosts;
+      const gens = idx.genera;
+      const sps = idx.species;
+      const evs = idx.evidence;
+
+      const hostTarget = state.all.host ? hosts.indexOf(state.all.host) : -1;
+      const evTarget = state.all.ev ? evs.indexOf(state.all.ev) : -1;
+      const famTarget = state.all.family ? fams.indexOf(state.all.family) : -1;
+      const genTarget = state.all.genus ? gens.indexOf(state.all.genus) : -1;
+      const clusterTarget = state.all.cluster || "";
+      const wantAfdb = state.all.afdb === "1";
+      const wantNovel = state.all.novelOnly === "1";
+
+      const allRows = idx.rows;
+      const rows = [];
+      for (let i = 0; i < allRows.length; i++) {
+        const r = allRows[i];
+        if (state.all.host && r[3] !== hostTarget) continue;
+        if (state.all.ev && r[10] !== evTarget) continue;
+        if (state.all.family && r[2] !== famTarget) continue;
+        if (state.all.genus && r[4] !== genTarget) continue;
+        if (clusterTarget && r[8] !== clusterTarget) continue;
+        if (wantAfdb && !r[12]) continue;
+        if (wantNovel && !r[13]) continue;
+        if (q) {
+          const hay = (r[0] + " " + r[1] + " " + fams[r[2]] + " " + gens[r[4]] + " " + sps[r[5]] + " " + r[8] + " " + r[11]).toLowerCase();
+          if (!hay.includes(q)) continue;
+        }
+        rows.push(r);
+      }
+
+      const totalPages = Math.max(1, Math.ceil(rows.length / state.all.pageSize));
+      if (state.all.page > totalPages) state.all.page = totalPages;
+      const start = (state.all.page - 1) * state.all.pageSize;
+      const pageRows = rows.slice(start, start + state.all.pageSize);
+      rb.textContent = "Showing " + fmt(pageRows.length) + " of " + fmt(rows.length) + " effectors (page " + state.all.page + " of " + fmt(totalPages) + "). Click any effector or WP_ accession to open its page and FASTA sequence.";
+
+      if (!pageRows.length) {
+        tw.replaceChildren(el("div", { className: "empty-state", textContent: "No effectors match the current filters." }));
+        pg.replaceChildren();
+        return;
+      }
+
+      const thead = el("thead", {}, el("tr", {}, ["Effector / RefSeq", "Family", "Species", "Host", "Len", "Asm", "90% cluster", "Links"].map((h) => el("th", { textContent: h }))));
+      const tbody = el("tbody", {}, pageRows.map((r) => {
+        const href = "effector.html?id=" + encodeURIComponent(r[0]);
+        return el("tr", {}, [
+          el("td", {}, [
+            el("div", { className: "cell-title" }, el("a", { className: "effector-link", href, textContent: r[1] })),
+            el("div", { className: "cell-sub mono" }, el("a", { className: "effector-link", href, textContent: r[0] })),
+          ]),
+          el("td", {}, el("button", { className: "link-btn", type: "button", onclick: () => jumpToAllEffectors({ family: fams[r[2]] }), textContent: fams[r[2]] })),
+          el("td", {}, el("div", { className: "cell-species", textContent: sps[r[5]] })),
+          el("td", {}, el("span", { className: "chip " + (HOST_CLASS[hosts[r[3]]] || "general"), textContent: hosts[r[3]] })),
+          el("td", { className: "cell-num", textContent: fmt(r[6]) }),
+          el("td", { className: "cell-num", textContent: fmt(r[7]) }),
+          el("td", {}, el("div", {}, [
+            el("button", { className: "link-btn mono", type: "button", onclick: () => jumpToAllEffectors({ cluster: r[8] }), textContent: r[8] }),
+            el("div", { className: "cell-sub", textContent: "n=" + fmt(r[9]) }),
+          ])),
+          el("td", {}, el("div", { className: "chip-row" }, [
+            el("a", { className: "chip outline chip-link", href, textContent: "Page + FASTA" }),
+            r[11] ? el("a", { className: "chip outline mono chip-link", href: "https://www.uniprot.org/uniprotkb/" + encodeURIComponent(r[11]), target: "_blank", rel: "noopener noreferrer", textContent: r[11] }) : null,
+            r[12] ? el("span", { className: "chip badge-yes", textContent: "AFDB" }) : null,
+          ])),
+        ]);
+      }));
+
+      tw.replaceChildren(el("table", {}, [thead, tbody]));
+      pg.replaceChildren(
+        el("button", { className: "btn btn-sm", type: "button", disabled: state.all.page <= 1, textContent: "Previous", onclick: () => { state.all.page -= 1; updateAllT3Table(); } }),
+        el("span", { textContent: state.all.page + " / " + fmt(totalPages) }),
+        el("button", { className: "btn btn-sm", type: "button", disabled: state.all.page >= totalPages, textContent: "Next", onclick: () => { state.all.page += 1; updateAllT3Table(); } })
+      );
+      return;
+    }
 
     let rows = [];
     if (state.all.view === "families") {
@@ -1036,8 +1293,8 @@
     let thead, tbody;
     if (state.all.view === "families") {
       thead = el("thead", {}, el("tr", {}, ["Family", "T3SS-backed", "Novel", "90% clusters", "Genera", "AFDB", "Host categories"].map((h) => el("th", { textContent: h }))));
-      tbody = el("tbody", {}, pageRows.map((r) => el("tr", {}, [
-        el("td", { className: "cell-title", textContent: r.family }),
+      tbody = el("tbody", {}, pageRows.map((r) => el("tr", { className: "row-clickable", onclick: () => jumpToAllEffectors({ family: r.family }) }, [
+        el("td", { className: "cell-title" }, el("a", { className: "effector-link", href: "#allt3effectors/family/" + encodeURIComponent(r.family), onclick: (e) => { e.preventDefault(); e.stopPropagation(); jumpToAllEffectors({ family: r.family }); }, textContent: r.family })),
         el("td", { className: "cell-num", textContent: fmt(r.t3ss_backed_proteins) }),
         el("td", { className: "cell-num", textContent: fmt(r.novel_t3ss_backed) }),
         el("td", { className: "cell-num", textContent: fmt(r.clusters_90) }),
@@ -1047,8 +1304,8 @@
       ])));
     } else if (state.all.view === "genera") {
       thead = el("thead", {}, el("tr", {}, ["Genus", "T3SS-backed", "Novel", "90% clusters", "Families", "AFDB", "Host categories"].map((h) => el("th", { textContent: h }))));
-      tbody = el("tbody", {}, pageRows.map((r) => el("tr", {}, [
-        el("td", { className: "cell-species", textContent: r.genus }),
+      tbody = el("tbody", {}, pageRows.map((r) => el("tr", { className: "row-clickable", onclick: () => jumpToAllEffectors({ genus: r.genus }) }, [
+        el("td", { className: "cell-species" }, el("a", { className: "effector-link", href: "#allt3effectors/genus/" + encodeURIComponent(r.genus), onclick: (e) => { e.preventDefault(); e.stopPropagation(); jumpToAllEffectors({ genus: r.genus }); }, textContent: r.genus })),
         el("td", { className: "cell-num", textContent: fmt(r.t3ss_backed_proteins) }),
         el("td", { className: "cell-num", textContent: fmt(r.novel_t3ss_backed) }),
         el("td", { className: "cell-num", textContent: fmt(r.clusters_90) }),
@@ -1058,16 +1315,22 @@
       ])));
     } else {
       thead = el("thead", {}, el("tr", {}, ["Cluster rep", "Size", "Len (aa)", "pLDDT", "Family / genera", "PDB status"].map((h) => el("th", { textContent: h }))));
-      tbody = el("tbody", {}, pageRows.map((r) => el("tr", {}, [
-        el("td", {}, [el("div", { className: "mono", textContent: r.rep_domain_id || r.cluster_rep }), el("div", { className: "cell-sub", textContent: r.rep_name || "" })]),
-        el("td", { className: "cell-num", textContent: fmt(r.cluster_size) }),
-        el("td", { className: "cell-num", textContent: fmt(r.rep_dom_len) }),
-        el("td", { className: "cell-num", textContent: r.rep_mean_plddt !== null ? Number(r.rep_mean_plddt).toFixed(1) : "—" }),
-        el("td", {}, [el("div", { textContent: r.rep_family || "Unassigned" }), el("div", { className: "cell-sub", textContent: r.top_genera || "" })]),
-        el("td", {}, el("div", { className: "chip-row" }, [
-          r.is_novel_vs_pdb ? el("span", { className: "chip breakthrough", textContent: "Novel vs PDB" }) : el("span", { className: "chip outline mono", textContent: (r.top_pdb_target || "PDB") + (r.top_pdb_tmscore ? " TM " + Number(r.top_pdb_tmscore).toFixed(2) : "") }),
-        ])),
-      ])));
+      tbody = el("tbody", {}, pageRows.map((r) => {
+        const repHref = r.rep_refseq_id ? "effector.html?id=" + encodeURIComponent(r.rep_refseq_id) : "";
+        return el("tr", {}, [
+          el("td", {}, [
+            el("div", { className: "mono" }, repHref ? el("a", { className: "effector-link", href: repHref, textContent: r.rep_domain_id || r.cluster_rep }) : (r.rep_domain_id || r.cluster_rep)),
+            el("div", { className: "cell-sub" }, repHref && r.rep_name ? el("a", { className: "effector-link", href: repHref, textContent: r.rep_name + " (" + r.rep_refseq_id + ")" }) : (r.rep_name || "")),
+          ]),
+          el("td", { className: "cell-num", textContent: fmt(r.cluster_size) }),
+          el("td", { className: "cell-num", textContent: fmt(r.rep_dom_len) }),
+          el("td", { className: "cell-num", textContent: r.rep_mean_plddt !== null ? Number(r.rep_mean_plddt).toFixed(1) : "—" }),
+          el("td", {}, [el("div", { textContent: r.rep_family || "Unassigned" }), el("div", { className: "cell-sub", textContent: r.top_genera || "" })]),
+          el("td", {}, el("div", { className: "chip-row" }, [
+            r.is_novel_vs_pdb ? el("span", { className: "chip breakthrough", textContent: "Novel vs PDB" }) : el("span", { className: "chip outline mono", textContent: (r.top_pdb_target || "PDB") + (r.top_pdb_tmscore ? " TM " + Number(r.top_pdb_tmscore).toFixed(2) : "") }),
+          ])),
+        ]);
+      }));
     }
 
     tw.replaceChildren(el("table", {}, [thead, tbody]));
@@ -1076,6 +1339,280 @@
       el("span", { textContent: state.all.page + " / " + totalPages }),
       el("button", { className: "btn btn-sm", type: "button", disabled: state.all.page >= totalPages, textContent: "Next", onclick: () => { state.all.page += 1; updateAllT3Table(); } })
     );
+  }
+
+  /* ================= SEQUENCE SIMILARITY SEARCH ================= */
+  function fnv1a256(str) {
+    let h = 2166136261 >>> 0;
+    for (let i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 16777619) >>> 0;
+    }
+    return (h & 0xff).toString(16).padStart(2, "0");
+  }
+
+  function ensureSimDb(onDone) {
+    if (window.OT3E_SIM_DB) { onDone(); return; }
+    if (simDbLoading) return;
+    simDbLoading = true;
+    simDbError = "";
+    const sc = document.createElement("script");
+    sc.src = "data/sim_db.js";
+    sc.onload = () => { simDbLoading = false; onDone(); };
+    sc.onerror = () => { simDbLoading = false; simDbError = "Could not load data/sim_db.js."; onDone(); };
+    document.head.appendChild(sc);
+  }
+
+  function prefillSimFromRefseq(rid) {
+    const sh = fnv1a256(rid);
+    window.OT3E_SHARDS = window.OT3E_SHARDS || {};
+    const finish = () => {
+      const rec = window.OT3E_SHARDS[sh] && window.OT3E_SHARDS[sh][rid];
+      if (!rec || !rec.seq) {
+        state.sim.error = "Could not preload sequence for " + rid + ".";
+        if (state.pillar === "similarity") renderSimilarity();
+        return;
+      }
+      const wrapped = rec.seq.match(/.{1,60}/g).join("\n");
+      state.sim.query = ">" + rid + " " + rec.n + "|" + rec.hc + "|" + rec.sp.replace(/ /g, "_") + "\n" + wrapped;
+      state.sim.error = "";
+      if (state.pillar === "similarity") {
+        renderSimilarity();
+        executeSimilaritySearch();
+      }
+    };
+    if (window.OT3E_SHARDS[sh]) { finish(); return; }
+    state.sim.status = "Loading sequence for " + rid + "…";
+    const sc = document.createElement("script");
+    sc.src = "data/effectors/s_" + sh + ".js";
+    sc.onload = finish;
+    sc.onerror = () => {
+      state.sim.status = "";
+      state.sim.error = "Could not load shard s_" + sh + ".js for " + rid + ".";
+      if (state.pillar === "similarity") renderSimilarity();
+    };
+    document.head.appendChild(sc);
+  }
+
+  function pickSimExamples() {
+    const withSeq = (DATA.reft3effectors.items || []).filter((x) => x.aa_sequence && x.aa_sequence.length >= 120 && x.aa_sequence.length <= 650);
+    const animal = withSeq.find((x) => x.interaction_mode === "pathogen_animal" && /ipa|sop|aex|yop/i.test(x.effector_name)) || withSeq.find((x) => x.interaction_mode === "pathogen_animal");
+    const plant = withSeq.find((x) => x.interaction_mode === "pathogen_plant" && /avr|hop|xop|rip/i.test(x.effector_name)) || withSeq.find((x) => x.interaction_mode === "pathogen_plant");
+    const symb = withSeq.find((x) => x.interaction_mode === "symbiont_mutualist");
+    return [animal, plant, symb].filter(Boolean);
+  }
+
+  function executeSimilaritySearch() {
+    if (!window.OT3E_SIM) {
+      state.sim.error = "Similarity engine similarity.js is not loaded.";
+      renderSimilarityResults();
+      return;
+    }
+    const ta = document.getElementById("sim-query");
+    if (ta) state.sim.query = ta.value;
+    state.sim.error = "";
+
+    const runNow = () => {
+      state.sim.status = "";
+      const out = window.OT3E_SIM.runSimilaritySearch({
+        query: state.sim.query,
+        target: state.sim.target,
+        maxHits: Number(state.sim.maxHits),
+        minBits: Number(state.sim.minBits),
+        refItems: DATA.reft3effectors.items || [],
+        simDb: window.OT3E_SIM_DB || null,
+      });
+      if (out.error) {
+        state.sim.result = null;
+        state.sim.error = out.error;
+      } else {
+        state.sim.result = out;
+      }
+      renderSimilarityResults();
+    };
+
+    if ((state.sim.target === "both" || state.sim.target === "all") && !window.OT3E_SIM_DB) {
+      state.sim.status = "Loading 12,590 MMseqs2 cluster representatives (8.7 MB, cached after first load)…";
+      renderSimilarityResults();
+      ensureSimDb(() => {
+        if (simDbError) {
+          state.sim.status = "";
+          state.sim.error = simDbError;
+          renderSimilarityResults();
+          return;
+        }
+        if (state.pillar === "similarity") runNow();
+      });
+      return;
+    }
+    runNow();
+  }
+
+  function renderSimilarityResults() {
+    const out = document.getElementById("sim-results");
+    if (!out) return;
+    if (state.sim.status) {
+      out.replaceChildren(el("div", { className: "empty-state", textContent: state.sim.status }));
+      return;
+    }
+    if (state.sim.error) {
+      out.replaceChildren(el("div", { className: "empty-state", textContent: state.sim.error }));
+      return;
+    }
+    const res = state.sim.result;
+    if (!res) {
+      out.replaceChildren(el("div", { className: "empty-state", textContent: "Paste a protein FASTA sequence above or pick an example effector to run a client-side BLOSUM62 similarity search." }));
+      return;
+    }
+
+    const summaryBar = el("div", { className: "result-bar" }, [
+      "Query: " + res.queryHeader + " (" + fmt(res.queryLen) + " aa" + (res.truncated ? ", truncated at 2,500 aa" : "") + ") — screened " + fmt(res.screened) + " sequences, aligned " + fmt(res.aligned) + " with BLOSUM62 Smith-Waterman in " + fmt(res.elapsedMs) + " ms. " + fmt(res.hits.length) + " hit" + (res.hits.length === 1 ? "" : "s") + ".",
+    ]);
+
+    if (!res.hits.length) {
+      out.replaceChildren(summaryBar, el("div", { className: "empty-state", textContent: "No hits passed the current minimum bit score. Try lowering the threshold or switching to Both databases." }));
+      return;
+    }
+
+    const list = el("div", {}, res.hits.map((h, i) => {
+      const a = h.aln;
+      const alnEl = el("pre", { className: "sim-aln-box", hidden: i > 0 ? "hidden" : null, textContent: a.alnText });
+      const toggleBtn = el("button", {
+        className: "btn btn-sm sim-hit-toggle",
+        type: "button",
+        textContent: i === 0 ? "Hide alignment" : "Show alignment",
+        onclick: () => {
+          const isHidden = alnEl.hasAttribute("hidden");
+          if (isHidden) { alnEl.removeAttribute("hidden"); toggleBtn.textContent = "Hide alignment"; }
+          else { alnEl.setAttribute("hidden", "hidden"); toggleBtn.textContent = "Show alignment"; }
+        },
+      });
+      const hostClass = h.source === "RefT3Effectors" ? (MODE_CLASS[h.host] || "general") : (HOST_CLASS[h.host] || "general");
+      const idLink = el("a", { className: "effector-link mono", href: h.href, textContent: h.id });
+      const nameLink = el("a", { className: "effector-link", href: h.href, textContent: h.name });
+
+      return el("article", { className: "sim-hit-details" }, [
+        el("div", { className: "sim-hit-head" }, [
+          el("div", {}, [
+            el("span", { className: "cell-title" }, [String(i + 1) + ". ", nameLink]),
+            " ",
+            idLink,
+            el("span", { className: "cell-sub cell-species", style: "margin-left:0.5rem", textContent: h.species }),
+          ]),
+          el("div", { className: "chip-row" }, [
+            el("span", { className: "chip outline", textContent: h.source }),
+            el("span", { className: "chip " + hostClass, textContent: MODE_LABEL[h.host] || h.host }),
+            h.t3ssMembers > 0 ? el("a", { className: "chip badge-yes chip-link", href: "#allt3effectors/cluster/" + encodeURIComponent(h.clusterRep), textContent: "Cluster: " + fmt(h.t3ssMembers) + " T3SS-backed" }) : null,
+            h.afdb ? el("span", { className: "chip outline", textContent: "AFDB" }) : null,
+          ]),
+        ]),
+        el("div", { className: "sim-hit-metrics" }, [
+          el("span", { textContent: "Bit score: " + a.bits.toFixed(1) }),
+          el("span", { textContent: "Raw BLOSUM62: " + fmt(a.rawScore) }),
+          el("span", { textContent: "Identity: " + a.identity.toFixed(1) + "% (" + a.ident + "/" + a.alnLen + ")" }),
+          el("span", { textContent: "Positives: " + a.positives.toFixed(1) + "%" }),
+          el("span", { textContent: "Query cov: " + a.qCov.toFixed(0) + "% (" + a.qStart + "–" + a.qEnd + ")" }),
+          el("span", { textContent: "Subj cov: " + a.sCov.toFixed(0) + "% (" + a.sStart + "–" + a.sEnd + "/" + h.seqLen + ")" }),
+        ]),
+        el("div", { className: "panel-actions" }, [
+          toggleBtn,
+          el("a", { className: "btn btn-sm sim-hit-toggle", href: h.href, textContent: h.source === "AllT3Effectors" ? "Open effector page" : "Open RefT3Effectors record" }),
+          h.uniprotId ? el("a", { className: "btn btn-sm sim-hit-toggle", href: "https://www.uniprot.org/uniprotkb/" + encodeURIComponent(h.uniprotId), target: "_blank", rel: "noopener noreferrer", textContent: "UniProt " + h.uniprotId }) : null,
+        ]),
+        alnEl,
+      ]);
+    }));
+
+    out.replaceChildren(summaryBar, list);
+  }
+
+  function renderSimilarity() {
+    const header = el("div", { className: "panel-header" }, [
+      el("div", {}, [
+        el("h2", { textContent: "Sequence similarity search" }),
+        el("p", { className: "panel-desc", textContent: "Runs entirely in your browser (zero server upload) using exact 4-mer + Murphy-10 5-mer seeding followed by BLOSUM62 affine-gap Smith-Waterman local alignment against RefT3Effectors (186 reviewed sequences) and 12,590 MMseqs2 90% cluster representatives covering all 55,435 T3SS-backed AllT3Effectors." }),
+      ]),
+      el("div", { className: "panel-meta", textContent: "Client-side BLOSUM62 (−11 / −1)" }),
+    ]);
+
+    const ta = el("textarea", {
+      className: "sim-textarea",
+      id: "sim-query",
+      placeholder: ">query\nPaste a protein amino acid sequence or FASTA record…",
+      spellcheck: "false",
+    });
+    ta.value = state.sim.query;
+    ta.addEventListener("input", (e) => { state.sim.query = e.target.value; });
+
+    const targetSel = el("select", { className: "select", id: "sim-target" }, [
+      el("option", { value: "both", textContent: "Both (RefT3Effectors + AllT3Effectors)", selected: state.sim.target === "both" }),
+      el("option", { value: "ref", textContent: "RefT3Effectors only (186 reviewed)", selected: state.sim.target === "ref" }),
+      el("option", { value: "all", textContent: "AllT3Effectors clusters (12,590 reps)", selected: state.sim.target === "all" }),
+    ]);
+    targetSel.addEventListener("change", (e) => { state.sim.target = e.target.value; });
+
+    const hitsSel = el("select", { className: "select", id: "sim-max" }, [
+      el("option", { value: "15", textContent: "Top 15 / DB", selected: state.sim.maxHits === "15" }),
+      el("option", { value: "25", textContent: "Top 25 / DB", selected: state.sim.maxHits === "25" }),
+      el("option", { value: "50", textContent: "Top 50 / DB", selected: state.sim.maxHits === "50" }),
+    ]);
+    hitsSel.addEventListener("change", (e) => { state.sim.maxHits = e.target.value; });
+
+    const bitsSel = el("select", { className: "select", id: "sim-bits" }, [
+      el("option", { value: "30", textContent: "≥ 30 bits (sensitive)", selected: state.sim.minBits === "30" }),
+      el("option", { value: "35", textContent: "≥ 35 bits (default)", selected: state.sim.minBits === "35" }),
+      el("option", { value: "50", textContent: "≥ 50 bits", selected: state.sim.minBits === "50" }),
+      el("option", { value: "80", textContent: "≥ 80 bits (strict)", selected: state.sim.minBits === "80" }),
+    ]);
+    bitsSel.addEventListener("change", (e) => { state.sim.minBits = e.target.value; });
+
+    const runBtn = el("button", { className: "btn btn-primary", type: "button", textContent: "Search similarity", onclick: executeSimilaritySearch });
+    const clearBtn = el("button", {
+      className: "btn",
+      type: "button",
+      textContent: "Clear",
+      onclick: () => {
+        state.sim.query = "";
+        state.sim.result = null;
+        state.sim.error = "";
+        state.sim.status = "";
+        ta.value = "";
+        renderSimilarityResults();
+      },
+    });
+
+    const examples = pickSimExamples();
+    const exRow = el("div", { className: "sim-examples" }, [
+      el("span", { textContent: "Try example:" }),
+      ...examples.map((ex) => el("button", {
+        className: "chip outline",
+        type: "button",
+        onclick: () => {
+          const wrapped = ex.aa_sequence.match(/.{1,60}/g).join("\n");
+          state.sim.query = ">" + ex.ref_id + " " + ex.effector_name + "|" + ex.interaction_mode + "\n" + wrapped;
+          ta.value = state.sim.query;
+          executeSimilaritySearch();
+        },
+        textContent: ex.effector_name + " (" + (MODE_LABEL[ex.interaction_mode] || ex.interaction_mode) + ")",
+      })),
+    ]);
+
+    const form = el("div", { className: "sim-form" }, [
+      el("label", { for: "sim-query", className: "section-heading", textContent: "Protein FASTA / amino acid sequence" }),
+      ta,
+      exRow,
+      el("div", { className: "sim-controls" }, [
+        el("div", { className: "field" }, [el("label", { for: "sim-target", textContent: "Target database" }), targetSel]),
+        el("div", { className: "field" }, [el("label", { for: "sim-bits", textContent: "Min bit score" }), bitsSel]),
+        el("div", { className: "field" }, [el("label", { for: "sim-max", textContent: "Max hits" }), hitsSel]),
+        runBtn,
+        clearBtn,
+      ]),
+    ]);
+
+    const resWrap = el("div", { id: "sim-results", style: "margin-top:1.25rem" });
+    root.replaceChildren(header, form, resWrap);
+    renderSimilarityResults();
   }
 
   /* ================= INFO VIEWS: ABOUT, CITATIONS, TEAM ================= */
@@ -1289,6 +1826,7 @@
       ["RefT3Effectors catalog (JSON)", "../reft3effectors/data/reft3effectors.json"],
       ["RefT3Effectors protein sequences (FASTA)", "../reft3effectors/data/reft3effectors.fasta"],
       ["AllT3Effectors T3SS-backed catalog (TSV.GZ)", "../allt3effectors/data/allt3effectors_t3ss_backed.tsv.gz"],
+      ["AllT3Effectors T3SS-backed sequences (FASTA.GZ)", "../allt3effectors/data/allt3effectors_t3ss_backed.faa.gz"],
       ["AllT3Effectors families summary (JSON)", "../allt3effectors/data/allt3effectors_families.json"],
       ["AllT3Effectors genera summary (JSON)", "../allt3effectors/data/allt3effectors_genera.json"],
       ["AllT3Effectors structural clusters (JSON)", "../allt3effectors/data/allt3effectors_structural_clusters.json"],
@@ -1350,6 +1888,16 @@
           ]),
         ]),
         el("article", { className: "team-entry" }, [
+          el("h3", { textContent: "Sebastian Schornack" }),
+          el("div", { className: "team-role", textContent: "Research Professor, Collaborator" }),
+          el("div", { className: "team-affil", textContent: "The Sainsbury Laboratory Cambridge University (SLCU), Cambridge, UK" }),
+          el("div", { className: "team-links" }, [
+            el("a", { href: "https://www.slcu.cam.ac.uk/people/schornack-sebastian", target: "_blank", rel: "noopener noreferrer", textContent: "SLCU Profile" }),
+            el("a", { href: "http://www.schornacklab.net", target: "_blank", rel: "noopener noreferrer", textContent: "Schornack Group" }),
+            el("a", { href: "mailto:sebastian.schornack@slcu.cam.ac.uk", textContent: "Email" }),
+          ]),
+        ]),
+        el("article", { className: "team-entry" }, [
           el("h3", { textContent: "Community Contributors" }),
           el("div", { className: "team-role", textContent: "Open Curation Initiative" }),
           el("div", { className: "team-affil", textContent: "Pan-kingdom bacterial Type III effector researchers and curators" }),
@@ -1386,16 +1934,14 @@
     else if (state.pillar === "t3epreprints") renderT3Epreprints();
     else if (state.pillar === "reft3effectors") renderRefT3();
     else if (state.pillar === "allt3effectors") renderAllT3();
+    else if (state.pillar === "similarity") renderSimilarity();
     else if (state.pillar === "about") renderAbout();
     else if (state.pillar === "citations") renderCitations();
     else if (state.pillar === "team") renderTeam();
   }
 
   initHeaderKPIs();
-  const h = (window.location.hash || "").slice(1);
-  if (["t3epedia", "t3epreprints", "reft3effectors", "allt3effectors", "about", "citations", "team"].includes(h)) {
-    switchPillar(h);
-  } else {
+  if (!applyHashRoute(window.location.hash)) {
     render();
   }
 })();
