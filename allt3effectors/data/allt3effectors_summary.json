@@ -1,14 +1,27 @@
 {
-  "generated_at_utc": "2027-01-01T16:25:10.333571+00:00",
+  "generated_at_utc": "2027-01-02T00:39:49.813218+00:00",
   "source_dataset": "t3e_refseq_pangenome/results/t3e_pangenome.sqlite (read-only)",
   "genomes": {
     "total_assemblies_harvested": 49933,
+    "total_proteome_proteins_scanned": 223530287,
     "assemblies_with_t3e_hits": 47318,
     "by_clade": {
       "Gammaproteobacteria": 38621,
       "Alphaproteobacteria": 5589,
       "Betaproteobacteria": 5347,
       "Chlamydiota": 376
+    },
+    "by_clade_proteins": {
+      "Gammaproteobacteria": 172923144,
+      "Alphaproteobacteria": 25592945,
+      "Betaproteobacteria": 24636126,
+      "Chlamydiota": 378072
+    },
+    "by_assembly_level": {
+      "Complete Genome": 39096,
+      "Chromosome": 3990,
+      "Contig": 3546,
+      "Scaffold": 3301
     },
     "by_tier": {
       "1": 29387,
@@ -63,6 +76,6 @@
   },
   "exported_t3ss_backed_rows": 55435,
   "exported_t3ss_backed_fasta_rows": 55435,
-  "exported_t3ss_backed_tsv_bytes": 3762969,
+  "exported_t3ss_backed_tsv_bytes": 3814570,
   "exported_t3ss_backed_fasta_bytes": 19338873
 }

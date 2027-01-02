@@ -49,6 +49,7 @@ def main() -> None:
 
     # 1. Headline counts
     total_genomes = con.execute("SELECT COUNT(*) FROM genomes").fetchone()[0]
+    total_proteome_seqs = con.execute("SELECT SUM(COALESCE(proteome_seqs, 0)) FROM genomes").fetchone()[0]
     genomes_with_hits = con.execute("SELECT COUNT(*) FROM genomes WHERE (COALESCE(diamond_hits,0) + COALESCE(kw_only_hits,0)) > 0").fetchone()[0]
     total_effectors = con.execute("SELECT COUNT(*) FROM effectors").fetchone()[0]
     t3ss_backed = con.execute("SELECT COUNT(*) FROM effectors WHERE t3ss_backed = 1").fetchone()[0]
@@ -71,6 +72,14 @@ def main() -> None:
     by_clade = {
         str(r["clade"] or "unknown"): int(r["n"])
         for r in con.execute("SELECT clade, COUNT(*) AS n FROM genomes GROUP BY clade ORDER BY n DESC")
+    }
+    by_clade_proteins = {
+        str(r["clade"] or "unknown"): int(r["p"])
+        for r in con.execute("SELECT clade, SUM(COALESCE(proteome_seqs, 0)) AS p FROM genomes GROUP BY clade ORDER BY p DESC")
+    }
+    by_assembly_level = {
+        str(r["assembly_level"] or "unknown"): int(r["n"])
+        for r in con.execute("SELECT assembly_level, COUNT(*) AS n FROM genomes GROUP BY assembly_level ORDER BY n DESC")
     }
     by_tier = {
         str(r["tier"] or "unknown"): int(r["n"])
@@ -180,10 +189,11 @@ def main() -> None:
     uniprot_map: dict[str, dict[str, Any]] = {}
     exported_rows = 0
     exported_fasta_rows = 0
-    with gzip.open(tsv_path, "wt", encoding="utf-8") as gz, \
+    with open(tsv_path, "wb") as raw_tsv, \
+            gzip.GzipFile(filename="", mode="wb", fileobj=raw_tsv, mtime=0, compresslevel=6) as gz_bin, \
             open(fasta_path, "wb") as raw_faa, \
             gzip.GzipFile(filename="", mode="wb", fileobj=raw_faa, mtime=0, compresslevel=6) as faa_gz:
-        gz.write("\t".join(cols) + "\n")
+        gz_bin.write(("\t".join(cols) + "\n").encode("utf-8"))
         for r in con.execute("""
             SELECT
                 e.refseq_id, e.name, e.family, e.host_category, e.representative_genus,
@@ -199,7 +209,7 @@ def main() -> None:
             ORDER BY e.assembly_count DESC, e.refseq_id
         """):
             vals = ["" if r[c] is None else str(r[c]).replace("\t", " ").replace("\n", " ") for c in cols]
-            gz.write("\t".join(vals) + "\n")
+            gz_bin.write(("\t".join(vals) + "\n").encode("utf-8"))
             exported_rows += 1
 
             seq = str(r["aa_sequence"] or "").strip().upper()
@@ -252,8 +262,11 @@ def main() -> None:
         "source_dataset": "t3e_refseq_pangenome/results/t3e_pangenome.sqlite (read-only)",
         "genomes": {
             "total_assemblies_harvested": total_genomes,
+            "total_proteome_proteins_scanned": total_proteome_seqs,
             "assemblies_with_t3e_hits": genomes_with_hits,
             "by_clade": by_clade,
+            "by_clade_proteins": by_clade_proteins,
+            "by_assembly_level": by_assembly_level,
             "by_tier": by_tier,
         },
         "effectors": {
@@ -312,7 +325,7 @@ def main() -> None:
         "Populated read-only from the sibling `t3e_refseq_pangenome` RefSeq pangenome harvest (`mode=ro&immutable=1`; source database untouched).",
         "",
         "## Headline Counts",
-        f"- RefSeq assemblies harvested: **{total_genomes:,}** (`{genomes_with_hits:,}` with hits)",
+        f"- RefSeq assemblies harvested: **{total_genomes:,}** (`{genomes_with_hits:,}` with hits; **`{total_proteome_seqs:,}`** total proteins scanned)",
         f"- Unique effector protein IDs: **{total_effectors:,}** (`{distinct_seqs:,}` distinct AA sequences)",
         f"- T3SS-backed effectors exported: **{t3ss_backed:,}** (`{novel_t3ss_backed:,}` novel vs. initial reference DB; catalog: `allt3effectors_t3ss_backed.tsv.gz`, sequences: `allt3effectors_t3ss_backed.faa.gz`)",
         f"- MMseqs2 90% sequence clusters: **{total_clusters:,}**",

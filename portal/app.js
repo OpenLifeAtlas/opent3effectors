@@ -70,6 +70,7 @@
   };
   let allIndexLoading = false;
   let allIndexError = "";
+  let allIndexCallbacks = [];
   let simDbLoading = false;
   let simDbError = "";
   let simDbCallbacks = [];
@@ -1126,21 +1127,135 @@
       onDone();
       return;
     }
+    allIndexCallbacks.push(onDone);
     if (allIndexLoading) return;
     allIndexLoading = true;
     allIndexError = "";
     const sc = document.createElement("script");
     sc.src = "data/allt3_index.js";
-    sc.onload = () => {
+    const finish = (err) => {
       allIndexLoading = false;
-      onDone();
+      if (err) allIndexError = err;
+      const cbs = allIndexCallbacks.slice();
+      allIndexCallbacks = [];
+      cbs.forEach((fn) => fn());
     };
-    sc.onerror = () => {
-      allIndexLoading = false;
-      allIndexError = "Could not load data/allt3_index.js.";
-      onDone();
-    };
+    sc.onload = () => finish("");
+    sc.onerror = () => finish("Could not load data/allt3_index.js.");
     document.head.appendChild(sc);
+  }
+
+  function loadShardScript(shardHex, cb) {
+    window.OT3E_SHARDS = window.OT3E_SHARDS || {};
+    if (window.OT3E_SHARDS[shardHex]) { cb(true); return; }
+    const sc = document.createElement("script");
+    sc.src = "data/effectors/s_" + shardHex + ".js";
+    sc.onload = () => cb(true);
+    sc.onerror = () => cb(false);
+    document.head.appendChild(sc);
+  }
+
+  function scanClusterAlleles(clusterRep, queryStr, containerEl, btnEl) {
+    if (!window.OT3E_SIM || !window.OT3E_SIM.alignPair) return;
+    btnEl.disabled = true;
+    containerEl.hidden = false;
+    containerEl.replaceChildren(el("div", { className: "cluster-alleles-note", textContent: "Loading effector index for cluster " + clusterRep + "…" }));
+
+    ensureAllIndex(() => {
+      if (allIndexError || !window.OT3E_ALL_INDEX) {
+        btnEl.disabled = false;
+        containerEl.replaceChildren(el("div", { className: "cluster-alleles-note", textContent: allIndexError || "Could not load effector index." }));
+        return;
+      }
+      const idx = window.OT3E_ALL_INDEX;
+      const fams = idx.families, sps = idx.species, descs = idx.descriptions || [];
+      const members = idx.rows.filter((r) => r[8] === clusterRep);
+      if (!members.length) {
+        btnEl.disabled = false;
+        containerEl.replaceChildren(el("div", { className: "cluster-alleles-note", textContent: "No T3SS-backed alleles found for cluster " + clusterRep + "." }));
+        return;
+      }
+      const shardSet = Array.from(new Set(members.map((r) => r[14])));
+      let loaded = 0;
+      let nextSh = 0;
+      let active = 0;
+
+      const startAlign = () => {
+        const results = [];
+        let mi = 0;
+        const alignSlice = () => {
+          const t0 = performance.now();
+          while (mi < members.length && (performance.now() - t0) < 22) {
+            const m = members[mi++];
+            const bucket = window.OT3E_SHARDS && window.OT3E_SHARDS[m[14]];
+            const rec = bucket && bucket[m[0]];
+            if (!rec || !rec.seq) continue;
+            const aln = window.OT3E_SIM.alignPair(queryStr, rec.seq);
+            if (aln) {
+              results.push({
+                rid: m[0],
+                name: m[1],
+                family: fams[m[2]],
+                species: sps[m[5]],
+                desc: descs[m[15]] || "",
+                len: m[6],
+                asm: m[7],
+                aln,
+              });
+            }
+          }
+          if (mi < members.length) {
+            containerEl.replaceChildren(el("div", { className: "cluster-alleles-note", textContent: "Aligning alleles " + mi + " / " + members.length + " in cluster " + clusterRep + "…" }));
+            setTimeout(alignSlice, 0);
+            return;
+          }
+          results.sort((a, b) => (b.aln.identity - a.aln.identity) || (b.aln.rawScore - a.aln.rawScore));
+          const top = results.slice(0, 25);
+          const rowsEl = el("tbody", {}, top.map((it, k) => {
+            const href = "effector.html?id=" + encodeURIComponent(it.rid);
+            return el("tr", {}, [
+              el("td", { className: "cell-num", textContent: k + 1 }),
+              el("td", {}, [
+                el("div", { className: "cell-title" }, el("a", { className: "effector-link mono", href, textContent: it.rid })),
+                el("div", { className: "cell-sub", textContent: it.name + (it.desc && it.desc.toLowerCase() !== it.name.toLowerCase() ? " — " + it.desc : "") }),
+              ]),
+              el("td", { className: "cell-species", textContent: it.species }),
+              el("td", { className: "cell-num", textContent: fmt(it.len) }),
+              el("td", { className: "cell-num", textContent: it.aln.identity.toFixed(2) + "%" }),
+              el("td", { className: "cell-num", textContent: it.aln.bits.toFixed(1) }),
+              el("td", { className: "cell-num", textContent: it.aln.qCov.toFixed(0) + "%" }),
+              el("td", { className: "cell-num", textContent: fmt(it.asm) }),
+            ]);
+          }));
+          containerEl.replaceChildren(
+            el("div", { className: "cluster-alleles-note", textContent: "Aligned " + fmt(results.length) + " T3SS-backed alleles in 90% cluster " + clusterRep + " (showing top " + top.length + " ranked by % identity):" }),
+            el("div", { className: "table-wrap" }, el("table", {}, [
+              el("thead", {}, el("tr", {}, ["#", "Allele / RefSeq", "Species", "Len", "Identity", "Bits", "Q-cov", "Asm"].map((h) => el("th", { textContent: h })))),
+              rowsEl,
+            ]))
+          );
+          btnEl.disabled = false;
+          btnEl.textContent = "Rescan " + fmt(members.length) + " alleles";
+        };
+        containerEl.replaceChildren(el("div", { className: "cluster-alleles-note", textContent: "Aligning alleles 0 / " + members.length + " in cluster " + clusterRep + "…" }));
+        setTimeout(alignSlice, 0);
+      };
+
+      const pumpShards = () => {
+        if (loaded === shardSet.length) { startAlign(); return; }
+        while (active < 6 && nextSh < shardSet.length) {
+          const sh = shardSet[nextSh++];
+          active++;
+          loadShardScript(sh, () => {
+            active--;
+            loaded++;
+            containerEl.replaceChildren(el("div", { className: "cluster-alleles-note", textContent: "Loading sequence shards " + loaded + " / " + shardSet.length + " for " + fmt(members.length) + " alleles…" }));
+            pumpShards();
+          });
+        }
+      };
+      pumpShards();
+    });
   }
 
   function jumpToAllEffectors(patch) {
@@ -1157,10 +1272,12 @@
     const s = DATA.allt3effectors.summary;
     const tsvMb = s.exported_t3ss_backed_tsv_bytes ? (s.exported_t3ss_backed_tsv_bytes / 1e6).toFixed(1) + " MB" : "3.8 MB";
     const faaMb = s.exported_t3ss_backed_fasta_bytes ? (s.exported_t3ss_backed_fasta_bytes / 1e6).toFixed(1) + " MB" : "19.3 MB";
+    const totProt = s.genomes.total_proteome_proteins_scanned || 223530287;
+    const protM = (totProt / 1e6).toFixed(1) + "M";
     const header = el("div", { className: "panel-header" }, [
       el("div", {}, [
         el("h2", { textContent: "AllT3Effectors — RefSeq pangenome repertoire" }),
-        el("p", { className: "panel-desc", textContent: "Read-only pangenome index across Gammaproteobacteria, Betaproteobacteria, Alphaproteobacteria, and Chlamydiota. Every T3SS-backed effector links to its own record page with metadata, cross-links, and FASTA sequence." }),
+        el("p", { className: "panel-desc", textContent: "Read-only pangenome index scanning " + fmt(totProt) + " total proteins across " + fmt(s.genomes.total_assemblies_harvested) + " RefSeq assemblies (Gammaproteobacteria, Betaproteobacteria, Alphaproteobacteria, Chlamydiota). Every T3SS-backed effector links to its own record page with metadata, cross-links, and FASTA sequence." }),
       ]),
       el("div", { className: "panel-actions" }, [
         el("a", {
@@ -1179,7 +1296,7 @@
     ]);
 
     const strip = el("div", { className: "stat-strip" }, [
-      el("div", { className: "stat-item" }, [el("div", { className: "stat-num", textContent: fmt(s.genomes.total_assemblies_harvested) }), el("div", { className: "stat-lbl", textContent: "RefSeq assemblies harvested" })]),
+      el("div", { className: "stat-item" }, [el("div", { className: "stat-num", textContent: fmt(s.genomes.total_assemblies_harvested) }), el("div", { className: "stat-lbl", textContent: "RefSeq assemblies (" + protM + " proteins scanned)" })]),
       el("div", { className: "stat-item" }, [el("div", { className: "stat-num", textContent: fmt(s.effectors.t3ss_backed_protein_ids) }), el("div", { className: "stat-lbl", textContent: "T3SS-backed effectors (" + fmt(s.effectors.total_unique_protein_ids) + " total)" })]),
       el("div", { className: "stat-item" }, [el("div", { className: "stat-num", textContent: fmt(s.effectors.mmseqs_90_clusters) }), el("div", { className: "stat-lbl", textContent: "MMseqs2 90% sequence clusters" })]),
       el("div", { className: "stat-item" }, [el("div", { className: "stat-num", textContent: fmt(s.structural_annotations.foldseek_tm05_clusters) }), el("div", { className: "stat-lbl", textContent: "Foldseek clusters (" + fmt(s.structural_annotations.novel_folds_vs_pdb_tm_lt_05) + " novel vs PDB)" })]),
@@ -1301,6 +1418,7 @@
       const gens = idx.genera;
       const sps = idx.species;
       const evs = idx.evidence;
+      const descs = idx.descriptions || [];
 
       const hostTarget = state.all.host ? hosts.indexOf(state.all.host) : -1;
       const evTarget = state.all.ev ? evs.indexOf(state.all.ev) : -1;
@@ -1322,7 +1440,8 @@
         if (wantAfdb && !r[12]) continue;
         if (wantNovel && !r[13]) continue;
         if (q) {
-          const hay = (r[0] + " " + r[1] + " " + fams[r[2]] + " " + gens[r[4]] + " " + sps[r[5]] + " " + r[8] + " " + r[11]).toLowerCase();
+          const descStr = r.length > 15 ? (descs[r[15]] || "") : "";
+          const hay = (r[0] + " " + r[1] + " " + fams[r[2]] + " " + gens[r[4]] + " " + sps[r[5]] + " " + r[8] + " " + r[11] + " " + descStr).toLowerCase();
           if (!hay.includes(q)) continue;
         }
         rows.push(r);
@@ -1343,10 +1462,13 @@
       const thead = el("thead", {}, el("tr", {}, ["Effector / RefSeq", "Family", "Species", "Host", "Len", "Asm", "90% cluster", "Links"].map((h) => el("th", { textContent: h }))));
       const tbody = el("tbody", {}, pageRows.map((r) => {
         const href = "effector.html?id=" + encodeURIComponent(r[0]);
-        return el("tr", {}, [
+        const descStr = r.length > 15 ? (descs[r[15]] || "") : "";
+        const showDesc = descStr && q && descStr.toLowerCase().includes(q) && !r[1].toLowerCase().includes(q);
+        return el("tr", { title: descStr || "" }, [
           el("td", {}, [
             el("div", { className: "cell-title" }, el("a", { className: "effector-link", href, textContent: r[1] })),
             el("div", { className: "cell-sub mono" }, el("a", { className: "effector-link", href, textContent: r[0] })),
+            showDesc ? el("div", { className: "cell-sub", textContent: descStr }) : null,
           ]),
           el("td", {}, el("button", { className: "link-btn", type: "button", onclick: () => jumpToAllEffectors({ family: fams[r[2]] }), textContent: fams[r[2]] })),
           el("td", {}, el("div", { className: "cell-species", textContent: sps[r[5]] })),
@@ -1614,6 +1736,9 @@
     const summaryBar = el("div", { className: "result-bar" }, [
       "Query: " + res.queryHeader + " (" + fmt(res.queryLen) + " aa" + (res.truncated ? ", truncated at 2,500 aa" : "") + ") — screened " + fmt(res.screened) + " sequences, aligned " + fmt(res.aligned) + " with BLOSUM62 Smith-Waterman in " + fmt(res.elapsedMs) + " ms. " + fmt(res.hits.length) + " hit" + (res.hits.length === 1 ? "" : "s") + ".",
     ]);
+    const caveatBar = (state.sim.target === "both" || state.sim.target === "all")
+      ? el("div", { className: "sim-caveat", textContent: "AllT3Effectors hits represent 90%-identity MMseqs2 cluster representatives (12,590 reps covering 55,435 T3SS-backed alleles). A ~95–97% hit may contain a 99–100% allele inside the same cluster — click 'Scan all alleles' on any multi-member hit to re-align every allele in that cluster." })
+      : null;
 
     if (!res.hits.length) {
       out.replaceChildren(summaryBar, el("div", { className: "empty-state", textContent: "No hits passed the current minimum bit score. Try lowering the threshold or switching to Both databases." }));
@@ -1665,6 +1790,16 @@
       const idLink = el("a", { className: "effector-link mono", href: h.href, textContent: h.id });
       const nameLink = el("a", { className: "effector-link", href: h.href, textContent: h.name });
 
+      const clusterWrap = el("div", { className: "cluster-alleles-wrap", hidden: "hidden" });
+      const scanBtn = (h.source === "AllT3Effectors" && h.t3ssMembers > 1)
+        ? el("button", {
+            className: "btn btn-sm sim-hit-toggle",
+            type: "button",
+            textContent: "Scan all " + fmt(h.t3ssMembers) + " alleles",
+            onclick: () => scanClusterAlleles(h.clusterRep, state.sim.query, clusterWrap, scanBtn),
+          })
+        : null;
+
       return el("article", { className: "sim-hit-details" }, [
         el("div", { className: "sim-hit-head" }, [
           el("div", {}, [
@@ -1683,14 +1818,16 @@
         metricsEl,
         el("div", { className: "panel-actions" }, [
           toggleBtn,
+          scanBtn,
           el("a", { className: "btn btn-sm sim-hit-toggle", href: h.href, textContent: h.source === "AllT3Effectors" ? "Open effector page" : "Open RefT3Effectors record" }),
           h.uniprotId ? el("a", { className: "btn btn-sm sim-hit-toggle", href: "https://www.uniprot.org/uniprotkb/" + encodeURIComponent(h.uniprotId), target: "_blank", rel: "noopener noreferrer", textContent: "UniProt " + h.uniprotId }) : null,
-        ]),
+        ].filter(Boolean)),
         alnEl,
+        clusterWrap,
       ]);
     }));
 
-    out.replaceChildren(summaryBar, list);
+    out.replaceChildren(summaryBar, caveatBar || "", list);
   }
 
   function renderSimilarity() {
@@ -1904,7 +2041,7 @@
           ]),
           el("div", { className: "pillar-note" }, [
             el("h3", { textContent: "AllT3Effectors" }),
-            el("p", { textContent: "Read-only RefSeq pangenome repertoire spanning " + fmt(aS.genomes.total_assemblies_harvested) + " assemblies and " + fmt(aS.effectors.t3ss_backed_protein_ids) + " T3SS-backed effectors across " + fmt(aS.effectors.mmseqs_90_clusters) + " MMseqs2 90% clusters and " + fmt(aS.structural_annotations.foldseek_tm05_clusters) + " Foldseek structural clusters." }),
+            el("p", { textContent: "Read-only RefSeq pangenome repertoire scanning " + fmt(aS.genomes.total_proteome_proteins_scanned || 223530287) + " proteins across " + fmt(aS.genomes.total_assemblies_harvested) + " assemblies (" + fmt(aS.effectors.t3ss_backed_protein_ids) + " T3SS-backed effectors, " + fmt(aS.effectors.mmseqs_90_clusters) + " MMseqs2 90% clusters, " + fmt(aS.structural_annotations.foldseek_tm05_clusters) + " Foldseek clusters)." }),
             el("button", { className: "btn btn-sm", type: "button", textContent: "Open AllT3Effectors", onclick: () => switchPillar("allt3effectors") }),
           ]),
         ]),

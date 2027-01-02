@@ -3,7 +3,7 @@
 Populated read-only from the sibling `t3e_refseq_pangenome` RefSeq pangenome harvest (`mode=ro&immutable=1`; source database untouched).
 
 ## Headline Counts
-- RefSeq assemblies harvested: **49,933** (`47,318` with hits)
+- RefSeq assemblies harvested: **49,933** (`47,318` with hits; **`223,530,287`** total proteins scanned)
 - Unique effector protein IDs: **82,959** (`82,842` distinct AA sequences)
 - T3SS-backed effectors exported: **55,435** (`47,641` novel vs. initial reference DB; catalog: `allt3effectors_t3ss_backed.tsv.gz`, sequences: `allt3effectors_t3ss_backed.faa.gz`)
 - MMseqs2 90% sequence clusters: **21,198**

@@ -120,6 +120,8 @@ def main() -> None:
     sp_idx: dict[str, int] = {}
     evidence: list[str] = []
     ev_idx: dict[str, int] = {}
+    descriptions: list[str] = []
+    desc_idx: dict[str, int] = {}
     index_rows: list[list[Any]] = []
 
     count = 0
@@ -251,6 +253,7 @@ def main() -> None:
             afdb,
             novel,
             shard_hex,
+            _dict_id(descriptions, desc_idx, str(r["description"] or "").strip()),
         ])
         count += 1
 
@@ -282,6 +285,7 @@ def main() -> None:
         "genera": genera,
         "species": species,
         "evidence": evidence,
+        "descriptions": descriptions,
         "total": count,
         "rows": index_rows,
     }

@@ -606,6 +606,29 @@ code,
   margin-top: 0.5rem;
 }
 
+.cluster-alleles-wrap {
+  margin-top: 0.65rem;
+  padding: 0.75rem 0.9rem;
+  background: var(--bg-paper);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm);
+}
+
+.cluster-alleles-note {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  margin-bottom: 0.5rem;
+}
+
+.sim-caveat {
+  margin-top: 0.55rem;
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+  background: var(--bg-subtle);
+  border-left: 3px solid var(--accent);
+  padding: 0.5rem 0.75rem;
+}
+
 .panel-desc {
   max-width: 66ch;
   color: var(--ink-muted);
