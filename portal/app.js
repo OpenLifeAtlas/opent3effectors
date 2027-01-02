@@ -1258,6 +1258,119 @@
     });
   }
 
+  function scanSameLengthAlleles(queryStr, qLen, topFamilies, containerEl, btnEl) {
+    if (!window.OT3E_SIM || !window.OT3E_SIM.alignPair) return;
+    btnEl.disabled = true;
+    containerEl.hidden = false;
+    containerEl.replaceChildren(el("div", { className: "cluster-alleles-note", textContent: "Loading 55,435 effector index to check alleles with length " + (qLen - 2) + "–" + (qLen + 2) + " aa…" }));
+
+    ensureAllIndex(() => {
+      if (allIndexError || !window.OT3E_ALL_INDEX) {
+        btnEl.disabled = false;
+        containerEl.replaceChildren(el("div", { className: "cluster-alleles-note", textContent: allIndexError || "Could not load effector index." }));
+        return;
+      }
+      const idx = window.OT3E_ALL_INDEX;
+      const fams = idx.families, sps = idx.species, descs = idx.descriptions || [];
+      const famSet = new Set(topFamilies || []);
+      let matches = idx.rows.filter((r) => Math.abs(r[6] - qLen) <= 2);
+      // Prioritize exact length & matching family, capped at 120 to keep browser snappy
+      matches.sort((a, b) => {
+        const aFam = famSet.has(fams[a[2]]) ? 0 : 1;
+        const bFam = famSet.has(fams[b[2]]) ? 0 : 1;
+        return (aFam - bFam) || (Math.abs(a[6] - qLen) - Math.abs(b[6] - qLen)) || (b[7] - a[7]);
+      });
+      if (!matches.length) {
+        btnEl.disabled = false;
+        containerEl.replaceChildren(el("div", { className: "cluster-alleles-note", textContent: "No T3SS-backed effectors have length " + (qLen - 2) + "–" + (qLen + 2) + " aa." }));
+        return;
+      }
+      const totalMatched = matches.length;
+      const capped = matches.length > 120;
+      if (capped) matches = matches.slice(0, 120);
+
+      const shardSet = Array.from(new Set(matches.map((r) => r[14])));
+      let loaded = 0, nextSh = 0, active = 0;
+
+      const startAlign = () => {
+        const results = [];
+        let mi = 0;
+        const alignSlice = () => {
+          const t0 = performance.now();
+          while (mi < matches.length && (performance.now() - t0) < 22) {
+            const m = matches[mi++];
+            const bucket = window.OT3E_SHARDS && window.OT3E_SHARDS[m[14]];
+            const rec = bucket && bucket[m[0]];
+            if (!rec || !rec.seq) continue;
+            const aln = window.OT3E_SIM.alignPair(queryStr, rec.seq);
+            if (aln) {
+              results.push({
+                rid: m[0],
+                name: m[1],
+                family: fams[m[2]],
+                species: sps[m[5]],
+                desc: descs[m[15]] || "",
+                len: m[6],
+                asm: m[7],
+                clusterRep: m[8],
+                aln,
+              });
+            }
+          }
+          if (mi < matches.length) {
+            containerEl.replaceChildren(el("div", { className: "cluster-alleles-note", textContent: "Aligning same-length alleles " + mi + " / " + matches.length + "…" }));
+            setTimeout(alignSlice, 0);
+            return;
+          }
+          results.sort((a, b) => (b.aln.identity - a.aln.identity) || (b.aln.rawScore - a.aln.rawScore));
+          const top = results.slice(0, 20);
+          const rowsEl = el("tbody", {}, top.map((it, k) => {
+            const href = "effector.html?id=" + encodeURIComponent(it.rid);
+            return el("tr", {}, [
+              el("td", { className: "cell-num", textContent: k + 1 }),
+              el("td", {}, [
+                el("div", { className: "cell-title" }, el("a", { className: "effector-link mono", href, textContent: it.rid })),
+                el("div", { className: "cell-sub", textContent: it.name + " (" + it.family + ")" + (it.desc && it.desc.toLowerCase() !== it.name.toLowerCase() ? " — " + it.desc : "") }),
+              ]),
+              el("td", { className: "cell-species", textContent: it.species }),
+              el("td", { className: "cell-num", textContent: fmt(it.len) }),
+              el("td", { className: "cell-num", textContent: it.aln.identity.toFixed(2) + "%" }),
+              el("td", { className: "cell-num", textContent: it.aln.bits.toFixed(1) }),
+              el("td", { className: "cell-num", textContent: it.aln.qCov.toFixed(0) + "%" }),
+              el("td", { className: "cell-num", textContent: fmt(it.asm) }),
+            ]);
+          }));
+          containerEl.replaceChildren(
+            el("div", { className: "cluster-alleles-note", textContent: "Checked " + fmt(results.length) + " of " + fmt(totalMatched) + " T3SS-backed effectors with length " + (qLen - 2) + "–" + (qLen + 2) + " aa across ALL 55,435 records" + (capped ? " (prioritized top-hit families)" : "") + ". Ranked by % identity:" }),
+            el("div", { className: "table-wrap" }, el("table", {}, [
+              el("thead", {}, el("tr", {}, ["#", "Allele / RefSeq", "Species", "Len", "Identity", "Bits", "Q-cov", "Asm"].map((h) => el("th", { textContent: h })))),
+              rowsEl,
+            ]))
+          );
+          btnEl.disabled = false;
+          btnEl.textContent = "Rescan ±2 aa alleles";
+        };
+        containerEl.replaceChildren(el("div", { className: "cluster-alleles-note", textContent: "Aligning same-length alleles 0 / " + matches.length + "…" }));
+        setTimeout(alignSlice, 0);
+      };
+
+      const pumpShards = () => {
+        if (loaded === shardSet.length) { startAlign(); return; }
+        while (active < 6 && nextSh < shardSet.length) {
+          const sh = shardSet[nextSh++];
+          active++;
+          loadShardScript(sh, () => {
+            active--;
+            loaded++;
+            containerEl.replaceChildren(el("div", { className: "cluster-alleles-note", textContent: "Loading sequence shards " + loaded + " / " + shardSet.length + " for " + fmt(matches.length) + " same-length alleles…" }));
+            pumpShards();
+          });
+        }
+      };
+      pumpShards();
+    });
+  }
+
   function jumpToAllEffectors(patch) {
     state.all.view = "effectors";
     state.all.family = patch.family || "";
@@ -1736,8 +1849,22 @@
     const summaryBar = el("div", { className: "result-bar" }, [
       "Query: " + res.queryHeader + " (" + fmt(res.queryLen) + " aa" + (res.truncated ? ", truncated at 2,500 aa" : "") + ") — screened " + fmt(res.screened) + " sequences, aligned " + fmt(res.aligned) + " with BLOSUM62 Smith-Waterman in " + fmt(res.elapsedMs) + " ms. " + fmt(res.hits.length) + " hit" + (res.hits.length === 1 ? "" : "s") + ".",
     ]);
+    const sameLenWrap = el("div", { className: "cluster-alleles-wrap", hidden: "hidden" });
+    const topFams = Array.from(new Set(res.hits.filter((h) => h.source === "AllT3Effectors").slice(0, 8).map((h) => h.family)));
+    const sameLenBtn = (state.sim.target === "both" || state.sim.target === "all")
+      ? el("button", {
+          className: "btn btn-primary btn-sm",
+          type: "button",
+          style: "margin-top:0.5rem",
+          textContent: "Find exact / same-length alleles (±2 aa across all 55,435)",
+          onclick: () => scanSameLengthAlleles(state.sim.query, res.queryLen, topFams, sameLenWrap, sameLenBtn),
+        })
+      : null;
     const caveatBar = (state.sim.target === "both" || state.sim.target === "all")
-      ? el("div", { className: "sim-caveat", textContent: "AllT3Effectors hits represent 90%-identity MMseqs2 cluster representatives (12,590 reps covering 55,435 T3SS-backed alleles). A ~95–97% hit may contain a 99–100% allele inside the same cluster — click 'Scan all alleles' on any multi-member hit to re-align every allele in that cluster." })
+      ? el("div", { className: "sim-caveat" }, [
+          el("div", { textContent: "AllT3Effectors hits represent 90%-identity MMseqs2 cluster representatives (12,590 reps covering 55,435 T3SS-backed alleles). For highly repetitive families like TAL effectors (374 clusters), a 99.9% allele can hide inside a ~95–97% cluster — click below to check all same-length (±2 aa) alleles across all 55,435 records, or click 'Scan all alleles' on any hit." }),
+          sameLenBtn,
+        ])
       : null;
 
     if (!res.hits.length) {
@@ -1827,7 +1954,7 @@
       ]);
     }));
 
-    out.replaceChildren(summaryBar, caveatBar || "", list);
+    out.replaceChildren(summaryBar, caveatBar || "", sameLenWrap, list);
   }
 
   function renderSimilarity() {

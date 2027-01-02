@@ -149,7 +149,7 @@
   }
 
   // Repeat-safe unique k-mer hit scoring (zero per-sequence heap allocation)
-  function scoreSeedsOnSeq(s, idx) {
+  function scoreSeedsOnSeq(s, idx, qLen) {
     const q4 = idx.q4, q5 = idx.q5;
     const st4 = idx.stamp4, st5 = idx.stamp5;
     const mark = idx.nextStamp();
@@ -188,8 +188,9 @@
     }
     const raw = h4 * 6 + h5 * 2;
     if (raw === 0) return { h4: 0, h5: 0, seedScore: 0 };
-    // Mild length dampening prevents giant repeat-rich proteins from crowding out real hits
-    const norm = Math.sqrt(Math.max(120, len) / 300);
+    // Only dampen subjects much longer than the query so full-length homologs outrank truncated fragments
+    const refLen = Math.max(300, (qLen || 300) * 1.15);
+    const norm = len > refLen ? Math.sqrt(len / refLen) : 1.0;
     return { h4, h5, seedScore: raw / norm };
   }
 
@@ -521,7 +522,7 @@
           const refScored = [];
           for (let i = 0; i < refPool.length; i++) {
             const it = refPool[i];
-            const sc = scoreSeedsOnSeq(it.aa_sequence.toUpperCase(), seedIdx);
+            const sc = scoreSeedsOnSeq(it.aa_sequence.toUpperCase(), seedIdx, qSeq.length);
             if (sc.seedScore > 0) refScored.push({ item: it, seedScore: sc.seedScore });
           }
           refScored.sort((a, b) => b.seedScore - a.seedScore);
@@ -654,7 +655,7 @@
         while (allIdx < allRows.length && (performance.now() - sliceStart) < 22) {
           const r = allRows[allIdx++];
           screened++;
-          const sc = scoreSeedsOnSeq(r[10], seedIdx);
+          const sc = scoreSeedsOnSeq(r[10], seedIdx, qSeq.length);
           if (sc.seedScore > 0) allCands.push({ row: r, seedScore: sc.seedScore });
         }
       } catch (err) {
